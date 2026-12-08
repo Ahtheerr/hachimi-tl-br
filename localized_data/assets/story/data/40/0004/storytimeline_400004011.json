@@ -3,14 +3,14 @@
     "text_block_list": [
         {
             "name": "Repórter Otonashi",
-            "text": "<username>! Tenho notícias incríveis para<n>compartilhar!",
+            "text": "<username>! Tenho notícias<n>\nincríveis para compartilhar!",
             "choice_data_list": [
                 "Vamos ouvir."
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Sabe, eu faço parte do júri do Prêmio<n>Melhor\nUmamusume, e—"
+            "text": "Sabe, eu faço parte do júri do\nPrêmio<n>Melhor Umamusume, e—"
         },
         {
             "name": "Monólogo",
@@ -18,18 +18,18 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Acabei de ouvir notícias excelentes<n>da URA. Você\njá deve ter recebido um<n>e-mail, mas achei melhor\navisar<n>pessoalmente de qualquer forma.",
+            "text": "Acabei de ouvir notícias excelentes<n>da URA.\nVocê já deve ter recebido um<n>e-mail, mas achei\nmelhor avisar<n>pessoalmente de qualquer forma.",
             "color_text_info_list": [
                 "URA"
             ]
         },
         {
             "name": "Riko Kashimoto",
-            "text": "...Ah, mas vejo que você tem visita.<n>Peço\ndesculpas por entrar sem<n>avisar."
+            "text": "...Ah, mas vejo que você tem visita.<n>\nPeço desculpas por entrar sem<n>avisar."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Imagina! Acho que estamos aqui pelo<n>mesmo\nmotivo!"
+            "text": "Imagina! Acho que estamos\naqui pelo<n>mesmo motivo!"
         },
         {
             "name": "Riko Kashimoto",
@@ -41,7 +41,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Cara <chrname>, temos o prazer de informar<n>que você foi\nselecionada como a<n>Melhor Umamusume do Ano\nClássico<n>deste ano.",
+            "text": "Cara <chrname>, temos o<n>prazer de\ninformar que você foi<n>selecionada como a\nMelhor<n>Umamusume do Ano Clássico deste<n>ano.",
             "choice_data_list": [
                 "Melhor Umamusume do Ano Clássico?!"
             ],
@@ -51,15 +51,15 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Sim. O prêmio vai para a Umamusume<n>considerada\ncomo a de melhor<n>desempenho geral ao longo do\nano."
+            "text": "Sim. O prêmio vai para a Umamusume<n>\nconsiderada como a de melhor<n>\ndesempenho geral ao longo do ano."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Este não é um prêmio que qualquer<n>uma pode\nesperar ganhar. Em outras<n>palavras..."
+            "text": "Este não é um prêmio que qualquer<n>uma\npode esperar ganhar. Em outras<n>palavras..."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Você foi soberba. Isso resume bem.<n>Como colega\ndesta academia, estou<n>orgulhosa."
+            "text": "Você foi soberba. Isso resume bem.<n>Como\ncolega desta academia, estou<n>orgulhosa."
         },
         {
             "name": "Riko Kashimoto",
@@ -78,14 +78,14 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Mantenha o foco e continue com este<n>ímpeto ao\nentrar no ano sênior.",
+            "text": "Mantenha o foco e continue com\neste<n>ímpeto ao entrar no ano sênior.",
             "color_text_info_list": [
                 "senior year"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Mais tarde, <chrname> e eu juramos continuar<n>trabalhando\nduro no ano que vem<n>também."
+            "text": "Mais tarde, <chrname> e\neu<n>juramos continuar trabalhando\nduro<n>no ano que vem também."
         }
     ]
 }

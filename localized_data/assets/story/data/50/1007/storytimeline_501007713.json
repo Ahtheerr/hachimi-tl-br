@@ -2,11 +2,11 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Gold Ship está machucada, então a<n>levo para a\nenfermaria."
+            "text": "Gold Ship está machucada,\nentão a<n>levo para a enfermaria."
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Bip-bip-bip...</i> Dano detectado.<n>Golshiroid, iniciando\nescaneamento.",
+            "text": "<i>Bip-bip-bip...</i> Dano detectado.<n>\nGolshiroid, iniciando escaneamento.",
             "choice_data_list": [
                 "O-o que foi?!",
                 "O-o que foi?!"
@@ -14,7 +14,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Dano mínimo. Missão pode ser<n>retomada quando\nquiser. Aguardando<n>ordens do comandante. <i>Bip,\nbip.</i>",
+            "text": "Dano mínimo. Missão pode ser<n>\nretomada quando quiser. Aguardando<n>\nordens do comandante. <i>Bip, bip.</i>",
             "choice_data_list": [
                 "Reparos são a prioridade.",
                 "Vamos atualizar o seu sistema operacional!"
@@ -22,7 +22,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Iniciando escaneamento secundário...<n><i>Bip.</i> Missão\npode ser retomada<n>quando quiser. Solicitando\nnovas<n>ordens.",
+            "text": "Iniciando escaneamento secundário...<n>\n<i>Bip.</i> Missão pode ser retomada<n>quando\nquiser. Solicitando novas<n>ordens.",
             "choice_data_list": [
                 "Negado. Reparos devem ser a prioridade."
             ]
@@ -36,19 +36,19 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Agora são ordens oficiais? Droga.<n>Não dá pra\nignorar essas nem se eu<n>quisesse..."
+            "text": "Agora são ordens oficiais? Droga.<n>Não dá\npra ignorar essas nem se eu<n>quisesse..."
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Aiai.</i> Ordem recebida. Priorizando<n>reparos... <i>Bip, bip,\nbip...</i>"
+            "text": "<i>Aiai.</i> Ordem recebida. Priorizando<n>\nreparos... <i>Bip, bip, bip...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship não fica nada feliz em ter<n>que ficar de\nrepouso por alguns dias<n>e fica doida assim que se\nrecupera<n>totalmente."
+            "text": "Gold Ship não fica nada feliz em ter<n>que\nficar de repouso por alguns dias<n>e fica\ndoida assim que se recupera<n>totalmente."
         },
         {
             "name": "Gold Ship",
-            "text": "Sugestão aprovada. Golshiroid,<n>iniciando sequência\nde atualização!"
+            "text": "Sugestão aprovada. Golshiroid,<n>\niniciando sequência de atualização!"
         },
         {
             "name": "Gold Ship",
@@ -60,19 +60,19 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Que que foi isso?! Tava tudo bem um<n>segundo\natrás..."
+            "text": "Que que foi isso?! Tava tudo\nbem um<n>segundo atrás..."
         },
         {
             "name": "Gold Ship",
-            "text": "Ótimo, agora eu sou só uma pilha de<n>sucata. <i>Aiai...</i>"
+            "text": "Ótimo, agora eu sou só\numa pilha de<n>sucata. <i>Aiai...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "O autodiagnóstico dela claramente<n>não deu bons\nresultados, porque ela<n>de repente fica\nestranhamente quieta."
+            "text": "O autodiagnóstico dela claramente<n>\nnão deu bons resultados, porque ela<n>\nde repente fica estranhamente quieta."
         },
         {
             "name": "Gold Ship",
-            "text": "<i>B-b-bip.</i> Sugestão confirmada.<n>Iniciando sequência\nde atualização!",
+            "text": "<i>B-b-bip.</i> Sugestão confirmada.<n>\nIniciando sequência de atualização!",
             "choice_data_list": [
                 "Mais forte! Mais forte!"
             ]
@@ -83,18 +83,18 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Aprovado. O programa operacional<n>atual só pode\nser atualizado sob uma<n>condição.",
+            "text": "Aprovado. O programa operacional<n>atual\nsó pode ser atualizado sob uma<n>condição.",
             "choice_data_list": [
                 "Que condição?"
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Bip-bip.</i> Sorvete da lojinha da escola<n>é necessário\npara atualizar a<n>Golshiroid. Caso contrário, a\natualização será adiada<n>indefinidamente."
+            "text": "<i>Bip-bip.</i> Sorvete da lojinha da\nescola<n>é necessário para atualizar\na<n>Golshiroid. Caso contrário, a<n>\natualização será adiada<n>indefinidamente."
         },
         {
             "name": "Monólogo",
-            "text": "Não tem jeito. Eu aceito a condição<n>dela e nós dois\nrefazemos o<n>cronograma de treino dela."
+            "text": "Não tem jeito. Eu aceito a condição<n>\ndela e nós dois refazemos o<n>\ncronograma de treino dela."
         }
     ]
 }

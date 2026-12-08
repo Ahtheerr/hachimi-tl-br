@@ -9,11 +9,9 @@
             "text": "Maaaas... não é só hora de pular de<n>alegria! Não é mesmo, Treinador?"
         },
         {
-            "name": "",
             "text": "Isso... Embora o acampamento de<n>verão seja nossa chance de treinar,<n>também há um evento especial<n>acontecendo este ano."
         },
         {
-            "name": "",
             "text": "Há uma corrida que segue a estrada<n>da praia até o acampamento... E a<n>Kawakami Princess se inscreveu<n>para correr."
         },
         {
@@ -72,7 +70,6 @@
             ]
         },
         {
-            "name": "",
             "text": "Depois da nossa reunião estratégica,<n>o dia fica ainda mais quente, levando<n>à corrida ardente para a qual nos<n>preparamos!"
         },
         {
@@ -92,7 +89,6 @@
             "text": "<i>Arf... Arf...</i> Hehehe! Abram caminho<n>para uma princesa de verdade!<n>Raaaaagh!"
         },
         {
-            "name": "",
             "text": "Alguém lá atrás está disparando até a<n>liderança... É a Dark Princess!"
         },
         {
@@ -188,7 +184,6 @@
             "text": "Sim, sim, siiiim! Esta é uma vitória<n>para o poderoso vínculo entre uma<n>princesa e seu príncipe!"
         },
         {
-            "name": "",
             "text": "Estamos a sós na praia ao luar, e a<n>Kawakami Princess está radiante de<n>alegria após sua grande vitória."
         },
         {
@@ -225,7 +220,7 @@
             "name": "Kawakami Princess",
             "text": "\"Mas este não é o fim. Todos estão<n>esperando por nós de volta na Terra!\"",
             "choice_data_list": [
-                "Você tem razão. Nossa corrida ainda não acabou."
+                "Você tem razão. Nossa\ncorrida ainda não acabou."
             ]
         },
         {

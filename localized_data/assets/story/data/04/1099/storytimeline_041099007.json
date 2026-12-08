@@ -2,14 +2,14 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "We're at Tracen's annual summer<n>camp. I've got\na little plan in the<n>works, so I made sure to clear our\nschedule for half the day.",
+            "text": "We're at Tracen's annual summer<n>camp. I've got a little plan in the<n>works, so I made sure to clear our<n>schedule for half the day.",
             "choice_data_list": [
                 "Hey Tarumae! Wanna go nature watching?"
             ]
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Nature watching? Sure, but I don't<n>really know the\narea well enough to<n>show you around...",
+            "text": "Nature watching? Sure, but I don't<n>really know the area well enough to<n>show you around...",
             "choice_data_list": [
                 "I'll be your guide!",
                 "I'll be your guide!"
@@ -17,13 +17,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "First off, I'll guide her through the<n>forest. We'll\nadmire the local flora<n>and fauna as we follow a\nstream out<n>to the shore. I'll make sure we're<n>being\nsafe and respectful—and that<n>we have a blast!"
+            "text": "First off, I'll guide her through the<n>forest. We'll admire the local flora<n>and fauna as we follow a stream out<n>to the shore. I'll make sure we're<n>being safe and respectful—and that<n>we have a blast!"
         },
         {
             "name": "Hokko Tarumae",
-            "text": "This area has all kinds of plant life,<n>huh? And the air\nis fresh and<n>clear—perfect for relaxing after<n>training.",
+            "text": "This area has all kinds of plant life,<n>huh? And the air is fresh and<n>clear—perfect for relaxing after<n>training.",
             "choice_data_list": [
-                "Ooh, look over here! Do you know what kind of tree\nthis is?"
+                "Ooh, look over here! Do you\nknow what kind of tree this is?"
             ]
         },
         {
@@ -32,7 +32,7 @@
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Hang on... Are these persimmons?<n>Before they turn\norange?",
+            "text": "Hang on... Are these persimmons?<n>Before they turn orange?",
             "choice_data_list": [
                 "Bingo! You really know your plants.",
                 "Bingo! You really know your plants."
@@ -40,23 +40,23 @@
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Hehe. It's not often I get to see a<n>persimmon tree,\nthough, so I'm glad<n>you pointed it out! They don't\nreally<n>grow up in Hokkaido."
+            "text": "Hehe. It's not often I get to see a<n>persimmon tree, though, so I'm glad<n>you pointed it out! They don't really<n>grow up in Hokkaido."
         },
         {
             "name": "Monólogo",
-            "text": "I never knew the fruits started coming<n>in this early. I\nalways picture them<n>with their bright, autumn\norange<n>color... Hehe, I guess they're on the<n>way."
+            "text": "I never knew the fruits started coming<n>in this early. I always picture them<n>with their bright, autumn orange<n>color... Hehe, I guess they're on the<n>way."
         },
         {
             "name": "Monólogo",
-            "text": "Tarumae gazes at the tree with a<n>twinkle of\ncuriosity in her eyes. The<n>change of environment\nseems to<n>have really caught her interest!"
+            "text": "Tarumae gazes at the tree with a<n>twinkle of curiosity in her eyes. The<n>change of environment seems to<n>have really caught her interest!"
         },
         {
             "name": "Monólogo",
-            "text": "From there, we follow the trail down<n>the stream.\nFrom what I've heard,<n>the area along the water\nshould be a<n>great spot to find woodland critters<n>and\nbirds."
+            "text": "From there, we follow the trail down<n>the stream. From what I've heard,<n>the area along the water should be a<n>great spot to find woodland critters<n>and birds."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Ah, the birdcall just now... I bet it was<n>that beautiful\nblue bird up there.",
+            "text": "Ah, the birdcall just now... I bet it was<n>that beautiful blue bird up there.",
             "choice_data_list": [
                 "Good spotting! That looks like a flycatcher.",
                 "Good spotting! That looks like a flycatcher."
@@ -64,19 +64,19 @@
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Yeah, I think you're right! I didn't<n>know they lived\ndown south too..."
+            "text": "Yeah, I think you're right! I didn't<n>know they lived down south too..."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "We get them up in Hokkaido, but you<n>rarely see\nthem! Most of the time,<n>you just hear them."
+            "text": "We get them up in Hokkaido, but you<n>rarely see them! Most of the time,<n>you just hear them."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "It's incredible getting to look at one<n>from this close!\nHehe... This is a photo<n>op if I ever saw one!"
+            "text": "It's incredible getting to look at one<n>from this close! Hehe... This is a photo<n>op if I ever saw one!"
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Wow! Trainer, look! There's a bunch<n>of baby birds\njumping out of their<n>nest!"
+            "text": "Wow! Trainer, look! There's a bunch<n>of baby birds jumping out of their<n>nest!"
         },
         {
             "name": "Hokko Tarumae",
@@ -92,11 +92,11 @@
         },
         {
             "name": "Hokko Tarumae",
-            "text": "...You have to be careful with wild<n>plants. Some of\nthem have irritants or<n>poison, or could be hiding\ndangerous<n>bugs."
+            "text": "...You have to be careful with wild<n>plants. Some of them have irritants or<n>poison, or could be hiding dangerous<n>bugs."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Even if it was safe, you still shouldn't<n>pick flowers.\nThe best thing you can<n>do to preserve nature is\nleave it<n>alone!"
+            "text": "Even if it was safe, you still shouldn't<n>pick flowers. The best thing you can<n>do to preserve nature is leave it<n>alone!"
         },
         {
             "name": "Monólogo",
@@ -106,7 +106,7 @@
             "name": "Hokko Tarumae",
             "text": "Uh, um, you... We...",
             "choice_data_list": [
-                "We've just gotta watch over the little guy and\ncheer him on from back here."
+                "We've just gotta watch over the little\nguy and cheer him on from back here."
             ]
         },
         {
@@ -115,7 +115,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "And so we stand by quietly, watching<n>as the baby\nbird struggles. And then..."
+            "text": "And so we stand by quietly, watching<n>as the baby bird struggles. And then..."
         },
         {
             "name": "Monólogo",
@@ -131,30 +131,30 @@
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Same, I'm glad it was okay! Hehe,<n>moments like\nthis are what make<n>nature watching so special,\nhuh?"
+            "text": "Same, I'm glad it was okay! Hehe,<n>moments like this are what make<n>nature watching so special, huh?"
         },
         {
             "name": "Monólogo",
-            "text": "We head down to the beach. I've got<n>one more\nstop planned for our little<n>nature tour..."
+            "text": "We head down to the beach. I've got<n>one more stop planned for our little<n>nature tour..."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "I had no idea there was a cave out<n>here! I've been\nrunning along the<n>coast during training, but I never\nnoticed."
+            "text": "I had no idea there was a cave out<n>here! I've been running along the<n>coast during training, but I never<n>noticed."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Whoa, it's pitch black. We should<n>wait for our eyes\nto adjust before<n>moving."
+            "text": "Whoa, it's pitch black. We should<n>wait for our eyes to adjust before<n>moving."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Caves get pretty chilly, huh... And the<n>footing's so\nuneven!",
+            "text": "Caves get pretty chilly, huh... And the<n>footing's so uneven!",
             "choice_data_list": [
                 "Oh, yep, there's a dip ahead, so watch out."
             ]
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Okay, thanks for the warning! Oh,<n>there's a bend in\nthe tunnel. Lemme<n>squeeze by..."
+            "text": "Okay, thanks for the warning! Oh,<n>there's a bend in the tunnel. Lemme<n>squeeze by..."
         },
         {
             "name": "Hokko Tarumae",
@@ -162,22 +162,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "The way pinpricks of sunlight sprinkle<n>through and\nbounce off the stalactites<n>fills the cavern with a\nstar-like glitter."
+            "text": "The way pinpricks of sunlight sprinkle<n>through and bounce off the stalactites<n>fills the cavern with a star-like glitter."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Nature truly is incredible... I can't<n>believe my eyes!\nIt's like we just<n>stepped into a fantasy world—a\nworld<n>where magic is real."
+            "text": "Nature truly is incredible... I can't<n>believe my eyes! It's like we just<n>stepped into a fantasy world—a world<n>where magic is real."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Hehe. I think... I'm starting to love the<n>land down\nsouth too now."
+            "text": "Hehe. I think... I'm starting to love the<n>land down south too now."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "There are so many beautiful things<n>I've never seen\nbefore, but it all feels<n>so close and welcoming... and\nit just<n>makes me wanna know <i>more!</i>",
+            "text": "There are so many beautiful things<n>I've never seen before, but it all feels<n>so close and welcoming... and it just<n>makes me wanna know <i>more!</i>",
             "choice_data_list": [
-                "Ooh, then it sounds like my plan was a success!",
-                "Ooh, then it sounds like my plan was a success!"
+                "Ooh, then it sounds like\nmy plan was a success!",
+                "Ooh, then it sounds like\nmy plan was a success!"
             ]
         },
         {
@@ -186,19 +186,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Today's nature tour was a test run<n>for a\nTomakomai PR project I've<n>been cooking up."
+            "text": "Today's nature tour was a test run<n>for a Tomakomai PR project I've<n>been cooking up."
         },
         {
             "name": "Monólogo",
-            "text": "Based on what she told me about PR<n>events before,\nI decided to brainstorm<n>ideas for purely\nTomakomai-focused<n>activities we could run\nourselves."
+            "text": "Based on what she told me about PR<n>events before, I decided to brainstorm<n>ideas for purely Tomakomai-focused<n>activities we could run ourselves."
         },
         {
             "name": "Monólogo",
-            "text": "And then it hit me—with Tarumae's<n>knowledge, she\ncould guide nature<n>walks. Guests would be safe in\nher<n>hands, and they'd learn a ton about\nTomakomai's natural beauty!"
+            "text": "And then it hit me—with Tarumae's<n>knowledge, she could guide nature<n>walks. Guests would be safe in her<n>hands, and they'd learn a ton about<n>Tomakomai's natural beauty!"
         },
         {
             "name": "Monólogo",
-            "text": "She's got great presentation skills, so<n>I just know\nit'll be a hit. Just like our<n>coastal nature walk today!",
+            "text": "She's got great presentation skills, so<n>I just know it'll be a hit. Just like our<n>coastal nature walk today!",
             "choice_data_list": [
                 "What do you think?"
             ]
@@ -209,23 +209,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "I appreciate how much you know<n>about hiking. I've\nbeen learning tons!"
+            "text": "I appreciate how much you know<n>about hiking. I've been learning tons!"
         },
         {
             "name": "Hokko Tarumae",
-            "text": "(Thinking back... This whole time,<n>Trainer's been so\npositive about<n>everything I taught them.)"
+            "text": "(Thinking back... This whole time,<n>Trainer's been so positive about<n>everything I taught them.)"
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Let's do it—this nature walk idea of<n>yours. Together,\nwe can polish it into<n>something amazing!"
+            "text": "Let's do it—this nature walk idea of<n>yours. Together, we can polish it into<n>something amazing!"
         },
         {
             "name": "Hokko Tarumae",
-            "text": "And then, we'll need to find locals to<n>continue the\ntours going forward too..."
+            "text": "And then, we'll need to find locals to<n>continue the tours going forward too..."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Also, we should make a guidebook<n>for visitors!\nThat way people know<n>what to pack, and what the\ndos and<n>don'ts on trail are.",
+            "text": "Also, we should make a guidebook<n>for visitors! That way people know<n>what to pack, and what the dos and<n>don'ts on trail are.",
             "choice_data_list": [
                 "We've got our work cut out for us!",
                 "We've got our work cut out for us!"
@@ -233,42 +233,42 @@
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Yep! Hehe, you never stop amazing<n>me, you know\nthat?"
+            "text": "Yep! Hehe, you never stop amazing<n>me, you know that?"
         },
         {
             "name": "Hokko Tarumae",
-            "text": "No matter what I say... you take it in<n>stride and put a\npositive spin on it."
+            "text": "No matter what I say... you take it in<n>stride and put a positive spin on it."
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Even when I'm totally overthinking<n>things, or if I\ndon't phrase my<n>thoughts well. You still see the\nvision,<n>and show me how to bring it to life. So<n>now—"
+            "text": "Even when I'm totally overthinking<n>things, or if I don't phrase my<n>thoughts well. You still see the vision,<n>and show me how to bring it to life. So<n>now—"
         },
         {
             "name": "Hokko Tarumae",
-            "text": "When I'm with you, I can be myself. I<n>don't have to\nhide my serious, critical<n>personality.",
+            "text": "When I'm with you, I can be myself. I<n>don't have to hide my serious, critical<n>personality.",
             "choice_data_list": [
-                "Being serious is one of your biggest charms,\nTarumae!",
-                "Being serious is one of your biggest charms,\nTarumae!"
+                "Being serious is one of your\nbiggest charms, Tarumae!",
+                "Being serious is one of your\nbiggest charms, Tarumae!"
             ]
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Hehe! Then I'll take my racing and<n>local idol\nactivities <i>extra</i> seriously!<n>And you're staying right\nhere to give<n>me good, critical advice, okay?"
+            "text": "Hehe! Then I'll take my racing and<n>local idol activities <i>extra</i> seriously!<n>And you're staying right here to give<n>me good, critical advice, okay?"
         },
         {
             "name": "Monólogo",
-            "text": "Here, now, in this moment... I think<n>we're finally\nseeing eye-to-eye. In<n>terms of racing, idol PR...\neverything.<n>And I don't want to lose sight of it.",
+            "text": "Here, now, in this moment... I think<n>we're finally seeing eye-to-eye. In<n>terms of racing, idol PR... everything.<n>And I don't want to lose sight of it.",
             "choice_data_list": [
                 "Yeah. Let's stay here a little longer..."
             ]
         },
         {
             "name": "Hokko Tarumae",
-            "text": "Nope, we've gotta head out! It'll be<n>high tide soon,\nand we are NOT risking<n>the cave flooding!"
+            "text": "Nope, we've gotta head out! It'll be<n>high tide soon, and we are NOT risking<n>the cave flooding!"
         },
         {
             "name": "Monólogo",
-            "text": "...And I'm dragged back to reality as<n>she pulls me\nout of our magical little<n>cave. Then, together, we\nenjoy the<n>shoreline on our return to camp."
+            "text": "...And I'm dragged back to reality as<n>she pulls me out of our magical little<n>cave. Then, together, we enjoy the<n>shoreline on our return to camp."
         }
     ]
 }

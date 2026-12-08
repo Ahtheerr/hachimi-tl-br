@@ -2,30 +2,30 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "<chrname> e eu estamos comprando calçados<n>quando\nencontramos a Treinadora<n>Kiryuin e a Happy Meek."
+            "text": "<chrname> e eu estamos<n>\ncomprando calçados quando<n>encontramos\na Treinadora Kiryuin e a<n>Happy Meek."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Oh, se não é o Treinador <username>! Vocês<n>também estão\ncomprando calçados?",
+            "text": "Oh, se não é o Treinador<n><username>!\nVocês também<n>estão comprando calçados?",
             "choice_data_list": [
                 "Vocês também?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Com certeza! Afinal, uma<n>Umamusume de primeira\nclasse<n>precisa de equipamentos de primeira<n>classe!"
+            "text": "Com certeza! Afinal, uma<n>Umamusume\nde primeira classe<n>precisa de\nequipamentos de primeira<n>classe!"
         },
         {
             "name": "Monólogo",
-            "text": "Começo a olhar as prateleiras ao lado<n>de uma\nempolgada Treinadora<n>Kiryuin."
+            "text": "Começo a olhar as prateleiras ao lado<n>\nde uma empolgada Treinadora<n>Kiryuin."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Olhe, Meek! São aqueles calçados<n>novos da\nrevista."
+            "text": "Olhe, Meek! São aqueles\ncalçados<n>novos da revista."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "O desempenho deles é baseado na<n>ciência\nesportiva e endossado por<n>Umamusume de alto\nnível."
+            "text": "O desempenho deles é baseado\nna<n>ciência esportiva e endossado\npor<n>Umamusume de alto nível."
         },
         {
             "name": "Happy Meek",
@@ -33,15 +33,15 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Mas, de uma perspectiva de conforto,<n>os calçados\nao lado deles são o<n>caminho a seguir."
+            "text": "Mas, de uma perspectiva de\nconforto,<n>os calçados ao lado\ndeles são o<n>caminho a seguir."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Este modelo tem excelente<n>amortecimento e reduz\na tensão nas<n>pernas."
+            "text": "Este modelo tem excelente<n>amortecimento\ne reduz a tensão nas<n>pernas."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Considerando o seu estilo de corrida,<n>estes podem\nser a melhor escolha."
+            "text": "Considerando o seu estilo de corrida,<n>\nestes podem ser a melhor escolha."
         },
         {
             "name": "Happy Meek",
@@ -49,11 +49,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Happy Meek acena positivamente.<n>Ela abre a boca\ncomo se fosse falar,<n>mas a fecha novamente sem\ndizer<n>nada."
+            "text": "Happy Meek acena positivamente.<n>Ela\nabre a boca como se fosse falar,<n>mas\na fecha novamente sem dizer<n>nada."
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que ela está encarando algo<n>e sigo seu\nolhar até outro par de<n>calçados. Se o meu palpite\nestiver<n>correto..."
+            "text": "Percebo que ela está encarando algo<n>e\nsigo seu olhar até outro par de<n>calçados.\nSe o meu palpite estiver<n>correto..."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -67,32 +67,32 @@
             "name": "Happy Meek",
             "text": "Tudo bem...",
             "choice_data_list": [
-                "Você não deveria dizer a ela que quer aqueles\ncalçados?",
-                "Você não deveria dizer a ela que quer aqueles\ncalçados?"
+                "Você não deveria dizer\na ela que quer aqueles\ncalçados?",
+                "Você não deveria dizer\na ela que quer aqueles\ncalçados?"
             ]
         },
         {
             "name": "Happy Meek",
-            "text": "Não... Está tudo bem. Estou feliz com<n>os calçados\nque minha treinadora<n>escolheu para mim."
+            "text": "Não... Está tudo bem. Estou feliz\ncom<n>os calçados que minha\ntreinadora<n>escolheu para mim."
         },
         {
             "name": "Happy Meek",
-            "text": "Eu sei que ela só está pensando no<n>que é melhor\npara mim... Ela trabalha<n>muito duro, sabe."
+            "text": "Eu sei que ela só está pensando\nno<n>que é melhor para mim...\nEla trabalha<n>muito duro, sabe."
         },
         {
             "name": "Happy Meek",
             "text": "Então está tudo bem... Só achei que<n>aqueles\ncalçados pareciam baguetes,<n>só isso.",
             "choice_data_list": [
-                "Ela ficará mais feliz se você for honesta com ela.",
-                "Ela ficará mais feliz se você for honesta com ela."
+                "Ela ficará mais feliz se\nvocê for honesta com ela.",
+                "Ela ficará mais feliz se\nvocê for honesta com ela."
             ]
         },
         {
             "name": "Happy Meek",
             "text": "Você... realmente acha?",
             "choice_data_list": [
-                "Eu também sou treinador. Eu sei dessas coisas.",
-                "Eu também sou treinador. Eu sei dessas coisas."
+                "Eu também sou treinador.\nEu sei dessas coisas.",
+                "Eu também sou treinador.\nEu sei dessas coisas."
             ]
         },
         {
@@ -109,7 +109,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "O mais importante é que os calçados<n>atendam aos\n<i>seus</i> desejos.<n>Perguntar como você se sentia\ndeveria ter sido a primeira coisa que<n>eu fiz."
+            "text": "O mais importante é que os calçados<n>\natendam aos <i>seus</i> desejos.<n>Perguntar\ncomo você se sentia<n>deveria ter\nsido a primeira coisa que<n>eu fiz."
         },
         {
             "name": "Happy Meek",
@@ -117,11 +117,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Vamos voltar à loja e escolher<n>novamente, sim?\nDesta vez, <i>juntas.</i>"
+            "text": "Vamos voltar à loja e escolher<n>\nnovamente, sim? Desta vez, <i>juntas.</i>"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Obrigada por cuidar da Meek,<n>Treinador <username>."
+            "text": "Obrigada por cuidar da Meek,<n>\nTreinador <username>."
         },
         {
             "name": "Happy Meek",
@@ -129,11 +129,11 @@
         },
         {
             "name": "Happy Meek",
-            "text": "De agora em diante... vou dizer à<n>minha treinadora\no que eu quero<n>quando estivermos escolhendo\ncalçados."
+            "text": "De agora em diante... vou dizer à<n>minha\ntreinadora o que eu quero<n>quando\nestivermos escolhendo<n>calçados."
         },
         {
             "name": "Monólogo",
-            "text": "Após nos despedirmos da Treinadora<n>Kiryuin, <chrname> e eu\nescolhemos um par de<n>calçados que combina com\nas<n>preferências dela."
+            "text": "Após nos despedirmos da Treinadora<n>\nKiryuin, <chrname> e eu<n>\nescolhemos um par de calçados que<n>\ncombina com as preferências dela."
         }
     ]
 }

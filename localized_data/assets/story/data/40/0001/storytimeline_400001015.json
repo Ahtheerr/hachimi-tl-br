@@ -2,7 +2,7 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Uma tarde, enquanto me preparava<n>para o\ntreinamento com <chrname>..."
+            "text": "Uma tarde, enquanto me preparava<n>para\no treinamento com<n><chrname>..."
         },
         {
             "name": "Monólogo",
@@ -10,14 +10,14 @@
         },
         {
             "name": "???",
-            "text": "Com licença? Você é o Treinador <username>?",
+            "text": "Com licença? Você é o\nTreinador<n><username>?",
             "choice_data_list": [
                 "Er... Posso perguntar o seu nome?"
             ]
         },
         {
             "name": "???",
-            "text": "Peço mil desculpas. Eu deveria ter me<n>apresentado.\nSou repórter da Twinkle<n>Monthly.",
+            "text": "Peço mil desculpas. Eu deveria\nter me<n>apresentado. Sou\nrepórter da Twinkle<n>Monthly.",
             "color_text_info_list": [
                 "Twinkle Monthly"
             ]
@@ -31,15 +31,15 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Eu estava procurando treinadores<n>sobre quem\nescrever, e a Diretora<n>Akikawa mencionou seu\nnome<n>especificamente."
+            "text": "Eu estava procurando treinadores<n>sobre\nquem escrever, e a Diretora<n>Akikawa\nmencionou seu nome<n>especificamente."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Darei o meu melhor para não<n>interferir no seu\ntreinamento. Estou<n>ansiosa para trabalhar com\nvocê."
+            "text": "Darei o meu melhor para não<n>\ninterferir no seu treinamento. Estou<n>\nansiosa para trabalhar com você."
         },
         {
             "name": "Monólogo",
-            "text": "Esta é a primeira vez que ouço falar<n>de qualquer\nentrevista, mas a atitude<n>educada e sincera de\nOtonashi me<n>deixa à vontade.",
+            "text": "Esta é a primeira vez que ouço falar<n>de\nqualquer entrevista, mas a atitude<n>educada\ne sincera de Otonashi me<n>deixa à vontade.",
             "choice_data_list": [
                 "É um prazer."
             ]
@@ -50,22 +50,22 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Vamos começar, então? Como você<n>deve saber, o\nlançamento da URA<n>Finale pegou o mundo das\ncorridas<n>de surpresa."
+            "text": "Vamos começar, então? Como você<n>\ndeve saber, o lançamento da URA<n>Finale\npegou o mundo das corridas<n>de surpresa."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Poderia nos contar como isso afetou<n>a sua visão e\na da sua aprendiz?"
+            "text": "Poderia nos contar como isso afetou<n>\na sua visão e a da sua aprendiz?"
         },
         {
             "name": "Monólogo",
-            "text": "É verdade que houve grandes<n>mudanças, mas\ndesde o dia em que<n>decidi caminhar ao lado de <chrname>,\nminhas<n>convicções sempre permaneceram<n>as\nmesmas.",
+            "text": "É verdade que houve grandes<n>mudanças,\nmas desde o dia em que<n>decidi caminhar\nao lado de<n><chrname>, minhas<n>\nconvicções sempre permaneceram<n>as mesmas.",
             "choice_data_list": [
                 "Vou continuar apoiando-a para que ela possa\nrealizar seus sonhos."
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Entendo. Em outras palavras, você<n>considera seu\npapel como treinador<n>sendo...",
+            "text": "Entendo. Em outras palavras, você<n>\nconsidera seu papel como treinador<n>sendo...",
             "choice_data_list": [
                 "Ajudar minha Umamusume a realizar seus\nsonhos!"
             ]
@@ -95,14 +95,14 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Então tenho certeza de que você<n>deve estar\ndisposto a carregar<n>qualquer fardo com um sorriso!",
+            "text": "Então tenho certeza de que você<n>\ndeve estar disposto a carregar<n>\nqualquer fardo com um sorriso!",
             "choice_data_list": [
                 "Er..."
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Treinar onde e quando ela pedir!<n>Levá-la a\nexcursões de fontes<n>termais para se recuperar das\ncorridas! Aventurar-se em riachos<n>remotos nas\nmontanhas apenas para<n>buscar um copo de água\npara ela!"
+            "text": "Treinar onde e quando ela pedir!<n>Levá-la\na excursões de fontes<n>termais para se\nrecuperar das<n>corridas! Aventurar-se em\nriachos<n>remotos nas montanhas apenas\npara<n>buscar um copo de água para ela!"
         },
         {
             "name": "Repórter Otonashi",
@@ -117,42 +117,42 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "O que acha? Um treinador muito<n>talentoso, não é?"
+            "text": "O que acha? Um treinador\nmuito<n>talentoso, não é?"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Com certeza! Este é apenas o nosso<n>primeiro\nencontro, mas estou<n>praticamente em lágrimas!"
+            "text": "Com certeza! Este é apenas o\nnosso<n>primeiro encontro, mas\nestou<n>praticamente em lágrimas!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "É preciso um treinador especial para<n>estar disposto\na mergulhar em um<n>furacão por sua aprendiz!",
+            "text": "É preciso um treinador especial\npara<n>estar disposto a mergulhar\nem um<n>furacão por sua aprendiz!",
             "choice_data_list": [
-                "(Ok, eu *realmente* não lembro de ter dito isso!)"
+                "(Ok, eu *realmente* não\nlembro de ter dito isso!)"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "MARAVILHOSO! Esse é o treinador de<n>uma futura\nUmamusume estrela para<n>você!"
+            "text": "MARAVILHOSO! Esse é o treinador de<n>uma\nfutura Umamusume estrela para<n>você!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Tenho acompanhado de perto suas<n>atividades\nrecentes!"
+            "text": "Tenho acompanhado de perto\nsuas<n>atividades recentes!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Mas hmmm... Que estranho! Parece<n>que você está\ntendo dificuldades em<n>ganhar fãs."
+            "text": "Mas hmmm... Que estranho! Parece<n>que\nvocê está tendo dificuldades em<n>ganhar fãs."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "NÃO SE PREOCUPE! Ainda há tempo<n>antes da URA\nFinale! Tenho certeza<n>de que você pode mudar a\nsituação!"
+            "text": "NÃO SE PREOCUPE! Ainda há tempo<n>\nantes da URA Finale! Tenho certeza<n>\nde que você pode mudar a situação!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Você também está recebendo um<n>bocado de apoio!\nCom uma<n>performance tão convincente quanto<n>a\nsua, eu sabia que conquistaria<n>corações!"
+            "text": "Você também está recebendo um<n>\nbocado de apoio! Com uma<n>performance\ntão convincente quanto<n>a sua, eu\nsabia que conquistaria<n>corações!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "ANTECIPAÇÃO! Aproveite ao máximo<n>cada corrida\nque aparecer no seu<n>caminho e mostre-nos ótimos\nresultados!"
+            "text": "ANTECIPAÇÃO! Aproveite ao máximo<n>\ncada corrida que aparecer no seu<n>\ncaminho e mostre-nos ótimos<n>resultados!"
         },
         {
             "name": "Diretora Akikawa",
@@ -160,19 +160,19 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Com uma aprendiz tão cativante<n>quanto a sua, uma\nvaga na URA<n>Finale não é mera fantasia!"
+            "text": "Com uma aprendiz tão cativante<n>quanto a sua,\numa vaga na URA<n>Finale não é mera fantasia!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Uma Umamusume estrela é medida<n>pela quantidade\nde apoio que possui.<n>É assim que se pode dizer\nque ela é<n>amada."
+            "text": "Uma Umamusume estrela é medida<n>pela\nquantidade de apoio que possui.<n>É assim\nque se pode dizer que ela é<n>amada."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Eu também gostaria de ajudá-lo a<n>reunir mais\napoio."
+            "text": "Eu também gostaria de\najudá-lo a<n>reunir mais apoio."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "GRATIDÃO! A assistência da mídia<n>será essencial,\ntanto para aumentar a<n>popularidade de nossas\nUmamusume<n>quanto para garantir o sucesso do\nevento!"
+            "text": "GRATIDÃO! A assistência da mídia<n>\nserá essencial, tanto para aumentar a<n>\npopularidade de nossas Umamusume<n>\nquanto para garantir o sucesso do<n>evento!"
         },
         {
             "name": "Diretora Akikawa",
@@ -180,11 +180,11 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Com certeza. Muito obrigada pelo seu<n>tempo,\nTreinador."
+            "text": "Com certeza. Muito obrigada\npelo seu<n>tempo, Treinador."
         },
         {
             "name": "Monólogo",
-            "text": "Sinto que encontrei uma aliada<n>poderosa na luta\npara aumentar o<n>apoio de <chrname>..."
+            "text": "Sinto que encontrei uma aliada<n>\npoderosa na luta para aumentar\no<n>apoio de <chrname>..."
         }
     ]
 }

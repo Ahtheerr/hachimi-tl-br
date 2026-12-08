@@ -2,7 +2,7 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, levo <chrname> à enfermaria para um<n>check-up."
+            "text": "Certo dia, levo <chrname>\nà<n>enfermaria para um check-up."
         },
         {
             "name": "???",
@@ -10,21 +10,21 @@
         },
         {
             "name": "???",
-            "text": "Está machucada? Doente?<n>Estressada? Seja o\nque for, eu trato<n>de tudo!",
+            "text": "Está machucada? Doente?<n>Estressada?\nSeja o que for, eu trato<n>de tudo!",
             "choice_data_list": [
                 "Quem é você?!"
             ]
         },
         {
             "name": "???",
-            "text": "Bom, considerando que você está na<n>enfermaria da\nacademia, eu diria que<n>isso faz de mim sua\nconfiável<n>enfermeira escolar! Isso mesmo, só<n>uma\nfuncionária comum da escola!",
+            "text": "Bom, considerando que você está\nna<n>enfermaria da academia, eu diria\nque<n>isso faz de mim sua confiável<n>\nenfermeira escolar! Isso mesmo, só<n>\numa funcionária comum da escola!",
             "choice_data_list": [
                 "...Não, você não é?"
             ]
         },
         {
             "name": "???",
-            "text": "Ahaha! Parece que não dá pra te<n>enganar. Acho\nmelhor começar<n>dizendo meu nome."
+            "text": "Ahaha! Parece que não dá pra te<n>enganar.\nAcho melhor começar<n>dizendo meu nome."
         },
         {
             "name": "???",
@@ -32,11 +32,11 @@
         },
         {
             "name": "???",
-            "text": "Eu sou a (provável) salvadora de<n>todas as\nUmamusume, a<n>(autoproclamada) acupunturista\nlendária de mãos mágicas..."
+            "text": "Eu sou a (provável) salvadora de<n>todas\nas Umamusume, a<n>(autoproclamada)\nacupunturista<n>lendária de mãos mágicas..."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "A única e inigualável Sasami<n>Anshinzawa! Viu? Sem\npreocupação!<n>☆",
+            "text": "A única e inigualável Sasami<n>\nAnshinzawa! Viu? Sem preocupação!<n>☆",
             "choice_data_list": [
                 "..."
             ],
@@ -46,7 +46,7 @@
         },
         {
             "name": "Vodka",
-            "text": "T-Treinador?! Fala alguma coisa! Não<n>faço ideia do\nque tá acontecendo!"
+            "text": "T-Treinador?! Fala alguma coisa! Não<n>\nfaço ideia do que tá acontecendo!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -54,7 +54,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Não importa! Não importa! Já nos<n>apresentamos,\nentão deite aí e deixe<n>minhas agulhas trabalharem!"
+            "text": "Não importa! Não importa! Já nos<n>\napresentamos, então deite aí e\ndeixe<n>minhas agulhas trabalharem!"
         },
         {
             "name": "Vodka",
@@ -62,18 +62,18 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Hahaha! Não precisa ter medo! Tudo<n>que vou fazer\né inserir estas agulhas<n>extraordinárias com\nprecisão nos<n>seus pontos de chakra."
+            "text": "Hahaha! Não precisa ter medo!\nTudo<n>que vou fazer é inserir estas\nagulhas<n>extraordinárias com\nprecisão nos<n>seus pontos de chakra."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Então voilà, presto! Algo indescritível<n>vai acontecer!",
+            "text": "Então voilà, presto! Algo\nindescritível<n>vai acontecer!",
             "choice_data_list": [
                 "(Isso é indescritivelmente suspeito...)"
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E garanto a você que não há<n>absolutamente nada\nde suspeito<n>nisso! Nunca deu menos que\nperfeitamente certo!"
+            "text": "E garanto a você que não há<n>absolutamente\nnada de suspeito<n>nisso! Nunca deu\nmenos que<n>perfeitamente certo!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -84,11 +84,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Não se aflija! Esta é minha primeira<n>vez, então,\ntecnicamente, eu também<n>nunca falhei com um\npaciente!"
+            "text": "Não se aflija! Esta é minha primeira<n>\nvez, então, tecnicamente, eu também<n>\nnunca falhei com um paciente!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E não é como se eu não tivesse<n>experiência!\nPassei dez anos sob a<n>tutela de um mestre\nlendário,<n>buscando bebid—quer dizer, treinando!"
+            "text": "E não é como se eu não tivesse<n>\nexperiência! Passei dez anos sob\na<n>tutela de um mestre lendário,<n>\nbuscando bebid—quer dizer, treinando!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -99,7 +99,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não tem como a gente fazer isso.<n>Pego <chrname> e vou em\ndireção à porta,<n>quando..."
+            "text": "Não tem como a gente fazer isso.<n>\nPego <chrname> e vou\nem<n>direção à porta, quando..."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -107,14 +107,14 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Você é a Vodka, certo?! A<n>Umamusume irada que\ntrilha o próprio<n>caminho sem ligar para o que é\nnormal!",
+            "text": "Você é a Vodka, certo?! A<n>Umamusume\nirada que trilha o próprio<n>caminho\nsem ligar para o que é<n>normal!",
             "choice_data_list": [
                 "Você já ouviu falar dela?"
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Se já ouvi falar dela? Claro que sim!<n>Sou uma\ngrande fã!"
+            "text": "Se já ouvi falar dela? Claro\nque sim!<n>Sou uma grande fã!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -130,7 +130,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Por favor! Por favorzinho com<n>cenourinha por cima!\nEu até deixo<n>você escolher qual chakra eu ativo!"
+            "text": "Por favor! Por favorzinho com<n>\ncenourinha por cima! Eu até deixo<n>\nvocê escolher qual chakra eu ativo!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -145,15 +145,15 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Quer dizer, está mais para o lado da<n>certeza! Isso é\n<i>bom,</i> não é? Enfim,<n>não se prenda aos detalhes!"
+            "text": "Quer dizer, está mais para o lado\nda<n>certeza! Isso é <i>bom,</i> não é?\nEnfim,<n>não se prenda aos detalhes!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Vamos à parte boa! Qual chakra devo<n>ativar? Quer\num impulso nas suas<n>habilidades? Na sua saúde?\nOu talvez<n>no seu <i>charme?</i>"
+            "text": "Vamos à parte boa! Qual chakra devo<n>ativar?\nQuer um impulso nas suas<n>habilidades?\nNa sua saúde? Ou talvez<n>no seu <i>charme?</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Sinto cheiro de perigo no ar, mas<n>imagino que\ntalvez—e enfatizo o<n><i>talvez</i>—exista uma chance de\nconseguir algo especial com este<n>tratamento."
+            "text": "Sinto cheiro de perigo no ar, mas<n>\nimagino que talvez—e enfatizo o<n>\n<i>talvez</i>—exista uma chance de<n>conseguir\nalgo especial com este<n>tratamento."
         },
         {
             "name": "Monólogo",
@@ -163,16 +163,16 @@
                 "Ativar o chakra da vitória.",
                 "Ativar o chakra da saúde.",
                 "Ativar o chakra do charme.",
-                "Isso é suspeito demais. Vamos parar enquanto dá."
+                "Isso é suspeito demais.\nVamos parar enquanto dá."
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Entendo, entendo. Então você quer<n>que eu ative o\nchakra da força?"
+            "text": "Entendo, entendo. Então você quer<n>\nque eu ative o chakra da força?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Então vamos começar! Está pronta?<n>Depois não\ntem volta!",
+            "text": "Então vamos começar! Está\npronta?<n>Depois não tem volta!",
             "choice_data_list": [
                 "Vá em frente.",
                 "Espere, calma."
@@ -180,11 +180,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Certo, deixe comigo! Hora de localizar<n>esse chakra!\nCadê, cadê, apareça pra<n>mim!"
+            "text": "Certo, deixe comigo! Hora de localizar<n>esse\nchakra! Cadê, cadê, apareça pra<n>mim!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora, é só relaxaaaar... Viu? Sem<n>preocupação! ☆"
+            "text": "Agora, é só relaxaaaar...\nViu? Sem<n>preocupação! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -204,23 +204,23 @@
         },
         {
             "name": "Vodka",
-            "text": "Acho que eu despertei algum tipo de<n>superpoder! É\ncomo se um motor<n>secreto dentro de mim tivesse\nligado!"
+            "text": "Acho que eu despertei algum tipo\nde<n>superpoder! É como se um motor<n>\nsecreto dentro de mim tivesse ligado!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> Você só pode estar<n>brincando... Funcionou\nmesmo?!"
+            "text": "<i>Gasp...</i> Você só pode estar<n>\nbrincando... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Não é possííível! Não acredito! Sou<n>uma gêniiia total!"
+            "text": "Não é possííível! Não acredito!\nSou<n>uma gêniiia total!"
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> está transbordando tanto poder que<n>mal parece ela\nmesma!"
+            "text": "<chrname> está<n>transbordando\ntanto poder que mal<n>parece ela mesma!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um grande salto\nrumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
         },
         {
             "name": "Vodka",
@@ -228,11 +228,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Não tenho certeza se isso foi uma<n>ideia tão boa...\nGuh!"
+            "text": "Não tenho certeza se isso\nfoi uma<n>ideia tão boa... Guh!"
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname> piora rapidamente."
+            "text": "A condição de <chrname><n>\npiora rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -240,19 +240,19 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso ir nessa!<n>Tchau! ☆"
+            "text": "Bem, olha só a hora!\nPreciso ir nessa!<n>Tchau! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que era melhor não<n>testar nossa\nsorte. Não sou eu quem<n>está sofrendo, mas estou\ncheio de<n>arrependimento."
+            "text": "Eu devia saber que era melhor não<n>testar\nnossa sorte. Não sou eu quem<n>está sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Entendo, entendo. Então você quer<n>que eu ative o\nchakra da vitória?"
+            "text": "Entendo, entendo. Então você quer<n>\nque eu ative o chakra da vitória?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Então vamos começar! Está pronta?<n>Depois não\ntem volta!",
+            "text": "Então vamos começar! Está\npronta?<n>Depois não tem volta!",
             "choice_data_list": [
                 "Vá em frente.",
                 "Espere, calma."
@@ -260,11 +260,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Certo, deixe comigo! Hora de localizar<n>esse chakra!\nCadê, cadê, apareça pra<n>mim!"
+            "text": "Certo, deixe comigo! Hora de localizar<n>esse\nchakra! Cadê, cadê, apareça pra<n>mim!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora, é só relaxaaaar... Viu? Sem<n>preocupação! ☆"
+            "text": "Agora, é só relaxaaaar...\nViu? Sem<n>preocupação! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -284,23 +284,23 @@
         },
         {
             "name": "Vodka",
-            "text": "Acho que eu despertei algum tipo de<n>superpoder! É\ncomo se um motor<n>secreto dentro de mim tivesse\nligado!"
+            "text": "Acho que eu despertei algum tipo\nde<n>superpoder! É como se um motor<n>\nsecreto dentro de mim tivesse ligado!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> Você só pode estar<n>brincando... Funcionou\nmesmo?!"
+            "text": "<i>Gasp...</i> Você só pode estar<n>\nbrincando... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Não é possííível! Não acredito! Sou<n>uma gêniiia total!"
+            "text": "Não é possííível! Não acredito!\nSou<n>uma gêniiia total!"
         },
         {
             "name": "Monólogo",
-            "text": "Consigo sentir uma enorme melhora<n>nas\nhabilidades de <chrname>!"
+            "text": "Consigo sentir uma enorme melhora<n>\nnas habilidades de<n><chrname>!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um grande salto\nrumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
         },
         {
             "name": "Vodka",
@@ -308,11 +308,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Não tenho certeza se isso foi uma<n>ideia tão boa...\nGuh!"
+            "text": "Não tenho certeza se isso\nfoi uma<n>ideia tão boa... Guh!"
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname> piora rapidamente."
+            "text": "A condição de <chrname><n>\npiora rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -320,19 +320,19 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso ir nessa!<n>Tchau! ☆"
+            "text": "Bem, olha só a hora!\nPreciso ir nessa!<n>Tchau! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que era melhor não<n>testar nossa\nsorte. Não sou eu quem<n>está sofrendo, mas estou\ncheio de<n>arrependimento."
+            "text": "Eu devia saber que era melhor não<n>testar\nnossa sorte. Não sou eu quem<n>está sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Entendo, entendo. Então você quer<n>que eu ative o\nchakra da saúde?"
+            "text": "Entendo, entendo. Então você quer<n>\nque eu ative o chakra da saúde?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Então vamos começar! Está pronta?<n>Depois não\ntem volta!",
+            "text": "Então vamos começar! Está\npronta?<n>Depois não tem volta!",
             "choice_data_list": [
                 "Vá em frente.",
                 "Espere, calma."
@@ -340,11 +340,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Certo, deixe comigo! Hora de localizar<n>esse chakra!\nCadê, cadê, apareça pra<n>mim!"
+            "text": "Certo, deixe comigo! Hora de localizar<n>esse\nchakra! Cadê, cadê, apareça pra<n>mim!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora, é só relaxaaaar... Viu? Sem<n>preocupação! ☆"
+            "text": "Agora, é só relaxaaaar...\nViu? Sem<n>preocupação! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -364,23 +364,23 @@
         },
         {
             "name": "Vodka",
-            "text": "Acho que eu despertei algum tipo de<n>superpoder! É\ncomo se um motor<n>secreto dentro de mim tivesse\nligado!"
+            "text": "Acho que eu despertei algum tipo\nde<n>superpoder! É como se um motor<n>\nsecreto dentro de mim tivesse ligado!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> Você só pode estar<n>brincando... Funcionou\nmesmo?!"
+            "text": "<i>Gasp...</i> Você só pode estar<n>\nbrincando... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Não é possííível! Não acredito! Sou<n>uma gêniiia total!"
+            "text": "Não é possííível! Não acredito!\nSou<n>uma gêniiia total!"
         },
         {
             "name": "Monólogo",
-            "text": "O corpo inteiro de <chrname> está irradiando um<n>brilho\nsaudável! Ela é a imagem<n>perfeita da saúde!"
+            "text": "O corpo inteiro de <chrname><n>\nestá irradiando um brilho saudável!<n>\nEla é a imagem perfeita da saúde!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um grande salto\nrumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
         },
         {
             "name": "Vodka",
@@ -388,11 +388,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Não tenho certeza se isso foi uma<n>ideia tão boa...\nGuh!"
+            "text": "Não tenho certeza se isso\nfoi uma<n>ideia tão boa... Guh!"
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname> piora rapidamente."
+            "text": "A condição de <chrname><n>\npiora rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -400,19 +400,19 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso ir nessa!<n>Tchau! ☆"
+            "text": "Bem, olha só a hora!\nPreciso ir nessa!<n>Tchau! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que era melhor não<n>testar nossa\nsorte. Não sou eu quem<n>está sofrendo, mas estou\ncheio de<n>arrependimento."
+            "text": "Eu devia saber que era melhor não<n>testar\nnossa sorte. Não sou eu quem<n>está sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Entendo, entendo. Então você quer<n>que eu ative o\nchakra do charme?"
+            "text": "Entendo, entendo. Então você quer<n>\nque eu ative o chakra do charme?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Então vamos começar! Está pronta?<n>Depois não\ntem volta!",
+            "text": "Então vamos começar! Está\npronta?<n>Depois não tem volta!",
             "choice_data_list": [
                 "Vá em frente.",
                 "Espere, calma."
@@ -420,11 +420,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Certo, deixe comigo! Hora de localizar<n>esse chakra!\nCadê, cadê, apareça pra<n>mim!"
+            "text": "Certo, deixe comigo! Hora de localizar<n>esse\nchakra! Cadê, cadê, apareça pra<n>mim!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora, é só relaxaaaar... Viu? Sem<n>preocupação! ☆"
+            "text": "Agora, é só relaxaaaar...\nViu? Sem<n>preocupação! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -444,23 +444,23 @@
         },
         {
             "name": "Vodka",
-            "text": "Acho que eu despertei algum tipo de<n>superpoder! É\ncomo se um motor<n>secreto dentro de mim tivesse\nligado!"
+            "text": "Acho que eu despertei algum tipo\nde<n>superpoder! É como se um motor<n>\nsecreto dentro de mim tivesse ligado!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "<i>Gasp...</i> Você só pode estar<n>brincando... Funcionou\nmesmo?!"
+            "text": "<i>Gasp...</i> Você só pode estar<n>\nbrincando... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Não é possííível! Não acredito! Sou<n>uma gêniiia total!"
+            "text": "Não é possííível! Não acredito!\nSou<n>uma gêniiia total!"
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> está transbordando charme! Ela vai<n>virar cabeças\naonde quer que vá!"
+            "text": "<chrname> está<n>transbordando charme!\nEla vai virar<n>cabeças aonde quer que vá!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um grande salto\nrumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
         },
         {
             "name": "Vodka",
@@ -468,11 +468,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Não tenho certeza se isso foi uma<n>ideia tão boa...\nGuh!"
+            "text": "Não tenho certeza se isso\nfoi uma<n>ideia tão boa... Guh!"
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname> piora rapidamente."
+            "text": "A condição de <chrname><n>\npiora rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -480,11 +480,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso ir nessa!<n>Tchau! ☆"
+            "text": "Bem, olha só a hora!\nPreciso ir nessa!<n>Tchau! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que era melhor não<n>testar nossa\nsorte. Não sou eu quem<n>está sofrendo, mas estou\ncheio de<n>arrependimento."
+            "text": "Eu devia saber que era melhor não<n>testar\nnossa sorte. Não sou eu quem<n>está sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -496,7 +496,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Ei! Você aí! Espero que saiba que<n>invasores <i>serão</i>\nprocessados!"
+            "text": "Ei! Você aí! Espero que saiba que<n>\ninvasores <i>serão</i> processados!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -516,7 +516,7 @@
         },
         {
             "name": "Vodka",
-            "text": "A gente não precisa depender de<n>uma charlatã\ndessas, né? Eu só<n>preciso botar na cabeça e então\nvou<n>ser a Umamusume mais rápida de<n>todas!",
+            "text": "A gente não precisa depender de<n>uma\ncharlatã dessas, né? Eu só<n>preciso\nbotar na cabeça e então vou<n>ser a\nUmamusume mais rápida de<n>todas!",
             "choice_data_list": [
                 "Concordo.",
                 "Concordo."
@@ -524,23 +524,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Estou curioso para saber quem essa<n>tal de\nAnshinzawa realmente é, mas<n>não adianta ficar\nremoendo isso.<n>Melhor esquecer o dia de hoje e\nseguir em frente."
+            "text": "Estou curioso para saber quem essa<n>tal\nde Anshinzawa realmente é, mas<n>não\nadianta ficar remoendo isso.<n>Melhor\nesquecer o dia de hoje e<n>seguir em frente."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Mudou de ideia, foi? Sem<n>preocupação, acontece!"
+            "text": "Mudou de ideia, foi? Sem<n>\npreocupação, acontece!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Então vá em frente e me diga qual<n>chakra quer que\neu ative!"
+            "text": "Então vá em frente e me diga\nqual<n>chakra quer que eu ative!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E então?! Não nos deixe em<n>suspense! Espera um\nsegundo... Há<n>quanto tempo estou aqui?"
+            "text": "E então?! Não nos deixe em<n>suspense! Espera\num segundo... Há<n>quanto tempo estou aqui?"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Ei! Você aí! Espero que saiba que<n>invasores <i>serão</i>\nprocessados!"
+            "text": "Ei! Você aí! Espero que saiba que<n>\ninvasores <i>serão</i> processados!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -556,11 +556,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A situação muda bruscamente antes<n>que eu\nconsiga tomar uma decisão."
+            "text": "A situação muda bruscamente antes<n>\nque eu consiga tomar uma decisão."
         },
         {
             "name": "Monólogo",
-            "text": "O que foi tudo aquilo?<n><chrname> e eu nos olhamos,\nperplexos."
+            "text": "O que foi tudo aquilo?<n><chrname>\ne eu nos<n>olhamos, perplexos."
         }
     ]
 }

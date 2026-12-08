@@ -10,7 +10,7 @@
         },
         {
             "name": "Novo Treinador A",
-            "text": "<username>, você está mesmo querendo<n>recrutá-la?",
+            "text": "<username>, você está mesmo<n>querendo recrutá-la?",
             "choice_data_list": [
                 "Esse é o plano."
             ]
@@ -60,7 +60,7 @@
             "name": "Monólogo",
             "text": "Há muitas corredoras capazes<n>preparadas para entrar na pista hoje.<n>Ela precisará focar em superá-las<n>acima de qualquer coisa. Será que a<n>amiga dela acabará liderando o grupo,<n>eu me pergunto...",
             "choice_data_list": [
-                "Mantenha a calma e corra no seu próprio ritmo!"
+                "Mantenha a calma e corra\nno seu próprio ritmo!"
             ]
         },
         {
@@ -202,8 +202,8 @@
             "name": "Manhattan Cafe",
             "text": "Desde então... minha amiga tem<n>corrido sempre em frente... Na minha<n>frente...",
             "choice_data_list": [
-                "Consigo ver por que ela é tão importante para\nvocê.",
-                "Consigo ver por que ela é tão importante para\nvocê."
+                "Consigo ver por que ela\né tão importante para\nvocê.",
+                "Consigo ver por que ela\né tão importante para\nvocê."
             ]
         },
         {
@@ -230,7 +230,7 @@
             "name": "Manhattan Cafe",
             "text": "... Você ainda não consegue vê-la,<n>certo? Então... Er...",
             "choice_data_list": [
-                "Você pode me contar mais sobre ela a qualquer\nmomento."
+                "Você pode me contar\nmais sobre ela a qualquer\nmomento."
             ]
         },
         {

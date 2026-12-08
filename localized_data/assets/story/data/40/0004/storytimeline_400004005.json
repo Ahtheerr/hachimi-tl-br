@@ -3,11 +3,11 @@
     "text_block_list": [
         {
             "name": "Sistema de Som da Academia",
-            "text": "Treinador <username>, por favor, compareça à<n>sala da diretora\nimediatamente."
+            "text": "Treinador <username>, por favor,<n>\ncompareça à sala da diretora<n>imediatamente."
         },
         {
             "name": "Monólogo",
-            "text": "O anúncio parece sério, então sigo<n>para a sala da\ndiretora um tanto<n>agitado.",
+            "text": "O anúncio parece sério, então sigo<n>para\na sala da diretora um tanto<n>agitado.",
             "choice_data_list": [
                 "É o <username>."
             ]
@@ -33,11 +33,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O silêncio é decididamente<n>perturbador! Enquanto\nos minutos<n>sem palavras começam a parecer\nhoras..."
+            "text": "O silêncio é decididamente<n>perturbador!\nEnquanto os minutos<n>sem palavras\ncomeçam a parecer<n>horas..."
         },
         {
             "name": "Monólogo",
-            "text": "...Fico cada vez mais inquieto.<n>Aconteceu algo\nterrível?",
+            "text": "...Fico cada vez mais inquieto.<n>\nAconteceu algo terrível?",
             "choice_data_list": [
                 "Er! O-o que está acontecendo?!"
             ]
@@ -51,30 +51,30 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Chamamos você aqui hoje para<n>expressar nossa\ngratidão a você,<n>Treinador!"
+            "text": "Chamamos você aqui hoje para<n>expressar\nnossa gratidão a você,<n>Treinador!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Exato! Sua aprendiz, <chrname>..."
+            "text": "Exato! Sua aprendiz,<n><chrname>..."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Bem, ela deu um show brilhante ao<n>longo deste\nvital terceiro ano em sua<n>carreira na Twinkle Series!"
+            "text": "Bem, ela deu um show brilhante\nao<n>longo deste vital terceiro ano\nem sua<n>carreira na Twinkle Series!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Não temos dúvidas de que a trilha<n>que ela\ndesbravou servirá como um<n>farol brilhante não\napenas para suas<n>colegas, mas também para a\npróxima<n>geração!"
+            "text": "Não temos dúvidas de que a trilha<n>que\nela desbravou servirá como um<n>farol\nbrilhante não apenas para suas<n>colegas,\nmas também para a próxima<n>geração!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Sendo assim, estamos...<n>INCRIVELMENTE gratas!\nEsplêndido<n>trabalho, Treinador!",
+            "text": "Sendo assim, estamos...<n>INCRIVELMENTE\ngratas! Esplêndido<n>trabalho, Treinador!",
             "choice_data_list": [
                 "Muito obrigado!"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Certo! Além disso... Expectativas!<n>Anseio muito\npela glória sem<n>precedentes que você certamente\nalcançará no futuro!"
+            "text": "Certo! Além disso... Expectativas!<n>Anseio\nmuito pela glória sem<n>precedentes que\nvocê certamente<n>alcançará no futuro!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -82,7 +82,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que tudo o que tinham<n>reservado era uma\nmontanha de<n>elogios! Estou muito agradecido, é\nclaro, mas algo ainda me incomoda.",
+            "text": "Parece que tudo o que tinham<n>reservado\nera uma montanha de<n>elogios! Estou muito\nagradecido, é<n>claro, mas algo ainda me incomoda.",
             "choice_data_list": [
                 "O que foi aquele silêncio constrangedor?"
             ]
@@ -104,11 +104,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "...Há uma ou duas coisas que eu<n>gostaria de\nquestionar, mas estou<n>feliz em saber que sou\nvalorizado."
+            "text": "...Há uma ou duas coisas que eu<n>\ngostaria de questionar, mas estou<n>\nfeliz em saber que sou valorizado."
         },
         {
             "name": "Monólogo",
-            "text": "Mais tarde, conto para a<n><chrname> o que aconteceu e\ncompartilhamos a<n>alegria!"
+            "text": "Mais tarde, conto para a<n><chrname>\no que aconteceu<n>e compartilhamos a alegria!"
         }
     ]
 }

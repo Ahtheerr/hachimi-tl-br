@@ -2,26 +2,19 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Já passou bastante do pôr do sol,<n>então decido\nacompanhar Rice<n>Shower até em casa depois de\num<n>dia de passeio."
+            "text": "Já passou bastante do pôr do sol,<n>então\ndecido acompanhar Rice<n>Shower até\nem casa depois de um<n>dia de passeio."
         },
         {
             "name": "Rice Shower",
-            "text": "Maninho... Você pode fazer uma coisa<n>por mim?"
+            "text": "Maninho... Você pode\nfazer uma coisa<n>por mim?"
         },
         {
             "name": "Rice Shower",
-            "text": "Maninha... Você pode fazer uma coisa<n>por mim?"
+            "text": "Maninha... Você pode\nfazer uma coisa<n>por mim?"
         },
         {
             "name": "Rice Shower",
-            "text": "Eu queria saber se você poderia me<n>esperar um\npouquinho no seu<n>escritório..."
-        },
-        {
-            "name": "Rice Shower",
-            "text": "Tem uma coisa que quero te mostrar.",
-            "choice_data_list": [
-                "Claro."
-            ]
+            "text": "Eu queria saber se você poderia me<n>\nesperar um pouquinho no seu<n>escritório..."
         },
         {
             "name": "Rice Shower",
@@ -32,11 +25,18 @@
         },
         {
             "name": "Rice Shower",
-            "text": "O-obrigada! Já vou chegar, então<n>espera só mais\num pouquinho!"
+            "text": "Tem uma coisa que quero te mostrar.",
+            "choice_data_list": [
+                "Claro."
+            ]
+        },
+        {
+            "name": "Rice Shower",
+            "text": "O-obrigada! Já vou chegar, então<n>\nespera só mais um pouquinho!"
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto espero por ela, preparo<n>duas xícaras de\nchá e fico<n>imaginando o que será que ela quer<n>me\nmostrar."
+            "text": "Enquanto espero por ela, preparo<n>\nduas xícaras de chá e fico<n>imaginando\no que será que ela quer<n>me mostrar."
         },
         {
             "name": "Rice Shower",
@@ -56,18 +56,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Na capa preta está escrito <i>O Sol e a<n>Criança das\nSombras.</i>"
+            "text": "Na capa preta está escrito <i>O\nSol e a<n>Criança das Sombras.</i>"
         },
         {
             "name": "Rice Shower",
-            "text": "Isto é... um livro ilustrado que eu fiz.<n>Queria que\nvocê lesse.",
+            "text": "Isto é... um livro ilustrado que\neu fiz.<n>Queria que você lesse.",
             "choice_data_list": [
                 "Posso ler agora?"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Isto é... um livro ilustrado que eu fiz.<n>Queria que\nvocê lesse.",
+            "text": "Isto é... um livro ilustrado que\neu fiz.<n>Queria que você lesse.",
             "choice_data_list": [
                 "Posso ler agora?"
             ]
@@ -82,61 +82,61 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não há palavras. A história começa<n>em meio à\nescuridão absoluta."
+            "text": "Não há palavras. A história começa<n>\nem meio à escuridão absoluta."
         },
         {
             "name": "Monólogo",
-            "text": "Há algo encolhido naquela escuridão.<n>Uma\nsilhueta... que se parece um<n>pouco com Rice\nShower."
+            "text": "Há algo encolhido naquela\nescuridão.<n>Uma silhueta... que se\nparece um<n>pouco com Rice Shower."
         },
         {
             "name": "Monólogo",
-            "text": "A figura sombria está chorando na<n>escuridão. Ela\nparece tão triste e<n>solitária."
+            "text": "A figura sombria está chorando na<n>escuridão.\nEla parece tão triste e<n>solitária."
         },
         {
             "name": "Monólogo",
-            "text": "De repente, uma pequena luz surge<n>na escuridão, e\na pequena sombra<n>começa a caminhar em direção\na ela."
+            "text": "De repente, uma pequena luz surge<n>\nna escuridão, e a pequena sombra<n>\ncomeça a caminhar em direção a ela."
         },
         {
             "name": "Monólogo",
-            "text": "Conforme continua caminhando, a luz<n>fica cada vez\nmais forte. Seu brilho se<n>intensifica até que,\nfinalmente..."
+            "text": "Conforme continua caminhando, a luz<n>\nfica cada vez mais forte. Seu brilho\nse<n>intensifica até que, finalmente..."
         },
         {
             "name": "Monólogo",
-            "text": "A luz se transforma no sol. A<n>escuridão se dissipa,\ne o mundo é<n>iluminado."
+            "text": "A luz se transforma no sol. A<n>escuridão\nse dissipa, e o mundo é<n>iluminado."
         },
         {
             "name": "Monólogo",
-            "text": "A luz quente do sol envolve a figura<n>sombria,\nrevelando sua verdadeira<n>forma."
+            "text": "A luz quente do sol envolve a figura<n>\nsombria, revelando sua verdadeira<n>forma."
         },
         {
             "name": "Monólogo",
-            "text": "Na última página, a menina que antes<n>estava\nenvolta em sombras agora<n>salta alegremente pelo\nmundo<n>iluminado."
+            "text": "Na última página, a menina que antes<n>\nestava envolta em sombras agora<n>salta\nalegremente pelo mundo<n>iluminado."
         },
         {
             "name": "Rice Shower",
-            "text": "...Eu queria mostrar este livro a você<n>antes de\nqualquer outra pessoa.",
+            "text": "...Eu queria mostrar este livro a você<n>\nantes de qualquer outra pessoa.",
             "choice_data_list": [
                 "Fico honrado.",
                 "Fico honrado.",
-                "Tenho certeza de que ele vai deixar muita gente\nfeliz.",
+                "Tenho certeza de que ele\nvai deixar muita gente feliz.",
                 "Quero ser como esse sol.",
                 "Quero ser como esse sol."
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "...Eu queria mostrar este livro a você<n>antes de\nqualquer outra pessoa.",
+            "text": "...Eu queria mostrar este livro a você<n>\nantes de qualquer outra pessoa.",
             "choice_data_list": [
                 "Fico honrado.",
                 "Fico honrado.",
-                "Tenho certeza de que ele vai deixar muita gente\nfeliz.",
+                "Tenho certeza de que ele\nvai deixar muita gente feliz.",
                 "Quero ser como esse sol.",
                 "Quero ser como esse sol."
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Você sempre esteve mais perto de<n>mim do que\nqualquer outra pessoa,<n>cuidando de mim com\ncarinho e<n>gentileza."
+            "text": "Você sempre esteve mais perto de<n>\nmim do que qualquer outra pessoa,<n>\ncuidando de mim com carinho e<n>gentileza."
         },
         {
             "name": "Rice Shower",
@@ -148,7 +148,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "A minha felicidade mais preciosa... a<n>mais preciosa\nde todas."
+            "text": "A minha felicidade mais preciosa...\na<n>mais preciosa de todas."
         },
         {
             "name": "Rice Shower",
@@ -160,11 +160,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Por favor, continue cuidando da Rice...<n>para todo o\nsempre."
+            "text": "Por favor, continue cuidando\nda Rice...<n>para todo o sempre."
         },
         {
             "name": "Monólogo",
-            "text": "Concordo com tanto entusiasmo que<n>acabo\nfazendo Rice Shower rir."
+            "text": "Concordo com tanto entusiasmo\nque<n>acabo fazendo Rice Shower rir."
         },
         {
             "name": "Rice Shower",
@@ -172,20 +172,20 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Afinal, esse livro representa toda a<n>minha\nfelicidade."
+            "text": "Afinal, esse livro representa\ntoda a<n>minha felicidade."
         },
         {
             "name": "Rice Shower",
-            "text": "E parece que consegui transmitir<n>meus\nsentimentos a você.",
+            "text": "E parece que consegui transmitir<n>\nmeus sentimentos a você.",
             "choice_data_list": [
-                "Agora você pode compartilhar sua felicidade com\nainda mais pessoas."
+                "Agora você pode compartilhar sua\nfelicidade com ainda mais pessoas."
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "E parece que consegui transmitir<n>meus\nsentimentos a você.",
+            "text": "E parece que consegui transmitir<n>\nmeus sentimentos a você.",
             "choice_data_list": [
-                "Agora você pode compartilhar sua felicidade com\nainda mais pessoas."
+                "Agora você pode compartilhar sua\nfelicidade com ainda mais pessoas."
             ]
         },
         {
@@ -194,31 +194,31 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Maninho, eu... quero que todas as<n>pessoas que\napoiam a Rice sejam<n>felizes."
+            "text": "Maninho, eu... quero que todas as<n>\npessoas que apoiam a Rice sejam<n>felizes."
         },
         {
             "name": "Rice Shower",
-            "text": "Maninha, eu... quero que todas as<n>pessoas que\napoiam a Rice sejam<n>felizes."
+            "text": "Maninha, eu... quero que todas as<n>\npessoas que apoiam a Rice sejam<n>felizes."
         },
         {
             "name": "Rice Shower",
-            "text": "Desde que fiz esse livro, esse<n>sentimento... esse\ndesejo... ficou<n>ainda mais forte dentro de mim.",
+            "text": "Desde que fiz esse livro, esse<n>\nsentimento... esse desejo... ficou<n>\nainda mais forte dentro de mim.",
             "choice_data_list": [
-                "Então pode contar comigo para ajudar a realizar\nesse desejo.",
-                "Então pode contar comigo para ajudar a realizar\nesse desejo."
+                "Então pode contar comigo para\najudar a realizar esse desejo.",
+                "Então pode contar comigo para\najudar a realizar esse desejo."
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Sim. Com a sua ajuda, tenho certeza<n>de que..."
+            "text": "Sim. Com a sua ajuda,\ntenho certeza<n>de que..."
         },
         {
             "name": "Rice Shower",
-            "text": "Sim. Com a sua ajuda, tenho certeza<n>de que..."
+            "text": "Sim. Com a sua ajuda,\ntenho certeza<n>de que..."
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto Rice Shower deixa a frase<n>morrer nos\nlábios, com um sorriso no<n>rosto, faço\nsilenciosamente uma<n>promessa a mim mesmo:\nvou<n>realizar o desejo dela, custe o que<n>custar."
+            "text": "Enquanto Rice Shower deixa a frase<n>\nmorrer nos lábios, com um sorriso\nno<n>rosto, faço silenciosamente uma<n>\npromessa a mim mesmo: vou<n>realizar\no desejo dela, custe o que<n>custar."
         },
         {
             "name": "Rice Shower",
@@ -234,11 +234,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Graças ao seu apoio e à confiança<n>que depositou\nem mim..."
+            "text": "Graças ao seu apoio e à\nconfiança<n>que depositou em mim..."
         },
         {
             "name": "Rice Shower",
-            "text": "Graças ao seu apoio e à confiança<n>que depositou\nem mim..."
+            "text": "Graças ao seu apoio e à\nconfiança<n>que depositou em mim..."
         },
         {
             "name": "Rice Shower",
@@ -246,7 +246,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Por isso, transformei toda a felicidade<n>que você me\ndeu neste livro."
+            "text": "Por isso, transformei toda a felicidade<n>\nque você me deu neste livro."
         },
         {
             "name": "Rice Shower",
@@ -291,7 +291,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por um instante, os olhos de Rice<n>Shower brilham\ncomo o sol, como se<n>um sonho radiante tivesse\nacabado<n>de florescer dentro deles."
+            "text": "Por um instante, os olhos de Rice<n>\nShower brilham como o sol, como\nse<n>um sonho radiante tivesse\nacabado<n>de florescer dentro deles."
         }
     ]
 }

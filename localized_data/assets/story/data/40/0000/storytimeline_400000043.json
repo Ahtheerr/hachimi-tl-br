@@ -2,11 +2,11 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "<chrname> parece ter sofrido uma leve lesão..."
+            "text": "<chrname> parece\nter sofrido<n>uma leve lesão..."
         },
         {
             "name": "Monólogo",
-            "text": "Mas o acampamento de verão só<n>acontece uma\nvez por ano, e o tempo<n>está passando. O que\nfazer...",
+            "text": "Mas o acampamento de verão\nsó<n>acontece uma vez por ano, e o\ntempo<n>está passando. O que fazer...",
             "choice_data_list": [
                 "Fazê-la descansar adequadamente.",
                 "Incentivá-la a continuar."
@@ -14,23 +14,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Decido me concentrar totalmente no<n>tratamento e\nna recuperação."
+            "text": "Decido me concentrar totalmente\nno<n>tratamento e na recuperação."
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> parece estar se sentindo um pouco<n>deprimida\nporque não pode fazer<n>nenhum exercício..."
+            "text": "<chrname> parece estar se<n>\nsentindo um pouco deprimida porque<n>\nnão pode fazer nenhum exercício..."
         },
         {
             "name": "Monólogo",
-            "text": "Decido encorajar entusiasticamente<n>a <chrname> a\ncontinuar..."
+            "text": "Decido encorajar entusiasticamente<n>\na <chrname> a continuar..."
         },
         {
             "name": "Monólogo",
-            "text": "Mas tudo dá errado! Agora parece<n>que a lesão\nficou ainda pior..."
+            "text": "Mas tudo dá errado! Agora parece<n>\nque a lesão ficou ainda pior..."
         },
         {
             "name": "Monólogo",
-            "text": "E a lesão foi curada milagrosamente!<n>A prática\ncorre perfeitamente!"
+            "text": "E a lesão foi curada milagrosamente!<n>\nA prática corre perfeitamente!"
         }
     ]
 }

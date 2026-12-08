@@ -2,14 +2,14 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Matikanefukukitaru não aparece<n>para o treino,\nentão vou procurá-la..."
+            "text": "A Matikanefukukitaru não aparece<n>\npara o treino, então vou procurá-la..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "O presságio para tomar cuidado com<n>raios... de\nnovo?! Mas por quê? Está<n>um sol desses lá fora...",
+            "text": "O presságio para tomar cuidado\ncom<n>raios... de novo?! Mas por\nquê? Está<n>um sol desses lá fora...",
             "choice_data_list": [
-                "Vejo que você está ocupada fazendo\nadivinhações...",
-                "Vejo que você está ocupada fazendo\nadivinhações..."
+                "Vejo que você está ocupada\nfazendo adivinhações...",
+                "Vejo que você está ocupada\nfazendo adivinhações..."
             ]
         },
         {
@@ -18,10 +18,10 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Olhando melhor... A-aquelas nuvens<n>parecem meio\nameaçadoras, não<n>parecem?",
+            "text": "Olhando melhor... A-aquelas nuvens<n>\nparecem meio ameaçadoras, não<n>parecem?",
             "choice_data_list": [
-                "Não está esquecendo de alguma coisa? Começa\ncom <i>t</i> e termina com <i>reino...</i>",
-                "Não está esquecendo de alguma coisa? Começa\ncom <i>t</i> e termina com <i>reino...</i>"
+                "Não está esquecendo de alguma coisa?\nComeça com <i>t</i> e termina com <i>reino...</i>",
+                "Não está esquecendo de alguma coisa?\nComeça com <i>t</i> e termina com <i>reino...</i>"
             ]
         },
         {
@@ -38,7 +38,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dou uma tempestade de broncas<n>nela para que\nisso não volte a<n>acontecer."
+            "text": "Dou uma tempestade de broncas<n>nela\npara que isso não volte a<n>acontecer."
         }
     ]
 }

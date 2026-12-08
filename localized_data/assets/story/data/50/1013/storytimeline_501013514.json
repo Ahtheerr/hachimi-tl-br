@@ -2,7 +2,7 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A caminho de casa, percebo que há<n>uma luz acesa\nno estúdio de dança.<n>Vou apagá-la, mas então noto\nque há<n>alguém lá dentro."
+            "text": "A caminho de casa, percebo que há<n>uma luz\nacesa no estúdio de dança.<n>Vou apagá-la,\nmas então noto que há<n>alguém lá dentro."
         },
         {
             "name": "Mejiro McQueen",
@@ -18,27 +18,27 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não faz parte da coreografia do show<n>e, em todo\ncaso, essa é uma pose da<n>Gold Ship, não minha..."
+            "text": "Não faz parte da coreografia do\nshow<n>e, em todo caso, essa é uma\npose da<n>Gold Ship, não minha..."
         },
         {
             "name": "Monólogo",
-            "text": "Será que ela está treinando para um<n>show?\nDeveria avisá-la de que está<n>quase na hora do\ntoque de recolher,<n>mas ela parece totalmente\nconcentrada."
+            "text": "Será que ela está treinando para um<n>\nshow? Deveria avisá-la de que está<n>\nquase na hora do toque de recolher,<n>\nmas ela parece totalmente<n>concentrada."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "N-não... Preciso corresponder às<n>expectativas\ndeles, sejam quais<n>forem."
+            "text": "N-não... Preciso corresponder às<n>\nexpectativas deles, sejam quais<n>forem."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Os shows de vitória são uma<n>oportunidade de\ndemonstrar minha<n>gratidão aos fãs que me apoiam."
+            "text": "Os shows de vitória são uma<n>\noportunidade de demonstrar minha<n>\ngratidão aos fãs que me apoiam."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Preciso esquecer essa timidez e<n>encantar o público\ndando o meu<n>melhor. Afinal, foi isso que prometi\nfazer!"
+            "text": "Preciso esquecer essa timidez e<n>\nencantar o público dando o meu<n>melhor.\nAfinal, foi isso que prometi<n>fazer!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Muito bem, já que resolvi isso, está<n>na hora de\npassar para a próxima<n>parte! Esta também será\ndifícil, mas..."
+            "text": "Muito bem, já que resolvi isso, está<n>\nna hora de passar para a próxima<n>\nparte! Esta também será difícil, mas..."
         },
         {
             "name": "Mejiro McQueen",
@@ -50,20 +50,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "N-não aguento! Isso é bizarro demais!<n>Não combina\nnem um pouco comigo..."
+            "text": "N-não aguento! Isso é bizarro demais!<n>\nNão combina nem um pouco comigo..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "<i>Suspiro...</i> Ainda bem que não tem<n>mais ninguém\naqui. Se alguém me<n>visse, eu seria motivo de piada\npor..."
-        },
-        {
-            "name": "Mejiro McQueen",
-            "text": "T... Treinador? H-há quanto tempo<n>está aí?",
-            "choice_data_list": [
-                "Acabei de chegar.",
-                "Foi muito bom!",
-                "Foi muito bom!"
-            ]
+            "text": "<i>Suspiro...</i> Ainda bem que não tem<n>\nmais ninguém aqui. Se alguém me<n>\nvisse, eu seria motivo de piada por..."
         },
         {
             "name": "Mejiro McQueen",
@@ -76,7 +67,16 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Sério? Você realmente, honestamente,<n><i>de verdade</i>\nacha isso?"
+            "text": "T... Treinador? H-há quanto tempo<n>está aí?",
+            "choice_data_list": [
+                "Acabei de chegar.",
+                "Foi muito bom!",
+                "Foi muito bom!"
+            ]
+        },
+        {
+            "name": "Mejiro McQueen",
+            "text": "Sério? Você realmente, honestamente,<n>\n<i>de verdade</i> acha isso?"
         },
         {
             "name": "Mejiro McQueen",
@@ -91,11 +91,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Agora, preciso continuar praticando<n>esse fan servi—\nessa dança."
+            "text": "Agora, preciso continuar praticando<n>\nesse fan servi— essa dança."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Vou embora antes do toque de<n>recolher, então pode\nir para casa sem<n>se preocupar comigo.",
+            "text": "Vou embora antes do toque de<n>recolher, então\npode ir para casa sem<n>se preocupar comigo.",
             "choice_data_list": [
                 "Que tal eu ficar aqui fazendo companhia?"
             ]
@@ -106,7 +106,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Q-quer dizer, vou ficar bem. Por favor,<n>vá para casa\ne descanse."
+            "text": "Q-quer dizer, vou ficar bem. Por\nfavor,<n>vá para casa e descanse."
         },
         {
             "name": "Mejiro McQueen",
@@ -114,7 +114,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela me empurra vigorosamente em<n>direção à porta,\nobrigando-me a ir<n>embora."
+            "text": "Ela me empurra vigorosamente em<n>\ndireção à porta, obrigando-me a ir<n>embora."
         },
         {
             "name": "Mejiro McQueen",
@@ -122,11 +122,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Fico feliz em ouvir isso. Ainda estou<n>com\ndificuldade para me acostumar.<n>Tudo isso me deixa\nsem jeito."
+            "text": "Fico feliz em ouvir isso. Ainda estou<n>\ncom dificuldade para me acostumar.<n>\nTudo isso me deixa sem jeito."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Hm? Espere um pouco. Isso quer<n>dizer que você...\nestava... assistindo<n>agora há pouco?"
+            "text": "Hm? Espere um pouco. Isso quer<n>dizer que\nvocê... estava... assistindo<n>agora há pouco?"
         },
         {
             "name": "Mejiro McQueen",
@@ -134,18 +134,18 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "V-você está dizendo que gostou do...<n>b-b-beijinho...\ndo... a-a-amor?!"
+            "text": "V-você está dizendo que gostou\ndo...<n>b-b-beijinho... do... a-a-amor?!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Seja como for! Se contar isso a<n>alguém, nunca\nmais vou falar com<n>você! Nunca!",
+            "text": "Seja como for! Se contar isso a<n>alguém,\nnunca mais vou falar com<n>você! Nunca!",
             "choice_data_list": [
                 "Prometo que não vou contar."
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Pode ter certeza absoluta de que<n>estou falando\nsério! E mais uma<n>coisa!"
+            "text": "Pode ter certeza absoluta de que<n>estou\nfalando sério! E mais uma<n>coisa!"
         },
         {
             "name": "Mejiro McQueen",
@@ -164,7 +164,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Conto a Mejiro McQueen o que achei<n>e depois fico\nfazendo companhia a<n>ela até o toque de recolher."
+            "text": "Conto a Mejiro McQueen o que achei<n>\ne depois fico fazendo companhia\na<n>ela até o toque de recolher."
         }
     ]
 }

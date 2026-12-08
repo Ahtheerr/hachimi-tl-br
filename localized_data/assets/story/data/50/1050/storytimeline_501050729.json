@@ -2,7 +2,7 @@
     "text_block_list": [
         {
             "name": "Narita Taishin",
-            "text": "Certo, já chega. Azar o seu, mas<n>acabou a\nbrincadeira.",
+            "text": "Certo, já chega. Azar o seu,\nmas<n>acabou a brincadeira.",
             "choice_data_list": [
                 "Desculpa...",
                 "Desculpa..."
@@ -10,7 +10,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não entendo por que tá se<n>desculpando comigo."
+            "text": "Não entendo por que tá\nse<n>desculpando comigo."
         },
         {
             "name": "Narita Taishin",
@@ -18,10 +18,9 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ahhh, pare de ficar se lamentando.<n>Vamos, ande."
+            "text": "Ahhh, pare de ficar se\nlamentando.<n>Vamos, ande."
         },
         {
-            "name": "",
             "text": "Bem, isso foi decepcionante."
         }
     ]

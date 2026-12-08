@@ -2,11 +2,11 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "<chrname> sofreu uma lesão grave!"
+            "text": "<chrname> sofreu uma lesão<n>grave!"
         },
         {
             "name": "Monólogo",
-            "text": "Devo fazê-la focar em melhorar ou<n>superar a dor...",
+            "text": "Devo fazê-la focar em\nmelhorar ou<n>superar a dor...",
             "choice_data_list": [
                 "O tratamento deve vir primeiro.",
                 "A dor é fraqueza saindo do corpo!"
@@ -18,19 +18,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> parece estar se sentindo um pouco<n>deprimida\nporque não pode fazer<n>nenhum exercício..."
+            "text": "<chrname> parece estar se<n>\nsentindo um pouco deprimida porque<n>\nnão pode fazer nenhum exercício..."
         },
         {
             "name": "Monólogo",
-            "text": "Não há tempo a perder! Endureço<n>meu coração e\ndecido fazer a<n><chrname> superar a dor."
+            "text": "Não há tempo a perder! Endureço<n>\nmeu coração e decido fazer a<n>\n<chrname> superar a dor."
         },
         {
             "name": "Monólogo",
-            "text": "Mas ela se esforça demais e sua<n>lesão piora..."
+            "text": "Mas ela se esforça\ndemais e sua<n>lesão piora..."
         },
         {
             "name": "Monólogo",
-            "text": "E a lesão foi curada milagrosamente!<n>A prática\ncorre perfeitamente!"
+            "text": "E a lesão foi curada milagrosamente!<n>\nA prática corre perfeitamente!"
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Tachyon",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Tomei muito cuidado com\nos produtos<n>químicos.",
+            "text": "Tomei muito cuidado com os produtos<n>químicos.",
             "choice_data_list": [
                 "Você está bem?",
                 "Você está bem?"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar de dizer para eu não me<n>\npreocupar, ela continua mexendo na<n>pele,\ncomo se estivesse doendo ou<n>coçando."
+            "text": "Apesar de dizer para eu não me<n>preocupar,\nela continua mexendo na<n>pele, como\nse estivesse doendo ou<n>coçando."
         }
     ]
 }

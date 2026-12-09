@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Uma noite, quando vou checar\nas<n>condições da pista..."
+            "text": "Uma noite, quando vou\nchecar as<n>condições da pista..."
         },
         {
             "name": "Mihono Bourbon",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ouço um barulho metálico vindo de<n>\nalgum lugar... Olho na direção do som<n>\ne vejo Mihono Bourbon correndo."
+            "text": "Ouço um barulho metálico vindo de<n>\nalgum lugar... Olho na direção do som\ne<n>vejo Mihono Bourbon correndo."
         },
         {
             "name": "Mihono Bourbon",
@@ -18,14 +19,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto ela descansa após a<n>corrida,\nolho para seus pés e vejo o<n>que\nparecem ser pesos<n>extremamente\npesados amarrados<n>em seus tornozelos.",
+            "text": "Enquanto ela descansa após a corrida,<n>\nolho para seus pés e vejo o que\nparecem<n>ser pesos extremamente\npesados<n>amarrados em seus tornozelos.",
             "choice_data_list": [
                 "O que são esses?"
             ]
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Estes são pesos de tornozelo\nfeitos<n>sob medida para aumentar a<n>\nresistência durante o treino, Mestre.",
+            "text": "Estes são pesos de tornozelo\nfeitos sob<n>medida para aumentar a\nresistência<n>durante o treino, Mestre.",
             "choice_data_list": [
                 "Parecem super pesados...",
                 "Estão fazendo um pouco de barulho para esta\nhora da noite...",
@@ -35,7 +36,7 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Estes são pesos de tornozelo\nfeitos<n>sob medida para aumentar a<n>\nresistência durante o treino, Mestre.",
+            "text": "Estes são pesos de tornozelo\nfeitos sob<n>medida para aumentar a\nresistência<n>durante o treino, Mestre.",
             "choice_data_list": [
                 "Parecem super pesados...",
                 "Parecem super pesados...",
@@ -49,23 +50,23 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Continuarei a calcular o limite de<n>massa\nmais ideal para mim. Adeus,<n>Mestre."
+            "text": "Continuarei a calcular o limite de massa<n>\nmais ideal para mim. Adeus, Mestre."
         },
         {
             "name": "Monólogo",
-            "text": "Observo Mihono Bourbon partindo<n>com\nfacilidade, apesar de ter<n>adicionado\nmais pesos em seus<n>tornozelos."
+            "text": "Observo Mihono Bourbon partindo com<n>\nfacilidade, apesar de ter adicionado<n>\nmais pesos em seus tornozelos."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Preocupação reconhecida, Mestre.<n>\nDistúrbios auditivos de sessões\nde<n>prática noturna podem impactar<n>\nnegativamente a área ao redor."
+            "text": "Preocupação reconhecida, Mestre.<n>Distúrbios\nauditivos de sessões de<n>prática noturna podem\nimpactar<n>negativamente a área ao redor."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Minhas sinceras desculpas, Mestre.<n>\nEu não estava ciente dos problemas<n>\nde ruído. Obrigada por trazer esta<n>\ninformação à minha atenção."
+            "text": "Minhas sinceras desculpas, Mestre. Eu<n>não\nestava ciente dos problemas de<n>ruído. Obrigada\npor trazer esta<n>informação à minha atenção."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "De agora em diante, tomarei as<n>medidas\napropriadas, como ajustar<n>meus\nhorários de prática, para<n>garantir que\nnão perturbe os outros<n>durante o treino."
+            "text": "De agora em diante, tomarei as medidas<n>\napropriadas, como ajustar meus horários<n>\nde prática, para garantir que não<n>\nperturbe os outros durante o treino."
         }
     ]
 }

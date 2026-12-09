@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Matikanetannhauser",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "É frustrante admitir, mas isso é o<n>\nmelhor que eu consigo fazer agora...",
+            "text": "É frustrante admitir, mas isso é o\nmelhor<n>que eu consigo fazer agora...",
             "choice_data_list": [
                 "Eu sei que esse não é o seu potencial total.",
                 "Vamos nos reorganizar e tentar de novo!"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Você tem razão. Eu ainda não cheguei<n>no\nmeu limite! Eu ainda sou o auge<n>do comum!"
+            "text": "Você tem razão. Eu ainda não cheguei<n>no\nmeu limite! Eu ainda sou o auge do<n>comum!"
         },
         {
             "name": "Matikanetannhauser",

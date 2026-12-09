@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Nosso objetivo é uma corrida G1,<n>então não\nseria bom treinar um pouco<n>mais pesado?"
+            "text": "Nosso objetivo é uma corrida G1, então<n>não\nseria bom treinar um pouco mais<n>pesado?"
         },
         {
             "name": "Special Week",
@@ -29,26 +30,26 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu estava assistindo ao seu treino!<n>\nVocê está incrível como sempre!"
+            "text": "Eu estava assistindo ao seu treino!\nVocê<n>está incrível como sempre!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Espero que não se importe, mas eu<n>\ntambém estava observando seu<n>treino."
+            "text": "Espero que não se importe, mas eu<n>\ntambém estava observando seu treino."
         },
         {
             "name": "Monólogo",
-            "text": "Essas talentosas alunas mais novas<n>\nainda ficam com os olhos cintilando<n>\nquando falam com a Maruzensky."
+            "text": "Essas talentosas alunas mais novas\nainda<n>ficam com os olhos cintilando\nquando<n>falam com a Maruzensky."
         },
         {
             "name": "Monólogo",
-            "text": "Desde que se transferiu para a<n>academia,\nSpecial Week rapidamente<n>se tornou uma\npromessa em<n>ascensão, conhecida tanto\npela<n>habilidade quanto pela simpatia.",
+            "text": "Desde que se transferiu para a<n>academia,\nSpecial Week rapidamente se<n>tornou uma\npromessa em ascensão,<n>conhecida tanto\npela habilidade quanto<n>pela simpatia.",
             "color_text_info_list": [
                 "Special Week"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "E Grass Wonder pode parecer quieta<n>à\nprimeira vista, mas sua corrida<n>poderosa\njá é considerada de<n>primeiríssima.",
+            "text": "E Grass Wonder pode parecer quieta à<n>\nprimeira vista, mas sua corrida poderosa<n>\njá é considerada de primeiríssima.",
             "color_text_info_list": [
                 "Grass Wonder"
             ]
@@ -67,7 +68,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Na verdade, Maruzensky,\neu queria te<n>pedir um favor..."
+            "text": "Na verdade, Maruzensky, eu\nqueria te<n>pedir um favor..."
         },
         {
             "name": "Maruzensky",
@@ -75,11 +76,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Uau! Isso mesmo! Você me conhece<n>bem demais!"
+            "text": "Uau! Isso mesmo! Você me conhece bem<n>demais!"
         },
         {
             "name": "Maruzensky",
-            "text": "Seus olhos estão brilhando\ntanto que<n>dá para sacar fácil."
+            "text": "Seus olhos estão brilhando\ntanto que dá<n>para sacar fácil."
         },
         {
             "name": "Maruzensky",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Acho que correr com cada uma delas<n>em\nsequência daria uma ótima<n>sessão de treino.",
+            "text": "Acho que correr com cada uma delas em<n>\nsequência daria uma ótima sessão de<n>treino.",
             "choice_data_list": [
                 "Claro.",
                 "Claro."
@@ -133,7 +134,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Você ouviu a Maruzen,\nGrass! Vamos<n>nos pilhar!"
+            "text": "Você ouviu a Maruzen, Grass! Vamos<n>nos pilhar!"
         },
         {
             "name": "Grass Wonder",
@@ -141,7 +142,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ahh, ser jovem de novo! Vamos<n>\ncorrer rumo ao pôr do sol como no<n>\nfinal de um filme de juventude!"
+            "text": "Ahh, ser jovem de novo! Vamos\ncorrer<n>rumo ao pôr do sol como\nno final de um<n>filme de juventude!"
         },
         {
             "name": "Special Week",
@@ -149,7 +150,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Mas o sol ainda está bem em cima<n>de nós..."
+            "text": "Mas o sol ainda está bem em cima de<n>nós..."
         },
         {
             "name": "Maruzensky",
@@ -157,19 +158,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu costumava me perguntar se era<n>certo\neu correr, sem ter um sonho e<n>tudo mais..."
+            "text": "Eu costumava me perguntar se era certo<n>\neu correr, sem ter um sonho e tudo<n>mais..."
         },
         {
             "name": "Maruzensky",
-            "text": "Mas agora eu adoro correr na\nfrente<n>e mostrar o caminho para\nas alunas<n>mais novas fofuchas! ♪"
-        },
-        {
-            "name": "Maruzensky",
-            "text": "Tudo graças a você, Treinador,\npor<n>sempre cuidar de mim. ♪",
-            "choice_data_list": [
-                "Só fico feliz em ver você se divertindo.",
-                "Só fico feliz em ver você se divertindo."
-            ]
+            "text": "Mas agora eu adoro correr na frente e<n>mostrar o\ncaminho para as alunas mais<n>novas fofuchas! ♪"
         },
         {
             "name": "Maruzensky",
@@ -181,7 +174,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe, e eu vou garantir que você<n>\ntambém se divirta um montão em<n>troca!"
+            "text": "Tudo graças a você, Treinador,\npor<n>sempre cuidar de mim. ♪",
+            "choice_data_list": [
+                "Só fico feliz em ver você se divertindo.",
+                "Só fico feliz em ver você se divertindo."
+            ]
+        },
+        {
+            "name": "Maruzensky",
+            "text": "Hehe, e eu vou garantir que você<n>\ntambém se divirta um montão em troca!"
         },
         {
             "name": "Maruzensky",
@@ -193,11 +194,11 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Sim. Estou preparada para dedicar<n>\nmeu coração e minha alma a guiar<n>\ntodas as Umamusume adiante."
+            "text": "Sim. Estou preparada para dedicar\nmeu<n>coração e minha alma a guiar\ntodas as<n>Umamusume adiante."
         },
         {
             "name": "Maruzensky",
-            "text": "Iuu-huu, Rudolf! Está dando<n>entrevista?",
+            "text": "Iuu-huu, Rudolf! Está dando entrevista?",
             "color_text_info_list": [
                 "Rudolf"
             ]
@@ -208,7 +209,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Symboli Rudolf, a presidente do<n>conselho\nestudantil da Academia<n>Tracen, é\numa das estrelas da<n>Twinkle Series.",
+            "text": "Symboli Rudolf, a presidente do<n>conselho\nestudantil da Academia<n>Tracen, é\numa das estrelas da Twinkle<n>Series.",
             "color_text_info_list": [
                 "Symboli Rudolf",
                 "Academia Tracen"
@@ -216,7 +217,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela segue invicta até agora e, assim<n>\ncomo Maruzensky, atrai muita<n>atenção."
+            "text": "Ela segue invicta até agora e, assim<n>\ncomo Maruzensky, atrai muita atenção."
         },
         {
             "name": "Maruzensky",
@@ -224,7 +225,7 @@
         },
         {
             "name": "Repórter B",
-            "text": "O Bólido e a Imperadora... Não<n>acredito\nque pegamos essas duas<n>corredoras\ntão renomadas juntas<n>assim!",
+            "text": "O Bólido e a Imperadora... Não\nacredito<n>que pegamos essas duas\ncorredoras tão<n>renomadas juntas assim!",
             "color_text_info_list": [
                 "Imperadora"
             ]
@@ -243,11 +244,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu só estou correndo pela diversão,<n>mas não\nconsigo evitar ficar feliz ao<n>ouvir isso."
+            "text": "Eu só estou correndo pela diversão, mas<n>\nnão consigo evitar ficar feliz ao ouvir<n>isso."
         },
         {
             "name": "Repórter A",
-            "text": "Você acha provável que um dia<n>vejamos\num confronto entre vocês<n>duas?"
+            "text": "Você acha provável que um dia vejamos<n>\num confronto entre vocês duas?"
         },
         {
             "name": "Maruzensky",
@@ -259,7 +260,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Se nós duas seguirmos em frente,<n>\nnossos caminhos certamente se<n>\ncruzarão. Não tenho dúvida de que<n>\nvirá o dia em que correremos juntas."
+            "text": "Se nós duas seguirmos em frente,\nnossos<n>caminhos certamente se\ncruzarão. Não<n>tenho dúvida de que\nvirá o dia em que<n>correremos juntas."
         },
         {
             "name": "Repórter B",
@@ -279,15 +280,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, Treinador, vamos treinar\num pouco<n>mais hoje!"
+            "text": "Ei, Treinador, vamos treinar um pouco<n>mais hoje!"
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, Treinador, vamos treinar\num pouco<n>mais hoje!"
+            "text": "Ei, Treinador, vamos treinar um pouco<n>mais hoje!"
         },
         {
             "name": "Maruzensky",
-            "text": "Eu estava pensando em dar um rolê<n>de carro,\nmas agora estou com<n>vontade de correr. ♪"
+            "text": "Eu estava pensando em dar um rolê de<n>carro,\nmas agora estou com vontade de<n>correr. ♪"
         },
         {
             "name": "Maruzensky",
@@ -299,7 +300,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "As habilidades e a alegria da<n>\nMaruzensky só aumentam enquanto<n>\nela se prepara para o Asahi Hai F.S."
+            "text": "As habilidades e a alegria da<n>\nMaruzensky só aumentam enquanto\nela<n>se prepara para o Asahi Hai F.S."
         }
     ]
 }

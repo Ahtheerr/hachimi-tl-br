@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Tenho uma prova de inglês amanhã.<n>\nRecentemente, me advertiram por<n>\ncausa das minhas notas baixas..."
+            "text": "Tenho uma prova de inglês amanhã.<n>\nRecentemente, me advertiram por\ncausa<n>das minhas notas baixas..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Então, eu estava pensando se não<n>\nexistiria alguma forma de estudar<n>\npara a prova enquanto corro...",
+            "text": "Então, eu estava pensando se não<n>\nexistiria alguma forma de estudar\npara a<n>prova enquanto corro...",
             "choice_data_list": [
                 "Você sabe que o treino já começou, né?",
                 "Você sabe que o treino já começou, né?"
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece genuinamente surpresa.<n>Eu\ndigo para ela priorizar os estudos<n>hoje."
+            "text": "Ela parece genuinamente surpresa. Eu<n>\ndigo para ela priorizar os estudos hoje."
         }
     ]
 }

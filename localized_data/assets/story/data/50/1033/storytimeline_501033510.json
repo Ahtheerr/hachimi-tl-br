@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Professor",
-            "text": "Tudo bem, equipe. Por favor,<n>\ninspecionem o equipamento de<n>\nlimpeza em suas áreas designadas."
+            "text": "Tudo bem, equipe. Por favor,<n>\ninspecionem o equipamento de\nlimpeza<n>em suas áreas designadas."
         },
         {
             "name": "Admire Vega",
-            "text": "(Preciso terminar rápido\npara poder ir<n>treinar...)"
+            "text": "(Preciso terminar rápido para poder ir<n>treinar...)"
         },
         {
             "name": "Membro do Comitê",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "O número de vassouras listadas\nem<n>nosso inventário não coincide\ncom o<n>número contado. Precisamos\nprocurar<n>o equipamento que falta."
+            "text": "O número de vassouras listadas em<n>nosso\ninventário não coincide com o<n>número contado.\nPrecisamos procurar o<n>equipamento que falta."
         },
         {
             "name": "Admire Vega",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Caminhando pelo corredor, vejo<n>\nAdmire Vega trabalhando duro com<n>os\nmembros do comitê de assuntos<n>gerais.\nParece que há algum tipo de<n>problema.",
+            "text": "Caminhando pelo corredor, vejo\nAdmire<n>Vega trabalhando duro com os\nmembros<n>do comitê de assuntos gerais.\nParece<n>que há algum tipo de problema.",
             "choice_data_list": [
                 "Tudo bem?"
             ]
@@ -37,7 +38,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "As alunas da Academia Tracen são<n>\nbem-comportadas, e a equipe de<n>limpeza\nvem à escola regularmente.<n>Portanto, nossos\nnúmeros não<n>baterem com o inventário...",
+            "text": "As alunas da Academia Tracen são<n>\nbem-comportadas, e a equipe de<n>limpeza\nvem à escola regularmente.<n>Portanto, nossos\nnúmeros não baterem<n>com o inventário...",
             "choice_data_list": [
                 "Não deveria ser possível.",
                 "Não deveria ser possível."
@@ -49,7 +50,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Vamos apenas nos apressar e<n>terminar."
+            "text": "Vamos apenas nos apressar e terminar."
         },
         {
             "name": "Membro do Comitê",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Sim, eu respeito a abordagem dela<n>em\nrelação ao trabalho do nosso<n>grupo."
+            "text": "Sim, eu respeito a abordagem dela em<n>\nrelação ao trabalho do nosso grupo."
         },
         {
             "name": "Ikuno Dictus",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Biko Pegasus",
-            "text": "Grrr! Eu não consigo tirar a bola da<n>\nárvore nem com esta vassoura!"
+            "text": "Grrr! Eu não consigo tirar a bola\nda<n>árvore nem com esta vassoura!"
         },
         {
             "name": "Monólogo",
@@ -96,31 +97,31 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Problema resolvido? Então\nme passe<n>a vassoura."
+            "text": "Problema resolvido? Então me passe a<n>vassoura."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Obtenha controle sem criar<n>resistência."
+            "text": "Obtenha controle sem criar resistência."
         },
         {
             "name": "Sweep Tosho",
-            "text": "Claro, ela não pode voar <i>agora,</i> mas<n>eu posso\nfazê-la voar, porque eu<n>conheço magia!"
+            "text": "Claro, ela não pode voar <i>agora,</i> mas eu<n>posso\nfazê-la voar, porque eu conheço<n>magia!"
         },
         {
             "name": "Admire Vega",
-            "text": "Se ela não pode voar, deve ser uma<n>\nvassoura normal. Você não tem<n>algum\njeito de bruxa para notar a<n>diferença?"
+            "text": "Se ela não pode voar, deve ser uma<n>\nvassoura normal. Você não tem algum<n>\njeito de bruxa para notar a diferença?"
         },
         {
             "name": "Sweep Tosho",
-            "text": "...É, você tem razão! Hehe. ♪ Tenho<n>\nque ir procurar uma vassoura <i>mágica!</i>"
+            "text": "...É, você tem razão! Hehe. ♪ Tenho\nque<n>ir procurar uma vassoura <i>mágica!</i>"
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Garantimos duas vassouras. Ótimo<n>trabalho em\nseguir o jogo sem ferir<n>os sentimentos dela."
+            "text": "Garantimos duas vassouras. Ótimo<n>trabalho\nem seguir o jogo sem ferir os<n>sentimentos dela."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Finalmente, \"Terminar\ncom rapidez e<n>perfeição\"."
+            "text": "Finalmente, \"Terminar com rapidez e<n>perfeição\"."
         },
         {
             "name": "Admire Vega",
@@ -143,7 +144,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Obrigada. Mas é preciso mais do que<n>simples\nforça de vontade para<n>trabalhar como você.",
+            "text": "Obrigada. Mas é preciso mais do que<n>simples\nforça de vontade para trabalhar<n>como você.",
             "choice_data_list": [
                 "É preciso o poder da <i>Profissional!</i>",
                 "É preciso paciência e tenacidade.",
@@ -152,7 +153,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Obrigada. Mas é preciso mais do que<n>simples\nforça de vontade para<n>trabalhar como você.",
+            "text": "Obrigada. Mas é preciso mais do que<n>simples\nforça de vontade para trabalhar<n>como você.",
             "choice_data_list": [
                 "É preciso o poder da <i>Profissional!</i>",
                 "É preciso paciência e tenacidade.",
@@ -165,11 +166,11 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Parece que ela deixou uma<n>impressão\nem você também,<n>Treinador."
+            "text": "Parece que ela deixou uma impressão<n>\nem você também, Treinador."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Ela é capaz de obter o benefício<n>máximo\ncom o esforço mínimo, tendo<n>a sensibilidade\nde não ostentar sua<n>habilidade.",
+            "text": "Ela é capaz de obter o benefício<n>\nmáximo com o esforço mínimo, tendo a<n>\nsensibilidade de não ostentar sua<n>habilidade.",
             "choice_data_list": [
                 "Ela realmente faz jus ao título!",
                 "Ela realmente faz jus ao título!"
@@ -181,15 +182,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após eu explicar o raciocínio por trás<n>\ndo seu nome meritório, ela parece<n>\nsurpresa, mas permanece em<n>silêncio."
+            "text": "Após eu explicar o raciocínio por trás\ndo<n>seu nome meritório, ela parece\nsurpresa,<n>mas permanece em silêncio."
         },
         {
             "name": "Monólogo",
-            "text": "Observar as atividades do comitê<n>hoje\nme mostra que verificar o<n>equipamento\npode ser uma tarefa<n>simples, mas exige\npaciência. Quando<n>digo a Admire Vega..."
+            "text": "Observar as atividades do comitê hoje<n>\nme mostra que verificar o equipamento<n>\npode ser uma tarefa simples, mas exige<n>\npaciência. Quando digo a Admire<n>Vega..."
         },
         {
             "name": "Admire Vega",
-            "text": "...É o mesmo com o seu trabalho,<n>não?",
+            "text": "...É o mesmo com o seu trabalho, não?",
             "choice_data_list": [
                 "E você foi tão gentil com todos!"
             ]
@@ -204,7 +205,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Embora ela não tenha se<n>\naprofundado, sinto que ela realmente<n>\naprecia o trabalho que eu faço."
+            "text": "Embora ela não tenha se aprofundado,<n>sinto que\nela realmente aprecia o<n>trabalho que eu faço."
         }
     ]
 }

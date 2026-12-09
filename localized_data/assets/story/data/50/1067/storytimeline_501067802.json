@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Satono Diamond",
-            "text": "My name is Satono Diamond, and I'll<n>be\nyour guide today. It's nice to meet<n>you all.",
+            "text": "My name is Satono Diamond, and I'll be<n>\nyour guide today. It's nice to meet you<n>all.",
             "choice_data_list": [
                 "And I'm her trainer."
             ]
         },
         {
             "name": "French Observers",
-            "text": "It is truly an honor to have a current<n>\nrunner and trainer show us the<n>campus!"
+            "text": "It is truly an honor to have a current<n>\nrunner and trainer show us the campus!"
         },
         {
             "name": "Monólogo",
-            "text": "Satono Diamond's father requested<n>\nthat we show the academy grounds<n>\nto a group of observers for a potential<n>\nstudent exchange program. They<n>\nappear to be trainers from France."
+            "text": "Satono Diamond's father requested\nthat<n>we show the academy grounds to\na<n>group of observers for a potential<n>\nstudent exchange program. They\nappear<n>to be trainers from France."
         },
         {
             "name": "Satono Diamond",
@@ -21,22 +22,22 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Here we are—the training track. We<n>use a\nreservation system for<n>afternoon training."
+            "text": "Here we are—the training track. We use<n>a\nreservation system for afternoon<n>training."
         },
         {
             "name": "French Observers",
-            "text": "So this is where all the\nstudents train?<n>Hmmm..."
+            "text": "So this is where all the students train?<n>Hmmm..."
         },
         {
             "name": "Sirius Symboli",
-            "text": "Isn't it surprising? I haven't seen<n>them\nmyself, but rumor has it that the<n>training\ncenters in France are quite<n>expansive.",
+            "text": "Isn't it surprising? I haven't seen them<n>\nmyself, but rumor has it that the training<n>\ncenters in France are quite expansive.",
             "choice_data_list": [
                 "Sirius Symboli?!"
             ]
         },
         {
             "name": "Sirius Symboli",
-            "text": "This is the observation team from<n>\nFrance, yes? I'll help show them<n>around.",
+            "text": "This is the observation team from<n>\nFrance, yes? I'll help show them around.",
             "choice_data_list": [
                 "Who told you there was an observation team?"
             ]
@@ -51,19 +52,19 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Swimming is also a part of our<n>\nmandatory training curriculum.\nThe<n>pool is fifty meters long..."
+            "text": "Swimming is also a part of our<n>\nmandatory training curriculum.\nThe pool<n>is fifty meters long..."
         },
         {
             "name": "Satono Diamond",
-            "text": "Our student living facilities consist\nof<n>the Ritto and Miho dormitories.<n>\nCleaning services and meals\nare<n>provided by the academy."
+            "text": "Our student living facilities consist of<n>the\nRitto and Miho dormitories.<n>Cleaning services\nand meals are<n>provided by the academy."
         },
         {
             "name": "French Observers",
-            "text": "Thank you for giving us such an<n>\ninformative tour today. It will be a<n>great\nreference for next time we're in<n>Japan."
+            "text": "Thank you for giving us such an<n>\ninformative tour today. It will be a great<n>\nreference for next time we're in Japan."
         },
         {
             "name": "Monólogo",
-            "text": "The observation team drives off\nand<n>disappears into the distance.\nI breathe<n>a sigh of relief... but\nSatono Diamond<n>looks grim.",
+            "text": "The observation team drives off and<n>\ndisappears into the distance. I breathe a<n>sigh\nof relief... but Satono Diamond<n>looks grim.",
             "choice_data_list": [
                 "What's wrong, Dia?",
                 "What's wrong, Dia?"
@@ -71,7 +72,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "I was just thinking about what\nthey<n>told me about France."
+            "text": "I was just thinking about what\nthey told<n>me about France."
         },
         {
             "name": "Satono Diamond",
@@ -79,15 +80,15 @@
         },
         {
             "name": "Sirius Symboli",
-            "text": "There isn't much in the written<n>\nmaterial pertaining to what\nwe'd truly<n>like to know either."
+            "text": "There isn't much in the written material<n>\npertaining to what we'd truly like to<n>know either."
         },
         {
             "name": "Sirius Symboli",
-            "text": "It's like a track. You can read about it,<n>\nbut you can't really know what it's<n>\nlike until you've run on it yourself."
+            "text": "It's like a track. You can read about\nit,<n>but you can't really know what it's\nlike<n>until you've run on it yourself."
         },
         {
             "name": "Satono Diamond",
-            "text": "I agree. I think that means the<n>\nUmamusume in France might not be<n>\nfamiliar with the scene in Japan<n>either.",
+            "text": "I agree. I think that means the<n>\nUmamusume in France might not be<n>\nfamiliar with the scene in Japan either.",
             "choice_data_list": [
                 "You might be right.",
                 "You might be right."
@@ -95,19 +96,19 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "...Would you both mind\ncoming with<n>me for a spell?"
+            "text": "...Would you both mind\ncoming with me<n>for a spell?"
         },
         {
             "name": "Monólogo",
-            "text": "Satono Diamond brings us to Tokyo<n>\nRacecourse. We've been granted<n>access\nto certain parts of the<n>premises, under\nsupervision of a<n>member of the URA."
+            "text": "Satono Diamond brings us to Tokyo<n>\nRacecourse. We've been granted access<n>\nto certain parts of the premises, under<n>\nsupervision of a member of the URA."
         },
         {
             "name": "Sirius Symboli",
-            "text": "So what are we doing here\non a day<n>with no races?"
+            "text": "So what are we doing here\non a day with<n>no races?"
         },
         {
             "name": "Satono Diamond",
-            "text": "We're shooting a video. The footage<n>\nwill be used for a VR Umalator.",
+            "text": "We're shooting a video. The footage\nwill<n>be used for a VR Umalator.",
             "choice_data_list": [
                 "A VR... Umalator?"
             ]
@@ -121,31 +122,31 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "The idea came to me today when I<n>was\nspeaking with the inspection<n>team.\nI'm sure there are many who<n>can't\nrace at their best abroad<n>because\nthey aren't used to the<n>environment."
+            "text": "The idea came to me today when I was<n>speaking\nwith the inspection team. I'm<n>sure there are\nmany who can't race at<n>their best abroad\nbecause they aren't<n>used to the environment."
         },
         {
             "name": "Satono Diamond",
-            "text": "I want to get rid of those<n>disadvantages. I\nwant to create a tool<n>that will help racers\nadjust to the<n>various environments abroad!"
+            "text": "I want to get rid of those disadvantages.<n>I\nwant to create a tool that will help<n>racers\nadjust to the various<n>environments abroad!"
         },
         {
             "name": "Sirius Symboli",
-            "text": "Haha! You're as gutsy as ever! I<n>\nimagine you're aiming to recreate<n>\neverything in this Umalator, from<n>training\nright down to the races<n>themselves."
+            "text": "Haha! You're as gutsy as ever! I imagine<n>you're\naiming to recreate everything in<n>this Umalator,\nfrom training right down<n>to the races themselves."
         },
         {
             "name": "Satono Diamond",
-            "text": "That's right. I plan to get\npermission<n>to film the course on\nbehalf of the<n>Satono company."
+            "text": "That's right. I plan to get permission to<n>film\nthe course on behalf of the Satono<n>company."
         },
         {
             "name": "Satono Diamond",
-            "text": "I'd also like to film at courses in other<n>\ncountries as well. Starting with<n>France!"
+            "text": "I'd also like to film at courses in other<n>\ncountries as well. Starting with France!"
         },
         {
             "name": "Satono Diamond",
-            "text": "More international tours are sure to<n>make\nthe racing world even more<n>exciting. I wish\nto do everything in my<n>power as an Umamusume\nof the<n>Satono family to make that happen!"
+            "text": "More international tours are sure to<n>make the\nracing world even more<n>exciting. I wish to do\neverything in my<n>power as an Umamusume\nof the Satono<n>family to make that happen!"
         },
         {
             "name": "Sirius Symboli",
-            "text": "...Heh, you're so passionate.\nThat's<n>not a bad thing, though. The\nmore<n>people run abroad, the more\nthrilling<n>races there will be, I'm sure."
+            "text": "...Heh, you're so passionate. That's not a<n>bad\nthing, though. The more people run<n>abroad,\nthe more thrilling races there<n>will be, I'm sure."
         },
         {
             "name": "Sirius Symboli",
@@ -153,15 +154,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Thank you so much! I'm sure there<n>\nare some things that only current<n>\nrunners such as ourselves will pick<n>up\non. Please share all of your<n>thoughts!"
+            "text": "Thank you so much! I'm sure there are<n>some\nthings that only current runners<n>such as ourselves\nwill pick up on. Please<n>share all of your thoughts!"
         },
         {
             "name": "Monólogo",
-            "text": "Satono Diamond's mission to<n>galvanize\nthe racing world as a<n>competing\nmember of the Satono<n>family has begun!"
+            "text": "Satono Diamond's mission to galvanize<n>\nthe racing world as a competing\nmember<n>of the Satono family has begun!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Hi, Sirius! Thanks to your help,\nwe've<n>started development on\nthe simulation<n>software in earnest!"
+            "text": "Hi, Sirius! Thanks to your help,\nwe've<n>started development on the\nsimulation<n>software in earnest!"
         },
         {
             "name": "Sirius Symboli",
@@ -169,27 +170,27 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Hehe, all right. I hope everyone\ncan<n>put it to good use!"
+            "text": "Hehe, all right. I hope everyone\ncan put<n>it to good use!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Also, the French observers asked me<n>to\npass on their thanks. Do you<n>remember how\nwe showed them<n>those good luck charms\nwhen they<n>were looking for souvenirs?"
+            "text": "Also, the French observers asked me to<n>\npass on their thanks. Do you remember<n>how\nwe showed them those good luck<n>charms\nwhen they were looking for<n>souvenirs?"
         },
         {
             "name": "Sirius Symboli",
-            "text": "Ah, you mean the ones from\nthat<n>shrine near campus?"
+            "text": "Ah, you mean the ones from\nthat shrine<n>near campus?"
         },
         {
             "name": "Satono Diamond",
-            "text": "That's right. It seems their trainees<n>\nhave seen a lot of benefits from<n>them!\nApparently, they're singing<n>their praises!"
+            "text": "That's right. It seems their trainees\nhave<n>seen a lot of benefits from them!<n>\nApparently, they're singing their praises!"
         },
         {
             "name": "Sirius Symboli",
-            "text": "Haha. Maybe more Umamusume will<n>\ncome to Japan to get one of their<n>own."
+            "text": "Haha. Maybe more Umamusume will<n>\ncome to Japan to get one of their own."
         },
         {
             "name": "Satono Diamond",
-            "text": "I'd love for more Umamusume to<n>come\nand run here, no matter the<n>reason!"
+            "text": "I'd love for more Umamusume to come<n>\nand run here, no matter the reason!"
         }
     ]
 }

@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Narita Taishin não está muito<n>\nmotivada, então a levo a um<n>santuário."
+            "text": "Narita Taishin não está muito\nmotivada,<n>então a levo a um santuário."
         },
         {
             "name": "Monólogo",
-            "text": "Fazemos nossas orações\ne tiramos<n>nossas sortes."
+            "text": "Fazemos nossas orações e tiramos<n>nossas sortes."
         },
         {
             "name": "Narita Taishin",
-            "text": "Eu tava me perguntando pra onde<n>você\ntava me levando, mas um<n>santuário? Sério?",
+            "text": "Eu tava me perguntando pra onde você<n>\ntava me levando, mas um santuário?<n>Sério?",
             "choice_data_list": [
                 "Achei que isso fosse te animar."
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "<i>Suspiro...</i> Se desejos se realizassem<n>\ntão facilmente assim não existiria<n>\nmais sofrimento no mundo..."
+            "text": "<i>Suspiro...</i> Se desejos se realizassem\ntão<n>facilmente assim não existiria\nmais<n>sofrimento no mundo..."
         },
         {
             "name": "Winning Ticket",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Já estamos de saída. Já fizemos<n>nossas\norações, tiramos nossas<n>sortes e tudo mais."
+            "text": "Já estamos de saída. Já fizemos nossas<n>\norações, tiramos nossas sortes e tudo<n>mais."
         },
         {
             "name": "Winning Ticket",
@@ -37,18 +38,18 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Rezar duas vezes é melhor do que<n>\numa, e três vezes é melhor ainda!<n>\nQuanto mais você reza, maiores as<n>\nchances de seu desejo se realizar!",
+            "text": "Rezar duas vezes é melhor do que uma,<n>e três\nvezes é melhor ainda! Quanto<n>mais você reza,\nmaiores as chances de<n>seu desejo se realizar!",
             "choice_data_list": [
                 "...É assim que funciona?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Por insistência da Winning Ticket,<n>voltamos\npara a fila e fazemos<n>nossas orações."
+            "text": "Por insistência da Winning Ticket,<n>voltamos\npara a fila e fazemos nossas<n>orações."
         },
         {
             "name": "Winning Ticket",
-            "text": "Ah, deuses... E Buda também!<n>\nRealizem meu desejooo!"
+            "text": "Ah, deuses... E Buda também!\nRealizem<n>meu desejooo!"
         },
         {
             "name": "Biwa Hayahide",
@@ -60,11 +61,11 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Ei, que sorte vocês tiraram?\nEu tirei<n>\"boa sorte\"!"
+            "text": "Ei, que sorte vocês tiraram? Eu tirei<n>\"boa sorte\"!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Eu tirei \"sorte moderada\".\nNada mal.<n>E você, Taishin?"
+            "text": "Eu tirei \"sorte moderada\".\nNada mal. E<n>você, Taishin?"
         },
         {
             "name": "Narita Taishin",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não é como se fosse algo\nsuper-raro<n>ou coisa assim."
+            "text": "Não é como se fosse algo\nsuper-raro ou<n>coisa assim."
         },
         {
             "name": "Winning Ticket",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Tenho certeza de que você\nvai<n>melhorar rapidinho!"
+            "text": "Tenho certeza de que você\nvai melhorar<n>rapidinho!"
         },
         {
             "name": "Narita Taishin",
@@ -108,11 +109,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ugh, quem pediu pra\nfazerem isso?!<n>Suas idiotas!"
+            "text": "Ugh, quem pediu pra fazerem isso?!<n>Suas idiotas!"
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, parece que os\ndesejos<n>delas se realizam, e Narita\nTaishin se<n>recupera completamente."
+            "text": "Depois disso, parece que os desejos<n>\ndelas se realizam, e Narita Taishin\nse<n>recupera completamente."
         },
         {
             "name": "Narita Taishin",
@@ -123,7 +124,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Isso mesmo! Dizem que, depois de<n>tirar essa,\nvocê sempre consegue<n>uma \"grande sorte\"!"
+            "text": "Isso mesmo! Dizem que, depois de tirar<n>essa,\nvocê sempre consegue uma<n>\"grande sorte\"!"
         },
         {
             "name": "Biwa Hayahide",
@@ -147,7 +148,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Embora consiga acalmar Winning<n>\nTicket depois disso, infelizmente, o<n>\nestado de Narita Taishin não melhora."
+            "text": "Embora consiga acalmar Winning\nTicket<n>depois disso, infelizmente, o\nestado de<n>Narita Taishin não melhora."
         }
     ]
 }

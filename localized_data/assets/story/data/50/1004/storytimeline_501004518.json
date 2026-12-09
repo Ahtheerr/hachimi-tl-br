@@ -1,26 +1,27 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Maruzensky",
-            "text": "Treinador! Treinador! Ah,\nque<n>desastre, que horror!",
+            "text": "Treinador! Treinador! Ah,\nque desastre,<n>que horror!",
             "choice_data_list": [
                 "O que aconteceu?!"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Treinador! Treinador! Ah,\nque<n>desastre! Que horror!",
+            "text": "Treinador! Treinador! Ah,\nque desastre!<n>Que horror!",
             "choice_data_list": [
                 "O que aconteceu?!"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Eu estava pesquisando uma coisa\nno<n>meu telefone, e de repente\napareceu<n>um troço esquisito!"
+            "text": "Eu estava pesquisando uma coisa\nno<n>meu telefone, e de repente\napareceu um<n>troço esquisito!"
         },
         {
             "name": "Maruzensky",
-            "text": "Alguma coisa sobre vírus e\nminhas<n>informações pessoais...\nO que vai<n>acontecer comigo?!"
+            "text": "Alguma coisa sobre vírus e minhas<n>informações\npessoais... O que vai<n>acontecer comigo?!"
         },
         {
             "name": "Monólogo",
@@ -35,11 +36,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ufa, ainda bem... Isso\nme deixou toda<n>zureta."
+            "text": "Ufa, ainda bem... Isso me deixou toda<n>zureta."
         },
         {
             "name": "Maruzensky",
-            "text": "Eu sei que deveria aprender\na usar<n>esse treco direito, mas\né tão difícil<n>entender. <i>Suspiro...</i>"
+            "text": "Eu sei que deveria aprender a usar esse<n>treco\ndireito, mas é tão difícil entender.<n><i>Suspiro...</i>"
         },
         {
             "name": "Monólogo",

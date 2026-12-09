@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,13 +15,13 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Um jogo de dança! Mas não<n>\nconsegui bater a pontuação máxima!"
+            "text": "Um jogo de dança! Mas não\nconsegui<n>bater a pontuação máxima!"
         },
         {
             "name": "Twin Turbo",
-            "text": "Grrrr! Não posso deixar acabar<n>\nassim! Não vou parar até conseguir!",
+            "text": "Grrrr! Não posso deixar acabar\nassim!<n>Não vou parar até conseguir!",
             "choice_data_list": [
-                "Que tal tentar uma música\nfácil para você não\nerrar tanto?",
+                "Que tal tentar uma música fácil para você não\nerrar tanto?",
                 "Você pode conseguir uma pontuação maior com\numa música super difícil!"
             ]
         },
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Twin Turbo diminui a dificuldade\ne<n>tenta novamente. No entanto..."
+            "text": "Twin Turbo diminui a dificuldade\ne tenta<n>novamente. No entanto..."
         },
         {
             "name": "Twin Turbo",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Isso é muito devagar pra mim.\nTá me<n>tirando do ritmo, e eu tô\nperdendo um<n>monte de notas!"
+            "text": "Isso é muito devagar pra mim. Tá me<n>tirando\ndo ritmo, e eu tô perdendo um<n>monte de notas!"
         },
         {
             "name": "Twin Turbo",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Encantada por completar a música<n>com\num pé só, Twin Turbo parece<n>esquecer\ncompletamente de bater o<n>recorde."
+            "text": "Encantada por completar a música com<n>\num pé só, Twin Turbo parece esquecer<n>\ncompletamente de bater o recorde."
         },
         {
             "name": "Twin Turbo",
@@ -81,7 +82,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Explico como ela pode acumular\numa<n>pontuação maior porque há\nmais<n>notas em músicas difíceis."
+            "text": "Explico como ela pode acumular uma<n>pontuação\nmaior porque há mais notas<n>em músicas difíceis."
         },
         {
             "name": "Twin Turbo",
@@ -92,15 +93,15 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Ah, entendi agora! É, vai\nser um<n>pedaço de torta!"
+            "text": "Ah, entendi agora! É, vai\nser um pedaço<n>de torta!"
         },
         {
             "name": "Twin Turbo",
-            "text": "Beleza, vou tentar no\nModo Super<n>Milagre Hard!"
+            "text": "Beleza, vou tentar no Modo Super<n>Milagre Hard!"
         },
         {
             "name": "Monólogo",
-            "text": "Twin Turbo arde com determinação<n>enquanto\ntenta a música super difícil,<n>mas..."
+            "text": "Twin Turbo arde com determinação<n>\nenquanto tenta a música super difícil,<n>mas..."
         },
         {
             "name": "Twin Turbo",
@@ -112,11 +113,11 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Ahahaha! Eu consigo meio que seguir<n>as\nnotas agora! Eu vou conseguir<n>dessa vez!"
+            "text": "Ahahaha! Eu consigo meio que seguir as<n>\nnotas agora! Eu vou conseguir dessa vez!"
         },
         {
             "name": "Monólogo",
-            "text": "Twin Turbo não consegue bater\no<n>recorde da máquina, mas bate\nseu<n>próprio recorde pessoal."
+            "text": "Twin Turbo não consegue bater o<n>recorde da\nmáquina, mas bate seu<n>próprio recorde pessoal."
         }
     ]
 }

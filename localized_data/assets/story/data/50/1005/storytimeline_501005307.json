@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Fuji Kiseki",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Espectador A",
-            "text": "I-inacreditável! Cê viu a velocidade<n>\nque ela tava? A Fuji Kiseki é\numa<n>força a ser reconhecida!"
+            "text": "I-inacreditável! Cê viu a velocidade\nque<n>ela tava? A Fuji Kiseki é\numa força a ser<n>reconhecida!"
         },
         {
             "name": "Fuji Kiseki",
@@ -18,22 +19,22 @@
         },
         {
             "name": "Espectador B",
-            "text": "Que pena que ela não vai ganhar a<n>Tríplice\nCoroa... Mas mesmo assim,<n>tô animado\npra ver ela correr no<n>Japanese Derby!"
+            "text": "Que pena que ela não vai ganhar a<n>Tríplice\nCoroa... Mas mesmo assim, tô<n>animado\npra ver ela correr no Japanese<n>Derby!"
         },
         {
-            "text": "A performance da Fuji Kiseki no<n>\nSatsuki Sho incendiou a multidão!"
-        },
-        {
-            "name": "Fuji Kiseki",
-            "text": "Obrigada! O apoio de vocês é o que<n>\nme mantém seguindo em frente!"
+            "text": "A performance da Fuji Kiseki no\nSatsuki<n>Sho incendiou a multidão!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "O sonho está apenas começando!<n>\nEspero que estejam ansiosos\npara<n>me ver no Japanese Derby!"
+            "text": "Obrigada! O apoio de vocês é o\nque me<n>mantém seguindo em frente!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "(Eu com certeza falei\nbonito lá atrás,<n>mas...)"
+            "text": "O sonho está apenas começando!<n>\nEspero que estejam ansiosos\npara me<n>ver no Japanese Derby!"
+        },
+        {
+            "name": "Fuji Kiseki",
+            "text": "(Eu com certeza falei bonito lá atrás,<n>mas...)"
         },
         {
             "name": "Fuji Kiseki",
@@ -48,19 +49,19 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tudo bem se eu fizer um treino<n>sozinha\nhoje à noite pra checar<n>algumas coisas?"
+            "text": "Tudo bem se eu fizer um treino sozinha<n>\nhoje à noite pra checar algumas coisas?"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você disse que suas pernas<n>pareceram\nestranhas depois de<n>terminar o Satsuki Sho,\nmas não<n>parece ser uma lesão, correto?"
+            "text": "Você disse que suas pernas pareceram<n>\nestranhas depois de terminar o Satsuki<n>Sho,\nmas não parece ser uma lesão,<n>correto?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Isso, não é nada disso. Mas sinto<n>que tô\nsendo contida por algum tipo<n>de parede,\ne eu queria discutir isso<n>com você."
+            "text": "Isso, não é nada disso. Mas sinto que tô<n>\nsendo contida por algum tipo de<n>parede,\ne eu queria discutir isso com<n>você."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Uma parede, hein? Em outras<n>\npalavras... você quer falar sobre\na<n>sua aptidão de distância, sim?",
+            "text": "Uma parede, hein? Em outras palavras...<n>você\nquer falar sobre a sua aptidão de<n>distância, sim?",
             "color_text_info_list": [
                 "aptidão de distância"
             ]
@@ -71,35 +72,35 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Já me sinto assim há um tempo, mas<n>acho\nque sou mais adequada para<n>ser uma miler."
+            "text": "Já me sinto assim há um tempo, mas<n>acho\nque sou mais adequada para ser<n>uma miler."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tenho certeza de que vou conseguir<n>\nobter dados precisos com a sua<n>ajuda,\nentão você poderia me<n>ajudar, por favor?"
+            "text": "Tenho certeza de que vou conseguir<n>\nobter dados precisos com a sua ajuda,<n>\nentão você poderia me ajudar, por<n>favor?"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hmm, eu poderia... Mas a questão é<n>\nque, independentemente do que se<n>\nfaça, deve haver uma troca<n>equivalente."
+            "text": "Hmm, eu poderia... Mas a questão é<n>\nque, independentemente do que se<n>\nfaça, deve haver uma troca equivalente."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Que tal isso? Se você ajudar a\ntestar<n>o meu novo remédio, eu te\ndou uma<n>mãozinha na sua pesquisa."
+            "text": "Que tal isso? Se você ajudar a\ntestar o<n>meu novo remédio, eu te\ndou uma<n>mãozinha na sua pesquisa."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hum... Fechado! Eu tomo o seu<n>remédio!"
+            "text": "Hum... Fechado! Eu tomo o seu remédio!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ótimo! Que bom que estamos na<n>\nmesma página. Agora, não vamos<n>\nperder tempo e começar logo."
+            "text": "Ótimo! Que bom que estamos na\nmesma<n>página. Agora, não vamos\nperder tempo<n>e começar logo."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Mas primeiro, algumas palavras\nde<n>aviso — mesmo que você corra\nnos<n>mesmos tempos durante o<n>\ntreinamento que em uma corrida real,<n>o\nestresse no seu corpo será<n>diferente."
+            "text": "Mas primeiro, algumas palavras de aviso<n>—\nmesmo que você corra nos mesmos<n>tempos\ndurante o treinamento que em<n>uma corrida\nreal, o estresse no seu<n>corpo será diferente."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Lembre-se de levar esses resultados<n>de\nteste com cautela. Certo, vamos<n>começar\ncom uma corrida de 2.400<n>metros!"
+            "text": "Lembre-se de levar esses resultados de<n>\nteste com cautela. Certo, vamos<n>começar\ncom uma corrida de 2.400<n>metros!"
         },
         {
             "name": "Fuji Kiseki",
@@ -123,11 +124,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Que resultados fascinantes! Ah,\nmas<n>não devo me precipitar."
+            "text": "Que resultados fascinantes! Ah,\nmas não<n>devo me precipitar."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você está familiarizada com os<n>termos\n\"energia aeróbica\" e \"energia<n>anaeróbica\"?"
+            "text": "Você está familiarizada com os termos<n>\n\"energia aeróbica\" e \"energia<n>anaeróbica\"?"
         },
         {
             "name": "Fuji Kiseki",
@@ -143,23 +144,23 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Certamente! Durante as corridas,<n>nossos\ncorpos geram esses dois<n>tipos de energia\ne as consomem<n>enquanto corremos!"
+            "text": "Certamente! Durante as corridas, nossos<n>\ncorpos geram esses dois tipos de<n>energia\ne as consomem enquanto<n>corremos!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ambas são essenciais, mas a\nforma<n>como a energia anaeróbica é\nusada é<n>particularmente importante."
+            "text": "Ambas são essenciais, mas a forma\ncomo<n>a energia anaeróbica é usada\né<n>particularmente importante."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ela é usada durante pontos críticos<n>\nem uma corrida, mas existe um limite<n>\npara ela. Esgote-a, e as pernas<n>pararão\nde funcionar por pura<n>exaustão."
+            "text": "Ela é usada durante pontos críticos\nem<n>uma corrida, mas existe um limite\npara<n>ela. Esgote-a, e as pernas pararão\nde<n>funcionar por pura exaustão."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Em outras palavras, muito depende<n>da\nsua capacidade de preservar a<n>energia\nanaeróbica até o ponto de<n>virada final."
+            "text": "Em outras palavras, muito depende da<n>\nsua capacidade de preservar a energia<n>\nanaeróbica até o ponto de virada final."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ao mesmo tempo, se o seu corpo for<n>\nincapaz de manter a velocidade de<n>corrida\ncom energia aeróbica, ele vai<n>suplementar\nos músculos com<n>energia anaeróbica."
+            "text": "Ao mesmo tempo, se o seu corpo for<n>\nincapaz de manter a velocidade de<n>corrida\ncom energia aeróbica, ele vai<n>suplementar\nos músculos com energia<n>anaeróbica."
         },
         {
             "name": "Fuji Kiseki",
@@ -167,7 +168,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Quanto mais rápido o ritmo e mais<n>\nlonga a corrida, mais as reservas de<n>\nenergia anaeróbica vão se esgotar,<n>né?"
+            "text": "Quanto mais rápido o ritmo e mais\nlonga<n>a corrida, mais as reservas de\nenergia<n>anaeróbica vão se esgotar, né?"
         },
         {
             "name": "Agnes Tachyon",
@@ -175,7 +176,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Após a marca dos 2.000 metros, a<n>\nsua forma começou a se deteriorar\ne<n>você estava visivelmente com<n>\ndificuldades para manter o ritmo."
+            "text": "Após a marca dos 2.000 metros, a\nsua<n>forma começou a se deteriorar\ne você<n>estava visivelmente com\ndificuldades<n>para manter o ritmo."
         },
         {
             "name": "Agnes Tachyon",
@@ -183,7 +184,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Então, logo antes do fim, quando<n>\nvocê estava prestes a cruzar a\nlinha<n>de chegada e tentou acelerar..."
+            "text": "Então, logo antes do fim, quando\nvocê<n>estava prestes a cruzar a linha\nde<n>chegada e tentou acelerar..."
         },
         {
             "name": "Fuji Kiseki",
@@ -191,11 +192,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você estava sem energia anaeróbica<n>e\nácido lático havia se acumulado nas<n>suas\npernas, te exaurindo<n>completamente!"
+            "text": "Você estava sem energia anaeróbica e<n>\nácido lático havia se acumulado nas suas<n>\npernas, te exaurindo completamente!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Seu ponto mais forte é a sua<n>capacidade\nde dar uma explosão<n>extra de velocidade\nna reta final, mas<n>quando você tentou fazer\nisso... Bem,<n>você ficou sem combustível."
+            "text": "Seu ponto mais forte é a sua capacidade<n>\nde dar uma explosão extra de<n>velocidade\nna reta final, mas quando<n>você tentou fazer\nisso... Bem, você ficou<n>sem combustível."
         },
         {
             "name": "Agnes Tachyon",
@@ -203,11 +204,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você é excepcionalmente boa em<n>converter\nenergia anaeróbica em<n>explosões de\nvelocidade em sprints<n>de curta distância..."
+            "text": "Você é excepcionalmente boa em<n>converter\nenergia anaeróbica em<n>explosões de\nvelocidade em sprints de<n>curta distância..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "No entanto, a capacidade do seu<n>corpo de\ntransportar oxigênio para os<n>músculos,\no que afeta a produção de<n>energia\naeróbica, parece ser apenas<n>mediana."
+            "text": "No entanto, a capacidade do seu corpo<n>\nde transportar oxigênio para os<n>músculos,\no que afeta a produção de<n>energia\naeróbica, parece ser apenas<n>mediana."
         },
         {
             "name": "Fuji Kiseki",
@@ -215,40 +216,40 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Muito obrigada pela ajuda.\nAgora eu<n>finalmente posso\nprogredir no meu<n>treinamento!"
+            "text": "Muito obrigada pela ajuda. Agora eu<n>\nfinalmente posso progredir no meu<n>treinamento!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Sem problemas. E agora, é\nhora da<n>minha parte do acordo!\nHora de tomar<n>o seu remédio!"
+            "text": "Sem problemas. E agora, é hora da<n>minha\nparte do acordo! Hora de tomar o<n>seu remédio!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Isso é realmente seguro para\nbeber?<n>A cor é muito... alarmante."
+            "text": "Isso é realmente seguro para\nbeber? A<n>cor é muito... alarmante."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Não se preocupe com\ndetalhes! Vira,<n>vira, vira, agora!"
+            "text": "Não se preocupe com detalhes!\nVira,<n>vira, vira, agora!"
         },
         {
-            "text": "No dia seguinte, a Fuji\nKiseki passa<n>na minha sala."
-        },
-        {
-            "name": "Fuji Kiseki",
-            "text": "Ontem, a Tachyon me ajudou a<n>descobrir\npra quais distâncias de<n>corrida eu tenho\nmais aptidão. Eis o<n>que descobrimos..."
-        },
-        {
-            "text": "Ela continua explicando como<n>participar\nde qualquer coisa além de<n>uma\ncorrida de média distância<n>diminuirá\ndrasticamente as suas<n>chances de vitória."
+            "text": "No dia seguinte, a Fuji\nKiseki passa na<n>minha sala."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tudo isso para dizer que encarar o<n>\nJapanese Derby e o Kikuka Sho<n>serão\ntarefas mais hercúleas do que<n>prevíamos."
+            "text": "Ontem, a Tachyon me ajudou a<n>descobrir\npra quais distâncias de corrida<n>eu tenho\nmais aptidão. Eis o que<n>descobrimos..."
+        },
+        {
+            "text": "Ela continua explicando como participar<n>\nde qualquer coisa além de uma\ncorrida<n>de média distância diminuirá<n>\ndrasticamente as suas chances de<n>vitória."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Agora que percebi isso, eu queria<n>\nconversar com você sobre os\nnossos<n>planos para o futuro."
+            "text": "Tudo isso para dizer que encarar o<n>\nJapanese Derby e o Kikuka Sho serão<n>\ntarefas mais hercúleas do que<n>prevíamos."
         },
         {
-            "text": "Vencer o Japanese Derby e o Kikuka<n>\nSho será difícil, já que a Fuji Kiseki<n>não\ntem muita aptidão para essas<n>distâncias.\nSendo assim, só posso<n>presumir...",
+            "name": "Fuji Kiseki",
+            "text": "Agora que percebi isso, eu queria<n>conversar\ncom você sobre os nossos<n>planos para o futuro."
+        },
+        {
+            "text": "Vencer o Japanese Derby e o Kikuka<n>\nSho será difícil, já que a Fuji Kiseki não<n>\ntem muita aptidão para essas distâncias.<n>\nSendo assim, só posso presumir...",
             "choice_data_list": [
                 "Você quer desistir de\nconquistar a Tríplice Coroa?"
             ]
@@ -262,11 +263,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Agora eu tenho dois caminhos<n>\ndramáticos para escolher,<n>justamente\npor causa da minha<n>incompatibilidade\ncom corridas de<n>longa distância!"
+            "text": "Agora eu tenho dois caminhos<n>\ndramáticos para escolher, justamente<n>\npor causa da minha incompatibilidade<n>\ncom corridas de longa distância!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Posso continuar na disputa\nda Tríplice<n>Coroa, o que agora\nserá muito mais<n>interessante\ndevido ao quão<n>desafiador será...",
+            "text": "Posso continuar na disputa da Tríplice<n>\nCoroa, o que agora será muito mais<n>\ninteressante devido ao quão desafiador<n>será...",
             "color_text_info_list": [
                 "disputa da Tríplice Coroa"
             ]
@@ -283,15 +284,15 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Desculpa por jogar isso em você,<n>\nespecialmente já que você tem me<n>\najudado a treinar para a disputa\nda<n>Tríplice Coroa esse tempo todo."
+            "text": "Desculpa por jogar isso em você,<n>especialmente\njá que você tem me<n>ajudado a treinar para a\ndisputa da<n>Tríplice Coroa esse tempo todo."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Quando percebi que estava diante de<n>uma\nparede que não conseguia<n>simplesmente\natravessar na força<n>bruta, comecei a pensar\nno que eu<n><i>poderia</i> fazer em vez disso."
+            "text": "Quando percebi que estava diante de<n>uma\nparede que não conseguia<n>simplesmente\natravessar na força bruta,<n>comecei a pensar\nno que eu <i>poderia</i><n>fazer em vez disso."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Conquistar a Tríplice Coroa é uma<n>\nhonra imensa, e não haveria show<n>\nmaior que eu pudesse apresentar\ne<n>que terminasse em vitória."
+            "text": "Conquistar a Tríplice Coroa é uma honra<n>\nimensa, e não haveria show maior que<n>eu\npudesse apresentar e que terminasse<n>em vitória."
         },
         {
             "name": "Fuji Kiseki",
@@ -303,14 +304,14 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu poderia seguir um caminho<n>diferente\n— eu poderia levar a minha<n>habilidade\nde sprint ao máximo e<n>apresentar um\nshow fantástico no<n>circuito de milhas!"
+            "text": "Eu poderia seguir um caminho diferente<n>\n— eu poderia levar a minha habilidade<n>\nde sprint ao máximo e apresentar um<n>\nshow fantástico no circuito de milhas!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sei que é repentino, mas o que você<n>acha que\neu devo fazer? Qual<n>caminho eu devo seguir?"
+            "text": "Sei que é repentino, mas o que você<n>acha que\neu devo fazer? Qual caminho<n>eu devo seguir?"
         },
         {
-            "text": "Qual caminho devemos escolher?\nNo<n>fim das contas, não consigo dar\numa<n>resposta a ela na mesma hora."
+            "text": "Qual caminho devemos escolher?\nNo fim<n>das contas, não consigo dar\numa<n>resposta a ela na mesma hora."
         }
     ]
 }

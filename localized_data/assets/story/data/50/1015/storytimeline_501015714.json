@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "T.M. Opera O",
-            "text": "Ha ha ha! Vejo que está tentando<n>impor um\ndecreto sobre o rouxinol<n>desta academia."
+            "text": "Ha ha ha! Vejo que está tentando impor<n>um\ndecreto sobre o rouxinol desta<n>academia."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Juro que vocês estão fazendo<n>tempestade\nem copo d’água. A dor,<n>seja ela qual for,\né uma mera<n>trivialidade para a Soberana."
+            "text": "Juro que vocês estão fazendo<n>tempestade\nem copo d’água. A dor, seja<n>ela qual for,\né uma mera trivialidade<n>para a Soberana."
         },
         {
             "name": "T.M. Opera O",
@@ -17,24 +18,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Exatamente! Mas não vou me<n>ajoelhar.\nMinha determinação será<n>conhecida!\nNa verdade, poderia<n>expressá-la por\nmeio da ópera neste<n>exato momento!"
+            "text": "Exatamente! Mas não vou me ajoelhar.<n>\nMinha determinação será conhecida!\nNa<n>verdade, poderia expressá-la por\nmeio<n>da ópera neste exato momento!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "É isso! Vamos dançar! Agora é\nhora<n>de compor uma nova balada!"
+            "text": "É isso! Vamos dançar! Agora é\nhora de<n>compor uma nova balada!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Minha coragem diante das<n>\nadversidades elevará o ânimo de<n>\ntodos — o meu também, é claro."
-        },
-        {
-            "name": "T.M. Opera O",
-            "text": "Esta dor se tornará minha força.<n>Treinador,\nvamos imediatamente ao<n>estúdio de dança!",
-            "choice_data_list": [
-                "Não, todas estão preocupadas com você.",
-                "Não, todas estão preocupadas com você.",
-                "...Tudo bem, vamos tentar!"
-            ]
+            "text": "Minha coragem diante das adversidades<n>elevará\no ânimo de todos — o meu<n>também, é claro."
         },
         {
             "name": "T.M. Opera O",
@@ -47,15 +39,24 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Você está dizendo que meus<n>\nesforços para encorajar a todos só<n>\nprovocarão lágrimas de desespero?"
+            "text": "Esta dor se tornará minha força.<n>Treinador,\nvamos imediatamente ao<n>estúdio de dança!",
+            "choice_data_list": [
+                "Não, todas estão preocupadas com você.",
+                "Não, todas estão preocupadas com você.",
+                "...Tudo bem, vamos tentar!"
+            ]
         },
         {
             "name": "T.M. Opera O",
-            "text": "<i>Suspiro...</i> Se é o que diz, devo\nme<n>conter. Afinal, uma Soberana\ndeve<n>inspirar apenas alegria."
+            "text": "Você está dizendo que meus\nesforços<n>para encorajar a todos só\nprovocarão<n>lágrimas de desespero?"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Embora seja lamentável, parece que<n>\nceder é o melhor a fazer. Enquanto<n>\nisso, vou revisar os roteiros<n>anteriores."
+            "text": "<i>Suspiro...</i> Se é o que diz, devo me<n>conter. Afinal,\numa Soberana deve<n>inspirar apenas alegria."
+        },
+        {
+            "name": "T.M. Opera O",
+            "text": "Embora seja lamentável, parece que<n>\nceder é o melhor a fazer. Enquanto\nisso,<n>vou revisar os roteiros anteriores."
         },
         {
             "name": "Monólogo",
@@ -63,11 +64,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não entendo sua lógica, mas, se ela<n>está tão\nmotivada, vou aproveitar a<n>oportunidade!"
+            "text": "Não entendo sua lógica, mas, se ela está<n>tão\nmotivada, vou aproveitar a<n>oportunidade!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Este cisne abre suas asas feridas<n>\nem busca dos céus. Se não pode<n>\nalçar voo, então deve dançar."
+            "text": "Este cisne abre suas asas feridas em<n>busca dos\ncéus. Se não pode alçar voo,<n>então deve dançar."
         },
         {
             "name": "T.M. Opera O",
@@ -83,11 +84,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "A força é uma espada de dois<n>gumes... Mas\nisso é apenas mais um<n>aspecto... da beleza."
+            "text": "A força é uma espada de dois gumes...<n>Mas\nisso é apenas mais um aspecto... da<n>beleza."
         },
         {
             "name": "Monólogo",
-            "text": "Com um giro descuidado, ela torce o<n>\ntornozelo e desaba de dor. Damos a<n>ela\no tempo necessário para se<n>recuperar."
+            "text": "Com um giro descuidado, ela torce o<n>\ntornozelo e desaba de dor. Damos a ela<n>\no tempo necessário para se recuperar."
         },
         {
             "name": "T.M. Opera O",
@@ -95,7 +96,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "...Perfeito! A força e a graça de\num<n>cisne alçando voo estão\nencarnadas<n>nestes movimentos!"
+            "text": "...Perfeito! A força e a graça\nde um cisne<n>alçando voo estão\nencarnadas nestes<n>movimentos!"
         },
         {
             "name": "T.M. Opera O",
@@ -111,11 +112,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Pois este momento marca o<n>\nnascimento da minha obra-prima!"
+            "text": "Pois este momento marca o\nnascimento<n>da minha obra-prima!"
         },
         {
             "name": "Monólogo",
-            "text": "Como não vimos nenhum sinal de<n>lesão durante\nsua dança, voltamos a<n>treinar logo depois!"
+            "text": "Como não vimos nenhum sinal de lesão<n>durante\nsua dança, voltamos a treinar<n>logo depois!"
         }
     ]
 }

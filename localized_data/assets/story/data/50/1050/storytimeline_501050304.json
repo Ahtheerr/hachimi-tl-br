@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Fan A",
-            "text": "Nossa... Caramba! Aquela corredora é<n>\ntão pequenininha, mas corre muito<n>bem!"
+            "text": "Nossa... Caramba! Aquela corredora é<n>\ntão pequenininha, mas corre muito bem!"
         },
         {
             "name": "Fan B",
-            "text": "Nem me fale! Foi incrível a forma<n>\ncomo ela alcançou as outras!\nQual era<n>mesmo o nome dela?"
+            "text": "Nem me fale! Foi incrível a forma\ncomo<n>ela alcançou as outras!\nQual era mesmo<n>o nome dela?"
         },
         {
             "name": "Espectadores",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Sim, mas isso ainda não\né o bastante<n>pra mim."
+            "text": "Sim, mas isso ainda não é o bastante pra<n>mim."
         },
         {
             "name": "Narita Taishin",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O espírito de luta de Narita Taishin<n>\narde intensamente enquanto<n>\nseguimos rumo à Satsuki Sho!"
+            "text": "O espírito de luta de Narita Taishin\narde<n>intensamente enquanto\nseguimos rumo<n>à Satsuki Sho!"
         }
     ]
 }

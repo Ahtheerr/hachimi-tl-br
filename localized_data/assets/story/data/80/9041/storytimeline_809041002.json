@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
@@ -13,14 +14,14 @@
         },
         {
             "name": "Godolphin Barb",
-            "text": "Pensei numa passada mais eficiente<n>para\ncorridas de velocidade com base<n>em todo\no conhecimento que<n>acumulei. Gostaria\nde testá-la.<n>Poderia cronometrar pra mim?",
+            "text": "Pensei numa passada mais eficiente para<n>\ncorridas de velocidade com base em<n>todo\no conhecimento que acumulei.<n>Gostaria\nde testá-la. Poderia<n>cronometrar pra mim?",
             "choice_data_list": [
                 "Claro que sim!"
             ]
         },
         {
             "name": "Godolphin Barb",
-            "text": "Hehe, obrigada. Então vamos<n>começar."
+            "text": "Hehe, obrigada. Então vamos começar."
         },
         {
             "name": "Godolphin Barb",
@@ -28,14 +29,14 @@
         },
         {
             "name": "Monologue",
-            "text": "Godolphin Barb corre como o vento.<n>Sua\npassada parece mesmo mais<n>rápida\nque antes, mas, ao fazer a<n>curva...",
+            "text": "Godolphin Barb corre como o vento.<n>\nSua passada parece mesmo mais rápida<n>\nque antes, mas, ao fazer a curva...",
             "choice_data_list": [
                 "(Ela está inclinando só a parte\nde cima do corpo para dentro?)"
             ]
         },
         {
             "name": "Monologue",
-            "text": "Ela com certeza vai perder o<n>equilíbrio, o\nque também vai diminuir<n>sua velocidade.\nIsso não parece<n>muito eficiente..."
+            "text": "Ela com certeza vai perder o equilíbrio,<n>o\nque também vai diminuir sua<n>velocidade.\nIsso não parece muito<n>eficiente..."
         },
         {
             "name": "Godolphin Barb",
@@ -51,7 +52,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Sugiro que, para manter a velocidade,<n>\nela desloque o centro de gravidade<n>para\ndentro da curva, mantendo o<n>corpo ereto."
+            "text": "Sugiro que, para manter a velocidade,<n>\nela desloque o centro de gravidade para<n>\ndentro da curva, mantendo o corpo<n>ereto."
         },
         {
             "name": "Godolphin Barb",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Godolphin Barb",
-            "text": "Se você tinha o olhar atento<n>necessário\npara cuidar das minhas<n>queridas filhas."
+            "text": "Se você tinha o olhar atento necessário<n>\npara cuidar das minhas queridas filhas."
         },
         {
             "name": "Godolphin Barb",
@@ -82,18 +83,18 @@
         },
         {
             "name": "Monologue",
-            "text": "No fim das contas, ela estava<n>\ntestando minha capacidade de<n>\nobservação. Agora que conquistei<n>sua\nconfiança, não posso<n>decepcioná-la."
+            "text": "No fim das contas, ela estava\ntestando<n>minha capacidade de\nobservação.<n>Agora que conquistei sua\nconfiança, não<n>posso decepcioná-la."
         },
         {
             "name": "Godolphin Barb",
-            "text": "Hehe, mas que figura peculiar você é,<n>\ndemonstrando preocupação com a<n>condição\nfísica de uma IA. O que te<n>fez pensar nisso?",
+            "text": "Hehe, mas que figura peculiar você é,<n>\ndemonstrando preocupação com a<n>condição\nfísica de uma IA. O que te fez<n>pensar nisso?",
             "choice_data_list": [
-                "O jeito como você fazia as\ncurvas estava estranho."
+                "O jeito como você fazia\nas curvas estava estranho."
             ]
         },
         {
             "name": "Godolphin Barb",
-            "text": "De fato... Você observou minha<n>\ncorrida com bastante atenção."
+            "text": "De fato... Você observou minha\ncorrida<n>com bastante atenção."
         },
         {
             "name": "Godolphin Barb",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Não entendi muito bem o que\nacabou<n>de acontecer, mas acho que<n>\nconquistei o reconhecimento dela."
+            "text": "Não entendi muito bem o que\nacabou<n>de acontecer, mas acho que\nconquistei<n>o reconhecimento dela."
         }
     ]
 }

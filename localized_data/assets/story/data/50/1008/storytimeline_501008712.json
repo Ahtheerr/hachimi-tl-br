@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Acho que fiz a curva um pouco<n><i>quente</i> demais.\nTenho que<n>desacelerar mais da próxima vez.",
+            "text": "Acho que fiz a curva um pouco <i>quente</i><n>demais.\nTenho que desacelerar mais da<n>próxima vez.",
             "choice_data_list": [
                 "Foi por pouco, hein?",
                 "Foi por pouco, hein?"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Vodka",
-            "text": "É, fazia tempo que eu não jogava\num<n>jogo de moto. Foi divertido, mas<n>\nquero logo voltar pra coisa de ve—"
+            "text": "É, fazia tempo que eu não jogava\num<n>jogo de moto. Foi divertido, mas\nquero<n>logo voltar pra coisa de ve—"
         },
         {
             "name": "Vodka",
@@ -35,15 +36,15 @@
             "text": "Arghhh!"
         },
         {
-            "text": "D-desculpa, Treinador. Eu tava\nperto<n>de bater um novo recorde\ne perdi a<n>noção do tempo..."
+            "text": "D-desculpa, Treinador. Eu tava perto de<n>bater\num novo recorde e perdi a noção<n>do tempo..."
         },
         {
             "name": "Vodka",
-            "text": "Vou tomar mais cuidado\nda próxima<n>vez! Até mais!"
+            "text": "Vou tomar mais cuidado\nda próxima vez!<n>Até mais!"
         },
         {
             "name": "Monólogo",
-            "text": "Vodka tenta correr, mas eu a pego no<n>último\nsegundo e dou uma bronca<n>séria nela."
+            "text": "Vodka tenta correr, mas eu a pego no<n>\núltimo segundo e dou uma bronca séria<n>nela."
         }
     ]
 }

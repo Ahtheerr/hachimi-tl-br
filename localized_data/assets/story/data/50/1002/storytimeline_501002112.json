@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Águas termais escondidas, é? Até<n>que\nparece um passeio que vale a<n>pena..."
+            "text": "Águas termais escondidas, é? Até que<n>\nparece um passeio que vale a pena..."
         },
         {
             "name": "Silence Suzuka",
@@ -34,23 +35,23 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Quem eu deveria convidar? Afinal,<n>viagens\nassim são ocasiões tão<n>especiais..."
+            "text": "Quem eu deveria convidar? Afinal,<n>\nviagens assim são ocasiões tão<n>especiais..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você poderia guardar esse\ncupom<n>para mim, por favor?"
+            "text": "Você poderia guardar esse\ncupom para<n>mim, por favor?"
         },
         {
             "name": "Monólogo",
-            "text": "Pensando bem, venho guardando<n>\nesse cupom com cuidado desde<n>então."
+            "text": "Pensando bem, venho guardando esse<n>\ncupom com cuidado desde então."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Naquela época, eu não conseguia<n>decidir\no que queria fazer com ele,<n>mas..."
+            "text": "Naquela época, eu não conseguia<n>\ndecidir o que queria fazer com ele,<n>mas..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Acho que agora sei. Você\ngostaria de<n>ir comigo?",
+            "text": "Acho que agora sei. Você gostaria de ir<n>comigo?",
             "choice_data_list": [
                 "Você está me convidando?",
                 "Você está me convidando?"
@@ -66,13 +67,13 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Foi maravilhoso. Estava tão<n>silencioso, e\na água estava<n>agradavelmente quente."
+            "text": "Foi maravilhoso. Estava tão silencioso, e<n>\na água estava agradavelmente quente."
         },
         {
             "name": "Monólogo",
-            "text": "As águas termais eram tão<n>\nrelaxantes quanto ela disse. Quase<n>\nperdi a noção do tempo ali dentro.",
+            "text": "As águas termais eram tão relaxantes<n>quanto ela\ndisse. Quase perdi a noção<n>do tempo ali dentro.",
             "choice_data_list": [
-                "Acho que fiquei tempo demais.\nEstou um pouco tonto."
+                "Acho que fiquei tempo\ndemais. Estou um pouco tonto."
             ]
         },
         {
@@ -88,7 +89,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim, eu estava justamente pensando<n>que\ngostaria de dar uma caminhada<n>lá fora."
+            "text": "Sim, eu estava justamente pensando que<n>\ngostaria de dar uma caminhada lá fora."
         },
         {
             "name": "Silence Suzuka",
@@ -96,7 +97,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Caminho com Silence Suzuka por<n>\numa estrada do interior que parece\nse<n>estender por quilômetros."
+            "text": "Caminho com Silence Suzuka por\numa<n>estrada do interior que parece\nse<n>estender por quilômetros."
         },
         {
             "name": "Silence Suzuka",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece tão feliz que não consigo<n>deixar\nde me perguntar se o motivo<n>de querer\nfazer essa viagem era<n>apreciar a natureza\nexuberante ao<n>redor da hospedaria.",
+            "text": "Ela parece tão feliz que não consigo<n>deixar\nde me perguntar se o motivo de<n>querer\nfazer essa viagem era apreciar a<n>natureza\nexuberante ao redor da<n>hospedaria.",
             "choice_data_list": [
                 "Aqui é tão aberto.",
                 "Aqui é tão aberto."
@@ -116,7 +117,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Aposto que, se eu começasse\na<n>correr, conseguiria ver\ntodo tipo de<n>paisagem nova...",
+            "text": "Aposto que, se eu começasse a correr,<n>\nconseguiria ver todo tipo de paisagem<n>nova...",
             "choice_data_list": [
                 "Você não vai sair correndo\ne me deixar para trás, vai?",
                 "Você não vai sair correndo\ne me deixar para trás, vai?"
@@ -132,15 +133,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas, agora, é exatamente\naqui que<n>eu quero estar."
+            "text": "Mas, agora, é exatamente\naqui que eu<n>quero estar."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Quero ficar ao seu lado, caminhando<n>\njuntos no mesmo ritmo."
+            "text": "Quero ficar ao seu lado,\ncaminhando<n>juntos no mesmo ritmo."
         },
         {
             "name": "Monólogo",
-            "text": "Fico surpreso por um instante\ncom<n>sua declaração inesperada."
+            "text": "Fico surpreso por um instante\ncom sua<n>declaração inesperada."
         },
         {
             "name": "Silence Suzuka",
@@ -152,7 +153,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Às vezes, eu corria tão rápido que<n>nem\nconseguia ver o que havia ao<n>meu redor.",
+            "text": "Às vezes, eu corria tão rápido que nem<n>\nconseguia ver o que havia ao meu redor.",
             "choice_data_list": [
                 "...Sim.",
                 "...Sim."
@@ -160,11 +161,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A estrada que percorremos para<n>\nchegar até aqui é igual a esta por<n>onde\nestamos andando agora —<n>acidentada,\ndura e nada fácil de<n>percorrer."
+            "text": "A estrada que percorremos para chegar<n>até aqui\né igual a esta por onde estamos<n>andando agora\n— acidentada, dura e<n>nada fácil de percorrer."
         },
         {
             "name": "Monólogo",
-            "text": "E, por três anos, tudo o que fizemos<n>\nfoi correr por ela com toda a<n>seriedade."
+            "text": "E, por três anos, tudo o que fizemos foi<n>\ncorrer por ela com toda a seriedade."
         },
         {
             "name": "Silence Suzuka",
@@ -172,7 +173,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Como se não houvesse problema em<n>ir\ndevagar de vez em quando e<n>simplesmente\nseguir em frente, um<n>passo de cada vez..."
+            "text": "Como se não houvesse problema em ir<n>\ndevagar de vez em quando e<n>simplesmente\nseguir em frente, um<n>passo de cada vez..."
         },
         {
             "name": "Silence Suzuka",
@@ -188,15 +189,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Espero poder ver ainda mais<n>\npaisagens novas no futuro."
+            "text": "Espero poder ver ainda mais\npaisagens<n>novas no futuro."
         },
         {
             "name": "Silence Suzuka",
-            "text": "E espero que você continue ao\nmeu<n>lado quando isso acontecer."
+            "text": "E espero que você continue ao\nmeu lado<n>quando isso acontecer."
         },
         {
             "name": "Monólogo",
-            "text": "Passamos o resto da caminhada por<n>\naquela interminável estrada do<n>interior,\ncheia de irregularidades,<n>trocando apenas\nalgumas palavras<n>de vez em quando."
+            "text": "Passamos o resto da caminhada por<n>\naquela interminável estrada do interior,<n>\ncheia de irregularidades, trocando<n>apenas\nalgumas palavras de vez em<n>quando."
         },
         {
             "name": "Monólogo",

@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "I'm headed to the library to\ndo some<n>research, when..."
         },
         {
             "name": "Super Creek",
-            "text": "Ever the hard little worker, aren't<n>\nyou? Found anything useful yet?"
+            "text": "Ever the hard little worker, aren't\nyou?<n>Found anything useful yet?"
         },
         {
             "name": "Sakura Chiyono O",
@@ -13,23 +14,23 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Apparently, the cause\nof motion<n>sickness is..."
+            "text": "Apparently, the cause of motion<n>sickness is..."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "To put it simply, it seems to occur due<n>to\na mismatch between the<n>information you\nreceive from your<n>inner ear and your vision."
+            "text": "To put it simply, it seems to occur due<n>to\na mismatch between the information<n>you\nreceive from your inner ear and your<n>vision."
         },
         {
             "name": "Super Creek",
-            "text": "Yikes. Is there any way\nof fixing it?<n>Without doing\nanything too risky, of<n>course..."
+            "text": "Yikes. Is there any way of fixing it?<n>Without\ndoing anything too risky, of<n>course..."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "It seems that getting used to it\nreally<n>is the simplest method."
+            "text": "It seems that getting used to it\nreally is<n>the simplest method."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "But... Ugh, the thought of having to<n>\nendure feeling sick until I get used\nto<n>it makes me feel... well, sick.",
+            "text": "But... Ugh, the thought of having to<n>\nendure feeling sick until I get used\nto it<n>makes me feel... well, sick.",
             "choice_data_list": [
                 "I've got a good idea."
             ]
@@ -48,11 +49,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "It's the park! Hehe, look at\nall those<n>children. They're\nhaving the time of<n>their lives."
+            "text": "It's the park! Hehe, look at all those<n>children.\nThey're having the time of their<n>lives."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Um, why are we here exactly?<n>Wouldn't\nan amusement park ride be<n>better?",
+            "text": "Um, why are we here exactly? Wouldn't<n>\nan amusement park ride be better?",
             "choice_data_list": [
                 "For the swings."
             ]
@@ -63,18 +64,18 @@
         },
         {
             "name": "Super Creek",
-            "text": "<i>Ohhh!</i> You're right!\nThey're like little<n>rides! ♪"
+            "text": "<i>Ohhh!</i> You're right! They're like little<n>rides! ♪"
         },
         {
             "name": "Sakura Chiyono O",
             "text": "I get it now! With these, I\ncan ease<n>myself into things!"
         },
         {
-            "text": "The motion of the swings\nshouldn't<n>be too intense. This'll\nmake the<n>perfect first step!"
+            "text": "The motion of the swings shouldn't be<n>too\nintense. This'll make the perfect first<n>step!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Thanks for your help!\nI'll try it right<n>away!",
+            "text": "Thanks for your help! I'll try it right<n>away!",
             "choice_data_list": [
                 "Try to have fun with it!",
                 "Just relax."
@@ -94,11 +95,11 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Yeah, I felt nauseous for a\nsecond<n>there, but I'm fine!"
+            "text": "Yeah, I felt nauseous for a\nsecond there,<n>but I'm fine!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "As soon as I start feeling sick, I can<n>\njust kick out my legs and stop, after<n>all."
+            "text": "As soon as I start feeling sick, I can just<n>\nkick out my legs and stop, after all."
         },
         {
             "name": "Sakura Chiyono O",
@@ -113,23 +114,23 @@
         },
         {
             "name": "Super Creek",
-            "text": "Still, these swings take me back... I'm<n>the\none pushing the children now, but<n>I remember\nwhen I was the little one<n>going up and down."
+            "text": "Still, these swings take me back... I'm the<n>one\npushing the children now, but I<n>remember\nwhen I was the little one<n>going up and down."
         },
         {
             "name": "Super Creek",
-            "text": "With a big enough push, I felt\nlike I<n>could almost reach the\nsky. Hehe, it<n>was thrilling."
+            "text": "With a big enough push, I felt like I<n>could\nalmost reach the sky. Hehe, it was<n>thrilling."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ah, then would you like to play\non the<n>swings together this time?\nYou can sit<n>and I'll push you!"
+            "text": "Ah, then would you like to play on the<n>swings\ntogether this time? You can sit<n>and I'll push you!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "You might not reach the sky, but as<n>\nthey always say, \"Look to the sky<n>\nand you'll feel like you're flying!\""
+            "text": "You might not reach the sky, but as\nthey<n>always say, \"Look to the sky\nand you'll<n>feel like you're flying!\""
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "I'm sure it'll be super fun,\nand I<n>won't get sick either!"
+            "text": "I'm sure it'll be super fun,\nand I won't get<n>sick either!"
         },
         {
             "name": "Super Creek",
@@ -144,7 +145,7 @@
             "text": "Thanks!"
         },
         {
-            "text": "After a short break, the two of\nthem<n>head to the swings, smiling\nwith<n>childlike glee as they go."
+            "text": "After a short break, the two of them<n>head to the\nswings, smiling with childlike<n>glee as they go."
         },
         {
             "name": "Sakura Chiyono O",
@@ -152,96 +153,96 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "I don't remember getting sick on<n>\nswings as a child... Hehe, I'm\ngonna<n>swing as hard as I can!"
+            "text": "I don't remember getting sick on swings<n>as a\nchild... Hehe, I'm gonna swing as<n>hard as I can!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "...I got too excited and\nwent<n>overboard. Ugh..."
+            "text": "...I got too excited and went overboard.<n>Ugh..."
         },
         {
             "name": "Super Creek",
-            "text": "There, there. Are you okay, dear?<n>\nShall I get you something to drink?"
+            "text": "There, there. Are you okay, dear?\nShall I<n>get you something to drink?"
         },
         {
             "name": "Super Creek",
-            "text": "You looked so cute on that swing that<n>\nI forgot to stop you. My apologies."
+            "text": "You looked so cute on that swing that\nI<n>forgot to stop you. My apologies."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "No, no. That would've been a fool's<n>\nerrand... I've only got myself to<n>blame."
+            "text": "No, no. That would've been a fool's<n>\nerrand... I've only got myself to blame."
         },
         {
             "name": "Super Creek",
-            "text": "Let's take a break. You can rest on<n>\nmy lap when we get back to the<n>dorm."
+            "text": "Let's take a break. You can rest on\nmy<n>lap when we get back to the dorm."
         },
         {
             "name": "Super Creek",
-            "text": "Here, lean on me. Unless...\nshall I<n>carry you back?"
+            "text": "Here, lean on me. Unless...\nshall I carry<n>you back?"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "N-no, that's okay. Urgh...\nthank you,<n>though."
+            "text": "N-no, that's okay. Urgh... thank you,<n>though."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "I'm so sorry for wasting your\ntime.<n>Next time, I'll be sure\nto start off nice<n>and slow..."
+            "text": "I'm so sorry for wasting your time. Next<n>\ntime, I'll be sure to start off nice and<n>slow..."
         },
         {
-            "text": "Leaning on Super Creek's shoulder<n>\nas she totters along, Sakura\nChiyono<n>O heads back to the dorms."
+            "text": "Leaning on Super Creek's shoulder\nas<n>she totters along, Sakura\nChiyono O<n>heads back to the dorms."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Okay, I will. Why don't\nyou two come<n>along too?"
+            "text": "Okay, I will. Why don't you two come<n>along too?"
         },
         {
             "name": "Super Creek",
-            "text": "That sounds great. We can have a<n>\nnice, relaxing chat while we swing."
+            "text": "That sounds great. We can have a\nnice,<n>relaxing chat while we swing."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "What a beautiful day... And\nswinging<n>feels good. I think I\nmight be able to<n>handle this..."
+            "text": "What a beautiful day... And swinging<n>feels\ngood. I think I might be able to<n>handle this..."
         },
         {
             "name": "Super Creek",
-            "text": "That's wonderful. I hope you<n>overcome\nyour motion sickness soon.<n>That way\nyou can ride with Maruzen<n>again."
+            "text": "That's wonderful. I hope you overcome<n>\nyour motion sickness soon. That way\nyou<n>can ride with Maruzen again."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Huh?! How'd you know all that?! I<n>only\nmentioned that I get motion sick<n>easily."
+            "text": "Huh?! How'd you know all that?! I only<n>\nmentioned that I get motion sick easily."
         },
         {
             "name": "Super Creek",
-            "text": "Hehe, you're so cute when you're<n>flustered.\nYou know, I can just tell<n>these things."
+            "text": "Hehe, you're so cute when you're<n>flustered.\nYou know, I can just tell these<n>things."
         },
         {
             "name": "Super Creek",
-            "text": "Maruzen really is a wonderful<n>Umamusume.\nIt's no wonder you<n>look up to her so much."
+            "text": "Maruzen really is a wonderful<n>Umamusume.\nIt's no wonder you look up<n>to her so much."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Yes! She really is so\namazing and<n>lovely and..."
+            "text": "Yes! She really is so amazing and lovely<n>and..."
         },
         {
-            "text": "Given the chance to talk about<n>Maruzensky,\nSakura Chiyono O lights<n>up with admiration."
+            "text": "Given the chance to talk about<n>Maruzensky,\nSakura Chiyono O lights up<n>with admiration."
         },
         {
-            "text": "And this has the added bonus\nof<n>taking all her attention away\nfrom her<n>motion sickness..."
-        },
-        {
-            "name": "Sakura Chiyono O",
-            "text": "Oh wow... I feel totally\nfine. That's<n>amazing!"
+            "text": "And this has the added bonus of taking<n>all\nher attention away from her motion<n>sickness..."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "I was so absorbed in our<n>conversation\nthat I hardly noticed the<n>swinging!"
+            "text": "Oh wow... I feel totally fine. That's<n>amazing!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "It's like they always say! \"Fall into\na<n>daze and you'll never be fazed.\""
+            "text": "I was so absorbed in our conversation<n>\nthat I hardly noticed the swinging!"
+        },
+        {
+            "name": "Sakura Chiyono O",
+            "text": "It's like they always say! \"Fall into\na daze<n>and you'll never be fazed.\""
         },
         {
             "name": "Super Creek",
-            "text": "You did so well today!\nYou didn't get<n>sick at all!"
+            "text": "You did so well today! You didn't get<n>sick at all!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -253,14 +254,14 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "If I can master this, I might be\nable to<n>handle cars too! I can see\na light at<n>the end of this tunnel!"
+            "text": "If I can master this, I might be\nable to<n>handle cars too! I can see\na light at the<n>end of this tunnel!"
         },
         {
             "name": "Super Creek",
             "text": "...Hehe. ♪"
         },
         {
-            "text": "It might not be a permanent solution,<n>but\nSakura Chiyono O has found a<n>small\nglimmer of hope for her car ride<n>dream."
+            "text": "It might not be a permanent solution,<n>\nbut Sakura Chiyono O has found a small<n>\nglimmer of hope for her car ride dream."
         }
     ]
 }

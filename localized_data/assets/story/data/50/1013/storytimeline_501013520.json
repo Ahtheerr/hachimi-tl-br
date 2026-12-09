@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ah, olá, Treinador! Não exatamente...<n>\nPreciso deles para preparar a sopa<n>\ndoce de feijão especial da minha<n>avó."
+            "text": "Ah, olá, Treinador! Não exatamente...<n>\nPreciso deles para preparar a sopa\ndoce<n>de feijão especial da minha avó."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Era algo que ela costumava fazer<n>para\nmim quando eu ficava de cama,<n>doente."
+            "text": "Era algo que ela costumava fazer para<n>\nmim quando eu ficava de cama, doente."
         },
         {
             "name": "Mejiro McQueen",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não que eu me importe, mas...<n>B-bem...",
+            "text": "Não que eu me importe, mas... B-bem...",
             "choice_data_list": [
                 "Você preferiria que eu não experimentasse?"
             ]
@@ -48,11 +49,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Esta é uma rara oportunidade para<n>\nvocê provar um prato da distinta<n>família\nMejiro. Farei o possível para<n>garantir\nque ele esteja à altura do<n>nosso nome!"
+            "text": "Esta é uma rara oportunidade para você<n>\nprovar um prato da distinta família<n>\nMejiro. Farei o possível para garantir<n>\nque ele esteja à altura do nosso nome!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Recebi permissão para usar a cozinha<n>do\nrefeitório. Já está tudo preparado.<n>Agora...",
+            "text": "Recebi permissão para usar a cozinha do<n>\nrefeitório. Já está tudo preparado.<n>Agora...",
             "choice_data_list": [
                 "Qual é o primeiro passo?",
                 "Qual é o primeiro passo?"
@@ -60,11 +61,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "E-espere um instante! Vamos ver...<n>De\nacordo com o que minha avó me<n>ensinou..."
+            "text": "E-espere um instante! Vamos ver... De<n>\nacordo com o que minha avó me<n>ensinou..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Isso mesmo! Os feijões! A primeira<n>\ncoisa é cozinhar os feijões em\nfogo<n>brando! Lembro perfeitamente!"
+            "text": "Isso mesmo! Os feijões! A primeira\ncoisa<n>é cozinhar os feijões em fogo\nbrando!<n>Lembro perfeitamente!"
         },
         {
             "name": "Mejiro McQueen",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Hum, Treinador. Posso\nlhe fazer<n>uma pergunta?"
+            "text": "...Hum, Treinador. Posso\nlhe fazer uma<n>pergunta?"
         },
         {
             "name": "Mejiro McQueen",
@@ -83,26 +84,26 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "N-não foi nada! Esqueça! O\nque eu<n>queria dizer era... Hum..."
+            "text": "N-não foi nada! Esqueça! O que\neu<n>queria dizer era... Hum..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "<i>Suspiro...</i> Tenho algo a confessar.<n>Ainda\nestou aprendendo a cozinhar,<n>sabe..."
+            "text": "<i>Suspiro...</i> Tenho algo a confessar. Ainda<n>\nestou aprendendo a cozinhar, sabe..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não acho que conseguirei\nreproduzir<n>o prato fielmente.",
+            "text": "Não acho que conseguirei\nreproduzir o<n>prato fielmente.",
             "choice_data_list": [
                 "Posso dar uma mão."
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Sério? Sinto-me culpada por ter<n>prometido\npreparar o prato para você,<n>mas...\nAceitarei sua ajuda de bom<n>grado!"
+            "text": "Sério? Sinto-me culpada por ter<n>\nprometido preparar o prato para você,<n>\nmas... Aceitarei sua ajuda de bom grado!"
         },
         {
             "name": "Monólogo",
-            "text": "A primeira coisa a fazer é explicar o<n>\nque significa cozinhar em fogo<n>brando."
+            "text": "A primeira coisa a fazer é explicar o\nque<n>significa cozinhar em fogo brando."
         },
         {
             "name": "Mejiro McQueen",
@@ -114,11 +115,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Mejiro McQueen\nenfrenta<n>as dificuldades da\ndesconhecida arte<n>da culinária..."
+            "text": "E assim, Mejiro McQueen enfrenta as<n>\ndificuldades da desconhecida arte da<n>culinária..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Está pronto! Hehe, o aroma<n>\nadocicado do leite é idêntico às<n>\nminhas lembranças de infância!",
+            "text": "Está pronto! Hehe, o aroma adocicado<n>do leite\né idêntico às minhas lembranças<n>de infância!",
             "choice_data_list": [
                 "Você se esforçou bastante, não foi?",
                 "Você se esforçou bastante, não foi?"
@@ -126,11 +127,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Hehe. Mas é claro que sim.<n>\nReproduzir a receita da minha avó<n>\nexige nada menos que o meu melhor."
+            "text": "Hehe. Mas é claro que sim. Reproduzir\na<n>receita da minha avó exige\nnada menos<n>que o meu melhor."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "E... Também tenho você a\nagradecer<n>por ter me ajudado."
+            "text": "E... Também tenho você a\nagradecer por<n>ter me ajudado."
         },
         {
             "name": "Mejiro McQueen",
@@ -142,11 +143,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Minha avó já me disse algo\nmuito<n>parecido há muito tempo..."
+            "text": "Minha avó já me disse algo muito<n>\nparecido há muito tempo..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ela dizia que o melhor remédio\npara<n>um resfriado era tomar essa\nsopa<n>juntos. E tinha razão. Esqueci<n>\ncompletamente o quanto estava<n>doente."
+            "text": "Ela dizia que o melhor remédio\npara um<n>resfriado era tomar essa\nsopa juntos. E<n>tinha razão. Esqueci\ncompletamente o<n>quanto estava doente."
         },
         {
             "name": "Mejiro McQueen",
@@ -157,30 +158,30 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Sim, vamos. Agora, sem mais<n>demora..."
+            "text": "Sim, vamos. Agora, sem mais demora..."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen e eu tomamos<n>juntos a\nsopa branca como leite. O<n>sabor é sublime."
+            "text": "Mejiro McQueen e eu tomamos juntos a<n>\nsopa branca como leite. O sabor é<n>sublime."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Cuidado para não se\nqueimar<n>tomando tão rápido!",
+            "text": "Cuidado para não se\nqueimar tomando<n>tão rápido!",
             "choice_data_list": [
                 "Está muito boa!"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "É mesmo? ...Hehe, fico feliz. Ainda<n>\nnão estou acostumada a cozinhar,<n>\nentão ouvir isso é um alívio."
+            "text": "É mesmo? ...Hehe, fico feliz. Ainda\nnão<n>estou acostumada a cozinhar,\nentão<n>ouvir isso é um alívio."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "De agora em diante, esse prato<n>\ntambém sempre me fará lembrar\ndo<n>tempo que passamos juntos."
+            "text": "De agora em diante, esse prato também<n>sempre\nme fará lembrar do tempo que<n>passamos juntos."
         },
         {
             "name": "Monólogo",
-            "text": "Nossa primeira experiência<n>cozinhando\njuntos acabou sendo um<n>grande sucesso."
+            "text": "Nossa primeira experiência cozinhando<n>\njuntos acabou sendo um grande sucesso."
         }
     ]
 }

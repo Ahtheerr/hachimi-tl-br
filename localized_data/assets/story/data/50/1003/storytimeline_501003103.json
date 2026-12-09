@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje é o primeiro dia do<n>acampamento\nde verão. É uma fase<n>de treinos\nintensos em que as<n>corredoras\npodem aprimorar suas<n>habilidades."
+            "text": "Hoje é o primeiro dia do acampamento<n>de\nverão. É uma fase de treinos intensos<n>em que as\ncorredoras podem aprimorar<n>suas habilidades."
         },
         {
             "name": "Tokai Teio",
@@ -14,18 +15,18 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Primeiro de tudo: hora de cair na<n>\nágua! Eu mando muito bem nadando!",
+            "text": "Primeiro de tudo: hora de cair na\nágua!<n>Eu mando muito bem nadando!",
             "choice_data_list": [
                 "Não vai exagerar na brincadeira."
             ]
         },
         {
             "name": "Tokai Teio",
-            "text": "Relaxa! Você vai estar comigo<n>mesmo!"
+            "text": "Relaxa! Você vai estar comigo mesmo!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Vou aproveitar esse acampamento ao<n>\nmáximo, mas é seu trabalho garantir<n>\nque eu não acabe me esgotando!"
+            "text": "Vou aproveitar esse acampamento ao<n>\nmáximo, mas é seu trabalho garantir\nque<n>eu não acabe me esgotando!"
         },
         {
             "name": "Tokai Teio",

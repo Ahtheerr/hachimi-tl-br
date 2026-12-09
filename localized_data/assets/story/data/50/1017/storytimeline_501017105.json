@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje começa o acampamento de<n>\nverão, onde as Umamusume treinam<n>\npara aprimorar suas habilidades."
+            "text": "Hoje começa o acampamento de\nverão,<n>onde as Umamusume treinam\npara<n>aprimorar suas habilidades."
         },
         {
             "name": "Monólogo",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No ano passado, Symboli Rudolf<n>passou\ntodo o acampamento de<n>verão cuidando\ndas outras alunas,<n>mas este ano...",
+            "text": "No ano passado, Symboli Rudolf passou<n>\ntodo o acampamento de verão<n>cuidando\ndas outras alunas, mas este<n>ano...",
             "choice_data_list": [
                 "Vai pegar mais leve desta vez?",
                 "Vai pegar mais leve desta vez?"
@@ -30,11 +31,11 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Essa é a minha intenção.<n>\nNaturalmente, ainda tenho assuntos<n>\ndo conselho estudantil à espera..."
+            "text": "Essa é a minha intenção.\nNaturalmente,<n>ainda tenho assuntos\ndo conselho<n>estudantil à espera..."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Mas achei que seria bom vivenciar\na<n>empolgação do primeiro dia do<n>\nacampamento de verão por mim<n>mesma."
+            "text": "Mas achei que seria bom vivenciar\na<n>empolgação do primeiro dia do<n>\nacampamento de verão por mim mesma."
         },
         {
             "name": "Symboli Rudolf",

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Enquanto treinamos nos\npreparando<n>pra Hopeful Stakes...",
+            "text": "Enquanto treinamos nos\npreparando pra<n>Hopeful Stakes...",
             "choice_data_list": [
                 "Na Hopeful, você precisa\nsubir a ladeira duas vezes."
             ]
@@ -13,18 +14,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Hopeful Stakes é uma corrida de<n>grama\nde 2.000 metros realizada no<n>Hipódromo\nde Nakayama. A largada<n>acontece\nnuma reta logo antes de<n>uma subida."
+            "text": "A Hopeful Stakes é uma corrida de<n>grama\nde 2.000 metros realizada no<n>Hipódromo\nde Nakayama. A largada<n>acontece\nnuma reta logo antes de uma<n>subida."
         },
         {
             "name": "Monólogo",
-            "text": "As corredoras precisam subir a<n>mesma\nladeira duas vezes: logo<n>depois da largada\ne pouco antes da<n>chegada. É um desafio\ne tanto pra<n>novatas da categoria júnior.",
+            "text": "As corredoras precisam subir a mesma<n>\nladeira duas vezes: logo depois da<n>largada\ne pouco antes da chegada. É um<n>desafio\ne tanto pra novatas da<n>categoria júnior.",
             "choice_data_list": [
-                "Na primeira vez, tente sentir\nbem como é a subida."
+                "Na primeira vez, tente\nsentir bem como é a subida."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ela terá mais chances se focar na<n>\nsegunda subida, durante o sprint\nfinal,<n>em vez de gastar energia\ndisputando<n>posições logo no começo."
+            "text": "Ela terá mais chances se focar na<n>segunda\nsubida, durante o sprint final,<n>em vez de gastar\nenergia disputando<n>posições logo no começo."
         },
         {
             "name": "Tosen Jordan",
@@ -48,7 +49,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pensei numa estratégia pra\nHopeful<n>Stakes, mas tô tendo\ndificuldade pra<n>explicar direitinho.",
+            "text": "Pensei numa estratégia pra Hopeful<n>Stakes, mas\ntô tendo dificuldade pra<n>explicar direitinho.",
             "choice_data_list": [
                 "Qual parte tá te deixando confusa?"
             ]
@@ -84,7 +85,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Levo ela até uma ladeira na beira do<n>\nrio pra mostrar o que quero dizer.",
+            "text": "Levo ela até uma ladeira na beira do\nrio<n>pra mostrar o que quero dizer.",
             "choice_data_list": [
                 "Tente subir a ladeira dando\npassadas mais longas que o normal."
             ]
@@ -102,7 +103,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah, qual foi. Podia ter avisado que\neu<n>ia ter que subir duas vezes."
+            "text": "Ah, qual foi. Podia ter avisado\nque eu ia<n>ter que subir duas vezes."
         },
         {
             "name": "Monólogo",
@@ -112,8 +113,8 @@
             "name": "Tosen Jordan",
             "text": "...Acho que foi mais fácil\ndo que da<n>primeira vez?",
             "choice_data_list": [
-                "É mais fácil subir a ladeira\ncom passadas curtas.",
-                "É mais fácil subir a ladeira\ncom passadas curtas."
+                "É mais fácil subir a ladeira com passadas curtas.",
+                "É mais fácil subir a ladeira com passadas curtas."
             ]
         },
         {
@@ -126,9 +127,9 @@
         },
         {
             "name": "Monólogo",
-            "text": "O problema é que, em terrenos<n>\ndesconhecidos, como essa ladeira<n>\nperto do rio, ela não tem como saber<n>de\nantemão como deve ajustar as<n>passadas.",
+            "text": "O problema é que, em terrenos<n>\ndesconhecidos, como essa ladeira perto<n>\ndo rio, ela não tem como saber de<n>\nantemão como deve ajustar as passadas.",
             "choice_data_list": [
-                "Acho que na corrida de verdade\nvai ser a mesma coisa."
+                "Acho que na corrida de\nverdade vai ser a mesma coisa."
             ]
         },
         {
@@ -141,7 +142,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Inclinações diferentes exigem<n>passadas\ndiferentes. A única maneira<n>de descobrir a\nmelhor forma de subir<n>é correndo de verdade."
+            "text": "Inclinações diferentes exigem passadas<n>\ndiferentes. A única maneira de descobrir<n>a\nmelhor forma de subir é correndo de<n>verdade."
         },
         {
             "name": "Monólogo",
@@ -149,11 +150,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Então, a primeira vez que eu subir a<n>\nladeira vai ser o teste. É aí que vou<n>\ndescobrir qual é o melhor jeito de<n>subir."
+            "text": "Então, a primeira vez que eu subir a<n>\nladeira vai ser o teste. É aí que vou<n>\ndescobrir qual é o melhor jeito de subir."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aí, quando eu subir pela segunda\nvez<n>— quando valer de verdade\n— vou dar<n>tudo de mim! É isso?",
+            "text": "Aí, quando eu subir pela segunda vez —<n>quando\nvaler de verdade — vou dar<n>tudo de mim! É isso?",
             "choice_data_list": [
                 "Exatamente!"
             ]
@@ -168,7 +169,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Claro. Tenho que ficar em primeiro<n>\nlugar se quiser chegar ao topo."
+            "text": "Claro. Tenho que ficar em primeiro\nlugar<n>se quiser chegar ao topo."
         },
         {
             "name": "Tosen Jordan",
@@ -187,15 +188,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Caramba, pra quê gritar? Quer<n>\nestourar meus tímpanos ou quê?"
+            "text": "Caramba, pra quê gritar? Quer\nestourar<n>meus tímpanos ou quê?"
         },
         {
             "name": "Monólogo",
-            "text": "Até onde eu sabia, ela não tinha<n>nenhum\noutro objetivo além de<n>\"chegar ao topo\"."
+            "text": "Até onde eu sabia, ela não tinha<n>nenhum\noutro objetivo além de \"chegar<n>ao topo\"."
         },
         {
             "name": "Monólogo",
-            "text": "Pra ela mencionar especificamente a<n>\nTríplice Coroa Clássica assim, deve<n>ter\npesquisado bastante sobre o<n>assunto.",
+            "text": "Pra ela mencionar especificamente a<n>\nTríplice Coroa Clássica assim, deve ter<n>\npesquisado bastante sobre o assunto.",
             "choice_data_list": [
                 "Parece que você andou estudando.",
                 "Parece que você andou estudando."

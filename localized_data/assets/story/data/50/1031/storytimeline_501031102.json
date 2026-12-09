@@ -1,22 +1,23 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Num piscar de olhos, o ano chega ao<n>\nfim e janeiro começa. A Ines Fujin<n>está\nprestes a embarcar no seu ano<n>sênior.",
+            "text": "Num piscar de olhos, o ano chega ao\nfim<n>e janeiro começa. A Ines Fujin está<n>\nprestes a embarcar no seu ano sênior.",
             "color_text_info_list": [
                 "ano sênior"
             ]
         },
         {
             "name": "Ramen Store Owner",
-            "text": "Opa, se não é o treinador da Fu. Veio<n>comer\nenquanto trabalha no Ano<n>Novo de novo, hein?",
+            "text": "Opa, se não é o treinador da Fu. Veio<n>comer\nenquanto trabalha no Ano Novo<n>de novo, hein?",
             "choice_data_list": [
                 "Sim. Afinal de contas, é o ano sênior dela!"
             ]
         },
         {
             "name": "Ramen Store Owner",
-            "text": "Ahaha. Bater papo assim me traz<n>\nboas lembranças. Vou colocar\num ovo<n>de gema mole na faixa!"
+            "text": "Ahaha. Bater papo assim me traz\nboas<n>lembranças. Vou colocar\num ovo de<n>gema mole na faixa!"
         },
         {
             "name": "Ines Fujin",
@@ -24,34 +25,34 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "A fila da esquerda tá vazia agora,<n>\nentão por favor, formem fila por lá!",
+            "text": "A fila da esquerda tá vazia agora,\nentão<n>por favor, formem fila por lá!",
             "choice_data_list": [
                 "Gerenciando as filas de novo esse ano?"
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Ah, um feliz, feliz ano novo pra você,<n>\nTreinador! Nunca é demais ter um<n>dinheirinho\nextra pra quando a<n>situação apertar, sabe?"
+            "text": "Ah, um feliz, feliz ano novo pra você,<n>\nTreinador! Nunca é demais ter um<n>dinheirinho\nextra pra quando a situação<n>apertar, sabe?"
         },
         {
             "name": "Ines Fujin",
-            "text": "Minha mãe tá passando por um<n>\nmomento difícil, então quero continuar<n>\nmandando dinheiro pra casa."
+            "text": "Minha mãe tá passando por um<n>\nmomento difícil, então quero\ncontinuar<n>mandando dinheiro pra casa."
         },
         {
             "name": "Ines Fujin",
-            "text": "Mas tô economizando mais do que<n>antes.\nIsso é pelo bem das minhas<n>irmãs, também."
+            "text": "Mas tô economizando mais do que<n>antes.\nIsso é pelo bem das minhas irmãs,<n>também."
         },
         {
             "name": "Monólogo",
-            "text": "Como sempre, o dia a dia da Ines<n>\nFujin se resume a conciliar as<n>\ncorridas com os trabalhos de meio<n>\nperíodo pra ganhar dinheiro pra<n>família."
+            "text": "Como sempre, o dia a dia da Ines Fujin<n>se\nresume a conciliar as corridas com os<n>trabalhos\nde meio período pra ganhar<n>dinheiro pra família."
         },
         {
             "name": "Monólogo",
-            "text": "Mas desde a Arima Kinen, é como se<n>um\npeso tivesse saído das costas<n>dela. Reparei\nque a corrida dela ficou<n>mais natural."
+            "text": "Mas desde a Arima Kinen, é como se um<n>\npeso tivesse saído das costas dela.<n>Reparei\nque a corrida dela ficou mais<n>natural."
         },
         {
             "name": "Monólogo",
-            "text": "Assim como sobrecarregar o corpo<n>pode afetar\na mente, parece que<n>aliviar a carga mental\nteve um efeito<n>benéfico na sua corrida.",
+            "text": "Assim como sobrecarregar o corpo pode<n>\nafetar a mente, parece que aliviar a<n>carga\nmental teve um efeito benéfico na<n>sua corrida.",
             "choice_data_list": [
                 "Parece que não preciso me preocupar!",
                 "Parece que não preciso me preocupar!"
@@ -63,11 +64,11 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Mudando de assunto, você não\npediu<n>nenhum favor pra dona\nda loja de<n>lámen nem nada, né?"
+            "text": "Mudando de assunto, você não pediu<n>nenhum\nfavor pra dona da loja de lámen<n>nem nada, né?"
         },
         {
             "name": "Ines Fujin",
-            "text": "Ela de repente ofereceu aumentar o<n>\nvalor da minha hora. Disse algo sobre<n>\nquerer me retribuir um pouco por<n>\ntodas as boas energias que eu trago.",
+            "text": "Ela de repente ofereceu aumentar o<n>\nvalor da minha hora. Disse algo sobre<n>\nquerer me retribuir um pouco por\ntodas<n>as boas energias que eu trago.",
             "choice_data_list": [
                 "Que maravilha!",
                 "Que maravilha!"
@@ -79,18 +80,18 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Falando nisso, me disseram que você<n>\nfoi lá no Ano Novo passado também.",
+            "text": "Falando nisso, me disseram que você\nfoi<n>lá no Ano Novo passado também.",
             "choice_data_list": [
                 "É, bom, sabe como é..."
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Sério?! Lámen no primeiro dia do<n>ano?!\nIsso não deve fazer nada bem<n>pra você!"
+            "text": "Sério?! Lámen no primeiro dia do ano?!<n>\nIsso não deve fazer nada bem pra você!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Sabe, eu ia ficar numa sinuca de\nbico<n>se você ficasse doente do\nnada por<n>causa de hábitos ruins!"
+            "text": "Sabe, eu ia ficar numa sinuca de\nbico se<n>você ficasse doente do\nnada por causa<n>de hábitos ruins!"
         },
         {
             "name": "Ines Fujin",
@@ -109,11 +110,11 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "A terceira fila da esquerda\ntá<n>andando rapidinho! Vai lá!"
+            "text": "A terceira fila da esquerda\ntá andando<n>rapidinho! Vai lá!"
         },
         {
             "name": "Monólogo",
-            "text": "Apressado pela Ines Fujin, entro na<n>fila\npra fazer uma oração. Enquanto<n>espero,\ndecido o que quero desejar<n>para esse ano.",
+            "text": "Apressado pela Ines Fujin, entro na fila<n>\npra fazer uma oração. Enquanto espero,<n>\ndecido o que quero desejar para esse<n>ano.",
             "choice_data_list": [
                 "Saúde em primeiro lugar!",
                 "Uma grande conquista!",
@@ -122,7 +123,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Junto minhas mãos e rezo\npela<n>saúde da Ines Fujin."
+            "text": "Junto minhas mãos e rezo\npela saúde da<n>Ines Fujin."
         },
         {
             "name": "Monólogo",
@@ -133,7 +134,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto o frio rigoroso do inverno<n>\ncastiga minha pele, de repente penso<n>\nna Ines Fujin, ainda dando duro<n>\norganizando as pessoas nas filas."
+            "text": "Enquanto o frio rigoroso do inverno<n>\ncastiga minha pele, de repente penso\nna<n>Ines Fujin, ainda dando duro<n>\norganizando as pessoas nas filas."
         },
         {
             "name": "Ines Fujin",
@@ -152,11 +153,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Ines Fujin também devia estar com<n>\nfrio. Ela aperta contra o corpo a<n>sacola\ncom a garrafa de chá verde<n>dentro."
+            "text": "A Ines Fujin também devia estar com<n>\nfrio. Ela aperta contra o corpo a sacola<n>\ncom a garrafa de chá verde dentro."
         },
         {
             "name": "Monólogo",
-            "text": "Junto as mãos e rezo para que todas<n>\nas futuras corridas dela corram bem."
+            "text": "Junto as mãos e rezo para que todas\nas<n>futuras corridas dela corram bem."
         },
         {
             "name": "Shrine Visitor A",
@@ -164,14 +165,14 @@
         },
         {
             "name": "Shrine Visitor B",
-            "text": "Antes disso, quero comprar um<n>amuleto\nda sorte pra você. Você vai<n>ter as\nprovas de admissão chegando,<n>não é?",
+            "text": "Antes disso, quero comprar um amuleto<n>\nda sorte pra você. Você vai ter as<n>\nprovas de admissão chegando, não é?",
             "choice_data_list": [
                 "(Um amuleto da sorte, é?)"
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "...Hm, um amuleto? Você\npegou um<n>pra mim também?",
+            "text": "...Hm, um amuleto? Você\npegou um pra<n>mim também?",
             "choice_data_list": [
                 "Sim!",
                 "Sim!"
@@ -179,10 +180,10 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Desejos realizados, hein...\nComprou<n>o mesmo pra você?",
+            "text": "Desejos realizados, hein...\nComprou o<n>mesmo pra você?",
             "choice_data_list": [
-                "Aham! Quero que você\ntriunfe nas suas corridas!",
-                "Aham! Quero que você\ntriunfe nas suas corridas!"
+                "Aham! Quero que você triunfe nas suas corridas!",
+                "Aham! Quero que você triunfe nas suas corridas!"
             ]
         },
         {
@@ -191,19 +192,19 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Haha, acho que tamo combinando!<n>\nVou pendurar o meu na bolsa!"
+            "text": "Haha, acho que tamo combinando!\nVou<n>pendurar o meu na bolsa!"
         },
         {
             "name": "Monólogo",
-            "text": "A Ines Fujin aceita o amuleto toda<n>feliz."
+            "text": "A Ines Fujin aceita o amuleto toda feliz."
         },
         {
             "name": "Monólogo",
-            "text": "Rezo para que nós dois possamos<n>\nmelhorar nossas habilidades no\nano<n>que vem, pra que ela possa<n>\nconquistar a vitória nas futuras<n>corridas."
+            "text": "Rezo para que nós dois possamos<n>melhorar\nnossas habilidades no ano que<n>vem, pra que ela\npossa conquistar a<n>vitória nas futuras corridas."
         },
         {
             "name": "Monólogo",
-            "text": "Tendo passado o início do ano novo<n>\nelaborando novos planos, quero me<n>\napressar e compartilhar o<n>cronograma\nreformulado com a Ines<n>Fujin."
+            "text": "Tendo passado o início do ano novo<n>elaborando\nnovos planos, quero me<n>apressar e compartilhar\no cronograma<n>reformulado com a Ines Fujin."
         },
         {
             "name": "Ines Fujin",
@@ -215,18 +216,18 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Sério? Quer voltar junto, então?<n>\nAcabei de terminar meu turno.",
+            "text": "Sério? Quer voltar junto, então?\nAcabei<n>de terminar meu turno.",
             "choice_data_list": [
                 "Sério?! Eu ia adorar!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Digo a ela que quero discutir\no<n>cronograma de treinamento\ndeste ano<n>no caminho de volta."
+            "text": "Digo a ela que quero discutir o<n>cronograma de\ntreinamento deste ano<n>no caminho de volta."
         },
         {
             "name": "Ines Fujin",
-            "text": "Opa, que papo sério! Começando\no<n>ano meio tenso, hein?"
+            "text": "Opa, que papo sério! Começando\no ano<n>meio tenso, hein?"
         },
         {
             "name": "Ines Fujin",
@@ -234,7 +235,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, converso com a Ines\nFujin<n>sobre o cronograma de treino\nque<n>vamos usar no ano novo."
+            "text": "E assim, converso com a Ines Fujin\nsobre<n>o cronograma de treino\nque vamos usar<n>no ano novo."
         }
     ]
 }

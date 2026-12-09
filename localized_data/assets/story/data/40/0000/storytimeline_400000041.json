@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tazuna Hayakawa",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "E sabe, aquela época do ano<n>\nfinalmente chegou de novo!"
+            "text": "E sabe, aquela época do ano\nfinalmente<n>chegou de novo!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "O acampamento de verão anual da<n>\nAcademia Tracen começará em<n>breve!",
+            "text": "O acampamento de verão anual da<n>\nAcademia Tracen começará em breve!",
             "choice_data_list": [
                 "Acampamento de verão!"
             ],
@@ -27,14 +28,14 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Tenho certeza de que o novo<n>ambiente ajudará\nsua aprendiz a<n>melhorar a passos largos!",
+            "text": "Tenho certeza de que o novo ambiente<n>ajudará\nsua aprendiz a melhorar a<n>passos largos!",
             "color_text_info_list": [
                 "ajudará sua aprendiz a melhorar a passos largos"
             ]
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "O acampamento começa em julho,<n>\nentão certifique-se de que ela esteja<n>\nem ótimas condições para mergulhar<n>\nde cabeça e aproveitar ao máximo.",
+            "text": "O acampamento começa em julho,<n>\nentão certifique-se de que ela esteja\nem<n>ótimas condições para mergulhar\nde<n>cabeça e aproveitar ao máximo.",
             "color_text_info_list": [
                 "julho",
                 "certifique-se de que ela esteja em ótimas condições"
@@ -42,7 +43,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Mas vai acabar antes que você<n>perceba!\nVocês não terão muito<n>tempo para descansar.",
+            "text": "Mas vai acabar antes que você perceba!<n>\nVocês não terão muito tempo para<n>descansar.",
             "choice_data_list": [
                 "Entendido!"
             ]
@@ -57,7 +58,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "De vez em quando, vocês devem\nir à<n>praia para um pouco de\nlazer! Pode<n>ser bom para você! ♪"
+            "text": "De vez em quando, vocês devem ir à<n>praia para\num pouco de lazer! Pode ser<n>bom para você! ♪"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Embora seja apenas um curto<n>período\nde dois meses, de julho a<n>agosto...",
+            "text": "Embora seja apenas um curto período<n>\nde dois meses, de julho a agosto...",
             "color_text_info_list": [
                 "dois meses de julho a agosto"
             ]
@@ -83,7 +84,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Preciso prestar atenção à condição e<n>à\nenergia da <chrname><n>antes disso.",
+            "text": "Preciso prestar atenção à condição e à<n>\nenergia da <chrname> antes<n>disso.",
             "color_text_info_list": [
                 "condição",
                 "energia"
@@ -91,7 +92,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Começa daqui a dois turnos, no início<n>\nde julho, então eu provavelmente<n>\ndeveria começar a me preparar<n>agora.",
+            "text": "Começa daqui a dois turnos, no início<n>\nde julho, então eu provavelmente<n>\ndeveria começar a me preparar agora.",
             "color_text_info_list": [
                 "começa daqui a dois turnos no início de julho",
                 "começar a preparar agora"

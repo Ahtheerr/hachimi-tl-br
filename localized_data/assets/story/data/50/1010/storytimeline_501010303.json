@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -13,14 +14,14 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Como fui na corrida?\nFoi divertido de<n>assistir?",
+            "text": "Como fui na corrida? Foi divertido de<n>assistir?",
             "choice_data_list": [
                 "Foi maravilhoso!"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Uau, você parece estar bem feliz! Só<n>\nde ouvir isso, já fico feliz também!"
+            "text": "Uau, você parece estar bem feliz! Só\nde<n>ouvir isso, já fico feliz também!"
         },
         {
             "name": "Taiki Shuttle",
@@ -44,19 +45,19 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Já decidiu quais serão\nnossos<n>próximos passos?",
+            "text": "Já decidiu quais serão nossos próximos<n>passos?",
             "choice_data_list": [
                 "(Nossos próximos passos...)"
             ]
         },
         {
-            "text": "Cada Umamusume tem corridas que<n>\ncombinam melhor com suas<n>habilidades."
+            "text": "Cada Umamusume tem corridas que<n>\ncombinam melhor com suas habilidades."
         },
         {
-            "text": "Já faz algum tempo que percebi que<n>a\nvelocidade é o ponto forte de Taiki<n>Shuttle."
+            "text": "Já faz algum tempo que percebi que a<n>\nvelocidade é o ponto forte de Taiki<n>Shuttle."
         },
         {
-            "text": "Depois de assistir à sua estreia,<n>estou\nconvencida de que ela se sairia<n>muito bem\nem corridas de curta e<n>média distância.",
+            "text": "Depois de assistir à sua estreia, estou<n>\nconvencida de que ela se sairia muito<n>bem\nem corridas de curta e média<n>distância.",
             "choice_data_list": [
                 "(Mas...)"
             ]
@@ -74,11 +75,11 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Nesse caso, recomendo as Oito<n>Grandes.\nEssas corridas atraem<n>muita atenção, o\nque facilita receber<n>avaliações favoráveis."
+            "text": "Nesse caso, recomendo as Oito<n>Grandes.\nEssas corridas atraem muita<n>atenção, o\nque facilita receber<n>avaliações favoráveis."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Mais especificamente, você poderia<n>tentar\nas corridas Clássicas ou a<n>Tenno Sho.",
+            "text": "Mais especificamente, você poderia<n>tentar\nas corridas Clássicas ou a Tenno<n>Sho.",
             "choice_data_list": [
                 "(Todas essas corridas são\nlongas demais para Taiki...)"
             ],
@@ -87,7 +88,7 @@
             ]
         },
         {
-            "text": "Não posso esperar que ela consiga<n>\nboas colocações em corridas que\nnão<n>combinam com suas aptidões..."
+            "text": "Não posso esperar que ela consiga\nboas<n>colocações em corridas que\nnão<n>combinam com suas aptidões..."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Quando não conseguir se decidir,<n>\ntente voltar até a linha de partida!"
+            "text": "Quando não conseguir se decidir,\ntente<n>voltar até a linha de partida!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -108,7 +109,7 @@
             ]
         },
         {
-            "text": "Encontro-a nos terrenos da<n>academia,\ntreinando arduamente<n>sozinha."
+            "text": "Encontro-a nos terrenos da academia,<n>\ntreinando arduamente sozinha."
         },
         {
             "name": "Taiki Shuttle",
@@ -135,7 +136,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Eeei! Se vocês duas estão correndo<n>\nem dupla, também quero participar!"
+            "text": "Eeei! Se vocês duas estão correndo\nem<n>dupla, também quero participar!"
         },
         {
             "name": "Taiki Shuttle",
@@ -156,10 +157,10 @@
             ]
         },
         {
-            "text": "Mesmo assim, Taiki Shuttle se<n>\naproxima delas, avançando em\numa<n>velocidade impressionante."
+            "text": "Mesmo assim, Taiki Shuttle se aproxima<n>delas,\navançando em uma velocidade<n>impressionante."
         },
         {
-            "text": "Suas pernas poderosas a<n>impulsionam\npelo ar, fazendo torrões<n>de\ngrama voarem contra seu rosto..."
+            "text": "Suas pernas poderosas a impulsionam<n>\npelo ar, fazendo torrões de\ngrama<n>voarem contra seu rosto..."
         },
         {
             "text": "Percebo o que precisamos fazer."
@@ -168,12 +169,12 @@
             "name": "Taiki Shuttle",
             "text": "E aí, Trainer! Sobre o que queria<n>conversar?",
             "choice_data_list": [
-                "Quero discutir nossos\nobjetivos nas corridas."
+                "Quero discutir nossos objetivos nas corridas."
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah, boa ideia! Afinal, a\nestreia é só o<n>começo!"
+            "text": "Ah, boa ideia! Afinal, a estreia é só o<n>começo!"
         },
         {
             "name": "Taiki Shuttle",
@@ -181,7 +182,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Se lembra, tô determinada pra me<n>\ntornar a próxima Umamusume do<n>\nAno, e não vou parar até conseguir!"
+            "text": "Se lembra, tô determinada pra me<n>\ntornar a próxima Umamusume do\nAno, e<n>não vou parar até conseguir!"
         },
         {
             "text": "A determinação de Taiki é inabalável.<n>\nSei exatamente o que preciso dizer...",
@@ -191,13 +192,13 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Corridas de distância curta e de<n>milha?\nAquelas de uns 1.600 metros,<n>né?"
+            "text": "Corridas de distância curta e de milha?<n>\nAquelas de uns 1.600 metros, né?"
         },
         {
-            "text": "Seguir esse caminho certamente<n>tornará\nmais difícil alcançar seu<n>objetivo de se\ntornar a Umamusume<n>do Ano. Não será fácil."
+            "text": "Seguir esse caminho certamente tornará<n>\nmais difícil alcançar seu objetivo de se<n>\ntornar a Umamusume do Ano. Não será<n>fácil."
         },
         {
-            "text": "Mas, mesmo que as probabilidades<n>não\nestejam a seu favor... com<n>pernas como\nas dela, talvez consiga<n>chegar ao topo!",
+            "text": "Mas, mesmo que as probabilidades não<n>\nestejam a seu favor... com pernas como<n>\nas dela, talvez consiga chegar ao topo!",
             "choice_data_list": [
                 "Vamos mostrar sua força e velocidade!",
                 "Vamos mostrar sua força e velocidade!"
@@ -217,7 +218,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Yeeeehaw! Tô entendendo\no que<n>você quer dizer!"
+            "text": "Yeeeehaw! Tô entendendo\no que você<n>quer dizer!"
         },
         {
             "name": "Taiki Shuttle",
@@ -228,7 +229,7 @@
             "text": "Então, qual será a primeira?!"
         },
         {
-            "text": "Agora temos um caminho a seguir.<n>\nNossa próxima parada é uma\ncorrida<n>de média distância realizada\nem<n>Kyoto durante o inverno...",
+            "text": "Agora temos um caminho a seguir.<n>\nNossa próxima parada é uma\ncorrida de<n>média distância realizada\nem Kyoto<n>durante o inverno...",
             "choice_data_list": [
                 "Vamos encarar a Shinzan Kinen!"
             ]

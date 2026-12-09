@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ora, ora! Você certamente tem um<n>\nolhar apurado para a estética!"
+            "text": "Ora, ora! Você certamente tem\num olhar<n>apurado para a estética!"
         },
         {
             "name": "T.M. Opera O",
@@ -22,10 +23,10 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Nenhuma! Onde será que foram<n>parar?!",
+            "text": "Nenhuma! Onde será que foram parar?!",
             "choice_data_list": [
-                "Você não acabou de\ndistribuir um monte delas?",
-                "Você não acabou de\ndistribuir um monte delas?"
+                "Você não acabou de distribuir um monte delas?",
+                "Você não acabou de distribuir um monte delas?"
             ]
         },
         {
@@ -38,7 +39,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A fã parece radiante por receber\num<n>autógrafo, mas Opera O está<n>\ncompletamente desesperada."
+            "text": "A fã parece radiante por receber um<n>autógrafo,\nmas Opera O está<n>completamente desesperada."
         }
     ]
 }

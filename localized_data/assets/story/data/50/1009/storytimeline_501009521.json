@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou indo para minha sala certa<n>\nmanhã quando vejo Daiwa Scarlet."
+            "text": "Estou indo para minha sala certa\nmanhã<n>quando vejo Daiwa Scarlet."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ngh... Você pega a frequência<n>\nrelativa... e então, para obter a<n>\nacumulada... você... você, hã...<n><i>Bocejo...</i>",
+            "text": "Ngh... Você pega a frequência\nrelativa...<n>e então, para obter a\nacumulada...<n>você... você, hã... <i>Bocejo...</i>",
             "choice_data_list": [
                 "O que você está fazendo?",
                 "O que você está fazendo?"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "<i>Bocejo...</i> Alunas exemplares...<n>\nprecisam tirar nota máxima... Não<n>\ntenho tempo... para... dormir..."
+            "text": "<i>Bocejo...</i> Alunas exemplares...\nprecisam<n>tirar nota máxima... Não\ntenho tempo...<n>para... dormir..."
         },
         {
             "name": "Monólogo",

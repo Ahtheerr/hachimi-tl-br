@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Um dia, com a aproximação\ndo Tenno<n>Sho de primavera...",
@@ -32,7 +33,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ei, conseguiu alguma informação<n>\nnova sobre a Narita Brian?",
+            "text": "Ei, conseguiu alguma informação\nnova<n>sobre a Narita Brian?",
             "choice_data_list": [
                 "Hm? Narita Brian?"
             ]
@@ -43,7 +44,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Se existe alguém capaz de deixar<n>aquela\nidiota em pânico,<n>provavelmente é a Brian.",
+            "text": "Se existe alguém capaz de deixar aquela<n>\nidiota em pânico, provavelmente é a<n>Brian.",
             "choice_data_list": [
                 "Ah, quer dizer a Hayahide?",
                 "Ah, quer dizer a Hayahide?"
@@ -61,7 +62,7 @@
             ]
         },
         {
-            "text": "Faço uma pesquisa e encontro<n>\nnotícias sobre a recente Satsuki Sho."
+            "text": "Faço uma pesquisa e encontro\nnotícias<n>sobre a recente Satsuki Sho."
         },
         {
             "name": "Narita Taishin",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ei. Apaga esse sorriso do rosto.\nVocê<n>tá pensando demais nisso."
+            "text": "Ei. Apaga esse sorriso do rosto.\nVocê tá<n>pensando demais nisso."
         },
         {
             "name": "Narita Taishin",
@@ -123,15 +124,15 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Taishin... Posso presumir que\nvocê<n>não costuma vir aqui?"
+            "text": "Taishin... Posso presumir que\nvocê não<n>costuma vir aqui?"
         },
         {
             "name": "Narita Taishin",
-            "text": "Hã? É claro que não. Quase\nnunca<n>saio para comer."
+            "text": "Hã? É claro que não. Quase\nnunca saio<n>para comer."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Imaginei que fosse esse o caso.<n>\nEntão... como posso dizer..."
+            "text": "Imaginei que fosse esse o caso.\nEntão...<n>como posso dizer..."
         },
         {
             "name": "Biwa Hayahide",
@@ -151,11 +152,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Dois lámens de legumes, com<n>cenoura extra —\nah, e coloque menos<n>macarrão em um deles..."
+            "text": "Dois lámens de legumes, com cenoura<n>extra —\nah, e coloque menos macarrão<n>em um deles..."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Pensando bem, assisti a uma<n>gravação\nda Nikkei Sho. Você foi<n>impressionante."
+            "text": "Pensando bem, assisti a uma gravação<n>\nda Nikkei Sho. Você foi impressionante."
         },
         {
             "name": "Narita Taishin",
@@ -163,15 +164,15 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Sua perseguição na reta final me\ndeu<n>arrepios. Tive que ajustar\nminha<n>equação inúmeras vezes para\nlevar<n>em conta sua arrancada final."
+            "text": "Sua perseguição na reta final me deu<n>arrepios.\nTive que ajustar minha<n>equação inúmeras\nvezes para levar em<n>conta sua arrancada final."
         },
         {
             "name": "Narita Taishin",
-            "text": "...Então, tipo, você acha que sou<n>forte?"
+            "text": "...Então, tipo, você acha que sou forte?"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Hm? Bem... Acho que é\nisso, no fim<n>das contas."
+            "text": "Hm? Bem... Acho que é isso, no fim das<n>contas."
         },
         {
             "name": "Narita Taishin",
@@ -203,7 +204,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "É que... Não faz sentido uma<n>esquisitona\nconvencida como você<n>ficar tão desanimada\ne perder a<n>confiança... ou algo assim."
+            "text": "É que... Não faz sentido uma esquisitona<n>\nconvencida como você ficar tão<n>desanimada\ne perder a confiança... ou<n>algo assim."
         },
         {
             "name": "Biwa Hayahide",
@@ -215,7 +216,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Urgh... Por que me serviram tanto? Eu<n>\npedi para colocarem menos<n>macarrão."
+            "text": "Urgh... Por que me serviram tanto? Eu<n>\npedi para colocarem menos macarrão."
         },
         {
             "name": "Biwa Hayahide",
@@ -223,7 +224,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Com certeza não... Ugh,\nnunca mais<n>vou comer lá."
+            "text": "Com certeza não... Ugh,\nnunca mais vou<n>comer lá."
         },
         {
             "name": "Biwa Hayahide",
@@ -231,7 +232,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Eu estava esperando que<n>\npudéssemos voltar lá algum dia."
+            "text": "Eu estava esperando que\npudéssemos<n>voltar lá algum dia."
         },
         {
             "name": "Narita Taishin",
@@ -243,7 +244,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Você acredita nesse meu jeito<n>irritante?\nOu, melhor dizendo, no que<n>você chama\nde \"ser uma pedra no<n>seu sapato\"?"
+            "text": "Você acredita nesse meu jeito irritante?<n>\nOu, melhor dizendo, no que você chama<n>\nde \"ser uma pedra no seu sapato\"?"
         },
         {
             "name": "Narita Taishin",
@@ -274,7 +275,7 @@
             "text": "(\"Confiança\", hein?)"
         },
         {
-            "text": "Naquela noite, sob a agradável\nbrisa<n>primaveril, um leve sorriso\nsurge no<n>rosto de Narita Taishin."
+            "text": "Naquela noite, sob a agradável brisa<n>primaveril,\num leve sorriso surge no<n>rosto de Narita Taishin."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -20,11 +21,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Eu tô sempre causando dor\nde<n>cabeça e atrapalhando as\noutras por<n>causa do meu azar..."
+            "text": "Eu tô sempre causando dor de cabeça e<n>\natrapalhando as outras por causa do<n>meu azar..."
         },
         {
             "name": "Rice Shower",
-            "text": "Eu queria fazer algo para ajudar\nelas<n>em vez disso, então tô\npraticando<n>torcer por elas...",
+            "text": "Eu queria fazer algo para ajudar elas em<n>vez\ndisso, então tô praticando torcer<n>por elas...",
             "choice_data_list": [
                 "A sua torcida fará toda a diferença."
             ]

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Flashy Part-Timer",
-            "text": "Huh? Morning shift again today,<n>Ines?\nI feel like I see you all the time<n>lately."
+            "text": "Huh? Morning shift again today, Ines?\nI<n>feel like I see you all the time lately."
         },
         {
             "name": "Flashy Part-Timer",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Hehe, yep! I've started\nanother<n>part-time job."
+            "text": "Hehe, yep! I've started another<n>part-time job."
         },
         {
             "name": "Ines Fujin",
-            "text": "Ah, darn it. I've gotta get to\nclass!<n>Let's chat again next\ntime we have a<n>shift together!"
+            "text": "Ah, darn it. I've gotta get to class! Let's<n>chat\nagain next time we have a shift<n>together!"
         },
         {
             "name": "Flashy Part-Timer",
@@ -30,18 +31,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "She has a bleak expression\non her<n>face, and her lap time\nreflects her<n>shortness of breath."
+            "text": "She has a bleak expression on her face,<n>and\nher lap time reflects her shortness of<n>breath."
         },
         {
             "name": "Monólogo",
-            "text": "It's a mediocre time—a far cry from<n>\nher personal best. Attempting to<n>\nsuppress her natural instincts has<n>\ncaused her form to become rigid...",
+            "text": "It's a mediocre time—a far cry from her<n>personal\nbest. Attempting to suppress<n>her natural\ninstincts has caused her form<n>to become rigid...",
             "choice_data_list": [
                 "(She's in a bit of a slump...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "If she doesn't break out of this rut<n>\nsoon, it might have serious<n>implications\nfor her future<n>performances.",
+            "text": "If she doesn't break out of this rut\nsoon,<n>it might have serious implications\nfor her<n>future performances.",
             "choice_data_list": [
                 "Listen, Ines...",
                 "Listen, Ines..."
@@ -60,11 +61,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "I've been striving to help Ines<n>\ndevelop a new running style because<n>\nI believed that was the best way\nto<n>address her stamina issues."
+            "text": "I've been striving to help Ines develop a<n>new\nrunning style because I believed<n>that was\nthe best way to address her<n>stamina issues."
         },
         {
             "name": "Monólogo",
-            "text": "But if taking on that challenge\nis just<n>causing more issues for\nher, we<n>might be better off going\nback to her<n>original running style.",
+            "text": "But if taking on that challenge is just<n>causing\nmore issues for her, we might be<n>better off\ngoing back to her original<n>running style.",
             "choice_data_list": [
                 "Don't forget I'm here to support you.",
                 "Don't forget I'm here to support you."
@@ -72,19 +73,19 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "I'm fine, I'm fine! Rather than<n>worrying, I\nwant you to sit back and<n>expect big things!"
+            "text": "I'm fine, I'm fine! Rather than worrying, I<n>\nwant you to sit back and expect big<n>things!"
         },
         {
             "name": "Ines Fujin",
-            "text": "I want to show my family that I'll<n>\nalways be brimming with energy,\nno<n>matter how tough the race!"
+            "text": "I want to show my family that I'll\nalways<n>be brimming with energy,\nno matter how<n>tough the race!"
         },
         {
             "name": "Ines Fujin",
-            "text": "...Because I know those\ntwo will be<n>watching."
+            "text": "...Because I know those two will be<n>watching."
         },
         {
             "name": "Monólogo",
-            "text": "The day of the Kikuka Sho has<n>arrived.\nInes Fujin has her eyes<n>tightly shut,\nas if trying to suppress<n>her excitement."
+            "text": "The day of the Kikuka Sho has arrived.<n>\nInes Fujin has her eyes tightly shut, as\nif<n>trying to suppress her excitement."
         },
         {
             "name": "Ines Fujin",
@@ -96,15 +97,15 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh—someone's calling me!\nHuh? But<n>this number is..."
+            "text": "Oh—someone's calling me!\nHuh? But this<n>number is..."
         },
         {
             "name": "Shift Supervisor",
-            "text": "Hello? Is this Ines Fujin?\nWhere are<n>you at the moment?"
+            "text": "Hello? Is this Ines Fujin?\nWhere are you<n>at the moment?"
         },
         {
             "name": "Shift Supervisor",
-            "text": "As it's your first day working with us,<n>\nI wanted to give you a quick rundown<n>\nof your duties. But you didn't show<n>\nup to the assigned meeting place."
+            "text": "As it's your first day working with us, I<n>wanted to\ngive you a quick rundown of<n>your duties. But you\ndidn't show up to<n>the assigned meeting place."
         },
         {
             "name": "Ines Fujin",
@@ -116,7 +117,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "I-I'm so sorry! I'm sorry! I'm sorry!<n>I'm—",
+            "text": "I-I'm so sorry! I'm sorry! I'm sorry! I'm—",
             "choice_data_list": [
                 "Pass me the phone!"
             ]
@@ -127,18 +128,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ines Fujin's face suddenly turns<n>\npale before my eyes, so I take\nthe<n>phone and speak for her."
+            "text": "Ines Fujin's face suddenly turns pale<n>before my\neyes, so I take the phone and<n>speak for her."
         },
         {
             "name": "Monólogo",
-            "text": "In short, she accidentally scheduled\na<n>shift at her new part-time job\nthat<n>overlaps with the race.",
+            "text": "In short, she accidentally scheduled a<n>shift at her\nnew part-time job that<n>overlaps with the race.",
             "choice_data_list": [
                 "(That's not like her at all...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "After apologizing profusely, we're<n>\nable to settle the matter without it<n>\nturning into too big of an incident."
+            "text": "After apologizing profusely, we're\nable<n>to settle the matter without it\nturning<n>into too big of an incident."
         },
         {
             "name": "Ines Fujin",
@@ -149,7 +150,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Nothing like this has\never happened<n>before...",
+            "text": "Nothing like this has ever happened<n>before...",
             "choice_data_list": [
                 "It's fine, so just relax."
             ]
@@ -179,7 +180,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I follow behind her as she\nhurries out<n>of the waiting room."
+            "text": "I follow behind her as she\nhurries out of<n>the waiting room."
         },
         {
             "name": "Monólogo",

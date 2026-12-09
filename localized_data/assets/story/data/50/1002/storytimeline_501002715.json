@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "A brisa está tão refrescante, e\nnão<n>tem mais ninguém na pista."
+            "text": "A brisa está tão refrescante, e\nnão tem<n>mais ninguém na pista."
         },
         {
             "name": "Silence Suzuka",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Tudo bem se eu continuar\ncorrendo<n>um pouquinho?",
+            "text": "Tudo bem se eu continuar\ncorrendo um<n>pouquinho?",
             "choice_data_list": [
                 "Vá apreciar o cenário noturno.",
                 "Já está quase na hora do\ntoque de recolher, sabia?",
@@ -35,7 +36,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Tudo bem se eu continuar\ncorrendo<n>um pouquinho?",
+            "text": "Tudo bem se eu continuar\ncorrendo um<n>pouquinho?",
             "choice_data_list": [
                 "Vá apreciar o cenário noturno.",
                 "Já está quase na hora do\ntoque de recolher, sabia?",

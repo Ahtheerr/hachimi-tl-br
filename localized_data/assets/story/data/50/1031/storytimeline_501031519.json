@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Little Sister A",
-            "text": "\"I was out with my friend, so I was\na<n>little late getting home. That's all!\""
+            "text": "\"I was out with my friend, so I was a\nlittle<n>late getting home. That's all!\""
         },
         {
             "name": "Ines Fujin",
-            "text": "In that case, you should have said<n>\nwhat time you were going to get<n>home.\nYou shouldn't make Mom<n>worry!"
+            "text": "In that case, you should have said\nwhat<n>time you were going to get\nhome. You<n>shouldn't make Mom worry!"
         },
         {
             "name": "Little Sister A",
@@ -22,15 +23,15 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "<i>Sigh...</i> I really should\nhave kept my<n>cool there..."
+            "text": "<i>Sigh...</i> I really should have kept my cool<n>there..."
         },
         {
             "name": "Ines Fujin",
-            "text": "What good is it if even\nI get worked<n>up... Ugh."
+            "text": "What good is it if even I get worked<n>up... Ugh."
         },
         {
             "name": "Monólogo",
-            "text": "Ashamed of her blunder,\nInes Fujin<n>falls into a funk."
+            "text": "Ashamed of her blunder,\nInes Fujin falls<n>into a funk."
         }
     ]
 }

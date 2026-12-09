@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Whatcha think? Isn't Shishimai all<n>shiny and\nsparklin'? I spent hours<n>polishin' them up!",
+            "text": "Whatcha think? Isn't Shishimai all shiny<n>and\nsparklin'? I spent hours polishin'<n>them up!",
             "choice_data_list": [
                 "And what about your training?"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Monologue",
-            "text": "I warn Shinko Windy to not get so<n>absorbed\nin things that she misses<n>her training."
+            "text": "I warn Shinko Windy to not get so<n>absorbed\nin things that she misses her<n>training."
         }
     ]
 }

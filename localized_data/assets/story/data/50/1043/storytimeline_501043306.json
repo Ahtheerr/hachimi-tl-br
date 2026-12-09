@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Shinko Windy manages an<n>\nimpressive performance that\nexceeds<n>expectations. However..."
+            "text": "Shinko Windy manages an\nimpressive<n>performance that\nexceeds expectations.<n>However..."
         },
         {
             "name": "Shinko Windy",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Spectator A",
-            "text": "Well, I guess it wasn't too bad. A bit<n>\nboring when she doesn't bite anyone<n>\nthough. What happened to her<n>comedy act?"
+            "text": "Well, I guess it wasn't too bad. A bit<n>boring\nwhen she doesn't bite anyone<n>though.\nWhat happened to her comedy<n>act?"
         },
         {
             "name": "Spectator B",
-            "text": "Phew... I'm so relieved that\nnobody<n>got bitten... If she pulled\nthat kind of<n>thing during the race,\nit could have led<n>to a big accident."
+            "text": "Phew... I'm so relieved that nobody got<n>\nbitten... If she pulled that kind of thing<n>during\nthe race, it could have led to a<n>big accident."
         },
         {
             "name": "Spectator C",
-            "text": "I was really hoping that race\nwould be<n>a rare spectacle, but she\njust ran like<n>normal... Ahahaha!",
+            "text": "I was really hoping that race\nwould be a<n>rare spectacle, but she\njust ran like<n>normal... Ahahaha!",
             "choice_data_list": [
                 "..."
             ]
@@ -45,50 +46,50 @@
         },
         {
             "name": "Windy Fan",
-            "text": "But her running was so amazing.\nI<n>really wanted to shower her\nwith<n>more cheers and applause..."
+            "text": "But her running was so amazing. I really<n>wanted\nto shower her with more cheers<n>and applause..."
         },
         {
             "name": "Monologue",
-            "text": "Glancing over at the source of that<n>last\ncomment, I see a woman<n>clutching a\nShinko Windy plushie<n>close to her chest.",
+            "text": "Glancing over at the source of that last<n>\ncomment, I see a woman clutching a<n>\nShinko Windy plushie close to her chest.",
             "choice_data_list": [
                 "(So Windy does have some fans out there...)"
             ]
         },
         {
             "name": "Windy Fan",
-            "text": "I don't think you're a comedy act\nat<n>all, Windy... You were incredible..."
+            "text": "I don't think you're a comedy act at\nall,<n>Windy... You were incredible..."
         },
         {
             "name": "Umamusume A",
-            "text": "Gee... Seems everyone's really<n>pinned\nWindy as some kind of clown,<n>huh?"
+            "text": "Gee... Seems everyone's really pinned<n>\nWindy as some kind of clown, huh?"
         },
         {
             "name": "Umamusume B",
-            "text": "It's like nobody actually cares\nhow<n>she runs—they just love\nseeing her<n>cause havoc..."
+            "text": "It's like nobody actually cares how she<n>\nruns—they just love seeing her cause<n>havoc..."
         },
         {
             "name": "Biko Pegasus",
-            "text": "That's not fair... Windy is a\nreally<n>great racer who puts\ncare into herself<n>and her form!"
+            "text": "That's not fair... Windy is a really great<n>racer\nwho puts care into herself and her<n>form!"
         },
         {
             "name": "Biko Pegasus",
-            "text": "And she's improved so much\nsince<n>the last time I saw her..."
+            "text": "And she's improved so much\nsince the<n>last time I saw her..."
         },
         {
             "name": "Biko Pegasus",
-            "text": "She's full of drive! When she\nsays<n>she wants to win and show\noff her<n>skills, she really means it!"
+            "text": "She's full of drive! When she says she<n>wants to\nwin and show off her skills, she<n>really means it!"
         },
         {
             "name": "Biko Pegasus",
-            "text": "And she pulled it off today, even<n>\namong such an unpleasant crowd."
+            "text": "And she pulled it off today, even\namong<n>such an unpleasant crowd."
         },
         {
             "name": "Biko Pegasus",
-            "text": "...Meanwhile here I am,\non the verge<n>of giving up."
+            "text": "...Meanwhile here I am,\non the verge of<n>giving up."
         },
         {
             "name": "Biko Pegasus",
-            "text": "Those people said so many\nmean<n>things to her... And yet..."
+            "text": "Those people said so many\nmean things<n>to her... And yet..."
         },
         {
             "name": "Biko Pegasus",
@@ -96,7 +97,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Phew... I managed to hold\nmyself<n>back again today!",
+            "text": "Phew... I managed to hold\nmyself back<n>again today!",
             "choice_data_list": [
                 "You were great!",
                 "You were great!"
@@ -104,7 +105,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Heh, I know that. You\ndon't gotta<n>spell it out.",
+            "text": "Heh, I know that. You don't gotta spell<n>it out.",
             "choice_data_list": [
                 "Didn't you feel like waving to the crowd?"
             ]
@@ -122,11 +123,11 @@
         },
         {
             "name": "Monologue",
-            "text": "I see a fierce determination in her<n>eyes. It\nseems she's set on<n>redeeming herself first."
+            "text": "I see a fierce determination in her eyes.<n>It\nseems she's set on redeeming herself<n>first."
         },
         {
             "name": "Shinko Windy",
-            "text": "Nobody sees my strength right\nnow,<n>so if I try to interact with the\ncrowd,<n>they'll just make fun of me.",
+            "text": "Nobody sees my strength right\nnow, so if<n>I try to interact with the\ncrowd, they'll<n>just make fun of me.",
             "choice_data_list": [
                 "You've got a point..."
             ]
@@ -145,11 +146,11 @@
         },
         {
             "name": "Monologue",
-            "text": "Patience... If she's willing to be<n>patient,\nthen instead of rushing for a<n>big win in a\nG1 race, it might be better<n>for us to choose\na race that'll let her<n>showcase her skills."
+            "text": "Patience... If she's willing to be patient,<n>\nthen instead of rushing for a big win in a<n>\nG1 race, it might be better for us to<n>choose\na race that'll let her showcase<n>her skills."
         },
         {
             "name": "Monologue",
-            "text": "We can focus on training for the time<n>\nbeing, and then take on bigger races<n>\nonce the new year begins. In which<n>\ncase, our next race shouldn't be a<n>G1.",
+            "text": "We can focus on training for the time<n>\nbeing, and then take on bigger races<n>\nonce the new year begins. In which\ncase,<n>our next race shouldn't be a G1.",
             "choice_data_list": [
                 "So about your next race..."
             ]
@@ -163,23 +164,23 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Hrrm, the Tokai Stakes, huh? I hear<n>\nthere's a bunch of tasty food in Aichi.<n>♪"
+            "text": "Hrrm, the Tokai Stakes, huh? I hear<n>\nthere's a bunch of tasty food in Aichi. ♪"
         },
         {
             "name": "Shinko Windy",
-            "text": "Fine by me. I trust that my\ndiabolical<n>strategist has some\nsort of plan in the<n>works."
+            "text": "Fine by me. I trust that my diabolical<n>\nstrategist has some sort of plan in the<n>works."
         },
         {
             "name": "Shinko Windy",
-            "text": "All I gotta do is knock it outta the<n>park!"
+            "text": "All I gotta do is knock it outta the park!"
         },
         {
             "name": "Monologue",
-            "text": "Even though she displayed some\nfine<n>running today, it's hardly done<n>\nanything to better her reputation."
+            "text": "Even though she displayed some\nfine<n>running today, it's hardly done\nanything<n>to better her reputation."
         },
         {
             "name": "Monologue",
-            "text": "Regardless, she continues to rise\nto<n>the challenge. For now, we\ndecide to<n>return to summer camp."
+            "text": "Regardless, she continues to rise\nto the<n>challenge. For now, we\ndecide to return<n>to summer camp."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "King Halo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Espectador Animado",
-            "text": "Cara, essa corrida foi incrível!<n>Finalmente\nconsegui ver a Seiun Sky<n>e a Special Week!"
+            "text": "Cara, essa corrida foi incrível!<n>Finalmente\nconsegui ver a Seiun Sky e a<n>Special Week!"
         },
         {
             "name": "Espectador Animado",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Espectador Inquieto",
-            "text": "Sim! Aposto que elas vão para o<n>Tenno\nSho de primavera, não acha?<n>Ou quem\nsabe até as veremos na<n>Arima Kinen!"
+            "text": "Sim! Aposto que elas vão para o Tenno<n>\nSho de primavera, não acha? Ou quem<n>\nsabe até as veremos na Arima Kinen!"
         },
         {
             "name": "Espectador Inquieto",
-            "text": "De qualquer forma, estou muito<n>ansioso\npara ver o que elas farão no<n>ano que vem!\nAs duas com certeza<n>têm minha torcida!"
+            "text": "De qualquer forma, estou muito ansioso<n>\npara ver o que elas farão no ano que<n>vem!\nAs duas com certeza têm minha<n>torcida!"
         },
         {
             "name": "King Halo",
@@ -65,7 +66,7 @@
         },
         {
             "name": "King Halo",
-            "text": "No fim das contas, a minha mãe<n>estava certa."
+            "text": "No fim das contas, a minha mãe estava<n>certa."
         },
         {
             "name": "King Halo",
@@ -97,7 +98,7 @@
         },
         {
             "name": "Kawakami Princess",
-            "text": "Eu vim te apoiar! Você foi<n>\nsimplesmente maravilhosa lá!"
+            "text": "Eu vim te apoiar! Você foi\nsimplesmente<n>maravilhosa lá!"
         },
         {
             "name": "Kawakami Princess",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Kawakami Princess",
-            "text": "Como você continua correndo com<n>essa\npostura linda, não importa o que<n>aconteça!\nEu simplesmente amo ver<n>você correr!"
+            "text": "Como você continua correndo com essa<n>\npostura linda, não importa o que<n>aconteça!\nEu simplesmente amo ver<n>você correr!"
         },
         {
             "name": "King Halo",
@@ -123,8 +124,8 @@
             "name": "King Halo",
             "text": "Vocês todas me viram...",
             "choice_data_list": [
-                "Afinal, as pessoas estavam\nolhando para você.",
-                "Afinal, as pessoas estavam\nolhando para você."
+                "Afinal, as pessoas estavam olhando para você.",
+                "Afinal, as pessoas estavam olhando para você."
             ]
         },
         {
@@ -132,14 +133,14 @@
             "text": "..."
         },
         {
-            "text": "Mesmo com essa derrota, os olhos<n>\nainda estão voltados para a King<n>Halo.",
+            "text": "Mesmo com essa derrota, os olhos\nainda<n>estão voltados para a King Halo.",
             "choice_data_list": [
                 "Eu sei porque estive te\nobservando o tempo todo.",
                 "Eu sei porque estive te\nobservando o tempo todo."
             ]
         },
         {
-            "text": "Não importa o quanto as coisas<n>possam\nser frustrantes, não importa<n>o quanto as\npessoas possam ficar<n>chocadas com ela..."
+            "text": "Não importa o quanto as coisas possam<n>\nser frustrantes, não importa o quanto as<n>\npessoas possam ficar chocadas com<n>ela..."
         },
         {
             "text": "Mesmo que suas conquistas\nnão<n>satisfaçam sua mãe...",
@@ -153,14 +154,14 @@
             "text": "..."
         },
         {
-            "text": "Mesmo que a vida lance sobre ela<n>inúmeros\nmomentos de partir o<n>coração, ela se\nerguerá e seguirá em<n>frente. Ela é uma\nUmamusume tenaz<n>que merece ser admirada."
+            "text": "Mesmo que a vida lance sobre ela<n>inúmeros\nmomentos de partir o coração,<n>ela se\nerguerá e seguirá em frente. Ela é<n>uma\nUmamusume tenaz que merece ser<n>admirada."
         },
         {
             "text": "Seu talento e charme são<n>\ncompletamente diferentes dos de\nsua<n>mãe. É isso que a torna única."
         },
         {
             "name": "King Halo",
-            "text": "Céus... Você está zombando de\nmim<n>ao continuar repetindo isso?",
+            "text": "Céus... Você está zombando de\nmim ao<n>continuar repetindo isso?",
             "choice_data_list": [
                 "Vou dizer isso de novo e de\nnovo—você é de primeira classe.",
                 "Vou dizer isso de novo e de\nnovo—você é de primeira classe."
@@ -196,7 +197,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Sério... Não é nem um pouco<n>elegante..."
+            "text": "Sério... Não é nem um pouco elegante..."
         },
         {
             "name": "King Halo",
@@ -221,14 +222,14 @@
             "text": "...Bem, pode falar agora."
         },
         {
-            "text": "Mas ela não é igual à sua mãe.\nHá<n>lugares diferentes onde\no potencial<n>dela pode brilhar."
+            "text": "Mas ela não é igual à sua mãe. Há<n>lugares\ndiferentes onde o potencial dela<n>pode brilhar."
         },
         {
             "name": "King Halo",
             "text": "Estou pronta para ouvir."
         },
         {
-            "text": "Ela me olha intensamente,<n>esperando.",
+            "text": "Ela me olha intensamente, esperando.",
             "choice_data_list": [
                 "Pare de tentar chamar a atenção da sua mãe."
             ]
@@ -239,7 +240,7 @@
         },
         {
             "name": "King Halo",
-            "text": "É <i>com isso</i> que você quer que eu<n>pare?"
+            "text": "É <i>com isso</i> que você quer que eu pare?"
         },
         {
             "name": "King Halo",
@@ -247,7 +248,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Não vai me dizer para parar de correr<n>\nem corridas que eu não posso vencer<n>\ne focar naquilo em que sou boa?",
+            "text": "Não vai me dizer para parar de correr<n>\nem corridas que eu não posso vencer\ne<n>focar naquilo em que sou boa?",
             "choice_data_list": [
                 "Não. Eu quero que você seja de\nprimeira classe do seu próprio jeito."
             ]
@@ -257,11 +258,11 @@
             "text": "Do meu próprio jeito..."
         },
         {
-            "text": "A King Halo não deveria estar<n>\ntentando seguir os passos de outra<n>\npessoa, e não deveria estar correndo<n>\natrás da aprovação de ninguém."
+            "text": "A King Halo não deveria estar tentando<n>seguir\nos passos de outra pessoa, e não<n>deveria estar\ncorrendo atrás da<n>aprovação de ninguém."
         },
         {
             "name": "King Halo",
-            "text": "Tem certeza? Não tem problema<n>mesmo\neu fazer as coisas do jeito<n>que eu quero?",
+            "text": "Tem certeza? Não tem problema mesmo<n>\neu fazer as coisas do jeito que eu quero?",
             "choice_data_list": [
                 "Com certeza. Siga o seu próprio caminho.",
                 "Com certeza. Siga o seu próprio caminho."
@@ -272,7 +273,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu não deveria ser de primeira\nclasse<n>pelos outros. Eu deveria ser\nde<n>primeira classe por mim mesma..."
+            "text": "Eu não deveria ser de primeira\nclasse<n>pelos outros. Eu deveria ser\nde primeira<n>classe por mim mesma..."
         },
         {
             "name": "King Halo",

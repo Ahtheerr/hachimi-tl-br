@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,22 +11,22 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh, I beg your pardon.\nThat was rude<n>of me...",
+            "text": "Oh, I beg your pardon. That was rude of<n>me...",
             "choice_data_list": [
                 "Are you tired?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "I'm fine. This is nothing I can't<n>handle."
+            "text": "I'm fine. This is nothing I can't handle."
         },
         {
             "name": "Grass Wonder",
-            "text": "It is just one more barrier I must<n>\novercome... if I'm to make it to the<n>top."
+            "text": "It is just one more barrier I must<n>\novercome... if I'm to make it to the top."
         },
         {
             "name": "Monólogo",
-            "text": "Despite what she says, Grass<n>Wonder is\nvisibly exhausted. I may<n>have to adjust\nher racing schedule<n>for the near future."
+            "text": "Despite what she says, Grass Wonder is<n>\nvisibly exhausted. I may have to adjust<n>\nher racing schedule for the near future."
         }
     ]
 }

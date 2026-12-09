@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "O acampamento de verão começa<n>\nhoje. A Haru Urara está..."
+            "text": "O acampamento de verão\ncomeça hoje.<n>A Haru Urara está..."
         },
         {
             "name": "Haru Urara",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Então vem logo, vamos correr\ne<n>começar o meu treino!",
+            "text": "Então vem logo, vamos correr\ne começar<n>o meu treino!",
             "choice_data_list": [
                 "Bom, parece que <i>alguém</i> já\nestá pronta para começar!",
                 "Bom, parece que <i>alguém</i> já\nestá pronta para começar!"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Isso aí! Eu tenho que treinar um<n>montão!"
+            "text": "Isso aí! Eu tenho que treinar um montão!"
         },
         {
             "name": "Haru Urara",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Se eu fizer isso, então com certeza<n>vou\nganhar! Então vamos colocar a<n>mão na massa!"
+            "text": "Se eu fizer isso, então com certeza vou<n>\nganhar! Então vamos colocar a mão na<n>massa!"
         },
         {
             "name": "Monólogo",

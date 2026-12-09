@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
-            "text": "Então esse foi o fim do acampamento<n>\nde verão... Acho que foi tudo bem."
+            "text": "Então esse foi o fim do acampamento\nde<n>verão... Acho que foi tudo bem."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O fim do verão significa que o\noutono<n>já está logo ali. E você\nsabe o que<n>isso quer dizer...",
+            "text": "O fim do verão significa que o outono já<n>está\nlogo ali. E você sabe o que isso<n>quer dizer...",
             "choice_data_list": [
                 "O Shuka Sho.",
                 "O Shuka Sho."
@@ -14,7 +15,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Isso, exatamente. E eu\ntenho contas<n>a acertar..."
+            "text": "Isso, exatamente. E eu tenho contas a<n>acertar..."
         },
         {
             "name": "Daiwa Scarlet",

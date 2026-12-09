@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Maruzensky",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Mas eu queria muito ficar em\nprimeiro<n>por todas as alunas mais\nnovas que<n>vieram me assistir."
+            "text": "Mas eu queria muito ficar em primeiro<n>por todas\nas alunas mais novas que<n>vieram me assistir."
         },
         {
             "name": "Maruzensky",
-            "text": "Acho que ainda tenho um\nbom<n>caminho pela frente...",
+            "text": "Acho que ainda tenho um\nbom caminho<n>pela frente...",
             "choice_data_list": [
                 "Não foi uma atuação ruim de jeito nenhum.",
                 "Vamos voltar aos trilhos!"
@@ -22,15 +23,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ugh, mas eu não devia estar<n>\ndeixando você preocupado."
+            "text": "Ugh, mas eu não devia estar\ndeixando<n>você preocupado."
         },
         {
             "name": "Maruzensky",
-            "text": "Certo! Da próxima vez, vou botar no<n>\nvolume onze, manter o ritmo e<n><i>vencer!</i>"
+            "text": "Certo! Da próxima vez, vou botar no<n>\nvolume onze, manter o ritmo e <i>vencer!</i>"
         },
         {
             "name": "Maruzensky",
-            "text": "Perder o tempo todo definitivamente<n>\nnão é a minha praia!"
+            "text": "Perder o tempo todo\ndefinitivamente<n>não é a minha praia!"
         },
         {
             "name": "Maruzensky",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Acompanho Maruzensky em um<n>passeio de\ncarro pela costa até ela se<n>sentir melhor."
+            "text": "Acompanho Maruzensky em um passeio<n>de\ncarro pela costa até ela se sentir<n>melhor."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Fuji Kiseki",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A plateia não se impressionou nem<n>um\npouco com a minha atuação<n>naquele dia..."
+            "text": "A plateia não se impressionou nem um<n>\npouco com a minha atuação naquele<n>dia..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "O resultado da corrida de hoje me faz<n>\nsentir exatamente como eu me senti<n>na\népoca... Eu não consegui entreter<n>ninguém!"
+            "text": "O resultado da corrida de hoje me faz<n>\nsentir exatamente como eu me senti na<n>\népoca... Eu não consegui entreter<n>ninguém!"
         },
         {
             "name": "Fuji Kiseki",
@@ -30,7 +31,7 @@
             "choice_data_list": [
                 "Todo mundo acredita em você, inclusive eu.",
                 "Todo mundo acredita em você, inclusive eu.",
-                "É isso aí! Vamos continuar\nseguindo em frente!"
+                "É isso aí! Vamos continuar seguindo em frente!"
             ]
         },
         {
@@ -39,15 +40,15 @@
             "choice_data_list": [
                 "Todo mundo acredita em você, inclusive eu.",
                 "Todo mundo acredita em você, inclusive eu.",
-                "É isso aí! Vamos continuar\nseguindo em frente!"
+                "É isso aí! Vamos continuar seguindo em frente!"
             ]
         },
         {
             "name": "Fuji Kiseki",
             "text": "Acreditam mesmo?",
             "choice_data_list": [
-                "É claro. Você não ouviu\neles torcendo por você?",
-                "É claro. Você não ouviu\neles torcendo por você?"
+                "É claro. Você não ouviu eles torcendo por você?",
+                "É claro. Você não ouviu eles torcendo por você?"
             ]
         },
         {
@@ -56,11 +57,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E enquanto eu tiver pelo menos uma<n>\npessoa que acredite em mim, eu<n>\nposso correr até os confins da Terra!"
+            "text": "E enquanto eu tiver pelo menos uma<n>\npessoa que acredite em mim, eu\nposso<n>correr até os confins da Terra!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E muito obrigada a <i>você</i>\npor acreditar<n>em mim!"
+            "text": "E muito obrigada a <i>você</i> por acreditar<n>em mim!"
         },
         {
             "name": "Fuji Kiseki",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Vou vencer a minha próxima corrida e<n>\nmostrar a todos o quanto eu os<n>aprecio!"
+            "text": "Vou vencer a minha próxima corrida e<n>\nmostrar a todos o quanto eu os aprecio!"
         }
     ]
 }

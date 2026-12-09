@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
-            "text": "Finalmente chegou aquela\népoca do<n>ano de novo!",
+            "text": "Finalmente chegou aquela\népoca do ano<n>de novo!",
             "choice_data_list": [
                 "Você parece bastante\nmotivada este ano também!",
                 "Você parece bastante\nmotivada este ano também!"
@@ -17,18 +18,18 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Agora que conquistei a Tenno Sho de<n>\nPrimavera, meu desejo de vencer\nas<n>edições de Primavera e Outono\nem<n>sequência ficou ainda mais forte!"
+            "text": "Agora que conquistei a Tenno Sho de<n>Primavera,\nmeu desejo de vencer as<n>edições de Primavera\ne Outono em<n>sequência ficou ainda mais forte!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Vou aprimorar minhas habilidades<n>\nainda mais neste acampamento de<n>\nverão para conquistar uma vitória<n>\nespetacular para a família Mejiro!",
+            "text": "Vou aprimorar minhas habilidades ainda<n>mais\nneste acampamento de verão para<n>conquistar\numa vitória espetacular para<n>a família Mejiro!",
             "choice_data_list": [
                 "Farei tudo o que puder para apoiar você!"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Muito obrigada. Farei o que for<n>\npreciso. Não importa o quão\nrigoroso<n>seja seu treinamento!"
+            "text": "Muito obrigada. Farei o que for preciso.<n>Não\nimporta o quão rigoroso seja seu<n>treinamento!"
         },
         {
             "name": "Mejiro McQueen",
@@ -36,7 +37,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen e eu começamos<n>juntos\nnosso último acampamento de<n>verão!"
+            "text": "Mejiro McQueen e eu começamos juntos<n>\nnosso último acampamento de verão!"
         }
     ]
 }

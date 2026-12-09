@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Shinko Windy",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "(Grrraaar! Outta my way!\nNobody runs<n>in front of Windy!)"
+            "text": "(Grrraaar! Outta my way!\nNobody runs in<n>front of Windy!)"
         },
         {
             "name": "Shinko Windy",
-            "text": "Rwaaar! I said get outta\nthe way or<n>I'mma bite—"
+            "text": "Rwaaar! I said get outta the way or<n>I'mma bite—"
         },
         {
             "name": "Shinko Windy",
@@ -26,14 +27,14 @@
         },
         {
             "name": "Spectator A",
-            "text": "Wooow! Shinko Windy\nran an honest<n>race today.",
+            "text": "Wooow! Shinko Windy ran an honest<n>race today.",
             "choice_data_list": [
                 "(Yes, this is progress!)"
             ]
         },
         {
             "name": "Monologue",
-            "text": "She's running with so much more<n>power\nand fluidity compared to her<n>debut race.\nHer training has started to<n>bear fruit."
+            "text": "She's running with so much more power<n>\nand fluidity compared to her debut race.<n>\nHer training has started to bear fruit."
         },
         {
             "name": "Shinko Windy",
@@ -41,11 +42,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "There ain't nothin' I can't\ndo when I<n>actually try!"
+            "text": "There ain't nothin' I can't do when I<n>actually try!"
         },
         {
             "name": "Spectator B",
-            "text": "Is it just me, or did the other\nathletes<n>seem a little... off? Like\nthey were all<n>running scared?"
+            "text": "Is it just me, or did the other athletes<n>seem a\nlittle... off? Like they were all<n>running scared?"
         },
         {
             "name": "Shinko Windy",
@@ -53,11 +54,11 @@
         },
         {
             "name": "Spectator A",
-            "text": "Yeah, I noticed that too. If you\nask me,<n>that's probably the\nonly reason she<n>did so well..."
+            "text": "Yeah, I noticed that too. If you ask me,<n>that's\nprobably the only reason she did<n>so well..."
         },
         {
             "name": "Spectator B",
-            "text": "Hey, I know I'd be watching\n<i>my</i> back<n>if I thought someone\nwas going to<n>bite me! Ahahaha!"
+            "text": "Hey, I know I'd be watching <i>my</i> back if I<n>thought\nsomeone was going to bite me!<n>Ahahaha!"
         },
         {
             "name": "Shinko Windy",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Spectator A",
-            "text": "Very true... Wait a second. Didn't she<n>\nlook like she was about to bite<n>someone\ncoming around that last<n>corner?"
+            "text": "Very true... Wait a second. Didn't she<n>\nlook like she was about to bite someone<n>\ncoming around that last corner?"
         },
         {
             "name": "Shinko Windy",
@@ -85,11 +86,11 @@
         },
         {
             "name": "Monologue",
-            "text": "Even though Shinko Windy ran\nreally<n>well, the spectators appear<n>\npreoccupied with other things..."
+            "text": "Even though Shinko Windy ran\nreally<n>well, the spectators appear\npreoccupied<n>with other things..."
         },
         {
             "name": "Spectator C",
-            "text": "Man, I wanted to see Windy chomp<n>someone! I\nknow it's against the<n>rules and all, but..."
+            "text": "Man, I wanted to see Windy chomp<n>someone!\nI know it's against the rules<n>and all, but..."
         },
         {
             "name": "Spectator D",
@@ -104,14 +105,14 @@
         },
         {
             "name": "Monologue",
-            "text": "It looks like everyone's impressions<n>of her\nare still colored by her past<n>incident, but\nshe's definitely come a<n>long way since then.",
+            "text": "It looks like everyone's impressions of<n>her\nare still colored by her past incident,<n>but\nshe's definitely come a long way<n>since then.",
             "choice_data_list": [
                 "You did great."
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "You sure? The people in the stands<n>\ndon't seem to think so. All I heard<n>\nfrom 'em was stupid laughter.",
+            "text": "You sure? The people in the stands<n>\ndon't seem to think so. All I heard\nfrom<n>'em was stupid laughter.",
             "choice_data_list": [
                 "I think your training has really paid off."
             ]
@@ -129,11 +130,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Yeah. I controlled myself all the way<n>to\nthe finish line and didn't bite<n>anyone."
+            "text": "Yeah. I controlled myself all the way to<n>\nthe finish line and didn't bite anyone."
         },
         {
             "name": "Shinko Windy",
-            "text": "Next time, I'll make them understand<n>for\nsure—I'm not gonna bite anyone<n>ever again!"
+            "text": "Next time, I'll make them understand for<n>\nsure—I'm not gonna bite anyone ever<n>again!"
         },
         {
             "name": "Shinko Windy",
@@ -141,11 +142,11 @@
         },
         {
             "name": "Monologue",
-            "text": "If she wants to clean up her<n>reputation,\nshe'll need to take on a<n>bigger\nchallenge and come out on top."
+            "text": "If she wants to clean up her reputation,<n>\nshe'll need to take on a bigger\nchallenge<n>and come out on top."
         },
         {
             "name": "Monologue",
-            "text": "Higher-graded races are guaranteed<n>\nto have first-rate competition. Win<n>\nenough of them, and no one will be<n>\nable to claim it was a fluke again.",
+            "text": "Higher-graded races are guaranteed to<n>have\nfirst-rate competition. Win enough<n>of them, and\nno one will be able to<n>claim it was a fluke again.",
             "choice_data_list": [
                 "Should we jump straight into a G1?"
             ]
@@ -156,7 +157,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Win one of those and everyone will<n>\nsee that I'm amazing, won't they?",
+            "text": "Win one of those and everyone will\nsee<n>that I'm amazing, won't they?",
             "choice_data_list": [
                 "Exactly!",
                 "Exactly!"
@@ -164,7 +165,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Based on our schedule, the\nJapan<n>Dirt Derby seems to be\nthe best<n>option. I suggest it to her.",
+            "text": "Based on our schedule, the Japan Dirt<n>Derby\nseems to be the best option. I<n>suggest it to her.",
             "color_text_info_list": [
                 "Japan Dirt Derby"
             ]
@@ -175,11 +176,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "After I win, no one's gonna be\ncallin'<n>me a coward or a thug\nagain! This<n>bad reputation's\nticked me off for the<n>last time!"
+            "text": "After I win, no one's gonna be callin'\nme<n>a coward or a thug again! This bad<n>\nreputation's ticked me off for the last<n>time!"
         },
         {
             "name": "Shinko Windy",
-            "text": "I'll put it in the past and make a new<n>name\nfor myself as the biggest<n>bad—Wicked Windy!"
+            "text": "I'll put it in the past and make a new<n>name for\nmyself as the biggest<n>bad—Wicked Windy!"
         }
     ]
 }

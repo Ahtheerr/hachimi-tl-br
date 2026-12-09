@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(A minha perna começa a<n>\ndesmoronar depois do Kikuka Sho.)"
+            "text": "(A minha perna começa a\ndesmoronar<n>depois do Kikuka Sho.)"
         },
         {
             "name": "Admire Vega",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(Minha punição por não dar a\nela a<n>glória que ela merece...\npor não expiar<n>o meu crime.)",
+            "text": "(Minha punição por não dar a ela a<n>glória que\nela merece... por não expiar o<n>meu crime.)",
             "choice_data_list": [
                 "Aí está você, Ayabe!"
             ]
@@ -49,11 +50,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Corro rapidamente até ela. Desde\no<n>Kikuka Sho, ela recusou todas as<n>\nminhas tentativas de conversar com<n>ela."
+            "text": "Corro rapidamente até ela. Desde\no<n>Kikuka Sho, ela recusou todas as\nminhas<n>tentativas de conversar com ela."
         },
         {
             "name": "Monólogo",
-            "text": "É claro como o dia, as coisas estão<n>saindo\ndo meu controle. A Admire<n>Vega parece\ncompletamente<n>esgotada de energia.",
+            "text": "É claro como o dia, as coisas estão<n>saindo\ndo meu controle. A Admire Vega<n>parece\ncompletamente esgotada de<n>energia.",
             "choice_data_list": [
                 "Você está se esgotando!",
                 "Você está se esgotando!"
@@ -61,18 +62,18 @@
         },
         {
             "name": "Admire Vega",
-            "text": "...O que eu escolho fazer com o\nmeu<n>tempo livre é problema meu.\nContanto<n>que eu vá para os nossos\ntreinos,<n>está tudo bem, certo?",
+            "text": "...O que eu escolho fazer com o meu<n>tempo\nlivre é problema meu. Contanto<n>que eu vá\npara os nossos treinos, está<n>tudo bem, certo?",
             "choice_data_list": [
                 "Você sabe que isso não é verdade."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Assuntos da saúde dela são\na minha<n>responsabilidade, não\nimporta quando<n>o problema ocorra."
+            "text": "Assuntos da saúde dela são a\nminha<n>responsabilidade, não\nimporta quando o<n>problema ocorra."
         },
         {
             "name": "Monólogo",
-            "text": "O treinamento imprudente dela<n>apenas\npiorou os seus ossos<n>desalinhados. A\nperna esquerda dela<n>chegou ao seu limite.",
+            "text": "O treinamento imprudente dela apenas<n>\npiorou os seus ossos desalinhados. A<n>\nperna esquerda dela chegou ao seu<n>limite.",
             "choice_data_list": [
                 "Vamos voltar para que possamos te tratar—"
             ]
@@ -90,7 +91,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Você me seguiria não importa por<n>qual\ncaminho eu fosse. Não foi o que<n>você disse?"
+            "text": "Você me seguiria não importa por qual<n>\ncaminho eu fosse. Não foi o que você<n>disse?"
         },
         {
             "name": "Admire Vega",
@@ -100,13 +101,13 @@
             "name": "Admire Vega",
             "text": "Eu estou indo aonde preciso ir!",
             "choice_data_list": [
-                "Eu sei o quanto é importante que\nvocê alcance o seu objetivo.",
-                "Eu sei o quanto é importante que\nvocê alcance o seu objetivo."
+                "Eu sei o quanto é importante\nque você alcance o seu objetivo.",
+                "Eu sei o quanto é importante\nque você alcance o seu objetivo."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Eu sou o treinador dela, o que<n>significa que\nos objetivos dela são<n>os meus objetivos."
+            "text": "Eu sou o treinador dela, o que significa<n>que\nos objetivos dela são os meus<n>objetivos."
         },
         {
             "name": "Monólogo",
@@ -122,18 +123,18 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Não quero ouvir você falar\nsobre o<n>que é bom para mim!",
+            "text": "Não quero ouvir você falar\nsobre o que<n>é bom para mim!",
             "choice_data_list": [
                 "Ayabe!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ignorando os meus chamados, ela vai<n>embora.\nA julgar pela direção em que<n>ela está indo,\nacho que ela está indo<n>para as montanhas...\nmas o sol já se<n>pôs há muito tempo."
+            "text": "Ignorando os meus chamados, ela vai<n>embora.\nA julgar pela direção em que<n>ela está indo,\nacho que ela está indo<n>para as montanhas...\nmas o sol já se pôs<n>há muito tempo."
         },
         {
             "name": "Monólogo",
-            "text": "Isso realmente me leva de volta à<n>\nprimeira vez em que nos<n>conhecemos.",
+            "text": "Isso realmente me leva de volta à<n>\nprimeira vez em que nos conhecemos.",
             "choice_data_list": [
                 "Não vou perdê-la desta vez!"
             ]
@@ -164,7 +165,7 @@
         },
         {
             "name": "Narrador?",
-            "text": "Uma vitória incrível de ———! É\na ———! O<n>Hipódromo de Kyoto\nestá rugindo<n>com aplausos!"
+            "text": "Uma vitória incrível de ———! É\na ———!<n>O Hipódromo de Kyoto\nestá rugindo<n>com aplausos!"
         },
         {
             "name": "Admire Vega",
@@ -200,11 +201,11 @@
         },
         {
             "name": "???",
-            "text": "Me desculpe por ter chorado\nna Pony<n>Cup. Quando eu pensei\nque poderia<n>ser a minha última\ncorrida, fui<n>dominada pela tristeza..."
+            "text": "Me desculpe por ter chorado na Pony<n>Cup.\nQuando eu pensei que poderia ser<n>a minha\núltima corrida, fui dominada<n>pela tristeza..."
         },
         {
             "name": "???",
-            "text": "Mas a minha irmã continuou<n>correndo.\nEla continuou correndo...<n>por mim."
+            "text": "Mas a minha irmã continuou correndo.<n>\nEla continuou correndo... por mim."
         },
         {
             "text": "(Sua irmã?)"
@@ -219,7 +220,7 @@
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Fiz minha estreia na Twinkle Series<n>tudo\npor sua causa! Eu pude até<n>correr em\ncorridas G1 e na Tríplice<n>Coroa Clássica!"
+            "text": "Fiz minha estreia na Twinkle Series tudo<n>\npor sua causa! Eu pude até correr em<n>\ncorridas G1 e na Tríplice Coroa Clássica!"
         },
         {
             "name": "Irmã da Ayabe",
@@ -239,15 +240,15 @@
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Você não precisa se desculpar. Você<n>não\nme ouviu? Eu me diverti muito<n>com você."
+            "text": "Você não precisa se desculpar. Você<n>não\nme ouviu? Eu me diverti muito com<n>você."
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "E só ficou mais divertido desde\nque<n>você começou o seu ano\nclássico.<n>Afinal de contas..."
+            "text": "E só ficou mais divertido desde que<n>você\ncomeçou o seu ano clássico. Afinal<n>de contas..."
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Eu podia perceber que <i>você</i>\nestava<n>se divertindo também! Nós<n>\nestávamos nos divertindo <i>juntas!</i>"
+            "text": "Eu podia perceber que <i>você</i> estava se<n>divertindo\ntambém! Nós estávamos nos<n>divertindo <i>juntas!</i>"
         },
         {
             "name": "Admire Vega",
@@ -255,23 +256,23 @@
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Eu realmente me diverti, sabe. Eu<n>estava\nfeliz — feliz que a minha irmã<n>mais velha\npudesse se divertir tanto<n>nas corridas dela."
+            "text": "Eu realmente me diverti, sabe. Eu estava<n>\nfeliz — feliz que a minha irmã mais velha<n>\npudesse se divertir tanto nas corridas<n>dela."
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Ter a chance de correr contra\nrivais<n>como a Top Road e a Opera\nO deixou<n>meu coração acelerado."
+            "text": "Ter a chance de correr contra rivais<n>\ncomo a Top Road e a Opera O\ndeixou<n>meu coração acelerado."
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "E porque você estava correndo\npor si<n>mesma — não por culpa — eu\nme senti<n>mais feliz do que nunca."
+            "text": "E porque você estava correndo por\nsi<n>mesma — não por culpa — eu\nme senti<n>mais feliz do que nunca."
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Ayabe... A verdade é que, tudo\no que<n>você fez por mim, não\ncompensa nem<n>uma única coisa."
+            "text": "Ayabe... A verdade é que, tudo o que<n>você fez\npor mim, não compensa nem<n>uma única coisa."
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Porque, para começo de conversa,<n>\nvocê nunca fez nada de errado."
+            "text": "Porque, para começo de conversa,\nvocê<n>nunca fez nada de errado."
         },
         {
             "name": "Irmã da Ayabe",
@@ -279,7 +280,7 @@
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Isso inclui a sensação de correr na<n>grama,\na alegria de competir, os<n>momentos\nemocionantes com as<n>nossas rivais e todas\nas nossas<n>outras lembranças juntas!"
+            "text": "Isso inclui a sensação de correr na<n>grama,\na alegria de competir, os<n>momentos\nemocionantes com as nossas<n>rivais e\ntodas as nossas outras<n>lembranças juntas!"
         },
         {
             "name": "Irmã da Ayabe",
@@ -299,15 +300,15 @@
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "As nossas almas estão ligadas.<n>\nSempre foi desse jeito. Os\nnossos<n>destinos são os mesmos."
+            "text": "As nossas almas estão ligadas. Sempre<n>foi\ndesse jeito. Os nossos destinos são<n>os mesmos."
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Então, deixe-me assumir esse\nfardo.<n>A tragédia no nosso destino<n>\ndesaparecerá... junto comigo."
+            "text": "Então, deixe-me assumir esse fardo. A<n>tragédia\nno nosso destino<n>desaparecerá... junto comigo."
         },
         {
             "name": "Admire Vega",
-            "text": "E-Espera — espera aí, o\nque você<n>está dizendo?!"
+            "text": "E-Espera — espera aí, o que você está<n>dizendo?!"
         },
         {
             "name": "Admire Vega",
@@ -315,7 +316,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Você não precisa! Eu...\nEu irei no seu<n>lugar!"
+            "text": "Você não precisa! Eu... Eu irei no seu<n>lugar!"
         },
         {
             "name": "Irmã da Ayabe",
@@ -327,7 +328,7 @@
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Vamos, veja. Dê uma olhada nas<n>suas mãos."
+            "text": "Vamos, veja. Dê uma olhada nas suas<n>mãos."
         },
         {
             "name": "Admire Vega",
@@ -358,7 +359,7 @@
         },
         {
             "name": "Irmã da Ayabe",
-            "text": "Quero que você viva a vida do jeito<n>\nque você quer. Viva ao máximo!"
+            "text": "Quero que você viva a vida do jeito\nque<n>você quer. Viva ao máximo!"
         },
         {
             "name": "Irmã da Ayabe",
@@ -382,7 +383,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Encontrando a Admire Vega\nsozinha<n>e inconsciente na floresta,\neu chamo<n>uma ambulância e a\nlevo às pressas<n>para o hospital."
+            "text": "Encontrando a Admire Vega sozinha e<n>\ninconsciente na floresta, eu chamo uma<n>\nambulância e a levo às pressas para o<n>hospital."
         },
         {
             "text": "Não consigo contar quantas vezes<n>chamei\npor ela enquanto ela gemia<n>dormindo.",
@@ -391,7 +392,7 @@
             ]
         },
         {
-            "text": "Ela finalmente recupera a\nconsciência<n>e se examina."
+            "text": "Ela finalmente recupera a\nconsciência e<n>se examina."
         },
         {
             "name": "Admire Vega",
@@ -416,11 +417,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os dedos dela afundam\nno meu braço<n>até doer..."
+            "text": "Os dedos dela afundam no meu braço<n>até doer..."
         },
         {
             "name": "Monólogo",
-            "text": "Mas eu sei que não é nem uma<n>fração\nda dor que ela está sentindo<n>agora."
+            "text": "Mas eu sei que não é nem uma fração\nda<n>dor que ela está sentindo agora."
         }
     ]
 }

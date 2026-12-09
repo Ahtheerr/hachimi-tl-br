@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, enquanto observo as<n>\noutras corredoras treinarem..."
+            "text": "Certo dia, enquanto observo as\noutras<n>corredoras treinarem..."
         },
         {
             "name": "Meisho Doto",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu acalmo a Meisho Doto e explico<n>\nque não era isso que eu queria dizer."
+            "text": "Eu acalmo a Meisho Doto e explico\nque<n>não era isso que eu queria dizer."
         },
         {
             "name": "Monólogo",
@@ -26,19 +27,19 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "Eu esperava seguir o exemplo dela,<n>\nmas acho que não sou nem de\nlonge<n>boa o suficiente para copiá-la..."
+            "text": "Eu esperava seguir o exemplo dela,\nmas<n>acho que não sou nem de longe\nboa o<n>suficiente para copiá-la..."
         },
         {
             "name": "Meisho Doto",
-            "text": "Ela corre com tanta força e<n>confiança...\nEla tem tudo o que eu não<n>tenho...",
+            "text": "Ela corre com tanta força e confiança...<n>\nEla tem tudo o que eu não tenho...",
             "choice_data_list": [
-                "Você devia tentar copiar\na confiança inabalável\ndela.",
-                "Você devia tentar copiar\na energia sem limites\ndela."
+                "Você devia tentar copiar a confiança inabalável\ndela.",
+                "Você devia tentar copiar a energia sem limites\ndela."
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "Confiança... Isso é o que mais me<n>falta.",
+            "text": "Confiança... Isso é o que mais me falta.",
             "choice_data_list": [
                 "Dizem que você deve fingir até conseguir.",
                 "Dizem que você deve fingir até conseguir."
@@ -46,38 +47,38 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "Fingir até conseguir... Você acha que<n>\nfuncionaria se eu inventasse um<n>apelido\npara mim mesma como a<n>Opera tem?"
+            "text": "Fingir até conseguir... Você acha que<n>\nfuncionaria se eu inventasse um apelido<n>\npara mim mesma como a Opera tem?"
         },
         {
             "name": "Meisho Doto",
-            "text": "Se ela é a \"Soberana Centurial,\"<n>\ntalvez eu possa ser a \"Tempestade<n>\nCenturial\" ou algo assim."
+            "text": "Se ela é a \"Soberana Centurial,\" talvez<n>eu possa\nser a \"Tempestade Centurial\"<n>ou algo assim."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Hm... De fato, esse é um nome com<n>\numa sonoridade positivamente<n>soberba!"
+            "text": "Hm... De fato, esse é um nome com uma<n>\nsonoridade positivamente soberba!"
         },
         {
             "name": "Meisho Doto",
-            "text": "Hã? O-Opera O?! Você...\nvocê ouviu<n>tudo isso?"
+            "text": "Hã? O-Opera O?! Você... você ouviu<n>tudo isso?"
         },
         {
             "name": "Meisho Doto",
-            "text": "P-por favor, me ignore! Não\ntem como<n>eu estar à altura de\num nome tão<n>impressionante!"
+            "text": "P-por favor, me ignore! Não tem como<n>eu\nestar à altura de um nome tão<n>impressionante!"
         },
         {
             "name": "Monólogo",
-            "text": "Meisho Doto foge de nós com a força<n>\nde uma tempestade furiosa. Em sua<n>\npressa, ela passa por um bando<n>inteiro de\nUmamusume em<n>treinamento num instante.",
+            "text": "Meisho Doto foge de nós com a força<n>\nde uma tempestade furiosa. Em sua<n>\npressa, ela passa por um bando inteiro<n>de\nUmamusume em treinamento num<n>instante.",
             "choice_data_list": [
                 "Lá se vai a Tempestade Centurial..."
             ]
         },
         {
             "name": "T.M. Opera O",
-            "text": "O nome dela realmente fala\npor si só!<n>Haaah ha ha!"
+            "text": "O nome dela realmente\nfala por si só!<n>Haaah ha ha!"
         },
         {
             "name": "Meisho Doto",
-            "text": "...É verdade. Ela está\nsempre<n>irradiando energia."
+            "text": "...É verdade. Ela está sempre irradiando<n>energia."
         },
         {
             "name": "Meisho Doto",
@@ -112,7 +113,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Céus. Que pose excepcionalmente<n>\núnica! Parece que eu tenho\ncoisas a<n>aprender com <i>você!</i>"
+            "text": "Céus. Que pose excepcionalmente<n>única! Parece\nque eu tenho coisas a<n>aprender com <i>você!</i>"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Na volta para a academia\ncom Silence<n>Suzuka..."
+            "text": "Na volta para a academia com Silence<n>Suzuka..."
         },
         {
             "name": "Silence Suzuka",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hum, Treinador. Você poderia\npassar<n>na sala dos treinadores?",
+            "text": "Hum, Treinador. Você poderia\npassar na<n>sala dos treinadores?",
             "choice_data_list": [
                 "Claro, podemos parar no caminho."
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vou até a sala dos treinadores\ne<n>espero por ela, como pediu."
+            "text": "Vou até a sala dos treinadores\ne espero<n>por ela, como pediu."
         },
         {
             "name": "Silence Suzuka",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Um globo de neve idêntico ao que<n>Silence\nSuzuka ganhou na máquina<n>de garra\noutro dia, em cima da minha<n>mesa."
+            "text": "Um globo de neve idêntico ao que<n>\nSilence Suzuka ganhou na máquina de<n>\ngarra outro dia, em cima da minha mesa."
         },
         {
             "name": "Silence Suzuka",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "E quando você aperta este<n>\ninterruptor, ele se ilumina e a neve<n>\ngira por dentro. É muito bonito..."
+            "text": "E quando você aperta este\ninterruptor,<n>ele se ilumina e a neve\ngira por dentro. É<n>muito bonito..."
         },
         {
             "name": "Silence Suzuka",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "É como se... um peso real tivesse<n>\nsido tirado dos meus ombros."
+            "text": "É como se... um peso real tivesse\nsido<n>tirado dos meus ombros."
         },
         {
             "name": "Silence Suzuka",
@@ -113,11 +114,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu poderia sair correndo\nneste exato<n>instante."
+            "text": "Eu poderia sair correndo neste exato<n>instante."
         },
         {
             "name": "Monólogo",
-            "text": "Fico contemplando o globo de neve<n>que\nSilence Suzuka me trouxe,<n>idêntico ao dela."
+            "text": "Fico contemplando o globo de neve que<n>\nSilence Suzuka me trouxe, idêntico ao<n>dela."
         },
         {
             "name": "Monólogo",
@@ -129,7 +130,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "É tão tranquilo com a neve acumulada<n>\npor todos os lados. Parece que você<n>\nfoi sugado para um mundo novo."
+            "text": "É tão tranquilo com a neve acumulada<n>\npor todos os lados. Parece que você\nfoi<n>sugado para um mundo novo."
         },
         {
             "name": "Silence Suzuka",
@@ -137,7 +138,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "E simplesmente continuar correndo<n>\npara sempre... Você começa a<n>desejar\nque a paisagem nunca<n>acabe.",
+            "text": "E simplesmente continuar correndo\npara<n>sempre... Você começa a\ndesejar que a<n>paisagem nunca acabe.",
             "choice_data_list": [
                 "Gostaria de ver um dia."
             ]
@@ -148,7 +149,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka descreve sua\ncidade<n>natal enquanto contempla a\npaisagem<n>de inverno em miniatura."
+            "text": "Silence Suzuka descreve sua cidade<n>\nnatal enquanto contempla a\npaisagem<n>de inverno em miniatura."
         },
         {
             "name": "Silence Suzuka",
@@ -160,7 +161,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O globo de neve se ilumina enquanto<n>\nflocos de neve em pó dançam ao<n>redor\ndos dois bonecos de neve lá<n>dentro."
+            "text": "O globo de neve se ilumina enquanto<n>\nflocos de neve em pó dançam ao redor<n>\ndos dois bonecos de neve lá dentro."
         },
         {
             "name": "Silence Suzuka",
@@ -178,7 +179,7 @@
             "name": "Silence Suzuka",
             "text": "Ele tombou.",
             "choice_data_list": [
-                "Me desculpe. E você se\nesforçou tanto para consegui-lo."
+                "Me desculpe. E você se esforçou\ntanto para consegui-lo."
             ]
         },
         {
@@ -203,7 +204,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece muito contente ao voltar<n>para\ncasa com o globo, os dois<n>bonecos de\nneve aconchegados um<n>junto do outro."
+            "text": "Ela parece muito contente ao voltar<n>para\ncasa com o globo, os dois bonecos<n>de\nneve aconchegados um junto do<n>outro."
         }
     ]
 }

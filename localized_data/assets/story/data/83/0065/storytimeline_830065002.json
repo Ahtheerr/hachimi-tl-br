@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Zenno Rob Roy and Sweep Tosho are<n>\nin a cafe holding a strategy meeting<n>\nabout their project for Reading Week."
+            "text": "Zenno Rob Roy and Sweep Tosho are\nin<n>a cafe holding a strategy meeting\nabout<n>their project for Reading Week."
         },
         {
             "name": "Sweep Tosho",
@@ -10,14 +11,14 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "No... These are just some materials<n>\nI've put together on the selling\npoints<n>of books I picked out.",
+            "text": "No... These are just some materials\nI've<n>put together on the selling\npoints of<n>books I picked out.",
             "choice_data_list": [
-                "The sheer volume, though...\nI think it's going to\nbe a hard sell."
+                "The sheer volume, though... I think it's going to\nbe a hard sell."
             ]
         },
         {
             "name": "Sweep Tosho",
-            "text": "No one's gonna wanna look through<n>\nall that! You've gotta keep it short<n>\nand sweet, like Granny does!"
+            "text": "No one's gonna wanna look through\nall<n>that! You've gotta keep it\nshort and<n>sweet, like Granny does!"
         },
         {
             "name": "Zenno Rob Roy",
@@ -25,30 +26,30 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "Granny used to show me all her<n>magic\nspells! Like one that changed<n>the\ncolor of flowers, or this other one<n>that\nmade a dove come flying out of a<n>box."
+            "text": "Granny used to show me all her magic<n>\nspells! Like one that changed the\ncolor<n>of flowers, or this other one that\nmade a<n>dove come flying out of a box."
         },
         {
             "name": "Sweep Tosho",
-            "text": "Seeing them for myself made them<n>way\neasier to understand than if I'd<n>had to\nread through some big ol'<n>spellbook. ♪"
+            "text": "Seeing them for myself made them way<n>\neasier to understand than if I'd had to<n>\nread through some big ol' spellbook. ♪"
         },
         {
             "name": "Zenno Rob Roy",
             "text": "I see...",
             "choice_data_list": [
-                "It might be a good idea\nto let people experience\nthe selling points themselves."
+                "It might be a good idea to let people experience\nthe selling points themselves."
             ]
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Well, if we're going to do that... Why<n>don't\nwe do something that recreates<n>memorable\nmoments from some of<n>the books?"
+            "text": "Well, if we're going to do that... Why<n>don't\nwe do something that recreates<n>memorable\nmoments from some of the<n>books?"
         },
         {
             "name": "Sweep Tosho",
-            "text": "I like it! It'll make people feel like<n>\nthey're inside the books! Sounds fun!<n>♪"
+            "text": "I like it! It'll make people feel like<n>\nthey're inside the books! Sounds fun! ♪"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Okay, we've decided what we're<n>\ngoing to do! All we need to do now<n>is...",
+            "text": "Okay, we've decided what we're going<n>\nto do! All we need to do now is...",
             "choice_data_list": [
                 "Find an enticing way to promote it?",
                 "Figure out how to enhance the atmosphere?",
@@ -69,15 +70,15 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Handing out flyers and calling out to<n>\npeople seem to be the tried-and-true<n>\nmethods... but we need something<n>\nextra that'll grab people's attention."
+            "text": "Handing out flyers and calling out to<n>\npeople seem to be the tried-and-true<n>\nmethods... but we need something\nextra<n>that'll grab people's attention."
         },
         {
             "name": "Girl A",
-            "text": "Whoa! It's Magical ☆ Derby Girl!\nI<n>can't believe she's really here!"
+            "text": "Whoa! It's Magical ☆ Derby Girl!\nI can't<n>believe she's really here!"
         },
         {
             "name": "Sweep Tosho",
-            "text": "Did you just say <i>Derby Girl?!</i>\nWhere<n>is she?! Where?!"
+            "text": "Did you just say <i>Derby Girl?!</i>\nWhere is<n>she?! Where?!"
         },
         {
             "name": "Zenno Rob Roy",
@@ -85,15 +86,15 @@
         },
         {
             "name": "Witch-Costumed Umamusume",
-            "text": "Catch Derby Girl doing her thing\nat<n>the marvelously ☆ majestic ♪\n<i>Magical<n>Derby Girl Returns</i> show! ☆"
+            "text": "Catch Derby Girl doing her thing\nat the<n>marvelously ☆ majestic ♪\n<i>Magical<n>Derby Girl Returns</i> show! ☆"
         },
         {
             "name": "Witch-Costumed Umamusume",
-            "text": "Hey, everybody! I hope to see\nyou all<n>in the audience soon! ♪"
+            "text": "Hey, everybody! I hope to see\nyou all in<n>the audience soon! ♪"
         },
         {
             "name": "Sweep Tosho",
-            "text": "I'm gonna go! There's\nno way I'm<n>missing this!"
+            "text": "I'm gonna go! There's no way I'm missing<n>this!"
         },
         {
             "name": "Zenno Rob Roy",
@@ -101,29 +102,29 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "Okay, we're <i>all</i> going! Let's go\nsee<n>the Derby Girl show together!",
+            "text": "Okay, we're <i>all</i> going! Let's go\nsee the<n>Derby Girl show together!",
             "choice_data_list": [
                 "What about looking for examples on how to\npromote the exhibit?!"
             ]
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "I-I'm sure it'll be fine! Besides,\nwe<n>just saw a great example...",
+            "text": "I-I'm sure it'll be fine! Besides,\nwe just<n>saw a great example...",
             "choice_data_list": [
                 "What do you mean?"
             ]
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Well... I was just thinking we could<n>\ntry doing what Derby Girl did."
+            "text": "Well... I was just thinking we could\ntry<n>doing what Derby Girl did."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Instead of just talking to people, why<n>don't\nwe dress up as characters<n>from the books? I\nthink that'd really<n>grab people's attention!"
+            "text": "Instead of just talking to people, why<n>don't\nwe dress up as characters from the<n>books? I\nthink that'd really grab<n>people's attention!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "It might be a little embarrassing... but<n>\nif we try it somewhere crowded like<n>\nthe central plaza, I'm sure it'll work!",
+            "text": "It might be a little embarrassing... but\nif<n>we try it somewhere crowded like\nthe<n>central plaza, I'm sure it'll work!",
             "choice_data_list": [
                 "I think so too. Let's try it."
             ]
@@ -138,19 +139,19 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "Hehe. Now we can enjoy the\nDerby<n>Girl show guilt-free! ♪"
+            "text": "Hehe. Now we can enjoy the\nDerby Girl<n>show guilt-free! ♪"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(If you two are with me, I'm sure it'll<n>\nwork out... Let's make sure everyone<n>\nknows how exciting our event will<n>be!)"
+            "text": "(If you two are with me, I'm sure it'll<n>\nwork out... Let's make sure everyone<n>\nknows how exciting our event will be!)"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "You're right. The exhibition would be<n>\neven more immersive if we really<n>made\nit feel like a living, breathing<n>story!"
+            "text": "You're right. The exhibition would be<n>\neven more immersive if we really made\nit<n>feel like a living, breathing story!"
         },
         {
             "name": "Sweep Tosho",
-            "text": "Atmosphere... But how do we<n>enhance\nsomething we can't see or<n>touch or anything?"
+            "text": "Atmosphere... But how do we enhance<n>\nsomething we can't see or touch or<n>anything?"
         },
         {
             "name": "Manhattan Cafe",
@@ -158,15 +159,15 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "Is that you, Cafe?! And you're<n>\ndrinking tea! That's not like you."
+            "text": "Is that you, Cafe?! And you're\ndrinking<n>tea! That's not like you."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Oh yeah. I thought you were\nthe black<n>coffee type?"
+            "text": "Oh yeah. I thought you\nwere the black<n>coffee type?"
         },
         {
             "name": "Sweep Tosho",
-            "text": "Wh-what's going on?! A power<n>outage?!"
+            "text": "Wh-what's going on?! A power outage?!"
         },
         {
             "name": "Zenno Rob Roy",
@@ -182,11 +183,11 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Eeeeeek! Something's making\na<n>weird noise this time!"
+            "text": "Eeeeeek! Something's making\na weird<n>noise this time!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "I wonder if everything's\nback to<n>normal now..."
+            "text": "I wonder if everything's back to normal<n>now..."
         },
         {
             "name": "Manhattan Cafe",
@@ -213,11 +214,11 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "What the heck was that?! It wasn't<n>even a\nhaunted house! Why did all<n>that happen?!"
+            "text": "What the heck was that?! It wasn't even<n>a\nhaunted house! Why did all that<n>happen?!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Yeah... It was like we\nwere in a horror<n>novel or—"
+            "text": "Yeah... It was like we were in a horror<n>novel or—"
         },
         {
             "name": "Zenno Rob Roy",
@@ -225,14 +226,14 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Um... Maybe we could make the<n>\nexperience more atmospheric with<n>\nstage effects? We could use lights<n>and\nsounds, like what happened just<n>now!",
+            "text": "Um... Maybe we could make the<n>\nexperience more atmospheric with\nstage<n>effects? We could use lights and\nsounds,<n>like what happened just now!",
             "choice_data_list": [
                 "Yeah, that might work!"
             ]
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "That was f-frightening, but... I<n>\nsuppose it gave us some good ideas."
+            "text": "That was f-frightening, but... I\nsuppose it<n>gave us some good ideas."
         },
         {
             "name": "Sweep Tosho",
@@ -248,7 +249,7 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "Yeah! If I go to an exhibition\non<n>stories about magic, I\nwanna see a<n>magical girl there!"
+            "text": "Yeah! If I go to an exhibition on stories<n>about\nmagic, I wanna see a magical girl<n>there!"
         },
         {
             "name": "Zenno Rob Roy",
@@ -260,19 +261,19 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Ah! I think Fuji might be able to help<n>us!\nShe knows quite a lot about<n>costumes!"
+            "text": "Ah! I think Fuji might be able to help us!<n>\nShe knows quite a lot about costumes!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "She used to be a child actor, so she<n>might\nbe able to recommend a place<n>with a\nbunch of stage costumes we<n>could use!"
+            "text": "She used to be a child actor, so she<n>might\nbe able to recommend a place<n>with a\nbunch of stage costumes we could<n>use!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "I see... Well, it certainly sounds like<n>\nyou're going to make this year's<n>\nReading Week one to remember!"
+            "text": "I see... Well, it certainly sounds like<n>\nyou're going to make this year's\nReading<n>Week one to remember!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "If it's costumes you're after, I'll set<n>\nyou up with someone I know. I'm<n>\nsure they'll have quite a selection."
+            "text": "If it's costumes you're after, I'll set\nyou<n>up with someone I know. I'm\nsure they'll<n>have quite a selection."
         },
         {
             "name": "Sweep Tosho",
@@ -280,7 +281,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "I can't bear to see my darling ponies<n>\nlooking troubled when they're trying<n>\ntheir very best... I shall spare no effort<n>\nin keeping your smiles right side up."
+            "text": "I can't bear to see my darling ponies<n>\nlooking troubled when they're trying<n>\ntheir very best... I shall spare no effort\nin<n>keeping your smiles right side up."
         },
         {
             "name": "Zenno Rob Roy",
@@ -288,7 +289,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "F-Fuji... I'm not sure why, but\nmy<n>heart always starts pounding\nwhen<n>you say things like that..."
+            "text": "F-Fuji... I'm not sure why, but my heart<n>always\nstarts pounding when you say<n>things like that..."
         },
         {
             "name": "Fuji Kiseki",
@@ -296,15 +297,15 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A single line can greatly impact\nthe<n>emotions of those who hear it.<n>\nWhether it is delivered on stage or\nin<n>simple conversation matters not."
+            "text": "A single line can greatly impact the<n>emotions\nof those who hear it. Whether<n>it is delivered\non stage or in simple<n>conversation matters not."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Actors perform by envisioning the<n>sort of\ncharacter they're playing, how<n>they feel,\nand what exactly they wish<n>to convey."
+            "text": "Actors perform by envisioning the sort<n>of\ncharacter they're playing, how they<n>feel,\nand what exactly they wish to<n>convey."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "This ensures that the audience\nwill<n>find themselves drawn\ninto the world<n>of the story."
+            "text": "This ensures that the audience will find<n>\nthemselves drawn into the world of the<n>story."
         },
         {
             "name": "Zenno Rob Roy",
@@ -312,15 +313,15 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Um... Would you mind telling us more?<n>I want\nto hear about the principles of<n>performance!"
+            "text": "Um... Would you mind telling us more? I<n>want\nto hear about the principles of<n>performance!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "I'm sure the event will be\neven more<n>wonderful if we can\ntruly inhabit our<n>characters!"
+            "text": "I'm sure the event will be even more<n>wonderful\nif we can truly inhabit our<n>characters!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "With pleasure! If it's for darling<n>\nponies who appreciate a good story,\nI<n>shall assist in any way I can."
+            "text": "With pleasure! If it's for darling\nponies<n>who appreciate a good\nstory, I shall<n>assist in any way I can."
         },
         {
             "name": "Zenno Rob Roy",
@@ -328,7 +329,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fuji Kiseki shares her acting<n>\nknowledge, and I find myself feeling a<n>\nlittle smarter for having listened to<n>her."
+            "text": "Fuji Kiseki shares her acting knowledge,<n>\nand I find myself feeling a little\nsmarter<n>for having listened to her."
         },
         {
             "name": "Zenno Rob Roy",
@@ -336,19 +337,19 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "I want to show everyone what makes<n>\nbooks special... I don't want to let<n>\nthese wonderful stories be<n>overlooked!"
+            "text": "I want to show everyone what makes<n>\nbooks special... I don't want to let\nthese<n>wonderful stories be overlooked!"
         },
         {
             "name": "Library Assistant A",
-            "text": "...You know, I think that could\nreally<n>get people excited."
+            "text": "...You know, I think that could\nreally get<n>people excited."
         },
         {
             "name": "Library Assistant B",
-            "text": "Right... It sounds pretty tough, but I<n>\nthink I wanna try it. I want to share<n>\nmy favorite books with people too!"
+            "text": "Right... It sounds pretty tough, but\nI<n>think I wanna try it. I want to share\nmy<n>favorite books with people too!"
         },
         {
             "name": "Monólogo",
-            "text": "Sold on Zenno Rob Roy's sheer<n>passion, the\nlibrary helpers settle on<n>her idea for the\nevent. All that's left<n>now is to prepare."
+            "text": "Sold on Zenno Rob Roy's sheer passion,<n>\nthe library helpers settle on her idea for<n>\nthe event. All that's left now is to<n>prepare."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Gyaru A",
-            "text": "Toma, Jordan! Trouxe uns\nbrownies<n>pra você! Aproveita!"
+            "text": "Toma, Jordan! Trouxe uns\nbrownies pra<n>você! Aproveita!"
         },
         {
             "name": "Tosen Jordan",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Gyaru B",
-            "text": "Os chocolates que você me deu<n>também\ntavam mó bons! O que <i>eram</i><n>aqueles?!"
+            "text": "Os chocolates que você me deu também<n>\ntavam mó bons! O que <i>eram</i> aqueles?!"
         },
         {
             "name": "Tosen Jordan",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ei, Tickezo! Toma, um chocolate\npra<n>vo... Pera aí! Tem uma coisa\nque eu<n>quero te perguntar!"
+            "text": "Ei, Tickezo! Toma, um chocolate pra<n>vo... Pera\naí! Tem uma coisa que eu<n>quero te perguntar!"
         },
         {
             "name": "Winning Ticket",
@@ -34,14 +35,14 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Foi exatamente como a\nTickezo falou!<n>E aí, Hayahide!",
+            "text": "Foi exatamente como a\nTickezo falou! E<n>aí, Hayahide!",
             "color_text_info_list": [
                 "Hayahide"
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "Toma, esse chocolate é pra<n>comemorar que a\ngente tá ficando<n>mais próxima. Basicamente,\nagora<n>você é minha parceira, fechou?"
+            "text": "Toma, esse chocolate é pra comemorar<n>que a\ngente tá ficando mais próxima.<n>Basicamente,\nagora você é minha<n>parceira, fechou?"
         },
         {
             "name": "Biwa Hayahide",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Isso mesmo! E tenho um favor pra<n>pedir!\nQue tal a gente correr juntas?<n>Basicamente,\nqueria umas dicas suas<n>pra melhorar meu\ndesempenho nas<n>corridas de longa distância!"
+            "text": "Isso mesmo! E tenho um favor pra pedir!<n>\nQue tal a gente correr juntas?<n>Basicamente,\nqueria umas dicas suas pra<n>melhorar meu\ndesempenho nas corridas<n>de longa distância!"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ouvi dizer que você é tipo a LENDA<n>\nque já venceu corridas como a<n>Kikuka\nSho e o Tenno Sho de<n>Primavera!",
+            "text": "Ouvi dizer que você é tipo a LENDA\nque<n>já venceu corridas como a Kikuka\nSho e<n>o Tenno Sho de Primavera!",
             "color_text_info_list": [
                 "Kikuka Sho",
                 "spring Tenno Sho"
@@ -64,15 +65,15 @@
         },
         {
             "name": "Umamusume Próxima A",
-            "text": "Hã? Aquela ali é a Jordan<n>\nconversando com a Hayahide?"
+            "text": "Hã? Aquela ali é a Jordan\nconversando<n>com a Hayahide?"
         },
         {
             "name": "Umamusume Próxima B",
-            "text": "Não acredito... Será que ela consegue<n>\nacompanhar o intelecto absurdo da<n>\nHayahide? Aposto que o cérebro\ndela<n>tá gritando de dor agora!"
+            "text": "Não acredito... Será que ela consegue<n>\nacompanhar o intelecto absurdo da<n>\nHayahide? Aposto que o cérebro\ndela tá<n>gritando de dor agora!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Quando diz \"dicas\", está se\nreferindo<n>à teoria que venho\ndesenvolvendo<n>até o momento?"
+            "text": "Quando diz \"dicas\", está se referindo à<n>teoria\nque venho desenvolvendo até o<n>momento?"
         },
         {
             "name": "Biwa Hayahide",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Talvez eu seja meio idiota, mas é por<n>\nisso que sempre quero tentar antes<n>de\ndizer que alguma coisa é<n>impossível."
+            "text": "Talvez eu seja meio idiota, mas é por<n>\nisso que sempre quero tentar antes de<n>\ndizer que alguma coisa é impossível."
         },
         {
             "name": "Tosen Jordan",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ei! Também trouxe uns\nchocolates<n>pra você, Treinador.",
+            "text": "Ei! Também trouxe uns\nchocolates pra<n>você, Treinador.",
             "choice_data_list": [
                 "Eles parecem meio sujos..."
             ]
@@ -119,7 +120,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah, e só pra deixar claro: não tô<n>\nfalando do triplo da quantidade. Quero<n>\no triplo da <i>qualidade.</i> Entendeu?",
+            "text": "Ah, e só pra deixar claro: não tô\nfalando<n>do triplo da quantidade. Quero\no triplo<n>da <i>qualidade.</i> Entendeu?",
             "choice_data_list": [
                 "Que tal o triplo dos nutrientes?"
             ]
@@ -130,7 +131,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aff, sério. Pra você, tudo gira em<n>\ntorno de treino. É coisa demais,\nvocê<n>é um maníaco por treinamento."
+            "text": "Aff, sério. Pra você, tudo gira em\ntorno<n>de treino. É coisa demais,\nvocê é um<n>maníaco por treinamento."
         },
         {
             "name": "Tosen Jordan",
@@ -142,7 +143,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quero que você garanta que eu<n>consiga\ntrês vitórias pra cada<n>chocolate que te dei."
+            "text": "Quero que você garanta que eu consiga<n>\ntrês vitórias pra cada chocolate que te<n>dei."
         },
         {
             "name": "Tosen Jordan",
@@ -166,7 +167,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Pfft... Do que você tá falando?<n>Quantas\nvitórias pretende conseguir<n>pra mim?"
+            "text": "Pfft... Do que você tá falando? Quantas<n>\nvitórias pretende conseguir pra mim?"
         },
         {
             "name": "Tosen Jordan",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Vou trazer mais chocolates da<n>\npróxima vez. É bom estar preparado."
+            "text": "Vou trazer mais chocolates da\npróxima<n>vez. É bom estar preparado."
         },
         {
             "name": "Tosen Jordan",

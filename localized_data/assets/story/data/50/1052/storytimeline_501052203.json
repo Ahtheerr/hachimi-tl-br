@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -10,25 +11,25 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Tô tentando me acalmar. Eu fico<n>\nmuito animada se não fizer isso!"
+            "text": "Tô tentando me acalmar. Eu fico\nmuito<n>animada se não fizer isso!"
         },
         {
             "name": "Haru Urara",
-            "text": "Mas eu só <I>aaamo</I> correr!\nNão<n>consigo me conter!",
+            "text": "Mas eu só <I>aaamo</I> correr! Não consigo<n>me conter!",
             "choice_data_list": [
                 "Você sabe que não precisa se conter."
             ]
         },
         {
             "name": "Haru Urara",
-            "text": "Sério? Mas eu tenho\nque levar isso a<n>sério...",
+            "text": "Sério? Mas eu tenho que levar isso a<n>sério...",
             "choice_data_list": [
                 "Você está levando isso a sério."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo sem saber o que isso<n>significa,\nela está preocupada em não<n>estar sendo\n\"séria\" o suficiente. Ela<n>precisa saber\nque ela está bem do<n>jeitinho que é."
+            "text": "Mesmo sem saber o que isso significa,<n>\nela está preocupada em não estar sendo<n>\n\"séria\" o suficiente. Ela precisa saber<n>\nque ela está bem do jeitinho que é."
         },
         {
             "name": "Haru Urara",
@@ -47,7 +48,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Ah, pessoal! Vocês todos\nvieram me<n>assistir, hã?"
+            "text": "Ah, pessoal! Vocês todos vieram me<n>assistir, hã?"
         },
         {
             "name": "Haru Urara",
@@ -55,19 +56,19 @@
         },
         {
             "name": "Lojista Energético",
-            "text": "Não existe lugar onde a\ngente não iria<n>por você!"
+            "text": "Não existe lugar onde a gente não iria<n>por você!"
         },
         {
             "name": "Lojista Gentil",
-            "text": "Urara, a gente sente muito!\nNós<n>erramos feio antes!"
+            "text": "Urara, a gente sente muito!\nNós erramos<n>feio antes!"
         },
         {
             "name": "Lojista Feliz",
-            "text": "Estávamos felizes só de te assistir<n>\ncorrer, mas não percebemos como\nas<n>nossas palavras te atrasavam."
+            "text": "Estávamos felizes só de te assistir\ncorrer,<n>mas não percebemos como\nas nossas<n>palavras te atrasavam."
         },
         {
             "name": "Lojista Feliz",
-            "text": "Nós não acreditávamos realmente\nem<n>você. Nós não torcíamos por você\ndo<n>jeito que a gente deveria ter feito."
+            "text": "Nós não acreditávamos realmente em<n>\nvocê. Nós não torcíamos por você do<n>\njeito que a gente deveria ter feito."
         },
         {
             "name": "Haru Urara",
@@ -87,11 +88,11 @@
         },
         {
             "name": "Lojista Gentil",
-            "text": "Você tem que ganhar! As nossas<n>\nesperanças tão em você!"
+            "text": "Você tem que ganhar! As\nnossas<n>esperanças tão em você!"
         },
         {
             "name": "Lojista Gentil",
-            "text": "A gente quer te ver no\ncírculo de<n>vencedores!"
+            "text": "A gente quer te ver no círculo de<n>vencedores!"
         },
         {
             "name": "Haru Urara",
@@ -99,7 +100,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Uau, eu tô tremendo! Mas é um<n>tremor <i>bom!</i>"
+            "text": "Uau, eu tô tremendo! Mas é um tremor<n><i>bom!</i>"
         },
         {
             "name": "Haru Urara",

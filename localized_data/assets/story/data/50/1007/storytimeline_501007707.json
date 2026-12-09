@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje, Gold Ship e eu estamos<n>\nvisitando um santuário."
+            "text": "Hoje, Gold Ship e eu estamos\nvisitando<n>um santuário."
         },
         {
             "name": "Gold Ship",
-            "text": "Ufa... E sobe! E desce!\nPra esquerda!<n>Pra direita!",
+            "text": "Ufa... E sobe! E desce! Pra esquerda! Pra<n>direita!",
             "choice_data_list": [
                 "O-o que você está fazendo?",
                 "O-o que você está fazendo?"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Eu sou praticamente uma oráculo,<n>então\nse eu dançar, os espíritos<n>provavelmente\nvão entrar no<n>passinho também!"
+            "text": "Eu sou praticamente uma oráculo, então<n>\nse eu dançar, os espíritos<n>provavelmente\nvão entrar no passinho<n>também!"
         },
         {
             "name": "Gold Ship",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Oh, eu sou mestre nisso! Nada melhor<n>que o\nagora pra colocar esse<n>conselho em prática!"
+            "text": "Oh, eu sou mestre nisso! Nada melhor<n>que o\nagora pra colocar esse conselho<n>em prática!"
         },
         {
             "name": "Gold Ship",
@@ -42,11 +43,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship segue o conselho dos<n>espíritos\nà risca, e sua condição<n>melhora bastante."
+            "text": "Gold Ship segue o conselho dos<n>espíritos\nà risca, e sua condição melhora<n>bastante."
         },
         {
             "name": "Gold Ship",
-            "text": "O quêêê?! \"Ouça o seu\ntreinador\",<n>vocês dizem?",
+            "text": "O quêêê?! \"Ouça o seu treinador\", vocês<n>dizem?",
             "choice_data_list": [
                 "Bem, você ouviu os espíritos.",
                 "Bem, você ouviu os espíritos."
@@ -58,7 +59,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Isso inclui espíritos\ntodo-poderosos!<n>Passar bem!"
+            "text": "Isso inclui espíritos todo-poderosos!<n>Passar bem!"
         },
         {
             "name": "Gold Ship",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Talvez seja porque ela ignorou o que<n>os\nespíritos disseram, mas a<n>condição da\nGold Ship não melhora<n>nem um pouco..."
+            "text": "Talvez seja porque ela ignorou o que os<n>\nespíritos disseram, mas a condição da<n>\nGold Ship não melhora nem um pouco..."
         }
     ]
 }

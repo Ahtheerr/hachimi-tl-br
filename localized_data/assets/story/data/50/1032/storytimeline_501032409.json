@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -9,11 +10,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "But instead of worrying about\nthe<n>race, she's worried instead\nabout<n>how she ran out of tea."
+            "text": "But instead of worrying about the race,<n>she's\nworried instead about how she ran<n>out of tea."
         },
         {
             "name": "Monólogo",
-            "text": "Showing no signs of pre-race jitters,<n>\nshe casually makes for the track."
+            "text": "Showing no signs of pre-race jitters,\nshe<n>casually makes for the track."
         }
     ]
 }

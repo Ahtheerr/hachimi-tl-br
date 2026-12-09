@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Special Week",
-            "text": "As outras da minha turma têm<n>\nmelhorado cada vez mais<n>ultimamente."
+            "text": "As outras da minha turma têm<n>\nmelhorado cada vez mais ultimamente."
         },
         {
             "name": "Special Week",
-            "text": "Não posso perder pra elas! Então<n>\nquero treinar um pouco mais hoje!",
+            "text": "Não posso perder pra elas! Então\nquero<n>treinar um pouco mais hoje!",
             "choice_data_list": [
                 "Entendido! Então vamos dar mais\numas voltas até você ficar satisfeita!",
                 "Não se empolga demais,\nsenão você pode exagerar."

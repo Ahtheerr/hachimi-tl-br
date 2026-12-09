@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou explicando o plano de<n>\ntreinamento de hoje para a Air<n>\nGroove, mas ela parece fora de si.",
+            "text": "Estou explicando o plano de<n>\ntreinamento de hoje para a Air\nGroove,<n>mas ela parece fora de si.",
             "choice_data_list": [
                 "Você está bem?"
             ]
@@ -17,7 +18,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Se eu digo que estou bem,\neu estou<n>bem — fim de papo."
+            "text": "Se eu digo que estou bem,\neu estou bem<n>— fim de papo."
         },
         {
             "name": "Air Groove",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Isso me deixou de mau humor.<n><i>Suspiro...</i>"
+            "text": "Isso me deixou de mau humor. <i>Suspiro...</i>"
         },
         {
             "name": "Monólogo",

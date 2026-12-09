@@ -1,14 +1,15 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Um dia, a Nice Nature e eu viajamos<n>para\nKyushu para nos prepararmos<n>para a Kokura\nKinen e dar uma olhada<n>no hipódromo."
+            "text": "Um dia, a Nice Nature e eu viajamos<n>para\nKyushu para nos prepararmos para<n>a Kokura\nKinen e dar uma olhada no<n>hipódromo."
         },
         {
             "name": "Nice Nature",
-            "text": "A pista é bem diferentona. Eu aposto<n>\nque o ritmo vai ser a chave pra<n>vencer.",
+            "text": "A pista é bem diferentona. Eu aposto<n>\nque o ritmo vai ser a chave pra vencer.",
             "choice_data_list": [
-                "Ainda bem que viemos\nver a pista pessoalmente.",
-                "Ainda bem que viemos\nver a pista pessoalmente."
+                "Ainda bem que viemos ver a pista pessoalmente.",
+                "Ainda bem que viemos ver a pista pessoalmente."
             ]
         },
         {
@@ -21,7 +22,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Mas eu acabei aprendendo alguma<n>\ncoisa, <i>e</i> ainda pude comer uma<n>comida\ngostosa. Eu chamaria isso de<n>um bom dia.",
+            "text": "Mas eu acabei aprendendo alguma<n>\ncoisa, <i>e</i> ainda pude comer uma comida<n>\ngostosa. Eu chamaria isso de um bom<n>dia.",
             "choice_data_list": [
                 "Tem mais alguma coisa que você quer ver?"
             ]
@@ -36,17 +37,17 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Eu sei que viemos mais\npra ver a<n>pista, mas..."
+            "text": "Eu sei que viemos mais pra ver a pista,<n>mas..."
         },
         {
             "name": "Nice Nature",
-            "text": "Essa viagem também é pra me<n>animar,\nné? Sabe... já que eu fiquei<n>meio...\npra baixo depois da última<n>corrida."
+            "text": "Essa viagem também é pra me animar,<n>\nné? Sabe... já que eu fiquei meio...\npra<n>baixo depois da última corrida."
         },
         {
-            "text": "A Nice Nature competiu recentemente<n>\ncontra a Tokai Teio. Ela foi bem,\nmas<n>ainda está se sentindo pra\nbaixo<n>devido à falta de confiança."
+            "text": "A Nice Nature competiu recentemente<n>contra\na Tokai Teio. Ela foi bem, mas<n>ainda está se\nsentindo pra baixo devido<n>à falta de confiança."
         },
         {
-            "text": "Então, como ela disse, eu a trouxe<n>para\nKyushu para mudar de ares e<n>dar uma\nanimada nela. Acho que ela<n>sacou tudo."
+            "text": "Então, como ela disse, eu a trouxe para<n>\nKyushu para mudar de ares e dar uma<n>\nanimada nela. Acho que ela sacou tudo."
         },
         {
             "name": "Nice Nature",
@@ -58,11 +59,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Tá mais pra que eu nem tava tão\npra<n>baixo assim, pra começo de<n>\nconversa. Você se preocupa demais."
+            "text": "Tá mais pra que eu nem tava tão\npra<n>baixo assim, pra começo de\nconversa.<n>Você se preocupa demais."
         },
         {
             "name": "Nice Nature",
-            "text": "Era contra a Teio que eu tava<n>\ncompetindo. A diferença no nosso<n>nível\nde estrela era gigante desde o<n>começo!"
+            "text": "Era contra a Teio que eu tava<n>\ncompetindo. A diferença no nosso nível<n>\nde estrela era gigante desde o começo!"
         },
         {
             "name": "Nice Nature",
@@ -70,13 +71,13 @@
         },
         {
             "name": "Nice Nature",
-            "text": "...Eu não esqueceria o\nmeu lugar<n>desse jeito."
+            "text": "...Eu não esqueceria o meu lugar desse<n>jeito."
         },
         {
-            "text": "Ela diz isso, mas eu ainda sinto um<n>pingo\nde frustração por trás das<n>palavras dela."
+            "text": "Ela diz isso, mas eu ainda sinto um pingo<n>\nde frustração por trás das palavras dela."
         },
         {
-            "text": "O que pode fazer ela se sentir\nmais<n>confiante? Tem alguma\ncoisa que eu<n>possa fazer?"
+            "text": "O que pode fazer ela se sentir mais<n>confiante?\nTem alguma coisa que eu<n>possa fazer?"
         },
         {
             "name": "Nice Nature",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Ah, Capitão! Área comercial à\nvista!<n>Olha só essas placas!"
+            "text": "Ah, Capitão! Área comercial\nà vista!<n>Olha só essas placas!"
         },
         {
             "text": "Área comercial... Parando pra pensar..."
@@ -95,7 +96,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Tipo, quem é que faria isso?\nTorcer<n>pra <i>mim?!</i> Chega a ser\nengraçado,<n>pra falar a verdade."
+            "text": "Tipo, quem é que faria isso? Torcer pra<n><i>mim?!</i>\nChega a ser engraçado, pra falar<n>a verdade."
         },
         {
             "name": "Nice Nature",
@@ -103,7 +104,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "E eu fico muuuito motivada\nquando<n>eles torcem por mim."
+            "text": "E eu fico muuuito motivada\nquando eles<n>torcem por mim."
         },
         {
             "text": "...É isso!",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Eu notei que todas as áreas<n>comerciais\ntêm umas vibes muito<n>parecidas."
+            "text": "Eu notei que todas as áreas comerciais<n>\ntêm umas vibes muito parecidas."
         },
         {
             "name": "Nice Nature",
@@ -129,26 +130,26 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Hã, eu tô soando como uma\nespécie<n>de especialista em área\ncomercial?<n>Não é bem assim, sério.",
+            "text": "Hã, eu tô soando como uma\nespécie de<n>especialista em área\ncomercial? Não é<n>bem assim, sério.",
             "choice_data_list": [
                 "Você não quer ir ver de perto?"
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "...Bom, eu não diria não pra um<n>desvio!"
+            "text": "...Bom, eu não diria não pra um desvio!"
         },
         {
             "name": "Nice Nature",
-            "text": "Então, vamos ver se alguma dessas<n>\nlojas atende aos meus altos<n>padrões!"
+            "text": "Então, vamos ver se alguma dessas\nlojas<n>atende aos meus altos padrões!"
         },
         {
             "name": "Nice Nature",
-            "text": "Uau, olha esse peixe fresco! As<n>\nescamas tão super brilhantes!"
+            "text": "Uau, olha esse peixe fresco! As\nescamas<n>tão super brilhantes!"
         },
         {
             "name": "Nice Nature",
-            "text": "Hmph, nada mal. Eu não sabia que<n>\ndava pra achar um peixe assim\nnuma<n>área comercial <i>comum</i>."
+            "text": "Hmph, nada mal. Eu não sabia que\ndava<n>pra achar um peixe assim\nnuma área<n>comercial <i>comum</i>."
         },
         {
             "name": "Dono da Peixaria de Kokura",
@@ -172,7 +173,7 @@
         },
         {
             "name": "Dono da Peixaria de Kokura",
-            "text": "Beleza, você ganhou! Não acredito<n>que\numa mocinha tão incrível veio<n>parar aqui!"
+            "text": "Beleza, você ganhou! Não acredito que<n>\numa mocinha tão incrível veio parar<n>aqui!"
         },
         {
             "name": "Dono da Peixaria de Kokura",
@@ -191,18 +192,18 @@
             "text": "Vamos lá, Treinador!"
         },
         {
-            "text": "Depois disso, continuamos a visitar<n>\nas lojas, e a Nice Nature se diverte<n>\ninteragindo com o pessoal da área<n>comercial."
+            "text": "Depois disso, continuamos a visitar as<n>lojas,\ne a Nice Nature se diverte<n>interagindo\ncom o pessoal da área<n>comercial."
         },
         {
-            "text": "A expressão dela vai ficando cada<n>vez\nmais suave com o passar do dia,<n>e aí..."
-        },
-        {
-            "name": "Nice Nature",
-            "text": "Isso foi tão divertido! Todo mundo\nfoi<n>tão franco e enérgico. Acho\nque<n>Kyushu é assim mesmo!"
+            "text": "A expressão dela vai ficando cada vez<n>\nmais suave com o passar do dia, e aí..."
         },
         {
             "name": "Nice Nature",
-            "text": "Eles eram tão engraçados também,<n>não\nacha? ♪ Hum, acho que posso ter<n>pegado um\nsotaque de mentira sem<n>querer depois dessa.",
+            "text": "Isso foi tão divertido! Todo\nmundo foi<n>tão franco e enérgico.\nAcho que Kyushu<n>é assim mesmo!"
+        },
+        {
+            "name": "Nice Nature",
+            "text": "Eles eram tão engraçados também, não<n>\nacha? ♪ Hum, acho que posso ter<n>pegado um\nsotaque de mentira sem<n>querer depois dessa.",
             "choice_data_list": [
                 "Parece que eles te animaram.",
                 "Parece que eles te animaram."
@@ -214,7 +215,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Fazia tempo que eu não ria tanto e<n>\nme divertia tanto com as pessoas."
+            "text": "Fazia tempo que eu não ria tanto e\nme<n>divertia tanto com as pessoas."
         },
         {
             "name": "Nice Nature",
@@ -222,34 +223,34 @@
         },
         {
             "name": "Nice Nature",
-            "text": "...Eu sentia que não conseguiria\ndar<n>um sorriso natural."
+            "text": "...Eu sentia que não conseguiria\ndar um<n>sorriso natural."
         },
         {
             "name": "Nice Nature",
-            "text": "Todo mundo fica feliz por mim, não<n>\nimporta o meu resultado. Eles sorriem<n>\ne dizem que eu fiz um ótimo trabalho."
+            "text": "Todo mundo fica feliz por mim, não<n>\nimporta o meu resultado. Eles sorriem\ne<n>dizem que eu fiz um ótimo trabalho."
         },
         {
             "name": "Nice Nature",
-            "text": "Mas, quando tô sozinha, eu me sinto<n>\ntão perdida. Não consigo deixar de me<n>\nperguntar se eu realmente dei o meu<n>melhor."
+            "text": "Mas, quando tô sozinha, eu me sinto\ntão<n>perdida. Não consigo deixar de me<n>\nperguntar se eu realmente dei o meu<n>melhor."
         },
         {
             "name": "Nice Nature",
-            "text": "Digo, com o primeiro lugar, é fácil<n>saber,\nné? Você ganha um troféu, ou<n>no caso da\nTenno Sho, uma placa que<n>parece um escudo.",
+            "text": "Digo, com o primeiro lugar, é fácil<n>saber,\nné? Você ganha um troféu, ou no<n>caso da\nTenno Sho, uma placa que<n>parece um escudo.",
             "choice_data_list": [
                 "Tenno Sho"
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Esses troféus são a prova de que<n>\nvocê deu o seu melhor, mas você\nsó<n>ganha isso com o primeiro lugar."
+            "text": "Esses troféus são a prova de que\nvocê<n>deu o seu melhor, mas você\nsó ganha<n>isso com o primeiro lugar."
         },
         {
             "name": "Nice Nature",
-            "text": "Então eu agradeço a aceitação<n>incondicional\nque a área comercial<n>tem por mim, mas...\nnem sempre<n>parece que é o bastante."
+            "text": "Então eu agradeço a aceitação<n>incondicional\nque a área comercial tem<n>por mim, mas...\nnem sempre parece que<n>é o bastante."
         },
         {
             "name": "Nice Nature",
-            "text": "Mas agora... acho que tô percebendo<n>\no quanto significa pra mim ouvir as<n>\npessoas chamando o meu nome."
+            "text": "Mas agora... acho que tô percebendo\no<n>quanto significa pra mim ouvir\nas<n>pessoas chamando o meu nome."
         },
         {
             "name": "Nice Nature",
@@ -260,11 +261,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "O dia de hoje tá indo exatamente<n>\ncomo você planejou."
+            "text": "O dia de hoje tá indo\nexatamente como<n>você planejou."
         },
         {
             "name": "Nice Nature",
-            "text": "Eu confesso... Tô me\nsentindo tão<n>revigorada!"
+            "text": "Eu confesso... Tô me sentindo tão<n>revigorada!"
         },
         {
             "name": "Nice Nature",
@@ -275,7 +276,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Nããão, você não pode falar\nisso! É<n>muita pressão!"
+            "text": "Nããão, você não pode\nfalar isso! É<n>muita pressão!"
         },
         {
             "name": "Nice Nature",
@@ -289,10 +290,10 @@
             "text": "Eu tô só brincando! Hehehe..."
         },
         {
-            "text": "Como eu pensei, as pessoas que<n>apoiam\na Nice Nature são o que dá<n>energia pra ela."
+            "text": "Como eu pensei, as pessoas que apoiam<n>a\nNice Nature são o que dá energia pra<n>ela."
         },
         {
-            "text": "Os acontecimentos de hoje com<n>certeza vão\nimpulsionar o sucesso<n>dela na Kokura Kinen."
+            "text": "Os acontecimentos de hoje com certeza<n>vão\nimpulsionar o sucesso dela na<n>Kokura Kinen."
         }
     ]
 }

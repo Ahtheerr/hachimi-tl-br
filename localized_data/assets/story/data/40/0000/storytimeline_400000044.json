@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -22,15 +23,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não há tempo a perder! Endureço<n>\nmeu coração e decido fazer a<n>\n<chrname> superar a dor."
+            "text": "Não há tempo a perder! Endureço\nmeu<n>coração e decido fazer a<n>\n<chrname> superar a dor."
         },
         {
             "name": "Monólogo",
-            "text": "Mas ela se esforça\ndemais e sua<n>lesão piora..."
+            "text": "Mas ela se esforça demais e sua lesão<n>piora..."
         },
         {
             "name": "Monólogo",
-            "text": "E a lesão foi curada milagrosamente!<n>\nA prática corre perfeitamente!"
+            "text": "E a lesão foi curada milagrosamente!\nA<n>prática corre perfeitamente!"
         }
     ]
 }

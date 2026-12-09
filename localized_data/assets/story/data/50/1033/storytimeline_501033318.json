@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Meisho Doto",
@@ -6,11 +7,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Aí estás tu, Doto! Aguardei<n>\nansiosamente por este momento<n>fadado!"
+            "text": "Aí estás tu, Doto! Aguardei<n>\nansiosamente por este momento fadado!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Eu não deixarei que passes à\nfrente!<n>Sem chance! Haaaaah!"
+            "text": "Eu não deixarei que passes à\nfrente! Sem<n>chance! Haaaaah!"
         },
         {
             "name": "Admire Vega",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(Este calor no meu peito. O\ntremor por<n>todo o meu corpo. A\nbatida rápida do<n>meu coração...)"
+            "text": "(Este calor no meu peito. O tremor por<n>todo o\nmeu corpo. A batida rápida do<n>meu coração...)"
         },
         {
             "name": "Admire Vega",
-            "text": "(Cada uma destas corredoras afirma<n>\nser a melhor. E correr contra elas —)"
+            "text": "(Cada uma destas corredoras afirma\nser<n>a melhor. E correr contra elas —)"
         },
         {
             "name": "Admire Vega",
@@ -46,11 +47,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "No nosso caminho de volta, Admire<n>\nVega repentinamente para em frente<n>\nà entrada do Hipódromo de Hanshin."
+            "text": "No nosso caminho de volta, Admire<n>\nVega repentinamente para em frente\nà<n>entrada do Hipódromo de Hanshin."
         },
         {
             "name": "Monólogo",
-            "text": "É como se ela estivesse saboreando<n>o calor\nda competição antes que ele<n>desaparecesse."
+            "text": "É como se ela estivesse saboreando o<n>calor\nda competição antes que ele<n>desaparecesse."
         },
         {
             "name": "Admire Vega",
@@ -69,7 +70,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tenho a sensação de que ela ainda<n>\nestá segurando algo dentro de si."
+            "text": "Tenho a sensação de que ela ainda\nestá<n>segurando algo dentro de si."
         },
         {
             "name": "Monólogo",
@@ -85,15 +86,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nós saímos do Hipódromo de<n>Hanshin e\ncaminhamos um pouco.<n>Encontramos uma barraca\nde<n>takoyaki e decidimos comprar alguns."
+            "text": "Nós saímos do Hipódromo de\nHanshin e<n>caminhamos um pouco.\nEncontramos<n>uma barraca de\ntakoyaki e decidimos<n>comprar alguns."
         },
         {
             "name": "Monólogo",
-            "text": "Encontramos um banco onde<n>podemos nos sentar\ne dividir o<n>takoyaki fervendo de quente."
+            "text": "Encontramos um banco onde podemos<n>nos\nsentar e dividir o takoyaki fervendo<n>de quente."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de terminar o lanche\nrápido,<n>me lembro de uma coisa.",
+            "text": "Depois de terminar o lanche\nrápido, me<n>lembro de uma coisa.",
             "choice_data_list": [
                 "Em qual corrida você está\npensando em mirar agora?"
             ]
@@ -104,7 +105,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu estive pensando. O que\nsignifica<n>ser uma boa irmã?"
+            "text": "Eu estive pensando. O que\nsignifica ser<n>uma boa irmã?"
         },
         {
             "name": "Admire Vega",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "É uma estrela cuja luz não tem<n>\nnenhum paralelo, uma estrela que<n>\nbrilha sua luz até os confins do<n>espaço."
+            "text": "É uma estrela cuja luz não tem nenhum<n>\nparalelo, uma estrela que brilha\nsua luz<n>até os confins do espaço."
         },
         {
             "name": "Admire Vega",
@@ -140,19 +141,19 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Não vou tentar representá-la.\nEu só<n>vou correr para vencer."
+            "text": "Não vou tentar representá-la.\nEu só vou<n>correr para vencer."
         },
         {
             "name": "Admire Vega",
-            "text": "E então a vitória, e a luz de uma<n>estrela de\nprimeira grandeza, serão<n>ambas minhas."
+            "text": "E então a vitória, e a luz de uma estrela<n>de\nprimeira grandeza, serão ambas<n>minhas."
         },
         {
             "name": "Admire Vega",
-            "text": "Esse é o tipo de irmã que eu quero<n>ser...\nAlguém de quem ela possa se<n>orgulhar."
+            "text": "Esse é o tipo de irmã que eu quero ser...<n>\nAlguém de quem ela possa se orgulhar."
         },
         {
             "name": "Admire Vega",
-            "text": "Alguém de quem ela possa se<n>orgulhar\nmais do que qualquer outra<n>coisa.",
+            "text": "Alguém de quem ela possa se orgulhar<n>\nmais do que qualquer outra coisa.",
             "choice_data_list": [
                 "Certo. Se esse é o caso...",
                 "Certo. Se esse é o caso..."
@@ -160,7 +161,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega estabeleceu um novo<n>sonho.\nMas ela precisará de um<n>objetivo para dar\no seu primeiro<n>passo rumo a este novo topo.",
+            "text": "Admire Vega estabeleceu um novo<n>sonho.\nMas ela precisará de um objetivo<n>para dar o\nseu primeiro passo rumo a<n>este novo topo.",
             "choice_data_list": [
                 "Vamos encarar o Tenno Sho de outono.",
                 "Vamos encarar o Tenno Sho de outono."
@@ -171,14 +172,14 @@
             "text": "...!"
         },
         {
-            "text": "Essa é a primeira corrida da Tríplice<n>\nCoroa de Outono Sênior... uma corrida<n>para\ndisputar o histórico escudo de<n>outono.",
+            "text": "Essa é a primeira corrida da Tríplice<n>Coroa\nde Outono Sênior... uma corrida<n>para\ndisputar o histórico escudo de<n>outono.",
             "choice_data_list": [
                 "Esse tipo de corrida vai complementar a\nluz de uma estrela de primeira grandeza."
             ]
         },
         {
             "name": "Admire Vega",
-            "text": "Sim... então essa será a\nminha<n>próxima parada."
+            "text": "Sim... então essa será a minha próxima<n>parada."
         },
         {
             "name": "Admire Vega",
@@ -189,15 +190,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nem por devoção ou por dever, ela<n>está\nfazendo isso apenas pelo que o<n>seu\ncoração e as suas pernas<n>desejam fazer."
+            "text": "Nem por devoção ou por dever, ela\nestá<n>fazendo isso apenas pelo que o seu<n>\ncoração e as suas pernas desejam fazer."
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega dá um passo à frente, e<n>\neu a sigo de perto quando a realidade<n>\nde nossa decisão me atinge — nós<n>\nvamos encarar o Tenno Sho de<n>outono."
+            "text": "Admire Vega dá um passo à frente, e\neu<n>a sigo de perto quando a realidade\nde<n>nossa decisão me atinge — nós\nvamos<n>encarar o Tenno Sho de outono."
         },
         {
             "name": "TV",
-            "text": "...E isso conclui os nossos\ndestaques<n>do Takarazuka Kinen de\nhoje! Que<n>corrida incrível foi essa!"
+            "text": "...E isso conclui os nossos destaques\ndo<n>Takarazuka Kinen de hoje!\nQue corrida<n>incrível foi essa!"
         },
         {
             "name": "TV",
@@ -205,7 +206,7 @@
         },
         {
             "name": "TV",
-            "text": "Um primeiro G1 para ela — é como\nse<n>tivéssemos testemunhado\num ponto<n>de virada na história!"
+            "text": "Um primeiro G1 para ela — é\ncomo se<n>tivéssemos testemunhado\num ponto de<n>virada na história!"
         },
         {
             "name": "Narita Top Road",

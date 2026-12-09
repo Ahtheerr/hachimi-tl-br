@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "At last, the day of the Asahi\nHai<n>Futurity Stakes arrives."
+            "text": "At last, the day of the Asahi\nHai Futurity<n>Stakes arrives."
         },
         {
             "name": "Grass Wonder",
-            "text": "The stands are packed—though I<n>\nwould expect no less of a G1 race.",
+            "text": "The stands are packed—though I\nwould<n>expect no less of a G1 race.",
             "color_text_info_list": [
                 "G1"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Well, Trainer. I imagine the nerves<n>\nmust be starting to sink in.",
+            "text": "Well, Trainer. I imagine the\nnerves must<n>be starting to sink in.",
             "choice_data_list": [
                 "Y-yeah...",
                 "Y-yeah..."
@@ -33,7 +34,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "That's exactly why I have to do my<n>best."
+            "text": "That's exactly why I have to do my best."
         },
         {
             "name": "Grass Wonder",

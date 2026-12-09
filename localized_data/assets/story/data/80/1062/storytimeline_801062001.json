@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Ouço alguém falando de forma bem<n>animada\ndas arquibancadas da pista<n>de treino e vou\naté lá para ver o que<n>está acontecendo..."
+            "text": "Ouço alguém falando de forma bem<n>animada\ndas arquibancadas da pista de<n>treino e vou\naté lá para ver o que está<n>acontecendo..."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ohhh, entendi, entendi! Tenho que<n>\nguardar esse movimento para<n>depois..."
+            "text": "Ohhh, entendi, entendi! Tenho que<n>\nguardar esse movimento para depois..."
         },
         {
             "name": "Matikanetannhauser",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Será que ela usou o pé de apoio para<n>\nfazer aquilo? Oh, ela se desprendeu<n>\ndo pelotão tão limpamente...",
+            "text": "Será que ela usou o pé de apoio para<n>\nfazer aquilo? Oh, ela se desprendeu\ndo<n>pelotão tão limpamente...",
             "choice_data_list": [
                 "Você com certeza está se divertindo.",
                 "Você com certeza está se divertindo."
@@ -26,11 +27,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Todo mundo aqui é realmente incrível.<n>\nTipo, elas não são estudantes da<n>\nAcademia Tracen à toa, sabe?"
+            "text": "Todo mundo aqui é realmente\nincrível.<n>Tipo, elas não são estudantes\nda<n>Academia Tracen à toa, sabe?"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "O jeito que aquela corredora\nacelera<n>na reta final é tão legal."
+            "text": "O jeito que aquela corredora\nacelera na<n>reta final é tão legal."
         },
         {
             "name": "Matikanetannhauser",
@@ -42,11 +43,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, é verdade, ela é a que sempre<n>\ncome montanhas de comida no<n>\nalmoço. Esse deve ser o segredo,<n>né?"
+            "text": "Ah, é verdade, ela é a que sempre\ncome<n>montanhas de comida no\nalmoço. Esse<n>deve ser o segredo, né?"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Sem falar na Ikuno Dictus\nali fazendo<n>um treino solo.",
+            "text": "Sem falar na Ikuno Dictus\nali fazendo um<n>treino solo.",
             "choice_data_list": [
                 "Suas habilidades de observação são\nespantosas.",
                 "Suas habilidades de observação são\nespantosas."
@@ -54,20 +55,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Hã? Eu acho que elas são\nbem<n>comuns, na verdade."
+            "text": "Hã? Eu acho que elas são\nbem comuns,<n>na verdade."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Eu realmente não tenho nenhuma<n>habilidade\nespecial própria, então<n>observar todo mundo\nde perto é o<n>mínimo que posso fazer."
-        },
-        {
-            "name": "Matikanetannhauser",
-            "text": "É por isso que sempre fico tão<n>empolgada\nquando descubro alguém<n>novo e incrível.",
-            "choice_data_list": [
-                "Você entende os estilos delas tão rápido.",
-                "Você tem um poder muito especial.",
-                "Você tem um poder muito especial."
-            ]
+            "text": "Eu realmente não tenho nenhuma<n>habilidade\nespecial própria, então<n>observar todo\nmundo de perto é o<n>mínimo que posso fazer."
         },
         {
             "name": "Matikanetannhauser",
@@ -80,7 +72,16 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, seu bajulador! Me elogiar não\nvai<n>te levar a lugar nenhum, sabe!"
+            "text": "É por isso que sempre fico tão<n>empolgada\nquando descubro alguém<n>novo e incrível.",
+            "choice_data_list": [
+                "Você entende os estilos delas tão rápido.",
+                "Você tem um poder muito especial.",
+                "Você tem um poder muito especial."
+            ]
+        },
+        {
+            "name": "Matikanetannhauser",
+            "text": "Ah, seu bajulador! Me elogiar não\nvai te<n>levar a lugar nenhum, sabe!"
         },
         {
             "name": "Matikanetannhauser",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "...Espera um pouco. Por que a Ikuno<n>está\nusando as pernas daquele<n>jeito? Está\ndiferente do que ela<n>costuma fazer..."
+            "text": "...Espera um pouco. Por que a Ikuno está<n>\nusando as pernas daquele jeito? Está<n>\ndiferente do que ela costuma fazer..."
         },
         {
             "name": "Matikanetannhauser",
@@ -96,11 +97,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Desculpa, mas eu preciso\ndescobrir!<n>Ei, Ikuno! Eeeeei!"
+            "text": "Desculpa, mas eu preciso\ndescobrir! Ei,<n>Ikuno! Eeeeei!"
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser sai correndo\na<n>uma rapidez que dificilmente\npode ser<n>considerada \"comum\"."
+            "text": "Matikanetannhauser sai correndo a uma<n>rapidez\nque dificilmente pode ser<n>considerada \"comum\"."
         },
         {
             "name": "Matikanetannhauser",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Eu sou realmente apenas uma<n>\nUmamusume bem comum... Ah,<n>\nespera. A Ikuno já terminou o treino?"
+            "text": "Eu sou realmente apenas uma<n>\nUmamusume bem comum... Ah,\nespera.<n>A Ikuno já terminou o treino?"
         },
         {
             "name": "Matikanetannhauser",
@@ -116,15 +117,15 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ela usou muito equipamento, então<n>\ntenho certeza de que precisará de<n>\numa mãozinha para guardar tudo!"
+            "text": "Ela usou muito equipamento, então<n>\ntenho certeza de que precisará de\numa<n>mãozinha para guardar tudo!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Acho que não serei de muita ajuda,<n>\nmas a limpeza ainda será mais rápida<n>\ncom duas pessoas do que com uma."
+            "text": "Acho que não serei de muita ajuda,\nmas<n>a limpeza ainda será mais rápida\ncom<n>duas pessoas do que com uma."
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser ajuda a limpar<n>com\numa força muito maior do que a<n>comum, e\na tarefa é concluída em um<n>piscar de olhos."
+            "text": "Matikanetannhauser ajuda a limpar com<n>\numa força muito maior do que a comum,<n>e\na tarefa é concluída em um piscar de<n>olhos."
         }
     ]
 }

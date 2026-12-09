@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "It's morning. Heading towards the<n>\noffice, I happen to see Manhattan<n>\nCafe in the middle of training."
+            "text": "It's morning. Heading towards the<n>\noffice, I happen to see Manhattan\nCafe<n>in the middle of training."
         },
         {
             "name": "Manhattan Cafe",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I gasp at what looks like\nwaterfalls of<n>sweat. Just how\nlong as she been<n>here running?"
+            "text": "I gasp at what looks like waterfalls of<n>sweat.\nJust how long as she been here<n>running?"
         },
         {
             "name": "Monólogo",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "I have to run... even\nfaster... so I can...<n>catch up!"
+            "text": "I have to run... even faster... so I can...<n>catch up!"
         },
         {
             "name": "Monólogo",
-            "text": "I can't believe she's right back\nto<n>training this early despite\nhow late<n>she was at it last night."
+            "text": "I can't believe she's right back to<n>training this\nearly despite how late she<n>was at it last night."
         },
         {
             "name": "Manhattan Cafe",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "If I focus... I can see my\nFriend...<n>running in front.",
+            "text": "If I focus... I can see my Friend... running<n>in front.",
             "choice_data_list": [
                 "Wait, your <i>friend?</i>"
             ]
@@ -59,8 +60,8 @@
             "name": "Manhattan Cafe",
             "text": "...Yes.",
             "choice_data_list": [
-                "I could've sworn it was\nonly you I saw last night.",
-                "I could've sworn it was\nonly you I saw last night."
+                "I could've sworn it was only you I saw last night.",
+                "I could've sworn it was only you I saw last night."
             ]
         },
         {
@@ -71,7 +72,7 @@
             "name": "Manhattan Cafe",
             "text": "...?",
             "choice_data_list": [
-                "Oh, is she the friend you\nwere talking about?"
+                "Oh, is she the friend you were talking about?"
             ]
         },
         {
@@ -84,7 +85,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "I think you're amazing the way\nyou<n>train diligently all by yourself!"
+            "text": "I think you're amazing the way\nyou train<n>diligently all by yourself!"
         },
         {
             "name": "Manhattan Cafe",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "Y-yeah, but I still think that's\namazing.<n>So, um... if it's fine by\nyou, could we<n>train together?"
+            "text": "Y-yeah, but I still think that's amazing.<n>So,\num... if it's fine by you, could we<n>train together?"
         },
         {
             "name": "Manhattan Cafe",
@@ -104,23 +105,23 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "Th-thank you! I'll do my best to keep<n>up!"
+            "text": "Th-thank you! I'll do my best to keep up!"
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "I thought I'd be able to keep\nup... but<n>before I knew it,\nI was left so far<n>behind..."
+            "text": "I thought I'd be able to keep up... but<n>\nbefore I knew it, I was left so far<n>behind..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "I knew... when to up my pace... from<n>\nyour breathing. I must've thrown\nyou<n>off your rhythm... just a little."
+            "text": "I knew... when to up my pace... from<n>\nyour breathing. I must've thrown\nyou off<n>your rhythm... just a little."
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "Ah, haha... You read me like a\nbook.<n>You're right, I probably\nmessed up<n>my pacing out of panic."
+            "text": "Ah, haha... You read me like a\nbook.<n>You're right, I probably\nmessed up my<n>pacing out of panic."
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "You're truly amazing. Once you\ntook<n>the lead, it seemed like\nyou'd never<n>let me have it back."
+            "text": "You're truly amazing. Once you took the<n>lead,\nit seemed like you'd never let me<n>have it back."
         },
         {
             "name": "Bright-Haired Umamusume",
@@ -128,11 +129,11 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "After... I passed you... my\nFriend was<n>still ahead..."
+            "text": "After... I passed you... my\nFriend was still<n>ahead..."
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "I see... I gotta admit,\nthat's a little<n>frustrating."
+            "text": "I see... I gotta admit, that's a little<n>frustrating."
         },
         {
             "name": "Manhattan Cafe",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "Oh, never mind! Thank you for\ntraining<n>with me today! Let's run\nagain some<n>other time! See you!"
+            "text": "Oh, never mind! Thank you for training<n>with me\ntoday! Let's run again some<n>other time! See you!"
         },
         {
             "name": "Manhattan Cafe",
@@ -152,11 +153,11 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "I'm just... trying to\ncatch up... to my<n>Friend."
+            "text": "I'm just... trying to catch up... to my<n>Friend."
         },
         {
             "name": "Monólogo",
-            "text": "Manhattan Cafe gazes yearningly<n>\ntowards the clearly vacant\ntrack, then<n>breaks into a run."
+            "text": "Manhattan Cafe gazes yearningly<n>towards the\nclearly vacant track, then<n>breaks into a run."
         }
     ]
 }

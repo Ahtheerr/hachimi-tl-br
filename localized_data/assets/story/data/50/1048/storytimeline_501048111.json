@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Gyaru A",
-            "text": "Isso! Elas vão participar dos<n>\npróximos testes! As duas tão<n>\nempolgadíssimas! Disseram que com<n>\ncerteza vão conseguir treinadores!"
+            "text": "Isso! Elas vão participar dos próximos<n>testes!\nAs duas tão empolgadíssimas!<n>Disseram\nque com certeza vão conseguir<n>treinadores!"
         },
         {
             "name": "Gyaru A",
-            "text": "Minha corrida de estreia também\njá<n>foi definida! Então, tipo..."
+            "text": "Minha corrida de estreia também\njá foi<n>definida! Então, tipo..."
         },
         {
             "name": "Gyaru A",
@@ -54,7 +55,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan conseguiu deixar uma<n>marca\nmaravilhosa nesses últimos<n>três anos. Graças\na isso, o próximo<n>ano também promete ser—"
+            "text": "Tosen Jordan conseguiu deixar uma<n>marca\nmaravilhosa nesses últimos três<n>anos. Graças\na isso, o próximo ano<n>também promete ser—"
         },
         {
             "name": "Monólogo",
@@ -62,11 +63,11 @@
         },
         {
             "name": "Professora",
-            "text": "Muito obrigada, como sempre, por<n>\ntodo o seu trabalho, Treinador."
+            "text": "Muito obrigada, como sempre, por\ntodo<n>o seu trabalho, Treinador."
         },
         {
             "name": "Monólogo",
-            "text": "A mulher à porta é a professora<n>responsável\npela turma de Tosen<n>Jordan. Tivemos\na oportunidade de<n>conversar sempre\nque Jordan<n>precisou de aulas extras ou\nde fazer<n>alguma prova de recuperação.",
+            "text": "A mulher à porta é a professora<n>responsável\npela turma de Tosen<n>Jordan. Tivemos\na oportunidade de<n>conversar sempre\nque Jordan precisou<n>de aulas extras ou\nde fazer alguma<n>prova de recuperação.",
             "choice_data_list": [
                 "Você também."
             ]
@@ -107,11 +108,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah, mais ou menos! Elas disseram<n>\nque vão participar dos testes em<n>\nbreve! Então estamos recebendo<n>\najuda da Palmer e da City também..."
+            "text": "Ah, mais ou menos! Elas disseram que<n>vão\nparticipar dos testes em breve!<n>Então estamos\nrecebendo ajuda da<n>Palmer e da City também..."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aliás, o que minha professora tá<n>\nfazendo atrás de você? Que<n>engraçado...\nDesde quando vocês<n>viraram amigos?",
+            "text": "Aliás, o que minha professora tá<n>fazendo\natrás de você? Que<n>engraçado...\nDesde quando vocês<n>viraram amigos?",
             "choice_data_list": [
                 "Desde que você precisou fazer\ntodas aquelas aulas extras.",
                 "Desde que você precisou fazer\ntodas aquelas aulas extras."
@@ -119,9 +120,9 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah... Hahaha... Bom, valeu\npor<n>organizar todas elas.",
+            "text": "Ah... Hahaha... Bom, valeu\npor organizar<n>todas elas.",
             "choice_data_list": [
-                "Então, tenho uma coisa\npra conversar com você."
+                "Então, tenho uma coisa pra conversar com você."
             ]
         },
         {
@@ -137,15 +138,15 @@
         },
         {
             "name": "Professora",
-            "text": "Isso mesmo. É que vou me casar.<n>Meu noivo\ne eu vamos voltar pra<n>minha cidade natal."
+            "text": "Isso mesmo. É que vou me casar. Meu<n>noivo\ne eu vamos voltar pra minha<n>cidade natal."
         },
         {
             "name": "Professora",
-            "text": "Por isso quero ver com meus<n>\npróprios olhos até onde chegou a<n>\nmaior dor de cabeça da minha turma."
+            "text": "Por isso quero ver com meus próprios<n>\nolhos até onde chegou a maior\ndor de<n>cabeça da minha turma."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Falando uma coisa dessas\nnamoral<n>na cara das suas alunas?"
+            "text": "Falando uma coisa dessas\nnamoral na<n>cara das suas alunas?"
         },
         {
             "name": "Tosen Jordan",
@@ -153,7 +154,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan e suas\namigas se<n>alinham na pista.",
+            "text": "Tosen Jordan e suas amigas se alinham<n>na pista.",
             "choice_data_list": [
                 "Preparar, apontar... já!"
             ]
@@ -168,7 +169,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan está no meio do<n>\npelotão. Ela e Gold City estão<n>\nesperando a oportunidade certa..."
+            "text": "Tosen Jordan está no meio do\npelotão.<n>Ela e Gold City estão\nesperando a<n>oportunidade certa..."
         },
         {
             "name": "Gold Ship",
@@ -180,18 +181,18 @@
         },
         {
             "name": "Professora",
-            "text": "...Sabe, nunca consegui fazer ela ficar<n>\nacordada na sala de aula. Mas olha<n>só\ncomo ela fica feliz quando tá<n>correndo."
+            "text": "...Sabe, nunca consegui fazer ela ficar<n>\nacordada na sala de aula. Mas olha só<n>\ncomo ela fica feliz quando tá correndo."
         },
         {
             "name": "Professora",
-            "text": "Pensando bem, não teve uma vez em<n>que entrei\ncorrendo no seu escritório<n>logo depois das\nférias de Ano-Novo<n>pra conversar sobre isso?",
+            "text": "Pensando bem, não teve uma vez em<n>que entrei\ncorrendo no seu escritório<n>logo depois das\nférias de Ano-Novo pra<n>conversar sobre isso?",
             "choice_data_list": [
                 "Sim, foi mesmo."
             ]
         },
         {
             "name": "Professora",
-            "text": "Ela dava um trabalhão — eu estava<n>\ngenuinamente preocupada. Mas<n>desde\nque você se tornou treinador<n>dela..."
+            "text": "Ela dava um trabalhão — eu estava<n>\ngenuinamente preocupada. Mas desde<n>\nque você se tornou treinador dela..."
         },
         {
             "name": "Tosen Jordan",
@@ -199,7 +200,7 @@
         },
         {
             "name": "Professora",
-            "text": "Sinto que ela mudou. Não, é como se<n>\ntivesse se tornado a <i>verdadeira</i><n>Jordan."
+            "text": "Sinto que ela mudou. Não, é como se<n>\ntivesse se tornado a <i>verdadeira</i> Jordan."
         },
         {
             "name": "Professora",
@@ -227,7 +228,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "<i>Suspiro...</i> Então ela vai mesmo<n>embora, né?"
+            "text": "<i>Suspiro...</i> Então ela vai mesmo embora,<n>né?"
         },
         {
             "name": "Tosen Jordan",
@@ -235,7 +236,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Então, hoje fui treinar com minhas<n>\namigas, sabe? Porque elas vão<n>\nparticipar dos testes em breve.",
+            "text": "Então, hoje fui treinar com minhas<n>amigas, sabe?\nPorque elas vão<n>participar dos testes em breve.",
             "choice_data_list": [
                 "Ah, é mesmo.",
                 "Ah, é mesmo."
@@ -243,7 +244,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Um ano, três anos... O tempo passa<n>num\npiscar de olhos, né? Tipo, eu<n>sempre achei\nque o amanhã seria<n>igualzinho ao hoje."
+            "text": "Um ano, três anos... O tempo passa num<n>\npiscar de olhos, né? Tipo, eu sempre<n>achei\nque o amanhã seria igualzinho ao<n>hoje."
         },
         {
             "name": "Tosen Jordan",
@@ -255,11 +256,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quero vencer cada vez mais corridas,<n>\ne não só as normais — quero vencer<n>\ncorridas G1 de nível GOAT também."
+            "text": "Quero vencer cada vez mais corridas,\ne<n>não só as normais — quero vencer<n>\ncorridas G1 de nível GOAT também."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quero chegar ao topo! Então... até<n>chegar a\nhora de seguirmos<n>caminhos separados..."
+            "text": "Quero chegar ao topo! Então... até<n>chegar\na hora de seguirmos caminhos<n>separados..."
         },
         {
             "name": "Tosen Jordan",

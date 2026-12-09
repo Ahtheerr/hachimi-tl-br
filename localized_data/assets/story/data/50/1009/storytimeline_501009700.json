@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -6,26 +7,26 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ack! A-aquilo não foi um bocejo!\nEu<n>só estava, hum... fazendo\nexercícios<n>de respiração profunda!"
+            "text": "Ack! A-aquilo não foi um bocejo!\nEu só<n>estava, hum... fazendo\nexercícios de<n>respiração profunda!"
         },
         {
             "name": "Monólogo",
-            "text": "Isso me lembra que tenho quase<n>certeza de\nque ela mencionou uma<n>prova chegando.",
+            "text": "Isso me lembra que tenho quase certeza<n>de\nque ela mencionou uma prova<n>chegando.",
             "choice_data_list": [
                 "Você passou a noite estudando?"
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Grr! Por que você acerta na mosca<n>\nnas horas mais esquisitas?!"
+            "text": "Grr! Por que você acerta na\nmosca nas<n>horas mais esquisitas?!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Bem, você não vai me pegar<n>bocejando\numa segunda vez! Pode<n>olhar!"
+            "text": "Bem, você não vai me pegar bocejando<n>\numa segunda vez! Pode olhar!"
         },
         {
             "name": "Monólogo",
-            "text": "Fiel à palavra, ela não boceja\nde<n>novo, embora eu perceba\nque isso<n>exige muito esforço."
+            "text": "Fiel à palavra, ela não boceja de novo,<n>embora\neu perceba que isso exige muito<n>esforço."
         }
     ]
 }

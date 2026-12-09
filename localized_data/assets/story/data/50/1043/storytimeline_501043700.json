@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Shinko Windy",
@@ -10,22 +11,22 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Nope... I was reading that super<n>popular\ncomic. Y'know, the real scary<n>one...",
+            "text": "Nope... I was reading that super popular<n>\ncomic. Y'know, the real scary one...",
             "choice_data_list": [
                 "So you were too afraid to get to sleep?"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "D-d-don't be a dummy!\nI'm not<n>scared of ghosts!"
+            "text": "D-d-don't be a dummy! I'm not scared of<n>ghosts!"
         },
         {
             "name": "Shinko Windy",
-            "text": "I'm just tired 'cause I stayed\nup to<n>read the whole thing! It\nwas super<n>funny! Hahaha..."
+            "text": "I'm just tired 'cause I stayed up to read<n>the\nwhole thing! It was super funny!<n>Hahaha..."
         },
         {
             "name": "Monologue",
-            "text": "Regardless of the reason, Shinko<n>\nWindy wasn't able to sleep and<n>\ndidn't get much rest as a result."
+            "text": "Regardless of the reason, Shinko\nWindy<n>wasn't able to sleep and\ndidn't get much<n>rest as a result."
         }
     ]
 }

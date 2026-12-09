@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "No caminho de volta de um\npasseio<n>com a Nice Nature..."
+            "text": "No caminho de volta de um\npasseio com<n>a Nice Nature..."
         },
         {
             "name": "Nice Nature",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Oi, mãe. Você nunca me\nliga assim. O<n>que foi?"
+            "text": "Oi, mãe. Você nunca me liga assim. O<n>que foi?"
         },
         {
             "name": "Nice Nature",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Aaarg, você sempre decide vir visitar<n>\ndo nada. Tá bom... Me liga depois."
+            "text": "Aaarg, você sempre decide vir visitar\ndo<n>nada. Tá bom... Me liga depois."
         },
         {
             "name": "Nice Nature",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Elas tão planejando ficar por\naqui<n>perto um tempo, então vou\nencontrar<n>com elas quando vierem.",
+            "text": "Elas tão planejando ficar por\naqui perto<n>um tempo, então vou\nencontrar com<n>elas quando vierem.",
             "choice_data_list": [
                 "Você vai chamar ela pra te ver correr?"
             ]
@@ -61,13 +62,13 @@
         },
         {
             "name": "Nice Nature",
-            "text": "D-digo, não é que eu não queira,<n>mas..."
+            "text": "D-digo, não é que eu não queira, mas..."
         },
         {
             "name": "Nice Nature",
-            "text": "É meio vergonhoso ter minha\nmãe me<n>assistindo. Parece que\neu tô no<n>ensino fundamental...",
+            "text": "É meio vergonhoso ter minha mãe me<n>assistindo.\nParece que eu tô no ensino<n>fundamental...",
             "choice_data_list": [
-                "Tenho certeza que ela\nia adorar te ver correr!",
+                "Tenho certeza que ela ia adorar te ver correr!",
                 "Eu acho que seria legal!"
             ]
         },
@@ -81,15 +82,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com certeza a mãe dela tem<n>\nsegundas intenções pra vir até aqui."
+            "text": "Com certeza a mãe dela tem\nsegundas<n>intenções pra vir até aqui."
         },
         {
             "name": "Monólogo",
-            "text": "Digo pra Nice Nature que, se eu fosse<n>a mãe\ndela, minha maior motivação<n>pra fazer essa\nviagem seria ver o<n>progresso da minha filha."
+            "text": "Digo pra Nice Nature que, se eu fosse a<n>mãe\ndela, minha maior motivação pra<n>fazer essa\nviagem seria ver o progresso<n>da minha filha."
         },
         {
             "name": "Nice Nature",
-            "text": "Ahaha, você tá começando a soar<n>\ncomo um pai de verdade agora.",
+            "text": "Ahaha, você tá começando a soar\ncomo<n>um pai de verdade agora.",
             "choice_data_list": [
                 "Eu sou o seu treinador, afinal de contas.",
                 "Eu sou o seu treinador, afinal de contas."
@@ -97,7 +98,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Verdade, os trabalhos de vocês são<n>\nbem parecidos. Mas... tem certeza?"
+            "text": "Verdade, os trabalhos de vocês são\nbem<n>parecidos. Mas... tem certeza?"
         },
         {
             "name": "Nice Nature",
@@ -109,23 +110,23 @@
         },
         {
             "name": "Nice Nature",
-            "text": "...Você tem razão. Mesmo quando eu<n>não\nvou bem, ela continua torcendo<n>por mim..."
+            "text": "...Você tem razão. Mesmo quando eu<n>não\nvou bem, ela continua torcendo por<n>mim..."
         },
         {
             "name": "Nice Nature",
-            "text": "Tá bom, você venceu! ...Vou\nconvidar<n>a minha mãe."
+            "text": "Tá bom, você venceu! ...Vou\nconvidar a<n>minha mãe."
         },
         {
             "name": "Monólogo",
-            "text": "Digo a ela que, como seu treinador,<n>\nquero que a mãe dela saiba o\nquão<n>incrível ela é como aluna."
+            "text": "Digo a ela que, como seu treinador,<n>quero que a\nmãe dela saiba o quão<n>incrível ela é como aluna."
         },
         {
             "name": "Nice Nature",
-            "text": "Aluna? Você é meu\nprofessor ou<n>coisa do tipo?"
+            "text": "Aluna? Você é meu professor ou coisa<n>do tipo?"
         },
         {
             "name": "Nice Nature",
-            "text": "Digo, você é meu treinador, então<n>acho\nque tecnicamente é meu<n>professor..."
+            "text": "Digo, você é meu treinador, então acho<n>\nque tecnicamente é meu professor..."
         },
         {
             "name": "Nice Nature",
@@ -160,7 +161,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Hm? Sério? Tá bom... Vou\navisar o<n>meu treinador.",
+            "text": "Hm? Sério? Tá bom... Vou\navisar o meu<n>treinador.",
             "choice_data_list": [
                 "O que a sua mãe disse?"
             ]
@@ -175,7 +176,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela finge que tá de saco cheio, mas<n>\nconsigo ouvir a empolgação na voz<n>dela."
+            "text": "Ela finge que tá de saco cheio, mas<n>\nconsigo ouvir a empolgação na voz dela."
         }
     ]
 }

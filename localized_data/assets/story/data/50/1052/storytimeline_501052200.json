@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -9,7 +10,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "A estreia da Urara! ♪ A estreia\nda<n>Urara! ♪ É a minha estreia!",
+            "text": "A estreia da Urara! ♪ A estreia\nda Urara!<n>♪ É a minha estreia!",
             "choice_data_list": [
                 "Você parece feliz!",
                 "Você parece feliz!"
@@ -17,7 +18,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Claro! Eu tô fazendo a minha\nestreia!<n>Eu! Isso é tão legal!"
+            "text": "Claro! Eu tô fazendo a minha\nestreia! Eu!<n>Isso é tão legal!"
         },
         {
             "name": "Haru Urara",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "E eu <i>amo</i> correr! Então\neu tô<n>super-hiper feliz!"
+            "text": "E eu <i>amo</i> correr! Então eu tô super-hiper<n>feliz!"
         },
         {
             "name": "Haru Urara",
@@ -40,7 +41,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se os resultados das nossas<n>competições\naumentaram a confiança<n>dela, então acho que\ntodos aqueles<n>dias doloridos valeram a pena."
+            "text": "Se os resultados das nossas competições<n>\naumentaram a confiança dela, então<n>acho que\ntodos aqueles dias doloridos<n>valeram a pena."
         },
         {
             "name": "Haru Urara",
@@ -48,7 +49,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Isso! Eu com certeza vou\nser a<n>número um! Lá vou eu!"
+            "text": "Isso! Eu com certeza vou\nser a número<n>um! Lá vou eu!"
         }
     ]
 }

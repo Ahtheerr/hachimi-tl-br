@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "King Halo",
@@ -14,22 +15,22 @@
         },
         {
             "name": "King Halo",
-            "text": "Vou ficar sem tempo... E eu\nesperei<n>com tanta paciência... Ngh."
+            "text": "Vou ficar sem tempo... E eu\nesperei com<n>tanta paciência... Ngh."
         },
         {
             "name": "King Halo",
-            "text": "Rrgh! Bem, terei apenas que<n>\nencontrar uma área com recepção<n>\nmelhor! E você! Venha me ajudar!"
+            "text": "Rrgh! Bem, terei apenas que encontrar<n>uma área\ncom recepção melhor! E você!<n>Venha me ajudar!"
         },
         {
             "name": "Monólogo",
-            "text": "Pelo quão desesperada ela parece,<n>deve estar\nesperando uma<n>mensagem muito importante.",
+            "text": "Pelo quão desesperada ela parece, deve<n>estar\nesperando uma mensagem muito<n>importante.",
             "choice_data_list": [
                 "Tudo bem! Pode contar comigo!"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Esta área é bem aberta, então<n>devemos\nconseguir uma cobertura de<n>rede decente..."
+            "text": "Esta área é bem aberta, então devemos<n>\nconseguir uma cobertura de rede<n>decente..."
         },
         {
             "name": "King Halo",
@@ -40,11 +41,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Ugh! Essa rede <i>imprestável!</i>\nPara a<n>próxima área!"
+            "text": "Ugh! Essa rede <i>imprestável!</i> Para a<n>próxima área!"
         },
         {
             "name": "King Halo",
-            "text": "Ohohoho! Isso mesmo! Quando se<n>\ntem sinal <i>baixo</i>, a solução certamente<n>\né ir mais <i>alto</i> para alcançá-lo!"
+            "text": "Ohohoho! Isso mesmo! Quando se\ntem<n>sinal <i>baixo</i>, a solução certamente\né ir<n>mais <i>alto</i> para alcançá-lo!"
         },
         {
             "name": "King Halo",
@@ -52,22 +53,22 @@
         },
         {
             "name": "King Halo",
-            "text": "Mas por quê?! Certamente estamos<n>mais\nperto do satélite agora do que<n>antes!",
+            "text": "Mas por quê?! Certamente estamos mais<n>\nperto do satélite agora do que antes!",
             "choice_data_list": [
                 "Satélites não têm nada a ver\ncom o sinal do seu celular..."
             ]
         },
         {
             "name": "King Halo",
-            "text": "Como é?! O sinal não é\ntransmitido<n>por um satélite?!"
+            "text": "Como é?! O sinal não é\ntransmitido por<n>um satélite?!"
         },
         {
             "name": "Monólogo",
-            "text": "Eu explico que os sinais de rede\nde<n>celular são distribuídos por\nantenas<n>de estações rádio-base."
+            "text": "Eu explico que os sinais de rede de<n>celular são\ndistribuídos por antenas de<n>estações rádio-base."
         },
         {
             "name": "King Halo",
-            "text": "Por que você não me disse isso<n>antes?!\nOnde tem uma antena? Eu<n>vou até a próxima\ncidade para<n>encontrar uma, se for preciso!"
+            "text": "Por que você não me disse isso antes?!<n>Onde\ntem uma antena? Eu vou até a<n>próxima\ncidade para encontrar uma, se<n>for preciso!"
         },
         {
             "name": "King Halo",
@@ -75,7 +76,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tentamos vários outros lugares na<n>\nesperança de encontrar um sinal<n>\nmelhor, mas lutamos para conseguir<n>\numa única barra em qualquer lugar.",
+            "text": "Tentamos vários outros lugares na<n>esperança\nde encontrar um sinal melhor,<n>mas lutamos para\nconseguir uma única<n>barra em qualquer lugar.",
             "choice_data_list": [
                 "(Onde mais poderia ter uma boa recepção?)"
             ]
@@ -86,11 +87,11 @@
         },
         {
             "name": "Frequentador da Praia B",
-            "text": "Com certeza! Vamos gravar um vídeo<n>de\nvocê comendo e mandar para todo<n>mundo!"
+            "text": "Com certeza! Vamos gravar um vídeo de<n>\nvocê comendo e mandar para todo<n>mundo!"
         },
         {
             "name": "Monólogo",
-            "text": "Eles têm recepção suficiente para<n>\nenviar um vídeo? Poderia ser esta a<n>\nsalvação que estávamos<n>procurando?!",
+            "text": "Eles têm recepção suficiente para\nenviar<n>um vídeo? Poderia ser esta a\nsalvação<n>que estávamos procurando?!",
             "choice_data_list": [
                 "Eu tenho sinal!",
                 "Eu tenho sinal!"
@@ -98,11 +99,11 @@
         },
         {
             "name": "King Halo",
-            "text": "<i>Suspiro...</i> Deve ser o que dizem sobre<n>\no lugar mais escuro ser debaixo do<n>\ncandelabro. Eu nunca teria<n>suspeitado que\naquele quiosque de<n>lanches teria Wi-Fi."
+            "text": "<i>Suspiro...</i> Deve ser o que dizem sobre\no<n>lugar mais escuro ser debaixo do<n>\ncandelabro. Eu nunca teria suspeitado<n>que\naquele quiosque de lanches teria<n>Wi-Fi."
         },
         {
             "name": "King Halo",
-            "text": "Mas agora eu posso\nfinalmente...<n><i>finalmente...</i>"
+            "text": "Mas agora eu posso finalmente...<n><i>finalmente...</i>"
         },
         {
             "name": "King Halo",
@@ -117,15 +118,15 @@
         },
         {
             "name": "King Halo",
-            "text": "A personagem principal vai aparecer<n>no\ntribunal pela primeiríssima vez! Ela<n>tem se\npreparado diligentemente para<n>o caso, e\nagora o momento crítico<n>finalmente chegou!"
+            "text": "A personagem principal vai aparecer no<n>\ntribunal pela primeiríssima vez! Ela tem<n>se\npreparado diligentemente para o<n>caso, e\nagora o momento crítico<n>finalmente chegou!"
         },
         {
             "name": "King Halo",
-            "text": "Seria devastador se a transmissão<n>\ntravasse de repente enquanto eu<n>\nestivesse assistindo! Que alívio eu\nter<n>conseguido baixar o episódio."
+            "text": "Seria devastador se a transmissão<n>travasse de\nrepente enquanto eu<n>estivesse assistindo! Que\nalívio eu ter<n>conseguido baixar o episódio."
         },
         {
             "name": "Monólogo",
-            "text": "Não acredito que enfrentamos<n>\nmontanhas e litorais apenas para<n>\nbaixar o episódio de uma série.<n>\nEmbora, de fato, aqueça meu coração<n>\nver a King Halo parecendo tão feliz..."
+            "text": "Não acredito que enfrentamos<n>montanhas\ne litorais apenas para baixar<n>o episódio de\numa série. Embora, de<n>fato, aqueça meu\ncoração ver a King<n>Halo parecendo tão feliz..."
         },
         {
             "name": "King Halo",
@@ -136,7 +137,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Hã?! S-só para você saber, meu<n>\ncomportamento frenético não teve<n>nada\na ver com o meu carinho por<n>esta série!"
+            "text": "Hã?! S-só para você saber, meu<n>\ncomportamento frenético não teve nada<n>\na ver com o meu carinho por esta série!"
         },
         {
             "name": "King Halo",
@@ -148,15 +149,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Alguém que é de primeira classe<n>\ndeve permanecer profundamente<n>\nciente das tendências populares!"
+            "text": "Alguém que é de primeira classe\ndeve<n>permanecer profundamente\nciente das<n>tendências populares!"
         },
         {
             "name": "King Halo",
-            "text": "<i>Especialmente</i> séries de TV<n>estrangeiras\nque estão se tornando o<n>assunto do\nmomento entre<n>celebridades no mundo todo!"
+            "text": "<i>Especialmente</i> séries de TV estrangeiras<n>que\nestão se tornando o assunto do<n>momento\nentre celebridades no mundo<n>todo!"
         },
         {
             "name": "King Halo",
-            "text": "E além disso, uma vez que comecei\na<n>assistir, fiquei curiosa para saber<n>\ncomo a história se desenrolaria."
+            "text": "E além disso, uma vez que comecei\na<n>assistir, fiquei curiosa para saber\ncomo a<n>história se desenrolaria."
         },
         {
             "name": "King Halo",
@@ -168,8 +169,8 @@
             "choice_data_list": [
                 "Você está livre para voltar e assistir.",
                 "Você está livre para voltar e assistir.",
-                "Só não vá passar a noite\ninteira assistindo, ok?",
-                "Só não vá passar a noite\ninteira assistindo, ok?"
+                "Só não vá passar a noite inteira assistindo, ok?",
+                "Só não vá passar a noite inteira assistindo, ok?"
             ]
         },
         {
@@ -178,8 +179,8 @@
             "choice_data_list": [
                 "Você está livre para voltar e assistir.",
                 "Você está livre para voltar e assistir.",
-                "Só não vá passar a noite\ninteira assistindo, ok?",
-                "Só não vá passar a noite\ninteira assistindo, ok?"
+                "Só não vá passar a noite inteira assistindo, ok?",
+                "Só não vá passar a noite inteira assistindo, ok?"
             ]
         },
         {
@@ -192,7 +193,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Você me serviu esplendidamente<n>hoje!\nPor meio deste, elogio os seus<n>esforços!"
+            "text": "Você me serviu esplendidamente hoje!<n>\nPor meio deste, elogio os seus esforços!"
         },
         {
             "name": "King Halo",
@@ -200,19 +201,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após emitir seu comando, a\nKing Halo<n>praticamente desfila\nde volta para o<n>seu quarto."
+            "text": "Após emitir seu comando, a King Halo<n>\npraticamente desfila de volta para o seu<n>quarto."
         },
         {
             "name": "King Halo",
-            "text": "Claro que não vou! Por quem você<n>me\ntoma? É apenas um único<n>episódio,\nentão está tudo bem! E<n>além disso..."
+            "text": "Claro que não vou! Por quem você me<n>\ntoma? É apenas um único episódio,<n>\nentão está tudo bem! E além disso..."
         },
         {
             "name": "King Halo",
-            "text": "Como uma espectadora com<n>autocontrole\nde primeira classe, eu<n>jamais\nassistiria mais do que o<n>número de\nepisódios que decidi para<n>mim mesma!"
+            "text": "Como uma espectadora com<n>\nautocontrole de primeira classe, eu<n>\njamais assistiria mais do que o número<n>de\nepisódios que decidi para mim<n>mesma!"
         },
         {
             "name": "Monólogo",
-            "text": "Ao fazer esta afirmação, a King\nHalo<n>transborda confiança em sua<n>\nhabilidade de resistir a maratonar\na<n>série e passar a noite em claro."
+            "text": "Ao fazer esta afirmação, a King Halo<n>transborda\nconfiança em sua habilidade<n>de resistir a\nmaratonar a série e passar a<n>noite em claro."
         }
     ]
 }

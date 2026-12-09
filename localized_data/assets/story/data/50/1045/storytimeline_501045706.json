@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou acompanhando Super\nCreek<n>até o dormitório dela depois\nde<n>passarmos o dia juntos."
+            "text": "Estou acompanhando Super\nCreek até o<n>dormitório dela\ndepois de passarmos o<n>dia juntos."
         },
         {
             "name": "Super Creek",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Sei que você mora pertinho daqui,<n>\nmas tome cuidado no caminho\nde<n>volta também, está bem?",
+            "text": "Sei que você mora pertinho daqui,\nmas<n>tome cuidado no caminho\nde volta<n>também, está bem?",
             "choice_data_list": [
                 "Pode deixar. Até mais."
             ]
@@ -25,15 +26,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto Super Creek se vira para<n>entrar,\nacabo erguendo os olhos para<n>o céu."
+            "text": "Enquanto Super Creek se vira para<n>entrar,\nacabo erguendo os olhos para o<n>céu."
         },
         {
             "name": "Monólogo",
-            "text": "Há tantas estrelas esta noite. Talvez<n>\nelas fiquem ainda mais bonitas se<n>\nvistas de um lugar mais escuro."
+            "text": "Há tantas estrelas esta noite. Talvez\nelas<n>fiquem ainda mais bonitas se\nvistas de<n>um lugar mais escuro."
         },
         {
             "name": "Monólogo",
-            "text": "Já que estou aqui, talvez eu\ndevesse<n>convidar Super Creek\npara observar<n>as estrelas. Mas..."
+            "text": "Já que estou aqui, talvez eu devesse<n>convidar\nSuper Creek para observar as<n>estrelas. Mas..."
         },
         {
             "name": "Super Creek",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Despeço-me de Super Creek e sigo<n>até o rio."
+            "text": "Despeço-me de Super Creek e sigo até<n>o rio."
         },
         {
             "name": "Monólogo",
@@ -83,7 +84,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Tive um pressentimento,\nentão resolvi<n>segui-lo."
+            "text": "Tive um pressentimento, então resolvi<n>segui-lo."
         },
         {
             "name": "Super Creek",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hehe, eu sabia. Você sempre se<n>contém tanto."
+            "text": "Hehe, eu sabia. Você sempre se contém<n>tanto."
         },
         {
             "name": "Super Creek",
@@ -107,11 +108,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Eu seria uma tola se desperdiçasse<n>\numa oportunidade de te mimar! ♪"
+            "text": "Eu seria uma tola se desperdiçasse\numa<n>oportunidade de te mimar! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek e eu observamos as<n>estrelas\npor um tempo antes de<n>voltarmos para casa."
+            "text": "Super Creek e eu observamos as estrelas<n>\npor um tempo antes de voltarmos para<n>casa."
         },
         {
             "name": "Super Creek",
@@ -119,11 +120,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Então vamos dizer que fui <i>eu</i> quem<n>quis\nobservar as estrelas com <i>você</i><n>esta noite."
+            "text": "Então vamos dizer que fui <i>eu</i> quem quis<n>\nobservar as estrelas com <i>você</i> esta<n>noite."
         },
         {
             "name": "Super Creek",
-            "text": "Deixe-me ficar ao seu lado só\nmais<n>um pouquinho, está bem? ♪"
+            "text": "Deixe-me ficar ao seu lado só\nmais um<n>pouquinho, está bem? ♪"
         },
         {
             "name": "Super Creek",
@@ -131,7 +132,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sinto que ela consegue enxergar<n>\natravés de mim. Apesar do leve<n>\nconstrangimento, passamos um<n>\ntempo observando as estrelas<n>juntos."
+            "text": "Sinto que ela consegue enxergar através<n>de\nmim. Apesar do leve<n>constrangimento, passamos\num tempo<n>observando as estrelas juntos."
         }
     ]
 }

@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
-            "text": "Eu consegui... eu consegui, eu<n>consegui! Hehe!"
+            "text": "Eu consegui... eu consegui, eu consegui!<n>Hehe!"
         },
         {
             "name": "Monólogo",
-            "text": "É meu dia de folga, então vou ao<n>centro da cidade. Lá, esbarro em uma<n>Rice Shower bastante jovial.",
+            "text": "É meu dia de folga, então vou ao centro<n>da cidade.\nLá, esbarro em uma Rice<n>Shower bastante jovial.",
             "choice_data_list": [
                 "Parece que você está de bom humor, Rice!",
                 "Parece que você está de bom humor, Rice!"
@@ -14,21 +15,21 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, Maninho! Hehe... Mhm. Hoje é<n>um dia bom!",
+            "text": "Ah, Maninho! Hehe... Mhm. Hoje é um<n>dia bom!",
             "choice_data_list": [
                 "Um dia bom, é?"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, Maninha! Hehe... Mhm. Hoje é<n>um dia bom!",
+            "text": "Ah, Maninha! Hehe... Mhm. Hoje é um<n>dia bom!",
             "choice_data_list": [
                 "Um dia bom, é?"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Bem, hum... eu consegui um ingresso<n>para a adaptação teatral de \"A Rosa<n>Azul da Boa Sorte\"."
+            "text": "Bem, hum... eu consegui um ingresso<n>para a\nadaptação teatral de \"A Rosa<n>Azul da Boa Sorte\"."
         },
         {
             "name": "Monólogo",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Você sabe como eu sempre acabo<n>trazendo infelicidade... Então,<n>geralmente, evito lugares como o<n>teatro, com muita gente."
+            "text": "Você sabe como eu sempre acabo<n>trazendo infelicidade... Então,<n>\ngeralmente, evito lugares como o<n>teatro, com muita gente."
         },
         {
             "name": "Rice Shower",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Do nada, um gato preto arranca o<n>ingresso da Rice do bolso dela e sai<n>correndo!"
+            "text": "Do nada, um gato preto arranca o<n>ingresso\nda Rice do bolso dela e sai<n>correndo!"
         },
         {
             "name": "Rice Shower",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower persegue o gato preto e<n>eu rapidamente a sigo!"
+            "text": "Rice Shower persegue o gato preto e eu<n>rapidamente a sigo!"
         },
         {
             "name": "Rice Shower",
@@ -76,11 +77,11 @@
         },
         {
             "name": "Construction Worker",
-            "text": "Calma aí, mocinha! Desculpe, mas<n>esta estrada está bloqueada para<n>obras."
+            "text": "Calma aí, mocinha! Desculpe, mas esta<n>\nestrada está bloqueada para obras."
         },
         {
             "name": "Rice Shower",
-            "text": "Hein?! O-o que eu devo fazer? O<n>senhor Gatinho com certeza foi por<n>aqui!"
+            "text": "Hein?! O-o que eu devo fazer? O senhor<n>\nGatinho com certeza foi por aqui!"
         },
         {
             "name": "Construction Worker",
@@ -88,15 +89,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah... M-mostre-me, por favor! Uma<n>ladeira não será problema... eu posso<n>correr!"
+            "text": "Ah... M-mostre-me, por favor! Uma<n>ladeira\nnão será problema... eu posso<n>correr!"
         },
         {
             "name": "Rice Shower",
-            "text": "Maninho, me avise se você ficar<n>cansado, tá bom? Eu posso segurar<n>sua mão!"
+            "text": "Maninho, me avise se você ficar<n>cansado,\ntá bom? Eu posso segurar sua<n>mão!"
         },
         {
             "name": "Rice Shower",
-            "text": "Maninha, me avise se você ficar<n>cansado, tá bom? Eu posso segurar<n>sua mão!"
+            "text": "Maninha, me avise se você ficar<n>cansado,\ntá bom? Eu posso segurar sua<n>mão!"
         },
         {
             "name": "Rice Shower",
@@ -111,11 +112,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mhm, na surdina! Vem cá, senhor<n>Gatinho, eu não vou morder —<n>prometo!"
+            "text": "Mhm, na surdina! Vem cá, senhor<n>\nGatinho, eu não vou morder — prometo!"
         },
         {
             "name": "Monólogo",
-            "text": "Rice e eu nos aproximamos<n>lentamente do gato, quando de<n>repente, sinto algo sob meu pé!"
+            "text": "Rice e eu nos aproximamos lentamente<n>do gato,\nquando de repente, sinto algo<n>sob meu pé!"
         },
         {
             "name": "Rice Shower",
@@ -123,30 +124,30 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ai... o que uma casca de banana está<n>fazendo aqui — e duas, ainda por<n>cima! Você está bem, Maninho?"
+            "text": "Ai... o que uma casca de banana está<n>fazendo aqui\n— e duas, ainda por cima!<n>Você está bem, Maninho?"
         },
         {
             "name": "Rice Shower",
-            "text": "Ai... o que uma casca de banana está<n>fazendo aqui — e duas, ainda por<n>cima! Você está bem, Maninha?"
+            "text": "Ai... o que uma casca de banana está<n>fazendo aqui\n— e duas, ainda por cima!<n>Você está bem, Maninha?"
         },
         {
             "name": "Monólogo",
-            "text": "Quando conseguimos nos levantar, o<n>gato não está em lugar nenhum. Nem<n>vimos em que direção ele fugiu...",
+            "text": "Quando conseguimos nos levantar, o<n>gato não está em\nlugar nenhum. Nem<n>vimos em que direção ele fugiu...",
             "choice_data_list": [
                 "(O que podemos fazer agora?)"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Maninho, vou perguntar por aí e ver<n>se alguém viu o senhor Gatinho."
+            "text": "Maninho, vou perguntar por aí e ver se<n>alguém viu o senhor Gatinho."
         },
         {
             "name": "Rice Shower",
-            "text": "Maninha, vou perguntar por aí e ver<n>se alguém viu o senhor Gatinho."
+            "text": "Maninha, vou perguntar por aí e ver se<n>alguém viu o senhor Gatinho."
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower se levanta, reúne toda a<n>sua coragem e começa a pedir<n>informações para as pessoas<n>próximas."
+            "text": "Rice Shower se levanta, reúne toda a<n>sua coragem e\ncomeça a pedir<n>informações para as pessoas próximas."
         },
         {
             "name": "Rice Shower",
@@ -154,7 +155,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice e eu continuamos procurando<n>pelo gato preto. Algum tempo depois,<n>por volta do pôr do sol, finalmente<n>conseguimos um avanço!"
+            "text": "Rice e eu continuamos procurando pelo<n>gato preto. Algum tempo\ndepois, por<n>volta do pôr do sol, finalmente<n>conseguimos um avanço!"
         },
         {
             "name": "Black Cat",
@@ -162,7 +163,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Senhor Gatinho! Você ainda está com<n>o ingresso na boca... Graças a Deus!",
+            "text": "Senhor Gatinho! Você ainda está com\no<n>ingresso na boca... Graças a Deus!",
             "choice_data_list": [
                 "Tudo bem, eu assumo daqui.",
                 "Tudo bem, eu assumo daqui."
@@ -178,7 +179,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mas... eu tenho que dar tudo de mim.<n>Eu <i>quero</i> dar tudo de mim."
+            "text": "Mas... eu tenho que dar tudo de mim. Eu<n><i>quero</i> dar tudo de mim."
         },
         {
             "name": "Rice Shower",
@@ -186,15 +187,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tendo se decidido, Rice caminha até o<n>arbusto onde o gato está escondido."
+            "text": "Tendo se decidido, Rice caminha até\no<n>arbusto onde o gato está escondido."
         },
         {
             "name": "Rice Shower",
-            "text": "Senhor Gatinho! P-por favor, não fuja<n>— eu tenho algo para te dizer."
+            "text": "Senhor Gatinho! P-por favor, não fuja —<n>eu tenho algo para te dizer."
         },
         {
             "name": "Rice Shower",
-            "text": "Esse ingresso é muito precioso para<n>mim... E-então eu quero que você o<n>devolva!"
+            "text": "Esse ingresso é muito precioso para<n>mim...\nE-então eu quero que você o<n>devolva!"
         },
         {
             "name": "Rice Shower",
@@ -233,19 +234,19 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mhm... Só porque você estava<n>comigo."
+            "text": "Mhm... Só porque você estava comigo."
         },
         {
             "name": "Rice Shower",
-            "text": "Mhm... Só porque você estava<n>comigo."
+            "text": "Mhm... Só porque você estava comigo."
         },
         {
             "name": "Rice Shower",
-            "text": "Quando você está ao meu lado, sinto<n>que posso dar tudo de mim — como<n>se eu pudesse fazer qualquer coisa."
+            "text": "Quando você está ao meu lado, sinto<n>que posso dar\ntudo de mim — como se<n>eu pudesse fazer qualquer coisa."
         },
         {
             "name": "Rice Shower",
-            "text": "Quando você está ao meu lado, sinto<n>que posso dar tudo de mim — como<n>se eu pudesse fazer qualquer coisa."
+            "text": "Quando você está ao meu lado, sinto<n>que posso dar\ntudo de mim — como se<n>eu pudesse fazer qualquer coisa."
         },
         {
             "name": "Rice Shower",
@@ -265,15 +266,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hum, na verdade... eu comprei dois<n>ingressos. Sabe, como agradecimento<n>por sempre cuidar de mim."
+            "text": "Hum, na verdade... eu comprei dois<n>ingressos. Sabe,\ncomo agradecimento<n>por sempre cuidar de mim."
         },
         {
             "name": "Rice Shower",
-            "text": "Hum, na verdade... eu comprei dois<n>ingressos. Sabe, como agradecimento<n>por sempre cuidar de mim."
+            "text": "Hum, na verdade... eu comprei dois<n>ingressos. Sabe,\ncomo agradecimento<n>por sempre cuidar de mim."
         },
         {
             "name": "Rice Shower",
-            "text": "V-você viria assistir a isso comigo?<n>Ou ir comigo é... apenas um<n>incômodo...",
+            "text": "V-você viria assistir a isso comigo? Ou\nir<n>comigo é... apenas um incômodo...",
             "choice_data_list": [
                 "De jeito nenhum — fico feliz por ter me\nconvidado!",
                 "De jeito nenhum — fico feliz por ter me\nconvidado!"
@@ -285,7 +286,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas quando pego o ingresso da Rice,<n>algo preocupante chama minha<n>atenção...",
+            "text": "Mas quando pego o ingresso da Rice,<n>\nalgo preocupante chama minha<n>atenção...",
             "choice_data_list": [
                 "Esses ingressos são para hoje!",
                 "Esses ingressos são para hoje!"
@@ -297,11 +298,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Você tem razão! Temos que nos<n>apressar então!"
+            "text": "Você tem razão! Temos que nos apressar<n>então!"
         },
         {
             "name": "Monólogo",
-            "text": "No final, Rice e eu chegamos ao teatro<n>bem na hora, conseguindo, de alguma<n>forma, assistir ao show da noite."
+            "text": "No final, Rice e eu chegamos ao teatro<n>bem na hora,\nconseguindo, de alguma<n>forma, assistir ao show da noite."
         }
     ]
 }

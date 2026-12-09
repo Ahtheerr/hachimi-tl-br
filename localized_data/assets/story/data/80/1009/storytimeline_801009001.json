@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Certo, hora de me trocar! Vou dar\no<n>meu sangue na corrida hoje!"
+            "text": "Certo, hora de me trocar! Vou\ndar o meu<n>sangue na corrida hoje!"
         },
         {
             "name": "Monólogo",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Não! Eu achei que fosse a primeira a<n>\nchegar! Não acredito que estou em<n>segundo!",
+            "text": "Não! Eu achei que fosse a primeira a<n>chegar!\nNão acredito que estou em<n>segundo!",
             "choice_data_list": [
                 "Você sempre vem cedo assim?",
                 "Você sempre vem cedo assim?",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Não! Eu achei que fosse a primeira a<n>\nchegar! Não acredito que estou em<n>segundo!",
+            "text": "Não! Eu achei que fosse a primeira a<n>chegar!\nNão acredito que estou em<n>segundo!",
             "choice_data_list": [
                 "Você sempre vem cedo assim?",
                 "Você sempre vem cedo assim?",
@@ -55,19 +56,19 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Sempre viso ser a número um. Quero<n>ser a\nprimeira a chegar na escola e a<n>corredora\nque completa o maior<n>número de voltas."
+            "text": "Sempre viso ser a número um. Quero ser<n>a\nprimeira a chegar na escola e a<n>corredora\nque completa o maior número<n>de voltas."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Não é a mesma coisa! Ficar em<n>segundo lugar\nestá fora de questão!<n>É o primeiro ou nada!"
+            "text": "Não é a mesma coisa! Ficar em segundo<n>lugar\nestá fora de questão! É o primeiro<n>ou nada!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Chegar aqui cedo não tem a mesma<n>\ngraça se eu não for a número um!<n>Ugh,\nestou com muita, muita, muita<n>RAIVA!"
+            "text": "Chegar aqui cedo não tem a mesma<n>\ngraça se eu não for a número um! Ugh,<n>\nestou com muita, muita, muita RAIVA!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você não terá tanta sorte amanhã! Eu<n>\ncom certeza serei a primeira na<n>escola!"
+            "text": "Você não terá tanta sorte amanhã! Eu<n>\ncom certeza serei a primeira na escola!"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Arriving at a Kansai food fair,\nI spot<n>Tamamo Cross and\nSuper Creek<n>touring the stalls."
+            "text": "Arriving at a Kansai food fair, I spot<n>Tamamo\nCross and Super Creek touring<n>the stalls."
         },
         {
             "name": "Super Creek",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "You're right! Good eye, Creek! Hello,<n>\nma'am! Hit me with the goods!"
+            "text": "You're right! Good eye, Creek!\nHello,<n>ma'am! Hit me with the goods!"
         },
         {
             "name": "Food Stall Lady",
@@ -18,19 +19,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Yup! Um, you seem kinda down,<n>\nma'am. Somethin' wrong?"
+            "text": "Yup! Um, you seem kinda\ndown, ma'am.<n>Somethin' wrong?"
         },
         {
             "name": "Food Stall Lady",
-            "text": "Sucks to say, but business hasn't<n>\nbeen great. The folk here can't tell<n>\nthe difference between Osaka-style<n>\ngrilled squid 'n their local stuff."
+            "text": "Sucks to say, but business hasn't been<n>great.\nThe folk here can't tell the<n>difference between\nOsaka-style grilled<n>squid 'n their local stuff."
         },
         {
             "name": "Tamamo Cross",
-            "text": "And I bet you've been pourin'\nyour<n>heart into makin' these...\nNow I'm<n>feelin' down too."
+            "text": "And I bet you've been pourin' your heart<n>\ninto makin' these... Now I'm feelin' down<n>too."
         },
         {
             "name": "Tamamo Cross",
-            "text": "I know! I'll go 'n attract\nsome<n>customers for ya!"
+            "text": "I know! I'll go 'n attract some customers<n>for ya!"
         },
         {
             "name": "Super Creek",
@@ -42,27 +43,27 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ahahaha! Just wait—you'll be up to<n>\nyour ears in customers before long!"
+            "text": "Ahahaha! Just wait—you'll be up to\nyour<n>ears in customers before long!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hey, you two! Can I interest you\nin<n>some delish grilled squid?!"
+            "text": "Hey, you two! Can I interest you\nin some<n>delish grilled squid?!"
         },
         {
             "name": "Umamusume A",
-            "text": "Grilled squid? But you\ncan get that<n>anywhere..."
+            "text": "Grilled squid? But you can get that<n>anywhere..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Think again! This isn't\nyour ordinary<n>grilled squid!"
+            "text": "Think again! This isn't your\nordinary<n>grilled squid!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "It's an Osakan specialty, grilled\nin a<n>batter like a crepe! Buy\nnow to get a<n>bargain—one pack\nfor a measly five<n>million yen!"
+            "text": "It's an Osakan specialty, grilled in a<n>batter\nlike a crepe! Buy now to get a<n>bargain—one\npack for a measly five<n>million yen!"
         },
         {
             "name": "Super Creek",
-            "text": "Tamtam, is that true? Is\nit really a<n>luxury cuisine?"
+            "text": "Tamtam, is that true? Is it really a luxury<n>cuisine?"
         },
         {
             "name": "Tamamo Cross",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "But as a grilled squid connoisseur,\n<i>I'd</i><n>pay five million for\nthis—and that's a<n>guarantee!"
+            "text": "But as a grilled squid connoisseur, <i>I'd</i><n>pay\nfive million for this—and that's a<n>guarantee!"
         },
         {
             "name": "Super Creek",
-            "text": "Tamtam... I didn't know grilled\nsquid<n>got you so... fired up."
+            "text": "Tamtam... I didn't know grilled\nsquid got<n>you so... fired up."
         },
         {
             "name": "Tamamo Cross",
@@ -82,15 +83,11 @@
         },
         {
             "name": "Umamusume B",
-            "text": "Ahaha! I love the comedy act!\nMaybe<n>I'll give that squid a try!"
+            "text": "Ahaha! I love the comedy act!\nMaybe I'll<n>give that squid a try!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Y'mean it?! Then that stall over<n>\nthere's where you wanna go!"
-        },
-        {
-            "name": "Tamamo Cross",
-            "text": "All right, let's keep this\nrolling! You<n>there, hot stuff!"
+            "text": "Y'mean it?! Then that stall over\nthere's<n>where you wanna go!"
         },
         {
             "name": "Tamamo Cross",
@@ -98,22 +95,26 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Wait, aren't you a trainer from<n>\nTracen? Were you watchin' us?",
+            "text": "All right, let's keep this\nrolling! You<n>there, hot stuff!"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Wait, aren't you a trainer from\nTracen?<n>Were you watchin' us?",
             "choice_data_list": [
                 "Yeah. You sure know how to advertise."
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "That's 'cause business is more than<n>just\nnumbers—you gotta really<n><i>connect</i> to people!"
+            "text": "That's 'cause business is more than just<n>\nnumbers—you gotta really <i>connect</i> to<n>people!"
         },
         {
             "name": "Super Creek",
-            "text": "But we're just chatting to them,<n>aren't we?"
+            "text": "But we're just chatting to them, aren't<n>we?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Yeah, but they can tell we're doin' it<n>\nwith heart! We wouldn't have that if<n>\nwe didn't wanna help the squid lady!",
+            "text": "Yeah, but they can tell we're doin' it<n>\nwith heart! We wouldn't have that if\nwe<n>didn't wanna help the squid lady!",
             "choice_data_list": [
                 "You're making me want some.",
                 "You're making me want some.",
@@ -122,7 +123,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Yeah, but they can tell we're doin' it<n>\nwith heart! We wouldn't have that if<n>\nwe didn't wanna help the squid lady!",
+            "text": "Yeah, but they can tell we're doin' it<n>\nwith heart! We wouldn't have that if\nwe<n>didn't wanna help the squid lady!",
             "choice_data_list": [
                 "You're making me want some.",
                 "You're making me want some.",
@@ -139,19 +140,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Course I am! Business done\nright<n>makes everyone happy!"
+            "text": "Course I am! Business done\nright makes<n>everyone happy!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "I'm sellin' squid 'n\nsmiles—nothin'<n>beats that!"
+            "text": "I'm sellin' squid 'n smiles—nothin' beats<n>that!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Course! I bet the squid lady's<n>\ngrinnin' ear to ear right now!"
+            "text": "Course! I bet the squid lady's\ngrinnin' ear<n>to ear right now!"
         },
         {
             "name": "Super Creek",
-            "text": "Hehe. You're such a lovely girl,<n>Tamtam.\nCome here, let me pat your<n>head! ♪"
+            "text": "Hehe. You're such a lovely girl, Tamtam.<n>\nCome here, let me pat your head! ♪"
         },
         {
             "name": "Tamamo Cross",
@@ -159,7 +160,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Save the praise for later—we've\nstill<n>got squid to sell, yeah?!"
+            "text": "Save the praise for later—we've\nstill got<n>squid to sell, yeah?!"
         }
     ]
 }

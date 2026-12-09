@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje é o primeiro dia do<n>acampamento\nde verão. É um período<n>de treinamento\nintenso, no qual as<n>corredoras podem\naprimorar suas<n>habilidades práticas."
+            "text": "Hoje é o primeiro dia do acampamento<n>\nde verão. É um período de treinamento<n>\nintenso, no qual as corredoras podem<n>\naprimorar suas habilidades práticas."
         },
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Não se deixe abater pelo calor.<n>\nPreciso que você esteja no seu<n>\nmelhor comportamento de cobaia!",
+            "text": "Não se deixe abater pelo calor. Preciso<n>que você\nesteja no seu melhor<n>comportamento de cobaia!",
             "choice_data_list": [
                 "Você sabe que esse acampamento\nde verão é para você, né?!",
                 "Você sabe que esse acampamento\nde verão é para você, né?!"
@@ -22,11 +23,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Um adulto de verdade não deveria\nse<n>preocupar com trivialidades como<n>\nessas. Venha, vamos aproveitar o<n>verão!"
+            "text": "Um adulto de verdade não deveria\nse<n>preocupar com trivialidades como\nessas.<n>Venha, vamos aproveitar o verão!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim foi a calmaria que precedeu<n>\na inevitável tempestade que seria o<n>\nacampamento de verão com Agnes<n>Tachyon!"
+            "text": "E assim foi a calmaria que precedeu\na<n>inevitável tempestade que seria o<n>\nacampamento de verão com Agnes<n>Tachyon!"
         },
         {
             "name": "Reporter A",

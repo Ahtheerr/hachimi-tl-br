@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Corro na direção de onde veio a voz<n>\ne encontro Taiki Shuttle no campo da<n>\nescola, puxando algumas trepadeiras.",
+            "text": "Corro na direção de onde veio a voz\ne<n>encontro Taiki Shuttle no campo da<n>\nescola, puxando algumas trepadeiras.",
             "choice_data_list": [
                 "Você está bem?"
             ]
@@ -24,7 +25,7 @@
             "text": "Urgh... Trainer! Me dá uma mão aqui!"
         },
         {
-            "text": "A diretora pediu para eu\ncolher essas<n>abóboras!",
+            "text": "A diretora pediu para eu colher essas<n>abóboras!",
             "choice_data_list": [
                 "Abóboras?"
             ]
@@ -35,11 +36,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Tem coisas como um concurso da<n>maior\nabóbora e uma corrida em que<n>você\nprecisa correr carregando uma<n>abóbora!"
+            "text": "Tem coisas como um concurso da maior<n>\nabóbora e uma corrida em que você<n>\nprecisa correr carregando uma abóbora!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Sem falar nas músicas e danças sob<n>\nas estrelas! É emocionante demais!"
+            "text": "Sem falar nas músicas e danças sob\nas<n>estrelas! É emocionante demais!"
         },
         {
             "name": "Taiki Shuttle",
@@ -51,7 +52,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Mas agora que parei para pensar...<n>nunca\ncheguei a colher uma abóbora<n>de verdade."
+            "text": "Mas agora que parei para pensar...<n>nunca\ncheguei a colher uma abóbora de<n>verdade."
         },
         {
             "name": "Taiki Shuttle",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "O que quero dizer é... preciso\nda sua<n>ajuda, Trainer!",
+            "text": "O que quero dizer é...\npreciso da sua<n>ajuda, Trainer!",
             "choice_data_list": [
                 "Vamos transformar isso numa competição!",
                 "Vou te mostrar como se faz."
@@ -79,11 +80,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Taiki Shuttle e eu nos divertimos<n>bastante\ndisputando quem consegue<n>colher mais\nabóboras, até limparmos<n>o campo inteiro."
+            "text": "Taiki Shuttle e eu nos divertimos<n>bastante\ndisputando quem consegue<n>colher mais\nabóboras, até limparmos o<n>campo inteiro."
         },
         {
             "name": "Monólogo",
-            "text": "E assim, acabo ajudando Taiki<n>\nShuttle na colheita das abóboras."
+            "text": "E assim, acabo ajudando Taiki\nShuttle<n>na colheita das abóboras."
         },
         {
             "name": "Taiki Shuttle",
@@ -91,7 +92,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Sabe, acho que posso aproveitar\nisso<n>nas minhas corridas\ntambém! Vamos<n>testar no treino!",
+            "text": "Sabe, acho que posso aproveitar isso<n>nas minhas\ncorridas também! Vamos<n>testar no treino!",
             "choice_data_list": [
                 "After we finish harvesting all these."
             ]

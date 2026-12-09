@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -13,11 +14,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Tenho cometido pequenos erros\nem<n>tudo que faço. Simplesmente\nnão tô<n>me sentindo eu mesma..."
+            "text": "Tenho cometido pequenos erros\nem<n>tudo que faço. Simplesmente\nnão tô me<n>sentindo eu mesma..."
         },
         {
             "name": "Oguri Cap",
-            "text": "A Masa sempre dizia: \"Quando<n>\nestiver passando por dificuldades,<n>\npeça ajuda aos deuses.\""
+            "text": "A Masa sempre dizia: \"Quando estiver<n>passando\npor dificuldades, peça ajuda<n>aos deuses.\""
         },
         {
             "name": "Oguri Cap",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Por isso, decidi pedir ajuda aos<n>deuses.",
+            "text": "Por isso, decidi pedir ajuda aos deuses.",
             "choice_data_list": [
                 "Vou rezar com você."
             ]
@@ -40,27 +41,27 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Também deixei uma oferenda, então<n>espero\nque nossas preces sejam<n>atendidas..."
+            "text": "Também deixei uma oferenda, então<n>\nespero que nossas preces sejam<n>atendidas..."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Hm? Tem alguma coisa no meu<n>bolso."
+            "text": "...Hm? Tem alguma coisa no meu bolso."
         },
         {
             "name": "Oguri Cap",
-            "text": "Não acredito! É um cupom que dá<n>direito a\numa porção extra de ramen<n>grátis! Os deuses\nnão perderam<n>tempo pra atender meu pedido!"
+            "text": "Não acredito! É um cupom que dá<n>direito a\numa porção extra de ramen<n>grátis! Os deuses\nnão perderam tempo<n>pra atender meu pedido!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Acho que estão me dizendo\npra<n>encher a barriga de ramen\ne<n>recuperar minhas energias!"
+            "text": "Acho que estão me dizendo pra encher<n>a\nbarriga de ramen e recuperar minhas<n>energias!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Já tô me sentindo melhor!\nCerto,<n>vamos comer ramen!"
+            "text": "Já tô me sentindo melhor!\nCerto, vamos<n>comer ramen!"
         },
         {
             "name": "Monólogo",
-            "text": "Com a resposta às suas preces,<n>Oguri\nCap sai saltitando alegremente<n>pela\nestrada enquanto vamos comer<n>ramen."
+            "text": "Com a resposta às suas preces, Oguri<n>\nCap sai saltitando alegremente pela<n>\nestrada enquanto vamos comer ramen."
         },
         {
             "name": "Oguri Cap",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Isso não parece ser um bom sinal<n>\npras coisas que estão por vir..."
+            "text": "Isso não parece ser um bom sinal\npras<n>coisas que estão por vir..."
         }
     ]
 }

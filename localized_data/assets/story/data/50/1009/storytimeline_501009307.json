@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Multidão",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ouça esses gritos. Todos\nestão<n>olhando para mim."
+            "text": "Ouça esses gritos. Todos\nestão olhando<n>para mim."
         },
         {
             "name": "Daiwa Scarlet",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "É assim que as coisas devem ser.<n>Não\nvou abrir mão deste lugar—por<n>ninguém.",
+            "text": "É assim que as coisas devem ser. Não<n>\nvou abrir mão deste lugar—por ninguém.",
             "choice_data_list": [
                 "Então só precisamos continuar vencendo."
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hora de continuar minha turnê da<n>\nTiara. A próxima é... o Japanese<n>Oaks!"
+            "text": "Hora de continuar minha turnê da\nTiara.<n>A próxima é... o Japanese Oaks!"
         }
     ]
 }

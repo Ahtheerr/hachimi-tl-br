@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Também acabei dando trabalho a<n>\nvocê, Treinador. Sinto muito por isso.",
+            "text": "Também acabei dando trabalho a\nvocê,<n>Treinador. Sinto muito por isso.",
             "choice_data_list": [
                 "Acho melhor descansar hoje.",
                 "De agora em diante, você deveria prestar\nmais atenção ao que está ao seu redor."
@@ -14,7 +15,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Também acabei dando trabalho a<n>\nvocê, Treinador. Sinto muito por isso.",
+            "text": "Também acabei dando trabalho a\nvocê,<n>Treinador. Sinto muito por isso.",
             "choice_data_list": [
                 "Acho melhor descansar hoje.",
                 "De agora em diante, você deveria prestar\nmais atenção ao que está ao seu redor."
@@ -22,11 +23,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "O quê?! I-isso já é exagero! Um<n>simples\natendimento médico seria<n>suficiente!"
+            "text": "O quê?! I-isso já é exagero! Um simples<n>\natendimento médico seria suficiente!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ora essa. Cortes e hematomas não<n>\nsão comuns durante o treinamento?<n>Se\nficar preocupado com algo tão<n>pequeno,\nnunca vai conseguir relaxar,<n>sabia?",
+            "text": "Ora essa. Cortes e hematomas não são<n>\ncomuns durante o treinamento? Se ficar<n>\npreocupado com algo tão pequeno,<n>\nnunca vai conseguir relaxar, sabia?",
             "choice_data_list": [
                 "Não preciso relaxar.",
                 "Não preciso relaxar."
@@ -42,11 +43,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Se insiste, então vou me dedicar<n>\ninteiramente ao descanso e à<n>\nrecuperação pelo resto do dia."
+            "text": "Se insiste, então vou me dedicar<n>inteiramente\nao descanso e à<n>recuperação pelo resto do dia."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de tratar o ferimento de<n>Mejiro\nMcQueen, acompanho-a de<n>volta ao dormitório."
+            "text": "Depois de tratar o ferimento de Mejiro<n>\nMcQueen, acompanho-a de volta ao<n>dormitório."
         },
         {
             "name": "Mejiro McQueen",
@@ -54,7 +55,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "No entanto, pensar que\ncometi um<n>erro tão básico..."
+            "text": "No entanto, pensar que\ncometi um erro<n>tão básico..."
         },
         {
             "name": "Mejiro McQueen",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de tratar o ferimento de<n>Mejiro\nMcQueen, dou a ela o resto<n>do dia de folga."
+            "text": "Depois de tratar o ferimento de Mejiro<n>\nMcQueen, dou a ela o resto do dia de<n>folga."
         },
         {
             "name": "Mejiro McQueen",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Pode-se dizer que minha<n>concentração\nprova que estou<n>treinando com eficiência."
+            "text": "Pode-se dizer que minha concentração<n>\nprova que estou treinando com<n>eficiência."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Se eu conseguir aprimorar ainda mais<n>\nessa capacidade de concentração, ela<n>\ncertamente será útil em algum<n>momento."
+            "text": "Se eu conseguir aprimorar ainda mais<n>\nessa capacidade de concentração, ela<n>\ncertamente será útil em algum momento."
         },
         {
             "name": "Mejiro McQueen",

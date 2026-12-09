@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Oguri Cap está excepcionalmente<n>determinada\ne pede para<n>prolongarmos o treino de hoje."
+            "text": "Oguri Cap está excepcionalmente<n>determinada\ne pede para prolongarmos<n>o treino de hoje."
         },
         {
             "name": "Oguri Cap",
-            "text": "Preciso me esforçar tanto quanto<n>\ntodos as alunas da academia<n>\njuntos... Não, até mais do que isso!",
+            "text": "Preciso me esforçar tanto quanto\ntodos<n>as alunas da academia\njuntos... Não, até<n>mais do que isso!",
             "choice_data_list": [
                 "De onde veio essa determinação toda?",
                 "De onde veio essa determinação toda?"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Todo mundo aqui corre o tempo<n>todo. Mesmo\na essa hora, ainda tem<n>gente treinando."
+            "text": "...Todo mundo aqui corre o tempo todo.<n>\nMesmo a essa hora, ainda tem gente<n>treinando."
         },
         {
             "name": "Oguri Cap",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "O que estou fazendo agora não é<n>suficiente.\nSe quiser vencer, não<n>tenho escolha\na não ser treinar ainda<n>mais pesado.",
+            "text": "O que estou fazendo agora não é<n>suficiente.\nSe quiser vencer, não tenho<n>escolha\na não ser treinar ainda mais<n>pesado.",
             "choice_data_list": [
                 "É esse o espírito!",
                 "Cada um tem seu próprio ritmo.",
@@ -31,7 +32,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "O que estou fazendo agora não é<n>suficiente.\nSe quiser vencer, não<n>tenho escolha\na não ser treinar ainda<n>mais pesado.",
+            "text": "O que estou fazendo agora não é<n>suficiente.\nSe quiser vencer, não tenho<n>escolha\na não ser treinar ainda mais<n>pesado.",
             "choice_data_list": [
                 "É esse o espírito!",
                 "Cada um tem seu próprio ritmo.",
@@ -47,11 +48,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Entendi. Perfeito. Vou dar tudo de<n>mim."
+            "text": "Entendi. Perfeito. Vou dar tudo de mim."
         },
         {
             "name": "Monólogo",
-            "text": "Como prometido, Oguri Cap pega<n>firme\ne completa uma longa sessão<n>de treino."
+            "text": "Como prometido, Oguri Cap pega firme<n>\ne completa uma longa sessão de treino."
         },
         {
             "name": "Oguri Cap",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Oguri Cap entendeu o que<n>\neu quis dizer, pelo menos do jeito<n>dela.\nVejo que ela fica balançando a<n>cabeça\nde vez em quando enquanto<n>vai embora."
+            "text": "Parece que Oguri Cap entendeu o que<n>\neu quis dizer, pelo menos do jeito dela.<n>\nVejo que ela fica balançando a cabeça<n>\nde vez em quando enquanto vai embora."
         }
     ]
 }

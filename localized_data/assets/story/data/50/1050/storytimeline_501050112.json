@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, depois de vencer muitas<n>corridas,\nNarita Taishin aparece para<n>me visitar."
+            "text": "Certo dia, depois de vencer muitas<n>corridas,\nNarita Taishin aparece para me<n>visitar."
         },
         {
             "name": "Narita Taishin",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "A Ticket e a Hayahide tão ocupadas,<n>e não\ntenho mais ninguém pra ir<n>comigo, então..."
+            "text": "A Ticket e a Hayahide tão ocupadas, e<n>não\ntenho mais ninguém pra ir comigo,<n>então..."
         },
         {
             "name": "Narita Taishin",
-            "text": "É... Se você não tiver\nnada melhor<n>para fazer...",
+            "text": "É... Se você não tiver nada melhor para<n>fazer...",
             "choice_data_list": [
                 "Eu adoraria ir!"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas, antes disso... Preciso dar conta<n>\ndaquela montanha de documentos<n>que se\nacumulou durante toda a<n>Twinkle Series!"
+            "text": "Mas, antes disso... Preciso dar conta<n>\ndaquela montanha de documentos que<n>se\nacumulou durante toda a Twinkle<n>Series!"
         },
         {
             "name": "Monólogo",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Consigo terminar todo o meu<n>\ntrabalho, e logo chega o dia seguinte."
+            "text": "Consigo terminar todo o meu\ntrabalho,<n>e logo chega o dia seguinte."
         },
         {
             "name": "Narita Taishin",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Tem certeza de que está em<n>condições\nde sair de férias desse<n>jeito? Parece que\nsó uma brisa seria<n>capaz de te derrubar.",
+            "text": "Tem certeza de que está em condições<n>\nde sair de férias desse jeito? Parece que<n>\nsó uma brisa seria capaz de te derrubar.",
             "choice_data_list": [
                 "Posso deixar todo o meu\ncansaço nas fontes termais!",
                 "Posso deixar todo o meu\ncansaço nas fontes termais!"
@@ -69,10 +70,10 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Quem escolheria um lugar tão luxuoso<n>como\nprêmio de um simples sorteio<n>de compras?",
+            "text": "Quem escolheria um lugar tão luxuoso<n>como\nprêmio de um simples sorteio de<n>compras?",
             "choice_data_list": [
-                "Aposto que as fontes\ntermais vão ser incríveis!",
-                "Aposto que as fontes\ntermais vão ser incríveis!"
+                "Aposto que as fontes termais vão ser incríveis!",
+                "Aposto que as fontes termais vão ser incríveis!"
             ]
         },
         {
@@ -85,11 +86,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Estou me sentindo muito melhor<n>depois do\nbanho. Parece que ficar de<n>molho por tanto\ntempo realmente<n>acabou com meu cansaço."
+            "text": "Estou me sentindo muito melhor depois<n>do\nbanho. Parece que ficar de molho<n>por tanto\ntempo realmente acabou com<n>meu cansaço."
         },
         {
             "name": "Monólogo",
-            "text": "Minha cabeça está um pouco leve,<n>mas tenho\ncerteza de que essa<n>tontura vai passar logo."
+            "text": "Minha cabeça está um pouco leve, mas<n>tenho\ncerteza de que essa tontura vai<n>passar logo."
         },
         {
             "name": "Narita Taishin",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Finalmente, você acordou. Lembra<n>\nque ficou tonto e desmaiou?",
+            "text": "Finalmente, você acordou. Lembra\nque<n>ficou tonto e desmaiou?",
             "choice_data_list": [
                 "Desculpa...",
                 "Desculpa..."
@@ -136,37 +137,37 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Você ao menos sabe pelo\nque está<n>se desculpando?"
+            "text": "Você ao menos sabe pelo\nque está se<n>desculpando?"
         },
         {
             "name": "Narita Taishin",
-            "text": "Se for por estragar nossa viagem\nou<n>por desmaiar e dar trabalho..."
+            "text": "Se for por estragar nossa viagem\nou por<n>desmaiar e dar trabalho..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Então vou te chutar de volta pras<n>\nfontes termais. E pode ferver lá<n>\ndentro pra ver se eu me importo!",
+            "text": "Então vou te chutar de volta pras\nfontes<n>termais. E pode ferver lá\ndentro pra ver<n>se eu me importo!",
             "choice_data_list": [
                 "Taishin..."
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "Conversei com a Tazuna mais cedo,<n>e ela\ndisse que você estava<n>trabalhando feito\nlouco para<n>conseguir fazer essa viagem."
+            "text": "Conversei com a Tazuna mais cedo, e<n>ela\ndisse que você estava trabalhando<n>feito\nlouco para conseguir fazer essa<n>viagem."
         },
         {
             "name": "Narita Taishin",
-            "text": "O que eu vou fazer se você\ndesmaiar<n>de exaustão? Seu idiota.",
+            "text": "O que eu vou fazer se você\ndesmaiar de<n>exaustão? Seu idiota.",
             "choice_data_list": [
                 "Achei que isso seria uma boa\nrecompensa por todas as suas vitórias..."
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "Sério, acho que você deve ter o<n>recorde\nmundial de maior idiota do<n>planeta."
+            "text": "Sério, acho que você deve ter o recorde<n>\nmundial de maior idiota do planeta."
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin estende a mão\nde<n>repente na minha direção."
+            "text": "Narita Taishin estende a mão\nde repente<n>na minha direção."
         },
         {
             "name": "Monólogo",
@@ -189,7 +190,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seus golpes são fortes demais, e\nme<n>afasto aos poucos para escapar\ndas<n>espetadas dolorosas. Consigo\nfugir<n>dela por um instante, mas..."
+            "text": "Seus golpes são fortes demais, e me<n>afasto aos\npoucos para escapar das<n>espetadas dolorosas.\nConsigo fugir dela<n>por um instante, mas..."
         },
         {
             "name": "Narita Taishin",
@@ -197,7 +198,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Esses olhos cheios de lágrimas não<n>vão\nme impedir. Não estou aqui para<n>ser gentil.",
+            "text": "Esses olhos cheios de lágrimas não vão<n>me\nimpedir. Não estou aqui para ser<n>gentil.",
             "choice_data_list": [
                 "P-por favor, tenha piedade!"
             ]
@@ -215,7 +216,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Espero que tenha aprendido a lição.<n>\nNão se esforce tanto por minha<n>causa."
+            "text": "Espero que tenha aprendido a lição.<n>\nNão se esforce tanto por minha causa."
         },
         {
             "name": "Narita Taishin",
@@ -237,7 +238,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Enfia isso nessa sua cabeça dura:<n>\nvocê é o <i>único</i> treinador que eu<n>quero."
+            "text": "Enfia isso nessa sua cabeça dura: você\né<n>o <i>único</i> treinador que eu quero."
         },
         {
             "name": "Narita Taishin",
@@ -245,7 +246,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sinto que Narita Taishin e eu criamos<n>um\nlaço insubstituível durante nossa<n>viagem."
+            "text": "Sinto que Narita Taishin e eu criamos um<n>\nlaço insubstituível durante nossa<n>viagem."
         }
     ]
 }

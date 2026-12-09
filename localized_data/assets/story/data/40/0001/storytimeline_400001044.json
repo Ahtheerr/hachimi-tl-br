@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Happy Meek",
@@ -9,19 +10,19 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Oh, I'm sorry about that! Um, would<n>\nyou grant us a little of your time?"
+            "text": "Oh, I'm sorry about that! Um, would\nyou<n>grant us a little of your time?"
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "After our aquarium outing the other<n>\nday, Meek and I got to talking\nabout a<n>lot of things, and she\nsaid something<n>that hit me hard."
+            "text": "After our aquarium outing the other<n>day, Meek\nand I got to talking about a<n>lot of things,\nand she said something<n>that hit me hard."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "\"I want to win it all with you. So I'll do<n>\neverything I can to make that<n>happen.\""
+            "text": "\"I want to win it all with you. So I'll do<n>\neverything I can to make that happen.\""
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "So I think that's why she came\nup to<n>you all fired up like that.\nDo I have<n>that right, Meek?"
+            "text": "So I think that's why she came up to you<n>all\nfired up like that. Do I have that<n>right, Meek?"
         },
         {
             "name": "Happy Meek",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Happy Meek",
-            "text": "And you're rivals, too. Our\nrivalry<n>pushes us to grow."
+            "text": "And you're rivals, too. Our\nrivalry pushes<n>us to grow."
         },
         {
             "name": "Happy Meek",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Happy Meek",
-            "text": "That's why I'm making the first<n>\nmove. I'm here to challenge you."
+            "text": "That's why I'm making the first\nmove. I'm<n>here to challenge you."
         },
         {
             "name": "Trainer Kiryuin",
@@ -49,15 +50,15 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "I think it'll be good for all\nof us to<n>compare training\nresults and stats<n>and such..."
+            "text": "I think it'll be good for all of us to<n>compare\ntraining results and stats and<n>such..."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "So if it's not too much trouble, will<n>you\nconsider accepting her<n>challenge?"
+            "text": "So if it's not too much trouble, will\nyou<n>consider accepting her challenge?"
         },
         {
             "name": "Monólogo",
-            "text": "Just as she says, I do believe it<n>would\nbe beneficial for<n><chrname> too.",
+            "text": "Just as she says, I do believe it would be<n>\nbeneficial for <chrname> too.",
             "choice_data_list": [
                 "Sounds good. Let's do it!"
             ]

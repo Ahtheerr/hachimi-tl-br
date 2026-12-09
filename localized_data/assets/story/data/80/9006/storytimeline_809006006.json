@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Riko Kashimoto",
-            "text": "Você deveria usá-lo. É perfeito para<n>\nquando precisar de uma pausa."
+            "text": "Você deveria usá-lo. É perfeito\npara<n>quando precisar de uma pausa."
         },
         {
             "name": "Bitter Glasse",
-            "text": "Não! Você é quem deve usá-lo!\nVai<n>ser ótimo para mudar de ares!"
+            "text": "Não! Você é quem deve usá-lo!\nVai ser<n>ótimo para mudar de ares!"
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Eu não necessito disso. Além do<n>\nmais, não é apropriado para uma<n>\ntreinadora aceitar isso de sua—",
+            "text": "Eu não necessito disso. Além do\nmais,<n>não é apropriado para uma\ntreinadora<n>aceitar isso de sua—",
             "choice_data_list": [
                 "Algo errado?"
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Ela aparentemente o conseguiu<n>enquanto\nfazia compras. Eu disse a<n>ela que\nnão precisava, mas ela não<n>cedeu...",
+            "text": "Ela aparentemente o conseguiu<n>\nenquanto fazia compras. Eu disse a ela<n>\nque não precisava, mas ela não cedeu...",
             "choice_data_list": [
                 "Bem, estou livre agora. O que me diz?"
             ]
@@ -48,26 +49,26 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "O terreno é tão grande que<n>\nsimplesmente caminhar parece\nque<n>seria um excelente treino."
+            "text": "O terreno é tão grande que<n>simplesmente\ncaminhar parece que seria<n>um excelente treino."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Honestamente, se Bitter Glasse não<n>\ntivesse sido tão teimosa. Este teria<n>\nsido o lugar perfeito para ela relaxar."
+            "text": "Honestamente, se Bitter Glasse não<n>\ntivesse sido tão teimosa. Este teria\nsido<n>o lugar perfeito para ela relaxar."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "No entanto, ela insistiu que eu<n>\nprecisava de uma mudança de ares...",
+            "text": "No entanto, ela insistiu que eu\nprecisava<n>de uma mudança de ares...",
             "choice_data_list": [
                 "Talvez ela estivesse preocupada que você\nesteja se sobrecarregando."
             ]
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Se isso for verdade, é\numa falha de<n>minha parte."
+            "text": "Se isso for verdade, é uma falha de<n>minha parte."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Eu <i>tenho</i> estado bastante\nocupada<n>ultimamente."
+            "text": "Eu <i>tenho</i> estado bastante ocupada<n>ultimamente."
         },
         {
             "name": "Riko Kashimoto",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Vamos dar um passeio. Caminhar<n>\ncom um propósito é um bom<n>exercício."
+            "text": "Vamos dar um passeio. Caminhar com<n>\num propósito é um bom exercício."
         },
         {
             "name": "Riko Kashimoto",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Está zombando de mim? É claro que<n>sei\ncomo se chama. É... uma alcapa,<n>obviamente.",
+            "text": "Está zombando de mim? É claro que sei<n>\ncomo se chama. É... uma alcapa,<n>obviamente.",
             "choice_data_list": [
                 "Na verdade, é \"alpaca\"."
             ]
@@ -112,18 +113,18 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "É realmente seguro tocar nessa<n>\nvaca?! E se ela avançar em você?",
+            "text": "É realmente seguro tocar nessa\nvaca?! E<n>se ela avançar em você?",
             "choice_data_list": [
                 "Ela não morde. Quer tentar acariciá-la?"
             ]
         },
         {
             "name": "Riko Kashimoto",
-            "text": "M-muito bem. Afinal, sou grata por<n>tudo\no que as vacas nos<n>proporcionam..."
+            "text": "M-muito bem. Afinal, sou grata por\ntudo<n>o que as vacas nos proporcionam..."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "O leite delas é uma importante fonte<n>\nde nutrientes para as corredoras, e—"
+            "text": "O leite delas é uma importante fonte\nde<n>nutrientes para as corredoras, e—"
         },
         {
             "name": "Cow",
@@ -135,7 +136,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Aproveitamos o dia juntos,<n>caminhando\nlentamente pela fazenda<n>e interagindo\ncom todos os animais<n>que encontramos."
+            "text": "Aproveitamos o dia juntos, caminhando<n>\nlentamente pela fazenda e interagindo<n>\ncom todos os animais que encontramos."
         }
     ]
 }

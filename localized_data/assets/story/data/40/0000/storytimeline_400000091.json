@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,14 +7,14 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Com licença? Treinador<n>\n<username>? Você está aí?",
+            "text": "Com licença? Treinador\n<username>?<n>Você está aí?",
             "choice_data_list": [
                 "Estou aqui!"
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Oh, bom. Eu esperava te\nentregar<n>isso pessoalmente."
+            "text": "Oh, bom. Eu esperava te\nentregar isso<n>pessoalmente."
         },
         {
             "name": "Repórter Otonashi",
@@ -21,18 +22,18 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "A <i>Edição Especial da Twinkle<n>Monthly.</i>",
+            "text": "A <i>Edição Especial da Twinkle Monthly.</i>",
             "color_text_info_list": [
                 "Edição Especial da Twinkle Monthly"
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Recentemente, muitos leitores têm<n>\nsolicitado uma compilação de eventos<n>no\nmundo das corridas nos últimos<n>três anos."
+            "text": "Recentemente, muitos leitores têm<n>\nsolicitado uma compilação de eventos<n>no\nmundo das corridas nos últimos três<n>anos."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Então, certamente, eles também<n>\npercebem o quão impactantes\nforam<n>esses últimos três anos."
+            "text": "Então, certamente, eles também<n>percebem o\nquão impactantes foram<n>esses últimos três anos."
         },
         {
             "name": "Repórter Otonashi",
@@ -43,7 +44,7 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Como repórter, me sinto muito<n>sortuda\npor ter coberto esses três<n>anos."
+            "text": "Como repórter, me sinto muito sortuda<n>\npor ter coberto esses três anos."
         },
         {
             "name": "Repórter Otonashi",
@@ -66,15 +67,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "A insistência de Otonashi\nme faz olhar<n>a capa e ver..."
+            "text": "A insistência de Otonashi\nme faz olhar a<n>capa e ver..."
         },
         {
             "name": "Monólogo",
-            "text": "Uma grande foto de<n><chrname>\nadorna a primeira<n>página."
+            "text": "Uma grande foto de <chrname><n>\nadorna a primeira página."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Quando eu estava tentando decidir<n>quem\ndeveria ser o rosto desta<n>edição especial..."
+            "text": "Quando eu estava tentando decidir<n>quem\ndeveria ser o rosto desta edição<n>especial..."
         },
         {
             "name": "Repórter Otonashi",
@@ -89,7 +90,7 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Nós da Twinkle Monthly<n>\ncontinuaremos cobrindo as façanhas<n>\nda <chrname>. E, claro..."
+            "text": "Nós da Twinkle Monthly\ncontinuaremos<n>cobrindo as façanhas\nda<n><chrname>. E, claro..."
         },
         {
             "name": "Repórter Otonashi",
@@ -97,10 +98,10 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Depois de todas as entrevistas que<n>\nfiz até hoje, estou convencida de\nque<n>vocês dois são a luz que guiará\no<n>mundo das corridas para frente.",
+            "text": "Depois de todas as entrevistas que fiz<n>até hoje,\nestou convencida de que vocês<n>dois são a luz\nque guiará o mundo das<n>corridas para frente.",
             "choice_data_list": [
-                "Então eu vou garantir\nque ela brilhe ainda mais!",
-                "Então eu vou garantir\nque ela brilhe ainda mais!"
+                "Então eu vou garantir que ela brilhe ainda mais!",
+                "Então eu vou garantir que ela brilhe ainda mais!"
             ]
         },
         {
@@ -120,23 +121,23 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Você quer fazer sua aprendiz brilhar<n>ainda\nmais! Mesmo que isso<n>signifique que\nvocê será apenas a<n>sombra por trás dela!"
+            "text": "Você quer fazer sua aprendiz brilhar<n>\nainda mais! Mesmo que isso signifique<n>que\nvocê será apenas a sombra por trás<n>dela!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Dedicando todo o seu tempo a ela,<n>até todo\no seu dinheiro, e levando-a<n>para corridas\npor toda parte para<n>perseguir seus sonhos!"
+            "text": "Dedicando todo o seu tempo a ela, até<n>todo\no seu dinheiro, e levando-a para<n>corridas\npor toda parte para perseguir<n>seus sonhos!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Aah... Você é tão incrível\nquanto eu<n>imaginei!"
+            "text": "Aah... Você é tão incrível quanto eu<n>imaginei!"
         },
         {
             "name": "Monólogo",
-            "text": "Por qualquer motivo, a Repórter<n>\nOtonashi perde o controle de\nsua<n>empolgação, como sempre."
+            "text": "Por qualquer motivo, a Repórter<n>Otonashi perde\no controle de sua<n>empolgação, como sempre."
         },
         {
             "name": "Monólogo",
-            "text": "Mas esta revista transmite seus<n>\nverdadeiros sentimentos. Terei<n>certeza de\nmostrá-la à<n><chrname> mais tarde!"
+            "text": "Mas esta revista transmite seus<n>verdadeiros\nsentimentos. Terei certeza<n>de mostrá-la\nà <chrname> mais<n>tarde!"
         },
         {
             "name": "Repórter Otonashi",
@@ -159,34 +160,34 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Querida <chrname>\ne<n>Treinador <username>."
+            "text": "Querida <chrname>\ne Treinador<n><username>."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Veja bem, o departamento editorial<n>recebeu\num número considerável de<n>cartas de\nfãs dos leitores<n>endereçadas aos dois."
+            "text": "Veja bem, o departamento editorial<n>\nrecebeu um número considerável de<n>cartas\nde fãs dos leitores endereçadas<n>aos dois."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Vendo esse entusiasmo, decidimos<n>\ncriar uma seção especial exibindo<n>\ntodas essas palavras de apoio."
+            "text": "Vendo esse entusiasmo, decidimos\ncriar<n>uma seção especial exibindo\ntodas essas<n>palavras de apoio."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Esta é praticamente a primeira vez<n>\nque dedicamos várias páginas<n>\napenas a cartas dos nossos leitores.",
+            "text": "Esta é praticamente a primeira\nvez que<n>dedicamos várias páginas\napenas a<n>cartas dos nossos leitores.",
             "choice_data_list": [
                 "Uau, obrigado!"
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Hehe! Por favor, certifique-se de<n>\ntransmitir essa gratidão a todos os<n>fãs\nque vocês veem em corridas e<n>shows."
+            "text": "Hehe! Por favor, certifique-se de<n>\ntransmitir essa gratidão a todos os fãs<n>\nque vocês veem em corridas e shows."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Se eu puder ajudar a conectar vocês<n>\ndois com seus fãs, significa que<n>estou\nfazendo meu trabalho como<n>repórter."
+            "text": "Se eu puder ajudar a conectar vocês<n>\ndois com seus fãs, significa que estou<n>\nfazendo meu trabalho como repórter."
         },
         {
             "name": "Monólogo",
-            "text": "Este artigo transmite os verdadeiros<n>\nsentimentos da Repórter Otonashi.<n>\nTerei certeza de mostrá-la à<n>\n<chrname> mais tarde!"
+            "text": "Este artigo transmite os verdadeiros<n>sentimentos\nda Repórter Otonashi. Terei<n>certeza de\nmostrá-la à<n><chrname> mais tarde!"
         },
         {
             "name": "Repórter Otonashi",
@@ -205,30 +206,30 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma reportagem especial\nintitulada<n>\"Buscando a Glória com<n>\n<chrname> e seu Treinador\"."
+            "text": "Uma reportagem especial intitulada<n>\"Buscando a\nGlória com<n><chrname> e seu Treinador\"."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "É impossível falar dos últimos três<n>\nanos de corridas de Umamusume<n>\nsem mencionar vocês dois."
+            "text": "É impossível falar dos últimos três\nanos<n>de corridas de Umamusume\nsem<n>mencionar vocês dois."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Sua história merecia muito mais\ndo<n>que um pequeno artigo. Então,<n>\nnegociei um pouco com o<n>editor-chefe."
+            "text": "Sua história merecia muito mais\ndo que<n>um pequeno artigo. Então,\nnegociei um<n>pouco com o editor-chefe."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Eu sabia que todos os nossos<n>leitores\nficariam animados em ver<n>uma\nreportagem especial sobre<n>vocês dois.",
+            "text": "Eu sabia que todos os nossos leitores<n>\nficariam animados em ver uma<n>\nreportagem especial sobre vocês dois.",
             "choice_data_list": [
                 "Não sei o que dizer."
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Hehe. Claro, eu não sou exceção.<n>\nEstou mais animada do que qualquer<n>\num para ver suas futuras façanhas."
+            "text": "Hehe. Claro, eu não sou exceção.\nEstou<n>mais animada do que qualquer\num para<n>ver suas futuras façanhas."
         },
         {
             "name": "Monólogo",
-            "text": "Este artigo transmite os verdadeiros<n>\nsentimentos da Repórter Otonashi.<n>\nTerei certeza de mostrá-la à<n>\n<chrname> mais tarde!"
+            "text": "Este artigo transmite os verdadeiros<n>sentimentos\nda Repórter Otonashi. Terei<n>certeza de\nmostrá-la à<n><chrname> mais tarde!"
         },
         {
             "name": "Repórter Otonashi",
@@ -243,15 +244,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Há uma pequena reportagem<n>\nespecial intitulada \"Um Treinador\ne<n>Aprendiz Promissores\"."
+            "text": "Há uma pequena reportagem especial<n>intitulada\n\"Um Treinador e Aprendiz<n>Promissores\"."
         },
         {
             "name": "Monólogo",
-            "text": "Inclui cenas das minhas sessões de<n>treino\ncom <chrname> junto<n>com os\ncomentários entusiasmados<n>de Otonashi."
+            "text": "Inclui cenas das minhas sessões de treino<n>\ncom <chrname> junto com os<n>\ncomentários entusiasmados de<n>Otonashi."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Mal posso esperar para ver até\nonde<n>essas duas podem chegar!\n... E eu<n>quis dizer cada palavra.",
+            "text": "Mal posso esperar para ver até onde<n>essas duas\npodem chegar! ... E eu quis<n>dizer cada palavra.",
             "choice_data_list": [
                 "Não sei o que dizer."
             ]
@@ -262,7 +263,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Este artigo transmite os verdadeiros<n>\nsentimentos da Repórter Otonashi.<n>\nTerei certeza de mostrá-la à<n>\n<chrname> mais tarde!"
+            "text": "Este artigo transmite os verdadeiros<n>sentimentos\nda Repórter Otonashi. Terei<n>certeza de\nmostrá-la à<n><chrname> mais tarde!"
         }
     ]
 }

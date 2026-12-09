@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Umamusume",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "As I'm walking down the hallway, I<n>hear\nominous shrieks from<n>somewhere nearby!\nI rush over in a<n>panic, only to find..."
+            "text": "As I'm walking down the hallway, I hear<n>\nominous shrieks from somewhere nearby!<n>\nI rush over in a panic, only to find..."
         },
         {
             "name": "Seiun Sky",
-            "text": "Man, who would've thought\nKing's<n>food was poisoned?",
+            "text": "Man, who would've thought\nKing's food<n>was poisoned?",
             "choice_data_list": [
                 "WHAT?!"
             ]
@@ -21,34 +22,34 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "It's a murder mystery\ngame, amigo!<n>King's fine!"
+            "text": "It's a murder mystery game, amigo!<n>King's fine!"
         },
         {
             "name": "Monólogo",
-            "text": "They explain that the game involves<n>\nsolving a murder case based on the<n>\nclues given to each individual player."
+            "text": "They explain that the game involves<n>\nsolving a murder case based on the\nclues<n>given to each individual player."
         },
         {
             "name": "Seiun Sky",
-            "text": "Oh, right! We don't actually have a<n>\nGM yet—that's \"game master,\" by\nthe<n>way. Would you mind being ours?",
+            "text": "Oh, right! We don't actually have a\nGM<n>yet—that's \"game master,\" by\nthe way.<n>Would you mind being ours?",
             "choice_data_list": [
                 "I guess I can do that..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "And so I find myself\ngame-mastering<n>a murder."
+            "text": "And so I find myself game-mastering a<n>murder."
         },
         {
             "name": "Seiun Sky",
-            "text": "...Let's start with the circumstances<n>\nsurrounding our victim. King was<n>\nfound in the evening, collapsed\nin one<n>of the inn's guest rooms."
+            "text": "...Let's start with the circumstances<n>surrounding\nour victim. King was found<n>in the evening,\ncollapsed in one of the<n>inn's guest rooms."
         },
         {
             "name": "Seiun Sky",
-            "text": "The cause of death seems to be<n>\npoison mixed into a bowl of egg<n>\ncustard served with dinner. Other\nthan<n>that, there were reports of a loud<n>\nshattering sound just before King<n>died."
+            "text": "The cause of death seems to be poison<n>mixed\ninto a bowl of egg custard served<n>with dinner.\nOther than that, there were<n>reports of a\nloud shattering sound just<n>before King died."
         },
         {
             "name": "Monólogo",
-            "text": "A fittingly ominous start\nto a murder<n>mystery..."
+            "text": "A fittingly ominous start to a murder<n>mystery..."
         },
         {
             "name": "Special Week",
@@ -56,11 +57,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I don't believe we know each other<n>well\nenough to judge that,<n>unfortunately."
+            "text": "I don't believe we know each other well<n>\nenough to judge that, unfortunately."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Then let's get started by breakin' the<n>\nice! First off, self-introductions!<n>Ándale!"
+            "text": "Then let's get started by breakin' the<n>\nice! First off, self-introductions! Ándale!"
         },
         {
             "name": "Grass Wonder",
@@ -68,15 +69,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Um, I'm Special Week and I'm\nthe<n>cook. Today, I was toiling\naway<n>cooking up a feast for King!"
+            "text": "Um, I'm Special Week and I'm the cook.<n>Today,\nI was toiling away cooking up a<n>feast for King!"
         },
         {
             "name": "Grass Wonder",
-            "text": "And I am a waitress who works at<n>\nthe same inn! I served King her meal."
+            "text": "And I am a waitress who works at\nthe<n>same inn! I served King her meal."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Hola! I'm a traveling poet staying\nat<n>the inn! I got acquainted with King<n>\ntoday, so I dropped by her room to<n>\nhang out after her meal was served."
+            "text": "Hola! I'm a traveling poet staying at the<n>inn! I\ngot acquainted with King today, so<n>I dropped by\nher room to hang out after<n>her meal was served."
         },
         {
             "name": "Seiun Sky",
@@ -84,11 +85,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "With everyone's introductions\nover, I<n>feel like I've got a better\npicture of<n>the situation now."
+            "text": "With everyone's introductions over, I<n>feel like\nI've got a better picture of the<n>situation now."
         },
         {
             "name": "Grass Wonder",
-            "text": "Well, well... It seems that\neveryone is<n>suspicious."
+            "text": "Well, well... It seems that everyone is<n>suspicious."
         },
         {
             "name": "Seiun Sky",
@@ -99,11 +100,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Spe could've added the poison while<n>\nshe prepared the meal, and Grass<n>\ncould've spiked it on the way to the<n>room."
+            "text": "Spe could've added the poison while she<n>\nprepared the meal, and Grass could've<n>\nspiked it on the way to the room."
         },
         {
             "name": "Grass Wonder",
-            "text": "Likewise, El could have snuck it in<n>when\nshe visited King, and Sei could<n>have\ntampered with things while<n>cleaning."
+            "text": "Likewise, El could have snuck it in when<n>\nshe visited King, and Sei could have<n>\ntampered with things while cleaning."
         },
         {
             "name": "Special Week",
@@ -117,37 +118,37 @@
             "name": "Seiun Sky",
             "text": "Oh yeah—has anything caught your<n>attention\nyet, Trainer? You can go<n>ahead and\nforget about being the GM<n>for a minute.",
             "choice_data_list": [
-                "Were you cleaning during\nthe evening as well,\nSeiun Sky?",
-                "Poisoned or not, that\nstuff sure looks tasty..."
+                "Were you cleaning during the evening as well,\nSeiun Sky?",
+                "Poisoned or not, that stuff sure looks tasty..."
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Yep, I'm a housekeeper after all. I\ndo<n>try to stick to places where there<n>\naren't any guests around, though."
+            "text": "Yep, I'm a housekeeper after all. I\ndo try<n>to stick to places where there\naren't any<n>guests around, though."
         },
         {
             "name": "Seiun Sky",
-            "text": "In fact, I barely spend any time<n>\naround the guests, so I'm not\nsure<n>why you're suspecting <i>me.</i>"
+            "text": "In fact, I barely spend any time around<n>the\nguests, so I'm not sure why you're<n>suspecting <i>me.</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Seiun Sky shrugs as she looks over<n>to\nthe collapsed King Halo. And right<n>then..."
+            "text": "Seiun Sky shrugs as she looks over to the<n>\ncollapsed King Halo. And right then..."
         },
         {
             "name": "Special Week",
-            "text": "Huh? Wait, the bowl is a different<n>\ncolor! I know I used a yellow one!"
+            "text": "Huh? Wait, the bowl is a different\ncolor!<n>I know I used a yellow one!"
         },
         {
             "name": "Grass Wonder",
-            "text": "My goodness, you're right. It was<n>\nyellow when I delivered it as well."
+            "text": "My goodness, you're right. It was\nyellow<n>when I delivered it as well."
         },
         {
             "name": "Seiun Sky",
-            "text": "But now it's in a blue bowl. Maybe<n>\nsomeone came into the room and<n>swapped\nthe bowls around after it<n>was served?"
+            "text": "But now it's in a blue bowl. Maybe<n>\nsomeone came into the room and<n>swapped\nthe bowls around after it was<n>served?"
         },
         {
             "name": "Monólogo",
-            "text": "Going by the introductions from<n>earlier, the\nonly one who came into<n>the room after the\ndish was served<n>was El Condor Pasa..."
+            "text": "Going by the introductions from earlier,<n>\nthe only one who came into the room<n>after\nthe dish was served was El Condor<n>Pasa..."
         },
         {
             "name": "El Condor Pasa",
@@ -155,15 +156,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Everyone glances over at\nher with<n>accusing eyes."
+            "text": "Everyone glances over at her with<n>accusing eyes."
         },
         {
             "name": "Special Week",
-            "text": "I know, right? I can't believe there's<n>\npoison in there... And after Sei brought<n>\nme such nice veggies to cook with,<n>too..."
+            "text": "I know, right? I can't believe there's<n>\npoison in there... And after Sei brought<n>\nme such nice veggies to cook with, too..."
         },
         {
             "name": "Grass Wonder",
-            "text": "It saddens me greatly that such<n>renowned\ncuisine was used as a<n>means for murder..."
+            "text": "It saddens me greatly that such<n>renowned\ncuisine was used as a means<n>for murder..."
         },
         {
             "name": "Monólogo",
@@ -171,19 +172,19 @@
         },
         {
             "name": "Special Week",
-            "text": "Huh? Wait, the bowl is a different<n>\ncolor! I know I used a yellow one!"
+            "text": "Huh? Wait, the bowl is a different\ncolor!<n>I know I used a yellow one!"
         },
         {
             "name": "Grass Wonder",
-            "text": "My goodness, you're right. It was<n>\nyellow when I delivered it as well."
+            "text": "My goodness, you're right. It was\nyellow<n>when I delivered it as well."
         },
         {
             "name": "Seiun Sky",
-            "text": "But now it's in a blue bowl. Maybe<n>\nsomeone came into the room and<n>swapped\nthe bowls around after it<n>was served?"
+            "text": "But now it's in a blue bowl. Maybe<n>\nsomeone came into the room and<n>swapped\nthe bowls around after it was<n>served?"
         },
         {
             "name": "Monólogo",
-            "text": "Going by the introductions from<n>earlier, the\nonly one who came into<n>the room after the\ndish was served<n>was El Condor Pasa..."
+            "text": "Going by the introductions from earlier,<n>\nthe only one who came into the room<n>after\nthe dish was served was El Condor<n>Pasa..."
         },
         {
             "name": "El Condor Pasa",
@@ -191,7 +192,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Everyone glances over at\nher with<n>accusing eyes."
+            "text": "Everyone glances over at her with<n>accusing eyes."
         }
     ]
 }

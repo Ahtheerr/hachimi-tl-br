@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Light Hello",
@@ -6,14 +7,14 @@
         },
         {
             "name": "Light Hello",
-            "text": "Agradeço por reservar um tempo\nna<n>sua agenda. Eu queria muito\nque<n>você viesse a este evento.",
+            "text": "Agradeço por reservar um tempo na sua<n>agenda.\nEu queria muito que você viesse<n>a este evento.",
             "choice_data_list": [
                 "Mal posso esperar."
             ]
         },
         {
             "name": "Light Hello",
-            "text": "Pode ter certeza de que não vai se<n>\ndecepcionar! Os artistas, a equipe e<n>eu\nestamos prontos para dar o nosso<n>melhor!"
+            "text": "Pode ter certeza de que não vai se<n>\ndecepcionar! Os artistas, a equipe e eu<n>\nestamos prontos para dar o nosso<n>melhor!"
         },
         {
             "name": "Monólogo",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os gritos de incentivo e os aplausos<n>\nnão dão sinais de parar. O evento\né<n>um enorme sucesso, e todo o\npúblico<n>fica com um sorriso no rosto."
+            "text": "Os gritos de incentivo e os aplausos não<n>dão\nsinais de parar. O evento é um<n>enorme sucesso,\ne todo o público fica<n>com um sorriso no rosto."
         },
         {
             "name": "Light Hello",
@@ -36,7 +37,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "Foi com esse tipo de concerto ao\nvivo<n>que tudo começou para mim.\nPor<n>isso... queria mostrar a você este<n>\nconcerto que ajudei a organizar."
+            "text": "Foi com esse tipo de concerto ao vivo<n>que tudo\ncomeçou para mim. Por isso...<n>queria mostrar\na você este concerto que<n>ajudei a organizar."
         },
         {
             "name": "Light Hello",
@@ -62,11 +63,11 @@
         },
         {
             "name": "Light Hello",
-            "text": "A música não estava sincronizada<n>com\nos gritos do público! E a<n>apresentação foi\nmais rápida do que<n>o planejado, o que\nacabou<n>prolongando os momentos de fala\ne<n>dificultando as coisas para as<n>artistas..."
+            "text": "A música não estava sincronizada com<n>os\ngritos do público! E a apresentação<n>foi\nmais rápida do que o planejado, o<n>que\nacabou prolongando os momentos<n>de fala\ne dificultando as coisas para as<n>artistas..."
         },
         {
             "name": "Light Hello",
-            "text": "Se ao menos tivéssemos feito mais<n>reuniões\nde alinhamento... Se ao<n>menos eu tivesse\nprestado mais<n>atenção durante os ensaios!"
+            "text": "Se ao menos tivéssemos feito mais<n>reuniões\nde alinhamento... Se ao menos<n>eu tivesse\nprestado mais atenção<n>durante os ensaios!"
         },
         {
             "name": "Light Hello",
@@ -74,14 +75,14 @@
         },
         {
             "name": "Light Hello",
-            "text": "Depois de todo esse trabalho, ainda<n>\nsinto que mal saímos da linha de<n>\npartida. Meu ideal continua tão<n>distante...",
+            "text": "Depois de todo esse trabalho, ainda<n>\nsinto que mal saímos da linha de<n>partida.\nMeu ideal continua tão<n>distante...",
             "choice_data_list": [
                 "Não é bem assim."
             ]
         },
         {
             "name": "Light Hello",
-            "text": "Não, <i>é</i> assim! Ainda mais\nquando<n>meu objetivo é..."
+            "text": "Não, <i>é</i> assim! Ainda mais\nquando meu<n>objetivo é..."
         },
         {
             "name": "Monólogo",
@@ -97,7 +98,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "Olha só para mim, esqueci de<n>almoçar. Devo\nter deixado isso<n>passar completamente.",
+            "text": "Olha só para mim, esqueci de almoçar.<n>Devo\nter deixado isso passar<n>completamente.",
             "choice_data_list": [
                 "Não se esqueça de descansar."
             ]
@@ -112,15 +113,15 @@
         },
         {
             "name": "Light Hello",
-            "text": "Lembra do nosso primeiro passeio<n>\njuntos? Minha barriga também<n>estava\nroncando sem parar naquela<n>ocasião."
+            "text": "Lembra do nosso primeiro passeio<n>\njuntos? Minha barriga também estava<n>\nroncando sem parar naquela ocasião."
         },
         {
             "name": "Light Hello",
-            "text": "Desde então, meu trabalho tem<n>seguido mais\nou menos conforme o<n>planejado. Mas você\ncontinuou<n>conquistando feitos ainda maiores."
+            "text": "Desde então, meu trabalho tem seguido<n>mais\nou menos conforme o planejado.<n>Mas você\ncontinuou conquistando feitos<n>ainda maiores."
         },
         {
             "name": "Light Hello",
-            "text": "E aqui estou eu, cometendo os<n>\nmesmos erros de sempre. Ugh..."
+            "text": "E aqui estou eu, cometendo os\nmesmos<n>erros de sempre. Ugh..."
         },
         {
             "name": "Light Hello",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "E, sempre que isso acontece,<n>percebo\no quanto ainda tenho a<n>melhorar."
+            "text": "E, sempre que isso acontece, percebo\no<n>quanto ainda tenho a melhorar."
         },
         {
             "name": "Light Hello",
@@ -136,7 +137,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "Você me ensinou o valor\nde contar<n>com os outros!",
+            "text": "Você me ensinou o valor\nde contar com<n>os outros!",
             "choice_data_list": [
                 "Light Hello..."
             ]
@@ -147,7 +148,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "Mas, quando isso acontecer...<n>podemos\nnos encontrar assim de<n>novo?",
+            "text": "Mas, quando isso acontecer...\npodemos<n>nos encontrar assim de novo?",
             "choice_data_list": [
                 "Será um prazer!"
             ]
@@ -162,10 +163,10 @@
         },
         {
             "name": "Light Hello",
-            "text": "Vamos criar muitas outras<n>\nlembranças juntos, Treinador!"
+            "text": "Vamos criar muitas outras\nlembranças<n>juntos, Treinador!"
         },
         {
-            "text": "Vamos criar muitas outras<n>\nlembranças juntos, Treinador!"
+            "text": "Vamos criar muitas outras\nlembranças<n>juntos, Treinador!"
         }
     ]
 }

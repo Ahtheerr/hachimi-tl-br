@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Argh! Você ainda não se rendeu,<n>\nmesmo depois de nossa árdua<n>batalha..."
+            "text": "Argh! Você ainda não se rendeu,\nmesmo<n>depois de nossa árdua batalha..."
         },
         {
             "name": "Professora de Dança",
@@ -26,11 +27,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "M-Mas! Ainda não\nresolvi este<n>conflito épico!"
+            "text": "M-Mas! Ainda não resolvi este conflito<n>épico!"
         },
         {
             "name": "Monólogo",
-            "text": "Opera O é forçada a abandonar<n>prematuramente\nsua batalha, e o<n>choque a deixa desanimada."
+            "text": "Opera O é forçada a abandonar<n>\nprematuramente sua batalha, e\no<n>choque a deixa desanimada."
         }
     ]
 }

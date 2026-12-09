@@ -1,7 +1,8 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Fuji Kiseki e eu estamos voltando<n>para casa\ndepois de passarmos o dia<n>fora, quando..."
+            "text": "Fuji Kiseki e eu estamos voltando para<n>casa\ndepois de passarmos o dia fora,<n>quando..."
         },
         {
             "name": "Fuji Kiseki",
@@ -11,14 +12,14 @@
             "text": "Eu acompanho o olhar dela."
         },
         {
-            "text": "Há um pôster anunciando uma<n>exposição\nsobre teatro. Parece que<n>vai acabar hoje.",
+            "text": "Há um pôster anunciando uma<n>exposição\nsobre teatro. Parece que vai<n>acabar hoje.",
             "choice_data_list": [
                 "Quer ir dar uma olhada?"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tudo bem por você? Não vai ficar<n>muito\ntarde até a gente terminar e ir<n>pra casa?",
+            "text": "Tudo bem por você? Não vai ficar muito<n>\ntarde até a gente terminar e ir pra casa?",
             "choice_data_list": [
                 "Não tem problema nenhum! Vamos lá!"
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Esse é considerado o primeiro<n>\nmusical já encenado na história!"
+            "text": "Esse é considerado o primeiro\nmusical já<n>encenado na história!"
         },
         {
             "name": "Fuji Kiseki",
@@ -40,23 +41,23 @@
             "text": "<i>Uau!</i> Olha aquilo ali! Esse\nfigurino é<n>superfamoso, e..."
         },
         {
-            "text": "É raro ver a Fuji Kiseki tão animada.<n>\nGeralmente ela tá tão ocupada<n>\ncuidando de todo mundo, então sinto<n>\nque estou vendo um lado novo dela.",
+            "text": "É raro ver a Fuji Kiseki tão animada.<n>Geralmente\nela tá tão ocupada<n>cuidando de todo mundo,\nentão sinto<n>que estou vendo um lado novo dela.",
             "choice_data_list": [
                 "(É muito bom ver ela tão feliz. Espero\nque ela aproveite o resto da exposição.)"
             ]
         },
         {
-            "text": "Continuo andando pelas exibições<n>com ela,\nenquanto ela aponta para<n>cada uma com os\nolhos brilhantes e<n>as bochechas coradas."
+            "text": "Continuo andando pelas exibições com<n>ela,\nenquanto ela aponta para cada uma<n>com\nos olhos brilhantes e as bochechas<n>coradas."
         },
         {
-            "text": "Admiramos tudo na exposição até<n>\nestar quase na hora de fechar."
+            "text": "Admiramos tudo na exposição\naté estar<n>quase na hora de fechar."
         },
         {
             "name": "Fuji Kiseki",
             "text": "Hm..."
         },
         {
-            "text": "Fuji Kiseki parece preocupada com<n>\nalgo depois de voltar do banheiro.",
+            "text": "Fuji Kiseki parece preocupada com\nalgo<n>depois de voltar do banheiro.",
             "choice_data_list": [
                 "Aconteceu alguma coisa?",
                 "Aconteceu alguma coisa?"
@@ -64,25 +65,25 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Bom... Eu sei que eles já vão\nfechar,<n>mas eu gostaria de olhar só\nmais<n>uma coisa antes da gente ir."
+            "text": "Bom... Eu sei que eles já vão\nfechar, mas<n>eu gostaria de olhar só\nmais uma coisa<n>antes da gente ir."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas as duas últimas mostras\nsão<n>superinteressantes,\nnão sei qual<n>delas escolher!"
+            "text": "Mas as duas últimas mostras são<n>\nsuperinteressantes, não sei qual delas<n>escolher!"
         },
         {
-            "text": "Ela deve estar falando das mostras<n>\"A\nTrajetória dos Musicais e Peças<n>Teatrais\"\ne \"O Avanço do Teatro<n>Underground\"."
+            "text": "Ela deve estar falando das mostras \"A<n>\nTrajetória dos Musicais e Peças<n>Teatrais\"\ne \"O Avanço do Teatro<n>Underground\"."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "O lance é que a minha mãe aparece<n>\nna mostra de \"A Trajetória dos<n>\nMusicais e Peças Teatrais\".",
+            "text": "O lance é que a minha mãe aparece na<n>mostra\nde \"A Trajetória dos Musicais e<n>Peças Teatrais\".",
             "choice_data_list": [
                 "Sério?!"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas a diretora que aparece em \"O<n>Avanço\ndo Teatro Underground\" é<n>uma amiga que\nfiz na época em que<n>eu era atriz infantil.",
+            "text": "Mas a diretora que aparece em \"O<n>Avanço\ndo Teatro Underground\" é uma<n>amiga que\nfiz na época em que eu era<n>atriz infantil.",
             "choice_data_list": [
                 "O quê?!"
             ]
@@ -92,7 +93,7 @@
             "text": "Meu grande interesse por ambas as<n>exibições\ntá me impossibilitando de<n>escolher!"
         },
         {
-            "text": "Por mais que eu a entenda, não<n>temos muito\ntempo de sobra. Decido<n>dar uma sugestão.",
+            "text": "Por mais que eu a entenda, não temos<n>muito\ntempo de sobra. Decido dar uma<n>sugestão.",
             "choice_data_list": [
                 "Vamos dar uma olhada na \"A Trajetória\ndos Musicais e Peças Teatrais\".",
                 "Vamos dar uma olhada na \"O\nAvanço do Teatro Underground\"."
@@ -100,7 +101,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tem razão. Faz sentido ver aquela<n>em\nque a minha mãe aparece. Boa<n>ideia!"
+            "text": "Tem razão. Faz sentido ver aquela em<n>\nque a minha mãe aparece. Boa ideia!"
         },
         {
             "name": "Fuji Kiseki",
@@ -112,11 +113,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Naquela época, diziam que musicais<n>\natraíam um público muito restrito, mas<n>\nela ficou muito tempo em cartaz como<n>\nprotagonista do primeiro musical que<n>\nsuperou as expectativas de todo<n>mundo."
+            "text": "Naquela época, diziam que musicais<n>\natraíam um público muito restrito, mas<n>\nela ficou muito tempo em cartaz como<n>\nprotagonista do primeiro musical que<n>\nsuperou as expectativas de todo mundo."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas a minha mãe não é\n<i>só</i> uma boa<n>atriz! Olha isso."
+            "text": "Mas a minha mãe não é <i>só</i>\numa boa<n>atriz! Olha isso."
         },
         {
             "name": "Fuji Kiseki",
@@ -124,18 +125,18 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Na época, eu costumava ir dar uma<n>\nolhada nos ensaios dela, e o elenco e<n>a\nequipe eram sempre uns amores<n>comigo."
+            "text": "Na época, eu costumava ir dar uma<n>\nolhada nos ensaios dela, e o elenco e a<n>\nequipe eram sempre uns amores comigo."
         },
         {
             "name": "Fuji Kiseki",
             "text": "E isso aqui é..."
         },
         {
-            "text": "Fuji Kiseki se cala de repente,\nbem<n>no meio da sua explicação\nanimada.<n>Sigo a linha de visão dela."
+            "text": "Fuji Kiseki se cala de repente,\nbem no<n>meio da sua explicação\nanimada. Sigo a<n>linha de visão dela."
         },
         {
             "name": "Fuji Jovem",
-            "text": "Hoje e também amanhã — nós<n>lutamos pelo pão!"
+            "text": "Hoje e também amanhã — nós lutamos<n>pelo pão!"
         },
         {
             "name": "Fuji Kiseki",
@@ -143,15 +144,15 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Era só um papel pequeno, mas a<n>minha\nmãe era a protagonista. Foi a<n>primeira\nvez que dividimos o mesmo<n>palco!"
+            "text": "Era só um papel pequeno, mas a minha<n>\nmãe era a protagonista. Foi a primeira<n>\nvez que dividimos o mesmo palco!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu tava tão nervosa esperando no<n>camarim,\nmas todo mundo ficava me<n>contando piadas e\nme dando<n>lanchinhos pra me ajudar a relaxar."
+            "text": "Eu tava tão nervosa esperando no<n>camarim,\nmas todo mundo ficava me<n>contando piadas e\nme dando lanchinhos<n>pra me ajudar a relaxar."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe! A fala da esposa nessa parte<n>é muito\nengraçada! Que saudade<n>dessa época!",
+            "text": "Hehe! A fala da esposa nessa parte é<n>muito\nengraçada! Que saudade dessa<n>época!",
             "choice_data_list": [
                 "Você deve valorizar muito essas lembranças.",
                 "Você deve valorizar muito essas lembranças."
@@ -163,60 +164,60 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Apesar de tudo, meus\nsentimentos<n>não mudaram.",
+            "text": "Apesar de tudo, meus\nsentimentos não<n>mudaram.",
             "choice_data_list": [
                 "Como assim?"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Meu objetivo ainda é o mesmo<n>\ndaquela época. Até hoje eu tento\nme<n>tornar a melhor artista do mundo."
+            "text": "Meu objetivo ainda é o mesmo\ndaquela<n>época. Até hoje eu tento me\ntornar a<n>melhor artista do mundo."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A única coisa que <i>de fato</i> mudou é<n>que\nagora eu tenho um parceiro<n>indispensável\ncomigo... e esse<n>parceiro é você.",
+            "text": "A única coisa que <i>de fato</i> mudou é que<n>\nagora eu tenho um parceiro<n>indispensável\ncomigo... e esse parceiro é<n>você.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Daqui a umas duas décadas, pode<n>\nser que eu olhe para trás, para os<n>\nmeus dias de corrida, com esse<n>\nmesmo sentimento de nostalgia."
+            "text": "Daqui a umas duas décadas, pode ser<n>que eu\nolhe para trás, para os meus dias<n>de corrida,\ncom esse mesmo sentimento<n>de nostalgia."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Seria maravilhoso se você ainda<n>\nestivesse ao lado quando essa hora<n>\nchegar, para a gente poder relembrar<n>os\nvelhos tempos juntos, que nem<n>agora."
+            "text": "Seria maravilhoso se você ainda<n>\nestivesse ao lado quando essa hora<n>\nchegar, para a gente poder relembrar os<n>\nvelhos tempos juntos, que nem agora."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Opa! Esqueci que eles vão fechar<n>\nlogo. Vamos continuar andando."
+            "text": "Opa! Esqueci que eles vão fechar\nlogo.<n>Vamos continuar andando."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Além disso... me dá muita vergonha<n>quando\nvocê fica me encarando<n>desse jeito!"
+            "text": "Além disso... me dá muita vergonha<n>quando\nvocê fica me encarando desse<n>jeito!"
         },
         {
             "text": "A Fuji Kiseki e eu tivemos\nmomentos<n>maravilhosos juntos."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tem razão! Eles deram destaque pra<n>\nminha amiga, e não posso ir pra casa<n>sem\nantes dar uma olhada na<n>exibição dela!"
+            "text": "Tem razão! Eles deram destaque pra<n>\nminha amiga, e não posso ir pra casa<n>sem\nantes dar uma olhada na exibição<n>dela!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Obrigada pelo conselho. Vem, vamos<n>lá!"
+            "text": "Obrigada pelo conselho. Vem, vamos lá!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Uau, quer dizer que eles se<n>apresentam\nem centros comerciais e<n>até reservam\ntrens inteiros para os<n>shows?"
+            "text": "Uau, quer dizer que eles se apresentam<n>\nem centros comerciais e até reservam<n>\ntrens inteiros para os shows?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ah, então eles fizeram isso pro teatro<n>\nunderground parecer mais intimista.<n>\nIsso é tão legal. Deve dar um<n>trabalhão."
+            "text": "Ah, então eles fizeram isso pro teatro<n>\nunderground parecer mais intimista.\nIsso<n>é tão legal. Deve dar um trabalhão."
         },
         {
             "name": "Mulher de Cabelos Longos",
-            "text": "Eu tenho uma amiga muito íntima\nque<n>conheci quando nós duas ainda<n>\néramos atrizes infantis, e é graças\na<n>ela que cheguei onde estou hoje."
+            "text": "Eu tenho uma amiga muito íntima que<n>conheci\nquando nós duas ainda éramos<n>atrizes infantis,\ne é graças a ela que<n>cheguei onde estou hoje."
         },
         {
             "name": "Fuji Kiseki",
@@ -224,11 +225,11 @@
         },
         {
             "name": "Mulher de Cabelos Longos",
-            "text": "Muito tempo atrás, eu achava que o<n>meu\nvalor tava atrelado ao meu<n>sucesso.\nE quanto mais eu escrevia,<n>mais\ndifícil se tornava criar qualquer<n>coisa."
+            "text": "Muito tempo atrás, eu achava que\no<n>meu valor tava atrelado ao meu\nsucesso.<n>E quanto mais eu escrevia, mais\ndifícil se<n>tornava criar qualquer coisa."
         },
         {
             "name": "Mulher de Cabelos Longos",
-            "text": "Tudo parecia tão sem cor, mas minha<n>amiga\nme disse algo importante. Ela<n>disse: \"Há\nmais na vida do que<n>almejar o sucesso.\nVocê tem que<n>seguir o seu próprio caminho.\""
+            "text": "Tudo parecia tão sem cor, mas minha<n>amiga\nme disse algo importante. Ela<n>disse: \"Há\nmais na vida do que almejar o<n>sucesso. Você\ntem que seguir o seu<n>próprio caminho.\""
         },
         {
             "name": "Mulher de Cabelos Longos",
@@ -236,11 +237,11 @@
         },
         {
             "name": "Mulher de Cabelos Longos",
-            "text": "Faz muito tempo que ela se<n>aposentou dos\npalcos e migrou para<n>o mundo das corridas..."
+            "text": "Faz muito tempo que ela se aposentou<n>dos\npalcos e migrou para o mundo das<n>corridas..."
         },
         {
             "name": "Mulher de Cabelos Longos",
-            "text": "Mas as palavras dela ainda são<n>meus\nmaiores pilares de apoio no<n>coração.\nNão que ela saiba, claro. Eu<n>nunca\ntive a chance de contar isso<n>pra ela!"
+            "text": "Mas as palavras dela ainda são meus<n>\nmaiores pilares de apoio no coração.<n>\nNão que ela saiba, claro. Eu nunca\ntive a<n>chance de contar isso pra ela!"
         },
         {
             "name": "Fuji Kiseki",
@@ -259,15 +260,15 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ela é dez anos mais velha que\neu,<n>mas a gente era muito unida\nna<n>época da trupe de jovens."
+            "text": "Ela é dez anos mais velha que eu, mas a<n>gente\nera muito unida na época da<n>trupe de jovens."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mesmo eu sendo só uma criança, ela<n>\nconversava comigo de igual pra igual,<n>e a\ngente falava muito dos nossos<n>sonhos juntas."
+            "text": "Mesmo eu sendo só uma criança, ela<n>\nconversava comigo de igual pra igual, e<n>a\ngente falava muito dos nossos sonhos<n>juntas."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Pensar nisso tá me deixando\ncheia de<n>saudade... Fico tão feliz\nque ela<n>esteja indo tão bem.",
+            "text": "Pensar nisso tá me deixando cheia de<n>saudade...\nFico tão feliz que ela esteja<n>indo tão bem.",
             "choice_data_list": [
                 "Que lembrança adorável.",
                 "Que lembrança adorável."
@@ -275,7 +276,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E como! Mas não é só uma<n>lembrança."
+            "text": "E como! Mas não é só uma lembrança."
         },
         {
             "name": "Fuji Kiseki",
@@ -283,14 +284,14 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A gente conseguiu cultivar muito<n>disso ainda\ncomo atrizes infantis.<n>Talvez, neste exato\nmomento, a gente<n>esteja em cima desse exato\nalicerce<n>que construímos naquela época."
+            "text": "A gente conseguiu cultivar muito disso<n>ainda\ncomo atrizes infantis. Talvez,<n>neste exato\nmomento, a gente esteja em<n>cima desse exato\nalicerce que<n>construímos naquela época."
         },
         {
             "name": "Fuji Kiseki",
             "text": "Isso serve tanto para ela quanto para<n>mim."
         },
         {
-            "text": "Nós ficamos lado a lado e<n>\ncontinuamos assistindo à\nentrevista<n>por mais um tempinho."
+            "text": "Nós ficamos lado a lado e continuamos<n>\nassistindo à entrevista por mais um<n>tempinho."
         },
         {
             "name": "Fuji Kiseki",
@@ -301,7 +302,7 @@
             "text": "Ela é parte da minha caminhada, e eu<n>\nadoraria que você a conhecesse<n>também."
         },
         {
-            "text": "Logo após sairmos de lá,<n>combinamos\nde assistir a um<n>espetáculo.\nSinto que pude enxergar<n>um lado\nnovo da Fuji Kiseki naquele<n>dia."
+            "text": "Logo após sairmos de lá, combinamos<n>de assistir\na um espetáculo. Sinto que<n>pude enxergar\num lado novo da Fuji<n>Kiseki naquele dia."
         }
     ]
 }

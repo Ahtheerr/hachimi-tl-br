@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "No primeiro dia do ano, Daiwa Scarlet<n>me\nchama para visitar um santuário<n>com ela."
+            "text": "No primeiro dia do ano, Daiwa Scarlet<n>me\nchama para visitar um santuário com<n>ela."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O começo do ano é uma boa hora<n>\npara definirmos nossas metas."
+            "text": "O começo do ano é uma boa hora\npara<n>definirmos nossas metas."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Claro, minha meta não mudou. Eu<n><i>vou</i>\nme tornar a Umamusume número<n>um.",
+            "text": "Claro, minha meta não mudou. Eu <i>vou</i><n>\nme tornar a Umamusume número um.",
             "choice_data_list": [
                 "Número um, hein?"
             ]
@@ -33,11 +34,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Quando as pessoas pensarem na<n>melhor\nUmamusume, quero que<n>imaginem a mim!"
+            "text": "Quando as pessoas pensarem na melhor<n>\nUmamusume, quero que imaginem a<n>mim!"
         },
         {
             "name": "Monólogo",
-            "text": "Isso vai exigir mais do que puro<n>\ntalento nas corridas. Ela também<n>\nprecisará conquistar fama."
+            "text": "Isso vai exigir mais do que puro talento<n>nas\ncorridas. Ela também precisará<n>conquistar fama."
         },
         {
             "name": "Monólogo",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você nem pode participar se os fãs<n>não te\nindicarem! Eu não posso<n>simplesmente—",
+            "text": "Você nem pode participar se os fãs não<n>te\nindicarem! Eu não posso<n>simplesmente—",
             "choice_data_list": [
                 "Você vai ser a número um deles, não vai?",
                 "Você vai ser a número um deles, não vai?"
@@ -68,7 +69,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Tá bom, tudo bem. Mas vamos ter<n>\nmuito trabalho pela frente. Vou<n>precisar\nentrar em corridas que<n>possam\nme qualificar para a Arima<n>Kinen."
+            "text": "Tá bom, tudo bem. Mas vamos ter\nmuito<n>trabalho pela frente. Vou\nprecisar entrar<n>em corridas que possam\nme qualificar<n>para a Arima Kinen."
         },
         {
             "name": "Daiwa Scarlet",
@@ -80,11 +81,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Então, por onde você acha\nque<n>devemos começar?"
+            "text": "Então, por onde você acha\nque devemos<n>começar?"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você tem algo em mente,\ncerto?<n>Afinal, a ideia foi sua.",
+            "text": "Você tem algo em mente,\ncerto? Afinal,<n>a ideia foi sua.",
             "choice_data_list": [
                 "Vamos começar pela nutrição!",
                 "Vamos trabalhar seus fundamentos!",
@@ -119,19 +120,19 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Tá bom, vamos fazer uma pausa<n>\n<i>rápida</i>, mas depois voltamos\ndireto ao<n>trabalho! Entendeu?!"
+            "text": "Tá bom, vamos fazer uma pausa <i>rápida</i>,<n>mas\ndepois voltamos direto ao trabalho!<n>Entendeu?!"
         },
         {
             "name": "Monólogo",
-            "text": "Como alguma coisa com Daiwa<n>Scarlet\nem uma das barracas de<n>comida e\ndepois voltamos para a<n>Academia."
+            "text": "Como alguma coisa com Daiwa Scarlet<n>\nem uma das barracas de comida e<n>\ndepois voltamos para a Academia."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Voltar ao básico logo no\nprimeiro dia<n>do ano, hein..."
+            "text": "Voltar ao básico logo no\nprimeiro dia do<n>ano, hein..."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Talvez um recomeço seja<n>\nexatamente do que precisamos."
+            "text": "Talvez um recomeço seja\nexatamente do<n>que precisamos."
         },
         {
             "name": "Daiwa Scarlet",
@@ -143,18 +144,18 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "É um bom ponto. Uma estratégia única<n>\npara tudo não vai nos levar muito<n>longe."
+            "text": "É um bom ponto. Uma estratégia única<n>\npara tudo não vai nos levar muito longe."
         },
         {
             "name": "Daiwa Scarlet",
             "text": "Acho que até relógio parado\nacerta<n>duas vezes por dia.",
             "choice_data_list": [
-                "Hoje você está caprichando\nnos elogios, hein?"
+                "Hoje você está caprichando nos elogios, hein?"
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hmph. E eu estava prestes a dizer<n>que\nvocê parecia confiável, para<n>variar."
+            "text": "Hmph. E eu estava prestes a dizer que<n>\nvocê parecia confiável, para variar."
         }
     ]
 }

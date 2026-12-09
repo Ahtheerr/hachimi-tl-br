@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Ora! Está bem movimentado. E as<n>\nmesas nem foram arrumadas ainda."
+            "text": "Ora! Está bem movimentado. E as\nmesas<n>nem foram arrumadas ainda."
         },
         {
             "name": "Hishi Akebono",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "(De alguma forma, acabei sendo<n>arrastada\npela multidão, mas acho<n>que alguém vai\nme avisar se eu não<n>deveria estar aqui...)"
+            "text": "(De alguma forma, acabei sendo<n>arrastada\npela multidão, mas acho que<n>alguém vai\nme avisar se eu não deveria<n>estar aqui...)"
         },
         {
             "name": "Hishi Akebono",
-            "text": "Uau! Sua técnica de temperagem\né<n>incrível! E esse cuidado com\nos<n>detalhes é buono de verdade!"
+            "text": "Uau! Sua técnica de temperagem\né<n>incrível! E esse cuidado com os\ndetalhes<n>é buono de verdade!"
         },
         {
             "name": "Biwa Hayahide",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Que bom. Foi só uma tigela que você<n>\nderrubou, não foi? Não é tão grave<n>\nassim. Não precisa entrar em pânico.<n>\nVamos resolver isso rapidinho."
+            "text": "Que bom. Foi só uma tigela que você<n>derrubou,\nnão foi? Não é tão grave<n>assim. Não precisa\nentrar em pânico.<n>Vamos resolver isso rapidinho."
         },
         {
             "name": "Biwa Hayahide",
@@ -78,7 +79,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Já comprei chocolates para o<n>\nTreinador. Se também der algo feito<n>\nem casa, talvez ele entenda errado..."
+            "text": "Já comprei chocolates para o\nTreinador.<n>Se também der algo feito\nem casa,<n>talvez ele entenda errado..."
         },
         {
             "name": "Biwa Hayahide",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Estou pensando demais nisso. Não<n>\ntem problema nenhum dar chocolates<n>\ncomprados e caseiros. E, se for<n>\nnecessário, sempre posso explicar."
+            "text": "Estou pensando demais nisso. Não tem<n>problema\nnenhum dar chocolates<n>comprados e caseiros.\nE, se for<n>necessário, sempre posso explicar."
         },
         {
             "name": "Biwa Hayahide",
@@ -97,7 +98,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Hehe, você parece mesmo pronto.<n>Mas,\nantes disso, queria agradecer<n>por tudo..."
+            "text": "Hehe, você parece mesmo pronto. Mas,<n>\nantes disso, queria agradecer por tudo..."
         },
         {
             "name": "Biwa Hayahide",
@@ -113,11 +114,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "É que... hoje é Dia de São Valentim,<n>não é?\nEntão, pensei em t-te dar<n>alguns chocolates!"
+            "text": "É que... hoje é Dia de São Valentim, não<n>é?\nEntão, pensei em t-te dar alguns<n>chocolates!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Enfim, feliz Dia de São Valentim!<n>Obrigada\npor todos os seus<n>ensinamentos!",
+            "text": "Enfim, feliz Dia de São Valentim!<n>\nObrigada por todos os seus<n>ensinamentos!",
             "choice_data_list": [
                 "Ah! É... De nada?"
             ]
@@ -128,7 +129,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar de seu comportamento<n>\nestranho, os chocolates que ela me<n>\ndá são simplesmente deliciosos."
+            "text": "Apesar de seu comportamento\nestranho,<n>os chocolates que ela me\ndá são<n>simplesmente deliciosos."
         },
         {
             "name": "Biwa Hayahide",
@@ -139,7 +140,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Ah, ahn... Hum... Primeiro,\ndeixe-me<n>dizer que..."
+            "text": "Ah, ahn... Hum... Primeiro, deixe-me<n>dizer que..."
         },
         {
             "name": "Biwa Hayahide",
@@ -147,7 +148,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Portanto, oferecer chocolates àqueles<n>\na quem devemos algo não deve ser<n>\nconsiderado estranho de forma<n>alguma,\nnem se deve presumir<n>qualquer\noutra intenção por trás<n>desse gesto!",
+            "text": "Portanto, oferecer chocolates àqueles\na<n>quem devemos algo não deve\nser<n>considerado estranho de forma\nalguma,<n>nem se deve presumir qualquer\noutra<n>intenção por trás desse gesto!",
             "choice_data_list": [
                 "(Ela está falando ainda mais\nrápido do que de costume...)"
             ]
@@ -158,18 +159,18 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Então, comprei alguns chocolates<n>para\nvocê. Estavam à venda na loja<n>outro dia.",
+            "text": "Então, comprei alguns chocolates para<n>\nvocê. Estavam à venda na loja outro dia.",
             "choice_data_list": [
                 "Valeu!"
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Mas espere, tem mais! Também<n>\ntenho estes aqui para você."
+            "text": "Mas espere, tem mais! Também\ntenho<n>estes aqui para você."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Eles são... Ah, bem... Eu mesma os<n>fiz.",
+            "text": "Eles são... Ah, bem... Eu mesma os fiz.",
             "choice_data_list": [
                 "Ah! Posso ficar com os dois?",
                 "Ah! Posso ficar com os dois?"
@@ -177,19 +178,19 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "C-claro! Acho que eles expressam<n>\nadequadamente minha gratidão.<n>Embora,\npara ser sincera, talvez nem<n>mesmo\ndois sejam suficientes para<n>isso..."
+            "text": "C-claro! Acho que eles expressam<n>\nadequadamente minha gratidão.<n>\nEmbora, para ser sincera, talvez nem<n>\nmesmo dois sejam suficientes para isso..."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Eu não planejava fazer chocolates<n>\ncaseiros, mas acho que ficaram\nmuito<n>bons. Espero que goste."
+            "text": "Eu não planejava fazer chocolates<n>caseiros, mas\nacho que ficaram muito<n>bons. Espero que goste."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Se acabar preferindo os que eu fiz,<n>\nvou levar isso em consideração\ne me<n>dedicar ainda mais a esse\ntipo de<n>preparo da próxima vez."
+            "text": "Se acabar preferindo os que eu fiz, vou<n>levar\nisso em consideração e me dedicar<n>ainda\nmais a esse tipo de preparo da<n>próxima vez."
         },
         {
             "name": "Monólogo",
-            "text": "Embora os dois sejam bons,\nos<n>caseiros parecem ter um\ngostinho um<n>pouquinho mais doce."
+            "text": "Embora os dois sejam bons, os caseiros<n>parecem\nter um gostinho um pouquinho<n>mais doce."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,38 +7,38 @@
         },
         {
             "name": "Monólogo",
-            "text": "Um dia, recebo uma mensagem\ndas<n>Três Deusas. O título é...",
+            "text": "Um dia, recebo uma mensagem\ndas Três<n>Deusas. O título é...",
             "choice_data_list": [
                 "\"Convite para a WBC\"?"
             ]
         },
         {
             "name": "Satono Crown",
-            "text": "Primeiro a Growth Race, agora a<n>\nWBC? Olha, não é pra qualquer um!"
+            "text": "Primeiro a Growth Race, agora a\nWBC?<n>Olha, não é pra qualquer um!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Entre todas as corredoras<n>recém-estreadas,\nsó as mais<n>promissoras conquistaram\numa vaga<n>na Growth Race."
+            "text": "Entre todas as corredoras<n>recém-estreadas,\nsó as mais promissoras<n>conquistaram\numa vaga na Growth<n>Race."
         },
         {
             "name": "Satono Diamond",
-            "text": "Na WBC é a mesma coisa: só<n>participam\ncorredoras do ano clássico<n>cujo talento foi\nreconhecido pelas<n>próprias Três Deusas!"
+            "text": "Na WBC é a mesma coisa: só participam<n>\ncorredoras do ano clássico cujo talento<n>foi\nreconhecido pelas próprias Três<n>Deusas!"
         },
         {
             "name": "Satono Crown",
-            "text": "Se for pensar bem, correr na\nWBC é<n>tão impressionante quanto\ndisputar<n>uma das Clássicas."
+            "text": "Se for pensar bem, correr na WBC\né tão<n>impressionante quanto\ndisputar uma das<n>Clássicas."
         },
         {
             "name": "Monólogo",
-            "text": "Com tantos títulos de prestígio em<n>jogo,\né no ano clássico que a disputa<n>entre\nas alunas fica especialmente<n>acirrada."
+            "text": "Com tantos títulos de prestígio em jogo,<n>\né no ano clássico que a disputa entre\nas<n>alunas fica especialmente acirrada."
         },
         {
             "name": "Monólogo",
-            "text": "Não podia estar mais feliz por<n>\n<chrname> estar entre as<n>\npoucas escolhidas pelas Deusas."
+            "text": "Não podia estar mais feliz por<n>\n<chrname> estar entre as\npoucas<n>escolhidas pelas Deusas."
         },
         {
             "name": "Satono Crown",
-            "text": "Hehe. Conseguir uma vaga na\nWBC<n>já é uma honra e tanto, mas..."
+            "text": "Hehe. Conseguir uma vaga na\nWBC já é<n>uma honra e tanto, mas..."
         },
         {
             "name": "Satono Crown",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto me preparo para a corrida,<n>\ncruzo com a treinadora Kashimoto,<n>\nque parece absorta em pensamentos."
+            "text": "Enquanto me preparo para a corrida,<n>\ncruzo com a treinadora Kashimoto,\nque<n>parece absorta em pensamentos."
         },
         {
             "name": "Riko Kashimoto",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Ah, não... É que acabei de receber a<n>\nnotícia de que Bitter Glasse e Little<n>\nCocon foram convidadas para a<n>WBC."
+            "text": "Ah, não... É que acabei de receber a<n>\nnotícia de que Bitter Glasse e Little<n>\nCocon foram convidadas para a WBC."
         },
         {
             "name": "Monólogo",
@@ -71,39 +72,39 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "É, sim. É uma ótima notícia... É só<n>que..."
+            "text": "É, sim. É uma ótima notícia... É só que..."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Eu estava pensando na última\ncorrida<n>da Bitter Glasse..."
+            "text": "Eu estava pensando na última\ncorrida da<n>Bitter Glasse..."
         },
         {
             "name": "Narrador",
-            "text": "Bitter Glasse está encaixotada! O<n>resto\ndo pelotão passa voando por<n>ela!"
+            "text": "Bitter Glasse está encaixotada! O resto<n>\ndo pelotão passa voando por ela!"
         },
         {
             "name": "Narrador",
-            "text": "Ela enfim consegue abrir por fora,<n>mas já é\ntarde demais! A favorita<n>amarga a derrota!"
+            "text": "Ela enfim consegue abrir por fora, mas<n>já é\ntarde demais! A favorita amarga a<n>derrota!"
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Ela treinou como nunca no<n>\nacampamento de verão. A evolução<n>\nera evidente. E mesmo assim..."
+            "text": "Ela treinou como nunca no<n>\nacampamento de verão. A evolução\nera<n>evidente. E mesmo assim..."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "As adversárias foram melhores.<n>\nPareciam, sobretudo, mais<n>experientes."
+            "text": "As adversárias foram melhores.<n>\nPareciam, sobretudo, mais experientes."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "A força física a trouxe até aqui, mas<n>\numa corrida não se decide só na<n>força."
+            "text": "A força física a trouxe até aqui, mas<n>\numa corrida não se decide só na força."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Devo reforçar o treino de Força?<n>\nTrabalhar a leitura de corrida?\nMudar<n>o foco para Rapidez?"
+            "text": "Devo reforçar o treino de Força?<n>Trabalhar a\nleitura de corrida? Mudar o<n>foco para Rapidez?"
         },
         {
             "name": "Riko Kashimoto",
-            "text": "...Não vou chegar a lugar nenhum<n>assim.\nVou pedir a opinião das Três<n>Deusas."
+            "text": "...Não vou chegar a lugar nenhum assim.<n>\nVou pedir a opinião das Três Deusas."
         },
         {
             "name": "Riko Kashimoto",
@@ -111,11 +112,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dá para ver a experiência dela: não<n>fica\nremoendo a preocupação, passa<n>logo à ação."
+            "text": "Dá para ver a experiência dela: não fica<n>\nremoendo a preocupação, passa logo à<n>ação."
         },
         {
             "name": "Monólogo",
-            "text": "Ao mesmo tempo, isso me lembra<n>\nque experiência não é tudo quando<n>\nse trata de apoiar nossas aprendizes."
+            "text": "Ao mesmo tempo, isso me lembra\nque<n>experiência não é tudo quando\nse trata<n>de apoiar nossas aprendizes."
         }
     ]
 }

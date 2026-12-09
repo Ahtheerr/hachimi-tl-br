@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Rice Shower se curva,\nofegante, no<n>meio do treino.",
+            "text": "Rice Shower se curva,\nofegante, no meio<n>do treino.",
             "choice_data_list": [
                 "Você está bem?",
                 "Você está bem?"
@@ -10,7 +11,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "S-sim... Estou... bem... Preciso dar\no<n>meu melhor na próxima corrida..."
+            "text": "S-sim... Estou... bem... Preciso dar\no meu<n>melhor na próxima corrida..."
         },
         {
             "name": "Rice Shower",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela está se esforçando muito além<n>\ndos próprios limites. Acho melhor<n>\najustar o calendário de corridas dela."
+            "text": "Ela está se esforçando muito além\ndos<n>próprios limites. Acho melhor\najustar o<n>calendário de corridas dela."
         }
     ]
 }

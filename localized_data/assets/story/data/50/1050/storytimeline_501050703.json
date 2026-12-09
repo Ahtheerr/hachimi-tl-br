@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Depois de passarmos o dia fora...",
@@ -17,10 +18,10 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Chega dessas brincadeiras\ninfantis.<n>Não vai rolar."
+            "text": "Chega dessas brincadeiras\ninfantis. Não<n>vai rolar."
         },
         {
-            "text": "Tudo bem, da última vez foi um<n>\nfracasso, mas hoje tenho uma carta<n>\nna manga. Sei tudo sobre o jogo pelo<n>\nqual ela anda obcecada ultimamente.",
+            "text": "Tudo bem, da última vez foi um<n>\nfracasso, mas hoje tenho uma carta\nna<n>manga. Sei tudo sobre o jogo pelo\nqual<n>ela anda obcecada ultimamente.",
             "choice_data_list": [
                 "Vamos jogar RDLI!"
             ]
@@ -30,17 +31,17 @@
             "text": "...!"
         },
         {
-            "text": "RDLI é um FPS PvP desenvolvido no<n>\nexterior. A graça do jogo está no<n>vasto\narsenal de armas que os<n>jogadores podem\nusar para superar<n>seus adversários."
+            "text": "RDLI é um FPS PvP desenvolvido no<n>\nexterior. A graça do jogo está no vasto<n>\narsenal de armas que os jogadores<n>podem\nusar para superar seus<n>adversários."
         },
         {
             "name": "Narita Taishin",
-            "text": "Achei que fosse a única\npessoa<n>daqui que jogava..."
+            "text": "Achei que fosse a única\npessoa daqui<n>que jogava..."
         },
         {
-            "text": "Ouvi da Super Creek que Narita<n>\nTaishin andava reclamando por\nnão<n>ter ninguém com quem jogar."
+            "text": "Ouvi da Super Creek que Narita\nTaishin<n>andava reclamando por\nnão ter ninguém<n>com quem jogar."
         },
         {
-            "text": "Tenho poucas chances de vencer<n>uma jogadora\nexperiente como ela,<n>mas provavelmente\nvai gostar se eu<n>der um pouco de trabalho.",
+            "text": "Tenho poucas chances de vencer uma<n>jogadora\nexperiente como ela, mas<n>provavelmente\nvai gostar se eu der um<n>pouco de trabalho.",
             "choice_data_list": [
                 "Vamos lutar!"
             ]
@@ -50,7 +51,7 @@
             "text": "Tudo bem. Aceito seu desafio."
         },
         {
-            "text": "Fico um pouco desconcertado com a<n>\nfacilidade com que ela aceita minha<n>\nproposta, mas entro na batalha<n>mesmo\nassim, pronto para dar tudo<n>de mim."
+            "text": "Fico um pouco desconcertado com a<n>\nfacilidade com que ela aceita minha<n>\nproposta, mas entro na batalha mesmo<n>\nassim, pronto para dar tudo de mim."
         },
         {
             "text": "VOCÊ PERDEU."
@@ -64,22 +65,22 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "É mesmo? Quer dizer, eu jogo<n>bastante."
+            "text": "É mesmo? Quer dizer, eu jogo bastante."
         },
         {
             "name": "Narita Taishin",
-            "text": "Enfim, teve muita coragem de me<n>\ndesafiar mesmo sendo tão ruim no<n>jogo."
+            "text": "Enfim, teve muita coragem de me<n>\ndesafiar mesmo sendo tão ruim no jogo."
         },
         {
             "name": "Narita Taishin",
-            "text": "Você escolhe armas e mapas<n>péssimos,\nalém de não saber usar os<n>NPCs. Você\nsequer mudou as<n>configurações pra\ncombinar com seu<n>estilo de jogo?"
+            "text": "Você escolhe armas e mapas péssimos,<n>\nalém de não saber usar os NPCs. Você<n>\nsequer mudou as configurações pra<n>\ncombinar com seu estilo de jogo?"
         },
         {
             "name": "Narita Taishin",
-            "text": "Essa é a minha primeira vez jogando<n>no modo\nPvP, então eu tava meio<n>animada, mas jogar\ncontra você é<n>decepcionante pra caramba."
+            "text": "Essa é a minha primeira vez jogando no<n>modo\nPvP, então eu tava meio animada,<n>mas jogar\ncontra você é decepcionante<n>pra caramba."
         },
         {
-            "text": "Narita Taishin raramente fala tanto<n>\nassim. Parece estar de bom humor<n>\nagora que encontrou alguém que<n>\nconsegue derrotar sem esforço."
+            "text": "Narita Taishin raramente fala tanto<n>assim.\nParece estar de bom humor agora<n>que encontrou\nalguém que consegue<n>derrotar sem esforço."
         },
         {
             "name": "Narita Taishin",
@@ -101,7 +102,7 @@
             "text": "Huh?"
         },
         {
-            "text": "Se eu continuar perdendo tão<n>facilmente,\nela vai ficar entediada. Não<n>me importo\nde abrir mão do meu<n>orgulho para\nproporcionar uma<n>partida melhor."
+            "text": "Se eu continuar perdendo tão<n>facilmente,\nela vai ficar entediada. Não<n>me importo\nde abrir mão do meu<n>orgulho para\nproporcionar uma partida<n>melhor."
         },
         {
             "name": "Narita Taishin",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Vou usar apenas as armas padrão, e<n>você\npode pegar emprestada uma<n>das minhas\narmas SSR. Se ainda<n>assim não conseguir\nvencer, então<n>não tem mais jeito pra você.",
+            "text": "Vou usar apenas as armas padrão, e<n>você\npode pegar emprestada uma das<n>minhas\narmas SSR. Se ainda assim não<n>conseguir\nvencer, então não tem mais<n>jeito pra você.",
             "choice_data_list": [
                 "Valeu!"
             ]
@@ -129,18 +130,18 @@
             ]
         },
         {
-            "text": "Mesmo depois de inúmeras<n>revanche,\nsimplesmente não consigo<n>vencê-la.\nTento me desculpar por ser<n>uma péssima\nparceira de jogo, mas<n>ela me interrompe."
+            "text": "Mesmo depois de inúmeras revanche,<n>\nsimplesmente não consigo vencê-la.<n>\nTento me desculpar por ser uma péssima<n>\nparceira de jogo, mas ela me<n>interrompe."
         },
         {
             "name": "Narita Taishin",
-            "text": "Tá tranquilo. Podemos\njogar de novo<n>outra hora.",
+            "text": "Tá tranquilo. Podemos jogar de novo<n>outra hora.",
             "choice_data_list": [
                 "Espera... Sério?"
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "As recompensas por vencer partidas<n>\nPvP são muito boas. Além disso,\né<n>meio divertido acabar com você."
+            "text": "As recompensas por vencer partidas\nPvP<n>são muito boas. Além disso, é\nmeio<n>divertido acabar com você."
         },
         {
             "text": "As palavras dela são duras, mas pelo<n>\nmenos está me dando outra chance."
@@ -154,7 +155,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Então é só pedir uma vantagem.<n>\nAssim, a disputa fica mais<n>equilibrada.",
+            "text": "Então é só pedir uma vantagem.\nAssim,<n>a disputa fica mais equilibrada.",
             "choice_data_list": [
                 "Esse jogo é muito divertido, então\nquero tentar vencer por conta própria."
             ]
@@ -165,7 +166,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Achei que você fosse reclamar que é<n>ruim em\nestratégia, que não entende<n>os controles ou\nque o jogo é violento<n>e assustador demais.",
+            "text": "Achei que você fosse reclamar que é<n>ruim em\nestratégia, que não entende os<n>controles ou\nque o jogo é violento e<n>assustador demais.",
             "choice_data_list": [
                 "É isso que o torna divertido!"
             ]
@@ -175,7 +176,7 @@
             "text": "Se você diz. Dê o seu melhor."
         },
         {
-            "text": "Ela parece estar de ainda\nmelhor<n>humor, mas..."
+            "text": "Ela parece estar de ainda melhor humor,<n>mas..."
         },
         {
             "name": "Narita Taishin",
@@ -197,11 +198,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Só de assistir você jogar já\nfico<n>irritada! Você devia usar\naquele item<n>que pegou antes e..."
+            "text": "Só de assistir você jogar já fico irritada!<n>Você\ndevia usar aquele item que pegou<n>antes e..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Viu? Agora você recupera mais vida.<n>Itens\nde recuperação são essenciais<n>pra vencer.",
+            "text": "Viu? Agora você recupera mais vida.<n>Itens\nde recuperação são essenciais pra<n>vencer.",
             "choice_data_list": [
                 "Agora entendi! Você é incrível, Taishin!"
             ]
@@ -214,7 +215,7 @@
             "name": "Narita Taishin",
             "text": "Tanto faz. Ah, olha só a hora!\nPerdi o<n>dia inteiro com você!",
             "choice_data_list": [
-                "Obrigada por me ensinar\ntanta coisa, Taishin!"
+                "Obrigada por me ensinar tanta coisa, Taishin!"
             ]
         },
         {
@@ -226,7 +227,7 @@
             "text": "Não preciso do seu obrigado! Tô indo<n>embora!"
         },
         {
-            "text": "Ela vai embora irritada, mas\nfico feliz<n>por ter conseguido\njogar tantas<n>partidas contra ela."
+            "text": "Ela vai embora irritada, mas fico feliz<n>por ter\nconseguido jogar tantas partidas<n>contra ela."
         }
     ]
 }

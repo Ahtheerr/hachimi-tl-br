@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "O que devo fazer para o treino de<n>hoje?\nHm, considerando que o céu<n>está nublado..."
+            "text": "O que devo fazer para o treino de hoje?<n>\nHm, considerando que o céu está<n>nublado..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Que timing excelente. Você aí! Eu<n>\ngostaria da sua opinião sobre uma<n>coisa!"
+            "text": "Que timing excelente. Você aí! Eu<n>\ngostaria da sua opinião sobre uma coisa!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Em que você vai focar hoje?<n>\nPesquisar um novo estilo de corrida<n>\nou tomada de decisão rápida?",
+            "text": "Em que você vai focar hoje? Pesquisar<n>um novo\nestilo de corrida ou tomada de<n>decisão rápida?",
             "choice_data_list": [
                 "Um estilo de corrida.",
                 "Tomada de decisão."
@@ -22,15 +23,15 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Sim, uma escolha excelente! As<n>\ntécnicas de corrida das Umamusume<n>\nestão sempre melhorando."
+            "text": "Sim, uma escolha excelente! As\ntécnicas<n>de corrida das Umamusume\nestão<n>sempre melhorando."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Entendo. O sucesso ou fracasso de<n>uma\ncorrida depende de decisões de<n>frações\nde segundo, o que torna a<n>velocidade\ndo pensamento importante<n>de fato."
+            "text": "Entendo. O sucesso ou fracasso de uma<n>\ncorrida depende de decisões de frações<n>\nde segundo, o que torna a velocidade<n>\ndo pensamento importante de fato."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Levarei isso em consideração.\nEu me<n>pergunto quais resultados\nvirão deste<n>encontro casual.",
+            "text": "Levarei isso em consideração. Eu me<n>pergunto\nquais resultados virão deste<n>encontro casual.",
             "choice_data_list": [
                 "Por que me perguntou?",
                 "Por que me perguntou?"
@@ -42,7 +43,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Acaso e serendipidade são fatores<n>que\nnão podem ser ignorados na<n>pesquisa."
+            "text": "Acaso e serendipidade são fatores que<n>\nnão podem ser ignorados na pesquisa."
         },
         {
             "name": "Agnes Tachyon",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você também deve abraçar o acaso<n>\npara evitar cair na rotina! Fazer\nisso é<n>o caminho para a verdade!"
+            "text": "Você também deve abraçar o acaso<n>\npara evitar cair na rotina! Fazer\nisso é o<n>caminho para a verdade!"
         }
     ]
 }

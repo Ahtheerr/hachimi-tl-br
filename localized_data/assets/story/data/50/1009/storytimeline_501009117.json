@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Arima Kinen é uma celebração\ndas<n>corridas. Um grande festival\nque<n>brilha uma vez por ano."
+            "text": "A Arima Kinen é uma celebração das<n>corridas.\nUm grande festival que brilha<n>uma vez por ano."
         },
         {
             "name": "Monólogo",
@@ -25,19 +26,19 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Estou superanimada para a Arima<n>\nKinen! \"Sou sua fã desde o Oka Sho!\""
+            "text": "Estou superanimada para a Arima\nKinen!<n>\"Sou sua fã desde o Oka Sho!\""
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mal posso esperar para ver você<n>correr\nainda melhor do que no Tenno<n>Sho\nde outono! \"Vá lá e vença a<n>Vodka!\""
+            "text": "Mal posso esperar para ver você correr<n>\nainda melhor do que no Tenno Sho\nde<n>outono! \"Vá lá e vença a Vodka!\""
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu esperava ver a Vodka correr, mas<n>já que\nela não vai estar lá, votei na<n>rival dela."
+            "text": "Eu esperava ver a Vodka correr, mas já<n>\nque ela não vai estar lá, votei na rival<n>dela."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "...\"Espero que Daiwa Scarlet se<n>\nesforce o dobro pela Vodka.\""
+            "text": "...\"Espero que Daiwa Scarlet se\nesforce o<n>dobro pela Vodka.\""
         },
         {
             "name": "Daiwa Scarlet",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "É só que... é irritante, só isso. É como<n>\nse eu nunca fosse ficar livre dela."
+            "text": "É só que... é irritante, só isso. É como\nse<n>eu nunca fosse ficar livre dela."
         },
         {
             "name": "Daiwa Scarlet",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu sou quem todos esperam\nque<n>vença a Arima Kinen."
+            "text": "Eu sou quem todos esperam\nque vença a<n>Arima Kinen."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu sou quem superou a Vodka,<n>certo? Então\nnão posso me dar ao<n>luxo de perder agora.",
+            "text": "Eu sou quem superou a Vodka, certo?<n>Então\nnão posso me dar ao luxo de<n>perder agora.",
             "choice_data_list": [
                 "...Scarlet?"
             ]
@@ -104,11 +105,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "A esta altura, já nos vimos tantas<n>vezes\nque não sobrou mais nada<n>para dizer."
+            "text": "A esta altura, já nos vimos tantas vezes<n>\nque não sobrou mais nada para dizer."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mais importante, tenho uma coletiva<n>de\nimprensa esta tarde. Preciso me<n>prepa—"
+            "text": "Mais importante, tenho uma coletiva de<n>\nimprensa esta tarde. Preciso me prepa—"
         },
         {
             "name": "Tokai Teio",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Ela foi para o aeroporto hoje,\nmas<n>não entrou no avião!"
+            "text": "Ela foi para o aeroporto hoje,\nmas não<n>entrou no avião!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -154,7 +155,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hã! Treinador?! O que\nvocê está<n>fazendo aqui?!",
+            "text": "Hã! Treinador?! O que você está<n>fazendo aqui?!",
             "choice_data_list": [
                 "Vim ajudar.",
                 "Vim ajudar."
@@ -182,7 +183,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Uou! Que diabos <i>você</i> tá fazendo<n>aqui?!"
+            "text": "Uou! Que diabos <i>você</i> tá fazendo aqui?!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -194,11 +195,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu vou correr na Arima sem você! E<n>ia vencer\njustamente <i>porque</i> você<n>tinha ido embora!"
+            "text": "Eu vou correr na Arima sem você! E ia<n>vencer\njustamente <i>porque</i> você tinha<n>ido embora!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Porque, mesmo que você não esteja<n>no\nJapão, você ainda é minha maior<n>rival!"
+            "text": "Porque, mesmo que você não esteja no<n>\nJapão, você ainda é minha maior rival!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -206,7 +207,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mas, se você só vai ficar de<n>palhaçada,\nentão qual era o sentido<n>de tudo isso?!"
+            "text": "Mas, se você só vai ficar de palhaçada,<n>\nentão qual era o sentido de tudo isso?!"
         },
         {
             "name": "Vodka",
@@ -222,7 +223,7 @@
         },
         {
             "name": "Vodka",
-            "text": "O avião teve problema mecânico,<n>\nentão mudaram a data da minha<n>\npartida. Foi por isso que perdi o voo."
+            "text": "O avião teve problema mecânico,\nentão<n>mudaram a data da minha\npartida. Foi<n>por isso que perdi o voo."
         },
         {
             "name": "Daiwa Scarlet",
@@ -230,7 +231,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Haha, deve ser por isso que\nmeu<n>celular tá explodindo. Deve\nter rolado<n>um mal-entendido."
+            "text": "Haha, deve ser por isso que meu celular<n>tá\nexplodindo. Deve ter rolado um<n>mal-entendido."
         },
         {
             "name": "Vodka",
@@ -242,7 +243,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu achei que você queria que \"Daiwa<n>\nScarlet\" fosse o primeiro nome que<n>\nviesse à cabeça quando as pessoas<n>\npensassem na Umamusume número<n>um."
+            "text": "Eu achei que você queria que \"Daiwa<n>\nScarlet\" fosse o primeiro nome que<n>\nviesse à cabeça quando as pessoas<n>\npensassem na Umamusume número um."
         },
         {
             "name": "Daiwa Scarlet",
@@ -254,7 +255,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Quer dizer, beleza. Quer que eu\nfique<n>aqui e corra a Arima com\nvocê? Isso<n>te deixaria satisfeita?"
+            "text": "Quer dizer, beleza. Quer que eu\nfique<n>aqui e corra a Arima com\nvocê? Isso te<n>deixaria satisfeita?"
         },
         {
             "name": "Vodka",
@@ -262,11 +263,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Como se eu fosse aceitar\nisso em<n>um milhão de anos!"
+            "text": "Como se eu fosse aceitar\nisso em um<n>milhão de anos!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você só fica em primeiro por cima do<n>\nmeu cadáver! <i>Eu</i> sou a número um!<n>Eu!"
+            "text": "Você só fica em primeiro por cima do<n>\nmeu cadáver! <i>Eu</i> sou a número um! Eu!"
         },
         {
             "name": "Vodka",
@@ -274,7 +275,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Então vai lá e arrasa com\ntodo<n>mundo. Te vejo por aí."
+            "text": "Então vai lá e arrasa com\ntodo mundo.<n>Te vejo por aí."
         },
         {
             "name": "Daiwa Scarlet",
@@ -298,15 +299,15 @@
         },
         {
             "name": "Staff",
-            "text": "Vamos começar a coletiva de<n>imprensa. Se\ntiverem alguma<n>pergunta, levantem a mão..."
+            "text": "Vamos começar a coletiva de imprensa.<n>Se\ntiverem alguma pergunta, levantem a<n>mão..."
         },
         {
             "name": "Repórteres",
-            "text": "Daiwa Scarlet! Por aqui, por favor!<n>\nVocê ficou no topo da votação\nde<n>popularidade deste ano..."
+            "text": "Daiwa Scarlet! Por aqui, por favor! Você<n>ficou no\ntopo da votação de<n>popularidade deste ano..."
         },
         {
             "name": "Repórteres",
-            "text": "Como se sente ao entrar na corrida<n>com\nessa responsabilidade,<n>considerando que\nsua maior rival,<n>Vodka, vai ficar de fora?"
+            "text": "Como se sente ao entrar na corrida com<n>\nessa responsabilidade, considerando<n>que\nsua maior rival, Vodka, vai ficar de<n>fora?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -314,15 +315,15 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Vou ser a número um, ela estando lá<n>ou não."
+            "text": "Vou ser a número um, ela estando lá ou<n>não."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Depois que os fãs me virem correr\nna<n>Arima Kinen, vão esquecer da\nVodka<n>e de todo o resto também."
+            "text": "Depois que os fãs me virem correr\nna<n>Arima Kinen, vão esquecer da\nVodka e<n>de todo o resto também."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Quero fazer uma apresentação<n>fabulosa\nque viva para sempre nas<n>memórias\nde vocês. E por quê, vocês<n>perguntam?"
+            "text": "Quero fazer uma apresentação fabulosa<n>\nque viva para sempre nas memórias de<n>\nvocês. E por quê, vocês perguntam?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -334,7 +335,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet dá uma olhada na<n>manchete\ne, embora aja de forma<n>indiferente,\nela acaba soltando um<n>leve sorrisinho."
+            "text": "Daiwa Scarlet dá uma olhada na<n>manchete\ne, embora aja de forma<n>indiferente,\nela acaba soltando um leve<n>sorrisinho."
         }
     ]
 }

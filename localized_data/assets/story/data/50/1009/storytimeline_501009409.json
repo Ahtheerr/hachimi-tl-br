@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela declara em alto e bom som que,<n>\nnão importa a corrida, será ela quem<n>\nlevará o primeiro lugar para casa."
+            "text": "Ela declara em alto e bom som que,\nnão<n>importa a corrida, será ela quem\nlevará<n>o primeiro lugar para casa."
         },
         {
             "name": "Monólogo",
-            "text": "Com isso, ela começa a se\npreparar<n>para a segunda corrida\nda Tríplice<n>Tiara—o Japanese Oaks.",
+            "text": "Com isso, ela começa a se preparar\npara<n>a segunda corrida da\nTríplice Tiara—o<n>Japanese Oaks.",
             "color_text_info_list": [
                 "Japanese Oaks"
             ]

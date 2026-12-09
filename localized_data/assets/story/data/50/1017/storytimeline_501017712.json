@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Não... Não precisa mover essa<n>cadeira...\nHeh... mover a cadeira... Air<n>Groove..."
+            "text": "Não... Não precisa mover essa cadeira...<n>\nHeh... mover a cadeira... Air Groove..."
         },
         {
             "name": "Monólogo",
@@ -22,14 +23,14 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Por favor, aceite minhas sinceras<n>desculpas\npor não ter cumprido<n>nosso horário.",
+            "text": "Por favor, aceite minhas sinceras<n>desculpas\npor não ter cumprido nosso<n>horário.",
             "choice_data_list": [
                 "Só tome mais cuidado da próxima vez."
             ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Claro. Farei todo o possível para<n>\ngarantir que isso não volte a<n>acontecer."
+            "text": "Claro. Farei todo o possível para<n>\ngarantir que isso não volte a acontecer."
         }
     ]
 }

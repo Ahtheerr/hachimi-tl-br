@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Caster",
-            "text": "It's Grass Wonder! Grass Wonder<n>\nhas won the Triple Crown!"
+            "text": "It's Grass Wonder! Grass Wonder\nhas<n>won the Triple Crown!"
         },
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Reporter A",
-            "text": "That's the Beast's successor for<n>you!"
+            "text": "That's the Beast's successor for you!"
         },
         {
             "name": "Reporter B",
@@ -22,13 +23,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder says nothing as the<n>\nacclaim continues pouring in. She<n>keeps\nher head bowed respectfully<n>low."
+            "text": "Grass Wonder says nothing as the<n>\nacclaim continues pouring in. She\nkeeps<n>her head bowed respectfully low."
         },
         {
             "text": "During lunch a few days later..."
         },
         {
-            "text": "Trainer, may I have a moment before<n>\nwe begin today's training session?",
+            "text": "Trainer, may I have a moment before\nwe<n>begin today's training session?",
             "choice_data_list": [
                 "Yeah, of course."
             ]
@@ -46,11 +47,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I didn't achieve the Triple\nCrown all<n>on my own."
+            "text": "I didn't achieve the Triple Crown all on<n>my own."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'm merely the one who's\nsubject to<n>the public's eye."
+            "text": "I'm merely the one who's\nsubject to the<n>public's eye."
         },
         {
             "name": "Grass Wonder",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "With that, she presents three\nsmall<n>winner's sashes.",
+            "text": "With that, she presents\nthree small<n>winner's sashes.",
             "choice_data_list": [
                 "Th-thanks!"
             ]
@@ -85,7 +86,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Thank you for making me\na Triple<n>Crown champion.",
+            "text": "Thank you for making me\na Triple Crown<n>champion.",
             "choice_data_list": [
                 "You won the title yourself.",
                 "You won the title yourself."
@@ -104,15 +105,15 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "If I may add something minor as<n>well..."
+            "text": "If I may add something minor as well..."
         },
         {
             "name": "Grass Wonder",
-            "text": "The defeated Umamusume aren't\nthe<n>only ones who couldn't\nrealize their<n>Triple Crown dreams."
+            "text": "The defeated Umamusume aren't the<n>only ones\nwho couldn't realize their<n>Triple Crown dreams."
         },
         {
             "name": "Grass Wonder",
-            "text": "Many never get the chance to<n>compete\nat all, due to various<n>circumstances."
+            "text": "Many never get the chance to compete<n>\nat all, due to various circumstances."
         },
         {
             "name": "Grass Wonder",
@@ -120,7 +121,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Which is why, now that I've\nreceived<n>the highest of honors..."
+            "text": "Which is why, now that I've\nreceived the<n>highest of honors..."
         },
         {
             "text": "I fully comprehend the enormity\nof the<n>wall I must clear.",
@@ -130,7 +131,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Heh. That's why I'll fasten my helm<n>on tight\nand strive to be even better<n>moving forward."
+            "text": "Heh. That's why I'll fasten my helm on<n>tight\nand strive to be even better<n>moving forward."
         },
         {
             "name": "Grass Wonder",
@@ -138,7 +139,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I glimpse a burning blue flame\nwithin<n>her eyes before it disappears\nbehind<n>her serene smile."
+            "text": "I glimpse a burning blue flame within her<n>eyes\nbefore it disappears behind her<n>serene smile."
         },
         {
             "name": "Seiun Sky",
@@ -154,7 +155,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "By the way, wanna hit up the<n>\nshopping district? Maybe get some<n>\ntaiyaki, sweets, or something?"
+            "text": "By the way, wanna hit up the shopping<n>district?\nMaybe get some taiyaki,<n>sweets, or something?"
         },
         {
             "name": "Special Week",
@@ -170,7 +171,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "And with that, the Classic Triple<n>Crown\nends on a quiet note. The<n>Japan Cup,\nhowever, is right around<n>the corner."
+            "text": "And with that, the Classic Triple Crown<n>\nends on a quiet note. The Japan Cup,<n>\nhowever, is right around the corner."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estamos acabando de voltar do<n>intervalo\ne tenho uma reunião<n>marcada com a Fuji\nKiseki. Eu entro<n>na minha sala e encontro..."
+            "text": "Estamos acabando de voltar do<n>intervalo\ne tenho uma reunião marcada<n>com a Fuji\nKiseki. Eu entro na minha sala<n>e encontro..."
         },
         {
             "name": "Fuji Kiseki",
@@ -14,22 +15,22 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "T-Treinador! Eu só tava\ndescansando<n>os olhos, eu juro!",
+            "text": "T-Treinador! Eu só tava\ndescansando os<n>olhos, eu juro!",
             "choice_data_list": [
                 "Você não consegue me\nenganar. Estava roncando."
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "<i>Suspiro.</i> Desculpa por você\nter me<n>visto nesse estado."
+            "text": "<i>Suspiro.</i> Desculpa por você\nter me visto<n>nesse estado."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Uma das residentes tava inconsolável<n>de\nsaudade de casa ontem à noite,<n>então\nfiquei ao lado dela até ela<n>dormir... <i>Aaaah.</i>"
+            "text": "Uma das residentes tava inconsolável de<n>\nsaudade de casa ontem à noite, então<n>\nfiquei ao lado dela até ela dormir...<n><i>Aaaah.</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Por causa disso, a própria Fuji\nKiseki<n>não deve ter dormido\ndireito. Ela<n>parece exausta."
+            "text": "Por causa disso, a própria Fuji Kiseki<n>não\ndeve ter dormido direito. Ela parece<n>exausta."
         }
     ]
 }

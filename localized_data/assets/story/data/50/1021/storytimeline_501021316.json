@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Caster",
-            "text": "E é Tamamo Cross! Tamamo\nCross<n>é a vencedora!"
+            "text": "E é Tamamo Cross! Tamamo\nCross é a<n>vencedora!"
         },
         {
             "name": "Caster",
-            "text": "Essa foi realmente uma performance<n>\ndigna da favorita número um do<n>\npúblico! Ela é forte! Ela é popular!\nO<n>que mais alguém poderia pedir?!"
+            "text": "Essa foi realmente uma performance<n>digna da\nfavorita número um do público!<n>Ela é forte! Ela\né popular! O que mais<n>alguém poderia pedir?!"
         },
         {
             "name": "Tamamo Cross",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Enquanto tiver determinação, <i>não<n>existe</i>\nnada que ocê não consiga<n>fazer! Não existe\nfundo do poço do<n>qual cê não possa sair!"
+            "text": "Enquanto tiver determinação, <i>não existe</i><n>\nnada que ocê não consiga fazer! Não<n>existe\nfundo do poço do qual cê não<n>possa sair!"
         },
         {
             "name": "Tamamo Cross",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A essa altura, todos os fãs de<n>Tamamo\nCross já conhecem sua<n>origem humilde. Os\naplausos deles<n>ecoam pelo hipódromo, se\ntornando o<n>trovão que acompanha o relâmpago."
+            "text": "A essa altura, todos os fãs de Tamamo<n>Cross\njá conhecem sua origem humilde.<n>Os aplausos\ndeles ecoam pelo<n>hipódromo, se tornando\no trovão que<n>acompanha o relâmpago."
         },
         {
             "name": "Tamamo Cross",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "(Eu corro pela minha família lá\nde<n>casa. E você? Pelo que você\ncorre? O<n>que tá tentando alcançar?)"
+            "text": "(Eu corro pela minha família lá de\ncasa.<n>E você? Pelo que você corre?\nO que tá<n>tentando alcançar?)"
         },
         {
             "name": "Oguri Cap",
@@ -50,15 +51,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos de Oguri Cap estão<n>\ncompletamente fixos em Tamamo<n>\nCross... e ela não é a única."
+            "text": "Os olhos de Oguri Cap estão<n>completamente\nfixos em Tamamo<n>Cross... e ela não é a única."
         },
         {
             "name": "Inari One",
-            "text": "Quando diabos foi que isso virou um<n>\ndrama de fazer chorar?! Parece até<n>\nque alguém tá cortando cebola aqui..."
+            "text": "Quando diabos foi que isso virou um<n>\ndrama de fazer chorar?! Parece até\nque<n>alguém tá cortando cebola aqui..."
         },
         {
             "name": "Inari One",
-            "text": "Ei, Tama! É melhor cuidar muito\nbem<n>da sua família enquanto pode!\nPorque<n>ano que vem vai ser diferente!"
+            "text": "Ei, Tama! É melhor cuidar muito\nbem da<n>sua família enquanto pode!\nPorque ano<n>que vem vai ser diferente!"
         },
         {
             "name": "Monólogo",
@@ -66,11 +67,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Treinador! Eu segui suas palavras à<n>risca."
+            "text": "Treinador! Eu segui suas palavras à risca."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eu consigo vencer... Eu consigo<n>\ncontinuar correndo! Cara,\nainda bem<n>que eu não desisti!",
+            "text": "Eu consigo vencer... Eu consigo<n>continuar\ncorrendo! Cara, ainda bem<n>que eu não desisti!",
             "choice_data_list": [
                 "Isso mesmo, ainda não acabamos.",
                 "Isso mesmo, ainda não acabamos."
@@ -105,7 +106,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se Tamamo Cross conseguir vencer<n>o Tenno Sho\nde outono, tenho certeza<n>de que o pai dela\ntambém ficará<n>radiante. Decidimos o destino\nda<n>nossa próxima corrida num instante.",
+            "text": "Se Tamamo Cross conseguir vencer o<n>Tenno\nSho de outono, tenho certeza de<n>que o pai\ndela também ficará radiante.<n>Decidimos o\ndestino da nossa próxima<n>corrida num instante.",
             "color_text_info_list": [
                 "autumn Tenno Sho"
             ]
@@ -116,7 +117,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Tá falando sério, pai?!\nCê saiu do<n>hospital?!"
+            "text": "Tá falando sério, pai?! Cê saiu do<n>hospital?!"
         },
         {
             "name": "Pai da Tamamo Cross",
@@ -132,15 +133,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ah, é mesmo! Seu apelido no<n>trabalho!"
+            "text": "Ah, é mesmo! Seu apelido no trabalho!"
         },
         {
             "name": "Pai da Tamamo Cross",
-            "text": "Isso mesmo. No trabalho me chamam<n>de\n“Relâmpago” porque eu faço tudo<n>rápido\npra caramba. Quando o<n>assunto é eficiência,\nnão tem<n>ninguém no nível do seu velho."
+            "text": "Isso mesmo. No trabalho me chamam de<n>\n“Relâmpago” porque eu faço tudo<n>rápido\npra caramba. Quando o assunto<n>é eficiência,\nnão tem ninguém no nível<n>do seu velho."
         },
         {
             "name": "Pai da Tamamo Cross",
-            "text": "Essas pernas podem ter vindo da<n>\nsua mãe, mas sinceramente? Acho<n>\nque esse seu relâmpago veio de mim."
+            "text": "Essas pernas podem ter vindo da sua<n>\nmãe, mas sinceramente? Acho que\nesse<n>seu relâmpago veio de mim."
         },
         {
             "name": "Tamamo Cross",
@@ -156,19 +157,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Então fica de olho! Porque o<n>\nRelâmpago Branco vai cair com tudo!"
+            "text": "Então fica de olho! Porque o\nRelâmpago<n>Branco vai cair com tudo!"
         },
         {
             "name": "Pai da Tamamo Cross",
-            "text": "Certo, vou esperar ansiosamente\npra<n>ver isso. Até mais, Tama. E\nnão vai<n>pegar resfriado, ouviu?"
+            "text": "Certo, vou esperar ansiosamente\npra ver<n>isso. Até mais, Tama. E\nnão vai pegar<n>resfriado, ouviu?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Pode vir, Tenno Sho de outono,<n>porque\neu tô chegando. E quer<n>saber?"
+            "text": "Pode vir, Tenno Sho de outono,\nporque<n>eu tô chegando. E quer saber?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eu não preciso mais me preocupar<n>com\nminha família! As outras<n>corredoras\nque se preparem, porque<n>agora\nnão tem mais nada me<n>segurando!"
+            "text": "Eu não preciso mais me preocupar com<n>minha\nfamília! As outras corredoras que<n>se preparem,\nporque agora não tem<n>mais nada me segurando!"
         }
     ]
 }

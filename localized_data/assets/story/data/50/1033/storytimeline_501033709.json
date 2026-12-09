@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
@@ -24,11 +25,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu sei que está tentando me<n>\nconsolar, mas eu não preciso disso."
+            "text": "Eu sei que está tentando me\nconsolar,<n>mas eu não preciso disso."
         },
         {
             "name": "Admire Vega",
-            "text": "Eu não preciso correr\nbem, eu preciso<n>vencer."
+            "text": "Eu não preciso correr bem, eu preciso<n>vencer."
         },
         {
             "name": "Admire Vega",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Então terei resultados dos quais<n>\nvalha a pena me orgulhar..."
+            "text": "Então terei resultados dos quais\nvalha a<n>pena me orgulhar..."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Se eu ganhar a Tenno Sho de outono<n>\neu vou poder fazer isso... não vou?"
+            "text": "Se eu ganhar a Tenno Sho de outono\neu<n>vou poder fazer isso... não vou?"
         },
         {
             "name": "Nice Nature",
-            "text": "Aí, eu posso dizer que sou a\nmelhor<n>em distâncias médias, né?",
+            "text": "Aí, eu posso dizer que sou a\nmelhor em<n>distâncias médias, né?",
             "choice_data_list": [
                 "Com certeza!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "A Tenno Sho de outono é uma corrida<n>\nG1 de média distância cheia de<n>tradição\ne prestígio. Vencer isso fará<n>da Nature\numa corredora de primeira<n>classe\ntanto de nome quanto na<n>realidade!",
+            "text": "A Tenno Sho de outono é uma corrida<n>\nG1 de média distância cheia de tradição<n>\ne prestígio. Vencer isso fará da Nature<n>\numa corredora de primeira classe\ntanto<n>de nome quanto na realidade!",
             "color_text_info_list": [
                 "G1"
             ]

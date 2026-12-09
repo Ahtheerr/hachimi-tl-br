@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Uma noite, enquanto caminhamos<n>\npelo centro comercial..."
+            "text": "Uma noite, enquanto caminhamos\npelo<n>centro comercial..."
         },
         {
             "name": "Special Week",
@@ -10,14 +11,14 @@
         },
         {
             "name": "Atendente da Loteria",
-            "text": "Aproximem-se e tentem a sorte\nno<n>nosso sorteio de Ano Novo! O\ngrande<n>prêmio deste ano é uma\nviagem pra<n>uma fonte termal pra dois!",
+            "text": "Aproximem-se e tentem a sorte no<n>nosso sorteio\nde Ano Novo! O grande<n>prêmio deste ano é\numa viagem pra uma<n>fonte termal pra dois!",
             "color_text_info_list": [
                 "viagem pra uma fonte termal"
             ]
         },
         {
             "name": "Atendente da Loteria",
-            "text": "O primeiro prêmio é um hambúrguer<n>\nde cenoura deluxe! O segundo\nprêmio<n>é um monte de cenouras! E o\nterceiro<n>prêmio é uma única cenoura!"
+            "text": "O primeiro prêmio é um hambúrguer\nde<n>cenoura deluxe! O segundo\nprêmio é um<n>monte de cenouras! E o\nterceiro prêmio<n>é uma única cenoura!"
         },
         {
             "name": "Atendente da Loteria",
@@ -36,11 +37,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Espera, a gente precisa pegar\num<n>cupom de sorteio primeiro!"
+            "text": "Espera, a gente precisa pegar\num cupom<n>de sorteio primeiro!"
         },
         {
             "name": "Special Week",
-            "text": "Parece que tem que comprar algo<n>\nnuma das lojas pra conseguir um..."
+            "text": "Parece que tem que comprar algo\nnuma<n>das lojas pra conseguir um..."
         },
         {
             "name": "Special Week",
@@ -52,19 +53,19 @@
         },
         {
             "name": "Special Week",
-            "text": "Só temos uma chance! Vamos\ntirar<n>algo bom, Treinador!"
+            "text": "Só temos uma chance! Vamos\ntirar algo<n>bom, Treinador!"
         },
         {
             "name": "Monólogo",
-            "text": "Rezando por boa sorte, seguramos<n>juntos a\nalavanca da máquina de<n>sorteio e giramos..."
+            "text": "Rezando por boa sorte, seguramos<n>juntos a\nalavanca da máquina de sorteio<n>e giramos..."
         },
         {
             "name": "Monólogo",
-            "text": "Uma pequena bolinha de plástico\ncai<n>da abertura do tambor..."
+            "text": "Uma pequena bolinha de plástico\ncai da<n>abertura do tambor..."
         },
         {
             "name": "Atendente da Loteria",
-            "text": "Caramba! Temos um ganhador do<n>\ngrande prêmio! Venham pegar o<n>cupom\nda viagem pra fonte termal!<n>Parabéns!"
+            "text": "Caramba! Temos um ganhador do<n>\ngrande prêmio! Venham pegar o cupom<n>\nda viagem pra fonte termal! Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -79,7 +80,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Hm... Treinador? O que a\ngente faz<n>com esse cupom?",
+            "text": "Hm... Treinador? O que a\ngente faz com<n>esse cupom?",
             "choice_data_list": [
                 "Pode ficar com ele, Spe.",
                 "Pode ficar com ele, Spe."
@@ -106,11 +107,11 @@
         },
         {
             "name": "Special Week",
-            "text": "A gente tem tanta coisa pra\ntrabalhar<n>agora que não é hora de\nficar<n>relaxando numa fonte termal."
+            "text": "A gente tem tanta coisa pra\ntrabalhar<n>agora que não é hora de\nficar relaxando<n>numa fonte termal."
         },
         {
             "name": "Special Week",
-            "text": "Me devolve quando a gente<n>\nconseguir resolver tudo, tá?",
+            "text": "Me devolve quando a gente\nconseguir<n>resolver tudo, tá?",
             "choice_data_list": [
                 "Combinado."
             ]
@@ -125,7 +126,7 @@
         },
         {
             "name": "Atendente da Loteria",
-            "text": "Parece que temos mais um ganhador<n>do\nprimeiro prêmio! Parabéns! Você<n>ganha\num hambúrguer de cenoura<n>deluxe!"
+            "text": "Parece que temos mais um ganhador do<n>\nprimeiro prêmio! Parabéns! Você ganha<n>\num hambúrguer de cenoura deluxe!"
         },
         {
             "name": "Monólogo",
@@ -140,19 +141,19 @@
         },
         {
             "name": "Special Week",
-            "text": "E as cenouras tão brilhando...\nJá sei<n>que vai ser divino!"
+            "text": "E as cenouras tão brilhando...\nJá sei que<n>vai ser divino!"
         },
         {
             "name": "Special Week",
-            "text": "Ahhh, hambúrguer... Isso\nme traz<n>tanta nostalgia..."
+            "text": "Ahhh, hambúrguer... Isso\nme traz tanta<n>nostalgia..."
         },
         {
             "name": "Special Week",
-            "text": "Minha mãe sempre fazia pra mim<n>\nquando eu tinha um dia difícil no<n>\ncampo ou precisava limpar neve."
+            "text": "Minha mãe sempre fazia pra mim<n>\nquando eu tinha um dia difícil no\ncampo<n>ou precisava limpar neve."
         },
         {
             "name": "Special Week",
-            "text": "Eu já te contei como o hambúrguer<n>da\nminha mãe é incrivelmente<n>gostoso quando\nvocê tá exausta e de<n>barriga vazia?",
+            "text": "Eu já te contei como o hambúrguer da<n>\nminha mãe é incrivelmente gostoso<n>quando\nvocê tá exausta e de barriga<n>vazia?",
             "choice_data_list": [
                 "O sabor deve trazer boas lembranças.",
                 "O sabor deve trazer boas lembranças."
@@ -160,7 +161,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Aham! Lembranças de estar com<n>minha mãe..."
+            "text": "Aham! Lembranças de estar com minha<n>mãe..."
         },
         {
             "name": "Special Week",
@@ -172,11 +173,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Naquela noite, Special Week e eu<n>dividimos\num hambúrguer<n>incrivelmente gostoso."
+            "text": "Naquela noite, Special Week e eu<n>dividimos\num hambúrguer incrivelmente<n>gostoso."
         },
         {
             "name": "Atendente da Loteria",
-            "text": "Temos um ganhador do segundo<n>prêmio!\nHoje é seu dia de sorte!<n>Você vai pra\ncasa com um monte de<n>cenouras!"
+            "text": "Temos um ganhador do segundo prêmio!<n>\nHoje é seu dia de sorte! Você vai\npra<n>casa com um monte de cenouras!"
         },
         {
             "name": "Monólogo",
@@ -187,11 +188,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Ahhhh, eu queria comer o<n>\nhambúrguer de cenoura deluxe..."
+            "text": "Ahhhh, eu queria comer o\nhambúrguer<n>de cenoura deluxe..."
         },
         {
             "name": "Special Week",
-            "text": "Espera... Pensando bem, a gente tem<n>\num monte de ingredientes agora."
+            "text": "Espera... Pensando bem, a gente tem\num<n>monte de ingredientes agora."
         },
         {
             "name": "Special Week",
@@ -202,19 +203,19 @@
         },
         {
             "name": "Special Week",
-            "text": "Né?! Muito bem, vamos comprar o<n>resto\ndos ingredientes que a gente<n>precisa!"
+            "text": "Né?! Muito bem, vamos comprar o resto<n>\ndos ingredientes que a gente precisa!"
         },
         {
             "name": "Special Week",
-            "text": "Hehe! Quantos hambúrgueres\nserá<n>que dá pra fazer..."
+            "text": "Hehe! Quantos hambúrgueres\nserá que<n>dá pra fazer..."
         },
         {
             "name": "Monólogo",
-            "text": "Lembro Special Week várias vezes<n>para\nnão devorar tudo num dia só<n>enquanto\nterminamos as compras e<n>voltamos pra casa."
+            "text": "Lembro Special Week várias vezes para<n>\nnão devorar tudo num dia só enquanto<n>\nterminamos as compras e voltamos pra<n>casa."
         },
         {
             "name": "Atendente da Loteria",
-            "text": "Olha só! Você ganhou o terceiro<n>\nprêmio! Aqui está sua cenoura!"
+            "text": "Olha só! Você ganhou o terceiro\nprêmio!<n>Aqui está sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -225,14 +226,14 @@
         },
         {
             "name": "Special Week",
-            "text": "Uma cenoura só?! Mas e o<n>\nhambúrguer deluxe... ou pelo\nmenos o<n>monte de cenouras...",
+            "text": "Uma cenoura só?! Mas e o hambúrguer<n>\ndeluxe... ou pelo menos o monte de<n>cenouras...",
             "choice_data_list": [
                 "Calma, calma..."
             ]
         },
         {
             "name": "Special Week",
-            "text": "<i>Suspiro...</i> Bom, acho que\né melhor do<n>que nada."
+            "text": "<i>Suspiro...</i> Bom, acho que é melhor do<n>que nada."
         },
         {
             "name": "Special Week",
@@ -240,7 +241,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Vou valorizar essa única cenoura\ne<n>devorar ela como a delícia que é!"
+            "text": "Vou valorizar essa única cenoura e<n>\ndevorar ela como a delícia que é!"
         },
         {
             "name": "Monólogo",
@@ -248,7 +249,7 @@
         },
         {
             "name": "Atendente da Loteria",
-            "text": "Ohhh, que azar! Parece que você tirou<n>uma\nem branco! Leva esse pacote de<n>lenço\nde papel como prêmio de<n>consolação."
+            "text": "Ohhh, que azar! Parece que você tirou<n>\numa em branco! Leva esse pacote de<n>lenço\nde papel como prêmio de<n>consolação."
         },
         {
             "name": "Monólogo",

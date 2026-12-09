@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Preciso me sair bem — por todas as<n>\npessoas que sempre me apoiam."
+            "text": "Preciso me sair bem — por todas\nas<n>pessoas que sempre me apoiam."
         },
         {
             "name": "Oguri Cap",
-            "text": "Quero que todo mundo se divirta<n>hoje!"
+            "text": "Quero que todo mundo se divirta hoje!"
         },
         {
             "name": "Monólogo",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tem muito carinho pelos fãs,<n>então\ntenho certeza de que vai se<n>esforçar\ntanto quanto se estivesse<n>numa corrida."
+            "text": "Ela tem muito carinho pelos fãs, então<n>\ntenho certeza de que vai se esforçar<n>\ntanto quanto se estivesse numa corrida."
         },
         {
             "name": "Oguri Cap",
-            "text": "Quizzes não são exatamente meu<n>\nforte, mas vou dar o meu melhor!"
+            "text": "Quizzes não são exatamente meu\nforte,<n>mas vou dar o meu melhor!"
         },
         {
             "name": "Oguri Cap",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Host A",
-            "text": "Oguri, eu sei que você adora comer,<n>\nmas o que acha de brócolis?"
+            "text": "Oguri, eu sei que você adora\ncomer,<n>mas o que acha de brócolis?"
         },
         {
             "name": "Oguri Cap",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Host A",
-            "text": "A parte do brócolis que costumamos<n>comer\né chamada de florete.<n>Verdadeiro ou falso?"
+            "text": "A parte do brócolis que costumamos<n>comer\né chamada de florete. Verdadeiro<n>ou falso?"
         },
         {
             "name": "Oguri Cap",
@@ -94,14 +95,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Oguri Cap escolhe \"falso\" sem hesitar<n>\n— mas, infelizmente, erra a resposta\ne<n>acaba toda encharcada de lama.",
+            "text": "Oguri Cap escolhe \"falso\" sem hesitar\n—<n>mas, infelizmente, erra a resposta\ne<n>acaba toda encharcada de lama.",
             "choice_data_list": [
                 "Você tá bem?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "É, tô bem. Mas... não\nentendo por que<n>errei...",
+            "text": "É, tô bem. Mas... não entendo por que<n>errei...",
             "choice_data_list": [
                 "Porque as partes que comemos\nsão chamadas de floretes."
             ]
@@ -112,11 +113,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Não é todo mundo que come o<n>\nbrócolis inteiro — folhas, talo e tudo?"
+            "text": "Não é todo mundo que come o\nbrócolis<n>inteiro — folhas, talo e tudo?"
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo com a Oguri Cap errando<n>\npergunta após pergunta, vê-la toda<n>\ncoberta de lama continua divertindo\no<n>público — e, no fim das contas,<n>\ncontribuindo pro sucesso do Fan<n>Fest."
+            "text": "Mesmo com a Oguri Cap errando<n>pergunta\napós pergunta, vê-la toda<n>coberta de lama\ncontinua divertindo o<n>público — e, no fim das\ncontas,<n>contribuindo pro sucesso do Fan Fest."
         },
         {
             "name": "Oguri Cap",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Oguri Cap escolhe \"verdadeiro\" sem<n>\nhesitar e volta com um sorrisão no<n>rosto,\ntoda feliz por ter acertado a<n>resposta.",
+            "text": "Oguri Cap escolhe \"verdadeiro\" sem<n>\nhesitar e volta com um sorrisão no rosto,<n>\ntoda feliz por ter acertado a resposta.",
             "choice_data_list": [
                 "Mandou bem!",
                 "Mandou bem!"
@@ -136,15 +137,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ela disse que a maioria das\npessoas<n>só come os floretes."
+            "text": "Ela disse que a maioria das\npessoas só<n>come os floretes."
         },
         {
             "name": "Oguri Cap",
-            "text": "Quando eu era criança, costumava<n>\ncomer o brócolis inteiro, então achava<n>\nestranho as pessoas comerem só as<n>\npartes de que gostam... Mas ainda<n>\nbem que guardei essa informação!"
+            "text": "Quando eu era criança, costumava<n>comer o\nbrócolis inteiro, então achava<n>estranho as\npessoas comerem só as<n>partes de que gostam...\nMas ainda bem<n>que guardei essa informação!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Acho que tô pegando o jeito. Se as<n>\npróximas perguntas forem sobre<n>\ncomida, não tem como eu perder!"
+            "text": "Acho que tô pegando o jeito. Se\nas<n>próximas perguntas forem sobre<n>\ncomida, não tem como eu perder!"
         },
         {
             "name": "Spectator A",
@@ -160,11 +161,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Seja num quiz ou numa\ncorrida... Eu<n>não vou perder!"
+            "text": "Seja num quiz ou numa\ncorrida... Eu não<n>vou perder!"
         },
         {
             "name": "Monólogo",
-            "text": "Incentivada pelos gritos de seus<n>\napoiadores, Oguri Cap consegue,<n>\nmilagrosamente, acertar todas as<n>respostas,\ne o Fan Fest é um<n>sucesso fantástico!"
+            "text": "Incentivada pelos gritos de seus<n>\napoiadores, Oguri Cap consegue,<n>\nmilagrosamente, acertar todas as<n>respostas,\ne o Fan Fest é um sucesso<n>fantástico!"
         }
     ]
 }

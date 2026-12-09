@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro Fan A",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Mejiro Fan B",
-            "text": "Olhe! Fiz esta faixa dourada para<n>\ncombinar com seu esplendor<n>reluzente!"
+            "text": "Olhe! Fiz esta faixa dourada para<n>\ncombinar com seu esplendor reluzente!"
         },
         {
             "name": "Mejiro McQueen",
@@ -21,22 +22,22 @@
         },
         {
             "name": "Mejiro Fan D",
-            "text": "Nunca tive a oportunidade de<n>conversar\ncom o treinador dela. Mas<n>imagino\nque ele também seja<n>maravilhoso."
+            "text": "Nunca tive a oportunidade de conversar<n>\ncom o treinador dela. Mas imagino\nque<n>ele também seja maravilhoso."
         },
         {
             "name": "Mejiro Fan D",
-            "text": "Nunca tive a oportunidade de<n>conversar\ncom a treinadora dela. Mas<n>imagino\nque ela também seja<n>maravilhosa."
+            "text": "Nunca tive a oportunidade de conversar<n>\ncom a treinadora dela. Mas imagino\nque<n>ela também seja maravilhosa."
         },
         {
             "name": "Mejiro Fan E",
-            "text": "Sim. Tenho certeza de que o treinador<n>\ndela tem modos impecáveis! Alguém<n>\nescolhido pessoalmente por<n>McQueen\njamais diria algo<n>deselegante!",
+            "text": "Sim. Tenho certeza de que o treinador<n>\ndela tem modos impecáveis! Alguém<n>\nescolhido pessoalmente por McQueen<n>\njamais diria algo deselegante!",
             "choice_data_list": [
                 "(Deselegante?!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Um arrepio percorre minha espinha.<n>\nPosso destruir a imagem que eles<n>têm\nde mim a qualquer momento. Ou<n>pior...",
+            "text": "Um arrepio percorre minha espinha.<n>\nPosso destruir a imagem que eles têm\nde<n>mim a qualquer momento. Ou pior...",
             "choice_data_list": [
                 "(E se minhas atitudes prejudicarem\na imagem de McQueen?!)"
             ]
@@ -50,7 +51,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Treinador? Por que está\nfalando<n>desse jeito?",
+            "text": "...Treinador? Por que está falando desse<n>jeito?",
             "choice_data_list": [
                 "De-desculpe! Falei de um\njeito estranho, não foi?",
                 "De-desculpe! Falei de um\njeito estranho, não foi?"
@@ -80,7 +81,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Que tal irmos conversar em outro<n>lugar\nprimeiro? Há olhos demais<n>sobre nós aqui."
+            "text": "Que tal irmos conversar em outro lugar<n>\nprimeiro? Há olhos demais sobre nós<n>aqui."
         },
         {
             "name": "Mejiro McQueen",
@@ -103,14 +104,14 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não se preocupe, também preparei<n>\numa pistola de água para você!<n>Agora,\npode me molhar o quanto<n>quiser!",
+            "text": "Não se preocupe, também preparei\numa<n>pistola de água para você! Agora,\npode<n>me molhar o quanto quiser!",
             "choice_data_list": [
                 "Hã, Como assim?!"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "É exatamente o que eu disse. Vamos,<n>\nsua guarda está completamente<n>baixa!"
+            "text": "É exatamente o que eu disse. Vamos,<n>\nsua guarda está completamente baixa!"
         },
         {
             "name": "Mejiro McQueen",
@@ -121,11 +122,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não temos tempo para esperar!<n>\nHehe... Vamos, depressa!"
+            "text": "Não temos tempo para esperar!\nHehe...<n>Vamos, depressa!"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen não parece<n>disposta a\nme ouvir. Então, sigo suas<n>instruções...",
+            "text": "Mejiro McQueen não parece disposta a<n>\nme ouvir. Então, sigo suas instruções...",
             "choice_data_list": [
                 "Tudo bem, também não vou <i>esperar</i> por você!",
                 "Tudo bem, também não vou <i>esperar</i> por você!"
@@ -148,22 +149,22 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Na verdade, é justamente porque<n>você\nencara tudo com tanta<n>intensidade\nque consigo ser eu<n>mesma."
+            "text": "Na verdade, é justamente porque\nvocê<n>encara tudo com tanta\nintensidade que<n>consigo ser eu mesma."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Você sempre foi uma pessoa<n>\nmaravilhosa. Tentar mudar à\nforça<n>seria um esforço em vão."
+            "text": "Você sempre foi uma pessoa<n>maravilhosa.\nTentar mudar à força seria<n>um esforço em vão."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Afinal, você é o treinador que eu,<n>Mejiro\nMcQueen, escolhi<n>pessoalmente.",
+            "text": "Afinal, você é o treinador que eu,<n>\nMejiro McQueen, escolhi pessoalmente.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Devo tirar uma foto do seu rosto<n>\nagora para servir de lembrança?",
+            "text": "Devo tirar uma foto do seu rosto\nagora<n>para servir de lembrança?",
             "choice_data_list": [
                 "...Não, tudo bem. Vou me\nlembrar deste dia para sempre.",
                 "...Não, tudo bem. Vou me\nlembrar deste dia para sempre."
@@ -175,7 +176,7 @@
         },
         {
             "name": "Mejiro Fan A",
-            "text": "Minha nossa, você está encharcada<n>\nda cabeça aos pés! O que aconteceu?"
+            "text": "Minha nossa, você está encharcada\nda<n>cabeça aos pés! O que aconteceu?"
         },
         {
             "name": "Mejiro McQueen",
@@ -190,7 +191,7 @@
         },
         {
             "name": "Mejiro Fan B",
-            "text": "Oh, é mesmo?! Não esperaria menos<n>de\nvocês dois! Que pensamento tão<n>diplomático!"
+            "text": "Oh, é mesmo?! Não esperaria menos de<n>\nvocês dois! Que pensamento tão<n>diplomático!"
         },
         {
             "name": "Mejiro McQueen",
@@ -202,11 +203,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Agora você parece muito mais<n>digno."
+            "text": "...Agora você parece muito mais digno."
         },
         {
             "name": "Mejiro Fan B",
-            "text": "Olhe! Fiz esta faixa dourada para<n>\ncombinar com seu esplendor<n>reluzente!"
+            "text": "Olhe! Fiz esta faixa dourada para<n>\ncombinar com seu esplendor reluzente!"
         },
         {
             "name": "Mejiro McQueen",
@@ -221,22 +222,22 @@
         },
         {
             "name": "Mejiro Fan D",
-            "text": "Nunca tive a oportunidade de<n>conversar\ncom o treinador dela. Mas<n>imagino\nque ele também seja<n>maravilhoso."
+            "text": "Nunca tive a oportunidade de conversar<n>\ncom o treinador dela. Mas imagino\nque<n>ele também seja maravilhoso."
         },
         {
             "name": "Mejiro Fan D",
-            "text": "Nunca tive a oportunidade de<n>conversar\ncom a treinadora dela. Mas<n>imagino\nque ela também seja<n>maravilhosa."
+            "text": "Nunca tive a oportunidade de conversar<n>\ncom a treinadora dela. Mas imagino\nque<n>ela também seja maravilhosa."
         },
         {
             "name": "Mejiro Fan E",
-            "text": "Sim. Tenho certeza de que o treinador<n>\ndela tem modos impecáveis! Alguém<n>\nescolhido pessoalmente por<n>McQueen\njamais diria algo<n>deselegante!",
+            "text": "Sim. Tenho certeza de que o treinador<n>\ndela tem modos impecáveis! Alguém<n>\nescolhido pessoalmente por McQueen<n>\njamais diria algo deselegante!",
             "choice_data_list": [
                 "(Deselegante?!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Um arrepio percorre minha espinha.<n>\nPosso destruir a imagem que eles<n>têm\nde mim a qualquer momento. Ou<n>pior...",
+            "text": "Um arrepio percorre minha espinha.<n>\nPosso destruir a imagem que eles têm\nde<n>mim a qualquer momento. Ou pior...",
             "choice_data_list": [
                 "(E se minhas atitudes prejudicarem\na imagem de McQueen?!)"
             ]
@@ -250,7 +251,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Treinador? Por que está\nfalando<n>desse jeito?",
+            "text": "...Treinador? Por que está falando desse<n>jeito?",
             "choice_data_list": [
                 "De-desculpe! Falei de um\njeito estranho, não foi?",
                 "De-desculpe! Falei de um\njeito estranho, não foi?"
@@ -280,7 +281,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Que tal irmos conversar em outro<n>lugar\nprimeiro? Há olhos demais<n>sobre nós aqui."
+            "text": "Que tal irmos conversar em outro lugar<n>\nprimeiro? Há olhos demais sobre nós<n>aqui."
         },
         {
             "name": "Mejiro McQueen",
@@ -303,14 +304,14 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não se preocupe, também preparei<n>\numa pistola de água para você!<n>Agora,\npode me molhar o quanto<n>quiser!",
+            "text": "Não se preocupe, também preparei\numa<n>pistola de água para você! Agora,\npode<n>me molhar o quanto quiser!",
             "choice_data_list": [
                 "Como assim?!"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "É exatamente o que eu disse. Vamos,<n>\nsua guarda está completamente<n>baixa!"
+            "text": "É exatamente o que eu disse. Vamos,<n>\nsua guarda está completamente baixa!"
         },
         {
             "name": "Mejiro McQueen",
@@ -321,11 +322,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não temos tempo para esperar!<n>\nHehe... Vamos, depressa!"
+            "text": "Não temos tempo para esperar!\nHehe...<n>Vamos, depressa!"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen não parece<n>disposta a\nme ouvir. Então, sigo suas<n>instruções...",
+            "text": "Mejiro McQueen não parece disposta a<n>\nme ouvir. Então, sigo suas instruções...",
             "choice_data_list": [
                 "Tudo bem, também não vou <i>esperar</i> por você!",
                 "Tudo bem, também não vou <i>esperar</i> por você!"
@@ -348,15 +349,15 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Na verdade, é justamente porque<n>você\nencara tudo com tanta<n>intensidade\nque consigo ser eu<n>mesma."
+            "text": "Na verdade, é justamente porque\nvocê<n>encara tudo com tanta\nintensidade que<n>consigo ser eu mesma."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Treinador, você sempre foi uma<n>\npessoa maravilhosa. Tentar mudar\nà<n>força seria um esforço em vão."
+            "text": "Treinador, você sempre foi uma\npessoa<n>maravilhosa. Tentar mudar\nà força seria<n>um esforço em vão."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Afinal, você é o treinador que eu,<n>Mejiro\nMcQueen, escolhi<n>pessoalmente.",
+            "text": "Afinal, você é o treinador que eu,<n>\nMejiro McQueen, escolhi pessoalmente.",
             "choice_data_list": [
                 "...!"
             ]
@@ -367,7 +368,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Será que posso colocar a culpa na<n>\nsua influência? ...Estou brincando."
+            "text": "Será que posso colocar a culpa na\nsua<n>influência? ...Estou brincando."
         },
         {
             "name": "Monólogo",
@@ -382,7 +383,7 @@
         },
         {
             "name": "Mejiro Fan B",
-            "text": "Nem preciso dizer o quanto os dois<n>são\npróximos! Simplesmente<n>esplêndido!"
+            "text": "Nem preciso dizer o quanto os dois são<n>\npróximos! Simplesmente esplêndido!"
         },
         {
             "name": "Mejiro McQueen",
@@ -394,11 +395,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Viu como você é uma pessoa<n>\nmaravilhosa quando age<n>naturalmente,\nsem fingir ser alguém<n>que não é?"
+            "text": "Viu como você é uma pessoa<n>\nmaravilhosa quando age naturalmente,<n>\nsem fingir ser alguém que não é?"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Então, por favor, não se force a<n>mudar mais.",
+            "text": "Então, por favor, não se force a mudar<n>mais.",
             "choice_data_list": [
                 "Tudo bem, não vou.",
                 "Tudo bem, não vou."
@@ -418,7 +419,7 @@
         },
         {
             "name": "Mejiro Fan B",
-            "text": "Olhe! Fiz esta faixa dourada para<n>\ncombinar com seu esplendor<n>reluzente!"
+            "text": "Olhe! Fiz esta faixa dourada para<n>\ncombinar com seu esplendor reluzente!"
         },
         {
             "name": "Mejiro McQueen",
@@ -433,22 +434,22 @@
         },
         {
             "name": "Mejiro Fan D",
-            "text": "Nunca tive a oportunidade de<n>conversar\ncom o treinador dela. Mas<n>imagino\nque ele também seja<n>maravilhoso."
+            "text": "Nunca tive a oportunidade de conversar<n>\ncom o treinador dela. Mas imagino\nque<n>ele também seja maravilhoso."
         },
         {
             "name": "Mejiro Fan D",
-            "text": "Nunca tive a oportunidade de<n>conversar\ncom a treinadora dela. Mas<n>imagino\nque ela também seja<n>maravilhosa."
+            "text": "Nunca tive a oportunidade de conversar<n>\ncom a treinadora dela. Mas imagino\nque<n>ela também seja maravilhosa."
         },
         {
             "name": "Mejiro Fan E",
-            "text": "Sim. Tenho certeza de que o treinador<n>\ndela tem modos impecáveis! Alguém<n>\nescolhido pessoalmente por<n>McQueen\njamais diria algo<n>deselegante!",
+            "text": "Sim. Tenho certeza de que o treinador<n>\ndela tem modos impecáveis! Alguém<n>\nescolhido pessoalmente por McQueen<n>\njamais diria algo deselegante!",
             "choice_data_list": [
                 "(Deselegante?!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Um arrepio percorre minha espinha.<n>\nPosso destruir a imagem que eles<n>têm\nde mim a qualquer momento. Ou<n>pior...",
+            "text": "Um arrepio percorre minha espinha.<n>\nPosso destruir a imagem que eles têm\nde<n>mim a qualquer momento. Ou pior...",
             "choice_data_list": [
                 "(E se minhas atitudes prejudicarem\na imagem de McQueen?!)"
             ]
@@ -462,7 +463,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Treinador? Por que está\nfalando<n>desse jeito?",
+            "text": "...Treinador? Por que está falando desse<n>jeito?",
             "choice_data_list": [
                 "De-desculpe! Falei de um\njeito estranho, não foi?",
                 "De-desculpe! Falei de um\njeito estranho, não foi?"
@@ -492,7 +493,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Que tal irmos conversar em outro<n>lugar\nprimeiro? Há olhos demais<n>sobre nós aqui."
+            "text": "Que tal irmos conversar em outro lugar<n>\nprimeiro? Há olhos demais sobre nós<n>aqui."
         },
         {
             "name": "Mejiro McQueen",
@@ -515,14 +516,14 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não se preocupe, também preparei<n>\numa pistola de água para você!<n>Agora,\npode me molhar o quanto<n>quiser!",
+            "text": "Não se preocupe, também preparei\numa<n>pistola de água para você! Agora,\npode<n>me molhar o quanto quiser!",
             "choice_data_list": [
                 "Como assim?!"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "É exatamente o que eu disse. Vamos,<n>\nsua guarda está completamente<n>baixa!"
+            "text": "É exatamente o que eu disse. Vamos,<n>\nsua guarda está completamente baixa!"
         },
         {
             "name": "Mejiro McQueen",
@@ -533,11 +534,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não temos tempo para esperar!<n>\nHehe... Vamos, depressa!"
+            "text": "Não temos tempo para esperar!\nHehe...<n>Vamos, depressa!"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen não parece<n>disposta a\nme ouvir. Então, sigo suas<n>instruções...",
+            "text": "Mejiro McQueen não parece disposta a<n>\nme ouvir. Então, sigo suas instruções...",
             "choice_data_list": [
                 "Tudo bem, também não vou <i>esperar</i> por você!",
                 "Tudo bem, também não vou <i>esperar</i> por você!"
@@ -560,15 +561,15 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Na verdade, é justamente porque<n>você\nencara tudo com tanta<n>intensidade\nque consigo ser eu<n>mesma."
+            "text": "Na verdade, é justamente porque\nvocê<n>encara tudo com tanta\nintensidade que<n>consigo ser eu mesma."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Treinador, você sempre foi uma<n>\npessoa maravilhosa. Tentar mudar\nà<n>força seria um esforço em vão."
+            "text": "Treinador, você sempre foi uma\npessoa<n>maravilhosa. Tentar mudar\nà força seria<n>um esforço em vão."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Afinal, você é o treinador que eu,<n>Mejiro\nMcQueen, escolhi<n>pessoalmente.",
+            "text": "Afinal, você é o treinador que eu,<n>\nMejiro McQueen, escolhi pessoalmente.",
             "choice_data_list": [
                 "...!"
             ]
@@ -579,7 +580,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Será que posso colocar a culpa na<n>\nsua influência? ...Estou brincando."
+            "text": "Será que posso colocar a culpa na\nsua<n>influência? ...Estou brincando."
         },
         {
             "name": "Monólogo",
@@ -594,7 +595,7 @@
         },
         {
             "name": "Mejiro Fan B",
-            "text": "Nem preciso dizer o quanto os dois<n>são\npróximos! Simplesmente<n>esplêndido!"
+            "text": "Nem preciso dizer o quanto os dois são<n>\npróximos! Simplesmente esplêndido!"
         },
         {
             "name": "Mejiro McQueen",
@@ -606,7 +607,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Viu como você é uma pessoa<n>\nmaravilhosa quando age<n>naturalmente,\nsem fingir ser alguém<n>que não é?"
+            "text": "Viu como você é uma pessoa<n>\nmaravilhosa quando age naturalmente,<n>\nsem fingir ser alguém que não é?"
         },
         {
             "name": "Mejiro Bright",
@@ -614,15 +615,15 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Bem, é que... McQueen parece estar<n>em\nótima forma hoje, então fiquei<n>curiosa!"
+            "text": "Bem, é que... McQueen parece estar em<n>\nótima forma hoje, então fiquei curiosa!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hm? Para mim, ela parece igual\na<n>sempre. Além disso, está até<n>\nacompanhada do treinador."
+            "text": "Hm? Para mim, ela parece igual a<n>sempre. Além\ndisso, está até<n>acompanhada do treinador."
         },
         {
             "name": "Mejiro Palmer",
-            "text": "É, concordo com Ryan. Tem algo<n>\ndiferente nela. Olhe como está<n>ansiosa\npra ouvir o que o treinador<n>vai dizer!"
+            "text": "É, concordo com Ryan. Tem algo<n>\ndiferente nela. Olhe como está ansiosa<n>\npra ouvir o que o treinador vai dizer!"
         },
         {
             "name": "Mejiro Ardan",
@@ -642,7 +643,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao notar as outras Mejiro<n>acampadas perto\ndas rochas, Mejiro<n>McQueen corre atrás\ndelas, com o<n>rosto vermelho de vergonha."
+            "text": "Ao notar as outras Mejiro acampadas<n>perto\ndas rochas, Mejiro McQueen corre<n>atrás\ndelas, com o rosto vermelho de<n>vergonha."
         }
     ]
 }

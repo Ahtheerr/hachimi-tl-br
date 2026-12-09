@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, passo por uma sala de\naula<n>lotada de professores. Curioso,\ndou<n>uma espiadinha lá dentro..."
+            "text": "Certo dia, passo por uma sala de\naula<n>lotada de professores. Curioso,\ndou uma<n>espiadinha lá dentro..."
         },
         {
             "name": "Monólogo",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Teacher",
-            "text": "Depois de cobrir seu professor<n>\nresponsável com pó de giz?! Acho<n>que não!"
+            "text": "Depois de cobrir seu professor<n>responsável\ncom pó de giz?! Acho que<n>não!"
         },
         {
             "name": "Gold Ship",
-            "text": "Eu só estava testando o alcance\ndo<n>voo! Não é culpa minha se\nalguém<n>entrou na hora errada!"
+            "text": "Eu só estava testando o alcance do voo!<n>Não é\nculpa minha se alguém entrou na<n>hora errada!"
         },
         {
             "name": "Teacher",
-            "text": "Muito bem. Já que você claramente<n>não\nsente remorso por suas ações,<n>vamos\nter que aumentar o número de<n>páginas!"
+            "text": "Muito bem. Já que você claramente não<n>\nsente remorso por suas ações, vamos\nter<n>que aumentar o número de páginas!"
         },
         {
             "name": "Gold Ship",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Essa foi culpa da Gold Ship. Ela<n>demora\num pouco para se animar<n>depois disso..."
+            "text": "Essa foi culpa da Gold Ship. Ela demora<n>\num pouco para se animar depois disso..."
         }
     ]
 }

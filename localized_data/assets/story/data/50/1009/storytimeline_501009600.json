@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Estou pronta para correr... Estou<n>pronta\npara vencer. Mal posso<n>esperar.",
+            "text": "Estou pronta para correr... Estou\npronta<n>para vencer. Mal posso esperar.",
             "choice_data_list": [
                 "Essa é a Daiwa Scarlet que eu conheço!",
                 "Essa é a Daiwa Scarlet que eu conheço!"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O público... Minhas rivais... Vou<n>mostrar a\ntodos quem é a número um<n>em velocidade!"
+            "text": "O público... Minhas rivais... Vou mostrar<n>a\ntodos quem é a número um em<n>velocidade!"
         }
     ]
 }

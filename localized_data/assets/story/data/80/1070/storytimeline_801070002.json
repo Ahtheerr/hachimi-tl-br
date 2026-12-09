@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Eu preparo apressadamente alguns<n>\ndocumentos que vencem hoje e<n>estou\ncorrendo para entregá-los,<n>quando..."
+            "text": "Eu preparo apressadamente alguns<n>\ndocumentos que vencem hoje e estou<n>\ncorrendo para entregá-los, quando..."
         },
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma forte rajada de vento os leva<n>para\nlonge! Meu ânimo começa a<n>murchar, quando..."
+            "text": "Uma forte rajada de vento os leva para<n>longe!\nMeu ânimo começa a murchar,<n>quando..."
         },
         {
             "name": "Sirius Symboli",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Sirius Symboli",
-            "text": "Fui eu quem os recolheu, então cabe<n>\na mim decidir o que fazer com eles."
+            "text": "Fui eu quem os recolheu, então cabe\na<n>mim decidir o que fazer com eles."
         },
         {
             "name": "Sirius Symboli",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não consigo afastar a sensação de<n>\nque ela está me provocando de<n>novo...",
+            "text": "Não consigo afastar a sensação de\nque<n>ela está me provocando de novo...",
             "choice_data_list": [
                 "Por favor, devolva-os!",
                 "Não vou implorar por eles."
@@ -45,24 +46,24 @@
         },
         {
             "name": "Sirius Symboli",
-            "text": "Haha! Bem obediente,\nnão somos?<n>No entanto..."
+            "text": "Haha! Bem obediente, não somos? No<n>entanto..."
         },
         {
             "name": "Sirius Symboli",
-            "text": "Sua escolha de palavras precisa<n>melhorar.\nTente isto: \"Me dê eles e<n>eu juro que\nfarei qualquer coisa que<n>você pedir.\"",
+            "text": "Sua escolha de palavras precisa<n>melhorar.\nTente isto: \"Me dê eles e eu<n>juro que\nfarei qualquer coisa que você<n>pedir.\"",
             "choice_data_list": [
                 "Hum, não sei se devo..."
             ]
         },
         {
             "name": "Sirius Symboli",
-            "text": "Você pode realmente se dar ao luxo<n>\nde perder tempo aqui? Diz aqui que<n>\nestes documentos vencem hoje."
+            "text": "Você pode realmente se dar ao luxo\nde<n>perder tempo aqui? Diz aqui\nque estes<n>documentos vencem hoje."
         },
         {
             "name": "Monólogo",
-            "text": "Ela não está errada. Mal tenho tempo<n>\naté o prazo final de entrega.<n>Momentos\ndesesperadores pedem<n>medidas desesperadas...",
+            "text": "Ela não está errada. Mal tenho tempo<n>\naté o prazo final de entrega. Momentos<n>\ndesesperadores pedem medidas<n>desesperadas...",
             "choice_data_list": [
-                "Me dê eles e eu juro\nque farei qualquer coisa\nque você pedir!"
+                "Me dê eles e eu juro que farei qualquer coisa\nque você pedir!"
             ]
         },
         {
@@ -75,7 +76,7 @@
         },
         {
             "name": "Sirius Symboli",
-            "text": "Sabe, você é muito bom em implorar<n>\nquando se esforça. Vamos fazer isso<n>de\nnovo quando eu estiver com<n>vontade."
+            "text": "Sabe, você é muito bom em implorar<n>\nquando se esforça. Vamos fazer isso de<n>\nnovo quando eu estiver com vontade."
         },
         {
             "name": "Sirius Symboli",
@@ -83,18 +84,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sirius Symboli parte com meus<n>documentos\nem mãos—os<n>documentos que vencem hoje.",
+            "text": "Sirius Symboli parte com meus<n>documentos\nem mãos—os documentos<n>que vencem hoje.",
             "choice_data_list": [
                 "(Isso não é bom...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ainda consigo chegar a tempo se eu<n>me\napressar e imprimi-los<n>novamente. Com\nisso em mente,<n>volto para o meu escritório."
+            "text": "Ainda consigo chegar a tempo se eu me<n>\napressar e imprimi-los novamente. Com<n>\nisso em mente, volto para o meu<n>escritório."
         },
         {
             "name": "Monólogo",
-            "text": "Eu consigo enviar os documentos<n>\nbem na hora. No momento em\nque<n>solto um suspiro de alívio..."
+            "text": "Eu consigo enviar os documentos bem<n>na hora.\nNo momento em que solto um<n>suspiro de alívio..."
         },
         {
             "name": "Sirius Symboli",
@@ -102,11 +103,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sirius Symboli aparece pela\nsegunda<n>vez hoje, ainda segurando\nmeus<n>documentos de antes."
+            "text": "Sirius Symboli aparece pela segunda vez<n>hoje,\nainda segurando meus documentos<n>de antes."
         },
         {
             "name": "Sirius Symboli",
-            "text": "Pelo que parece, sua aprendiz mostra<n>uma\nboa dose de promessa. Acho<n>que isso explica\nsua atitude confiante.<n>Mas ainda assim..."
+            "text": "Pelo que parece, sua aprendiz mostra<n>uma\nboa dose de promessa. Acho que<n>isso explica\nsua atitude confiante. Mas<n>ainda assim..."
         },
         {
             "name": "Monólogo",
@@ -117,11 +118,11 @@
         },
         {
             "name": "Sirius Symboli",
-            "text": "Não saberei se nunca correr contra<n>ela.\nNa próxima vez que nos virmos,<n>que\nseja na pista. O que me diz,<n>bonzão?"
+            "text": "Não saberei se nunca correr contra ela.<n>\nNa próxima vez que nos virmos, que\nseja<n>na pista. O que me diz, bonzão?"
         },
         {
             "name": "Monólogo",
-            "text": "Sirius Symboli profere o que soa<n>\nmuito como um desafio e vai embora."
+            "text": "Sirius Symboli profere o que soa\nmuito<n>como um desafio e vai embora."
         }
     ]
 }

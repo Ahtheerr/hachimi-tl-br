@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "No dia seguinte à sua corrida de<n>treino sem entusiasmo, Special Week<n>aparece para o treinamento para uma<n>corrida prática."
+            "text": "No dia seguinte à sua corrida de treino<n>sem entusiasmo, Special\nWeek aparece<n>para o treinamento para uma corrida<n>prática."
         },
         {
             "name": "El Condor Pasa",
-            "text": "<i>Arf... arf...</i> Eu ainda não terminei! Lá<n>vou eu!"
+            "text": "<i>Arf... arf...</i> Eu ainda não terminei! Lá vou<n>eu!"
         },
         {
             "name": "Grass Wonder",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "À medida que El Condor Pasa e<n>Grass Wonder começam a acelerar o<n>ritmo, Special Week cede o seu<n>espaço e abre caminho para as<n>outras duas passarem."
+            "text": "À medida que El Condor Pasa e Grass<n>Wonder\ncomeçam a acelerar o ritmo,<n>Special Week cede o seu\nespaço e abre<n>caminho para as outras duas passarem."
         },
         {
             "name": "El Condor Pasa",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela está desmotivada, e isso<n>transparece na sua corrida. Durante a<n>corrida em dupla, suas amigas<n>também parecem confusas ao verem<n>uma Special Week tão desanimada."
+            "text": "Ela está desmotivada, e isso transparece<n>na sua corrida.\nDurante a corrida em<n>dupla, suas amigas também parecem<n>\nconfusas ao verem uma Special Week<n>tão desanimada."
         },
         {
             "name": "Special Week",
@@ -42,7 +43,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Cadê a sua motivação de sempre?!<n>Tenacidade! Garra! O que aconteceu<n>com você?!"
+            "text": "Cadê a sua motivação de sempre?!<n>Tenacidade!\nGarra! O que aconteceu<n>com você?!"
         },
         {
             "name": "Special Week",
@@ -50,11 +51,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "<i>Suspiro.</i> Quer saber? Tá, que seja do<n>seu jeito! Chega de corrida em dupla<n>por hoje."
+            "text": "<i>Suspiro.</i> Quer saber? Tá, que seja do seu<n>\njeito! Chega de corrida em dupla por<n>hoje."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Eu não consigo correr com você<n>quando você tá desse jeito, Spe!"
+            "text": "Eu não consigo correr com você quando<n>você tá desse jeito, Spe!"
         },
         {
             "name": "Special Week",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Desculpa, Spe... Acho que vou<n>encerrar por hoje também."
+            "text": "Desculpa, Spe... Acho que vou encerrar<n>por hoje também."
         },
         {
             "name": "Special Week",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Não peça desculpas, Spe. Seja lá o<n>que for, nós sabemos que não é sua<n>culpa, então não fique se culpando."
+            "text": "Não peça desculpas, Spe. Seja lá o que<n>for, nós sabemos\nque não é sua culpa,<n>então não fique se culpando."
         },
         {
             "name": "Grass Wonder",
-            "text": "É só que... Você parece perdida, e<n>correr sem um senso de direção é<n>perigoso. Paz de espírito, paz na<n>corrida, certo? Você poderia se<n>machucar."
+            "text": "É só que... Você parece perdida, e<n>correr sem um\nsenso de direção é<n>perigoso. Paz de espírito, paz\nna<n>corrida, certo? Você poderia se<n>machucar."
         },
         {
             "name": "Special Week",
@@ -82,11 +83,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Porém não há necessidade de<n>pressa. Ok, Spe? Tire o seu tempo<n>para se acalmar. Enfrentar a si<n>mesma vem depois disso."
+            "text": "Porém não há necessidade de pressa.<n>Ok, Spe? Tire o seu\ntempo para se<n>acalmar. Enfrentar a si mesma vem<n>depois disso."
         },
         {
             "name": "Grass Wonder",
-            "text": "Por acaso, a pessoa que melhor pode<n>te ajudar já está aqui.",
+            "text": "Por acaso, a pessoa que melhor pode te<n>ajudar já está aqui.",
             "choice_data_list": [
                 "Spe..."
             ]
@@ -97,7 +98,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Heheh... Agora então, eu vou me<n>retirar."
+            "text": "Heheh... Agora então, eu vou me retirar."
         },
         {
             "name": "Special Week",
@@ -105,14 +106,14 @@
         },
         {
             "name": "Special Week",
-            "text": "Treinador, me desculpe. Eu não<n>consigo encontrar a motivação para<n>correr."
+            "text": "Treinador, me desculpe. Eu não consigo<n>\nencontrar a motivação para correr."
         },
         {
             "name": "Special Week",
             "text": "A Grass tem razão... Acho que estou<n>perdida.",
             "choice_data_list": [
-                "O que a sua amiga disse\nmais cedo... É isso que\nestá te incomodando?",
-                "O que a sua amiga disse\nmais cedo... É isso que\nestá te incomodando?"
+                "O que a sua amiga disse mais cedo... É isso que\nestá te incomodando?",
+                "O que a sua amiga disse mais cedo... É isso que\nestá te incomodando?"
             ]
         },
         {
@@ -129,15 +130,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu fiquei... um pouco chocada<n>também."
+            "text": "Eu fiquei... um pouco chocada também."
         },
         {
             "name": "Special Week",
-            "text": "Eu nunca convivi de verdade com<n>outras Umamusume, e esta é a minha<n>primeira vez fazendo amigas, então...<n>é também a primeira vez que uma<n>amiga grita comigo..."
+            "text": "Eu nunca convivi de verdade com outras<n>Umamusume,\ne esta é a minha primeira<n>vez fazendo amigas, então...\né também<n>a primeira vez que uma amiga grita<n>comigo..."
         },
         {
             "name": "Special Week",
-            "text": "Fiquei tão surpresa. Foi como se uma<n>onda de calafrios varresse todo o<n>meu corpo."
+            "text": "Fiquei tão surpresa. Foi como se uma<n>onda\nde calafrios varresse todo o meu<n>corpo."
         },
         {
             "name": "Special Week",
@@ -145,51 +146,51 @@
         },
         {
             "name": "Special Week",
-            "text": "Sempre que eu tento correr mais<n>rápido — tento vencer — aquela onda<n>de calafrios volta, e o meu corpo se<n>recusa a obedecer."
+            "text": "Sempre que eu tento correr mais rápido<n>— tento vencer — aquela\nonda de<n>calafrios volta, e o meu corpo se recusa<n>a obedecer."
         },
         {
             "name": "Special Week",
-            "text": "Treinador, o que eu devo fazer? Será<n>que um dia vou poder correr de<n>novo?"
+            "text": "Treinador, o que eu devo fazer? Será<n>\nque um dia vou poder correr de novo?"
         },
         {
             "name": "Special Week",
-            "text": "Será que eu vou ficar assim pra<n>sempre?"
+            "text": "Será que eu vou ficar assim pra sempre?"
         },
         {
             "name": "Special Week",
-            "text": "Eu só... Eu não... O que eu faço<n>agora?!"
+            "text": "Eu só... Eu não... O que eu faço agora?!"
         },
         {
             "name": "Monólogo",
-            "text": "Special Week se agacha e abraça os<n>joelhos com força, as lágrimas<n>escorrendo pelo rosto."
+            "text": "Special Week se agacha e abraça os<n>joelhos\ncom força, as lágrimas<n>escorrendo pelo rosto."
         },
         {
             "name": "Monólogo",
-            "text": "Decido sentar ao lado dela para ficar<n>de olho nela até que ela finalmente se<n>acalme."
+            "text": "Decido sentar ao lado dela para ficar de<n>\nolho nela até que ela finalmente se<n>acalme."
         },
         {
             "name": "Special Week",
-            "text": "<i>Soluço...</i> Ufa... Desculpe de novo,<n>Treinador. Acho que me sinto melhor<n>agora."
+            "text": "<i>Soluço...</i> Ufa... Desculpe de novo,<n>\nTreinador. Acho que me sinto melhor<n>agora."
         },
         {
             "name": "Special Week",
-            "text": "O sol já tá se pondo, né? Sabe...<n>Quando eu me mudei pra cá, eu<n>achava que os dias eram super<n>longos, mas—"
+            "text": "O sol já tá se pondo, né? Sabe...<n>Quando eu me mudei\npra cá, eu achava<n>que os dias eram super longos, mas—"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Spe! Finalmente te encontrei... Ah.<n>Ahn, me desculpe! Estou<n>interrompendo alguma coisa?"
+            "text": "Spe! Finalmente te encontrei... Ah. Ahn,<n>me\ndesculpe! Estou interrompendo<n>alguma coisa?"
         },
         {
             "name": "Special Week",
-            "text": "Ah, tudo bem, Suzuka! Você precisa<n>de mim para alguma coisa?"
+            "text": "Ah, tudo bem, Suzuka! Você precisa de<n>mim para alguma coisa?"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Bem, uma carta da sua mãe chegou<n>no dormitório, então pensei que devia<n>trazer ela pra você."
+            "text": "Bem, uma carta da sua mãe chegou no<n>dormitório,\nentão pensei que devia<n>trazer ela pra você."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Digo, você sempre fica tão<n>empolgada quando recebe uma carta<n>da sua mãe, então..."
+            "text": "Digo, você sempre fica tão empolgada<n>\nquando recebe uma carta da sua mãe,<n>então..."
         },
         {
             "name": "Special Week",
@@ -197,11 +198,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka entrega a carta a ela e<n>rapidamente se retira. Do seu próprio<n>jeito, ela também está preocupada<n>com a colega de quarto."
+            "text": "Silence Suzuka entrega a carta a ela e<n>rapidamente se retira. Do seu\npróprio<n>jeito, ela também está preocupada com<n>a colega de quarto."
         },
         {
             "name": "Monólogo",
-            "text": "Com a carta agora em mãos, Special<n>Week lentamente abre o envelope e<n>lê a carta de cima a baixo."
+            "text": "Com a carta agora em mãos, Special<n>Week lentamente\nabre o envelope e lê a<n>carta de cima a baixo."
         },
         {
             "name": "Special Week",
@@ -212,31 +213,31 @@
         },
         {
             "name": "Special Week",
-            "text": "Ah, ahm... certo. A frase de<n>encerramento da minha mãe. É<n>sempre a mesma."
+            "text": "Ah, ahm... certo. A frase de<n>encerramento\nda minha mãe. É sempre a<n>mesma."
         },
         {
             "name": "Special Week",
-            "text": "\"Spe, minha querida. Desejo a você<n>uma vida de felicidade, para todo o<n>sempre.\" Ela tem me dito a mesma<n>coisa desde que me entendo por<n>gente."
+            "text": "\"Spe, minha querida. Desejo a você uma<n>vida de\nfelicidade, para todo o sempre.\"<n>Ela tem me dito\na mesma coisa desde<n>que me entendo por gente."
         },
         {
             "name": "Special Week",
-            "text": "A minha mãe que me criou... e a<n>minha Mamãe que me deu à luz."
+            "text": "A minha mãe que me criou... e a minha<n>Mamãe que me deu à luz."
         },
         {
             "name": "Special Week",
-            "text": "A minha Mamãe, na verdade, faleceu<n>antes mesmo de eu abrir os meus<n>próprios olhos. Só vi fotos dela."
+            "text": "A minha Mamãe, na verdade, faleceu<n>antes mesmo\nde eu abrir os meus<n>próprios olhos. Só vi fotos dela."
         },
         {
             "name": "Special Week",
-            "text": "Mas a melhor amiga dela me acolheu<n>e me criou como sua. Ela me tornou a<n>pessoa que sou hoje."
+            "text": "Mas a melhor amiga dela me acolheu e<n>me criou\ncomo sua. Ela me tornou a<n>pessoa que sou hoje."
         },
         {
             "name": "Special Week",
-            "text": "A mãe me disse que tudo o que a<n>Mamãe desejava era que eu<n>encontrasse paz e felicidade — que<n>todas as esperanças e os sonhos da<n>Mamãe residem dentro de mim."
+            "text": "A mãe me disse que tudo o que a<n>Mamãe desejava era\nque eu encontrasse<n>paz e felicidade — que todas as<n>\nesperanças e os sonhos da Mamãe<n>residem dentro de mim."
         },
         {
             "name": "Special Week",
-            "text": "Hehe... Não é incrível? Eu tenho a<n>sorte de ter duas mães! E ambas me<n>amam mais do que tudo!"
+            "text": "Hehe... Não é incrível? Eu tenho a sorte<n>de ter\nduas mães! E ambas me amam<n>mais do que tudo!"
         },
         {
             "name": "Special Week",
@@ -248,11 +249,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Desculpe, se me der licença por um<n>momento... Eu gostaria de um tempo<n>sozinha para correr por esta área."
+            "text": "Desculpe, se me der licença por um<n>momento... Eu\ngostaria de um tempo<n>sozinha para correr por esta área."
         },
         {
             "name": "Monólogo",
-            "text": "Sem dizer mais nada, Special Week<n>sai em disparada, e observo as<n>costas dela desaparecerem na<n>distância."
+            "text": "Sem dizer mais nada, Special Week sai<n>em disparada,\ne observo as costas dela<n>desaparecerem na distância."
         }
     ]
 }

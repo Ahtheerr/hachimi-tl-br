@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Oh, recebi uma mensagem de uma<n>\ncolega de classe! Ela disse: \"Eu sei<n>\nque você vai vencer hoje, Kita!\" ♪"
+            "text": "Oh, recebi uma mensagem de uma<n>\ncolega de classe! Ela disse: \"Eu sei\nque<n>você vai vencer hoje, Kita!\" ♪"
         },
         {
             "name": "Kitasan Black",
-            "text": "Uma senhora do distrito comercial e<n>\nmeu irmão também me mandaram<n>\nmensagem agora pouco. O apoio de<n>\ntodo mundo significa muito para mim!",
+            "text": "Uma senhora do distrito comercial\ne<n>meu irmão também me mandaram<n>\nmensagem agora pouco. O apoio de<n>\ntodo mundo significa muito para mim!",
             "choice_data_list": [
                 "Eu também estou torcendo por você!",
                 "Eu também estou torcendo por você!"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Eu com certeza vou conseguir a<n>vitória!\nNão se preocupe com nada e<n>apenas me\nveja passar voando pela<n>linha de chegada!"
+            "text": "Eu com certeza vou conseguir a vitória!<n>\nNão se preocupe com nada e apenas me<n>\nveja passar voando pela linha de<n>chegada!"
         }
     ]
 }

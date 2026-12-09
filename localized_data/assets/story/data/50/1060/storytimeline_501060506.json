@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Dou uma passada no estúdio de<n>\ndança para pegar umas coisas que<n>\nesqueci, só para encontrá-lo ocupado."
+            "text": "Dou uma passada no estúdio de\ndança<n>para pegar umas coisas que\nesqueci, só<n>para encontrá-lo ocupado."
         },
         {
             "name": "Nice Nature",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "<i>Suspiro...</i> Essa coreografia é bem<n>\ndifícil. Não tem nada de especial nela,<n>\nmas ainda assim é complicada..."
+            "text": "<i>Suspiro...</i> Essa coreografia é bem\ndifícil.<n>Não tem nada de especial\nnela, mas<n>ainda assim é complicada..."
         },
         {
             "name": "Nice Nature",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Isso? É... Tenho a sensação de que<n>vou\ndançar nessas partes muitas<n>vezes."
+            "text": "Isso? É... Tenho a sensação de que vou<n>\ndançar nessas partes muitas vezes."
         },
         {
             "name": "Nice Nature",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A atitude derrotista dela em relação<n>\nao seu próprio potencial me pega\nde<n>surpresa, e fico sem palavras.",
+            "text": "A atitude derrotista dela em relação\nao<n>seu próprio potencial me pega\nde<n>surpresa, e fico sem palavras.",
             "choice_data_list": [
                 "Respeitar a escolha dela.",
                 "Recomendar que treine para o centro."
@@ -82,7 +83,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tem o potencial para chegar em<n>\nprimeiro lugar, mas o mais importante<n>é\nque não quero que ela desista logo<n>de cara.",
+            "text": "Ela tem o potencial para chegar em<n>\nprimeiro lugar, mas o mais importante é<n>\nque não quero que ela desista logo de<n>cara.",
             "choice_data_list": [
                 "Eu <i>sei</i> que você consegue vencer!",
                 "Eu <i>sei</i> que você consegue vencer!"
@@ -105,7 +106,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Mas, ei, se você acredita\nem mim,<n>então talvez...",
+            "text": "Mas, ei, se você acredita em mim, então<n>talvez...",
             "choice_data_list": [
                 "O que você disse?"
             ]

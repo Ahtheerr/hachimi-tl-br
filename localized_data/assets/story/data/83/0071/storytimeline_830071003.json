@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "I'm accompanying Daitaku Helios<n>and\nMejiro Palmer to the concert<n>venue today."
+            "text": "I'm accompanying Daitaku Helios and<n>\nMejiro Palmer to the concert venue<n>today."
         },
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "As a member of the new Operation:<n>\nGet the World Hyped, I decide\nto<n>attend the event myself."
+            "text": "As a member of the new Operation:\nGet<n>the World Hyped, I decide\nto attend the<n>event myself."
         },
         {
             "name": "Daitaku Helios",
@@ -18,13 +19,13 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "Hold up, what's with this traffic?<n>Wait,\nit goes all the way to the<n>venue?! NOOO!"
+            "text": "Hold up, what's with this traffic? Wait, it<n>\ngoes all the way to the venue?! NOOO!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "This is bad... What did the concert<n>\norganizer say when you called,<n>Trainer?",
+            "text": "This is bad... What did the concert<n>\norganizer say when you called, Trainer?",
             "choice_data_list": [
-                "If we don't make it in time,\nthey'll have to cancel\nyour guest appearance..."
+                "If we don't make it in time, they'll have to cancel\nyour guest appearance..."
             ]
         },
         {
@@ -35,13 +36,13 @@
             "name": "Daitaku Helios",
             "text": "Wait, we can just run there!",
             "choice_data_list": [
-                "All the way to the\nvenue?! That's really far!",
-                "All the way to the\nvenue?! That's really far!"
+                "All the way to the venue?! That's really far!",
+                "All the way to the venue?! That's really far!"
             ]
         },
         {
             "name": "Daitaku Helios",
-            "text": "Facts! But if I don't show up on time,<n>\nthat's the biggest yikes of them all!<n>\nI've <i>gotta</i> get my smile to everyone,<n>\nso there's no choice but to run!"
+            "text": "Facts! But if I don't show up on time,<n>that's the\nbiggest yikes of them all! I've<n><i>gotta</i> get my smile\nto everyone, so<n>there's no choice but to run!"
         },
         {
             "name": "Mejiro Palmer",
@@ -56,22 +57,22 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "Ahaha! This place is <i>faaar!</i> Keep<n>running,\nPalmer! And how's my<n>producer?"
+            "text": "Ahaha! This place is <i>faaar!</i> Keep running,<n>\nPalmer! And how's my producer?"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "<i>Huff!</i> You don't have to... tell me<n>\ntwice! We'll match your pace, so<n>\ndon't push yourself too hard, Trainer!",
+            "text": "<i>Huff!</i> You don't have to... tell me\ntwice!<n>We'll match your pace, so\ndon't push<n>yourself too hard, Trainer!",
             "choice_data_list": [
                 "<i>Wheeze...</i> Th-thanks!"
             ]
         },
         {
             "name": "Passerby",
-            "text": "E-excuse me! You're the Hype<n>Channel\nproducer, right? I love what<n>you guys\ndo! You can use my bicycle<n>if you like!"
+            "text": "E-excuse me! You're the Hype Channel<n>\nproducer, right? I love what you guys<n>\ndo! You can use my bicycle if you like!"
         },
         {
             "name": "Daitaku Helios",
-            "text": "Wow, thanks a bunch! You seriously<n>saved our\nproducer! Oh, and a new<n>legend's about to\nbe born today, so<n>stay tuned to the channel!"
+            "text": "Wow, thanks a bunch! You seriously<n>saved our\nproducer! Oh, and a new<n>legend's about to\nbe born today, so stay<n>tuned to the channel!"
         },
         {
             "name": "Daitaku Helios",
@@ -83,11 +84,11 @@
         },
         {
             "name": "Concert Organizer",
-            "text": "Are you okay?! Here, sit\ndown and<n>catch your breath!"
+            "text": "Are you okay?! Here, sit\ndown and catch<n>your breath!"
         },
         {
             "name": "Concert Organizer",
-            "text": "Um... Do you think you'll still be\nable<n>to perform? I don't want to\npush you<n>if you're not up to it."
+            "text": "Um... Do you think you'll still be\nable to<n>perform? I don't want to\npush you if<n>you're not up to it."
         },
         {
             "name": "Daitaku Helios",
@@ -99,18 +100,18 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "There are people out there who feel<n>\nhappier just by looking at my smile.<n>They\nsaid seeing me makes them<n>feel better."
+            "text": "There are people out there who feel<n>\nhappier just by looking at my smile.<n>They\nsaid seeing me makes them feel<n>better."
         },
         {
             "name": "Daitaku Helios",
-            "text": "After hearing that, there's nothing\nI<n>wanna do more than go smile my<n>\nheart out and cheer everyone up!",
+            "text": "After hearing that, there's nothing\nI<n>wanna do more than go smile my\nheart<n>out and cheer everyone up!",
             "choice_data_list": [
                 "Helios..."
             ]
         },
         {
             "name": "Daitaku Helios",
-            "text": "Besides, I'm an Umamusume!<n>\nPerforming at a concert right after<n>\ndoing a full-out sprint is nothing!"
+            "text": "Besides, I'm an Umamusume!\nPerforming<n>at a concert right after\ndoing a full-out<n>sprint is nothing!"
         },
         {
             "name": "Mejiro Palmer",
@@ -118,7 +119,7 @@
         },
         {
             "name": "N.B.",
-            "text": "That’s the spirit! What did\nI tell you?<n>These girls got it."
+            "text": "That’s the spirit! What did I\ntell you?<n>These girls got it."
         },
         {
             "name": "Concert Organizer",
@@ -134,7 +135,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Perhaps the reason Daitaku Helios's<n>\nsmile brings joy to so many people is<n>\nbecause she sincerely wants it to.<n>And\nthat desire fuels her when she<n>runs."
+            "text": "Perhaps the reason Daitaku Helios's<n>\nsmile brings joy to so many people is<n>\nbecause she sincerely wants it to. And<n>\nthat desire fuels her when she runs."
         },
         {
             "name": "Daitaku Helios",
@@ -142,23 +143,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "As she starts her set, there's no hint<n>\nof exhaustion whatsoever in her<n>smile."
+            "text": "As she starts her set, there's no hint\nof<n>exhaustion whatsoever in her smile."
         },
         {
             "name": "Monólogo",
-            "text": "The concert is broadcast around the<n>world,\nand her happy face trends<n>across the\nglobe for being as \"bright<n>as the sun.\""
+            "text": "The concert is broadcast around the<n>\nworld, and her happy face trends across<n>\nthe globe for being as \"bright as the<n>sun.\""
         },
         {
             "name": "Daitaku Helios",
-            "text": "Wait, it was broadcast on satellite TV?<n>\nAnd the <i>whole</i> world saw it? That<n>\nmeans... my smile went out into<n>space!\nThat's straight up <i>outta this<n>world!</i>"
+            "text": "Wait, it was broadcast on satellite\nTV?<n>And the <i>whole</i> world saw it? That<n>\nmeans... my smile went out into space!<n>\nThat's straight up <i>outta this world!</i>"
         },
         {
             "name": "Monólogo",
-            "text": "When people see the pictures,<n>Daitaku\nHelios's sprint to the venue<n>becomes\nas hot a topic as the concert<n>itself."
+            "text": "When people see the pictures, Daitaku<n>\nHelios's sprint to the venue becomes\nas<n>hot a topic as the concert itself."
         },
         {
             "name": "Daitaku Helios",
-            "text": "Look! Everyone who saw me is<n>smiling! You\nknow what this means,<n>right? Operation:\nGet the World<n>Hyped was a total success!"
+            "text": "Look! Everyone who saw me is smiling!<n>You\nknow what this means, right?<n>Operation:\nGet the World Hyped was a<n>total success!"
         },
         {
             "name": "Helios and Palmer",

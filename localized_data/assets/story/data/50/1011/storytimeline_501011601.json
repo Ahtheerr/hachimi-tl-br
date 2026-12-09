@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Grass Wonder",
-            "text": "The last race left me\nwith much to<n>reflect on."
+            "text": "The last race left me with much to<n>reflect on."
         },
         {
             "name": "Grass Wonder",
-            "text": "Thanks to that insight, I was able to<n>take\nfull advantage of what little time I<n>had."
+            "text": "Thanks to that insight, I was able to take<n>\nfull advantage of what little time I had."
         },
         {
             "name": "Grass Wonder",
-            "text": "But I refuse to go through\nthat<n>experience again.",
+            "text": "But I refuse to go through that<n>experience again.",
             "choice_data_list": [
                 "Let's win this one!"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe. I'll make sure there's\nno<n>reason for regret this time. ♪"
+            "text": "Hehe. I'll make sure there's no\nreason for<n>regret this time. ♪"
         }
     ]
 }

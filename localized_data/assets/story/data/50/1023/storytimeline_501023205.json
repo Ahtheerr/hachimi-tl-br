@@ -1,20 +1,21 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Locutor",
-            "text": "Estamos aqui hoje no Hipódromo de<n>\nHanshin para o Tenno Sho de<n>primavera!"
+            "text": "Estamos aqui hoje no Hipódromo de<n>\nHanshin para o Tenno Sho de primavera!"
         },
         {
             "name": "Locutor",
-            "text": "Qual dessas grandes competidoras<n>\nvai sair daqui com o cobiçado escudo<n>\nda primavera? Narita Taishin e Biwa<n>\nHayahide, do trio BNW, são os dois<n>\ngrandes nomes para ficar de olho<n>hoje!"
+            "text": "Qual dessas grandes competidoras vai<n>sair daqui\ncom o cobiçado escudo da<n>primavera? Narita\nTaishin e Biwa<n>Hayahide, do trio BNW, são os\ndois<n>grandes nomes para ficar de olho hoje!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "De acordo com o boletim divulgado<n>ontem, a\ngrama deve estar com a<n>firmeza ideal hoje."
+            "text": "De acordo com o boletim divulgado<n>ontem,\na grama deve estar com a<n>firmeza ideal hoje."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "E as condições climáticas estão<n>\nparecidas com as da semana<n>\npassada, quando corri no traçado D.",
+            "text": "E as condições climáticas estão<n>\nparecidas com as da semana\npassada,<n>quando corri no traçado D.",
             "choice_data_list": [
                 "Tudo sob controle?",
                 "Tudo sob controle?"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Tudo o que você precisa fazer é<n>sentar e\nassistir à minha equação da<n>vitória em ação!"
+            "text": "Tudo o que você precisa fazer é sentar e<n>\nassistir à minha equação da vitória em<n>ação!"
         }
     ]
 }

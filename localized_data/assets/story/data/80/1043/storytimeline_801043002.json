@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "O quê?! Você desviou do\nmeu ataque<n>de mordida?!",
+            "text": "O quê?! Você desviou do\nmeu ataque de<n>mordida?!",
             "choice_data_list": [
                 "Isso é perigoso, Windy!",
                 "Isso é perigoso, Windy!"
@@ -21,14 +22,14 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Bleh! Você não manda em mim! Eu<n>não\nvou ouvir nada do que ninguém<n>diz, e\nnão vou perder pra ninguém<n>também!",
+            "text": "Bleh! Você não manda em mim! Eu não<n>\nvou ouvir nada do que ninguém diz, e<n>\nnão vou perder pra ninguém também!",
             "choice_data_list": [
                 "Mas se você fizer isso com a pessoa errada,\nalgo ruim pode aconte―"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Aha! Ouço os passos se aproximando<n>\nda minha próxima presa! Hehe! Essa<n>\nvai ser minha melhor captura até<n>agora!"
+            "text": "Aha! Ouço os passos se aproximando\nda<n>minha próxima presa! Hehe! Essa vai\nser<n>minha melhor captura até agora!"
         },
         {
             "name": "Shinko Windy",
@@ -40,7 +41,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Hehehe! EU VENCI! VOCÊ PERDEU!<n>\nTrema diante de mim, fracote! Vou\nte<n>dar uma mordida daquelas!"
+            "text": "Hehehe! EU VENCI! VOCÊ PERDEU!<n>\nTrema diante de mim, fracote!\nVou te<n>dar uma mordida daquelas!"
         },
         {
             "name": "Agnes Digital",
@@ -48,7 +49,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "...O quê? Por que ela tá feliz? Ela é<n>imune\nàs minhas mordidas ou algo<n>assim?",
+            "text": "...O quê? Por que ela tá feliz? Ela é<n>\nimune às minhas mordidas ou algo<n>assim?",
             "choice_data_list": [
                 "O que foi que eu te disse?",
                 "O que foi que eu te disse?",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "...O quê? Por que ela tá feliz? Ela é<n>imune\nàs minhas mordidas ou algo<n>assim?",
+            "text": "...O quê? Por que ela tá feliz? Ela é<n>\nimune às minhas mordidas ou algo<n>assim?",
             "choice_data_list": [
                 "O que foi que eu te disse?",
                 "O que foi que eu te disse?",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Grrr... Então é isso que você quis<n>\ndizer com algo ruim poder acontecer."
+            "text": "Grrr... Então é isso que você quis\ndizer<n>com algo ruim poder acontecer."
         },
         {
             "name": "Shinko Windy",
@@ -81,7 +82,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Shinko Windy não aprende<n>absolutamente\nnada com os eventos<n>de hoje."
+            "text": "Shinko Windy não aprende<n>absolutamente\nnada com os eventos de<n>hoje."
         },
         {
             "name": "Shinko Windy",
@@ -97,11 +98,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Ela desmaiou! Sim! Consegui! Eu<n>venci!"
+            "text": "Ela desmaiou! Sim! Consegui! Eu venci!"
         },
         {
             "name": "Monólogo",
-            "text": "Ouvi dizer mais tarde que Shinko<n>Windy\nsaiu mordendo todo mundo<n>depois\ndisso... e levou um puxão de<n>orelha\nda líder do dormitório, Hishi<n>Amazon."
+            "text": "Ouvi dizer mais tarde que Shinko Windy<n>\nsaiu mordendo todo mundo depois<n>\ndisso... e levou um puxão de orelha\nda<n>líder do dormitório, Hishi Amazon."
         }
     ]
 }

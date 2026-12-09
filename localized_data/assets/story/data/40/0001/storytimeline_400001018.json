@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É um dia como qualquer outro.\nOuço<n>um alvoroço nos campos da<n>\nacademia e vou dar uma olhada."
+            "text": "É um dia como qualquer outro.\nOuço um<n>alvoroço nos campos da\nacademia e vou<n>dar uma olhada."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "PAREM! DESISTAM! Espere, Tazuna!<n>\nSaiba que há uma explicação muito<n>boa!"
+            "text": "PAREM! DESISTAM! Espere, Tazuna!<n>\nSaiba que há uma explicação muito boa!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -22,23 +23,23 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "BENEVOLÊNCIA! Veja bem, pensei<n>\nque poderíamos precisar animar\no<n>local durante a URA Finale."
+            "text": "BENEVOLÊNCIA! Veja bem, pensei\nque<n>poderíamos precisar animar\no local<n>durante a URA Finale."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Quando você pensa em hipódromos,<n>\no que vem à mente? Isso mesmo, a<n>\ncomida! Uma refeição farta e uma<n>corrida\nemocionante andam de mãos<n>dadas!"
+            "text": "Quando você pensa em hipódromos,\no<n>que vem à mente? Isso mesmo, a<n>\ncomida! Uma refeição farta e uma<n>corrida\nemocionante andam de mãos<n>dadas!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Mas não pode ser qualquer comida.<n>\nTem que ser impactante! Memorável!<n>\nFazer as pessoas falarem!"
+            "text": "Mas não pode ser qualquer\ncomida. Tem<n>que ser impactante!\nMemorável! Fazer<n>as pessoas falarem!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "PORTANTO! Decidi que vamos montar<n>\nnossos próprios campos para\ncultivar<n>cenouras marca Tracen!"
+            "text": "PORTANTO! Decidi que vamos\nmontar<n>nossos próprios campos para\ncultivar<n>cenouras marca Tracen!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Tudo bem... Eu entendo o seu\nponto,<n>Diretora. Seu coração\nestá sempre no<n>lugar certo."
+            "text": "Tudo bem... Eu entendo o seu ponto,<n>Diretora.\nSeu coração está sempre no<n>lugar certo."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -46,11 +47,11 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Wah! Tazuna! Piedade! Tenha<n>piedade!"
+            "text": "Wah! Tazuna! Piedade! Tenha piedade!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Ahem. Atrevo-me a\nperguntar se<n>você viu aquilo?",
+            "text": "Ahem. Atrevo-me a\nperguntar se você<n>viu aquilo?",
             "choice_data_list": [
                 "Bem..."
             ]
@@ -65,7 +66,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Ainda assim... Hmmm. Parece que<n>você\nainda tem um pouco mais a<n>percorrer.\nFãs não vêm facilmente,<n>não é?"
+            "text": "Ainda assim... Hmmm. Parece que você<n>\nainda tem um pouco mais a percorrer.<n>\nFãs não vêm facilmente, não é?"
         },
         {
             "name": "Diretora Akikawa",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Busque um sucesso ainda maior\npara<n>garantir sua vaga na URA Finale!"
+            "text": "Busque um sucesso ainda maior para<n>\ngarantir sua vaga na URA Finale!"
         },
         {
             "name": "Diretora Akikawa",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "A condição da sua aprendiz<n>certamente\nparece favorável para<n>uma vaga na\nURA Finale. Tudo o que<n>posso dizer é\npara continuar com o<n>bom trabalho!"
+            "text": "A condição da sua aprendiz certamente<n>\nparece favorável para uma vaga na\nURA<n>Finale. Tudo o que posso dizer é\npara<n>continuar com o bom trabalho!"
         },
         {
             "name": "Diretora Akikawa",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "ESPLÊNDIDO! Seu crescimento não<n>\ntem sido menos impressionante que<n>\no do Treinador <username>!"
+            "text": "ESPLÊNDIDO! Seu crescimento não\ntem<n>sido menos impressionante\nque o do<n>Treinador <username>!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -113,22 +114,22 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Graças ao Treinador<n><username>...\nnão temos mais<n>dúvidas.",
+            "text": "Graças ao Treinador <username>...<n>\nnão temos mais dúvidas.",
             "choice_data_list": [
                 "Sem mais dúvidas?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Isso mesmo. Resolvemos<n>compartilhar\nnossos fardos, caminhar<n>lado\na lado e buscar o topo juntos."
+            "text": "Isso mesmo. Resolvemos compartilhar<n>\nnossos fardos, caminhar lado\na lado e<n>buscar o topo juntos."
         },
         {
             "name": "Happy Meek",
-            "text": "Eu vou vencer... Isso vai provar... que<n>\neu tenho a melhor treinadora do<n>mundo."
+            "text": "Eu vou vencer... Isso vai provar... que eu<n>\ntenho a melhor treinadora do mundo."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "E eu vou trabalhar mais do que<n>nunca. Quero\nver a Meek conquistar a<n>maior honra..."
+            "text": "E eu vou trabalhar mais do que nunca.<n>Quero\nver a Meek conquistar a maior<n>honra..."
         },
         {
             "name": "Happy Meek",
@@ -152,15 +153,15 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Oh, Senhorita Otonashi! Claro! O\nque<n>podemos fazer por você?"
+            "text": "Oh, Senhorita Otonashi! Claro!\nO que<n>podemos fazer por você?"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Hehe... Bem, vejam só... há algo\nque<n>eu quero mostrar a vocês."
+            "text": "Hehe... Bem, vejam só... há algo\nque eu<n>quero mostrar a vocês."
         },
         {
             "name": "Monólogo",
-            "text": "Com um sorriso astuto, a Repórter<n>\nOtonashi nos mostra um artigo sobre<n>\na URA Finale que foi postado online..."
+            "text": "Com um sorriso astuto, a Repórter<n>\nOtonashi nos mostra um artigo sobre\na<n>URA Finale que foi postado online..."
         },
         {
             "name": "Monólogo",
@@ -172,11 +173,11 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Graças aos esforços de todos vocês,<n>a\nURA Finale está atraindo muita<n>atenção."
+            "text": "Graças aos esforços de todos vocês, a<n>\nURA Finale está atraindo muita atenção."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "EXCELENTE! Tudo está se<n>encaixando!"
+            "text": "EXCELENTE! Tudo está se encaixando!"
         },
         {
             "name": "Diretora Akikawa",
@@ -184,7 +185,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A URA Finale... Um evento onde todas<n>\nas Umamusume podem brilhar..."
+            "text": "A URA Finale... Um evento onde\ntodas<n>as Umamusume podem brilhar..."
         },
         {
             "name": "Monólogo",

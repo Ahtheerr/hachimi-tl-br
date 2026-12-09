@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "O acampamento de verão acabou\ne,<n>assim, a Seiun Sky está..."
@@ -12,11 +13,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Já era pra mim... Me dá um<n>\nsegundinho pra descansar."
+            "text": "Já era pra mim... Me dá um\nsegundinho<n>pra descansar."
         },
         {
             "name": "Seiun Sky",
-            "text": "E por \"um segundinho\", eu\nquero<n>dizer \"até a Kikuka Sho\".",
+            "text": "E por \"um segundinho\", eu\nquero dizer<n>\"até a Kikuka Sho\".",
             "choice_data_list": [
                 "Nem pensar!",
                 "Nem pensar!"
@@ -28,18 +29,18 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Ah, King. Por que cê tá\ncom essa cara<n>tão séria?",
+            "text": "Ah, King. Por que cê tá com essa cara<n>tão séria?",
             "color_text_info_list": [
                 "King"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Parece que você pegou bem\npesado<n>no acampamento de verão...\nPresumo<n>que esteja tramando algo?"
+            "text": "Parece que você pegou bem pesado\nno<n>acampamento de verão...\nPresumo que<n>esteja tramando algo?"
         },
         {
             "name": "Seiun Sky",
-            "text": "Tramando? Não seja má. Todo<n>mundo\npega pesado no<n>acampamento de verão."
+            "text": "Tramando? Não seja má. Todo mundo<n>\npega pesado no acampamento de<n>verão."
         },
         {
             "name": "King Halo",
@@ -51,11 +52,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Pois é, essa é a Spe. Quanto\nmais<n>duro ela dá, melhor ela fica."
+            "text": "Pois é, essa é a Spe. Quanto\nmais duro<n>ela dá, melhor ela fica."
         },
         {
             "name": "King Halo",
-            "text": "Nada te preocupa? Por que você é<n>tão—"
+            "text": "Nada te preocupa? Por que você é tão—"
         },
         {
             "name": "King Halo",
@@ -63,11 +64,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Opa, calma lá — mesmo se eu\ntivesse<n>umas ideias, o que te faz\npensar que<n>eu contaria pra você?"
+            "text": "Opa, calma lá — mesmo se eu\ntivesse<n>umas ideias, o que te faz\npensar que eu<n>contaria pra você?"
         },
         {
             "name": "Seiun Sky",
-            "text": "Você também vai correr na Kikuka<n>Sho, né?"
+            "text": "Você também vai correr na Kikuka Sho,<n>né?"
         },
         {
             "name": "King Halo",
@@ -75,11 +76,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Bom, acho que eu posso\nte contar<n>uma coisinha."
+            "text": "Bom, acho que eu posso te contar uma<n>coisinha."
         },
         {
             "name": "Seiun Sky",
-            "text": "Não seria divertido se a favorita<n>número\num — aquela que <i>todo mundo</i><n>espera\nque ganhe... tomasse <i>uma<n>lavada?</i>"
+            "text": "Não seria divertido se a favorita número<n>\num — aquela que <i>todo mundo</i> espera<n>\nque ganhe... tomasse <i>uma lavada?</i>"
         },
         {
             "name": "King Halo",
@@ -103,7 +104,7 @@
         },
         {
             "name": "King Halo",
-            "text": "E eu não perderei para a\nSpecial<n>Week <i>nem</i> para você!"
+            "text": "E eu não perderei para a\nSpecial Week<n><i>nem</i> para você!"
         },
         {
             "name": "Seiun Sky",
@@ -114,7 +115,7 @@
             "text": "Bom, quanto mais alta ela tá, maior\ne<n>mais divertido vai ser o tombo. ♪"
         },
         {
-            "text": "E com isso, a nossa empolgante<n>experiência\nno acampamento de<n>verão chega ao fim."
+            "text": "E com isso, a nossa empolgante<n>experiência\nno acampamento de verão<n>chega ao fim."
         }
     ]
 }

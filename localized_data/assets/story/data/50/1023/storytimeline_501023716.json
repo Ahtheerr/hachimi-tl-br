@@ -1,15 +1,16 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "É hora do almoço, e o refeitório\nestá<n>agitado como sempre."
         },
         {
             "name": "Winning Ticket",
-            "text": "Deixa de ser teimosa, Hayahide!<n>Come\no meu almoço! Você tá<n>precisando!"
+            "text": "Deixa de ser teimosa, Hayahide! Come\no<n>meu almoço! Você tá precisando!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Argh... Não posso! Isso só\nvai agravar<n>o problema!",
+            "text": "Argh... Não posso! Isso só\nvai agravar o<n>problema!",
             "choice_data_list": [
                 "O que está acontecendo?",
                 "O que está acontecendo?"
@@ -17,34 +18,34 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "A Hayahide tá fazendo greve de<n>\nfome, e eu tô preocupada com ela!"
+            "text": "A Hayahide tá fazendo greve de\nfome, e<n>eu tô preocupada com ela!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Não estou em greve de fome! Eu<n>\napenas consumi uma grande<n>quantidade\nde calorias mais cedo<n>para otimizar\nminha função cerebral<n>durante a aula."
+            "text": "Não estou em greve de fome! Eu apenas<n>\nconsumi uma grande quantidade\nde<n>calorias mais cedo para otimizar\nminha<n>função cerebral durante a aula."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Infelizmente, concluí meus cálculos<n>muito\nantes do previsto e, agora, meu<n>corpo\nestá acumulando um excesso<n>de calorias!"
+            "text": "Infelizmente, concluí meus cálculos<n>muito\nantes do previsto e, agora, meu<n>corpo\nestá acumulando um excesso de<n>calorias!"
         },
         {
             "name": "Winning Ticket",
-            "text": "Ah, entendi! Bom, se você quer<n>\nqueimar essas calorias a mais,\né só<n>fazer uns exercícios extras!"
+            "text": "Ah, entendi! Bom, se você quer queimar<n>essas\ncalorias a mais, é só fazer uns<n>exercícios extras!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Mas isso pode resultar em excesso<n>de treino.\nNão posso me dar ao luxo<n>de desviar do meu\ncronograma<n>cuidadosamente balanceado.",
+            "text": "Mas isso pode resultar em excesso de<n>treino.\nNão posso me dar ao luxo de<n>desviar do meu\ncronograma<n>cuidadosamente balanceado.",
             "choice_data_list": [
-                "Não se preocupe. Eu posso\nfazer alguns ajustes."
+                "Não se preocupe. Eu posso fazer alguns ajustes."
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "A culpa pelo erro de cálculo foi minha.<n>Não\nseria justo sobrecarregar você<n>com mais\ntrabalho por conta de uma<n>falha minha!"
+            "text": "A culpa pelo erro de cálculo foi minha.<n>Não\nseria justo sobrecarregar você com<n>mais\ntrabalho por conta de uma falha<n>minha!"
         },
         {
             "name": "Winning Ticket",
-            "text": "Quer dizer que você não quer pedir<n>ajuda pro\nseu treinador? Por que<n>não?! É exatamente\npra isso que os<n>treinadores servem!"
+            "text": "Quer dizer que você não quer pedir<n>ajuda pro\nseu treinador? Por que não?! É<n>exatamente\npra isso que os treinadores<n>servem!"
         },
         {
             "name": "Biwa Hayahide",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Bem, colocando dessa forma...<n>Suponho que\nessa <i>seja</i> mesmo a<n>função de um treinador...",
+            "text": "Bem, colocando dessa forma... Suponho<n>que\nessa <i>seja</i> mesmo a função de um<n>treinador...",
             "choice_data_list": [
                 "Então mãos à obra!",
                 "Então mãos à obra!"
@@ -60,18 +61,18 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Obrigada, como sempre. Não sei\no que<n>seria de mim sem você."
+            "text": "Obrigada, como sempre. Não\nsei o que<n>seria de mim sem você."
         },
         {
             "name": "Winning Ticket",
-            "text": "Eu também tô aqui pro que der e vier!<n>\nAfinal, somos amigas! Agora come o<n>meu\nalmoço pra dar o seu melhor lá<n>na pista!"
+            "text": "Eu também tô aqui pro que der e vier!<n>\nAfinal, somos amigas! Agora come o<n>meu\nalmoço pra dar o seu melhor lá na<n>pista!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "...Você por acaso ouviu alguma<n>\npalavra do que eu acabei de dizer?"
+            "text": "...Você por acaso ouviu alguma\npalavra<n>do que eu acabei de dizer?"
         },
         {
-            "text": "Faço alguns ajustes no cronograma<n>\nde treino da Biwa Hayahide, e ela<n>\nconsegue compensar as calorias<n>\nextras que havia consumido mais<n>cedo."
+            "text": "Faço alguns ajustes no cronograma de<n>treino da\nBiwa Hayahide, e ela consegue<n>compensar as\ncalorias extras que havia<n>consumido mais cedo."
         }
     ]
 }

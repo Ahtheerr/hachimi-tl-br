@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tokai Teio",
-            "text": "Ah, Treinador! O que achou da\nminha<n>performance lá fora?",
+            "text": "Ah, Treinador! O que achou\nda minha<n>performance lá fora?",
             "choice_data_list": [
                 "Você foi ótima."
             ]
@@ -13,15 +14,15 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Mas a corrida de verdade começa<n>agora! As\nClássicas — o caminho que<n>a Presi dominou!"
+            "text": "Mas a corrida de verdade começa agora!<n>As\nClássicas — o caminho que a Presi<n>dominou!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Você disse que isso era só uma<n>\npreliminar, né? Então quer dizer\nque a<n>próxima só pode ser..."
+            "text": "Você disse que isso era só uma<n>preliminar, né?\nEntão quer dizer que a<n>próxima só pode ser..."
         },
         {
             "name": "Monólogo",
-            "text": "É o que ela tanto esperava — a<n>primeira\ndas Clássicas, onde as<n>melhores\ncorredoras de uma geração<n>provam\nseu valor. Nossa próxima<n>corrida é...",
+            "text": "É o que ela tanto esperava — a primeira<n>\ndas Clássicas, onde as melhores<n>\ncorredoras de uma geração provam\nseu<n>valor. Nossa próxima corrida é...",
             "choice_data_list": [
                 "O Satsuki Sho!",
                 "O Satsuki Sho!"
@@ -29,11 +30,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Finalmente! Só de ouvir esse\nnome,<n>meu coração já pega fogo!"
+            "text": "Finalmente! Só de ouvir esse\nnome, meu<n>coração já pega fogo!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Quando a Presi venceu o Satsuki\nSho,<n>ela apontou um dedo pra\ncima, como<n>se declarasse..."
+            "text": "Quando a Presi venceu o Satsuki\nSho,<n>ela apontou um dedo pra\ncima, como se<n>declarasse..."
         },
         {
             "name": "Tokai Teio",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Terminamos o Wakagoma Stakes<n>sem\nnenhum problema e partimos<n>para\nnosso próximo desafio: as<n>Clássicas!"
+            "text": "Terminamos o Wakagoma Stakes sem<n>\nnenhum problema e partimos para\nnosso<n>próximo desafio: as Clássicas!"
         }
     ]
 }

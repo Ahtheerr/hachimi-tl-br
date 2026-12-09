@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ela ficou ainda mais forte. Se eu<n>pisasse\nerrado uma única vez, teria<n>perdido.",
+            "text": "Ela ficou ainda mais forte. Se eu pisasse<n>\nerrado uma única vez, teria perdido.",
             "choice_data_list": [
                 "Você fez a escolha certa."
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Aquilo foi mesmo o meu melhor? Foi<n>o\nbastante para provar que eu sou a<n>número\num—que nunca perderia para<n>a Vodka?",
+            "text": "Aquilo foi mesmo o meu melhor? Foi o<n>\nbastante para provar que eu sou a<n>número\num—que nunca perderia para a<n>Vodka?",
             "choice_data_list": [
                 "O que você acha?",
                 "O que você acha?"
@@ -37,7 +38,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você não pode responder uma<n>\npergunta com outra pergunta! Argh..."
+            "text": "Você não pode responder uma\npergunta<n>com outra pergunta! Argh..."
         },
         {
             "name": "Daiwa Scarlet",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Hoje, eu queria derrotar você mais<n>\ndo que queria ficar em primeiro lugar."
+            "text": "Hoje, eu queria derrotar você mais\ndo<n>que queria ficar em primeiro lugar."
         },
         {
             "name": "Vodka",
@@ -83,7 +84,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "E vou aproveitar para derrotar\nela<n>nessa corrida também!"
+            "text": "E vou aproveitar para derrotar\nela nessa<n>corrida também!"
         }
     ]
 }

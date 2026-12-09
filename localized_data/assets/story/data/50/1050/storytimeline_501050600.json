@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
             "text": "Certo. Hora de ir."
         },
         {
-            "text": "Parece que Narita Taishin\nestá de<n>ótimo humor hoje!",
+            "text": "Parece que Narita Taishin\nestá de ótimo<n>humor hoje!",
             "choice_data_list": [
                 "Você parece animada!",
                 "Você parece animada!"
@@ -17,7 +18,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não sou uma idiota esquentadinha<n>\ncomo a Ticket. Ficar toda empolgada<n>\né um desperdício de energia."
+            "text": "Não sou uma idiota esquentadinha<n>\ncomo a Ticket. Ficar toda empolgada\né<n>um desperdício de energia."
         },
         {
             "name": "Narita Taishin",

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -11,7 +12,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo antes de sua estreia, a<n>habilidade e o\nporte majestoso de Air<n>Groove já despertavam\ngrandes<n>expectativas, e como seu treinador,<n>\neu também não estou livre dessa<n>atenção."
+            "text": "Mesmo antes de sua estreia, a<n>habilidade e o\nporte majestoso de Air<n>Groove já despertavam\ngrandes<n>expectativas, e como seu treinador,\neu<n>também não estou livre dessa atenção."
         },
         {
             "name": "Monólogo",
@@ -19,7 +20,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "A situação das lixeiras no\ncampus<n>continua insatisfatória.\nJá é o<n>segundo mês seguido..."
+            "text": "A situação das lixeiras no campus<n>continua\ninsatisfatória. Já é o segundo<n>mês seguido..."
         },
         {
             "name": "Monólogo",
@@ -27,38 +28,38 @@
         },
         {
             "name": "Air Groove",
-            "text": "Vou levantar a questão da separação<n>de lixo\nna reunião do conselho<n>estudantil de hoje.\nTalvez<n>precisemos emitir um aviso oficial."
+            "text": "Vou levantar a questão da separação de<n>lixo\nna reunião do conselho estudantil<n>de hoje.\nTalvez precisemos emitir um<n>aviso oficial."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela está ocupada com<n>assuntos\ndo conselho estudantil. Ser<n>vice-presidente\ndo conselho deve<n>mantê-la bastante ocupada.",
+            "text": "Parece que ela está ocupada com<n>assuntos do\nconselho estudantil. Ser<n>vice-presidente do\nconselho deve<n>mantê-la bastante ocupada.",
             "choice_data_list": [
                 "(Talvez eu não devesse interrompê-la.)"
             ]
         },
         {
             "name": "Membro do Comitê de Jardinagem",
-            "text": "Estou tão feliz por ter falado com<n>\nvocê sobre isso, Air Groove.\nMuito<n>obrigada por me ouvir."
+            "text": "Estou tão feliz por ter falado com você<n>sobre\nisso, Air Groove. Muito obrigada<n>por me ouvir."
         },
         {
             "name": "Air Groove",
-            "text": "Faz parte das minhas funções no<n>\nconselho estudantil. Não hesite em<n>\nfalar comigo novamente no futuro."
+            "text": "Faz parte das minhas funções no<n>\nconselho estudantil. Não hesite em\nfalar<n>comigo novamente no futuro."
         },
         {
             "name": "Membro do Conselho Estudantil",
-            "text": "Com licença, Vice-Presidente Air<n>Groove?\nEu queria discutir algo com<n>você!"
+            "text": "Com licença, Vice-Presidente Air<n>\nGroove? Eu queria discutir algo com<n>você!"
         },
         {
             "name": "Air Groove",
-            "text": "Parece que precisam de mim em<n>outro\nlugar. Obrigada por continuar<n>ajudando\na manter nossa academia<n>limpa."
+            "text": "Parece que precisam de mim em outro<n>\nlugar. Obrigada por continuar ajudando<n>\na manter nossa academia limpa."
         },
         {
             "name": "Membro do Comitê de Jardinagem",
-            "text": "Ahh, a Air Groove é incrível... Ela<n>\nsempre arranja tempo para nós,<n>\nmesmo estando tão ocupada."
+            "text": "Ahh, a Air Groove é incrível... Ela<n>sempre arranja\ntempo para nós, mesmo<n>estando tão ocupada."
         },
         {
             "name": "Monólogo",
-            "text": "Por mais impressionado que eu<n>esteja\ncom o trabalho da Air Groove<n>no conselho\nestudantil, agora não é<n>hora para isso!",
+            "text": "Por mais impressionado que eu esteja<n>com\no trabalho da Air Groove no<n>conselho\nestudantil, agora não é hora<n>para isso!",
             "choice_data_list": [
                 "(Eu preciso seguir ela!)"
             ]
@@ -73,14 +74,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Continuo tentando encontrar uma<n>oportunidade\npara falar com a Air<n>Groove, mas o trabalho\nque ela<n>precisa resolver parece não ter fim.",
+            "text": "Continuo tentando encontrar uma<n>oportunidade\npara falar com a Air<n>Groove, mas o trabalho\nque ela precisa<n>resolver parece não ter fim.",
             "choice_data_list": [
                 "(Não posso atrapalhá-la..)"
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Muito bem. Por favor, terminem<n>\nconforme minhas instruções.<n>\nAvisem-me amanhã sobre como<n>ficou."
+            "text": "Muito bem. Por favor, terminem<n>\nconforme minhas instruções.\nAvisem-me<n>amanhã sobre como ficou."
         },
         {
             "name": "Air Groove",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Quero que você dê uma olhada em<n>\nalgo antes da reunião da tarde."
+            "text": "Quero que você dê uma olhada\nem algo<n>antes da reunião da tarde."
         },
         {
             "name": "Monólogo",
@@ -112,11 +113,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela trilha o caminho do Imperador<n>com\numa aura que a torna quase<n>inacessível.\nMuitas Umamusume a<n>admiram."
+            "text": "Ela trilha o caminho do Imperador com<n>\numa aura que a torna quase inacessível.<n>\nMuitas Umamusume a admiram."
         },
         {
             "name": "Umamusume A",
-            "text": "Olhem ali! A presidente Symboli Rudolf<n>está\nfalando com a vice-presidente<n>Air Groove!"
+            "text": "Olhem ali! A presidente Symboli Rudolf<n>está\nfalando com a vice-presidente Air<n>Groove!"
         },
         {
             "name": "Umamusume B",
@@ -124,11 +125,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sussurros se espalham pela multidão<n>com a\naparição de Symboli Rudolf.<n>Este se tornou\no pior momento<n>possível para interromper..."
+            "text": "Sussurros se espalham pela multidão<n>com a\naparição de Symboli Rudolf. Este<n>se tornou\no pior momento possível para<n>interromper..."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Não é algo urgente, mas gostaria da<n>\nsua opinião se tiver um momento<n>livre."
+            "text": "Não é algo urgente, mas gostaria da\nsua<n>opinião se tiver um momento livre."
         },
         {
             "name": "Air Groove",
@@ -139,7 +140,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Claro. Acabei de terminar\nminhas<n>outras tarefas."
+            "text": "Claro. Acabei de terminar minhas outras<n>tarefas."
         },
         {
             "name": "Symboli Rudolf",
@@ -147,14 +148,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Symboli Rudolf e Air Groove\nvão<n>embora juntas.",
+            "text": "Symboli Rudolf e Air Groove vão<n>embora juntas.",
             "choice_data_list": [
                 "(Ugh... Eu falhei de novo.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "No fim das contas, não consegui falar<n>com\na Air Groove. Logo chega a hora<n>do treino."
+            "text": "No fim das contas, não consegui falar<n>com\na Air Groove. Logo chega a hora do<n>treino."
         },
         {
             "name": "Air Groove",
@@ -162,15 +163,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Desse jeito, vou ter que tirar\ntempo<n>do treino para conversar\ncom ela.<n>Justo quando penso isso..."
+            "text": "Desse jeito, vou ter que tirar\ntempo do<n>treino para conversar\ncom ela. Justo<n>quando penso isso..."
         },
         {
             "name": "Air Groove",
-            "text": "Se deseja falar comigo sobre algo,<n>não seja\ntão covarde. Venha falar<n>diretamente comigo."
+            "text": "Se deseja falar comigo sobre algo, não<n>seja\ntão covarde. Venha falar<n>diretamente comigo."
         },
         {
             "name": "Air Groove",
-            "text": "A menos que tenha passado o dia<n>\ntodo me seguindo por diversão?",
+            "text": "A menos que tenha passado o dia\ntodo<n>me seguindo por diversão?",
             "choice_data_list": [
                 "V-você percebeu?",
                 "V-você percebeu?"
@@ -178,37 +179,37 @@
         },
         {
             "name": "Air Groove",
-            "text": "Hmph. Com você se esgueirando<n>\npelo canto da minha visão o tempo<n>\ntodo, como eu poderia não perceber?"
+            "text": "Hmph. Com você se esgueirando\npelo<n>canto da minha visão o tempo\ntodo,<n>como eu poderia não perceber?"
         },
         {
             "name": "Air Groove",
-            "text": "Você hesitou em falar comigo porque<n>\neu parecia ocupada. Correto?",
+            "text": "Você hesitou em falar comigo porque\neu<n>parecia ocupada. Correto?",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Para ser franca, acho\nisso um tanto<n>ofensivo."
+            "text": "Para ser franca, acho isso um tanto<n>ofensivo."
         },
         {
             "name": "Air Groove",
-            "text": "Escute. Como Imperatriz, é minha<n>política\npessoal manter minhas<n>responsabilidades\nno conselho<n>estudantil em ordem,\nassim como<n>meu treinamento diário."
+            "text": "Escute. Como Imperatriz, é minha<n>política\npessoal manter minhas<n>responsabilidades\nno conselho<n>estudantil em ordem,\nassim como meu<n>treinamento diário."
         },
         {
             "name": "Air Groove",
-            "text": "Se você acha que não consigo sequer<n>arranjar\ntempo para uma breve<n>conversa, então\nsubestimou<n>seriamente minhas habilidades."
+            "text": "Se você acha que não consigo sequer<n>arranjar\ntempo para uma breve<n>conversa, então\nsubestimou seriamente<n>minhas habilidades."
         },
         {
             "name": "Air Groove",
-            "text": "Se deseja ser meu treinador, espero<n>\na máxima diligência da sua parte.\nNão<n>tenho tempo a perder com<n>\nformalidades ou rodeios. Fui clara?",
+            "text": "Se deseja ser meu treinador, espero a<n>máxima\ndiligência da sua parte. Não<n>tenho tempo a\nperder com formalidades<n>ou rodeios. Fui clara?",
             "choice_data_list": [
                 "S-sim! Perfeitamente claro..."
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Então — sobre o que você\nqueria falar<n>comigo?"
+            "text": "Então — sobre o que você queria falar<n>comigo?"
         },
         {
             "name": "Monólogo",
@@ -223,7 +224,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "De fato. Na verdade, há outra\ncoisa<n>que eu gostaria de abordar."
+            "text": "De fato. Na verdade, há outra\ncoisa que<n>eu gostaria de abordar."
         },
         {
             "name": "Air Groove",
@@ -231,7 +232,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Se pretende assumir o papel de meu<n>\ntreinador, é imperativo que entenda<n>\nque há sempre pessoas observando.",
+            "text": "Se pretende assumir o papel de meu<n>\ntreinador, é imperativo que entenda\nque<n>há sempre pessoas observando.",
             "choice_data_list": [
                 "O que você quer dizer com isso?"
             ]
@@ -242,7 +243,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Antes que eu possa processar o que<n>\nela disse, Air Groove começa a<n>correr."
+            "text": "Antes que eu possa processar o que\nela<n>disse, Air Groove começa a correr."
         },
         {
             "name": "Air Groove",
@@ -254,7 +255,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela é tão exigente consigo mesma<n>quanto\né com os outros. O suor em<n>sua testa\nbrilha como prova de sua<n>determinação."
+            "text": "Ela é tão exigente consigo mesma<n>quanto\né com os outros. O suor em sua<n>testa\nbrilha como prova de sua<n>determinação."
         },
         {
             "name": "Umamusume A",
@@ -262,15 +263,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Antes que eu perceba, as laterais<n>\nestão cheias de espectadores<n>\nassistindo ao treino da Air Groove."
+            "text": "Antes que eu perceba, as laterais\nestão<n>cheias de espectadores\nassistindo ao<n>treino da Air Groove."
         },
         {
             "name": "Umamusume B",
-            "text": "Não consigo desviar o olhar... Ela só<n>\nestá treinando, mas olhem como<n>corre!"
+            "text": "Não consigo desviar o olhar... Ela só<n>\nestá treinando, mas olhem como corre!"
         },
         {
             "name": "Umamusume A",
-            "text": "Mal posso esperar pela estreia\ndela!<n>Já sei que ela vai arrasar!"
+            "text": "Mal posso esperar pela estreia\ndela! Já<n>sei que ela vai arrasar!"
         },
         {
             "name": "Mejiro Dober",
@@ -278,30 +279,30 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Preciso aprender com o exemplo<n>dela!"
+            "text": "Preciso aprender com o exemplo dela!"
         },
         {
             "name": "Air Groove",
-            "text": "Hmm, acho que consigo\ndar mais<n>algumas voltas."
+            "text": "Hmm, acho que consigo dar mais<n>algumas voltas."
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove parte novamente, seguida<n>\npelos olhares das Umamusume<n>reunidas."
+            "text": "Air Groove parte novamente, seguida<n>\npelos olhares das Umamusume reunidas."
         },
         {
             "name": "Monólogo",
             "text": "Os olhos de todas parecem\nbrilhar ao<n>vê-la correr.",
             "choice_data_list": [
-                "(Deve ser isso que ela quis dizer\nquando disse que as pessoas\nestão sempre observando.)"
+                "(Deve ser isso que ela quis dizer quando disse\nque as pessoas estão sempre observando.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Se eu quiser ser digno de ficar ao<n>\nlado dela, vou precisar me esforçar<n>\nainda mais. Faço um voto silencioso<n>\nde ser o melhor treinador que puder."
+            "text": "Se eu quiser ser digno de ficar ao lado<n>dela, vou\nprecisar me esforçar ainda<n>mais. Faço um voto\nsilencioso de ser o<n>melhor treinador que puder."
         },
         {
             "name": "Monólogo",
-            "text": "E assim começam meus dias<n>\ndesafiando a Twinkle Series ao\nlado<n>de Air Groove, a Imperatriz!"
+            "text": "E assim começam meus dias\ndesafiando<n>a Twinkle Series ao\nlado de Air Groove,<n>a Imperatriz!"
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Estudantes",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto caminho pela academia,<n>noto\num grupo de Umamusume<n>olhando\nfixamente para alguma coisa.<n>Curioso,\nsigo o olhar delas para<n>descobrir..."
+            "text": "Enquanto caminho pela academia, noto<n>\num grupo de Umamusume olhando<n>\nfixamente para alguma coisa. Curioso,<n>\nsigo o olhar delas para descobrir..."
         },
         {
             "name": "Mejiro Ramonu",
@@ -17,45 +18,45 @@
         },
         {
             "name": "Estudante A",
-            "text": "<i>Suspiro...</i> Como alguém consegue<n>ficar tão\nelegante simplesmente lendo<n>um livro?"
+            "text": "<i>Suspiro...</i> Como alguém consegue ficar<n>tão\nelegante simplesmente lendo um<n>livro?"
         },
         {
             "name": "Estudante B",
-            "text": "Ela é linda de morrer, absolutamente<n>\nbrilhante e corre como ninguém. Não\né<n>à toa que todo mundo a admira."
+            "text": "Ela é linda de morrer, absolutamente<n>\nbrilhante e corre como ninguém. Não\né à<n>toa que todo mundo a admira."
         },
         {
             "name": "Estudante B",
-            "text": "Ela é a perfeição em pessoa... Não<n>seria\nexagero dizer que é uma obra<n>de arte."
+            "text": "Ela é a perfeição em pessoa... Não seria<n>\nexagero dizer que é uma obra de arte."
         },
         {
             "name": "Monólogo",
-            "text": "Volto a olhar para Mejiro Ramonu.\nAs<n>outras têm razão. A imagem dela,<n>\ncompletamente alheia ao que<n>acontece\nao redor e concentrada<n>tranquilamente\nem seu livro, é de tirar<n>o fôlego.",
+            "text": "Volto a olhar para Mejiro Ramonu. As<n>outras\ntêm razão. A imagem dela,<n>completamente\nalheia ao que acontece<n>ao redor e concentrada\ntranquilamente<n>em seu livro, é de tirar o fôlego.",
             "choice_data_list": [
                 "(Então é isso que quiseram dizer\ncom ela ser uma obra de arte...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Algum tempo depois, vejo-a<n>novamente\nnuma galeria de arte. Ela<n>deve ter vindo\nconferir a exposição<n>especial sobre\ncorridas que está<n>acontecendo por aqui."
+            "text": "Algum tempo depois, vejo-a novamente<n>\nnuma galeria de arte. Ela deve ter vindo<n>\nconferir a exposição especial sobre<n>\ncorridas que está acontecendo por aqui."
         },
         {
             "name": "Visitante A",
-            "text": "Nossa, olha aquela\nUmamusume. Ela<n>é tão linda..."
+            "text": "Nossa, olha aquela\nUmamusume. Ela é<n>tão linda..."
         },
         {
             "name": "Visitante B",
-            "text": "<i>Uau!</i> Caramba, ela literalmente me<n>\ndeixou sem fôlego! Até esqueci\nde<n>respirar por um instante. Nunca\nvi<n>ninguém <i>tão</i> bonito assim..."
+            "text": "<i>Uau!</i> Caramba, ela literalmente me<n>deixou\nsem fôlego! Até esqueci de<n>respirar por um\ninstante. Nunca vi<n>ninguém <i>tão</i> bonito assim..."
         },
         {
             "name": "Monólogo",
-            "text": "Com o tempo, mais pessoas<n>começam\na olhar para ela do que<n>para as obras\nao nosso redor. Mas a<n>atenção de\nMejiro Ramonu está<n>presa a uma pintura\nespecífica, que<n>observo mais de perto.",
+            "text": "Com o tempo, mais pessoas começam\na<n>olhar para ela do que para as obras\nao<n>nosso redor. Mas a atenção de\nMejiro<n>Ramonu está presa a uma pintura<n>\nespecífica, que observo mais de perto.",
             "choice_data_list": [
                 "(Hm. É uma Umamusume com asas.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "A Umamusume alada da pintura\nvoa<n>livremente pelo céu. A obra\nparece<n>tão real e cheia de vida.",
+            "text": "A Umamusume alada da pintura voa<n>livremente\npelo céu. A obra parece tão<n>real e cheia de vida.",
             "choice_data_list": [
                 "Que lindo....",
                 "Que lindo..."
@@ -74,7 +75,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seus olhos lilases encontram os<n>meus e\npermanecem ali por apenas<n>um segundo. Logo\ndepois, ela desvia<n>o olhar, aparentemente\nsó tendo<n>olhado para mim por causa do que\neu<n>disse. No impulso, faço uma pergunta.",
+            "text": "Seus olhos lilases encontram os meus e<n>\npermanecem ali por apenas um segundo.<n>Logo\ndepois, ela desvia o olhar,<n>aparentemente\nsó tendo olhado para<n>mim por causa do que\neu disse. No<n>impulso, faço uma pergunta.",
             "choice_data_list": [
                 "Por que você acha essa obra horrível?",
                 "Por que você acha essa obra horrível?"
@@ -86,7 +87,7 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Deixe-me devolver a pergunta: por<n>\nque você acha que ela é bonita?",
+            "text": "Deixe-me devolver a pergunta: por\nque<n>você acha que ela é bonita?",
             "choice_data_list": [
                 "Por causa da atenção\nimpressionante aos detalhes.",
                 "Porque consigo sentir as\nemoções transmitidas pela obra.",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A obra é uma explosão de cores<n>\nvibrantes, feita com pinceladas<n>\nimpecáveis. Explico que, aos meus<n>\nolhos, é a representação primorosa<n>da\nluz que torna essa pintura tão<n>bonita."
+            "text": "A obra é uma explosão de cores<n>vibrantes,\nfeita com pinceladas<n>impecáveis. Explico que,\naos meus<n>olhos, é a representação primorosa\nda<n>luz que torna essa pintura tão bonita."
         },
         {
             "name": "Mejiro Ramonu",
@@ -103,15 +104,15 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Nesse sentido, ela é bonita.<n>\nPoderíamos até dizer que é perfeita<n>\ndo ponto de vista acadêmico."
+            "text": "Nesse sentido, ela é bonita.\nPoderíamos<n>até dizer que é perfeita\ndo ponto de<n>vista acadêmico."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "E, de fato, o sorriso da figura<n>retratada\nestá repleto de carinho e<n>afeto..."
+            "text": "E, de fato, o sorriso da figura retratada<n>\nestá repleto de carinho e afeto..."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Mas... é só isso. Não há\nmais nada<n>nessa obra.",
+            "text": "Mas... é só isso. Não há mais nada nessa<n>obra.",
             "choice_data_list": [
                 "...Não há mais nada?"
             ]
@@ -125,22 +126,22 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "É uma obra sem inspiração\ne<n>desprovida de amor."
+            "text": "É uma obra sem inspiração\ne desprovida<n>de amor."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é<n>bom e belo neste mundo.",
+            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é bom<n>e belo neste mundo.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos de Mejiro Ramonu brilham<n>\ncom uma luz penetrante. Seu olhar<n>\narrepiante permanece na minha<n>\nmemória por dias após a exposição..."
+            "text": "Os olhos de Mejiro Ramonu brilham com<n>uma\nluz penetrante. Seu olhar<n>arrepiante permanece\nna minha<n>memória por dias após a exposição..."
         },
         {
             "name": "Monólogo",
-            "text": "A sensação de pura alegria e<n>liberdade\nno rosto da Umamusume<n>voando é\npalpável. Explico que são<n>as emoções\ndela que tornam essa<n>obra tão bonita."
+            "text": "A sensação de pura alegria e liberdade<n>\nno rosto da Umamusume voando é<n>\npalpável. Explico que são as emoções<n>\ndela que tornam essa obra tão bonita."
         },
         {
             "name": "Mejiro Ramonu",
@@ -171,18 +172,18 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Quem sabe? Mas uma\ncoisa eu <i>sei</i><n>com certeza..."
+            "text": "Quem sabe? Mas uma coisa eu <i>sei</i> com<n>certeza..."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é<n>bom e belo neste mundo.",
+            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é bom<n>e belo neste mundo.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos de Mejiro Ramonu brilham<n>\ncom uma luz penetrante. Seu olhar<n>\narrepiante permanece na minha<n>\nmemória por dias após a exposição..."
+            "text": "Os olhos de Mejiro Ramonu brilham com<n>uma\nluz penetrante. Seu olhar<n>arrepiante permanece\nna minha<n>memória por dias após a exposição..."
         },
         {
             "name": "Monólogo",
@@ -201,7 +202,7 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Você se manteve firme na sua<n>opinião,\napesar das minhas críticas<n>tão severas."
+            "text": "Você se manteve firme na sua opinião,<n>\napesar das minhas críticas tão severas."
         },
         {
             "name": "Mejiro Ramonu",
@@ -224,14 +225,14 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é<n>bom e belo neste mundo.",
+            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é bom<n>e belo neste mundo.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos de Mejiro Ramonu brilham<n>\ncom uma luz penetrante. Seu olhar<n>\narrepiante permanece na minha<n>\nmemória por dias após a exposição..."
+            "text": "Os olhos de Mejiro Ramonu brilham com<n>uma\nluz penetrante. Seu olhar<n>arrepiante permanece\nna minha<n>memória por dias após a exposição..."
         },
         {
             "name": "Monólogo",
@@ -250,36 +251,36 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Aplaudo sua tentativa de justificar<n>\nalgo que muitas vezes não pode ser<n>\nexplicado com palavras. Porém..."
+            "text": "Aplaudo sua tentativa de justificar\nalgo<n>que muitas vezes não pode ser<n>\nexplicado com palavras. Porém..."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Essa sequência apressada de<n>\npalavras que você soltou dificilmente<n>\npode ser considerada uma resposta.",
+            "text": "Essa sequência apressada de palavras<n>\nque você soltou dificilmente pode\nser<n>considerada uma resposta.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Não que isso importe para mim. Não<n>estou\nmuito no clima para debater<n>sobre isso.",
+            "text": "Não que isso importe para mim. Não<n>estou\nmuito no clima para debater sobre<n>isso.",
             "choice_data_list": [
-                "Então... por que você acha\nessa pintura horrível?"
+                "Então... por que você acha essa pintura horrível?"
             ]
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Quem sabe? Mas uma\ncoisa eu <i>sei</i><n>com certeza..."
+            "text": "Quem sabe? Mas uma coisa eu <i>sei</i> com<n>certeza..."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é<n>bom e belo neste mundo.",
+            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é bom<n>e belo neste mundo.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos de Mejiro Ramonu brilham<n>\ncom uma luz penetrante. Seu olhar<n>\narrepiante permanece na minha<n>\nmemória por dias após a exposição..."
+            "text": "Os olhos de Mejiro Ramonu brilham com<n>uma\nluz penetrante. Seu olhar<n>arrepiante permanece\nna minha<n>memória por dias após a exposição..."
         }
     ]
 }

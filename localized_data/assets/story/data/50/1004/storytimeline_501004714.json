@@ -1,21 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Maruzensky se machuca durante o<n>\ntreino, então eu a levo para a<n>enfermaria."
+            "text": "Maruzensky se machuca durante o<n>treino,\nentão eu a levo para a<n>enfermaria."
         },
         {
             "name": "Maruzensky",
-            "text": "Ooh, ai ai ai... Acho que até\n<i>eu</i> posso<n>ter dias ruins..."
-        },
-        {
-            "name": "Maruzensky",
-            "text": "Mas preciso voltar logo para a pista.<n>\nTenho que mostrar a todo mundo\nque<n>nada consegue me derrubar!",
-            "choice_data_list": [
-                "Vamos com calma e sarar direito.",
-                "Tempos desesperados pedem\nmedidas desesperadas!",
-                "Tempos desesperados pedem\nmedidas desesperadas!"
-            ]
+            "text": "Ooh, ai ai ai... Acho que\naté <i>eu</i> posso<n>ter dias ruins..."
         },
         {
             "name": "Maruzensky",
@@ -28,7 +20,16 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Tem certeza? Acho que vou ficar<n>tinindo\ndepois de só um pouquinho de<n>descanso...",
+            "text": "Mas preciso voltar logo para a pista.<n>\nTenho que mostrar a todo mundo\nque<n>nada consegue me derrubar!",
+            "choice_data_list": [
+                "Vamos com calma e sarar direito.",
+                "Tempos desesperados pedem\nmedidas desesperadas!",
+                "Tempos desesperados pedem\nmedidas desesperadas!"
+            ]
+        },
+        {
+            "name": "Maruzensky",
+            "text": "Tem certeza? Acho que vou ficar tinindo<n>\ndepois de só um pouquinho de<n>descanso...",
             "choice_data_list": [
                 "Mas definitivamente não\nqueremos piorar a lesão.",
                 "Mas definitivamente não\nqueremos piorar a lesão."
@@ -36,11 +37,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "...Certo, tudo bem. Mas se vou\ntirar<n>um tempo para me curar,\né melhor<n>fazer isso direito."
+            "text": "...Certo, tudo bem. Mas se vou tirar um<n>tempo\npara me curar, é melhor fazer isso<n>direito."
         },
         {
             "name": "Maruzensky",
-            "text": "Então vamos à loja de conveniência<n>\ncomprar panna cotta para me animar!<n>♪",
+            "text": "Então vamos à loja de conveniência<n>\ncomprar panna cotta para me animar! ♪",
             "choice_data_list": [
                 "Não lembro de ter visto isso\nna loja de conveniência...",
                 "Não lembro de ter visto isso\nna loja de conveniência..."
@@ -52,7 +53,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Para deixar Maruzensky feliz,\nvou ao<n>supermercado e compro\na panna<n>cotta que ela tanto ama."
+            "text": "Para deixar Maruzensky feliz,\nvou ao<n>supermercado e compro\na panna cotta<n>que ela tanto ama."
         },
         {
             "name": "Maruzensky",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Preciso me manter positiva se quiser<n>\nsarar rapidinho! Minha música<n>\nfavorita deve me dar um gás. ♪"
+            "text": "Preciso me manter positiva se quiser<n>\nsarar rapidinho! Minha música\nfavorita<n>deve me dar um gás. ♪"
         },
         {
             "name": "Maruzensky",
@@ -70,8 +71,8 @@
             "name": "Maruzensky",
             "text": "Que furada! Será que deixei no meu<n>quarto?",
             "choice_data_list": [
-                "Vou tocar uma música pra\nvocê no meu telefone.",
-                "Vou tocar uma música pra\nvocê no meu telefone."
+                "Vou tocar uma música pra você no meu telefone.",
+                "Vou tocar uma música pra você no meu telefone."
             ]
         },
         {
@@ -88,11 +89,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como ela pediu, toco uma música que<n>é\npopular entre os jovens hoje em<n>dia..."
+            "text": "Como ela pediu, toco uma música que\né<n>popular entre os jovens hoje em dia..."
         },
         {
             "name": "Maruzensky",
-            "text": "Hã? <i>Isso</i> é o que está popular<n>agora?!"
+            "text": "Hã? <i>Isso</i> é o que está popular agora?!"
         },
         {
             "name": "Maruzensky",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Chocada por estar tão atrasada em<n>\nrelação aos tempos, Maruzensky\nse<n>recupera mais devagar."
+            "text": "Chocada por estar tão atrasada em<n>relação aos\ntempos, Maruzensky se<n>recupera mais devagar."
         },
         {
             "name": "Maruzensky",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Uau! Que música ótima. Dá\nvontade<n>de começar a dançar! ♪",
+            "text": "Uau! Que música ótima. Dá\nvontade de<n>começar a dançar! ♪",
             "choice_data_list": [
                 "Não se empolgue demais.",
                 "Não se empolgue demais."
@@ -120,7 +121,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Talvez o exercício moderado esteja<n>\najudando, pois a lesão de<n>Maruzensky\nparece sarar mais<n>rápido do que o esperado."
+            "text": "Talvez o exercício moderado esteja<n>\najudando, pois a lesão de Maruzensky<n>\nparece sarar mais rápido do que o<n>esperado."
         }
     ]
 }

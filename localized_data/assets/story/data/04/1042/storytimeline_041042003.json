@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Kawakami Princess",
-            "text": "\"Que tipo de pessoa é a Pearl?\" Você<n>veio até mim, <i>uma princesa</i>, para<n>perguntar isso?",
+            "text": "\"Que tipo de pessoa é a Pearl?\" Você<n>veio\naté mim, <i>uma princesa</i>, para<n>perguntar isso?",
             "choice_data_list": [
                 "Isso mesmo. Vocês duas\nnão são colegas de quarto?",
                 "Isso mesmo. Vocês duas\nnão são colegas de quarto?"
@@ -10,19 +11,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Decido perguntar a Kawakami<n>Princess, colega de quarto de Seeking<n>the Pearl, sobre o comportamento de<n>Pearl no dia a dia."
+            "text": "Decido perguntar a Kawakami Princess,<n>colega de quarto de\nSeeking the Pearl,<n>sobre o comportamento de Pearl no dia<n>a dia."
         },
         {
             "name": "Kawakami Princess",
-            "text": "Deixa eu pensar... Pearl tá sempre<n>fazendo barulho e cheia de energia,<n>mas de vez em quando fica<n>estranhamente quieta. Tipo..."
+            "text": "Deixa eu pensar... Pearl tá sempre<n>fazendo barulho e cheia de\nenergia, mas<n>de vez em quando fica estranhamente<n>quieta. Tipo..."
         },
         {
             "name": "Kawakami Princess",
-            "text": "Outro dia, um grupo de nós estava<n>experimentando a \"Roleta do<n>Takoyaki Superapimentado\". Pearl<n>gritou: \"Nada é impossível para mim<n>— não vou pegar o apimentado!\""
+            "text": "Outro dia, um grupo de nós estava<n>experimentando a\n\"Roleta do Takoyaki<n>Superapimentado\". Pearl gritou: \"Nada<n>\né impossível para mim — não vou pegar<n>o apimentado!\""
         },
         {
             "name": "Kawakami Princess",
-            "text": "Mesmo quando só restava um, e<n>todo mundo sabia qual era, ela o<n>devorou sem medo. Vou te dizer, ela<n>ficou beeem quieta depois disso...",
+            "text": "Mesmo quando só restava um, e todo<n>mundo sabia qual era, ela o\ndevorou<n>sem medo. Vou te dizer, ela ficou<n>beeem quieta depois disso...",
             "choice_data_list": [
                 "Entendo... Obrigado mais uma vez.",
                 "Entendo... Obrigado mais uma vez."
@@ -30,19 +31,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Só porque algo não é <i>tecnicamente</i><n>impossível, não significa que seja<n>menos improvável."
+            "text": "Só porque algo não é <i>tecnicamente</i><n>impossível,\nnão significa que seja menos<n>improvável."
         },
         {
             "name": "Monólogo",
-            "text": "Eu acreditava que Seeking the Pearl<n>era mais do que apenas uma tagarela<n>barulhenta, mas talvez eu estivesse<n>enganado..."
+            "text": "Eu acreditava que Seeking the Pearl era<n>mais do que apenas\numa tagarela<n>barulhenta, mas talvez eu estivesse<n>enganado..."
         },
         {
             "name": "Monólogo",
-            "text": "Algum tempo depois, lembro-me da<n>corrida de treino em que ela foi<n>considerada \"difícil de trabalhar\"."
+            "text": "Algum tempo depois, lembro-me da<n>corrida de treino\nem que ela foi<n>considerada \"difícil de trabalhar\"."
         },
         {
             "name": "Treinador Habilidoso A",
-            "text": "O-o quê?! Seeking the Pearl está indo<n>para o lado logo na saída, direto para<n>a parte externa da pista! Ela bateu no<n>portão ao sair?"
+            "text": "O-o quê?! Seeking the Pearl está indo<n>para o lado logo na saída,\ndireto para a<n>parte externa da pista! Ela bateu no<n>portão ao sair?"
         },
         {
             "name": "Seeking the Pearl",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Mas! Se você acha que vou jogar a<n>toalha aqui, está muito enganado! No<n>surrender!"
+            "text": "Mas! Se você acha que vou jogar a<n>toalha\naqui, está muito enganado! No<n>surrender!"
         },
         {
             "name": "Seeking the Pearl",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Treinador Habilidoso A",
-            "text": "Seeking the Pearl, estou<n>impressionado que você tenha<n>conseguido chegar em terceiro depois<n>daquela largada, mas por que você<n>foi para o lado em primeiro lugar?"
+            "text": "Seeking the Pearl, estou impressionado<n>que você tenha\nconseguido chegar em<n>terceiro depois daquela largada,\nmas<n>por que você foi para o lado em<n>primeiro lugar?"
         },
         {
             "name": "Seeking the Pearl",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Abra bem os ouvidos e escute com<n>atenção. Está ouvindo? Você<n>consegue ouvir, não consegue?",
+            "text": "Abra bem os ouvidos e escute com<n>atenção. Está\nouvindo? Você consegue<n>ouvir, não consegue?",
             "choice_data_list": [
                 "Ouvir o quê?"
             ]
@@ -85,27 +86,27 @@
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Fiquei encantada com aquela voz!<n>Lunchbox! São uma das minhas<n>favorites foods!"
+            "text": "Fiquei encantada com aquela voz!<n>Lunchbox!\nSão uma das minhas favorites<n>foods!"
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Bem, a corrida acabou, então vou<n>pegar meu almoço."
+            "text": "Bem, a corrida acabou, então vou pegar<n>meu almoço."
         },
         {
             "name": "Monólogo",
-            "text": "Ela está brincando ou realmente está<n>falando sério que esse foi o motivo?<n>De qualquer forma, Seeking the Pearl<n>sai correndo."
+            "text": "Ela está brincando ou realmente está<n>falando sério que esse foi\no motivo? De<n>qualquer forma, Seeking the Pearl sai<n>correndo."
         },
         {
             "name": "Treinador Habilidoso A",
-            "text": "Haha... Não consigo entendê-la de<n>jeito nenhum. O fato de ela ter<n>conseguido se recuperar depois de<n>uma largada tão ruim diz muito sobre<n>seu talento..."
+            "text": "Haha... Não consigo entendê-la de jeito<n>nenhum. O\nfato de ela ter conseguido se<n>recuperar depois de\numa largada tão<n>ruim diz muito sobre seu talento..."
         },
         {
             "name": "Treinador Habilidoso A",
-            "text": "Mas simplesmente não sei o que<n>pensar da personalidade dela. Nunca<n>ouvi falar de uma Umamusume que<n>corresse para o lado só porque ouviu<n>alguém vendendo bentôs."
+            "text": "Mas simplesmente não sei o que pensar<n>da personalidade\ndela. Nunca ouvi falar<n>de uma Umamusume que corresse\npara o<n>lado só porque ouviu alguém vendendo<n>bentôs."
         },
         {
             "name": "Monólogo",
-            "text": "Ela disse isso, mas sinto que há mais<n>nessa história do que apenas isso.<n>Quer dizer, ela não parece o tipo de<n>pessoa que ficaria tão fascinada por<n>bentôs assim."
+            "text": "Ela disse isso, mas sinto que há mais<n>nessa história do\nque apenas isso. Quer<n>dizer, ela não parece o tipo de\npessoa<n>que ficaria tão fascinada por bentôs<n>assim."
         },
         {
             "name": "Monólogo",
@@ -113,31 +114,31 @@
         },
         {
             "name": "Monólogo",
-            "text": "Incapaz de desvendar o mistério,<n>acabo examinando as barracas de<n>bentôs na praça de alimentação do<n>shopping em meu dia de folga. Acho<n>que as palavras de Seeking the Pearl<n>ainda estão na minha cabeça."
+            "text": "Incapaz de desvendar o mistério, acabo<n>examinando as barracas de\nbentôs na<n>praça de alimentação do shopping em<n>meu dia de folga. Acho\nque as palavras<n>de Seeking the Pearl ainda estão na<n>minha cabeça."
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Oh, que coincidência. Se não é o<n>treinador que queria virar o mundo de<n>cabeça para baixo. Bentôs também<n>são seu hobby?"
+            "text": "Oh, que coincidência. Se não é o<n>treinador que queria virar o\nmundo de<n>cabeça para baixo. Bentôs também são<n>seu hobby?"
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Haha, não te culpo — não é fácil<n>deixar passar a Feira Internacional de<n>Bentôs. Venha, vamos comer<n>enquanto damos uma caminhada pela<n>orla!"
+            "text": "Haha, não te culpo — não é fácil deixar<n>passar a Feira Internacional de\nBentôs.<n>Venha, vamos comer enquanto damos<n>uma caminhada pela orla!"
         },
         {
             "name": "Monólogo",
-            "text": "...Acho que bentôs realmente são o<n>hobby dela. E assim, desfruto de um<n>jantar inesperado, mas nada<n>indesejado, com Pearl."
+            "text": "...Acho que bentôs realmente são o<n>hobby dela. E assim, desfruto\nde um<n>jantar inesperado, mas nada indesejado,<n>com Pearl."
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Ahhh, foi magnífico. Foi como uma<n>jewelry box repleta de paisagens do<n>mundo inteiro..."
+            "text": "Ahhh, foi magnífico. Foi como uma<n>jewelry\nbox repleta de paisagens do<n>mundo inteiro..."
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Até o cordeiro assado italiano e o<n>croquete francês foram adaptados<n>para caber na caixa de bento..."
+            "text": "Até o cordeiro assado italiano e o<n>croquete francês\nforam adaptados para<n>caber na caixa de bento..."
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Esta refeição foi uma homenagem às<n>possibilidades ilimitadas. Cada<n>alimento é bem definido, e ainda<n>assim cada item possui sua própria<n>individualidade. Isso vale tanto para<n>os acompanhamentos..."
+            "text": "Esta refeição foi uma homenagem às<n>possibilidades ilimitadas.\nCada alimento<n>é bem definido, e ainda assim cada item<n>possui sua\nprópria individualidade. Isso<n>vale tanto para os acompanhamentos..."
         },
         {
             "name": "Seeking the Pearl",
@@ -145,7 +146,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A frase final de Pearl me permite<n>vislumbrar um pouco de seus<n>pensamentos interiores. Talvez eu<n>não estivesse enganado...",
+            "text": "A frase final de Pearl me permite<n>vislumbrar um pouco de seus<n>\npensamentos interiores. Talvez eu não<n>estivesse enganado...",
             "choice_data_list": [
                 "Posso perguntar por que\nvocê correu para o lado?"
             ]
@@ -156,11 +157,11 @@
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Por que corri para o lado? Ah, você<n>está falando daquela corrida de treino<n>outro dia. Acredito que já respondi a<n>essa pergunta, não?"
+            "text": "Por que corri para o lado? Ah, você está<n>falando daquela corrida\nde treino outro<n>dia. Acredito que já respondi a essa<n>pergunta, não?"
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Fiquei encantada pela voz da<n>vendedoa de bentôs.",
+            "text": "Fiquei encantada pela voz da vendedoa<n>de bentôs.",
             "choice_data_list": [
                 "E o verdadeiro motivo?"
             ]
@@ -179,7 +180,7 @@
         },
         {
             "name": "Seeking the Pearl",
-            "text": "Vou te contar a verdade. Pense nisso<n>como um <i>dessert</i> para acompanhar<n>nossa refeição, está bem? ♪"
+            "text": "Vou te contar a verdade. Pense nisso<n>como um\n<i>dessert</i> para acompanhar<n>nossa refeição, está bem? ♪"
         }
     ]
 }

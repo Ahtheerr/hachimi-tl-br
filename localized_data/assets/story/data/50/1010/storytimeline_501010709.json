@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
-            "text": "Eeei, Trainer! Consegui uma<n>colocação!"
+            "text": "Eeei, Trainer! Consegui uma colocação!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hehe! Talvez eu não tenha\nficado em<n>primeiro, mas essa\ncorrida foi<n>emocionante demais!",
+            "text": "Hehe! Talvez eu não tenha ficado em<n>primeiro,\nmas essa corrida foi<n>emocionante demais!",
             "choice_data_list": [
                 "Vamos continuar assim!",
                 "Não podemos nos acomodar.",
@@ -15,7 +16,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hehe! Talvez eu não tenha\nficado em<n>primeiro, mas essa\ncorrida foi<n>emocionante demais!",
+            "text": "Hehe! Talvez eu não tenha ficado em<n>primeiro,\nmas essa corrida foi<n>emocionante demais!",
             "choice_data_list": [
                 "Vamos continuar assim!",
                 "Não podemos nos acomodar.",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Vou conquistar o primeiro lugar na<n>\nminha próxima corrida e depois\ndar<n>uma festança pra comemorar!"
+            "text": "Vou conquistar o primeiro lugar\nna<n>minha próxima corrida e depois\ndar uma<n>festança pra comemorar!"
         },
         {
             "name": "Taiki Shuttle",
@@ -36,14 +37,14 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah... Você tem razão. Senão,\nnunca<n>vou chegar ao topo!"
+            "text": "Ah... Você tem razão. Senão,\nnunca vou<n>chegar ao topo!"
         },
         {
-            "text": "Não posso me contentar com\nmenos<n>do que o melhor!"
+            "text": "Não posso me contentar\ncom menos do<n>que o melhor!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Assim que eu conquistar o primeiro<n>lugar,\nvou dar uma festa pra<n>comemorar! ♪"
+            "text": "Assim que eu conquistar o primeiro<n>lugar,\nvou dar uma festa pra comemorar!<n>♪"
         }
     ]
 }

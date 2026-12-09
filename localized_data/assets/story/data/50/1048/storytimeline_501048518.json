@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Professora A",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Finalmente acabou... Que tortura.<n>\nMeus ombros tão todos travados."
+            "text": "Finalmente acabou... Que tortura.\nMeus<n>ombros tão todos travados."
         },
         {
             "name": "Tosen Jordan",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Professora B",
-            "text": "Ah, Jordan! Vou dar uma aula extra<n>de\nquímica depois dessa! Você vem<n>hoje, beleza?"
+            "text": "Ah, Jordan! Vou dar uma aula extra de<n>\nquímica depois dessa! Você vem hoje,<n>beleza?"
         },
         {
             "name": "Professora C",
-            "text": "Hã? Mas ela tem uma aula extra de<n>\nliteratura clássica comigo hoje... Bom,<n>\nfazer o quê. Jordan, vai ter que vir<n>\nassim que terminar a aula de química!"
+            "text": "Hã? Mas ela tem uma aula extra de<n>\nliteratura clássica comigo hoje... Bom,<n>\nfazer o quê. Jordan, vai ter que vir\nassim<n>que terminar a aula de química!"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Vocês tão falando sério?! Qual é, não<n>\ndá pra todo mundo decidir me dar<n>\naula extra do nada! Sério mesmo!"
+            "text": "Vocês tão falando sério?! Qual é,\nnão<n>dá pra todo mundo decidir me\ndar aula<n>extra do nada! Sério mesmo!"
         },
         {
             "name": "Professoras",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "As aulas extras uma atrás da outra<n>\npodem ser consequência direta das<n>\npróprias atitudes da Tosen Jordan,<n>mas\nmesmo assim ela fica bem<n>desanimada."
+            "text": "As aulas extras uma atrás da outra<n>\npodem ser consequência direta das<n>\npróprias atitudes da Tosen Jordan, mas<n>\nmesmo assim ela fica bem desanimada."
         }
     ]
 }

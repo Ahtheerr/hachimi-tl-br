@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Vodka",
-            "text": "<i>Booocejo...</i> Caramba, não\nconsigo<n>tirar isso da cabeça."
+            "text": "<i>Booocejo...</i> Caramba, não\nconsigo tirar<n>isso da cabeça."
         },
         {
             "name": "Vodka",
-            "text": "Ah, Treinador... Escuta só. A Scarlet e<n>eu\nfomos ver um filme no nosso dia<n>de folga."
+            "text": "Ah, Treinador... Escuta só. A Scarlet e eu<n>\nfomos ver um filme no nosso dia de<n>folga."
         },
         {
             "name": "Vodka",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Uma cena não para de repetir na<n>minha cabeça\na ponto de eu mal<n>conseguir dormir. Ugh!",
+            "text": "Uma cena não para de repetir na minha<n>cabeça\na ponto de eu mal conseguir<n>dormir. Ugh!",
             "choice_data_list": [
                 "Que tipo de cena?",
                 "Que tipo de cena?"
@@ -26,15 +27,15 @@
         },
         {
             "name": "Vodka",
-            "text": "B-bom, sabe como é... E-eles<n>começam\na namorar e aí eles, hum...<n>b-bei..."
+            "text": "B-bom, sabe como é... E-eles começam<n>\na namorar e aí eles, hum... b-bei..."
         },
         {
             "name": "Vodka",
-            "text": "Arghhh! Por que eu simplesmente<n>\nnão consigo dizer?!"
+            "text": "Arghhh! Por que eu simplesmente\nnão<n>consigo dizer?!"
         },
         {
             "name": "Monólogo",
-            "text": "Vodka de repente aperta o nariz como<n>\nse estivesse tendo um sangramento<n>\nnasal, e sai correndo para algum<n>lugar."
+            "text": "Vodka de repente aperta o nariz como<n>\nse estivesse tendo um sangramento<n>\nnasal, e sai correndo para algum lugar."
         }
     ]
 }

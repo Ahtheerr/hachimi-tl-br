@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Juntos, nós navegamos com\nsucesso<n>pelos primeiros três\nanos cruciais da<n>carreira dela."
+            "text": "Juntos, nós navegamos com sucesso<n>pelos\nprimeiros três anos cruciais da<n>carreira dela."
         },
         {
             "name": "Ines's Little Sisters",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Beleza! Vamos começar,\nvocês duas!<n>Prepara...",
+            "text": "Beleza! Vamos começar, vocês duas!<n>Prepara...",
             "choice_data_list": [
                 "VAI!"
             ]
@@ -25,49 +26,49 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Uaaau! Vocês duas são muito,<n>\nmuuuito rápidas! Bom, vocês <i>são</i>\nas<n>minhas irmãs afinal de contas!"
+            "text": "Uaaau! Vocês duas são muito, muuuito<n>rápidas!\nBom, vocês <i>são</i> as minhas irmãs<n>afinal de contas!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Ei, você acha isso também, não é,<n>Treinador?\nDignas de serem<n>recrutadas, não diria?",
+            "text": "Ei, você acha isso também, não é,<n>Treinador?\nDignas de serem recrutadas,<n>não diria?",
             "choice_data_list": [
                 "Ainda não estão prontas para as\ncorridas, então não posso dizer."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Estar \"pronta para as corridas\" se<n>refere\na um período de crescimento<n>em que as\nhabilidades de uma<n>Umamusume aumentam<n>\ndrasticamente. É também quando a<n>maioria\nfirma um contrato com um<n>treinador."
+            "text": "Estar \"pronta para as corridas\" se refere<n>\na um período de crescimento em que as<n>\nhabilidades de uma Umamusume<n>aumentam\ndrasticamente. É também<n>quando a maioria\nfirma um contrato com<n>um treinador."
         },
         {
             "name": "Ines Fujin",
-            "text": "Você tá tão sério quanto\nsempre,<n>Treinador..."
+            "text": "Você tá tão sério quanto sempre,<n>Treinador..."
         },
         {
             "name": "Ines Fujin",
-            "text": "Mas, bem... acho que é graças\na esse<n>seu jeito certinho que\neu consegui<n>chegar tão longe."
+            "text": "Mas, bem... acho que é graças a esse seu<n>jeito\ncertinho que eu consegui chegar<n>tão longe."
         },
         {
             "name": "Ines Fujin",
-            "text": "Você sempre se preocupou demais,<n>\nTreinador. Você até foi buscar uma<n>\nmaca quando eu desabei na Asahi<n>Hai.",
+            "text": "Você sempre se preocupou demais,<n>\nTreinador. Você até foi buscar uma<n>\nmaca quando eu desabei na Asahi Hai.",
             "choice_data_list": [
                 "Isso com certeza me traz memórias..."
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Pois é. Você fez o impossível\npra<n>cuidar de mim."
+            "text": "Pois é. Você fez o impossível pra cuidar<n>de mim."
         },
         {
             "name": "Ines Fujin",
-            "text": "Graças a você, eu consegui chegar<n>onde\ntô hoje sem sofrer nenhuma<n>lesão grave."
+            "text": "Graças a você, eu consegui chegar onde<n>\ntô hoje sem sofrer nenhuma lesão grave."
         },
         {
             "name": "Ines Fujin",
-            "text": "Então, quando as minhas irmãs<n>entrarem\nna Academia Tracen, eu<n>ficaria super\naliviada se fosse você<n>guiando elas."
+            "text": "Então, quando as minhas irmãs entrarem<n>\nna Academia Tracen, eu ficaria super<n>\naliviada se fosse você guiando elas."
         },
         {
             "name": "Ines Fujin",
-            "text": "Claro, ainda é muito cedo pra dizer se<n>elas\nvão mesmo se matricular ou não.<n>As duas\npodem estar correndo atrás<n>de sonhos\ncompletamente diferentes<n>ano que vem.",
+            "text": "Claro, ainda é muito cedo pra dizer se<n>elas\nvão mesmo se matricular ou não. As<n>duas\npodem estar correndo atrás de<n>sonhos\ncompletamente diferentes ano<n>que vem.",
             "choice_data_list": [
                 "Vamos ter que esperar pra\nver quando a hora chegar."
             ]
@@ -78,7 +79,7 @@
         },
         {
             "name": "Ines's Little Sisters",
-            "text": "Mana! A gente quer correr contra<n>você agora!"
+            "text": "Mana! A gente quer correr contra você<n>agora!"
         },
         {
             "name": "Ines Fujin",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Nesse caso, vou precisar que\nvocê dê<n>a largada pra gente!",
+            "text": "Nesse caso, vou precisar que\nvocê dê a<n>largada pra gente!",
             "choice_data_list": [
                 "Tem certeza de que vai conseguir se segurar?"
             ]
@@ -97,15 +98,15 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Nem pensar! Vou correr com força<n>total!"
+            "text": "Nem pensar! Vou correr com força total!"
         },
         {
             "name": "Ines's Little Sisters",
-            "text": "Ufa... A mana é rápida demais...<n>Tempo!"
+            "text": "Ufa... A mana é rápida demais... Tempo!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Haha... Até eu preciso de um respiro...<n>Essa\ndesvantagem de cem metros<n>foi bem pesada."
+            "text": "Haha... Até eu preciso de um respiro...<n>Essa\ndesvantagem de cem metros foi<n>bem pesada."
         },
         {
             "name": "Ines Fujin",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Ei, Ines! Ah, e você tá com as\nsuas<n>irmãs! Quanto tempo!"
+            "text": "Ei, Ines! Ah, e você tá com as\nsuas irmãs!<n>Quanto tempo!"
         },
         {
             "name": "Ines's Little Sisters",
@@ -129,15 +130,15 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Hehe, vocês duas cresceram ainda<n>\nmais desde a última vez. Os músculos<n>\ndas pernas de vocês estão ficando<n>\nfortes que nem os da sua irmã."
+            "text": "Hehe, vocês duas cresceram ainda mais<n>desde\na última vez. Os músculos das<n>pernas de vocês\nestão ficando fortes<n>que nem os da sua irmã."
         },
         {
             "name": "Ines Fujin",
-            "text": "Vocês três tão saindo\njuntas pra<n>algum lugar?"
+            "text": "Vocês três tão saindo juntas pra algum<n>lugar?"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Aham. A gente tá indo pro museu\ndo<n>hipódromo. E, mais tarde, vamos<n>\npassar na academia pra eu dar uma<n>\nolhadinha rápida na forma de todo<n>mundo."
+            "text": "Aham. A gente tá indo pro museu do<n>\nhipódromo. E, mais tarde, vamos passar<n>\nna academia pra eu dar uma olhadinha<n>\nrápida na forma de todo mundo."
         },
         {
             "name": "Ines Fujin",
@@ -149,19 +150,19 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Sinceramente, eu não iria tão longe a<n>ponto\nde me chamar de instrutora,<n>mas eu <i>tenho</i>\npensado que seria<n>legal compartilhar\no meu<n>conhecimento com as outras!"
+            "text": "Sinceramente, eu não iria tão longe a<n>\nponto de me chamar de instrutora, mas<n>eu\n<i>tenho</i> pensado que seria legal<n>compartilhar\no meu conhecimento com<n>as outras!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Cada geração é substituída pela<n>próxima\nno seu devido tempo. As<n>nossas carreiras\nnas corridas não<n>são diferentes, sabe?"
+            "text": "Cada geração é substituída pela<n>próxima\nno seu devido tempo. As nossas<n>carreiras\nnas corridas não são<n>diferentes, sabe?"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Vai chegar a hora em que todas\nnós<n>vamos ter que nos afastar\nda grama.<n>Então, no mínimo..."
+            "text": "Vai chegar a hora em que todas nós<n>vamos ter\nque nos afastar da grama.<n>Então, no mínimo..."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Eu quero transformar o meu\nespírito<n>em energia para abastecer\na próxima<n>geração de corredoras!"
+            "text": "Eu quero transformar o meu\nespírito em<n>energia para abastecer\na próxima<n>geração de corredoras!"
         },
         {
             "name": "Ines Fujin",
@@ -169,7 +170,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Caramba... Você é incrível mesmo,<n>Ryan."
+            "text": "Caramba... Você é incrível mesmo, Ryan."
         },
         {
             "name": "Mejiro Ryan",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Eu quero dar todo o amor que eu<n>\npuder pra elas, mas não vou abrir<n>\nmão do meu espírito de corrida."
+            "text": "Eu quero dar todo o amor que eu\npuder<n>pra elas, mas não vou abrir\nmão do meu<n>espírito de corrida."
         },
         {
             "name": "Ines Fujin",
@@ -193,11 +194,11 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Haha, saquei. Acho que essa é\nmais<n>uma diferença entre a gente."
+            "text": "Haha, saquei. Acho que essa é\nmais uma<n>diferença entre a gente."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Até mais, Ines. A gente se vê\nna pista<n>de novo algum dia!"
+            "text": "Até mais, Ines. A gente se vê\nna pista de<n>novo algum dia!"
         },
         {
             "name": "Ines Fujin",
@@ -205,7 +206,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "A mana de vocês provavelmente não<n>vai\nser um bom modelo pra seguir se<n>vocês\ndecidirem entrar no mundo das<n>corridas."
+            "text": "A mana de vocês provavelmente não vai<n>\nser um bom modelo pra seguir se vocês<n>\ndecidirem entrar no mundo das corridas."
         },
         {
             "name": "Little Sister A",
@@ -217,11 +218,11 @@
         },
         {
             "name": "Little Sister B",
-            "text": "Verdade. Esse não é o seu\nestilo<n>mesmo. E além disso..."
+            "text": "Verdade. Esse não é o seu\nestilo mesmo.<n>E além disso..."
         },
         {
             "name": "Little Sister B",
-            "text": "Você vai se tornar a nossa\nrival em<n>vez disso, né?"
+            "text": "Você vai se tornar a nossa\nrival em vez<n>disso, né?"
         },
         {
             "name": "Ines Fujin",
@@ -233,7 +234,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Ahaha, bem pensado. Fazer o\npapel<n>de rival... Isso eu consigo!"
+            "text": "Ahaha, bem pensado. Fazer o\npapel de<n>rival... Isso eu consigo!"
         },
         {
             "name": "Ines Fujin",
@@ -241,11 +242,11 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Não tem problema pra você, né?\nVocê<n>tem que continuar me guiando\nno<n>caminho para me tornar a\ncorredora<n>mais forte daqui pra frente!"
+            "text": "Não tem problema pra você, né? Você<n>tem\nque continuar me guiando no<n>caminho para me\ntornar a corredora<n>mais forte daqui pra frente!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Porque afinal de contas...\nvocê <i>é</i> o<n>meu treinador!"
+            "text": "Porque afinal de contas...\nvocê <i>é</i> o meu<n>treinador!"
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Don't worry, it'll be fine! I don't<n>know\nthem, but I'm sure they're a<n>good person!",
+            "text": "Don't worry, it'll be fine! I don't know<n>\nthem, but I'm sure they're a good<n>person!",
             "choice_data_list": [
                 "What's going on?",
                 "What's going on?"
@@ -14,14 +15,14 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Oh, Prez wants me to meet\nsomeone<n>I've never met before!"
+            "text": "Oh, Prez wants me to meet\nsomeone I've<n>never met before!"
         },
         {
             "name": "Admire Vega",
-            "text": "I know the student council is involved,<n>\nbut you still ought to know what<n>\nyou're getting into to be prepared.",
+            "text": "I know the student council is involved,<n>\nbut you still ought to know what\nyou're<n>getting into to be prepared.",
             "choice_data_list": [
-                "Yeah, that worries me\ntoo. Let me go with you,\nUrara.",
-                "Yeah, that worries me\ntoo. Let me go with you,\nUrara."
+                "Yeah, that worries me too. Let me go with you,\nUrara.",
+                "Yeah, that worries me too. Let me go with you,\nUrara."
             ]
         },
         {
@@ -34,11 +35,11 @@
         },
         {
             "name": "Inn Owner",
-            "text": "And so, Urara, I want you\ngorgeously<n>adorning the posters\nI'm making to<n>advertise my inn!"
+            "text": "And so, Urara, I want you gorgeously<n>adorning\nthe posters I'm making to<n>advertise my inn!"
         },
         {
             "name": "Inn Owner",
-            "text": "I saw you on TV, during the<n>Umamusume\nkaruta tournament! The<n>confidence\nand grace you showed is<n>perfect\nfor representing this<n>establishment!"
+            "text": "I saw you on TV, during the Umamusume<n>\nkaruta tournament! The confidence\nand<n>grace you showed is perfect\nfor<n>representing this establishment!"
         },
         {
             "name": "Haru Urara",
@@ -46,18 +47,18 @@
         },
         {
             "name": "Inn Owner",
-            "text": "Thank you so much! Now that\nyou're<n>on board, I'd also really like\nto include<n>that girl who suddenly\njoined<n>partway into the tournament!",
+            "text": "Thank you so much! Now that you're on<n>board,\nI'd also really like to include that<n>girl who\nsuddenly joined partway into<n>the tournament!",
             "choice_data_list": [
                 "The girl who joined partway in?"
             ]
         },
         {
             "name": "Inn Owner",
-            "text": "Yes. The Umamusume who showed<n>up in\nthe latter half of the karuta<n>competition.\nShe had this dignified<n>prowess about her."
+            "text": "Yes. The Umamusume who showed up in<n>\nthe latter half of the karuta competition.<n>\nShe had this dignified prowess about<n>her."
         },
         {
             "name": "Inn Owner",
-            "text": "If I had to describe her, I'd say she<n>\nwas just like... this fine lady... here..."
+            "text": "If I had to describe her, I'd say she\nwas<n>just like... this fine lady... here..."
         },
         {
             "name": "Admire Vega",
@@ -80,15 +81,15 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Whaaat? But why? You should<n>definitely\njoin in, Ayabe! It's gonna<n>be so much fun!"
+            "text": "Whaaat? But why? You should definitely<n>\njoin in, Ayabe! It's gonna be so much<n>fun!"
         },
         {
             "name": "Admire Vega",
-            "text": "<i>Sigh...</i> There are plenty of other<n>\npeople more suited to this than I am."
+            "text": "<i>Sigh...</i> There are plenty of other\npeople<n>more suited to this than I am."
         },
         {
             "name": "Admire Vega",
-            "text": "Like someone positive who makes<n>\nyou happy just looking at her. You'd<n>\nattract way more customers by<n>\nemploying someone like that. Right?"
+            "text": "Like someone positive who makes\nyou<n>happy just looking at her. You'd\nattract<n>way more customers by\nemploying<n>someone like that. Right?"
         },
         {
             "name": "Inn Owner",
@@ -108,15 +109,15 @@
         },
         {
             "name": "Inn Owner",
-            "text": "During the tournament, what kept me<n>\non the edge of my seat was precisely<n>\nthat contemplative expression of<n>\nyours, so focused on the match!\nYour<n>cooperation is just the catalyst\nthe<n>inn needs for business to boom!"
+            "text": "During the tournament, what kept me on<n>\nthe edge of my seat was precisely that<n>\ncontemplative expression of yours, so<n>focused\non the match! Your cooperation<n>is just the\ncatalyst the inn needs for<n>business to boom!"
         },
         {
             "name": "Inn Owner",
-            "text": "So please, won't you\nreconsider? I<n>beg of you!"
+            "text": "So please, won't you reconsider? I beg<n>of you!"
         },
         {
             "name": "Inn Owner",
-            "text": "Of course, I'll see to it that there\nare<n>no repercussions to you,\nyour races,<n>or anything else!"
+            "text": "Of course, I'll see to it that there\nare no<n>repercussions to you,\nyour races, or<n>anything else!"
         },
         {
             "name": "Admire Vega",
@@ -132,7 +133,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "So you're coming along?! Yay,\na<n>photo shoot with Ayabe! ♪"
+            "text": "So you're coming along?! Yay,\na photo<n>shoot with Ayabe! ♪"
         },
         {
             "name": "Haru Urara",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "I know! Hot springs! They have\none,<n>right?! Let's get in together!\nHot<n>springs, hot springs! ♪"
+            "text": "I know! Hot springs! They have one,<n>right?! Let's\nget in together! Hot springs,<n>hot springs! ♪"
         },
         {
             "name": "Admire Vega",
@@ -148,7 +149,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Huh? Don't you want to\nsoak in the<n>hot springs?"
+            "text": "Huh? Don't you want to soak in the hot<n>springs?"
         },
         {
             "name": "Admire Vega",
@@ -156,7 +157,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "I knew it! Of course you wanna enjoy<n>the\nhot springs! ♪ Let's dive in with a<n>splash!"
+            "text": "I knew it! Of course you wanna enjoy the<n>\nhot springs! ♪ Let's dive in with a splash!"
         },
         {
             "name": "Admire Vega",
@@ -172,23 +173,23 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Don't worry! I'll be there with\nyou,<n>so you'll do just fine!"
+            "text": "Don't worry! I'll be there with\nyou, so<n>you'll do just fine!"
         },
         {
             "name": "Admire Vega",
-            "text": "...It's not like I don't want to\ndo it.<n>That's not the point..."
+            "text": "...It's not like I don't want to\ndo it. That's<n>not the point..."
         },
         {
             "name": "Inn Owner",
-            "text": "Then, please! That indescribable aura<n>\nof yours—no, that bold charm like no<n>\nother—I must capture it in my posters!"
+            "text": "Then, please! That indescribable aura\nof<n>yours—no, that bold charm like no<n>\nother—I must capture it in my posters!"
         },
         {
             "name": "Inn Owner",
-            "text": "I'm confident that you symbolize\nthe<n>inn's motto—\"Hospitality with<n>\nSincerity\"! Not to mention the plethora<n>\nof other reasons why I'm asking<n>you!"
+            "text": "I'm confident that you symbolize\nthe<n>inn's motto—\"Hospitality with\nSincerity\"!<n>Not to mention the plethora\nof other<n>reasons why I'm asking you!"
         },
         {
             "name": "Admire Vega",
-            "text": "<i>Sigh...</i> I get it, I get it. You\ndon't have<n>to keep asking."
+            "text": "<i>Sigh...</i> I get it, I get it. You\ndon't have to<n>keep asking."
         },
         {
             "name": "Inn Owner",
@@ -200,14 +201,14 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Don't act like I already said yes.\nYou<n>can stop it with the flattery, too.",
+            "text": "Don't act like I already said yes. You\ncan<n>stop it with the flattery, too.",
             "choice_data_list": [
                 "It's not flattery though."
             ]
         },
         {
             "name": "Inn Owner",
-            "text": "It's true! The charisma you're<n>presenting\nin this very moment would<n>inspire\nthousands if captured in my<n>posters!"
+            "text": "It's true! The charisma you're presenting<n>\nin this very moment would inspire<n>\nthousands if captured in my posters!"
         },
         {
             "name": "Admire Vega",
@@ -219,7 +220,7 @@
         },
         {
             "name": "Inn Owner",
-            "text": "Yes! I see! It's guaranteed my<n>\nposters will turn out fantastic!"
+            "text": "Yes! I see! It's guaranteed my\nposters<n>will turn out fantastic!"
         },
         {
             "name": "Admire Vega",
@@ -227,7 +228,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "If you're going to be this annoying,<n>\nit'll be less of a hassle if I just do it."
+            "text": "If you're going to be this annoying,\nit'll<n>be less of a hassle if I just do it."
         }
     ]
 }

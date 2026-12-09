@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Eu venho à escola para uma<n>entrevista com\no jornal escolar.<n>Depois de terminarmos..."
+            "text": "Eu venho à escola para uma entrevista<n>com\no jornal escolar. Depois de<n>terminarmos..."
         },
         {
             "name": "Monólogo",
-            "text": "Noto que a Mejiro Dober está<n>\nolhando fixamente na minha direção."
+            "text": "Noto que a Mejiro Dober está\nolhando<n>fixamente na minha direção."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Como eles conseguem ficar\ntão<n>calmos com todas aquelas\ncâmeras?<n>Eu queria ser assim...",
+            "text": "Como eles conseguem ficar tão calmos<n>com\ntodas aquelas câmeras? Eu queria<n>ser assim...",
             "choice_data_list": [
                 "Desculpe, o que foi?"
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober continua calada, mas<n>\neu me lembro claramente de ouvi-la<n>\nresmungar \"Eu queria ser assim.\"",
+            "text": "Mejiro Dober continua calada, mas\neu<n>me lembro claramente de ouvi-la<n>\nresmungar \"Eu queria ser assim.\"",
             "choice_data_list": [
                 "Você se sente desconfortável ao ser\nfotografada?"
             ]
@@ -40,7 +41,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que acertei em cheio.<n>Querendo\najudá-la, dou a ela alguns<n>conselhos sobre\ncomo ficar mais à<n>vontade ao tirar fotos.",
+            "text": "Parece que acertei em cheio. Querendo<n>\najudá-la, dou a ela alguns conselhos<n>sobre\ncomo ficar mais à vontade ao tirar<n>fotos.",
             "choice_data_list": [
                 "Treine seu corpo para ganhar confiança!",
                 "Pratique sorrir na frente do espelho!"
@@ -55,11 +56,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Eu não gosto de ser o centro\ndas<n>atenções... Tenho muita\ndificuldade<n>em sorrir naturalmente\npara<n>entrevistas e coisas do tipo."
+            "text": "Eu não gosto de ser o centro das<n>atenções...\nTenho muita dificuldade em<n>sorrir\nnaturalmente para entrevistas e<n>coisas do tipo."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Mas eu realmente quero ser capaz<n>de\nsorrir com confiança diante da<n>câmera.",
+            "text": "Mas eu realmente quero ser capaz de<n>\nsorrir com confiança diante da câmera.",
             "choice_data_list": [
                 "Treine seu corpo para ganhar confiança!",
                 "Pratique sorrir na frente do espelho!"
@@ -75,19 +76,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hmmm... Será que é só isso mesmo?<n>\nSerá que isso vai me ajudar a\nsorrir<n>de forma mais natural?"
+            "text": "Hmmm... Será que é só isso mesmo? Será<n>que\nisso vai me ajudar a sorrir de forma<n>mais natural?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "...Vou tentar. Vou usar o que você<n>disse\nquando eu treinar também.<n>Obrigada."
+            "text": "...Vou tentar. Vou usar o que você disse<n>\nquando eu treinar também. Obrigada."
         },
         {
             "name": "Monólogo",
-            "text": "E com isso, Mejiro Dober vai<n>embora."
+            "text": "E com isso, Mejiro Dober vai embora."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Será que vou mesmo conseguir\nsorrir<n>naturalmente se eu tiver\nmais<n>confiança em mim mesma..."
+            "text": "Será que vou mesmo conseguir\nsorrir<n>naturalmente se eu tiver\nmais confiança<n>em mim mesma..."
         },
         {
             "name": "Mejiro Dober",
@@ -99,7 +100,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Sorrir na frente de um espelho?\nMas<n>isso parece tão vergonhoso..."
+            "text": "Sorrir na frente de um espelho?\nMas isso<n>parece tão vergonhoso..."
         },
         {
             "name": "Mejiro Dober",

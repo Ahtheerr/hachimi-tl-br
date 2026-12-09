@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Grass Wonder",
-            "text": "That was unfortunate...\nBut please<n>don't worry.",
+            "text": "That was unfortunate... But please don't<n>worry.",
             "choice_data_list": [
                 "I'm going to try again!"
             ]
@@ -13,7 +14,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Remember this agony and use it\nto<n>fuel your next attempt later on."
+            "text": "Remember this agony and use it\nto fuel<n>your next attempt later on."
         },
         {
             "name": "Monólogo",

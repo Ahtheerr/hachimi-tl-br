@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Vodka",
@@ -6,19 +7,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "<i>Wham! Wham!</i> Vodka soca o chão<n>com os punhos.\nEla não conseguiu<n>derrotar Daiwa Scarlet."
+            "text": "<i>Wham! Wham!</i> Vodka soca o\nchão com<n>os punhos. Ela não\nconseguiu derrotar<n>Daiwa Scarlet."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Minha nossa, coitadinha. Seu\nrosto<n>está vermelho vivo."
+            "text": "Minha nossa, coitadinha. Seu\nrosto está<n>vermelho vivo."
         },
         {
             "name": "Vodka",
-            "text": "Scarlet! Quando foi que\nvocê ficou tão<n>rápida?!"
+            "text": "Scarlet! Quando foi que você ficou tão<n>rápida?!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hmph. Não sou mais a mesma<n>\npessoa de antes da minha estreia."
+            "text": "Hmph. Não sou mais a mesma\npessoa de<n>antes da minha estreia."
         },
         {
             "name": "Daiwa Scarlet",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "A Twinkle Series não é um\nparquinho.<n>Estou aqui por uma\ncoisa só — ficar<n>ainda mais forte!"
+            "text": "A Twinkle Series não é um parquinho.<n>Estou\naqui por uma coisa só — ficar<n>ainda mais forte!"
         },
         {
             "name": "Vodka",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Muito bem. Vejo você no Oka Sho.<n>Mas\nalgo me diz que as coisas não<n>vão mudar."
+            "text": "Muito bem. Vejo você no Oka Sho. Mas<n>\nalgo me diz que as coisas não vão<n>mudar."
         },
         {
             "name": "Vodka",
@@ -46,15 +47,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vodka perde a paciência\ne sai<n>andando frustrada."
+            "text": "Vodka perde a paciência\ne sai andando<n>frustrada."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hum... A Vodka está correndo\num<n>pouco diferente?"
+            "text": "Hum... A Vodka está correndo\num pouco<n>diferente?"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O estilo dela continua cheio de<n>brechas como\nsempre, mas parece<n>mais intimidador agora..."
+            "text": "O estilo dela continua cheio de brechas<n>como\nsempre, mas parece mais<n>intimidador agora..."
         },
         {
             "name": "Daiwa Scarlet",
@@ -66,11 +67,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Desde o início de sua carreira, Vodka<n>\nvem mirando corridas G1 sem<n>hesitar."
+            "text": "Desde o início de sua carreira, Vodka<n>\nvem mirando corridas G1 sem hesitar."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que os resultados de forçar<n>\nseus limites estão começando a<n>\naparecer no jeito que ela corre."
+            "text": "Parece que os resultados de forçar\nseus<n>limites estão começando a\naparecer no<n>jeito que ela corre."
         },
         {
             "name": "Daiwa Scarlet",
@@ -78,7 +79,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Quando ela mencionou a G1 no ano<n>\npassado, achei que estivesse sendo<n>\nidiota de novo, mas parece que\nhavia<n>algum método naquela loucura."
+            "text": "Quando ela mencionou a G1 no ano<n>\npassado, achei que estivesse sendo<n>\nidiota de novo, mas parece que havia<n>\nalgum método naquela loucura."
         },
         {
             "name": "Daiwa Scarlet",
@@ -86,11 +87,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "...Muito bem, então. Vou ter\nque ver<n>até onde ela chegou.\nA próxima<n>corrida é pra valer."
+            "text": "...Muito bem, então. Vou ter que ver até<n>onde\nela chegou. A próxima corrida é<n>pra valer."
         },
         {
             "name": "Monólogo",
-            "text": "As palavras de Daiwa Scarlet não<n>\nsão só uma simples promessa, mas<n>\numa declaração de guerra completa."
+            "text": "As palavras de Daiwa Scarlet não\nsão só<n>uma simples promessa, mas\numa<n>declaração de guerra completa."
         },
         {
             "name": "Vodka",
@@ -98,11 +99,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Ela mostrou a verdadeira natureza<n>dela\nagora. Isso tá ficando<n>interessante."
+            "text": "Ela mostrou a verdadeira natureza dela<n>\nagora. Isso tá ficando interessante."
         },
         {
             "name": "Vodka",
-            "text": "Então, Treinador, sobre minha<n>próxima\ncorrida... Vou correr o Oka<n>Sho, né?",
+            "text": "Então, Treinador, sobre minha próxima<n>\ncorrida... Vou correr o Oka Sho, né?",
             "choice_data_list": [
                 "Não é tão simples assim.",
                 "Não é tão simples assim."
@@ -114,11 +115,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Explico que a rota da Tríplice Coroa e<n>a\nrota da Tiara cobrem corridas<n>diferentes."
+            "text": "Explico que a rota da Tríplice Coroa e a<n>\nrota da Tiara cobrem corridas<n>diferentes."
         },
         {
             "name": "Monólogo",
-            "text": "O Oka Sho inicia a Tiara, então as<n>\ncorredoras geralmente seguem para<n>\no Japanese Oaks e o Shuka Sho.",
+            "text": "O Oka Sho inicia a Tiara, então as<n>\ncorredoras geralmente seguem para\no<n>Japanese Oaks e o Shuka Sho.",
             "color_text_info_list": [
                 "Japanese Oaks",
                 "Shuka Sho"
@@ -126,14 +127,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "O Derby Japonês, por outro lado, faz<n>\nparte da Tríplice Coroa. Vodka terá<n>\nque desistir dele se escolher a Tiara.",
+            "text": "O Derby Japonês, por outro lado, faz<n>\nparte da Tríplice Coroa. Vodka terá\nque<n>desistir dele se escolher a Tiara.",
             "color_text_info_list": [
                 "Derby Japonês"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Então se eu correr o Oka Sho,\nnão<n>posso correr o Derby?!",
+            "text": "Então se eu correr o Oka Sho,\nnão posso<n>correr o Derby?!",
             "choice_data_list": [
                 "Não é impossível, mas não é comum.",
                 "Não é impossível, mas não é comum."
@@ -141,7 +142,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tanto a Tríplice Coroa quanto a Tiara<n>só\npodem ser tentadas uma vez. Se<n>Vodka\nficar trocando de rota, perde a<n>chance\nde conquistar qualquer um<n>dos títulos."
+            "text": "Tanto a Tríplice Coroa quanto a Tiara só<n>\npodem ser tentadas uma vez. Se Vodka<n>\nficar trocando de rota, perde a chance<n>\nde conquistar qualquer um dos títulos."
         },
         {
             "name": "Vodka",
@@ -149,7 +150,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Se eu quiser correr com a Scarlet\nnas<n>Clássicas agora que ela\nficou mais<n>forte, isso quer dizer\nque tenho que<n>desistir do Derby?"
+            "text": "Se eu quiser correr com a Scarlet nas<n>Clássicas\nagora que ela ficou mais forte,<n>isso quer\ndizer que tenho que desistir do<n>Derby?"
         },
         {
             "name": "Vodka",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Vodka",
-            "text": "E se eu correr as seis corridas e<n>\nvencer a Tríplice Coroa <i>e</i> a Tiara?!",
+            "text": "E se eu correr as seis corridas e\nvencer a<n>Tríplice Coroa <i>e</i> a Tiara?!",
             "choice_data_list": [
                 "...Sem chance."
             ]
@@ -172,15 +173,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "É uma grande decisão. Fazer a rota<n>da\nTiara e correr contra sua rival, ou<n>fazer a\nTríplice Coroa Clássica e<n>correr no Derby."
+            "text": "É uma grande decisão. Fazer a rota da<n>\nTiara e correr contra sua rival, ou fazer a<n>\nTríplice Coroa Clássica e correr no<n>Derby."
         },
         {
             "name": "Monólogo",
-            "text": "Não existe escolha correta, mas<n>Vodka e\neu precisamos tomar essa<n>decisão juntos."
+            "text": "Não existe escolha correta, mas Vodka<n>e\neu precisamos tomar essa decisão<n>juntos."
         },
         {
             "name": "Vodka",
-            "text": "Treinador, acho que tive\numa ideia.<n>Quer ouvir?"
+            "text": "Treinador, acho que tive uma ideia.<n>Quer ouvir?"
         },
         {
             "name": "Vodka",
@@ -188,7 +189,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Mas ela tá correndo diferente\nagora.<n>Não é mais só papo.\nSinto potencial<n>de verdade ali."
+            "text": "Mas ela tá correndo diferente agora.<n>Não é\nmais só papo. Sinto potencial de<n>verdade ali."
         },
         {
             "name": "Vodka",
@@ -196,7 +197,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Que tal ir do Oka Sho para o Derby<n>Japonês?\nÉ isso que sinto que<n>preciso fazer.",
+            "text": "Que tal ir do Oka Sho para o Derby<n>\nJaponês? É isso que sinto que preciso<n>fazer.",
             "choice_data_list": [
                 "E você está bem em abrir mão\nda Tríplice Coroa e da Tiara?"
             ]
@@ -225,19 +226,19 @@
         },
         {
             "name": "Vodka",
-            "text": "Então vamos decidir os próximos<n>\npassos depois do Oka Sho, hein?"
+            "text": "Então vamos decidir os próximos\npassos<n>depois do Oka Sho, hein?"
         },
         {
             "name": "Vodka",
-            "text": "Beleza. Vamos fazer isso. Sei que\nnão<n>é algo pra levar na brincadeira."
+            "text": "Beleza. Vamos fazer isso. Sei que\nnão é<n>algo pra levar na brincadeira."
         },
         {
             "name": "Vodka",
-            "text": "Mas não tem como eu simplesmente<n>\nterminar com uma derrota. Primeiro,<n>\nvou encarar a Scarlet no Oka Sho!"
+            "text": "Mas não tem como eu simplesmente<n>\nterminar com uma derrota. Primeiro,\nvou<n>encarar a Scarlet no Oka Sho!"
         },
         {
             "name": "Monólogo",
-            "text": "Decidimos esperar por enquanto<n>antes\nde escolher o caminho adiante.<n>Tudo\ndepende dos resultados do Oka<n>Sho,\nassim como da determinação<n>dela depois."
+            "text": "Decidimos esperar por enquanto antes<n>\nde escolher o caminho adiante. Tudo<n>\ndepende dos resultados do Oka Sho,<n>\nassim como da determinação dela<n>depois."
         }
     ]
 }

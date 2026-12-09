@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Air Groove deu o seu melhor na<n>Osaka\nHai. Depois, na sala de<n>espera..."
+            "text": "Air Groove deu o seu melhor na Osaka<n>\nHai. Depois, na sala de espera..."
         },
         {
             "name": "Air Groove",
-            "text": "Esta corrida foi mais um passo\nrumo<n>a enfrentar Suzuka. A questão\né:<n>onde ela correrá a seguir?"
+            "text": "Esta corrida foi mais um passo rumo a<n>enfrentar\nSuzuka. A questão é: onde ela<n>correrá a seguir?"
         },
         {
             "name": "Monólogo",
-            "text": "Alguém com o talento de Silence<n>\nSuzuka provavelmente correrá na...",
+            "text": "Alguém com o talento de Silence\nSuzuka<n>provavelmente correrá na...",
             "choice_data_list": [
                 "A Takarazuka Kinen.",
                 "A Takarazuka Kinen."
@@ -20,7 +21,7 @@
             "name": "Air Groove",
             "text": "Concordo. Não tenho a menor dúvida<n>de\nque é lá que ela escolherá correr a<n>seguir.",
             "choice_data_list": [
-                "Nós nos sairemos ainda melhor\nna Takarazuka Kinen do que hoje."
+                "Nós nos sairemos ainda melhor na\nTakarazuka Kinen do que hoje."
             ],
             "color_text_info_list": [
                 "★★★"
@@ -40,7 +41,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove começa a arrumar suas<n>\ncoisas, mas algo parece estranho<n>nela..."
+            "text": "Air Groove começa a arrumar suas<n>\ncoisas, mas algo parece estranho nela..."
         }
     ]
 }

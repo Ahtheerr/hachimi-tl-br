@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,19 +11,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como esperado, parece\nhaver um<n>grupo de repórteres\nreunidos.<n>Olhando mais de perto..."
+            "text": "Como esperado, parece haver um grupo<n>de\nrepórteres reunidos. Olhando mais<n>de perto..."
         },
         {
             "name": "Reporter A",
-            "text": "Sua última atuação foi\nsimplesmente<n>fantástica!"
+            "text": "Sua última atuação foi simplesmente<n>fantástica!"
         },
         {
             "name": "Reporter B",
-            "text": "Uma exibição absolutamente<n>magnífica!\nEspecialmente numa<n>situação como aquela, em\nque você<n>nem poderia imaginar que venceria!"
+            "text": "Uma exibição absolutamente magnífica!<n>\nEspecialmente numa situação como<n>aquela, em\nque você nem poderia<n>imaginar que venceria!"
         },
         {
             "name": "Air Groove",
-            "text": "Como assim, eu não poderia\nimaginar<n>que venceria? Não existe\ncorrida<n>assim neste mundo."
+            "text": "Como assim, eu não poderia imaginar<n>que\nvenceria? Não existe corrida assim<n>neste mundo."
         },
         {
             "name": "Air Groove",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "As perguntas de hoje acabaram?\nSe<n>sim, vou me retirar. Isso está<n>\ntomando meu tempo de treinamento."
+            "text": "As perguntas de hoje acabaram?\nSe sim,<n>vou me retirar. Isso está\ntomando meu<n>tempo de treinamento."
         },
         {
             "name": "Reporter B",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove teve desempenhos<n>\nexcepcionais em diversas corridas<n>G1.",
+            "text": "Air Groove teve desempenhos<n>\nexcepcionais em diversas corridas G1.",
             "choice_data_list": [
                 "Nós também não vamos recuar.",
                 "Nós também não vamos recuar."
@@ -61,7 +62,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Pode apostar! Não vou deixar<n>ninguém ficar\nno meu caminho para<n>me tornar a Umamusume\ndo Ano —<n>nem mesmo minhas amigas!"
+            "text": "Pode apostar! Não vou deixar ninguém<n>ficar\nno meu caminho para me tornar a<n>Umamusume\ndo Ano — nem mesmo<n>minhas amigas!"
         },
         {
             "name": "Taiki Shuttle",
@@ -72,11 +73,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Olha só quem apareceu! Howdy,<n>Suzuka!"
+            "text": "Olha só quem apareceu! Howdy, Suzuka!"
         },
         {
             "name": "Monólogo",
-            "text": "Taiki perde a concentração<n>imediatamente,\ne sou obrigado a<n>correr atrás dela."
+            "text": "Taiki perde a concentração<n>imediatamente,\ne sou obrigado a correr<n>atrás dela."
         },
         {
             "name": "Taiki Shuttle",
@@ -88,15 +89,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você vai correr no Mile<n>Championship, não é?"
+            "text": "Você vai correr no Mile Championship,<n>não é?"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Pode apostar! É a única corrida\nem<n>que posso competir de igual\npara<n>igual com as veteranas!"
+            "text": "Pode apostar! É a única corrida em que<n>posso\ncompetir de igual para igual com<n>as veteranas!"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Então, infelizmente, não\nposso treinar<n>com você."
+            "text": "Então, infelizmente, não posso treinar<n>com você."
         },
         {
             "name": "Taiki Shuttle",
@@ -104,11 +105,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Bem, decidi participar do Mile<n>\nChampionship também..."
+            "text": "Bem, decidi participar do\nMile<n>Championship também..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Não acredito! Sério?! Você\ntambém vai<n>estar lá?!"
+            "text": "Não acredito! Sério?! Você também vai<n>estar lá?!"
         },
         {
             "name": "Silence Suzuka",
@@ -116,7 +117,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Veja bem, tenho repensado\na<n>maneira como corro."
+            "text": "Veja bem, tenho repensado\na maneira<n>como corro."
         },
         {
             "name": "Taiki Shuttle",
@@ -128,27 +129,27 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pensando bem, Silence Suzuka<n>\nconseguiu vencer Air Groove usando<n>\nseu estilo de corrida de escapada."
+            "text": "Pensando bem, Silence Suzuka<n>\nconseguiu vencer Air Groove usando\nseu<n>estilo de corrida de escapada."
         },
         {
             "name": "Monólogo",
-            "text": "Talvez essa seja uma das coisas<n>que\nela descobriu durante sua<n>jornada."
+            "text": "Talvez essa seja uma das coisas que\nela<n>descobriu durante sua jornada."
         },
         {
             "name": "Silence Suzuka",
-            "text": "...Estou quase lá. Sinto que só\npreciso<n>de mais um pouco para\nconseguir<n>alcançar esse objetivo."
+            "text": "...Estou quase lá. Sinto que só preciso de<n>mais\num pouco para conseguir alcançar<n>esse objetivo."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Desta vez, quero experimentar o<n>\nritmo acelerado de uma corrida de<n>\ncurta distância no Mile Championship."
+            "text": "Desta vez, quero experimentar o\nritmo<n>acelerado de uma corrida de\ncurta<n>distância no Mile Championship."
         },
         {
             "name": "Monólogo",
-            "text": "Estou começando a entender a<n>\nmaneira de pensar de Silence Suzuka."
+            "text": "Estou começando a entender a\nmaneira<n>de pensar de Silence Suzuka."
         },
         {
             "name": "Monólogo",
-            "text": "De qualquer forma, não temos<n>\nescolha a não ser tomar cuidado.",
+            "text": "De qualquer forma, não temos\nescolha a<n>não ser tomar cuidado.",
             "choice_data_list": [
                 "As veteranas não são suas únicas rivais.",
                 "As veteranas não são suas únicas rivais."
@@ -164,11 +165,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Uhuu, agora estou cheia de energia!<n>Vamos\naproveitar esse entusiasmo<n>no treino!"
+            "text": "Uhuu, agora estou cheia de energia!<n>Vamos\naproveitar esse entusiasmo no<n>treino!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Está pronta, Suzuka? Hora de dar<n>\numa volta em velocidade máxima!"
+            "text": "Está pronta, Suzuka? Hora de dar\numa<n>volta em velocidade máxima!"
         },
         {
             "name": "Silence Suzuka",
@@ -176,11 +177,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Calma, Taiki. Você estava me<n>\nouvindo? Eu disse que não\nposso<n>treinar com minhas rivais..."
+            "text": "Calma, Taiki. Você estava me ouvindo?<n>Eu\ndisse que não posso treinar com<n>minhas rivais..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah, esquece isso! Vamos correr,<n>Suzuka!"
+            "text": "Ah, esquece isso! Vamos correr, Suzuka!"
         },
         {
             "name": "Silence Suzuka",
@@ -188,7 +189,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, descobrimos que\nSilence<n>Suzuka competirá no Mile<n>\nChampionship junto com Taiki<n>Shuttle."
+            "text": "E assim, descobrimos que Silence<n>\nSuzuka competirá no Mile<n>\nChampionship junto com Taiki Shuttle."
         }
     ]
 }

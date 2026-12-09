@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto passeava com a<n>Seiun Sky..."
+            "text": "Um dia, enquanto passeava com a Seiun<n>Sky..."
         },
         {
             "name": "Seiun Sky",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "E aí? Te deu vontade de pescar<n>agora?",
+            "text": "E aí? Te deu vontade de pescar agora?",
             "choice_data_list": [
                 "Ahm, acho que sim?"
             ]
@@ -36,7 +37,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela olha na direção de uma máquina<n>de garra\ncheia de pelúcias de<n>Umamusume. Será que..."
+            "text": "Ela olha na direção de uma máquina de<n>garra\ncheia de pelúcias de Umamusume.<n>Será que..."
         },
         {
             "name": "Seiun Sky",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Quase sinto ela puxando meus<n>cordões\ncomo algum tipo de<n>marionetista.\nMas eu sou o treinador<n>dela, então...",
+            "text": "Quase sinto ela puxando meus cordões<n>\ncomo algum tipo de marionetista.\nMas<n>eu sou o treinador dela, então...",
             "choice_data_list": [
                 "V-Vou fazer o meu melhor!"
             ]

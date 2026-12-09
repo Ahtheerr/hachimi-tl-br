@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -13,15 +14,15 @@
         },
         {
             "name": "Super Creek",
-            "text": "É que, hum... minha pele\nestá irritada<n>no momento."
+            "text": "É que, hum... minha pele\nestá irritada no<n>momento."
         },
         {
             "name": "Super Creek",
-            "text": "Ultimamente, bastante gente tem me<n>pedido\npara lavar e limpar um monte<n>de coisas..."
+            "text": "Ultimamente, bastante gente tem me<n>pedido\npara lavar e limpar um monte de<n>coisas..."
         },
         {
             "name": "Super Creek",
-            "text": "E acho que ando ocupada demais<n>\npara cuidar direito da pele.",
+            "text": "E acho que ando ocupada demais\npara<n>cuidar direito da pele.",
             "choice_data_list": [
                 "Você está bem? Está doendo?",
                 "Você está bem? Está doendo?"
@@ -29,11 +30,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "E-eu pedi para não olhar!\nQue<n>Treinador malvado!"
+            "text": "E-eu pedi para não olhar!\nQue Treinador<n>malvado!"
         },
         {
             "name": "Monólogo",
-            "text": "Tento verificar como ela está, mas<n>\nacabo levando uma bronca. Ela<n>afasta\nmeu rosto com a mão, então<n>fico\nolhando pela janela por um<n>tempo..."
+            "text": "Tento verificar como ela está, mas<n>\nacabo levando uma bronca. Ela afasta<n>\nmeu rosto com a mão, então fico<n>\nolhando pela janela por um tempo..."
         }
     ]
 }

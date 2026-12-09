@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Enquanto ando pelo distrito<n>comercial..."
+            "text": "Enquanto ando pelo distrito comercial..."
         },
         {
             "name": "Monólogo",
-            "text": "Percebo Rice Shower regando\nflores<n>em uma floricultura."
+            "text": "Percebo Rice Shower regando\nflores em<n>uma floricultura."
         },
         {
             "name": "Rice Shower",
-            "text": "Um pouco para você, e para\nvocê...<n>Ufa. Isso deve bastar."
+            "text": "Um pouco para você, e para\nvocê... Ufa.<n>Isso deve bastar."
         },
         {
             "name": "Rice Shower",
@@ -21,11 +22,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, é tudo minha culpa... Eu derrubei<n>um\nvaso de flor sem querer, e o<n>gerente da\nloja tropeçou nele e<n>torceu o tornozelo..."
+            "text": "Ah, é tudo minha culpa... Eu derrubei um<n>\nvaso de flor sem querer, e o gerente da<n>\nloja tropeçou nele e torceu o<n>tornozelo..."
         },
         {
             "name": "Rice Shower",
-            "text": "Estou ajudando hoje como um<n>pedido de\ndesculpas. Só espero não<n>piorar as coisas...",
+            "text": "Estou ajudando hoje como um pedido<n>de\ndesculpas. Só espero não piorar as<n>coisas...",
             "choice_data_list": [
                 "Quer que eu ajude a regar as flores?",
                 "Quer que eu traga mais flores lá do fundo?"
@@ -37,15 +38,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "As flores daqui não são<n>simplesmente lindas?\nAcho que as<n>rosas são especialmente bonitas!"
+            "text": "As flores daqui não são simplesmente<n>lindas?\nAcho que as rosas são<n>especialmente bonitas!"
         },
         {
             "name": "Rice Shower",
-            "text": "E quando você as rega, as pétalas<n>\nbrilham como diamantes... Não<n>consigo\nevitar ficar hipnotizada por<n>elas."
+            "text": "E quando você as rega, as pétalas<n>\nbrilham como diamantes... Não consigo<n>\nevitar ficar hipnotizada por elas."
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower e eu conversamos<n>alegremente\nenquanto regamos as<n>flores na loja."
+            "text": "Rice Shower e eu conversamos<n>alegremente\nenquanto regamos as flores<n>na loja."
         },
         {
             "name": "Rice Shower",
@@ -53,11 +54,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Essas flores são tão lindas... Eu me<n>\npergunto se teríamos mais clientes se<n>\nexibíssemos um monte delas na<n>frente? Ehehe!"
+            "text": "Essas flores são tão lindas... Eu me<n>pergunto\nse teríamos mais clientes se<n>exibíssemos\num monte delas na frente?<n>Ehehe!"
         },
         {
             "name": "Monólogo",
-            "text": "Finalmente termino de repor o<n>estoque.\nFoi mais difícil do que eu<n>esperava."
+            "text": "Finalmente termino de repor o estoque.<n>\nFoi mais difícil do que eu esperava."
         }
     ]
 }

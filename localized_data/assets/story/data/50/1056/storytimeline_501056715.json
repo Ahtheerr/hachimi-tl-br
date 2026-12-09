@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Matikanefukukitaru",
-            "text": "Agora, que o Treinamento acabou,\né<n>hora daquela recompensa\nespecial...<n>Por favorzinho!",
+            "text": "Agora, que o Treinamento acabou, é<n>hora\ndaquela recompensa especial... Por<n>favorzinho!",
             "choice_data_list": [
                 "Que recompensa mesmo?"
             ]
@@ -21,11 +22,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Espera... Será que isso significa que a<n>\nTaiki é o \"Shuttle\" que traz os<n>brilhos?!"
+            "text": "Espera... Será que isso significa que a<n>\nTaiki é o \"Shuttle\" que traz os brilhos?!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Oho! Então cê tá querendo um brilho,<n>\né? Pois eu tenho a coisa perfeita!"
+            "text": "Oho! Então cê tá querendo um brilho,\né?<n>Pois eu tenho a coisa perfeita!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -33,11 +34,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Vem correr em dupla comigo! Sua<n>\npele vai ficar brilhando de tanto suor<n>\nque eu vou fazer você derramar! ♪"
+            "text": "Vem correr em dupla comigo! Sua\npele<n>vai ficar brilhando de tanto suor\nque eu<n>vou fazer você derramar! ♪"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Você quer que a gente faça uma<n>corrida\nem dupla? Bom, acho que<n>esse é um\njeito de conseguir um<n>monte de brilhos..."
+            "text": "Você quer que a gente faça uma corrida<n>\nem dupla? Bom, acho que esse é um<n>\njeito de conseguir um monte de brilhos..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "O que eu faço? Corro com a Taiki... ou<n>\nvocê tem alguma recompensa pra<n>mim?",
+            "text": "O que eu faço? Corro com a Taiki... ou<n>\nvocê tem alguma recompensa pra mim?",
             "choice_data_list": [
                 "Pode correr!",
                 "Acho que posso preparar alguma coisa..."
@@ -53,7 +54,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Aaaah! Eu já tinha um<n>pressentimento\nde que você ia dizer<n>isso!"
+            "text": "Aaaah! Eu já tinha um pressentimento\nde<n>que você ia dizer isso!"
         },
         {
             "name": "Taiki Shuttle",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Isso! Afinal, eu me esforcei muuito<n>\nhoje! Então, qual é a recompensa<n>\nbrilhante que você preparou pra mim?<n>♪"
+            "text": "Isso! Afinal, eu me esforcei muuito\nhoje!<n>Então, qual é a recompensa\nbrilhante<n>que você preparou pra mim? ♪"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ora, espera só um minutinho! Você<n>não disse\nque ia \"encher a Taiki<n>Shuttle de brilhos\"?!"
+            "text": "Ora, espera só um minutinho! Você não<n>disse\nque ia \"encher a Taiki Shuttle de<n>brilhos\"?!"
         },
         {
             "name": "Monólogo",
-            "text": "Acabo correspondendo às<n>\nexpectativas das duas, dando a elas<n>\nduas latas de suco bem brilhantes."
+            "text": "Acabo correspondendo às\nexpectativas<n>das duas, dando a elas\nduas latas de<n>suco bem brilhantes."
         }
     ]
 }

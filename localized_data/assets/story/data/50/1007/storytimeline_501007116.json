@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Esse negócio todo de Livro dos<n>Segredos\ne as pistas que<n>supostamente levam\nao Éden são um<n>mistério completo."
+            "text": "Esse negócio todo de Livro dos<n>Segredos\ne as pistas que supostamente<n>levam\nao Éden são um mistério<n>completo."
         },
         {
             "name": "Monólogo",
@@ -10,26 +11,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seja como for, eles estão fazendo<n>um\nótimo trabalho em deixá-la<n>animada.",
+            "text": "Seja como for, eles estão fazendo um<n>\nótimo trabalho em deixá-la animada.",
             "choice_data_list": [
                 "(Eu deveria entrar na onda e\nrealmente maximizar os ganhos aqui!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "É hora de treinar para a próxima<n>corrida."
+            "text": "É hora de treinar para a próxima corrida."
         },
         {
             "name": "Monólogo",
-            "text": "...Mas a Gold Ship não tá na\npista.<n>Parece que vou ter que ir\nem outra<n>caça ao ganso por ela."
+            "text": "...Mas a Gold Ship não tá na pista.<n>Parece que\nvou ter que ir em outra caça<n>ao ganso por ela."
         },
         {
             "name": "Monólogo",
-            "text": "Eu ando por toda a academia e, por<n>fim,\nacabo no telhado do prédio da<n>escola."
+            "text": "Eu ando por toda a academia e, por fim,<n>\nacabo no telhado do prédio da escola."
         },
         {
             "name": "Gold Ship",
-            "text": "É estranho. A gente já teve um<n>\nmonte de lutas acaloradas antes..."
+            "text": "É estranho. A gente já teve um\nmonte de<n>lutas acaloradas antes..."
         },
         {
             "name": "Gold Ship",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Uma vozinha na minha cabeça\ntá me<n>dizendo que eu <i>tenho</i> que\nte derrotar<n>não importa o quê."
+            "text": "Uma vozinha na minha cabeça tá me<n>dizendo\nque eu <i>tenho</i> que te derrotar<n>não importa o quê."
         },
         {
             "name": "Gold Ship",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Heh. Não sei do que se trata essa<n>porcaria\nde \"Éden\", mas você chamou<n>a minha atenção."
+            "text": "Heh. Não sei do que se trata essa<n>porcaria de\n\"Éden\", mas você chamou a<n>minha atenção."
         },
         {
             "name": "Nakayama Festa",
@@ -53,26 +54,26 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Bom, então vamos bater enquanto o<n>\nferro tá quente e começar agora<n>mesmo!"
+            "text": "Bom, então vamos bater enquanto o<n>\nferro tá quente e começar agora mesmo!"
         },
         {
             "name": "Gold Ship",
-            "text": "Hora perfeita, Treinador! Você\npode<n>ser nossa testemunha!",
+            "text": "Hora perfeita, Treinador! Você\npode ser<n>nossa testemunha!",
             "choice_data_list": [
                 "Hã?"
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "A corrida começou! Tenta<n>acompanhar\nos meus rastros,<n>molenga!"
+            "text": "A corrida começou! Tenta\nacompanhar<n>os meus rastros, molenga!"
         },
         {
             "name": "Monólogo",
-            "text": "As duas desafiantes decolam, me<n>\ndeixando para correr atrás delas o<n>mais\nrápido que minhas pernas<n>aguentam."
+            "text": "As duas desafiantes decolam, me<n>\ndeixando para correr atrás delas o mais<n>\nrápido que minhas pernas aguentam."
         },
         {
             "name": "Gold Ship",
-            "text": "Vamos começar as coisas<n>apimentadas!\nUma batalha clássica<n>de quem aguenta\no calor. Traga as<n>mercadorias, El!"
+            "text": "Vamos começar as coisas apimentadas!<n>\nUma batalha clássica de quem aguenta<n>\no calor. Traga as mercadorias, El!"
         },
         {
             "name": "El Condor Pasa",
@@ -80,11 +81,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Dois sanduíches especiais pingando<n>\nmolho de pimenta habanero! Eles<n>\nestão extra picantes, como pedido!"
+            "text": "Dois sanduíches especiais pingando<n>\nmolho de pimenta habanero! Eles\nestão<n>extra picantes, como pedido!"
         },
         {
             "name": "Nakayama Festa",
-            "text": "Pera aí, esse \"sanduíche\" tá<n>\ncompletamente vermelho... Parece\naté<n>assassinato na torrada!"
+            "text": "Pera aí, esse \"sanduíche\" tá<n>completamente\nvermelho... Parece até<n>assassinato na torrada!"
         },
         {
             "name": "Gold Ship",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Ngh! Isso não é brincadeira!\nMinha<n>boca tá pegando fogo!"
+            "text": "Ngh! Isso não é brincadeira!\nMinha boca<n>tá pegando fogo!"
         },
         {
             "name": "Gold Ship",
@@ -100,7 +101,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Bueno! Vocês duas comeram tudo<n>\nsem sobrar nem uma migalha\nnos<n>pratos! Isso é um empate!"
+            "text": "Bueno! Vocês duas comeram tudo sem<n>sobrar\nnem uma migalha nos pratos! Isso<n>é um empate!"
         },
         {
             "name": "Gold Ship",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Beleza. Vamos fazer uns ganhos!\nO<n>desafio de vocês é fazer cem<n>\nabdominais em um minuto! Vamos<n>lááá!"
+            "text": "Beleza. Vamos fazer uns ganhos!\nO<n>desafio de vocês é fazer cem<n>\nabdominais em um minuto! Vamos lááá!"
         },
         {
             "name": "Nakayama Festa",
@@ -120,19 +121,19 @@
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Arf... Arf...</i> Você fica reclamando,\nmas<n>a gente conseguiu... <i>Aaaaarf!</i>"
+            "text": "<i>Arf... Arf...</i> Você fica reclamando,\nmas a<n>gente conseguiu... <i>Aaaaarf!</i>"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Muito bem! Deu exatos cem<n>\nabdominais! É um empate!"
+            "text": "Muito bem! Deu exatos cem\nabdominais!<n>É um empate!"
         },
         {
             "name": "Nakayama Festa",
-            "text": "...Tá lotado aqui. Você realmente<n>aumentou a\nescala do que quer que<n>seja essa competição."
+            "text": "...Tá lotado aqui. Você realmente<n>aumentou a\nescala do que quer que seja<n>essa competição."
         },
         {
             "name": "Gold Ship",
-            "text": "Claro! As nossas habilidades de<n>\nestátua vão deixar os manequins<n>\nprofissionais de shopping no chinelo!"
+            "text": "Claro! As nossas habilidades de\nestátua<n>vão deixar os manequins\nprofissionais<n>de shopping no chinelo!"
         },
         {
             "name": "Nakayama Festa",
@@ -140,11 +141,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Beleza, Bamboo! Faça jus ao seu<n>título\nde líder do comitê de disciplina e<n>fique\nde olho na gente com toda a<n>disciplina!"
+            "text": "Beleza, Bamboo! Faça jus ao seu título<n>\nde líder do comitê de disciplina e fique<n>\nde olho na gente com toda a disciplina!"
         },
         {
             "name": "Bamboo Memory",
-            "text": "Pode contar comigo! Meus olhos<n>\nestão abertos para qualquer<n>\nmovimento! Preparadas? Comecem!"
+            "text": "Pode contar comigo! Meus olhos\nestão<n>abertos para qualquer\nmovimento!<n>Preparadas? Comecem!"
         },
         {
             "name": "Nakayama Festa",
@@ -180,7 +181,7 @@
         },
         {
             "name": "Umamusume Transeunte B",
-            "text": "É, são sim. O que elas tão\nfazendo?<n>Tão estranho..."
+            "text": "É, são sim. O que elas tão\nfazendo? Tão<n>estranho..."
         },
         {
             "name": "Nakayama Festa",
@@ -196,19 +197,19 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Aí sim! Eu ganhei, eu\nganhei! A vitória<n>é minha!"
+            "text": "Aí sim! Eu ganhei, eu ganhei! A vitória é<n>minha!"
         },
         {
             "name": "Nakayama Festa",
-            "text": "Você me pegou, Golshi! Você me<n>\npuxou direto pro seu campo de jogo."
+            "text": "Você me pegou, Golshi! Você me\npuxou<n>direto pro seu campo de jogo."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Mas por mais ridículos que os seus<n>desafios\nfossem, uma vitória é uma<n>vitória! Não sou\ntão mesquinha a<n>ponto de discutir isso."
+            "text": "Mas por mais ridículos que os seus<n>desafios\nfossem, uma vitória é uma<n>vitória! Não sou\ntão mesquinha a ponto<n>de discutir isso."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Mas vou te dizer uma coisa: da<n>próxima\nvez que a gente se enfrentar,<n>vai ser\nno meu território, e eu vou te<n>esmagar!"
+            "text": "Mas vou te dizer uma coisa: da próxima<n>\nvez que a gente se enfrentar, vai ser\nno<n>meu território, e eu vou te esmagar!"
         },
         {
             "name": "Gold Ship",
@@ -216,7 +217,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship vs. Nakayama\nFesta:<n>vitória! (Continua...)",
+            "text": "Gold Ship vs. Nakayama\nFesta: vitória!<n>(Continua...)",
             "color_text_info_list": [
                 "Nakayama Festa"
             ]
@@ -227,15 +228,15 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Ufa, tô completamente sem energia.<n>\nTô tão frita que sou praticamente<n>\ncarvão carbonizado, tipo guiozas<n>\nesquecidos no fogão quente a noite<n>toda."
+            "text": "Ufa, tô completamente sem energia.\nTô<n>tão frita que sou praticamente\ncarvão<n>carbonizado, tipo guiozas\nesquecidos<n>no fogão quente a noite toda."
         },
         {
             "name": "Gold Ship",
-            "text": "Dito isso, eu venci <i>a</i> Nakayama. Com<n>\ncerteza isso é bom o suficiente.<n>Talvez\neu até consiga chegar no Éden<n>agora..."
+            "text": "Dito isso, eu venci <i>a</i> Nakayama. Com<n>\ncerteza isso é bom o suficiente. Talvez<n>\neu até consiga chegar no Éden agora..."
         },
         {
             "name": "Monólogo",
-            "text": "Agora que eu paro para pensar nisso,<n>ela\nmencionou o Éden várias vezes<n>hoje."
+            "text": "Agora que eu paro para pensar nisso,<n>\nela mencionou o Éden várias vezes hoje."
         },
         {
             "name": "Monólogo",
@@ -243,14 +244,14 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Qual é a de ficar me olhando, hã?<n>Ficou\ntão chocado com o quão focada<n>eu posso\nser quando eu tô de olho no<n>prêmio?",
+            "text": "Qual é a de ficar me olhando, hã? Ficou<n>\ntão chocado com o quão focada eu<n>posso\nser quando eu tô de olho no<n>prêmio?",
             "choice_data_list": [
                 "Dá pra se dizer que sim."
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "Acho que eu devo abrir o bico... Mas<n>\nessa informação é só pra você,<n>beleza?"
+            "text": "Acho que eu devo abrir o bico... Mas<n>\nessa informação é só pra você, beleza?"
         },
         {
             "name": "Gold Ship",
@@ -262,11 +263,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Parece familiar que nem a McQueen,<n>\nmas não é tão polida. É mais\ncasual,<n>que nem a Nakayama..."
+            "text": "Parece familiar que nem a McQueen,<n>\nmas não é tão polida. É mais\ncasual, que<n>nem a Nakayama..."
         },
         {
             "name": "Gold Ship",
-            "text": "Eu conheço essa voz como eu<n>\nconheço—bem, <i>quase</i> como eu<n>conheço\no cheiro do tatame do meu<n>avô."
+            "text": "Eu conheço essa voz como eu<n>\nconheço—bem, <i>quase</i> como eu conheço<n>\no cheiro do tatame do meu avô."
         },
         {
             "name": "Monólogo",
@@ -274,15 +275,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "De qualquer forma, o Livro dos<n>Segredos é a\ncoisa que iniciou toda<n>essa busca pelo Éden."
+            "text": "De qualquer forma, o Livro dos<n>Segredos é a\ncoisa que iniciou toda essa<n>busca pelo Éden."
         },
         {
             "name": "Monólogo",
-            "text": "Será possível que quem escreveu<n>isso\ntambém consiga aparecer nos<n>sonhos dela?"
+            "text": "Será possível que quem escreveu isso<n>\ntambém consiga aparecer nos sonhos<n>dela?"
         },
         {
             "name": "Gold Ship",
-            "text": "Enfim, eu vou voltar. Eu vou numa<n>\ncorridinha a toda velocidade,\nentão<n>tenta me acompanhar."
+            "text": "Enfim, eu vou voltar. Eu vou numa<n>corridinha a\ntoda velocidade, então<n>tenta me acompanhar."
         },
         {
             "name": "Monólogo",

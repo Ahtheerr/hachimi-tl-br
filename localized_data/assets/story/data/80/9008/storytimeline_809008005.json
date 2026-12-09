@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Convidei Light Hello para um passeio<n>\ndivertido, para que ela pudesse<n>\ndescansar um pouco. Quando\nchego<n>ao nosso ponto de encontro..."
+            "text": "Convidei Light Hello para um passeio<n>divertido,\npara que ela pudesse<n>descansar um pouco.\nQuando chego ao<n>nosso ponto de encontro..."
         },
         {
             "name": "Light Hello",
-            "text": "Certo, amanhã vamos trazer os<n>\nequipamentos de áudio. Agradeço<n>pela ajuda."
+            "text": "Certo, amanhã vamos trazer os<n>equipamentos\nde áudio. Agradeço pela<n>ajuda."
         },
         {
             "name": "Monólogo",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "E-estou perfeitamente bem! Já me<n>acostumei\na pular uma refeição de<n>vez em quando..."
+            "text": "E-estou perfeitamente bem! Já me<n>acostumei\na pular uma refeição de vez<n>em quando..."
         },
         {
             "name": "Monólogo",
@@ -40,11 +41,11 @@
         },
         {
             "name": "Light Hello",
-            "text": "Urgh... Você tem razão. De que<n>adiantaria\nesse passeio se eu<n>desmaiasse de fome?"
+            "text": "Urgh... Você tem razão. De que<n>adiantaria\nesse passeio se eu desmaiasse<n>de fome?"
         },
         {
             "name": "Light Hello",
-            "text": "Bem, tem um lugar aqui perto onde<n>\npodemos comer. É um restaurante<n>que\neu costumava frequentar o<n>tempo todo."
+            "text": "Bem, tem um lugar aqui perto onde<n>\npodemos comer. É um restaurante que<n>\neu costumava frequentar o tempo todo."
         },
         {
             "name": "Light Hello",
@@ -52,14 +53,14 @@
         },
         {
             "name": "Light Hello",
-            "text": "Ah! E eles ainda servem a<n>\nsobremesa da semana! Quem diria?",
+            "text": "Ah! E eles ainda servem a\nsobremesa da<n>semana! Quem diria?",
             "choice_data_list": [
                 "Essa era a sua favorita?"
             ]
         },
         {
             "name": "Light Hello",
-            "text": "Era! Minhas amigas e eu\npedíamos<n>toda hora. ♪"
+            "text": "Era! Minhas amigas e eu pedíamos toda<n>hora. ♪"
         },
         {
             "name": "Light Hello",
@@ -67,22 +68,22 @@
         },
         {
             "name": "Light Hello",
-            "text": "E, como era de se esperar,<n>continuávamos\ncomendo muito<n>depois da hora de\ntreinar. Pode<n>apostar que meu treinador\nnão ficava<n>nada feliz com isso."
+            "text": "E, como era de se esperar,<n>continuávamos\ncomendo muito depois<n>da hora\nde treinar. Pode apostar que<n>meu\ntreinador não ficava nada feliz com<n>isso."
         },
         {
             "name": "Light Hello",
-            "text": "Mas, assim que descobríamos qual<n>\nseria a sobremesa da semana<n>seguinte,\njá marcávamos de voltar.<n>Hehe. ♪",
+            "text": "Mas, assim que descobríamos qual\nseria<n>a sobremesa da semana seguinte,\njá<n>marcávamos de voltar. Hehe. ♪",
             "choice_data_list": [
                 "Parece que essas sobremesas\nfaziam muito sucesso."
             ]
         },
         {
             "name": "Light Hello",
-            "text": "Pode apostar! Nunca nos<n>cansávamos delas."
+            "text": "Pode apostar! Nunca nos cansávamos<n>delas."
         },
         {
             "name": "Light Hello",
-            "text": "Faziam tanto sucesso que a notícia<n>se\nespalhava boca a boca mais<n>rápido\ndo que os panfletos da<n>academia..."
+            "text": "Faziam tanto sucesso que a notícia se<n>\nespalhava boca a boca mais rápido\ndo<n>que os panfletos da academia..."
         },
         {
             "name": "Light Hello",
@@ -97,7 +98,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "A maioria das estudantes dessa<n>idade fica\nsabendo das coisas por<n>meio dos amigos ou da\nfamília. Se<n>conseguíssemos incorporar isso\nà<n>nossa estratégia de divulgação,<n>então..."
+            "text": "A maioria das estudantes dessa idade<n>fica\nsabendo das coisas por meio dos<n>amigos ou\nda família. Se conseguíssemos<n>incorporar isso\nà nossa estratégia de<n>divulgação, então..."
         },
         {
             "name": "Light Hello",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "Onde está meu bloco de notas?!<n>Preciso\nanotar tudo isso antes que eu<n>esqueça...",
+            "text": "Onde está meu bloco de notas?! Preciso<n>\nanotar tudo isso antes que eu esqueça...",
             "choice_data_list": [
                 "Você deveria comer primeiro!"
             ]
@@ -120,7 +121,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Light Hello não consegue<n>\nresistir à tentação de colocar o<n>trabalho\nem primeiro lugar. Nesse<n>caso...",
+            "text": "Parece que Light Hello não consegue<n>\nresistir à tentação de colocar o trabalho<n>\nem primeiro lugar. Nesse caso...",
             "choice_data_list": [
                 "Vamos sair juntos de novo\nquando você estiver livre."
             ]
@@ -131,10 +132,10 @@
         },
         {
             "name": "Light Hello",
-            "text": "Não consigo deixar de pensar que<n>estou\nfazendo você se preocupar<n>comigo...",
+            "text": "Não consigo deixar de pensar que estou<n>\nfazendo você se preocupar comigo...",
             "choice_data_list": [
-                "Eu também tenho dificuldade\npara fazer pausas.",
-                "Eu também tenho dificuldade\npara fazer pausas."
+                "Eu também tenho dificuldade para fazer pausas.",
+                "Eu também tenho dificuldade para fazer pausas."
             ]
         },
         {
@@ -143,15 +144,15 @@
         },
         {
             "name": "Light Hello",
-            "text": "Está bem, então. Desde que não<n>seja\num incômodo muito grande para<n>você."
+            "text": "Está bem, então. Desde que não seja\num<n>incômodo muito grande para você."
         },
         {
             "name": "Light Hello",
-            "text": "Vamos reservar um tempinho de vez<n>\nem quando para recarregar as<n>energias!"
+            "text": "Vamos reservar um tempinho de vez\nem<n>quando para recarregar as energias!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Light Hello e eu começamos<n>\na sair juntos para relaxar e\nesquecer<n>um pouco do trabalho."
+            "text": "E assim, Light Hello e eu começamos\na<n>sair juntos para relaxar e\nesquecer um<n>pouco do trabalho."
         }
     ]
 }

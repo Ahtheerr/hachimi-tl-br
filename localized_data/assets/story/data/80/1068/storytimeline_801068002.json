@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Espera aí! Já que você está\naqui,<n>posso pedir sua ajuda?",
+            "text": "Espera aí! Já que você está\naqui, posso<n>pedir sua ajuda?",
             "choice_data_list": [
                 "Claro!"
             ]
@@ -29,15 +30,15 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Então... não é só uma pessoa\nque eu<n>quero agradecer... É\nmais como uma<n>multidão inteira!"
+            "text": "Então... não é só uma pessoa que eu<n>quero\nagradecer... É mais como uma<n>multidão inteira!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Mas obviamente todos gostam de<n>coisas\ndiferentes, então não consigo<n>pensar\nem nada que sirva para todos<n>eles."
+            "text": "Mas obviamente todos gostam de coisas<n>\ndiferentes, então não consigo pensar\nem<n>nada que sirva para todos eles."
         },
         {
             "name": "Kitasan Black",
-            "text": "Hm... Eles vão muito à casa dos<n>\nmeus pais, então eu estava<n>pensando\nque seria bom comprar<n>algo que\ntodos pudessem<n>compartilhar, mas...",
+            "text": "Hm... Eles vão muito à casa dos meus<n>pais, então\neu estava pensando que<n>seria bom comprar\nalgo que todos<n>pudessem compartilhar, mas...",
             "choice_data_list": [
                 "Devem ser amigos próximos da família.",
                 "Devem ser amigos próximos da família."
@@ -45,7 +46,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "E são! Todos eles admiram meu pai,<n>e\nsempre me deram muito carinho<n>também."
+            "text": "E são! Todos eles admiram meu pai, e<n>\nsempre me deram muito carinho<n>também."
         },
         {
             "name": "Kitasan Black",
@@ -53,11 +54,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Ler aquelas cartas sempre me enche<n>\ncom sentimentos tão bons e<n>calorosos!"
+            "text": "Ler aquelas cartas sempre me enche\ncom<n>sentimentos tão bons e calorosos!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Então é justo que eu compre algo<n>\npara eles que os encha com o<n>mesmo\nsentimento bom e feliz que<n>eles me deram!",
+            "text": "Então é justo que eu compre algo\npara<n>eles que os encha com o mesmo<n>\nsentimento bom e feliz que eles me<n>deram!",
             "choice_data_list": [
                 "Parece que você já tem a sua resposta.",
                 "Parece que você já tem a sua resposta."
@@ -73,7 +74,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Beleza! Em vez de comprar um<n>presente\nfísico para eles, vou investir<n>em algo para\nme ajudar a vencer<n>minhas corridas!",
+            "text": "Beleza! Em vez de comprar um presente<n>\nfísico para eles, vou investir em algo<n>\npara me ajudar a vencer minhas corridas!",
             "choice_data_list": [
                 "Uns sapatos de boa qualidade serviriam.",
                 "Um guia de treinamento seria bom."
@@ -85,15 +86,15 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Certo! Com um par de sapatos novos<n>nos meus\npés, vou deixar a<n>competição comendo poeira!"
+            "text": "Certo! Com um par de sapatos novos<n>nos meus\npés, vou deixar a competição<n>comendo poeira!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Hm, faz sentido! Estudar\né a chave<n>para a vitória!"
+            "text": "Hm, faz sentido! Estudar\né a chave para<n>a vitória!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Tudo bem, vou comprar um\nlivro e ler<n>de fio a pavio!"
+            "text": "Tudo bem, vou comprar um\nlivro e ler de<n>fio a pavio!"
         }
     ]
 }

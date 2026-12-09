@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Vejo Ikuno Dictus conversando\ncom<n>uma colega na praça central."
+            "text": "Vejo Ikuno Dictus conversando\ncom uma<n>colega na praça central."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "...Portanto, seria melhor você reduzir<n>\nem um o número de exercícios\nem<n>sua sessão de treino da tarde."
+            "text": "...Portanto, seria melhor você reduzir\nem<n>um o número de exercícios\nem sua<n>sessão de treino da tarde."
         },
         {
             "name": "Younger Umamusume",
-            "text": "Entendi! Isso com certeza vai<n>\nfuncionar! Obrigada, Ikuno!"
+            "text": "Entendi! Isso com certeza vai\nfuncionar!<n>Obrigada, Ikuno!"
         },
         {
             "name": "Ikuno Dictus",
@@ -18,14 +19,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Umamusume mais jovem faz uma<n>reverência\nprofunda para Ikuno<n>Dictus e se retira.",
+            "text": "A Umamusume mais jovem faz uma<n>reverência\nprofunda para Ikuno Dictus e<n>se retira.",
             "choice_data_list": [
                 "Sobre o que vocês duas estavam falando?"
             ]
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Ela queria que eu revisasse\no<n>cronograma de treino dela."
+            "text": "Ela queria que eu revisasse o<n>\ncronograma de treino dela."
         },
         {
             "name": "Ikuno Dictus",
@@ -51,7 +52,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Mas, como treinador, você já deve<n>ter\naprendido sobre gestão de<n>cronogramas. Não\ndeveria haver<n>necessidade de eu examiná-lo.",
+            "text": "Mas, como treinador, você já deve ter<n>\naprendido sobre gestão de<n>cronogramas. Não\ndeveria haver<n>necessidade de eu examiná-lo.",
             "choice_data_list": [
                 "Só gostaria da sua opinião, só isso."
             ]
@@ -62,7 +63,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "...Você incluiu atividades\ndemais para<n>este dia."
+            "text": "...Você incluiu atividades demais para<n>este dia."
         },
         {
             "name": "Ikuno Dictus",
@@ -70,14 +71,14 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Seu corpo é um bem inestimável,<n>\nmesmo que não o use para correr<n>\ncomo nós. Você deve garantir que<n>\nnunca falte nutrição, sono ou<n>descanso.",
+            "text": "Seu corpo é um bem inestimável,\nmesmo<n>que não o use para correr como\nnós.<n>Você deve garantir que nunca\nfalte<n>nutrição, sono ou descanso.",
             "choice_data_list": [
                 "Obrigado. Vou manter isso em mente."
             ]
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Não há necessidade de<n>agradecimentos.\nEstou apenas feliz<n>em ajudar."
+            "text": "Não há necessidade de agradecimentos.<n>\nEstou apenas feliz em ajudar."
         },
         {
             "name": "Ikuno Dictus",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Não cheguei nem na metade dos<n>meus\ncomentários. Não posso<n>simplesmente deixar\nvocê escapar<n>com esse cronograma ridículo."
+            "text": "Não cheguei nem na metade dos meus<n>\ncomentários. Não posso simplesmente<n>deixar\nvocê escapar com esse<n>cronograma ridículo."
         },
         {
             "name": "Monólogo",
@@ -107,11 +108,11 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Frequentemente leio que correr muito<n>\né a chave para fortalecer as pernas."
+            "text": "Frequentemente leio que correr muito\né<n>a chave para fortalecer as pernas."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "No entanto, na maioria dos casos,\nos<n>cronogramas não levam em\nconta a<n>fadiga trazida pelo exercício."
+            "text": "No entanto, na maioria dos casos,\nos<n>cronogramas não levam em conta\na<n>fadiga trazida pelo exercício."
         },
         {
             "name": "Ikuno Dictus",
@@ -126,22 +127,22 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "...Exceto que tudo o que\nacabei de<n>dizer era mentira.",
+            "text": "...Exceto que tudo o que\nacabei de dizer<n>era mentira.",
             "choice_data_list": [
                 "O quê?! Mas eu acreditei em você!"
             ]
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Hehe... Estou brincando. O que\nlhe<n>disse era tudo verdade."
+            "text": "Hehe... Estou brincando. O que\nlhe disse<n>era tudo verdade."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "No entanto, parece que você precisa<n>de\nmais prática para ser menos<n>ingênuo."
+            "text": "No entanto, parece que você precisa de<n>\nmais prática para ser menos ingênuo."
         },
         {
             "name": "Monólogo",
-            "text": "O estoicismo de Ikuno Dictus\nesconde<n>um senso de humor\ninesperado.<n>Levará muita prática para\nsaber<n>quando ela está brincando."
+            "text": "O estoicismo de Ikuno Dictus esconde<n>um\nsenso de humor inesperado. Levará<n>muita\nprática para saber quando ela<n>está brincando."
         }
     ]
 }

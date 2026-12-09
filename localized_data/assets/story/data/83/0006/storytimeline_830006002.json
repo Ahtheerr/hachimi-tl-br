@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "I'm looking up some books for<n>\nresearch purposes at the library,<n>when..."
+            "text": "I'm looking up some books for research<n>\npurposes at the library, when..."
         },
         {
             "name": "Grass Wonder",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "My baseline endurance has<n>improved,\nso just what else is<n>missing?"
+            "text": "My baseline endurance has improved,\nso<n>just what else is missing?"
         },
         {
             "name": "Haru Urara",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe, you gave me a shock. But try<n>\nto keep your voice down here, okay?"
+            "text": "Hehe, you gave me a shock. But try\nto<n>keep your voice down here, okay?"
         },
         {
             "name": "Grass Wonder",
-            "text": "Although, it's quite the surprise to<n>\nsee you in the library, of all places."
+            "text": "Although, it's quite the surprise to\nsee<n>you in the library, of all places."
         },
         {
             "name": "Haru Urara",
@@ -34,15 +35,15 @@
         },
         {
             "name": "Haru Urara",
-            "text": "I tried super-duper hard, but it\ncame<n>back covered in red ink.\nI have to take<n>it all over again."
+            "text": "I tried super-duper hard, but it\ncame<n>back covered in red ink.\nI have to take it<n>all over again."
         },
         {
             "name": "Haru Urara",
-            "text": "And if I fail that one, it's\nextra<n>classes for me..."
+            "text": "And if I fail that one, it's extra classes<n>for me..."
         },
         {
             "name": "Haru Urara",
-            "text": "I won't have any time\nto train if this<n>keeps up!"
+            "text": "I won't have any time to train if this<n>keeps up!"
         },
         {
             "name": "Grass Wonder",
@@ -50,11 +51,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "So... I was thinking you\ncould help me<n>study!"
+            "text": "So... I was thinking you could help me<n>study!"
         },
         {
             "name": "Haru Urara",
-            "text": "You train super-duper hard, but you<n>always\nfind the time to study. It's<n>amazing!"
+            "text": "You train super-duper hard, but you<n>\nalways find the time to study. It's<n>amazing!"
         },
         {
             "name": "Haru Urara",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "It's awfully comforting to hear such<n>\nwords of praise, considering how<n>\nmuch of a hard worker you are."
+            "text": "It's awfully comforting to hear such<n>\nwords of praise, considering how\nmuch<n>of a hard worker you are."
         },
         {
             "name": "Haru Urara",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe. Now, shall we get\nstudying?<n>Let's start by going\nover what your<n>quiz was about."
+            "text": "Hehe. Now, shall we get studying? Let's<n>start\nby going over what your quiz was<n>about."
         },
         {
             "name": "Haru Urara",
@@ -82,11 +83,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "...Argh! I left my pens and pencils<n>behind!\nI'll go back for them, so hold<n>on tight!"
+            "text": "...Argh! I left my pens and pencils<n>behind!\nI'll go back for them, so hold on<n>tight!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh, there's no need to rush.\nPlease,<n>take your time."
+            "text": "Oh, there's no need to rush.\nPlease, take<n>your time."
         },
         {
             "name": "Grass Wonder",
@@ -98,27 +99,27 @@
         },
         {
             "name": "Monólogo",
-            "text": "She looks a little worn down.\nI decide<n>to check in on her.",
+            "text": "She looks a little worn down.\nI decide to<n>check in on her.",
             "choice_data_list": [
                 "I hope you're making time for breaks.",
                 "I hope you're making time for breaks.",
-                "You're not spreading\nyourself too thin, are you?",
-                "You're not spreading\nyourself too thin, are you?"
+                "You're not spreading yourself too thin, are you?",
+                "You're not spreading yourself too thin, are you?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "She looks a little worn down.\nI decide<n>to check in on her.",
+            "text": "She looks a little worn down.\nI decide to<n>check in on her.",
             "choice_data_list": [
                 "I hope you're making time for breaks.",
                 "I hope you're making time for breaks.",
-                "You're not spreading\nyourself too thin, are you?",
-                "You're not spreading\nyourself too thin, are you?"
+                "You're not spreading yourself too thin, are you?",
+                "You're not spreading yourself too thin, are you?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh, hello there. I suppose\nyou heard<n>me thinking aloud."
+            "text": "Oh, hello there. I suppose\nyou heard me<n>thinking aloud."
         },
         {
             "name": "Grass Wonder",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "If you hadn't said anything, I might<n>\nnot have noticed. Perhaps that's<n>what\nis holding me back from<n>improving...",
+            "text": "If you hadn't said anything, I might\nnot<n>have noticed. Perhaps that's what\nis<n>holding me back from improving...",
             "choice_data_list": [
                 "Holding you back from improving?"
             ]
@@ -137,7 +138,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Perhaps I should take the same<n>\nadvice I gave Urara. I shouldn't rush..."
+            "text": "Perhaps I should take the same\nadvice I<n>gave Urara. I shouldn't rush..."
         },
         {
             "name": "Grass Wonder",
@@ -149,7 +150,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I must take care to make sure I'm not<n>\ninviting concern from those around<n>me."
+            "text": "I must take care to make sure I'm not<n>\ninviting concern from those around me."
         },
         {
             "name": "Grass Wonder",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Thank you for your concern. It's<n>\nhelped me gather my thoughts."
+            "text": "Thank you for your concern. It's\nhelped<n>me gather my thoughts."
         },
         {
             "name": "Haru Urara",
@@ -177,7 +178,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "I don't like studying that much... But if<n>\nyou're around, I know I'll have tons<n>of fun."
+            "text": "I don't like studying that much... But if<n>\nyou're around, I know I'll have tons of<n>fun."
         },
         {
             "name": "Grass Wonder",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "So why don't we take it easy and<n>\nstudy at a slow, leisurely pace! ♪"
+            "text": "So why don't we take it easy and\nstudy<n>at a slow, leisurely pace! ♪"
         }
     ]
 }

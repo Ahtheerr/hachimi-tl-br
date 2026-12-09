@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Paaaara! Como assim, \"certo\",<n>Tsuru?! Por\nque você tá tentando<n>subir nessa árvore?"
+            "text": "Paaaara! Como assim, \"certo\", Tsuru?!<n>Por\nque você tá tentando subir nessa<n>árvore?"
         },
         {
             "name": "Tsurumaru Tsuyoshi",
@@ -29,14 +30,14 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "A Tsuru sempre ajuda amigas em<n>\napuros, o que é ótimo, mas às vezes<n>\nela inventa umas ideias malucas.\nNão<n>dá pra deixar ela sozinha.",
+            "text": "A Tsuru sempre ajuda amigas em apuros,<n>o\nque é ótimo, mas às vezes ela inventa<n>umas\nideias malucas. Não dá pra deixar<n>ela sozinha.",
             "choice_data_list": [
-                "Hã? Falando nisso, cadê\na Tsurumaru Tsuyoshi?"
+                "Hã? Falando nisso, cadê a Tsurumaru Tsuyoshi?"
             ]
         },
         {
             "name": "Tsurumaru Tsuyoshi",
-            "text": "<i>Huff, huff...</i> Dei uma corridinha\nem<n>volta do prédio, mas nada!"
+            "text": "<i>Huff, huff...</i> Dei uma corridinha\nem volta<n>do prédio, mas nada!"
         },
         {
             "name": "Tsurumaru Tsuyoshi",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Opa! Você tá se esforçando demais!<n>Vem,\nfoca um pouquinho na<n>respiração, tá?"
+            "text": "Opa! Você tá se esforçando demais!<n>Vem,\nfoca um pouquinho na respiração,<n>tá?"
         },
         {
             "name": "Tsurumaru Tsuyoshi",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Tsurumaru Tsuyoshi",
-            "text": "É que, se eu vejo uma aluna mais<n>\nnova precisando de ajuda, eu quero<n>\nfazer o que posso! Dar aquele<n>\nminutinho extra por elas, sabe?"
+            "text": "É que, se eu vejo uma aluna mais\nnova<n>precisando de ajuda, eu quero\nfazer o<n>que posso! Dar aquele\nminutinho extra<n>por elas, sabe?"
         },
         {
             "name": "???",
-            "text": "Creio que você quis dizer \"fazer\num<n>esforço extra\". Mas admiro seu<n>\ndesejo de se empenhar ao máximo."
+            "text": "Creio que você quis dizer \"fazer\num<n>esforço extra\". Mas admiro seu\ndesejo<n>de se empenhar ao máximo."
         },
         {
             "name": "Teio e Tsurumaru",
@@ -64,15 +65,15 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Permitam-me juntar-me à busca.<n>Afinal,\nnão é dever de uma veterana<n>ajudar\nsuas kouhais quando elas<n>precisam?"
+            "text": "Permitam-me juntar-me à busca. Afinal,<n>\nnão é dever de uma veterana ajudar<n>\nsuas kouhais quando elas precisam?"
         },
         {
             "name": "Air Groove",
-            "text": "Estávamos voltando para a sala do<n>conselho\nestudantil para assinar<n>alguns documentos,\nmas eles podem<n>esperar até amanhã."
+            "text": "Estávamos voltando para a sala do<n>conselho\nestudantil para assinar alguns<n>documentos,\nmas eles podem esperar<n>até amanhã."
         },
         {
             "name": "Monólogo",
-            "text": "Se é dever das veteranas ajudar<n>\nsuas kouhais, então é dever de\num<n>treinador apoiar as alunas.",
+            "text": "Se é dever das veteranas ajudar suas<n>kouhais,\nentão é dever de um treinador<n>apoiar as alunas.",
             "choice_data_list": [
                 "Vou ajudar.",
                 "Vou ajudar."
@@ -80,15 +81,15 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Muito obrigada, pessoal! Nem sei<n>\ndizer o quanto sou grata por vocês<n>\nterem ido tão longe para me ajudar!"
+            "text": "Muito obrigada, pessoal! Nem sei\ndizer<n>o quanto sou grata por vocês\nterem ido<n>tão longe para me ajudar!"
         },
         {
             "name": "Tsurumaru Tsuyoshi",
-            "text": "Essa caneta é suuuuperimportante<n>\npra você, né? Cuida bem dela\nde<n>agora em diante, tá? Tchau..."
+            "text": "Essa caneta é suuuuperimportante pra<n>você, né?\nCuida bem dela de agora em<n>diante, tá? Tchau..."
         },
         {
             "name": "Tsurumaru Tsuyoshi",
-            "text": "<i>Cof, cof!</i> U-ufa. Isso é que\né acabar<n>com o clima!"
+            "text": "<i>Cof, cof!</i> U-ufa. Isso é que é acabar com<n>o clima!"
         },
         {
             "name": "Tokai Teio",
@@ -96,7 +97,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Confia em mim: eu sou uma<n>supergênia\ncom a mente afiada como<n>uma\nlâmina, então sei do que tô<n>falando!"
+            "text": "Confia em mim: eu sou uma supergênia<n>\ncom a mente afiada como uma\nlâmina,<n>então sei do que tô falando!"
         },
         {
             "name": "Tsurumaru Tsuyoshi",
@@ -112,25 +113,15 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Ah, é apenas que estou ofuscada<n>\npelo brilho da franqueza delas."
+            "text": "Ah, é apenas que estou ofuscada\npelo<n>brilho da franqueza delas."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Elas viram uma aluna em<n>necessidade\ne estenderam a mão,<n>trabalhando\njuntas para solucionar o<n>problema."
+            "text": "Elas viram uma aluna em necessidade\ne<n>estenderam a mão, trabalhando\njuntas<n>para solucionar o problema."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Esta academia é abençoada por<n>tantas\nalunas e treinadores de bom<n>coração..."
-        },
-        {
-            "name": "Symboli Rudolf",
-            "text": "Sinto como se tivesse vislumbrado\no<n>futuro luminoso que nos aguarda.",
-            "choice_data_list": [
-                "Este encontro também me ensinou uma lição.",
-                "Este encontro também me ensinou uma lição.",
-                "Espero poder ver esse futuro\nluminoso se concretizar em breve.",
-                "Espero poder ver esse futuro\nluminoso se concretizar em breve."
-            ]
+            "text": "Esta academia é abençoada por tantas<n>\nalunas e treinadores de bom coração..."
         },
         {
             "name": "Symboli Rudolf",
@@ -144,7 +135,17 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Estamos de acordo. Eu também<n>extraí\nmuito desta experiência. Devo<n>isso às duas."
+            "text": "Sinto como se tivesse vislumbrado\no<n>futuro luminoso que nos aguarda.",
+            "choice_data_list": [
+                "Este encontro também me ensinou uma lição.",
+                "Este encontro também me ensinou uma lição.",
+                "Espero poder ver esse futuro\nluminoso se concretizar em breve.",
+                "Espero poder ver esse futuro\nluminoso se concretizar em breve."
+            ]
+        },
+        {
+            "name": "Symboli Rudolf",
+            "text": "Estamos de acordo. Eu também extraí<n>\nmuito desta experiência. Devo isso às<n>duas."
         },
         {
             "name": "Symboli Rudolf",
@@ -160,11 +161,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Ei, eu ouvi você dizer que ainda\ntá<n>claro o bastante pra correr?\nA gente<n>vai correr agora?!"
+            "text": "Ei, eu ouvi você dizer que ainda tá claro<n>o\nbastante pra correr? A gente vai<n>correr agora?!"
         },
         {
             "name": "Tsurumaru Tsuyoshi",
-            "text": "Ooh, sim! Eu também tô pronta pra<n>correr, já\nque tô sempre em dia com<n>os alongamentos!"
+            "text": "Ooh, sim! Eu também tô pronta pra<n>correr, já\nque tô sempre em dia com os<n>alongamentos!"
         },
         {
             "name": "Symboli Rudolf",

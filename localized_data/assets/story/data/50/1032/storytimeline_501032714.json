@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Tachyon",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Devo aproveitar esta oportunidade<n>\npara investigá-lo o máximo possível.",
+            "text": "Devo aproveitar esta oportunidade\npara<n>investigá-lo o máximo possível.",
             "choice_data_list": [
                 "De qualquer forma, você deveria descansar.",
                 "Vou ajudar."
@@ -34,11 +35,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah... Qual é. Não precisa\nme olhar feio<n>assim."
+            "text": "Ah... Qual é. Não precisa me olhar feio<n>assim."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Tá bom, tá bom. Vou deixar você<n>\ncuidar do ferimento por enquanto."
+            "text": "Tá bom, tá bom. Vou deixar você\ncuidar<n>do ferimento por enquanto."
         },
         {
             "name": "Monólogo",
@@ -54,11 +55,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "<i>Suspiro...</i> De qualquer forma, acho<n>que não\nconsigo pensar direito<n>sentindo tanta dor."
+            "text": "<i>Suspiro...</i> De qualquer forma, acho que<n>não\nconsigo pensar direito sentindo<n>tanta dor."
         },
         {
             "name": "Monólogo",
-            "text": "Cuido cuidadosamente do ferimento<n>de Agnes\nTachyon enquanto ela<n>geme alto de dor."
+            "text": "Cuido cuidadosamente do ferimento de<n>Agnes\nTachyon enquanto ela geme alto<n>de dor."
         },
         {
             "name": "Agnes Tachyon",
@@ -66,15 +67,15 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você pode carregar minhas coisas,<n>\nmassagear meus ombros... Hmmm,\ne<n>fazer várias outras coisas também!"
+            "text": "Você pode carregar minhas coisas,<n>\nmassagear meus ombros... Hmmm, e<n>\nfazer várias outras coisas também!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Enquanto isso, vou\ninvestigar esse<n>ferimento!"
+            "text": "Enquanto isso, vou investigar esse<n>ferimento!"
         },
         {
             "name": "Monólogo",
-            "text": "Até os próprios ferimentos parecem<n>fazer\nparte das pesquisas dela.<n>Apesar da dor,\nAgnes Tachyon<n>parece estar de bom humor."
+            "text": "Até os próprios ferimentos parecem<n>fazer\nparte das pesquisas dela. Apesar<n>da dor,\nAgnes Tachyon parece estar de<n>bom humor."
         }
     ]
 }

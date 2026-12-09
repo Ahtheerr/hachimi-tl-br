@@ -1,14 +1,15 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Este é o início do segundo<n>\nacampamento de verão da Seiun Sky."
         },
         {
-            "text": "Tendo chegado cedo para ajudar\na<n>equipe da academia, vou até o\nponto<n>de ônibus para encontrá-la."
+            "text": "Tendo chegado cedo para ajudar\na<n>equipe da academia, vou até o\nponto de<n>ônibus para encontrá-la."
         },
         {
             "name": "King Halo",
-            "text": "Pelo amor de Deus, Sky!\nAcorde<n>neste exato instante!"
+            "text": "Pelo amor de Deus, Sky!\nAcorde neste<n>exato instante!"
         },
         {
             "name": "Seiun Sky",
@@ -16,7 +17,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Absolutamente não!\nAgora fique de<n>pé direito!",
+            "text": "Absolutamente não! Agora fique de pé<n>direito!",
             "choice_data_list": [
                 "Obrigado por trazê-la até aqui."
             ]
@@ -27,10 +28,10 @@
         },
         {
             "name": "King Halo",
-            "text": "Ela ficou assim o caminho todo até<n>aqui.\nNão há um pingo de motivação<n>nela."
+            "text": "Ela ficou assim o caminho todo até aqui.<n>\nNão há um pingo de motivação nela."
         },
         {
-            "text": "É verdade que a Sky pode ser meio<n>\ndevagar, mas trabalhar duro<n>enquanto\nfinge que não tem<n>motivação é a cara dela.",
+            "text": "É verdade que a Sky pode ser meio<n>\ndevagar, mas trabalhar duro enquanto<n>\nfinge que não tem motivação é a cara<n>dela.",
             "choice_data_list": [
                 "Quando o assunto é treino,\nela se esforça bastante."
             ]

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "I decide to drop by a cafe to quench<n>my\nthirst. The cafe is packed, but I<n>finally\nmake it to the front of the line<n>to enter..."
+            "text": "I decide to drop by a cafe to quench my<n>\nthirst. The cafe is packed, but I finally<n>\nmake it to the front of the line to<n>enter..."
         },
         {
             "name": "Cafe Equipe",
@@ -21,18 +22,18 @@
         },
         {
             "name": "Cafe Equipe",
-            "text": "I'm terribly sorry, but we don't have<n>\nany empty tables at the moment..."
+            "text": "I'm terribly sorry, but we don't have\nany<n>empty tables at the moment..."
         },
         {
             "name": "Cafe Equipe",
-            "text": "Um... Would you mind sharing your<n>\ntable with these two patrons?",
+            "text": "Um... Would you mind sharing\nyour<n>table with these two patrons?",
             "choice_data_list": [
                 "I don't mind at all."
             ]
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Oh! You're a trainer from the<n>academy!\nAre you sure? We'd really<n>appreciate it!"
+            "text": "Oh! You're a trainer from the academy!<n>\nAre you sure? We'd really appreciate it!"
         },
         {
             "name": "Mejiro Ardan",
@@ -40,11 +41,11 @@
         },
         {
             "name": "Cafe Equipe",
-            "text": "Thank you very much! ☆ I'll\nshow<n>you to your table! ♪"
+            "text": "Thank you very much! ☆ I'll\nshow you to<n>your table! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "We sit at our table and look through<n>\nthe menu. As we're about to order..."
+            "text": "We sit at our table and look through\nthe<n>menu. As we're about to order..."
         },
         {
             "name": "Mejiro Ryan",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Cafe Equipe",
-            "text": "Certainly! ♪ One Royal ☆ Maririn!<n>Would\nyou like an Angel Ring to go<n>with that?\nIt's on our seasonal<n>dessert menu!"
+            "text": "Certainly! ♪ One Royal ☆ Maririn!<n>\nWould you like an Angel Ring to go with<n>\nthat? It's on our seasonal dessert menu!"
         },
         {
             "name": "Mejiro Ryan",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Cafe Equipe",
-            "text": "Absolutely! ♪ Oh! You have a choice<n>of\nthree sizes for your drink—Dolly,<n>Pretty,\nor Charming! Which would you<n>like? ☆"
+            "text": "Absolutely! ♪ Oh! You have a choice of<n>\nthree sizes for your drink—Dolly, Pretty,<n>\nor Charming! Which would you like? ☆"
         },
         {
             "name": "Mejiro Ryan",
@@ -68,11 +69,11 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Pardon us... This is our first time here.<n>\nMight I trouble you to explain the<n>sizes?"
+            "text": "Pardon us... This is our first time here.<n>\nMight I trouble you to explain the sizes?"
         },
         {
             "name": "Cafe Equipe",
-            "text": "Certainly! ☆ \"Dolly\" is a small,\n\"Pretty\"<n>is a medium, and..."
+            "text": "Certainly! ☆ \"Dolly\" is a small,\n\"Pretty\" is<n>a medium, and..."
         },
         {
             "name": "Monólogo",
@@ -88,11 +89,11 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Your composure really saved\nmy<n>glutes, Ardan. Thanks!"
+            "text": "Your composure really saved\nmy glutes,<n>Ardan. Thanks!"
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Hehe, I should be the one thanking<n>\nyou for the invitation. You've\ngiven<n>me the opportunity to\nexperience this<n>whimsical cafe.",
+            "text": "Hehe, I should be the one thanking you<n>\nfor the invitation. You've given me the<n>\nopportunity to experience this whimsical<n>cafe.",
             "choice_data_list": [
                 "You two seem really close.",
                 "You two seem really close."
@@ -100,15 +101,15 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Yes, we've been meeting regularly at<n>Mejiro\nfamily gatherings ever since<n>we were young.\nRyan has always<n>been so kindhearted."
+            "text": "Yes, we've been meeting regularly at<n>Mejiro\nfamily gatherings ever since we<n>were young.\nRyan has always been so<n>kindhearted."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "She would always teach me new<n>\ngames or show me secret spots. I<n>have\nmany fun and fond memories<n>with her."
+            "text": "She would always teach me new games<n>\nor show me secret spots. I have many\nfun<n>and fond memories with her."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Ahaha! I almost forgot about that!<n>You're\nolder than me, so I loved how<n>you'd\nalways listen to what I had to<n>say."
+            "text": "Ahaha! I almost forgot about that!<n>\nYou're older than me, so I loved how<n>\nyou'd always listen to what I had to say."
         },
         {
             "name": "Mejiro Ryan",
@@ -116,15 +117,15 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Ehehe, but of course. I'll gladly lend<n>\nyou an ear whenever you may need<n>it."
+            "text": "Ehehe, but of course. I'll gladly lend\nyou<n>an ear whenever you may need it."
         },
         {
             "name": "Cafe Equipe",
-            "text": "Ding-a-ling! ♪ Thank you for\nwaiting!<n>Here are your Royal ☆\nMaririns aaand<n>your Angel Ring!"
+            "text": "Ding-a-ling! ♪ Thank you for waiting!<n>Here are\nyour Royal ☆ Maririns aaand<n>your Angel Ring!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "So this is a Royal\nMaririn... It's black<n>tea."
+            "text": "So this is a Royal Maririn... It's black tea."
         },
         {
             "name": "Mejiro Ardan",
@@ -132,7 +133,7 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "It's as big as a whole cake!\nLooks<n>like a lot to eat...",
+            "text": "It's as big as a whole cake!\nLooks like a<n>lot to eat...",
             "choice_data_list": [
                 "You two can finish it if you share it!",
                 "You two can finish it if you share it!",
@@ -141,7 +142,7 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "It's as big as a whole cake!\nLooks<n>like a lot to eat...",
+            "text": "It's as big as a whole cake!\nLooks like a<n>lot to eat...",
             "choice_data_list": [
                 "You two can finish it if you share it!",
                 "You two can finish it if you share it!",
@@ -150,27 +151,27 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Indeed. Let's cut it and\nhave half<n>each, Ryan."
+            "text": "Indeed. Let's cut it and have half each,<n>Ryan."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Ardan makes a silent, elegant<n>cut\nthrough the Baumkuchen.<n>Unfortunately..."
+            "text": "Mejiro Ardan makes a silent, elegant cut<n>\nthrough the Baumkuchen.<n>Unfortunately..."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "...Oh dear, I seem to have\nsplit it<n>unevenly. You can\nhave the large<n>portion, Ryan."
+            "text": "...Oh dear, I seem to have split it<n>unevenly.\nYou can have the large<n>portion, Ryan."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "No, you cut it for me, so you\nshould<n>eat the bigger piece!"
+            "text": "No, you cut it for me, so you\nshould eat<n>the bigger piece!"
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Ehehe, you needn't be shy.\nBesides,<n>I'd like to be the mature\nand<n>responsible Umamusume today."
+            "text": "Ehehe, you needn't be shy. Besides, I'd<n>like to be\nthe mature and responsible<n>Umamusume today."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "...Oh, I know. Perhaps I should cut it<n>into\nsmaller pieces to make it easier<n>to eat."
+            "text": "...Oh, I know. Perhaps I should cut it into<n>\nsmaller pieces to make it easier to eat."
         },
         {
             "name": "Mejiro Ryan",
@@ -178,7 +179,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "They happily split the Baumkuchen<n>\nand finish the whole thing."
+            "text": "They happily split the Baumkuchen\nand<n>finish the whole thing."
         },
         {
             "name": "Mejiro Ryan",
@@ -186,23 +187,23 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Oh my... The fragrance is so pure.<n>\nThese must be single-estate tea<n>leaves."
+            "text": "Oh my... The fragrance is so pure.\nThese<n>must be single-estate tea leaves."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "You can tell that from the smell? You<n>\nand Dober know so much when it<n>\ncomes to tea... Talk about<n>well-educated."
+            "text": "You can tell that from the smell? You<n>\nand Dober know so much when it comes<n>\nto tea... Talk about well-educated."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Our knowledge comes from our love<n>of it.\nYou have much more knowledge<n>than I\ndo when it comes to muscles,<n>don't you?"
+            "text": "Our knowledge comes from our love of<n>\nit. You have much more knowledge than<n>I\ndo when it comes to muscles, don't<n>you?"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "That's true... Oh! I know this one<n>\nmuscle workout you can do right\nnow,<n>while you're sitting down!"
+            "text": "That's true... Oh! I know this one muscle<n>workout\nyou can do right now, while<n>you're sitting down!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "It's called a \"seated calf raise.\"\nYou<n>focus on putting weight\non your<n>soleus muscle and..."
+            "text": "It's called a \"seated calf raise.\" You<n>focus on\nputting weight on your soleus<n>muscle and..."
         },
         {
             "name": "Mejiro Ardan",
@@ -210,7 +211,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "We enjoy a spirited chat about<n>various\ntopics as we sip and savor<n>our tea."
+            "text": "We enjoy a spirited chat about various<n>\ntopics as we sip and savor our tea."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Silence Suzuka",
-            "text": "Acho que este é o fim do<n>\nacampamento de verão."
+            "text": "Acho que este é o fim do\nacampamento<n>de verão."
         },
         {
             "name": "Silence Suzuka",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pelo jeito como ela sorri, dá para<n>perceber\nque amadureceu muito<n>neste verão."
+            "text": "Pelo jeito como ela sorri, dá para<n>perceber\nque amadureceu muito neste<n>verão."
         }
     ]
 }

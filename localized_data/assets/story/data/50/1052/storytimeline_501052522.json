@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -12,7 +13,7 @@
             ]
         },
         {
-            "text": "Mm... Bom, a King passou\num creme<n>na minha espinha."
+            "text": "Mm... Bom, a King passou\num creme na<n>minha espinha."
         },
         {
             "name": "Haru Urara",
@@ -20,11 +21,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu só quero que essa espinha<n>sumaaaa."
+            "text": "Eu só quero que essa espinha sumaaaa."
         },
         {
             "name": "Monólogo",
-            "text": "A Haru Urara parece muito<n>preocupada\ncom os seus problemas<n>de pele."
+            "text": "A Haru Urara parece muito preocupada<n>\ncom os seus problemas de pele."
         }
     ]
 }

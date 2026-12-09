@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Caster",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Fan A",
-            "text": "Nossa, tá acirradíssimo... Quem vai<n>vencer?\nQuem tá na liderança? Será<n>que é..."
+            "text": "Nossa, tá acirradíssimo... Quem vai<n>vencer?\nQuem tá na liderança? Será que<n>é..."
         },
         {
             "name": "Fan B",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Caster",
-            "text": "E lá vem Tosen Jordan! Tosen<n>\nJordan tá avançando pra liderança!"
+            "text": "E lá vem Tosen Jordan! Tosen\nJordan tá<n>avançando pra liderança!"
         },
         {
             "name": "Daitaku Helios",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Caster",
-            "text": "Tosen Jordan tá aguentando\nfirme!<n>Ela continua na liderança!"
+            "text": "Tosen Jordan tá aguentando\nfirme! Ela<n>continua na liderança!"
         },
         {
             "name": "Mejiro Palmer",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Caster",
-            "text": "E Tosen Jordan consegue! O\nprimeiro<n>lugar vai para Tosen Jordan!"
+            "text": "E Tosen Jordan consegue! O primeiro<n>\nlugar vai para Tosen Jordan!"
         },
         {
             "name": "Tosen Jordan",
@@ -78,7 +79,7 @@
         },
         {
             "name": "Spectator G",
-            "text": "Isso foi inacreditááável!\nTosen<n>Jordan! Você arrasou!"
+            "text": "Isso foi inacreditááável!\nTosen Jordan!<n>Você arrasou!"
         },
         {
             "name": "Spectator H",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Mais! Mais! Não tô ouvindo! Quero<n>\nouvir vocês fazendo barulho!"
+            "text": "Mais! Mais! Não tô ouvindo! Quero\nouvir<n>vocês fazendo barulho!"
         },
         {
             "name": "Gyarus",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Haha... Gostei disso. Nunca\nfiquei<n>tão... empolgada!",
+            "text": "Haha... Gostei disso. Nunca\nfiquei tão...<n>empolgada!",
             "choice_data_list": [
                 "Mandou muito bem."
             ]
@@ -129,7 +130,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Então, tipo, sou a maior idiota de<n>\ntodos os tempos ou não sou?",
+            "text": "Então, tipo, sou a maior idiota\nde todos<n>os tempos ou não sou?",
             "choice_data_list": [
                 "A GOAT!",
                 "A GOAT!"
@@ -141,11 +142,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Que alvoroço. Não sei se já ouvi tanta<n>\ntorcida e tantos aplausos assim<n>antes."
+            "text": "Que alvoroço. Não sei se já ouvi tanta<n>\ntorcida e tantos aplausos assim antes."
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan sorri sem jeito<n>\nenquanto a multidão continua<n>vibrando."
+            "text": "Tosen Jordan sorri sem jeito enquanto\na<n>multidão continua vibrando."
         }
     ]
 }

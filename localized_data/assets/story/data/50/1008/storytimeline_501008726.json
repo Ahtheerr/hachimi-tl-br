@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vodka aponta para uma máquina de<n>\ngarra cheia de pelúcias de<n>Umamusume."
+            "text": "Vodka aponta para uma máquina de<n>\ngarra cheia de pelúcias de Umamusume."
         },
         {
             "name": "Vodka",
-            "text": "Eu não sabia que faziam\ncoisas<n>assim! Isso é tão irado!"
+            "text": "Eu não sabia que faziam\ncoisas assim!<n>Isso é tão irado!"
         },
         {
             "name": "Vodka",
@@ -30,11 +31,11 @@
         },
         {
             "name": "Vodka",
-            "text": "...Mas não vai entender errado. Não<n>tem\ncomo eu me interessar por<n>pelúcias!"
+            "text": "...Mas não vai entender errado. Não\ntem<n>como eu me interessar por pelúcias!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela pode dizer isso, mas Vodka<n>parece\nclaramente interessada na<n>máquina de garra.",
+            "text": "Ela pode dizer isso, mas Vodka parece<n>\nclaramente interessada na máquina de<n>garra.",
             "choice_data_list": [
                 "Eu poderia tentar."
             ]

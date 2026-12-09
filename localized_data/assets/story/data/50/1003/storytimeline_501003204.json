@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje é a terceira corrida das<n>Clássicas\ne a que decide se Teio<n>pode se tornar\ncampeã da Tríplice<n>Coroa—a Kikuka Sho."
+            "text": "Hoje é a terceira corrida das Clássicas\ne<n>a que decide se Teio pode se tornar<n>\ncampeã da Tríplice Coroa—a Kikuka<n>Sho."
         },
         {
             "name": "Tokai Teio",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Todos os meus fãs estão me<n>assistindo.\nEstão todos esperando<n>pra ver se eu\nconsigo conquistar a<n>Tríplice Coroa."
+            "text": "Todos os meus fãs estão me assistindo.<n>\nEstão todos esperando pra ver se eu<n>\nconsigo conquistar a Tríplice Coroa."
         },
         {
             "name": "Tokai Teio",
-            "text": "Ufa... Será que foi assim\nque a Presi<n>se sentiu?",
+            "text": "Ufa... Será que foi assim que a Presi se<n>sentiu?",
             "choice_data_list": [
                 "Tenho certeza que ela ficou\ncom tanto medo que chorou."
             ]
         },
         {
             "name": "Tokai Teio",
-            "text": "O quê?! A Presi nunca fica com\nmedo<n>e nunca, nunquinha chora!"
+            "text": "O quê?! A Presi nunca fica com\nmedo e<n>nunca, nunquinha chora!"
         },
         {
             "name": "Tokai Teio",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Afinal, eu vou ser a Monarca\nque<n>supera até a Imperatriz!",
+            "text": "Afinal, eu vou ser a Monarca\nque supera<n>até a Imperatriz!",
             "choice_data_list": [
                 "Volte como campeã da Tríplice Coroa!",
                 "Volte como campeã da Tríplice Coroa!"
@@ -41,7 +42,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "É! Lá vou eu! A estrela desta\ncorrida<n>não é ninguém menos que\neu, a<n>grande e poderosa Teio!"
+            "text": "É! Lá vou eu! A estrela desta\ncorrida não<n>é ninguém menos que\neu, a grande e<n>poderosa Teio!"
         }
     ]
 }

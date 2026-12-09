@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Kitasan Black",
-            "text": "Primavera... A nossa primavera<n>\nchegou. Tudo começa agora."
+            "text": "Primavera... A nossa primavera\nchegou.<n>Tudo começa agora."
         },
         {
             "name": "Kitasan Black",
-            "text": "Este é o começo do nosso ano<n>juntas!"
+            "text": "Este é o começo do nosso ano juntas!"
         },
         {
             "name": "Satono Diamond",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Sim! Espero que não se importe de<n>\neu ser a primeira. E você competirá<n>\nna Satsuki Sho depois, Dia!"
+            "text": "Sim! Espero que não se importe de\neu<n>ser a primeira. E você competirá\nna<n>Satsuki Sho depois, Dia!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Vamos continuar nos aprimorando<n>\ndaqui em diante para estarmos<n>prontas\npara a Arima Kinen no final<n>do ano!"
+            "text": "Vamos continuar nos aprimorando\ndaqui<n>em diante para estarmos prontas\npara a<n>Arima Kinen no final do ano!"
         },
         {
             "name": "Monólogo",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "É verdade que esta corrida é\nmais<n>curta que as que ela correu\nno fim do<n>ano passado, mas...",
+            "text": "É verdade que esta corrida é mais curta<n>que as\nque ela correu no fim do ano<n>passado, mas...",
             "choice_data_list": [
                 "Pfft... Hahahaha!"
             ]
@@ -46,8 +47,8 @@
             "name": "Kitasan Black",
             "text": "O-o que é tão engraçado?",
             "choice_data_list": [
-                "O pessoal estava dizendo que\na Kikuka Sho era longa demais\npara você ano passado, lembra?",
-                "O pessoal estava dizendo que\na Kikuka Sho era longa demais\npara você ano passado, lembra?"
+                "O pessoal estava dizendo que a Kikuka Sho era\nlonga demais para você ano passado, lembra?",
+                "O pessoal estava dizendo que a Kikuka Sho era\nlonga demais para você ano passado, lembra?"
             ]
         },
         {
@@ -56,7 +57,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Hehe... Acho que as pessoas vão<n>\nfalar de qualquer jeito, não importa\no<n>quanto eu me esforce. Não vale\na<n>pena se preocupar com elas, né?",
+            "text": "Hehe... Acho que as pessoas vão\nfalar<n>de qualquer jeito, não importa\no quanto<n>eu me esforce. Não vale\na pena se<n>preocupar com elas, né?",
             "choice_data_list": [
                 "Sim. Você está bem.",
                 "Sim. Você está bem."
@@ -64,7 +65,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não precisamos mais pensar na<n>\nopinião pública. O histórico e a<n>\nconfiança da Kitasan Black são<n>\nsuficientes para abafar tudo agora.",
+            "text": "Não precisamos mais pensar na opinião<n>\npública. O histórico e a confiança da<n>Kitasan\nBlack são suficientes para<n>abafar tudo agora.",
             "choice_data_list": [
                 "Vá e prove o que você pode fazer!",
                 "Vá e prove o que você pode fazer!"
@@ -72,7 +73,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Sim! Aqui vou eu! Tudo o que tenho<n>\nque fazer é dar conta do recado. Vou<n>\nconquistar todas as corridas, sejam<n>elas\nde 1.000, 2.000 ou 3.000 metros<n>longas!"
+            "text": "Sim! Aqui vou eu! Tudo o que tenho\nque<n>fazer é dar conta do recado. Vou<n>\nconquistar todas as corridas, sejam elas<n>\nde 1.000, 2.000 ou 3.000 metros<n>longas!"
         },
         {
             "name": "Monólogo",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Vou começar a nossa jornada juntas<n>com tudo!"
+            "text": "Vou começar a nossa jornada juntas com<n>tudo!"
         }
     ]
 }

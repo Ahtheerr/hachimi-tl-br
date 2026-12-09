@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Recebo uma mensagem com o\ntítulo<n>\"Convite para a Growth Race\"."
+            "text": "Recebo uma mensagem com o título<n>\n\"Convite para a Growth Race\"."
         },
         {
             "name": "Monólogo",
-            "text": "É a primeira das corridas especiais<n>das Três\nDeusas, e<n><chrname> foi convidada!"
+            "text": "É a primeira das corridas especiais das<n>Três\nDeusas, e <chrname> foi<n>convidada!"
         },
         {
             "name": "Monólogo",
-            "text": "As Deusas são um exemplo pra ela e<n>um\napoio e tanto pra nossa dupla. O<n>convite\nenche a gente de alegria e dá<n>um gás novo."
+            "text": "As Deusas são um exemplo pra ela e um<n>\napoio e tanto pra nossa dupla. O<n>convite\nenche a gente de alegria e dá<n>um gás novo."
         },
         {
             "name": "Godolphin Barb",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Godolphin Barb",
-            "text": "É impressionante o que você e<n>\n<chrname> conquistaram<n>neste ano."
+            "text": "É impressionante o que você e<n>\n<chrname> conquistaram neste<n>ano."
         },
         {
             "name": "Darley Arabian",
-            "text": "Foi por isso que a gente\nescolheu<n>vocês pra correr aqui."
+            "text": "Foi por isso que a gente\nescolheu vocês<n>pra correr aqui."
         },
         {
             "name": "Darley Arabian",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Darley Arabian",
-            "text": "Você tem certeza de que fez tudo ao<n>\nseu alcance pra acompanhar sua<n>\naprendiz e ajudá-la a virar campeã?",
+            "text": "Você tem certeza de que fez tudo\nao<n>seu alcance pra acompanhar sua<n>\naprendiz e ajudá-la a virar campeã?",
             "choice_data_list": [
                 "Tenho!"
             ]
@@ -49,7 +50,7 @@
         },
         {
             "name": "Godolphin Barb",
-            "text": "Você e <chrname> convivem<n>\nhá pouco tempo, mas dá para ver\nque<n>já criaram um laço muito forte."
+            "text": "Você e <chrname> convivem\nhá<n>pouco tempo, mas dá para ver\nque já<n>criaram um laço muito forte."
         },
         {
             "name": "Byerley Turk",
@@ -57,11 +58,11 @@
         },
         {
             "name": "Byerley Turk",
-            "text": "Que ela nos mostre uma força\ncapaz<n>de fazer a terra tremer."
+            "text": "Que ela nos mostre uma força\ncapaz de<n>fazer a terra tremer."
         },
         {
             "name": "Godolphin Barb",
-            "text": "Que a presença dela na pista fique<n>\npara sempre na nossa memória."
+            "text": "Que a presença dela na pista fique\npara<n>sempre na nossa memória."
         },
         {
             "name": "Darley Arabian",

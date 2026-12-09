@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, logo depois do treino com<n>\nMaruzensky, começa a chover."
+            "text": "Certo dia, logo depois do treino\ncom<n>Maruzensky, começa a chover."
         },
         {
             "name": "Maruzensky",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "O vento deve ser tão diferente<n>\nquando mal dá pra enxergar e a\nágua<n>está espirrando por todo lado."
+            "text": "O vento deve ser tão diferente\nquando<n>mal dá pra enxergar e a\nágua está<n>espirrando por todo lado."
         },
         {
             "name": "Maruzensky",
-            "text": "Isso pode render um treino irado!<n>Seria\numa baita pena acabar por aqui!<n>♪",
+            "text": "Isso pode render um treino irado! Seria<n>\numa baita pena acabar por aqui! ♪",
             "choice_data_list": [
                 "Você quer continuar?",
                 "Você quer continuar?"
@@ -34,11 +35,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Deve parecer um banho matinal!<n>Bem,\ntalvez esteja mais para um<n>banho de noite..."
+            "text": "Deve parecer um banho matinal! Bem,<n>\ntalvez esteja mais para um banho de<n>noite..."
         },
         {
             "name": "Maruzensky",
-            "text": "Ainda tenho energia de sobra.\nEstou<n>só começando a mostrar\nminhas<n>verdadeiras cores!",
+            "text": "Ainda tenho energia de sobra. Estou só<n>\ncomeçando a mostrar minhas<n>verdadeiras cores!",
             "choice_data_list": [
                 "Certo, vamos nessa.",
                 "Devíamos encerrar por hoje."
@@ -46,7 +47,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É disso que eu estou falando!\nHora<n>de acender esse pavio!"
+            "text": "É disso que eu estou falando!\nHora de<n>acender esse pavio!"
         },
         {
             "name": "Maruzensky",
@@ -62,27 +63,27 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, que droga. É uma oportunidade<n>tão boa..."
+            "text": "Ah, que droga. É uma oportunidade tão<n>boa..."
         },
         {
             "name": "Maruzensky",
-            "text": "Mas acho que é assim mesmo...<n>\nAfinal, é importante cuidar da saúde."
+            "text": "Mas acho que é assim mesmo...\nAfinal, é<n>importante cuidar da saúde."
         },
         {
             "name": "Maruzensky",
-            "text": "Se você pegasse um resfriado por<n>\nminha causa, eu me sentiria péssima."
+            "text": "Se você pegasse um resfriado por\nminha<n>causa, eu me sentiria péssima."
         },
         {
             "name": "Maruzensky",
-            "text": "Se você pegasse um resfriado por<n>\nminha causa, eu me sentiria péssima."
+            "text": "Se você pegasse um resfriado por\nminha<n>causa, eu me sentiria péssima."
         },
         {
             "name": "Maruzensky",
-            "text": "Bem, então deixa eu te levar para um<n>\npasseio de carro na chuva! Só nós<n>dois! ♪"
+            "text": "Bem, então deixa eu te levar para um<n>\npasseio de carro na chuva! Só nós dois!<n>♪"
         },
         {
             "name": "Monólogo",
-            "text": "Acho o passeio na chuva um pouco<n>\nestressante, mas Maruzensky<n>\nparece se divertir muito."
+            "text": "Acho o passeio na chuva um pouco<n>estressante,\nmas Maruzensky parece se<n>divertir muito."
         }
     ]
 }

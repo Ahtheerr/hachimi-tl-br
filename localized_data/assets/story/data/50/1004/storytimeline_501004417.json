@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto se deleita com a emoção<n>\ndas corridas, ela mira na prova\nque<n>decidirá a campeã júnior...",
+            "text": "Enquanto se deleita com a emoção das<n>corridas,\nela mira na prova que decidirá<n>a campeã júnior...",
             "color_text_info_list": [
                 "júnior"
             ]

@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
-            "text": "Eu disse que não é grande coisa. Só<n>virei\num pouco o pé quando desci o<n>degrau."
+            "text": "Eu disse que não é grande coisa. Só virei<n>\num pouco o pé quando desci o degrau."
         },
         {
             "name": "Admire Vega",
-            "text": "Você não precisava me\ntrazer para a<n>enfermaria."
+            "text": "Você não precisava me trazer para a<n>enfermaria."
         },
         {
             "name": "Admire Vega",
@@ -21,8 +22,8 @@
             "text": "Não tenho tempo para ficar deitada.<n>\nPreciso estar de pé e correndo. Eu...",
             "choice_data_list": [
                 "É preciso força para superar a impaciência.",
-                "Isso é a sua cara. Tudo\nbem, mas tome cuidado.",
-                "Isso é a sua cara. Tudo\nbem, mas tome cuidado."
+                "Isso é a sua cara. Tudo bem, mas tome cuidado.",
+                "Isso é a sua cara. Tudo bem, mas tome cuidado."
             ]
         },
         {
@@ -30,8 +31,8 @@
             "text": "Não tenho tempo para ficar deitada.<n>\nPreciso estar de pé e correndo. Eu...",
             "choice_data_list": [
                 "É preciso força para superar a impaciência.",
-                "Isso é a sua cara. Tudo\nbem, mas tome cuidado.",
-                "Isso é a sua cara. Tudo\nbem, mas tome cuidado."
+                "Isso é a sua cara. Tudo bem, mas tome cuidado.",
+                "Isso é a sua cara. Tudo bem, mas tome cuidado."
             ]
         },
         {
@@ -43,7 +44,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Tudo bem... entendi. Vou\ndescansar<n>um pouco então."
+            "text": "Tudo bem... entendi. Vou\ndescansar um<n>pouco então."
         },
         {
             "name": "Admire Vega",
@@ -55,7 +56,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "É apenas uma lesão leve.\nAinda<n>consigo me mexer—"
+            "text": "É apenas uma lesão leve.\nAinda consigo<n>me mexer—"
         },
         {
             "name": "Admire Vega",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Escolto a desanimada Admire\nVega<n>de volta para a enfermaria."
+            "text": "Escolto a desanimada Admire\nVega de<n>volta para a enfermaria."
         },
         {
             "name": "Admire Vega",
@@ -81,11 +82,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Estou bem. Não foi uma\nlesão séria<n>para começar."
+            "text": "Estou bem. Não foi uma\nlesão séria para<n>começar."
         },
         {
             "name": "Admire Vega",
-            "text": "Você não precisa ficar olhando para<n>ela.\nEstá atrapalhando minha<n>concentração."
+            "text": "Você não precisa ficar olhando para ela.<n>\nEstá atrapalhando minha concentração."
         },
         {
             "name": "Admire Vega",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega retorna ao treinamento<n>enquanto\ntoma cuidado para não<n>piorar sua lesão."
+            "text": "Admire Vega retorna ao treinamento<n>enquanto\ntoma cuidado para não piorar<n>sua lesão."
         }
     ]
 }

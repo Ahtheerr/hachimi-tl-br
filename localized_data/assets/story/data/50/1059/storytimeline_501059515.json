@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, I notice that Mejiro\nDober<n>seems a little down while\nwe're<n>discussing her training.",
+            "text": "One day, I notice that Mejiro Dober<n>seems a\nlittle down while we're<n>discussing her training.",
             "choice_data_list": [
                 "Is something wrong?",
                 "Is something wrong?"
@@ -12,23 +13,23 @@
             "name": "Mejiro Dober",
             "text": "...No.",
             "choice_data_list": [
-                "Maybe you'll feel better\nif you talk about it."
+                "Maybe you'll feel better if you talk about it."
             ]
         },
         {
             "name": "Mejiro Dober",
             "text": "Well... Just stuff with my mom...",
             "choice_data_list": [
-                "Maybe you'll feel better\nif you talk about it."
+                "Maybe you'll feel better if you talk about it."
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "I'm not really trying to\nfeel better or<n>anything..."
+            "text": "I'm not really trying to feel better or<n>anything..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I'm not really trying to\nfeel better or<n>anything..."
+            "text": "I'm not really trying to feel better or<n>anything..."
         },
         {
             "name": "Mejiro Dober",
@@ -36,15 +37,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "...All right. I'll tell you, so\nstop making<n>that face."
+            "text": "...All right. I'll tell you, so stop making<n>that face."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Remember how I took a picture of\nmy<n>racewear when I got it? Well,\nI sent it<n>to my parents yesterday."
+            "text": "Remember how I took a picture of\nmy<n>racewear when I got it? Well,\nI sent it to<n>my parents yesterday."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Remember how I took a picture of\nmy<n>racewear when I got it? Well,\nI sent it<n>to my parents yesterday."
+            "text": "Remember how I took a picture of\nmy<n>racewear when I got it? Well,\nI sent it to<n>my parents yesterday."
         },
         {
             "name": "Mejiro Dober",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "She didn't say it in so many\nwords,<n>but I could tell she would\nnever<n>forgive me if I lost while\nwearing the<n>Mejiro family colors...",
+            "text": "She didn't say it in so many words, but I<n>\ncould tell she would never forgive me if I<n>\nlost while wearing the Mejiro family<n>colors...",
             "choice_data_list": [
                 "You'll be fine!",
                 "You'll be fine!"
@@ -60,11 +61,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "You're only saying that\nbecause it's<n>not your problem!"
+            "text": "You're only saying that\nbecause it's not<n>your problem!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Heh... Thanks. I plan on\ndoing my<n>best, obviously."
+            "text": "Heh... Thanks. I plan on\ndoing my best,<n>obviously."
         },
         {
             "name": "Monólogo",
@@ -76,14 +77,14 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Oh... It's from home...\nIt might be my<n>mom...",
+            "text": "Oh... It's from home... It might be my<n>mom...",
             "choice_data_list": [
                 "It's okay. You'll be fine."
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "Sh-shut it. I don't need your<n>reassurance."
+            "text": "Sh-shut it. I don't need your reassurance."
         },
         {
             "name": "Mejiro Dober",
@@ -103,15 +104,15 @@
         },
         {
             "name": "Dober's Father",
-            "text": "Your mother called you yesterday,<n>didn't\nshe? She's been really upset<n>since then."
+            "text": "Your mother called you yesterday,<n>didn't\nshe? She's been really upset since<n>then."
         },
         {
             "name": "Dober's Father",
-            "text": "You know, she tends to come off\nas<n>cold when she has something<n>\nimportant to say—she always has.<n>And\nit always gets her down<n>afterward."
+            "text": "You know, she tends to come off as cold<n>when\nshe has something important to<n>say—she always\nhas. And it always gets<n>her down afterward."
         },
         {
             "name": "Dober's Father",
-            "text": "What she really wanted to tell you<n>after\nseeing your racewear, is that<n>she's\nlooking forward to seeing you<n>compete."
+            "text": "What she really wanted to tell you\nafter<n>seeing your racewear, is that she's<n>\nlooking forward to seeing you compete."
         },
         {
             "name": "Mejiro Dober",
@@ -119,7 +120,7 @@
         },
         {
             "name": "Dober's Father",
-            "text": "Really. In any case, we're both<n>\nrooting for you. Just make sure\nyou<n>don't get hurt out there."
+            "text": "Really. In any case, we're both rooting<n>for you.\nJust make sure you don't get<n>hurt out there."
         },
         {
             "name": "Mejiro Dober",
@@ -134,7 +135,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "L-leave me alone! This is family<n>\nbusiness, so don't butt in."
+            "text": "L-leave me alone! This is family\nbusiness,<n>so don't butt in."
         },
         {
             "name": "Mejiro Dober",
@@ -150,7 +151,7 @@
         },
         {
             "name": "Dober's Father",
-            "text": "I'm glad someone else agrees! I<n>think it's\nbest if you tell her yourself<n>too. Goodness,\nyou truly are your<n>mother's daughter..."
+            "text": "I'm glad someone else agrees! I think it's<n>\nbest if you tell her yourself too.<n>Goodness,\nyou truly are your mother's<n>daughter..."
         },
         {
             "name": "Mejiro Dober",
@@ -158,7 +159,7 @@
         },
         {
             "name": "Dober's Father",
-            "text": "Sorry, sorry. I'll talk to you later,<n>Berry."
+            "text": "Sorry, sorry. I'll talk to you later, Berry."
         },
         {
             "name": "Mejiro Dober",
@@ -184,7 +185,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "She's just... kind of aloof and\ndifficult<n>to talk to. I don't ever\nknow how to<n>act around her."
+            "text": "She's just... kind of aloof and difficult to<n>talk\nto. I don't ever know how to act<n>around her."
         },
         {
             "name": "Mejiro Dober",
@@ -192,11 +193,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "My mom was too busy with work to<n>take care\nof me then... so we're not<n>that close now."
+            "text": "My mom was too busy with work to take<n>care\nof me then... so we're not that close<n>now."
         },
         {
             "name": "Mejiro Dober",
-            "text": "But don't get me wrong. I\nknow<n>she's a kind person."
+            "text": "But don't get me wrong. I\nknow she's a<n>kind person."
         },
         {
             "name": "Mejiro Dober",
@@ -212,9 +213,9 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I know I need to learn how\nto talk to<n>her someday, but...",
+            "text": "I know I need to learn how to\ntalk to her<n>someday, but...",
             "choice_data_list": [
-                "Let me know if there's\nanything I can do to help."
+                "Let me know if there's anything I can do to help."
             ]
         },
         {
@@ -223,15 +224,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I might never stop pestering you\nfor<n>help if you're really offering,\nyou<n>know? But... you're right."
+            "text": "I might never stop pestering you\nfor help<n>if you're really offering,\nyou know? But...<n>you're right."
         },
         {
             "name": "Mejiro Dober",
-            "text": "The first thing I need to do is become<n>a\nrunner the Mejiro family can be<n>proud of."
+            "text": "The first thing I need to do is become a<n>\nrunner the Mejiro family can be proud<n>of."
         },
         {
             "name": "Mejiro Dober",
-            "text": "The first thing I need to do is become<n>a\nrunner the Mejiro family can be<n>proud of."
+            "text": "The first thing I need to do is become a<n>\nrunner the Mejiro family can be proud<n>of."
         },
         {
             "name": "Mejiro Dober",
@@ -247,15 +248,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Ugh, I swear! I told Dad so\nmany<n>times not to call me that!"
+            "text": "Ugh, I swear! I told Dad so\nmany times<n>not to call me that!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Ugh, I swear! I told Dad so\nmany<n>times not to call me that!"
+            "text": "Ugh, I swear! I told Dad so\nmany times<n>not to call me that!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "But my old trainer ended\nup calling<n>me that too!",
+            "text": "But my old trainer ended up calling me<n>that too!",
             "choice_data_list": [
                 "You didn't hate it then, though, did you?"
             ]
@@ -266,7 +267,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Just so you know, I won't listen to<n>anything\nyou say if you call me by<n>that name!",
+            "text": "Just so you know, I won't listen to<n>anything\nyou say if you call me by that<n>name!",
             "choice_data_list": [
                 "You don't need to go that far...",
                 "You don't need to go that far..."
@@ -306,11 +307,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "I'll have to be very careful not\nto call<n>her Berry by mistake..."
+            "text": "I'll have to be very careful not\nto call her<n>Berry by mistake..."
         },
         {
             "name": "Monólogo",
-            "text": "I'll have to be very careful not\nto call<n>her Berry by mistake..."
+            "text": "I'll have to be very careful not\nto call her<n>Berry by mistake..."
         }
     ]
 }

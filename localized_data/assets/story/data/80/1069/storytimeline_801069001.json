@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, enquanto eu\ncaminhava<n>pela academia..."
+            "text": "Certo dia, enquanto eu\ncaminhava pela<n>academia..."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Muuuh... Só preciso me acalmar e<n>pensar\ncom clareza. Deve haver um<n>jeito de\ntreinar tanto a forma quanto<n>a função..."
+            "text": "Muuuh... Só preciso me acalmar e pensar<n>\ncom clareza. Deve haver um jeito de<n>\ntreinar tanto a forma quanto a função..."
         },
         {
             "name": "Sakura Chiyono O",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "E-essa foi por pouco. Meio passo<n>\ndepois, e eu teria dado de cara com<n>você.",
+            "text": "E-essa foi por pouco. Meio passo<n>depois,\ne eu teria dado de cara com<n>você.",
             "choice_data_list": [
                 "Olhe bem por onde anda.",
                 "Olhe bem por onde anda."
@@ -22,7 +23,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Sinto muitíssimo! Você se machucou?<n>Eu\nestava tão perdida em meus<n>pensamentos\nque não percebi que<n>você estava aí!",
+            "text": "Sinto muitíssimo! Você se machucou? Eu<n>\nestava tão perdida em meus<n>pensamentos\nque não percebi que você<n>estava aí!",
             "choice_data_list": [
                 "Não se preocupe! Estou bem!"
             ]
@@ -44,34 +45,34 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Você tem razão! Só porque você\nrega<n>o chão com diligência não\nsignifica<n>que as mudas brotarão logo."
+            "text": "Você tem razão! Só porque você\nrega o<n>chão com diligência não\nsignifica que as<n>mudas brotarão logo."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Em outras palavras, \"um roseiral\nnão<n>se constrói em um dia.\""
+            "text": "Em outras palavras, \"um roseiral\nnão se<n>constrói em um dia.\""
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Uau, que palavras de sabedoria! Terei<n>que\nanotar isso no meu caderninho<n>mais tarde!",
+            "text": "Uau, que palavras de sabedoria! Terei<n>que\nanotar isso no meu caderninho mais<n>tarde!",
             "choice_data_list": [
                 "(Isso... soa muito como outro provérbio...)"
             ]
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Certo! O tempo de indecisão acabou!<n>\nVou escolher um único método e<n>\nfocar todos os meus esforços nele!"
+            "text": "Certo! O tempo de indecisão acabou!<n>\nVou escolher um único método e\nfocar<n>todos os meus esforços nele!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Obrigada! Agora que estou livre\nde<n>distrações, sinto que posso\nme<n>dedicar totalmente ao treino!"
+            "text": "Obrigada! Agora que estou livre\nde<n>distrações, sinto que posso\nme dedicar<n>totalmente ao treino!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Jamais esquecerei sua gentileza\nde<n>hoje. Prometo retribuir quando\nnos<n>encontrarmos na próxima!"
+            "text": "Jamais esquecerei sua gentileza\nde hoje.<n>Prometo retribuir quando\nnos<n>encontrarmos na próxima!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Hehe. Vejo você por aí, então! Até<n>mais!"
+            "text": "Hehe. Vejo você por aí, então! Até mais!"
         },
         {
             "name": "Monólogo",
@@ -79,15 +80,15 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ah, entendi. Você tem um ponto.\nNão<n>saberei qual método me serve\nse eu<n>não tentar outros diferentes."
+            "text": "Ah, entendi. Você tem um ponto.\nNão<n>saberei qual método me serve\nse eu não<n>tentar outros diferentes."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Quanto mais se semeia, mais se<n>colhe, não é?"
+            "text": "Quanto mais se semeia, mais se colhe,<n>não é?"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ooh, essas são palavras sábias! É<n>melhor\neu anotar isso antes que eu<n>esqueça.",
+            "text": "Ooh, essas são palavras sábias! É melhor<n>\neu anotar isso antes que eu esqueça.",
             "choice_data_list": [
                 "(Me parece mais senso comum...)"
             ]
@@ -98,11 +99,11 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Graças a você, a névoa em minha<n>\nmente se dissipou! Finalmente<n>\nconsigo ver o caminho à frente!"
+            "text": "Graças a você, a névoa em minha\nmente<n>se dissipou! Finalmente\nconsigo ver o<n>caminho à frente!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Jamais esquecerei sua gentileza\nde<n>hoje. Prometo retribuir quando\nnos<n>encontrarmos na próxima!",
+            "text": "Jamais esquecerei sua gentileza\nde hoje.<n>Prometo retribuir quando\nnos<n>encontrarmos na próxima!",
             "choice_data_list": [
                 "Ah, não se preocupe com isso. Não foi nada\ndemais."
             ]
@@ -113,7 +114,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Se precisar de ajuda algum dia,\npor<n>favor, não hesite em pedir.\nSerá um<n>prazer ajudar você!"
+            "text": "Se precisar de ajuda algum dia, por<n>favor, não\nhesite em pedir. Será um<n>prazer ajudar você!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sakura Chiyono O sorri<n>calorosamente\npara mim e depois<n>parte."
+            "text": "Sakura Chiyono O sorri calorosamente<n>\npara mim e depois parte."
         }
     ]
 }

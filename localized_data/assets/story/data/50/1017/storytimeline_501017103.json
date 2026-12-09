@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje começa o acampamento de<n>\nverão, onde as Umamusume treinam<n>\npara aprimorar suas habilidades."
+            "text": "Hoje começa o acampamento de\nverão,<n>onde as Umamusume treinam\npara<n>aprimorar suas habilidades."
         },
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas Symboli Rudolf ainda\nnão deixou<n>a academia."
+            "text": "Mas Symboli Rudolf ainda\nnão deixou a<n>academia."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Hishi Amazon e Fuji Kiseki. Os<n>relatórios\nde situação de vocês, por<n>favor.",
+            "text": "Hishi Amazon e Fuji Kiseki. Os relatórios<n>\nde situação de vocês, por favor.",
             "choice_data_list": [
                 "(Se bem me lembro... elas são as\nlíderes dos dormitórios Miho e Ritto.)"
             ],
@@ -25,14 +26,14 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Todos as moradoras do Dormitório<n>Miho\nestão presentes. Elas<n>embarcaram\nno ônibus que acabou<n>de partir.",
+            "text": "Todos as moradoras do Dormitório<n>\nMiho estão presentes. Elas embarcaram<n>\nno ônibus que acabou de partir.",
             "color_text_info_list": [
                 "Miho"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Todos as residentes do Dormitório<n>Ritto\ntambém já partiram. Exceto uma<n>aluna\nque informou estar doente esta<n>manhã.",
+            "text": "Todos as residentes do Dormitório Ritto<n>\ntambém já partiram. Exceto uma aluna<n>\nque informou estar doente esta manhã.",
             "color_text_info_list": [
                 "Ritto Dormitory"
             ]
@@ -43,7 +44,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sim. Deixei-a aos cuidados\nda equipe<n>da academia."
+            "text": "Sim. Deixei-a aos cuidados\nda equipe da<n>academia."
         },
         {
             "name": "Symboli Rudolf",
@@ -51,7 +52,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Pode deixar. Só não vai\nse atrasar,<n>presidente!"
+            "text": "Pode deixar. Só não vai se atrasar,<n>presidente!"
         },
         {
             "name": "Symboli Rudolf",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Assim que terminarmos a última<n>\nconferência, também poderemos<n>partir.",
+            "text": "Assim que terminarmos a última<n>\nconferência, também poderemos partir.",
             "choice_data_list": [
                 "Hoje não vai liderar a marcha?",
                 "Hoje não vai liderar a marcha?"
@@ -67,18 +68,18 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Acredito que Air Groove\ntem tudo sob<n>controle."
+            "text": "Acredito que Air Groove tem tudo sob<n>controle."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Além disso, quero verificar como está<n>\na aluna que precisou ficar para trás.",
+            "text": "Além disso, quero verificar como está\na<n>aluna que precisou ficar para trás.",
             "choice_data_list": [
-                "Mas e se você perder o\ninício do acampamento?"
+                "Mas e se você perder o início do acampamento?"
             ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Já pensei em uma forma\nde evitar<n>isso. A propósito..."
+            "text": "Já pensei em uma forma de\nevitar isso. A<n>propósito..."
         },
         {
             "name": "Symboli Rudolf",
@@ -117,15 +118,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Seu treinador está com uma cara<n>\nmeio pálida. Está tudo bem?"
+            "text": "Seu treinador está com uma cara\nmeio<n>pálida. Está tudo bem?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Claro. Imagino que sua direção<n>\nfrequentemente deixe as pessoas<n>\nsem palavras de tão impressionadas."
+            "text": "Claro. Imagino que sua direção<n>\nfrequentemente deixe as pessoas\nsem<n>palavras de tão impressionadas."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Não é mesmo, Treinador? As<n>\nhabilidades da Maruzensky ao<n>volante\nestão em outro nível, não<n>estão?",
+            "text": "Não é mesmo, Treinador? As<n>\nhabilidades da Maruzensky ao volante<n>\nestão em outro nível, não estão?",
             "choice_data_list": [
                 "É... certamente são...",
                 "É... certamente são..."
@@ -133,14 +134,14 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Se quiser, também posso pedir que<n>\nela nos leve de volta na volta de—",
+            "text": "Se quiser, também posso pedir que\nela<n>nos leve de volta na volta de—",
             "choice_data_list": [
                 "N-não precisa, estou bem!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Depois de alguns solavancos pelo<n>caminho,\no acampamento de verão<n>finalmente começa."
+            "text": "Depois de alguns solavancos pelo<n>caminho, o\nacampamento de verão<n>finalmente começa."
         }
     ]
 }

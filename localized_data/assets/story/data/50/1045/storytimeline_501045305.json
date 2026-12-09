@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Disseram que era impossível,\nmas,<n>de algum jeito, eu consegui..."
+            "text": "Disseram que era impossível, mas,\nde<n>algum jeito, eu consegui..."
         },
         {
             "name": "Super Creek",
@@ -18,15 +19,15 @@
         },
         {
             "name": "Super Creek",
-            "text": "Bem, seja lá o que você fez, isso me<n>\najudou a correr uma ótima corrida<n>\napesar dos meus problemas de<n>saúde."
+            "text": "Bem, seja lá o que você fez, isso me<n>\najudou a correr uma ótima corrida<n>\napesar dos meus problemas de saúde."
         },
         {
             "name": "Super Creek",
-            "text": "Estou tão feliz! Posso fazer carinho<n>\nna sua cabeça como recompensa?"
+            "text": "Estou tão feliz! Posso fazer carinho\nna<n>sua cabeça como recompensa?"
         },
         {
             "name": "Super Creek",
-            "text": "Ficar mimando você nas Clássicas\né<n>tudo com que tenho sonhado! ♪",
+            "text": "Ficar mimando você nas Clássicas\né tudo<n>com que tenho sonhado! ♪",
             "choice_data_list": [
                 "É claro que pode!",
                 "É claro que pode!"
@@ -54,7 +55,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Chamar você de bom Treinador não<n>parece\nfazer jus a uma conquista tão<n>grandiosa.\nPosso elogiar você de<n>outra forma?",
+            "text": "Chamar você de bom Treinador não<n>parece\nfazer jus a uma conquista tão<n>grandiosa.\nPosso elogiar você de outra<n>forma?",
             "choice_data_list": [
                 "Claro, não me importo.",
                 "Claro, não me importo."
@@ -70,11 +71,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela me elogia com o raríssimo\nelogio<n>de “Treinador incrível”."
+            "text": "Ela me elogia com o raríssimo\nelogio de<n>“Treinador incrível”."
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek milagrosamente<n>\nconquista a Satsuki Sho! Parabéns!"
+            "text": "Super Creek milagrosamente\nconquista<n>a Satsuki Sho! Parabéns!"
         }
     ]
 }

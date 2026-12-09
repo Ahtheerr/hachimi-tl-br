@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Fã B",
-            "text": "Pois é, ela correu com toda a garra.<n>Será\nque ela é mesmo essa<n>encrenqueira que dizem?"
+            "text": "Pois é, ela correu com toda a garra. Será<n>que\nela é mesmo essa encrenqueira que<n>dizem?"
         },
         {
             "name": "Reporter A",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A corrida de Agnes Tachyon inspira<n>uma\nmudança de opinião em quem a<n>observa."
+            "text": "A corrida de Agnes Tachyon inspira uma<n>\nmudança de opinião em quem a<n>observa."
         },
         {
             "name": "Agnes Tachyon",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hahaha... AHAHAHA! Nada mal! Nada<n>mal mesmo!"
+            "text": "Hahaha... AHAHAHA! Nada\nmal! Nada<n>mal mesmo!"
         },
         {
             "name": "Agnes Tachyon",
@@ -48,22 +49,22 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Sim, também acho! Quem dera eu<n>\npudesse copiar essa lembrança da<n>\nminha mente e salvá-la em algum<n>lugar."
+            "text": "Sim, também acho! Quem dera eu<n>\npudesse copiar essa lembrança da\nminha<n>mente e salvá-la em algum lugar."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "De qualquer forma, isso é só o<n>começo.",
+            "text": "De qualquer forma, isso é só o começo.",
             "choice_data_list": [
                 "O começo?"
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah, é mesmo. Está na hora de<n>\ncumprir minha promessa a você."
+            "text": "Ah, é mesmo. Está na hora de\ncumprir<n>minha promessa a você."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Quando estiver pronto, vamos\nnos<n>encontrar no seu escritório.\nTenho<n>algo para lhe contar."
+            "text": "Quando estiver pronto, vamos nos<n>encontrar\nno seu escritório. Tenho algo<n>para lhe contar."
         },
         {
             "name": "Monólogo",

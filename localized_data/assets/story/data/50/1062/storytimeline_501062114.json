@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Minha forma realmente desmoronou<n>\nna segunda metade. Acho que\nainda<n>não tenho Vigor o bastante."
+            "text": "Minha forma realmente desmoronou\nna<n>segunda metade. Acho que\nainda não<n>tenho Vigor o bastante."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "A gente pode fazer mais treinos pra<n>\naumentar o meu Vigor? Eu preciso<n>\ncorrer mais por conta própria<n>também..."
+            "text": "A gente pode fazer mais treinos pra<n>\naumentar o meu Vigor? Eu preciso<n>\ncorrer mais por conta própria também..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela pega o caderno dela e vejo o<n>quão lotada\nestá a sua rotina de<n>treinamento pessoal.",
+            "text": "Ela pega o caderno dela e vejo o quão<n>lotada\nestá a sua rotina de treinamento<n>pessoal.",
             "choice_data_list": [
                 "Você está muito motivada, hein?",
                 "Você está muito motivada, hein?"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah! Não, não, hehe. Digo, é assim que<n>fica\no caderno de todo mundo. Isso<n>só significa\nque eu preciso trabalhar<n>ainda mais duro."
+            "text": "Ah! Não, não, hehe. Digo, é assim que<n>fica\no caderno de todo mundo. Isso só<n>significa\nque eu preciso trabalhar ainda<n>mais duro."
         },
         {
             "name": "Matikanetannhauser",
@@ -38,11 +39,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto treinamos, muitos<n>\nrepórteres se reúnem nas<n>proximidades\npara entrevistar a<n>Mihono Bourbon."
+            "text": "Um dia, enquanto treinamos, muitos<n>\nrepórteres se reúnem nas proximidades<n>\npara entrevistar a Mihono Bourbon."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "A Bourbon tem sido muito<n>entrevistada\nultimamente. Com o<n>quão boa ela tá\nficando, acho que não<n>deveria ser surpresa."
+            "text": "A Bourbon tem sido muito entrevistada<n>\nultimamente. Com o quão boa ela tá<n>\nficando, acho que não deveria ser<n>surpresa."
         },
         {
             "name": "Repórter de Óculos",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Repórter de Óculos",
-            "text": "...Espero muito conseguir escrever<n>um bom\nartigo. Mas tenho certeza de<n>que dessa\nvez vai ser um fracasso<n>também... <i>Suspiro...</i>"
+            "text": "...Espero muito conseguir escrever um<n>bom\nartigo. Mas tenho certeza de que<n>dessa\nvez vai ser um fracasso também...<n><i>Suspiro...</i>"
         },
         {
             "name": "Matikanetannhauser",
@@ -58,15 +59,15 @@
         },
         {
             "name": "Repórter de Óculos",
-            "text": "Ah, é mesmo?! Então tem uma<n>Umamusume na\nqual você está de<n>olho no Japanese Derby?!"
+            "text": "Ah, é mesmo?! Então tem uma<n>Umamusume na\nqual você está de olho<n>no Japanese Derby?!"
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Afirmativo. Ela geralmente é mais do<n>tipo\nquieta e modesta, mas eu peguei<n>um\nvislumbre da força dela na<n>Satsuki Sho."
+            "text": "Afirmativo. Ela geralmente é mais do<n>\ntipo quieta e modesta, mas eu peguei<n>um\nvislumbre da força dela na Satsuki<n>Sho."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Eu a observei treinar desde então<n>\ntambém, e confirmei que ela\nestá<n>melhorando rapidamente."
+            "text": "Eu a observei treinar desde então<n>também, e\nconfirmei que ela está<n>melhorando rapidamente."
         },
         {
             "name": "Mihono Bourbon",
@@ -74,11 +75,11 @@
         },
         {
             "name": "Repórter de Óculos",
-            "text": "M-Muito obrigado! Ahn... então,<n>\nagora, eu gostaria de perguntar..."
+            "text": "M-Muito obrigado! Ahn... então,\nagora,<n>eu gostaria de perguntar..."
         },
         {
             "name": "Repórter A",
-            "text": "Com licença! De quem\nexatamente<n>você está falando?"
+            "text": "Com licença! De quem\nexatamente você<n>está falando?"
         },
         {
             "name": "Mihono Bourbon",
@@ -86,22 +87,22 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Mentira! Então a Bourbon também<n>\ntava de olho na Rice Shower?"
+            "text": "Mentira! Então a Bourbon também\ntava<n>de olho na Rice Shower?"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, é verdade. Eu\nentrevistei a Rice<n>outro dia!",
+            "text": "Ah, é verdade. Eu entrevistei a Rice<n>outro dia!",
             "choice_data_list": [
                 "Você entrevistou?"
             ]
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Sim. Eu trombei com ela\nenquanto<n>tava dando uma volta..."
+            "text": "Sim. Eu trombei com ela\nenquanto tava<n>dando uma volta..."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, Rice! Que coincidência! Tô ansiosa<n>\npra correr com você no Derby!"
+            "text": "Ah, Rice! Que coincidência! Tô\nansiosa<n>pra correr com você no Derby!"
         },
         {
             "name": "Rice Shower",
@@ -109,19 +110,19 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Peraí um segundo. Isso é um buraco<n>\nna sola do seu sapato? Você tá bem?"
+            "text": "Peraí um segundo. Isso é um buraco\nna<n>sola do seu sapato? Você tá bem?"
         },
         {
             "name": "Rice Shower",
-            "text": "Ah! Tem razão! Talvez eu tenha<n>corrido\ndemais. Eu deveria comprar<n>um par novo."
+            "text": "Ah! Tem razão! Talvez eu tenha corrido<n>\ndemais. Eu deveria comprar um par<n>novo."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Você tem corrido tanto que seus<n>\nsapatos tão caindo aos pedaços?!<n>\nVocê deve estar ralando pra valer!"
+            "text": "Você tem corrido tanto que seus<n>\nsapatos tão caindo aos pedaços?!\nVocê<n>deve estar ralando pra valer!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Pensando bem, quando corri com<n>\nvocê na Satsuki Sho, deu pra<n>perceber\no quanto você tem<n>trabalhado duro!\nVocê correu muito<n>bem também."
+            "text": "Pensando bem, quando corri com você<n>\nna Satsuki Sho, deu pra perceber o<n>\nquanto você tem trabalhado duro!\nVocê<n>correu muito bem também."
         },
         {
             "name": "Rice Shower",
@@ -129,7 +130,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Alcançar... quem? Ah, você\nquer dizer<n>a Bourbon?"
+            "text": "Alcançar... quem? Ah, você\nquer dizer a<n>Bourbon?"
         },
         {
             "name": "Rice Shower",
@@ -145,11 +146,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Desculpa, eu não queria te espiar!<n>\nMas você tava tão apaixonada que<n>\nme deu vontade de torcer por você!"
+            "text": "Desculpa, eu não queria te espiar!\nMas<n>você tava tão apaixonada que\nme deu<n>vontade de torcer por você!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Eu entendo perfeitamente o porquê<n>\nde você se inspirar na Bourbon!"
+            "text": "Eu entendo perfeitamente o porquê\nde<n>você se inspirar na Bourbon!"
         },
         {
             "name": "Rice Shower",
@@ -165,7 +166,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ela é tão forte e legal e faz\ntodo<n>mundo sorrir quando a\nveem. Ela é<n>realmente incrível!"
+            "text": "Ela é tão forte e legal e faz todo mundo<n>sorrir\nquando a veem. Ela é realmente<n>incrível!"
         },
         {
             "name": "Rice Shower",
@@ -181,7 +182,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "As duas são incríveis! A Bourbon por<n>\nconseguir inspirar todo mundo<n>daquele\njeito, e a Rice por trabalhar<n>tão duro\npra melhorar por causa da<n>Bourbon!"
+            "text": "As duas são incríveis! A Bourbon por<n>\nconseguir inspirar todo mundo daquele<n>\njeito, e a Rice por trabalhar tão duro\npra<n>melhorar por causa da Bourbon!"
         },
         {
             "name": "Repórter de Óculos",
@@ -189,7 +190,7 @@
         },
         {
             "name": "Repórter A",
-            "text": "Com licença! Você se importaria de<n>me\ncontar um pouco mais sobre<n>isso?!"
+            "text": "Com licença! Você se importaria de\nme<n>contar um pouco mais sobre isso?!"
         },
         {
             "name": "Matikanetannhauser",
@@ -209,11 +210,11 @@
         },
         {
             "name": "Repórter B",
-            "text": "Mas os chefões disseram que a<n>\ngente não precisa se importar com<n>\nmais ninguém. É sobre a Mihono<n>\nBourbon que todo mundo quer ler..."
+            "text": "Mas os chefões disseram que a gente<n>não\nprecisa se importar com mais<n>ninguém. É sobre\na Mihono Bourbon que<n>todo mundo quer ler..."
         },
         {
             "name": "Monólogo",
-            "text": "Eles parecem estar muito envolvidos<n>\ncom o trabalho para perceber que a<n>\nUmamusume bem na frente deles<n>\ntambém vai correr no Japanese<n>Derby.",
+            "text": "Eles parecem estar muito envolvidos<n>\ncom o trabalho para perceber que\na<n>Umamusume bem na frente deles<n>\ntambém vai correr no Japanese Derby.",
             "choice_data_list": [
                 "(Como o treinador dela, não\nposso ficar sentado aqui calado...)"
             ]
@@ -227,7 +228,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Eu entendo que o relacionamento<n>\nnotável entre a Bourbon e a Rice<n>\npossa ofuscar as outras corredoras!"
+            "text": "Eu entendo que o relacionamento<n>\nnotável entre a Bourbon e a Rice\npossa<n>ofuscar as outras corredoras!"
         },
         {
             "name": "Matikanetannhauser",
@@ -247,7 +248,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Não, não, não! Eu super entendo!<n>Digo,\nnão tem nada de especial em<n>mim! Eu\nsou comum! Sou uma<n>joão-ninguém!"
+            "text": "Não, não, não! Eu super entendo! Digo,<n>\nnão tem nada de especial em mim! Eu<n>\nsou comum! Sou uma joão-ninguém!"
         },
         {
             "name": "Repórter de Óculos",
@@ -255,27 +256,27 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Mas... Mas mesmo assim... Eu<n>\nacredito que tenho chance de ganhar."
+            "text": "Mas... Mas mesmo assim... Eu\nacredito<n>que tenho chance de ganhar."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Afinal, eu sou igual a todo mundo. Se<n>\nnão for o primeiro lugar, eu não<n>quero!"
+            "text": "Afinal, eu sou igual a todo mundo. Se<n>\nnão for o primeiro lugar, eu não quero!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela tem a mesma aura gentil de<n>sempre, mas\nhá uma inegável paixão<n>nas palavras dela."
+            "text": "Ela tem a mesma aura gentil de sempre,<n>mas\nhá uma inegável paixão nas<n>palavras dela."
         },
         {
             "name": "Monólogo",
-            "text": "Algumas horas depois, vemos o<n>repórter com\nos óculos redondos<n>parecendo comovido."
+            "text": "Algumas horas depois, vemos o repórter<n>com\nos óculos redondos parecendo<n>comovido."
         },
         {
             "name": "Repórter de Óculos",
-            "text": "...Isso mesmo. Você não\nprecisa ser<n>especial..."
+            "text": "...Isso mesmo. Você não precisa ser<n>especial..."
         },
         {
             "name": "Repórter de Óculos",
-            "text": "Você não precisa ser especial...\nVocê<n>só precisa querer vencer...",
+            "text": "Você não precisa ser especial...\nVocê só<n>precisa querer vencer...",
             "choice_data_list": [
                 "(...?)"
             ]

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É o Dia de São Valentim, um dia para<n>\npresentear aqueles que são<n>especiais\npara nós com chocolate,<n>como\nforma de amizade, amor e<n>gratidão."
+            "text": "É o Dia de São Valentim, um dia para<n>\npresentear aqueles que são especiais<n>\npara nós com chocolate, como\nforma de<n>amizade, amor e gratidão."
         },
         {
             "name": "Mejiro Dober",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "É de uma loja famosa,\nentão deve<n>ser gostoso.",
+            "text": "É de uma loja famosa, então deve ser<n>gostoso.",
             "choice_data_list": [
                 "Valeu!"
             ]
@@ -44,7 +45,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Aí está você, Dober! Eu tinha a<n>\nsensação de que estaria aqui."
+            "text": "Aí está você, Dober! Eu tinha a\nsensação<n>de que estaria aqui."
         },
         {
             "name": "Mejiro Dober",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Enfim, é por isso que não se deve<n>aquecer\no chocolate diretamente<n>numa panela."
+            "text": "Enfim, é por isso que não se deve<n>aquecer\no chocolate diretamente numa<n>panela."
         },
         {
             "name": "Mejiro Bright",
@@ -72,15 +73,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Espera aí. Eu sei por que <i>nós</i><n>estamos\naqui, mas por que <i>você</i><n>também\nestá fazendo chocolates,<n>Treinador?"
+            "text": "Espera aí. Eu sei por que <i>nós</i> estamos<n>\naqui, mas por que <i>você</i> também\nestá<n>fazendo chocolates, Treinador?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Espera um segundo. Você não<n>\nprecisava se dar ao trabalho de vir<n>fazer\nchocolates com a gente,<n>Treinadora."
+            "text": "Espera um segundo. Você não precisava<n>\nse dar ao trabalho de vir fazer<n>\nchocolates com a gente, Treinadora."
         },
         {
             "name": "Mejiro Bright",
-            "text": "É mais divertido fazer\nchocolates<n>juntos, não é?",
+            "text": "É mais divertido fazer chocolates juntos,<n>não é?",
             "choice_data_list": [
                 "Eu também quero demonstrar\nminha gratidão com chocolates.",
                 "Eu também quero demonstrar\nminha gratidão com chocolates."
@@ -88,7 +89,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "É mais divertido fazer\nchocolates<n>juntos, não é?",
+            "text": "É mais divertido fazer chocolates juntos,<n>não é?",
             "choice_data_list": [
                 "Eu também quero demonstrar\nminha gratidão com chocolates.",
                 "Eu também quero demonstrar\nminha gratidão com chocolates."
@@ -96,25 +97,25 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hã. Então você também tem\nalguém<n>a quem quer agradecer...",
+            "text": "Hã. Então você também tem\nalguém a<n>quem quer agradecer...",
             "choice_data_list": [
                 "Quer saber para quem são?"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "Acho que tudo bem, então... Está<n>\nfazendo para a Diretora, para\na<n>Tazuna ou alguém assim?",
+            "text": "Acho que tudo bem, então... Está<n>fazendo para\na Diretora, para a Tazuna<n>ou alguém assim?",
             "choice_data_list": [
                 "Quer saber para quem são?"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "C-como se fosse! Pare de falar<n>\ncoisas estranhas e volte ao trabalho!"
+            "text": "C-como se fosse! Pare de falar\ncoisas<n>estranhas e volte ao trabalho!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Esse olhar... Você está me<n>provocando,\nnão está? Tudo bem.<n>Não precisa me\ncontar. Vamos voltar<n>ao trabalho, certo?"
+            "text": "Esse olhar... Você está me provocando,<n>\nnão está? Tudo bem. Não precisa me<n>\ncontar. Vamos voltar ao trabalho,<n>certo?"
         },
         {
             "name": "Mejiro Bright",
@@ -130,7 +131,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Agora só preciso dar estes\npara Ryan<n>e as outras, mas..."
+            "text": "Agora só preciso dar estes\npara Ryan e<n>as outras, mas..."
         },
         {
             "name": "Mejiro Dober",
@@ -150,7 +151,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Hehe. Vou me servir dos\npedaços<n>que vocês fizeram!",
+            "text": "Hehe. Vou me servir dos\npedaços que<n>vocês fizeram!",
             "choice_data_list": [
                 "Posso pegar um dos seus chocolates, Dober?"
             ]
@@ -173,7 +174,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Tanto faz! Pode comer, se quiser!\nEu<n>nem sei se ficaram gostosos,\npara<n>começo de conversa!"
+            "text": "Tanto faz! Pode comer, se quiser! Eu<n>nem sei\nse ficaram gostosos, para<n>começo de conversa!"
         },
         {
             "name": "Mejiro Dober",
@@ -181,7 +182,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar de sua hesitação, as<n>bochechas\nde Mejiro Dober ficam<n>levemente\ncoradas enquanto ela<n>coloca na boca\num pedaço do<n>chocolate que fiz."
+            "text": "Apesar de sua hesitação, as bochechas<n>\nde Mejiro Dober ficam levemente<n>\ncoradas enquanto ela coloca na boca<n>\num pedaço do chocolate que fiz."
         },
         {
             "name": "Monólogo",
@@ -189,11 +190,11 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Eu queria dar alguns chocolates\na<n>vocês antes de dar qualquer\num para<n>Ryan e as outras, mas..."
+            "text": "Eu queria dar alguns chocolates a vocês<n>antes\nde dar qualquer um para Ryan e as<n>outras, mas..."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Há alguém a quem vocês gostariam<n>de dar seus\nchocolates primeiro, além<n>de mim, não é?"
+            "text": "Há alguém a quem vocês gostariam de<n>dar\nseus chocolates primeiro, além de<n>mim, não é?"
         },
         {
             "name": "Mejiro Dober",
@@ -201,11 +202,11 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Não serei tão indelicada a ponto de<n>estragar\no momento de vocês. Vou<n>me retirar agora!\nNão se importem<n>com minhas lágrimas!"
+            "text": "Não serei tão indelicada a ponto de<n>estragar\no momento de vocês. Vou me<n>retirar agora!\nNão se importem com<n>minhas lágrimas!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "E-espera um segundo. Esse era\no<n>seu plano desde o começo?"
+            "text": "E-espera um segundo. Esse era\no seu<n>plano desde o começo?"
         },
         {
             "name": "Mejiro Bright",
@@ -221,7 +222,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "N-não diga desse jeito!\nIsso me<n>deixa ainda mais—"
+            "text": "N-não diga desse jeito!\nIsso me deixa<n>ainda mais—"
         },
         {
             "name": "Mejiro Dober",
@@ -237,7 +238,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Seus chocolates ficaram muito bons,<n>\nTreinadora. Tenho certeza de que<n>\nquem quer que os receba ficará feliz.",
+            "text": "Seus chocolates ficaram muito bons,<n>\nTreinadora. Tenho certeza de que\nquem<n>quer que os receba ficará feliz.",
             "choice_data_list": [
                 "Aqui, coma algo doce para se acalmar.",
                 "Você é a pessoa para quem quero\ndar meus chocolates, Dober."
@@ -245,7 +246,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Algo doce? Espera, você\nquer dizer<n>tipo chocolate?",
+            "text": "Algo doce? Espera, você\nquer dizer tipo<n>chocolate?",
             "choice_data_list": [
                 "Feliz Dia de São Valentim! Er...\ndesculpe por eles serem tão feios.",
                 "Eles não são muito bonitos, mas\ncoloquei meus sentimentos neles."
@@ -269,11 +270,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Como você consegue fazer tão<n>facilmente\nas coisas que eu não<n>consigo?!"
+            "text": "Como você consegue fazer tão<n>\nfacilmente as coisas que eu não<n>consigo?!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Eu sou tão patética... E eu ainda\ntentei<n>me safar dando chocolates<n>\ncomprados em loja para você."
+            "text": "Eu sou tão patética... E eu ainda tentei<n>me safar\ndando chocolates comprados<n>em loja para você."
         },
         {
             "name": "Mejiro Dober",
@@ -285,19 +286,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "<i>Suspiro.</i> Eu me sinto uma idiota por<n>ter\ntentado escolher o caminho mais<n>fácil..."
+            "text": "<i>Suspiro.</i> Eu me sinto uma idiota por ter<n>\ntentado escolher o caminho mais fácil..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Eu sei que já lhe dei alguns<n>chocolates,\nmas vai aceitar estes,<n>Treinadora?"
+            "text": "Eu sei que já lhe dei alguns chocolates,<n>\nmas vai aceitar estes, Treinadora?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Pegue. Só estou dando porque\nnão<n>quero ser a única que fica\nrecebendo<n>chocolates, entendeu?"
+            "text": "Pegue. Só estou dando porque não<n>quero ser a\núnica que fica recebendo<n>chocolates, entendeu?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Eles não são tão bonitos quanto os<n>\nchocolates comprados em loja, mas<n>fiz\no meu melhor enquanto preparava<n>eles."
+            "text": "Eles não são tão bonitos quanto os<n>\nchocolates comprados em loja, mas fiz\no<n>meu melhor enquanto preparava eles."
         }
     ]
 }

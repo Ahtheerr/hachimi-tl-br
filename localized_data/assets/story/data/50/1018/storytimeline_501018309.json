@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Narrador",
-            "text": "Air Groove é a campeã da Tríplice<n>\nTiara! Acabamos de testemunhar o<n>\nnascimento de uma imperatriz<n>imbatível!"
+            "text": "Air Groove é a campeã da Tríplice\nTiara!<n>Acabamos de testemunhar o\nnascimento<n>de uma imperatriz imbatível!"
         },
         {
             "name": "Fã Masculino",
-            "text": "I-incrível! Ainda bem que eu vim<n>hoje!\nVocê é a melhor, Air Groove!<n>Parabéns!"
+            "text": "I-incrível! Ainda bem que eu vim hoje!<n>\nVocê é a melhor, Air Groove! Parabéns!"
         },
         {
             "name": "Fã Feminina",
-            "text": "<i>Snif...</i> Ahhh, Air Groove!\nVocê foi<n>maravilhosa!"
+            "text": "<i>Snif...</i> Ahhh, Air Groove! Você foi<n>maravilhosa!"
         },
         {
             "name": "Fans",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Narrador",
-            "text": "Todos aqui no Hipódromo de Quioto<n>\nexplodiram em aplausos para a<n>Imperatriz!\nTestemunhamos história<n>hoje, pessoal! Uma\nsalva de palmas<n>para Air Groove! Parabéns!"
+            "text": "Todos aqui no Hipódromo de Quioto<n>\nexplodiram em aplausos para a<n>Imperatriz!\nTestemunhamos história<n>hoje, pessoal! Uma\nsalva de palmas para<n>Air Groove! Parabéns!"
         },
         {
             "name": "Air Groove",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Conquistamos algo realmente<n>grandioso hoje.",
+            "text": "Conquistamos algo realmente grandioso<n>hoje.",
             "choice_data_list": [
                 "Air Groove!"
             ]
@@ -44,7 +45,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Heh. Acho que eu disse que\nfaria jus<n>ao seu trabalho árduo."
+            "text": "Heh. Acho que eu disse que\nfaria jus ao<n>seu trabalho árduo."
         },
         {
             "name": "Air Groove",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com os aplausos ecoando atrás\nde<n>nós, começamos a caminhar\nde volta<n>para a sala de espera."
+            "text": "Com os aplausos ecoando atrás\nde nós,<n>começamos a caminhar\nde volta para a<n>sala de espera."
         },
         {
             "name": "Mejiro Dober",
@@ -64,7 +65,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Parabéns por vencer a Shuka Sho!<n>Eu,\nhum, só queria te dizer uma<n>coisa..."
+            "text": "Parabéns por vencer a Shuka Sho! Eu,<n>\nhum, só queria te dizer uma coisa..."
         },
         {
             "name": "Mejiro Dober",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Vou trabalhar incansavelmente para<n>\nalcançar você. Vou me aproximar<n>\nmais a cada dia que passar."
+            "text": "Vou trabalhar incansavelmente para<n>\nalcançar você. Vou me aproximar\nmais a<n>cada dia que passar."
         },
         {
             "name": "Mejiro Dober",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Não pare de me perseguir. Estou<n>ansiosa\npelo dia em que nos<n>encontraremos na pista."
+            "text": "Não pare de me perseguir. Estou ansiosa<n>\npelo dia em que nos encontraremos na<n>pista."
         },
         {
             "name": "Mejiro Dober",
@@ -128,11 +129,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Ser o ideal de alguém é uma tarefa<n>\npara a vida inteira. Pelo bem de todas<n>\nas Umamusume que me admiram..."
+            "text": "Ser o ideal de alguém é uma tarefa\npara<n>a vida inteira. Pelo bem de todas\nas<n>Umamusume que me admiram..."
         },
         {
             "name": "Air Groove",
-            "text": "Preciso almejar alturas ainda<n>\nmaiores e me tornar ainda mais forte.",
+            "text": "Preciso almejar alturas ainda maiores\ne<n>me tornar ainda mais forte.",
             "choice_data_list": [
                 "Estou com você."
             ]

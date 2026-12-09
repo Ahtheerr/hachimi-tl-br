@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, Daiwa Scarlet\nrecebe uma<n>carta de fã."
+            "text": "Certo dia, Daiwa Scarlet recebe uma<n>carta de fã."
         },
         {
             "name": "Daiwa Scarlet",
@@ -17,22 +18,22 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "A futura número um jamais ficaria<n>\ntoda animada só por uma carta.",
+            "text": "A futura número um jamais ficaria\ntoda<n>animada só por uma carta.",
             "choice_data_list": [
                 "Você está com um sorriso <i>enorme</i>."
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "V-você está vendo coisas!\nVamos,<n>está na hora de treinar!"
+            "text": "V-você está vendo coisas!\nVamos, está<n>na hora de treinar!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "...Vou dar orgulho a todos\nos meus<n>fãs adoradores."
+            "text": "...Vou dar orgulho a todos\nos meus fãs<n>adoradores."
         },
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet fica de\nótimo humor o<n>dia inteiro."
+            "text": "Daiwa Scarlet fica de ótimo humor o dia<n>inteiro."
         }
     ]
 }

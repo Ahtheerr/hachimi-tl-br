@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "T.M. Opera O",
-            "text": "Ah, céus! A situação é grave,<n>Treinador!"
+            "text": "Ah, céus! A situação é grave, Treinador!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Minha paixão pelas corridas começou<n>\na crescer. Temo que não conseguirei<n>\ncontê-la por muito mais tempo!",
+            "text": "Minha paixão pelas corridas começou\na<n>crescer. Temo que não conseguirei<n>\ncontê-la por muito mais tempo!",
             "choice_data_list": [
                 "O-o que devemos fazer?!"
             ]
@@ -17,15 +18,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Lalalááá! ♪ A Soberana Centurial<n>triunfará\nneste dia! ♪ Ou seja, eu,<n>devo dizer! ♪"
+            "text": "Lalalááá! ♪ A Soberana Centurial<n>triunfará\nneste dia! ♪ Ou seja, eu, devo<n>dizer! ♪"
         },
         {
             "name": "T.M. Opera O",
-            "text": "O poder que faz todas tremerem\n—<n>derrotarei qualquer inimiga! ♪\nEssa<n>sou eu! T.M. Opera Ooo! ♪"
+            "text": "O poder que faz todas tremerem\n—<n>derrotarei qualquer inimiga! ♪\nEssa sou<n>eu! T.M. Opera Ooo! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Deixo seus impulsos correrem livres<n>\naté que ela, exultante, siga para a<n>pista."
+            "text": "Deixo seus impulsos correrem livres até<n>\nque ela, exultante, siga para a pista."
         }
     ]
 }

@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Maruzensky, acelerando a todo<n>\nvapor, aproveita a corrida e\ntermina<n>com um bom resultado."
+            "text": "Maruzensky, acelerando a todo\nvapor,<n>aproveita a corrida e\ntermina com um<n>bom resultado."
         },
         {
             "name": "Monólogo",
-            "text": "Embalada pela conquista, ela\ndecide<n>dar mais um passo rumo às<n>\nClássicas correndo na Spring Stakes.",
+            "text": "Embalada pela conquista, ela\ndecide<n>dar mais um passo rumo às\nClássicas<n>correndo na Spring Stakes.",
             "color_text_info_list": [
                 "Clássicas",
                 "Spring Stakes"

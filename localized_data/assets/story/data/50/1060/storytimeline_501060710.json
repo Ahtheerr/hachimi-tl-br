@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
@@ -6,21 +7,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Achei que pudesse ter um<n>desempenho\ndecente — pelo menos é<n>nisso que eu\nsou boa —, mas não<n>consegui nem isso."
+            "text": "Achei que pudesse ter um desempenho<n>\ndecente — pelo menos é nisso que eu<n>\nsou boa —, mas não consegui nem isso."
         },
         {
             "name": "Nice Nature",
-            "text": "Mas acho que tenho que aceitar que<n>é\nsó isso que eu consigo fazer por<n>agora."
-        },
-        {
-            "name": "Nice Nature",
-            "text": "Bom, pelo lado bom, aprendi no\nque<n>preciso trabalhar! Fiquem de\nolho no<n>próximo episódio! Hahaha.",
-            "choice_data_list": [
-                "Isso aí! Eu acredito em você, Nature!",
-                "Isso aí! Eu acredito em você, Nature!",
-                "Você não precisa esconder a sua frustração.",
-                "Você não precisa esconder a sua frustração."
-            ]
+            "text": "Mas acho que tenho que aceitar que é<n>\nsó isso que eu consigo fazer por agora."
         },
         {
             "name": "Nice Nature",
@@ -34,7 +25,17 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Haha, você é muito confiante. Eu não<n>\nfiz nada pra merecer essa confiança.",
+            "text": "Bom, pelo lado bom, aprendi no\nque<n>preciso trabalhar! Fiquem de\nolho no<n>próximo episódio! Hahaha.",
+            "choice_data_list": [
+                "Isso aí! Eu acredito em você, Nature!",
+                "Isso aí! Eu acredito em você, Nature!",
+                "Você não precisa esconder a sua frustração.",
+                "Você não precisa esconder a sua frustração."
+            ]
+        },
+        {
+            "name": "Nice Nature",
+            "text": "Haha, você é muito confiante. Eu não\nfiz<n>nada pra merecer essa confiança.",
             "choice_data_list": [
                 "Mas eu <i>acredito</i> em você! É sério!"
             ]
@@ -45,7 +46,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Eu sei. Você tá sempre me\nfalando<n>isso com essa sua lábia."
+            "text": "Eu sei. Você tá sempre me\nfalando isso<n>com essa sua lábia."
         },
         {
             "name": "Nice Nature",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Você entendeu tudo errado. Eu não tô<n>\ntentando esconder nada. É só que<n>ficar\nfrustrada não vai me deixar mais<n>rápida."
+            "text": "Você entendeu tudo errado. Eu não tô<n>\ntentando esconder nada. É só que ficar<n>\nfrustrada não vai me deixar mais rápida."
         },
         {
             "name": "Nice Nature",
-            "text": "E mais, seria muito fora do<n>\npersonagem eu ficar frustrada...",
+            "text": "E mais, seria muito fora do\npersonagem<n>eu ficar frustrada...",
             "choice_data_list": [
                 "Então eu fico frustrado por você!",
                 "Então eu fico frustrado por você!"
@@ -84,7 +85,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "O que você tá fazendo?! É assim que<n>eu\ndevia me sentir? Para de<n>expressar a\n<i>minha</i> frustração de<n>forma tão agressiva!"
+            "text": "O que você tá fazendo?! É assim que\neu<n>devia me sentir? Para de expressar a<n>\n<i>minha</i> frustração de forma tão agressiva!"
         },
         {
             "name": "Nice Nature",
@@ -99,7 +100,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Não quero que você grite daquele<n>jeito de\nnovo, afinal. Mas ó, não<n>prometo nada!"
+            "text": "Não quero que você grite daquele jeito<n>de\nnovo, afinal. Mas ó, não prometo<n>nada!"
         }
     ]
 }

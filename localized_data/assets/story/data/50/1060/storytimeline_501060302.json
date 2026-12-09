@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certa noite, enquanto caminhamos<n>\npelo centro comercial..."
+            "text": "Certa noite, enquanto caminhamos\npelo<n>centro comercial..."
         },
         {
             "name": "Nice Nature",
@@ -10,14 +11,14 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Venham tentar a sorte na nossa\nrifa<n>de Ano Novo! O prêmio principal\ndeste<n>ano é uma viagem para as\náguas<n>termais com acompanhante!",
+            "text": "Venham tentar a sorte na nossa rifa\nde<n>Ano Novo! O prêmio principal\ndeste ano<n>é uma viagem para as\náguas termais com<n>acompanhante!",
             "color_text_info_list": [
                 "viagem para as águas termais"
             ]
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Os vencedores do primeiro prêmio<n>\nlevam um hambúrguer de cenoura de<n>\nluxo! Os do segundo prêmio, um cesto<n>\nde cenouras! E os do terceiro prêmio<n>\npodem levar pra casa uma única<n>cenoura!"
+            "text": "Os vencedores do primeiro prêmio<n>levam um\nhambúrguer de cenoura de<n>luxo! Os do segundo\nprêmio, um cesto<n>de cenouras! E os do terceiro\nprêmio<n>podem levar pra casa uma única<n>cenoura!"
         },
         {
             "name": "Funcionário da Rifa",
@@ -28,19 +29,19 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Claro! Pode chorar à vontade, mas<n>não vou te\nconsolar depois de levar o<n>prêmio principal!"
+            "text": "Claro! Pode chorar à vontade, mas não<n>vou te\nconsolar depois de levar o<n>prêmio principal!"
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Hehe, você parece bem animada.<n>Vamos ter uma\ndisputa limpa e justa!<n>Não vou pegar leve!"
+            "text": "Hehe, você parece bem animada. Vamos<n>ter\numa disputa limpa e justa! Não vou<n>pegar leve!"
         },
         {
             "name": "Nice Nature",
-            "text": "É assim que eu gosto... pera, como<n>assim?\nPor acaso você costuma<n>roubar nisso?"
+            "text": "É assim que eu gosto... pera, como<n>assim?\nPor acaso você costuma roubar<n>nisso?"
         },
         {
             "name": "Nice Nature",
-            "text": "De qualquer forma, eu não sou a<n>mesma Nature\nde antes! Eu fui no<n>santuário umas cem vezes\nesse ano!<n>Eu definitivamente vou ganhar!",
+            "text": "De qualquer forma, eu não sou a mesma<n>Nature\nde antes! Eu fui no santuário<n>umas cem vezes\nesse ano! Eu<n>definitivamente vou ganhar!",
             "choice_data_list": [
                 "V-Você tá bem empenhada nisso..."
             ],
@@ -50,11 +51,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Bom, eu <i>tenho</i> que me animar.\nÉ isso<n>— o ano em que eu..."
+            "text": "Bom, eu <i>tenho</i> que me animar.\nÉ isso —<n>o ano em que eu..."
         },
         {
             "name": "Nice Nature",
-            "text": "Finalmente me livro do título<n>desonroso\nde \"Colecionadora de<n>Terceiro Lugar\"!",
+            "text": "Finalmente me livro do título desonroso<n>\nde \"Colecionadora de Terceiro Lugar\"!",
             "choice_data_list": [
                 "Colecionadora de Terceiro Lugar?"
             ]
@@ -65,7 +66,7 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Mas não importa quantas vezes ela<n>tente,\nela sempre tira o terceiro<n>prêmio. Isso\naté virou o assunto da<n>cidade por um\ntempo, de tão<n>impressionante! Mas essa\nconversa<n>já deu uma esfriada hoje em dia."
+            "text": "Mas não importa quantas vezes ela<n>tente,\nela sempre tira o terceiro prêmio.<n>Isso\naté virou o assunto da cidade por<n>um\ntempo, de tão impressionante! Mas<n>essa\nconversa já deu uma esfriada hoje<n>em dia."
         },
         {
             "name": "Nice Nature",
@@ -73,11 +74,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Mas isso acaba hoje. Com esse<n>\nlindo bilhete de rifa que eu purifiquei<n>\nno santuário umas cem vezes..."
+            "text": "Mas isso acaba hoje. Com esse lindo<n>\nbilhete de rifa que eu purifiquei\nno<n>santuário umas cem vezes..."
         },
         {
             "name": "Nice Nature",
-            "text": "Eu vou invocar toda a sorte\ndo<n>mundo e ganhar o prêmio<n>\nprincipaaaal! Águas termais, aí vou<n>eu!",
+            "text": "Eu vou invocar toda a sorte do mundo e<n>ganhar\no prêmio principaaaal! Águas<n>termais, aí vou eu!",
             "choice_data_list": [
                 "(Ela endoidou de vez...)"
             ]
@@ -88,15 +89,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seguro a alavanca junto com a\nNice<n>Nature, que parece cheia de\ntodos os<n>tipos de frustrações e até\ninimizade, e<n>giro a máquina de sorteio."
+            "text": "Seguro a alavanca junto com a Nice<n>Nature, que\nparece cheia de todos os<n>tipos de frustrações\ne até inimizade, e<n>giro a máquina de sorteio."
         },
         {
             "name": "Monólogo",
-            "text": "Uma bolinha de plástico cai\nda<n>abertura da máquina..."
+            "text": "Uma bolinha de plástico cai\nda abertura<n>da máquina..."
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Minha nossa! Temos uma ganhadora<n>do\nprêmio principal! Venha pegar seu<n>cupom\npara a viagem pras águas<n>termais! Parabéns!"
+            "text": "Minha nossa! Temos uma ganhadora do<n>\nprêmio principal! Venha pegar seu<n>cupom\npara a viagem pras águas<n>termais! Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -134,19 +135,19 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Mas nossa. Os deuses finalmente<n>decidiram\nmostrar um pouco de pena<n>de mim."
+            "text": "Mas nossa. Os deuses finalmente<n>decidiram\nmostrar um pouco de pena de<n>mim."
         },
         {
             "name": "Nice Nature",
-            "text": "De qualquer forma, conte pra todo<n>\nmundo sobre isso, tá bom? Diga a<n>eles\nque a Nature levou o prêmio<n>principal."
+            "text": "De qualquer forma, conte pra todo<n>\nmundo sobre isso, tá bom? Diga a eles<n>\nque a Nature levou o prêmio principal."
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "É claro! Vou colocar na primeira<n>\npágina do jornal do bairro também!"
+            "text": "É claro! Vou colocar na primeira\npágina<n>do jornal do bairro também!"
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Já tenho a manchete perfeita. \"Natie<n>\nse Redime e Parte Para o Paraíso das<n>\nÁguas Termais com o Treinador!\""
+            "text": "Já tenho a manchete perfeita. \"Natie\nse<n>Redime e Parte Para o Paraíso das<n>\nÁguas Termais com o Treinador!\""
         },
         {
             "name": "Nice Nature",
@@ -154,7 +155,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "O-O quuue?! Eu e o T-Treinador?!<n>Numa via—"
+            "text": "O-O quuue?! Eu e o T-Treinador?! Numa<n>via—"
         },
         {
             "name": "Funcionário da Rifa",
@@ -173,22 +174,22 @@
         },
         {
             "name": "Nice Nature",
-            "text": "N-não, Treinador, não foi isso que eu<n>quis\ndizer! O que eu tava tentando<n>dizer era..."
+            "text": "N-não, Treinador, não foi isso que eu<n>quis\ndizer! O que eu tava tentando dizer<n>era..."
         },
         {
             "name": "Nice Nature",
-            "text": "Ahhh! Quer saber de uma\ncoisa?! Fica<n>com ele!",
+            "text": "Ahhh! Quer saber de uma coisa?! Fica<n>com ele!",
             "choice_data_list": [
                 "Hã?!"
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Quer dizer, não é como se eu<n>quisesse\nir pras águas termais,<n>mesmo. Eu só\nqueria me livrar<n>daquele título idiota!"
+            "text": "Quer dizer, não é como se eu quisesse\nir<n>pras águas termais, mesmo. Eu só\nqueria<n>me livrar daquele título idiota!"
         },
         {
             "name": "Nice Nature",
-            "text": "Agora que consegui, posso\ndar o<n>cupom pra você."
+            "text": "Agora que consegui, posso\ndar o cupom<n>pra você."
         },
         {
             "name": "Nice Nature",
@@ -196,7 +197,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Bom! Acho que vou comprar o\nmelhor<n>contrafilé pra celebrar a\nminha vitória<n>antes de ir pra casa!"
+            "text": "Bom! Acho que vou comprar o melhor<n>contrafilé\npra celebrar a minha vitória<n>antes de ir pra casa!"
         },
         {
             "name": "Monólogo",
@@ -204,7 +205,7 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Parece que temos outra ganhadora<n>do\nprimeiro prêmio! Parabéns! Você<n>leva\num hambúrguer de cenoura de<n>luxo!"
+            "text": "Parece que temos outra ganhadora do<n>\nprimeiro prêmio! Parabéns! Você leva<n>\num hambúrguer de cenoura de luxo!"
         },
         {
             "name": "Monólogo",
@@ -215,7 +216,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Isso! Nós ganhamos o\nprimeiro<n>prêmio, Treinador!",
+            "text": "Isso! Nós ganhamos o\nprimeiro prêmio,<n>Treinador!",
             "choice_data_list": [
                 "Você conseguiu!",
                 "Você conseguiu!"
@@ -223,7 +224,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Tô tão feliz. Eu não aguentava mais<n>ser\na \"Colecionadora de Terceiro<n>Lugar\"."
+            "text": "Tô tão feliz. Eu não aguentava mais ser<n>\na \"Colecionadora de Terceiro Lugar\"."
         },
         {
             "name": "Nice Nature",
@@ -231,7 +232,7 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Tá bom, você venceu. Foi ótimo,\nNatie!<n>Com essa sorte toda,\nvai ser troféu<n>atrás de troféu!"
+            "text": "Tá bom, você venceu. Foi ótimo, Natie!<n>Com\nessa sorte toda, vai ser troféu atrás<n>de troféu!"
         },
         {
             "name": "Nice Nature",
@@ -290,7 +291,7 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Temos uma ganhadora do segundo<n>\nprêmio! É o seu dia de sorte! Vai<n>voltar\npra casa com um cesto de<n>cenouras!"
+            "text": "Temos uma ganhadora do segundo<n>\nprêmio! É o seu dia de sorte! Vai voltar<n>\npra casa com um cesto de cenouras!"
         },
         {
             "name": "Monólogo",
@@ -301,11 +302,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Hnnng, foi quase! Mas\nacho que não<n>é tão ruim."
+            "text": "Hnnng, foi quase! Mas acho que não é<n>tão ruim."
         },
         {
             "name": "Nice Nature",
-            "text": "Pelo menos eu escapei do terceiro<n>\nprêmio. É, vou considerar como<n>vitória!"
+            "text": "Pelo menos eu escapei do terceiro<n>\nprêmio. É, vou considerar como vitória!"
         },
         {
             "name": "Nice Nature",
@@ -313,11 +314,11 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Bom, a rifa é a atração principal<n>desse\ncentro comercial! Temos que<n>apostar\ntudo em coisas assim se<n>quisermos..."
+            "text": "Bom, a rifa é a atração principal desse<n>\ncentro comercial! Temos que apostar<n>\ntudo em coisas assim se quisermos..."
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Viralizar, era isso? Natie, você\ndeveria<n>tirar uma foto disso e postar\nna sua<n>rede sociável também."
+            "text": "Viralizar, era isso? Natie, você deveria<n>tirar uma\nfoto disso e postar na sua rede<n>sociável também."
         },
         {
             "name": "Nice Nature",
@@ -340,14 +341,14 @@
         },
         {
             "name": "Nice Nature",
-            "text": "...Não é como se eu tivesse alguma<n>\ninfluência nem nada, mas eu pelo<n>menos\nposso contar pras minhas<n>amigas sobre isso.",
+            "text": "...Não é como se eu tivesse alguma<n>\ninfluência nem nada, mas eu pelo menos<n>\nposso contar pras minhas amigas sobre<n>isso.",
             "choice_data_list": [
                 "Pode deixar!"
             ]
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Natie... você é uma garota tão boa.\nEu<n>ainda me lembro de quando\nvocê era<n>só uma pirralhinha..."
+            "text": "Natie... você é uma garota tão boa. Eu<n>ainda me\nlembro de quando você era só<n>uma pirralhinha..."
         },
         {
             "name": "Nice Nature",
@@ -355,11 +356,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, eu tiro uma foto da Nice<n>\nNature com um grande sorriso,<n>\nsegurando um monte de cenouras."
+            "text": "E assim, eu tiro uma foto da Nice\nNature<n>com um grande sorriso,\nsegurando um<n>monte de cenouras."
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Olha só! Você ganhou o terceiro<n>\nprêmio! Aqui está sua cenoura!"
+            "text": "Olha só! Você ganhou o terceiro\nprêmio!<n>Aqui está sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -374,7 +375,7 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Você estendeu o seu recorde,<n>\ninfelizmente. Sinto muito, mas é a<n>vida."
+            "text": "Você estendeu o seu recorde,<n>\ninfelizmente. Sinto muito, mas é a vida."
         },
         {
             "name": "Nice Nature",
@@ -382,7 +383,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Tô começando a suspeitar que isso<n>seja\nalgum tipo de superpoder a<n>esse ponto. Será\nque eu deveria me<n>doar pra um laboratório?"
+            "text": "Tô começando a suspeitar que isso seja<n>\nalgum tipo de superpoder a esse ponto.<n>Será\nque eu deveria me doar pra um<n>laboratório?"
         },
         {
             "name": "Nice Nature",
@@ -390,7 +391,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Uma doçura a cada mordida! Dizem<n>que\nas cenouras frescas são as<n>melhores!"
+            "text": "Uma doçura a cada mordida! Dizem que<n>\nas cenouras frescas são as melhores!"
         },
         {
             "name": "Nice Nature",
@@ -402,7 +403,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, apesar de seus desejos, a<n>Nice\nNature mais uma vez defende<n>seu título\nde \"Colecionadora de<n>Terceiro Lugar\"."
+            "text": "E assim, apesar de seus desejos, a Nice<n>\nNature mais uma vez defende seu título<n>\nde \"Colecionadora de Terceiro Lugar\"."
         },
         {
             "name": "Funcionário da Rifa",
@@ -429,15 +430,15 @@
         },
         {
             "name": "Funcionário da Rifa",
-            "text": "Você até disse que foi pro santuário<n>\numas cem vezes. Fico meio triste de<n>não\nter conseguido ver um milagre<n>também."
+            "text": "Você até disse que foi pro santuário<n>\numas cem vezes. Fico meio triste de não<n>\nter conseguido ver um milagre também."
         },
         {
             "name": "Nice Nature",
-            "text": "V-Você pode parar? Fico meio com<n>peso\nna consciência. Mas mais do<n>que tudo..."
+            "text": "V-Você pode parar? Fico meio com<n>peso\nna consciência. Mas mais do que<n>tudo..."
         },
         {
             "name": "Nice Nature",
-            "text": "É super constrangedor! Por que eu fui<n>dizer\ntodas aquelas coisas no calor<n>do momento?!"
+            "text": "É super constrangedor! Por que eu fui<n>dizer\ntodas aquelas coisas no calor do<n>momento?!"
         },
         {
             "name": "Funcionário da Rifa",

@@ -1,15 +1,16 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
-            "text": "Eu consegui... Eu consegui,\nManinho.<n>Eu venci.",
+            "text": "Eu consegui... Eu consegui, Maninho. Eu<n>venci.",
             "choice_data_list": [
                 "Isso mesmo, você conseguiu!\nErga a cabeça com orgulho!"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Eu consegui... Eu consegui,\nManinha.<n>Eu venci.",
+            "text": "Eu consegui... Eu consegui, Maninha. Eu<n>venci.",
             "choice_data_list": [
                 "Isso mesmo, você conseguiu!\nErga a cabeça com orgulho!"
             ]
@@ -20,7 +21,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "A-ham! C-como estou? Estou<n>fazendo direito?",
+            "text": "A-ham! C-como estou? Estou fazendo<n>direito?",
             "choice_data_list": [
                 "Estou tão orgulhoso de você.",
                 "Vamos vencer a próxima também!",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "A-ham! C-como estou? Estou<n>fazendo direito?",
+            "text": "A-ham! C-como estou? Estou fazendo<n>direito?",
             "choice_data_list": [
                 "Estou tão orgulhosa de você.",
                 "Vamos vencer a próxima também!",
@@ -38,31 +39,31 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Você está com orgulho da Rice...?\nIsso<n>é meio... constrangedor..."
+            "text": "Você está com orgulho da Rice...?\nIsso é<n>meio... constrangedor..."
         },
         {
             "name": "Rice Shower",
-            "text": "Mas... também fico feliz\nem ouvir<n>você dizer isso..."
+            "text": "Mas... também fico feliz\nem ouvir você<n>dizer isso..."
         },
         {
             "name": "Rice Shower",
-            "text": "Mas... também fico feliz\nem ouvir<n>você dizer isso..."
+            "text": "Mas... também fico feliz\nem ouvir você<n>dizer isso..."
         },
         {
             "name": "Rice Shower",
-            "text": "Estou feliz... mas com vergonha...<n>\nAhhh, não sei o que sentir!"
+            "text": "Estou feliz... mas com vergonha...\nAhhh,<n>não sei o que sentir!"
         },
         {
             "name": "Rice Shower",
-            "text": "C-certo! Também quero vencer\nde<n>novo e fazer todo mundo feliz!"
+            "text": "C-certo! Também quero vencer\nde novo<n>e fazer todo mundo feliz!"
         },
         {
             "name": "Rice Shower",
-            "text": "Então, não pegue leve\ncomigo<n>durante os treinos!"
+            "text": "Então, não pegue leve\ncomigo durante<n>os treinos!"
         },
         {
             "name": "Rice Shower",
-            "text": "Então, não pegue leve\ncomigo<n>durante os treinos!"
+            "text": "Então, não pegue leve\ncomigo durante<n>os treinos!"
         }
     ]
 }

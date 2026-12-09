@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Durante uma das nossas sessões\nde<n>treino no acampamento de verão..."
+            "text": "Durante uma das nossas sessões de<n>\ntreino no acampamento de verão..."
         },
         {
             "name": "Tokai Teio",
@@ -21,14 +22,14 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Por um tempo eu fiquei preocupada<n>\nachando que não ia conseguir\nentrar<n>no Kikuka Sho, mas agora vai\nser<n>moleza... tipo bolo de cenoura!"
+            "text": "Por um tempo eu fiquei preocupada<n>achando\nque não ia conseguir entrar no<n>Kikuka Sho, mas\nagora vai ser moleza...<n>tipo bolo de cenoura!"
         },
         {
             "name": "Tokai Teio",
-            "text": "É tudo graças ao esforço que você<n>vem\nfazendo pra me ajudar a passar<n>por isso.",
+            "text": "É tudo graças ao esforço que você vem<n>\nfazendo pra me ajudar a passar por isso.",
             "choice_data_list": [
-                "Vamos ter que continuar\nassim até o Kikuka Sho.",
-                "Vamos ter que continuar\nassim até o Kikuka Sho."
+                "Vamos ter que continuar assim até o Kikuka Sho.",
+                "Vamos ter que continuar assim até o Kikuka Sho."
             ]
         },
         {
@@ -37,7 +38,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Ah, falando nisso, eu tava tentando<n>\npensar em métodos de treino que<n>\npeguem mais leve com as minhas<n>pernas."
+            "text": "Ah, falando nisso, eu tava tentando<n>\npensar em métodos de treino que<n>\npeguem mais leve com as minhas pernas."
         },
         {
             "name": "Tokai Teio",
@@ -49,13 +50,13 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Bom, a primeira coisa que pensei foi<n>\nvôlei aquático. Como é dentro da<n>água,\nnão vou precisar usar tanto as<n>pernas!"
+            "text": "Bom, a primeira coisa que pensei foi<n>\nvôlei aquático. Como é dentro da água,<n>\nnão vou precisar usar tanto as pernas!"
         },
         {
             "name": "Tokai Teio",
-            "text": "A segunda opção é mergulho livre! Se<n>eu der\nsorte, posso até pegar uns<n>ouriços-do-mar!",
+            "text": "A segunda opção é mergulho livre! Se eu<n>der\nsorte, posso até pegar uns<n>ouriços-do-mar!",
             "choice_data_list": [
-                "Isso só parece desculpa\npra você se divertir..."
+                "Isso só parece desculpa pra você se divertir..."
             ]
         },
         {
@@ -64,7 +65,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "E não é só diversão, tá? Atividades<n>\nque usam o corpo inteiro dão\num<n>baita treino de verdade."
+            "text": "E não é só diversão, tá? Atividades que<n>usam o\ncorpo inteiro dão um baita<n>treino de verdade."
         },
         {
             "name": "Tokai Teio",
@@ -80,26 +81,26 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Beleza, você vai trocar de roupa e<n>colocar\nseu maiô enquanto eu vou<n>pegar a bola!",
+            "text": "Beleza, você vai trocar de roupa e<n>colocar\nseu maiô enquanto eu vou pegar<n>a bola!",
             "choice_data_list": [
                 "Eu também vou participar?"
             ]
         },
         {
             "name": "Tokai Teio",
-            "text": "Mas é óbvio! Eu não\nconsigo jogar<n>vôlei sozinha!"
+            "text": "Mas é óbvio! Eu não consigo jogar vôlei<n>sozinha!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Enfim! Vai logo se trocar! E eu<n>também\nnão vou pegar leve com<n>você, ouviu?"
+            "text": "Enfim! Vai logo se trocar! E eu também<n>\nnão vou pegar leve com você, ouviu?"
         },
         {
             "name": "Tokai Teio",
-            "text": "Bora! Você tem que largar mais<n>rápido,\nsenão nunca vai alcançar a<n>bola a tempo!"
+            "text": "Bora! Você tem que largar mais rápido,<n>\nsenão nunca vai alcançar a bola a<n>tempo!"
         },
         {
             "name": "Monólogo",
-            "text": "Jogamos com tanta intensidade\nque<n>eu chego a suar. Isso\ndefinitivamente<n>conta como treino."
+            "text": "Jogamos com tanta intensidade que eu<n>chego\na suar. Isso definitivamente conta<n>como treino."
         },
         {
             "name": "Tokai Teio",
@@ -107,7 +108,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Certo, então já vou indo! Prometo<n>trazer\numas coisinhas gostosas pra<n>você!"
+            "text": "Certo, então já vou indo! Prometo\ntrazer<n>umas coisinhas gostosas pra você!"
         },
         {
             "name": "Monólogo",
@@ -123,11 +124,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vejo uma pilha absurdamente grande<n>\nde pepinos-do-mar atrás de Tokai<n>Teio."
+            "text": "Vejo uma pilha absurdamente grande\nde<n>pepinos-do-mar atrás de Tokai Teio."
         },
         {
             "name": "Monólogo",
-            "text": "Eu a elogio por ter conseguido juntar<n>\ntantos, mas digo que não existe a<n>menor\nchance de conseguirmos<n>comer tudo."
+            "text": "Eu a elogio por ter conseguido juntar<n>\ntantos, mas digo que não existe a menor<n>\nchance de conseguirmos comer tudo."
         }
     ]
 }

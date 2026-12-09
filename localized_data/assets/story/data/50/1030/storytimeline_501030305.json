@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
@@ -9,11 +10,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "E-estou bem... Estou bem. Você<n>\nestava assistindo, Maninho?"
+            "text": "E-estou bem... Estou bem. Você\nestava<n>assistindo, Maninho?"
         },
         {
             "name": "Rice Shower",
-            "text": "E-estou bem... Estou bem. Você<n>\nestava assistindo, Maninha?"
+            "text": "E-estou bem... Estou bem. Você\nestava<n>assistindo, Maninha?"
         },
         {
             "name": "Rice Shower",
@@ -44,11 +45,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Corro para ampará-la, oferecendo<n>meu\nombro para que possa<n>descansar. E então..."
+            "text": "Corro para ampará-la, oferecendo meu<n>\nombro para que possa descansar. E<n>então..."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "A escolha de palavras dela não<n>condiz\ncom a situação em que<n>estamos.",
+            "text": "A escolha de palavras dela não condiz<n>\ncom a situação em que estamos.",
             "choice_data_list": [
                 "Mihono Bourbon!"
             ]
@@ -59,7 +60,7 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "A expressão \"alcançar\" é\nenganosa.<n>Não deveria corrigi-la?",
+            "text": "A expressão \"alcançar\" é\nenganosa. Não<n>deveria corrigi-la?",
             "choice_data_list": [
                 "Alcançar você era o que importava para ela."
             ]
@@ -70,7 +71,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "D-desculpe! A Rice não\nqueria te dar<n>trabalho!",
+            "text": "D-desculpe! A Rice não queria te dar<n>trabalho!",
             "choice_data_list": [
                 "Tudo bem. Você estava exausta."
             ]
@@ -99,11 +100,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Posso ter vencido desta vez... mas<n>\nnão posso me contentar só com isso."
+            "text": "Posso ter vencido desta vez... mas\nnão<n>posso me contentar só com isso."
         },
         {
             "name": "Rice Shower",
-            "text": "Hmm... A próxima corrida\nda Bourbon<n>só pode ser...",
+            "text": "Hmm... A próxima corrida\nda Bourbon só<n>pode ser...",
             "choice_data_list": [
                 "Aposto que na Kikuka Sho.",
                 "Aposto que na Kikuka Sho."
@@ -119,7 +120,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como Rice Shower é uma fundista,<n>\nisso significa que suas chances\nde<n>vitória nunca foram tão altas!"
+            "text": "Como Rice Shower é uma fundista,\nisso<n>significa que suas chances\nde vitória<n>nunca foram tão altas!"
         }
     ]
 }

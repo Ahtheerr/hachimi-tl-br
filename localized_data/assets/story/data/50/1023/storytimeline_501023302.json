@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Já é fim de tarde, e eu e a Biwa<n>Hayahide\nacabamos de comprar<n>alguns materiais de\ntreino. Estamos a<n>caminho de casa quando..."
+            "text": "Já é fim de tarde, e eu e a Biwa<n>Hayahide\nacabamos de comprar alguns<n>materiais de\ntreino. Estamos a caminho<n>de casa quando..."
         },
         {
             "name": "Biwa Hayahide",
@@ -10,26 +11,26 @@
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Cheguem mais e tentem a sorte no<n>\nnosso sorteio de Ano-Novo! O grande<n>\nprêmio deste ano é uma viagem para<n>\náguas termais com acompanhante!",
+            "text": "Cheguem mais e tentem a sorte no<n>nosso sorteio\nde Ano-Novo! O grande<n>prêmio deste ano é uma\nviagem para<n>águas termais com acompanhante!",
             "color_text_info_list": [
                 "viagem para águas termais"
             ]
         },
         {
             "name": "Atendente da Rifa",
-            "text": "O primeiro prêmio é um hambúrguer<n>de\ncenoura especial no prato! O<n>segundo prêmio\né um cesto cheio de<n>cenouras! E o terceiro\nprêmio leva<n>para casa uma cenoura avulsa!"
+            "text": "O primeiro prêmio é um hambúrguer de<n>\ncenoura especial no prato! O segundo<n>prêmio\né um cesto cheio de cenouras! E<n>o terceiro\nprêmio leva para casa uma<n>cenoura avulsa!"
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Não deixem essa oportunidade<n>\npassar! Tragam seus bilhetes e\ngirem<n>a roleta para tentar a sorte!"
+            "text": "Não deixem essa oportunidade\npassar!<n>Tragam seus bilhetes e\ngirem a roleta<n>para tentar a sorte!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Um sorteio, é? A gente não ganhou<n>\num papelzinho parecido com um<n>\nbilhete na loja agora há pouco?"
+            "text": "Um sorteio, é? A gente não ganhou\num<n>papelzinho parecido com um\nbilhete na<n>loja agora há pouco?"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Já que temos um bilhete,\npor que<n>você não tenta a...",
+            "text": "Já que temos um bilhete,\npor que você<n>não tenta a...",
             "choice_data_list": [
                 "Vai lá e tira a sorte grande, Hayahide!"
             ]
@@ -62,7 +63,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Na época em que ela ainda era<n>quietinha\ne tímida, a única hora em<n>que ela\nse empolgava e comemorava<n>alto\nera quando ganhava algum<n>prêmio.",
+            "text": "Na época em que ela ainda era<n>\nquietinha e tímida, a única hora em que<n>\nela se empolgava e comemorava alto<n>\nera quando ganhava algum prêmio.",
             "choice_data_list": [
                 "Bom, hoje é a sua vez de comemorar.",
                 "Bom, hoje é a sua vez de comemorar."
@@ -74,7 +75,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Biwa Hayahide cria coragem, vai<n>até\no globo do sorteio e gira a<n>manivela."
+            "text": "A Biwa Hayahide cria coragem, vai até\no<n>globo do sorteio e gira a manivela."
         },
         {
             "name": "Monólogo",
@@ -82,7 +83,7 @@
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Minha nossa! Temos uma ganhadora<n>do\nprêmio máximo! Venha receber o<n>seu cupom da\nviagem para as águas<n>termais! Meus parabéns!"
+            "text": "Minha nossa! Temos uma ganhadora do<n>prêmio\nmáximo! Venha receber o seu<n>cupom da\nviagem para as águas termais!<n>Meus parabéns!"
         },
         {
             "name": "Monólogo",
@@ -140,18 +141,18 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Mas uau, um cupom de viagem\npara<n>uma fonte termal... Seria ótimo\nir<n>quando as coisas acalmarem.",
+            "text": "Mas uau, um cupom de viagem para\numa<n>fonte termal... Seria ótimo\nir quando as<n>coisas acalmarem.",
             "choice_data_list": [
                 "Você quer ir?"
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Oh! Me desculpe! O prêmio também é<n>\nseu, então é claro que você tem total<n>\nliberdade para convidar quem quiser.<n>\nNão sei onde eu estava com a cabeça<n>\npara presumir que seria comigo."
+            "text": "Oh! Me desculpe! O prêmio também é<n>seu,\nentão é claro que você tem total<n>liberdade para\nconvidar quem quiser.<n>Não sei onde eu estava\ncom a cabeça<n>para presumir que seria comigo."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Onde já se viu? Acho que\nainda<n>estou em choque.",
+            "text": "Onde já se viu? Acho que\nainda estou<n>em choque.",
             "choice_data_list": [
                 "Não me importo se você\nquiser ficar com o cupom.",
                 "Não me importo se você\nquiser ficar com o cupom."
@@ -163,11 +164,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Certo, que tal fazermos assim?<n>Depois\nque a Twinkle Series terminar,<n>pensamos\ncom mais calma em quem<n>vai usar e como."
+            "text": "Certo, que tal fazermos assim? Depois<n>\nque a Twinkle Series terminar, pensamos<n>\ncom mais calma em quem vai usar e<n>como."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "E, se por acaso nós dois\nestivermos<n>livres... Bom, quando\nchegar a hora a<n>gente vê isso."
+            "text": "E, se por acaso nós dois estivermos<n>livres...\nBom, quando chegar a hora a<n>gente vê isso."
         },
         {
             "name": "Monólogo",
@@ -175,7 +176,7 @@
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Olha só, saiu o primeiro prêmio!<n>\nParabéns! Você ganhou um<n>\nhambúrguer de cenoura especial!"
+            "text": "Olha só, saiu o primeiro prêmio!<n>Parabéns! Você\nganhou um hambúrguer<n>de cenoura especial!"
         },
         {
             "name": "Monólogo",
@@ -198,11 +199,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Aham... Bom, agora certamente<n>consigo\ncompreender por que alguém<n>ficaria um pouco\nempolgado ao<n>ganhar o primeiro prêmio."
+            "text": "Aham... Bom, agora certamente consigo<n>\ncompreender por que alguém ficaria um<n>pouco\nempolgado ao ganhar o primeiro<n>prêmio."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Nós ganhamos isso com o bilhete\nda<n>loja de artigos de treino, então..."
+            "text": "Nós ganhamos isso com o bilhete\nda loja<n>de artigos de treino, então..."
         },
         {
             "name": "Biwa Hayahide",
@@ -221,19 +222,19 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "N-não! Só... por favor, não\ncomente<n>com ninguém."
+            "text": "N-não! Só... por favor, não\ncomente com<n>ninguém."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Se a Brian descobrisse que agi feito<n>\ncriança por causa de um sorteio...<n>\nUrgh, eu morreria de vergonha..."
+            "text": "Se a Brian descobrisse que agi feito<n>\ncriança por causa de um sorteio...\nUrgh,<n>eu morreria de vergonha..."
         },
         {
             "name": "Monólogo",
-            "text": "Prometo levar o segredo dela para o<n>túmulo,\ne saboreamos o hambúrguer<n>juntos."
+            "text": "Prometo levar o segredo dela para o<n>\ntúmulo, e saboreamos o hambúrguer<n>juntos."
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Temos uma ganhadora do segundo<n>prêmio!\nHoje é o seu dia de sorte!<n>Vai levar\npara casa um cesto cheio de<n>cenouras!"
+            "text": "Temos uma ganhadora do segundo<n>prêmio!\nHoje é o seu dia de sorte! Vai<n>levar\npara casa um cesto cheio de<n>cenouras!"
         },
         {
             "name": "Monólogo",
@@ -244,18 +245,18 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Uau, isso é... cenoura que não acaba<n>\nmais. Bom, acho que não vou<n>precisar\ncomprar nenhuma por um<n>bom tempo."
+            "text": "Uau, isso é... cenoura que não acaba<n>\nmais. Bom, acho que não vou precisar<n>\ncomprar nenhuma por um bom tempo."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Já que tenho tantas, gostaria de dar<n>\nalgumas para você como um<n>pequeno\ngesto de gratidão por todo o<n>seu esforço!",
+            "text": "Já que tenho tantas, gostaria de dar<n>\nalgumas para você como um pequeno<n>\ngesto de gratidão por todo o seu<n>esforço!",
             "choice_data_list": [
                 "E que tal dar algumas para\na Ticket e a Taishin ali?"
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Você leu a minha mente. Eu já<n>estava\nplanejando dividir com elas<n>também."
+            "text": "Você leu a minha mente. Eu já estava<n>\nplanejando dividir com elas também."
         },
         {
             "name": "Biwa Hayahide",
@@ -267,7 +268,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Hehe! Cuidado! Vê se não deixa ela<n>te\natropelar vindo correndo daquele<n>jei..."
+            "text": "Hehe! Cuidado! Vê se não deixa ela te<n>\natropelar vindo correndo daquele jei..."
         },
         {
             "name": "Monólogo",
@@ -279,7 +280,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E é assim que acabamos dividindo<n>\num cesto inteiro de cenouras com\na<n>Winning Ticket e a Narita Taishin."
+            "text": "E é assim que acabamos dividindo\num<n>cesto inteiro de cenouras com a\nWinning<n>Ticket e a Narita Taishin."
         },
         {
             "name": "Atendente da Rifa",
@@ -310,7 +311,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Decidimos dividir o prêmio, então<n>\ncada um fica com meia cenoura."
+            "text": "Decidimos dividir o prêmio, então\ncada<n>um fica com meia cenoura."
         },
         {
             "name": "Atendente da Rifa",
@@ -327,8 +328,8 @@
             "name": "Biwa Hayahide",
             "text": "O quê? Só ganhei um pacote de<n>lencinhos?",
             "choice_data_list": [
-                "Hoje simplesmente não\nera o seu dia de sorte.",
-                "Hoje simplesmente não\nera o seu dia de sorte."
+                "Hoje simplesmente não era o seu dia de sorte.",
+                "Hoje simplesmente não era o seu dia de sorte."
             ]
         },
         {
@@ -337,7 +338,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "A Brian ficava arrasada quando não<n>\nganhava. Eu achava uma graça<n>sempre\nque ela murchava daquele<n>jeito."
+            "text": "A Brian ficava arrasada quando não<n>\nganhava. Eu achava uma graça sempre<n>\nque ela murchava daquele jeito."
         },
         {
             "name": "Biwa Hayahide",

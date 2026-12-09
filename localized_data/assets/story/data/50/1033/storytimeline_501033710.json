@@ -1,21 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
-            "text": "Eu nem sequer consegui me<n>classificar."
+            "text": "Eu nem sequer consegui me classificar."
         },
         {
             "name": "Admire Vega",
-            "text": "Então é isso... Este é o limite das<n>\nminhas habilidades no momento."
-        },
-        {
-            "name": "Admire Vega",
-            "text": "...",
-            "choice_data_list": [
-                "Subiremos no ranking a partir daqui!",
-                "É aqui que você para?",
-                "É aqui que você para?"
-            ]
+            "text": "Então é isso... Este é o limite das\nminhas<n>habilidades no momento."
         },
         {
             "name": "Admire Vega",
@@ -28,11 +20,20 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Está claro que não sou boa o<n>suficiente\nagora. Apenas saber disso<n>já é um ganho."
+            "text": "...",
+            "choice_data_list": [
+                "Subiremos no ranking a partir daqui!",
+                "É aqui que você para?",
+                "É aqui que você para?"
+            ]
         },
         {
             "name": "Admire Vega",
-            "text": "Nesse caso, só tenho que correr mais<n>até que\neu <i>seja</i> boa o suficiente. É<n>simples assim.",
+            "text": "Está claro que não sou boa o suficiente<n>\nagora. Apenas saber disso já é um<n>ganho."
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Nesse caso, só tenho que correr mais até<n>\nque eu <i>seja</i> boa o suficiente. É simples<n>assim.",
             "choice_data_list": [
                 "Esse é o espírito!",
                 "Esse é o espírito!"
@@ -40,7 +41,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "A próxima corrida já está próxima.<n>\nVamos voltar para que eu possa<n>treinar."
+            "text": "A próxima corrida já está próxima.<n>\nVamos voltar para que eu possa treinar."
         },
         {
             "name": "Monólogo",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Isso não é uma opção para mim —<n>não desde\no dia em que decidi<n>cumprir este dever."
+            "text": "Isso não é uma opção para mim — não<n>desde\no dia em que decidi cumprir este<n>dever."
         },
         {
             "name": "Admire Vega",
-            "text": "Se sou lenta agora, precisarei<n>continuar\ncorrendo para me tornar<n>mais rápida."
+            "text": "Se sou lenta agora, precisarei continuar<n>\ncorrendo para me tornar mais rápida."
         },
         {
             "name": "Admire Vega",
@@ -64,7 +65,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos de Admire Vega estão<n>calmos,\nmas um espírito intenso<n>brilha neles. Parece\nque minhas<n>palavras chegaram até ela!"
+            "text": "Os olhos de Admire Vega estão calmos,<n>\nmas um espírito intenso brilha neles.<n>Parece\nque minhas palavras chegaram<n>até ela!"
         }
     ]
 }

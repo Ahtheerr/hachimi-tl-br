@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Depois de um passeio, Tosen Jordan<n>\nme mostra uma foto de uma pousada<n>\ncom águas termais no celular.",
+            "text": "Depois de um passeio, Tosen Jordan\nme<n>mostra uma foto de uma pousada\ncom<n>águas termais no celular.",
             "choice_data_list": [
                 "O que é isso?",
                 "O que é isso?"
@@ -10,23 +11,23 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Não é incrível esse lugar? Quero<n>\nconhecer algum dia! E por \"algum<n>\ndia\", quero dizer bora logo!"
+            "text": "Não é incrível esse lugar? Quero<n>conhecer algum\ndia! E por \"algum dia\",<n>quero dizer bora logo!"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Dá pra comer no restaurante sem<n>nem\nprecisar se hospedar lá, e a<n>comida\nparece ser insana! Qual é,<n>vamos logo!"
+            "text": "Dá pra comer no restaurante sem nem<n>\nprecisar se hospedar lá, e a comida<n>\nparece ser insana! Qual é, vamos logo!"
         },
         {
             "name": "Monólogo",
-            "text": "A pousada parece ficar bem longe.<n>\nDigo que deveríamos ir quando<n>\ntivermos mais tempo livre, mas..."
+            "text": "A pousada parece ficar bem longe.\nDigo<n>que deveríamos ir quando\ntivermos mais<n>tempo livre, mas..."
         },
         {
             "name": "Tosen Jordan",
-            "text": "A gente chega rapidinho se for de<n>\ntrem. Além disso, a regra é: se\nvocê<n>quer ir pra algum lugar, é só ir!"
+            "text": "A gente chega rapidinho se for de\ntrem.<n>Além disso, a regra é: se você\nquer ir<n>pra algum lugar, é só ir!"
         },
         {
             "name": "Monólogo",
-            "text": "Depois de uma longa viagem de\ntrem,<n>chegamos à pousada e somos<n>\nrecebidos por uma funcionária.<n>\nExplicamos que viemos só pra<n>comer..."
+            "text": "Depois de uma longa viagem de\ntrem,<n>chegamos à pousada e somos\nrecebidos<n>por uma funcionária.\nExplicamos que<n>viemos só pra comer..."
         },
         {
             "name": "Tosen Jordan",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Funcionária",
-            "text": "Sim, esse é um dos serviços<n>especiais que\noferecemos.<n>Preparamos e servimos o peixe\nbem<n>na sua frente. Gostaria de<n>experimentar?"
+            "text": "Sim, esse é um dos serviços especiais<n>que\noferecemos. Preparamos e servimos<n>o peixe\nbem na sua frente. Gostaria de<n>experimentar?"
         },
         {
             "name": "Tosen Jordan",
-            "text": "<i>E</i> como! Uau! É claro que sim!<n>Boraaa!",
+            "text": "<i>E</i> como! Uau! É claro que sim! Boraaa!",
             "choice_data_list": [
                 "Mas não temos muito tempo hoje..."
             ]
@@ -49,11 +50,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "A gente tem que ir atrás de comida<n>boa!\nTipo, literalmente não existe<n>outra opção!"
+            "text": "A gente tem que ir atrás de comida boa!<n>\nTipo, literalmente não existe outra<n>opção!"
         },
         {
             "name": "Monólogo",
-            "text": "Por insistência da Tosen Jordan,<n>\nvamos até a costa ali perto pra<n>pescar."
+            "text": "Por insistência da Tosen Jordan,\nvamos<n>até a costa ali perto pra pescar."
         },
         {
             "name": "Monólogo",
@@ -65,14 +66,14 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Como é que só você consegue<n>\npescar alguma coisa?!",
+            "text": "Como é que só você consegue\npescar<n>alguma coisa?!",
             "choice_data_list": [
                 "Já temos alguns, então vamos voltar."
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "O quê? Ainda não podemos voltar.<n>\nNão vou deixar acabar assim!"
+            "text": "O quê? Ainda não podemos voltar.\nNão<n>vou deixar acabar assim!"
         },
         {
             "name": "Tosen Jordan",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Não, <i>não</i> tá tudo bem. Isso é péssimo.<n>\nTemos que te secar rapidinho\nantes<n>que pegue um resfriado!"
+            "text": "Não, <i>não</i> tá tudo bem. Isso é péssimo.<n>\nTemos que te secar rapidinho\nantes que<n>pegue um resfriado!"
         },
         {
             "name": "Tosen Jordan",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah, é mesmo... Então, é... A<n>\nfuncionária do hotel disse que vai<n>\npreparar as águas termais. Por que<n>\nvocê não vai dar um mergulho?"
+            "text": "Ah, é mesmo... Então, é... A funcionária<n>do\nhotel disse que vai preparar as águas<n>termais.\nPor que você não vai dar um<n>mergulho?"
         },
         {
             "name": "Tosen Jordan",
@@ -136,7 +137,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tá tentando agir naturalmente,<n>mas\ndá pra perceber que está<n>chateada\nde verdade. O que devo<n>dizer?",
+            "text": "Ela tá tentando agir naturalmente, mas<n>\ndá pra perceber que está chateada\nde<n>verdade. O que devo dizer?",
             "choice_data_list": [
                 "Fico feliz que você esteja bem.",
                 "Fico feliz que você esteja bem.",
@@ -145,7 +146,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tá tentando agir naturalmente,<n>mas\ndá pra perceber que está<n>chateada\nde verdade. O que devo<n>dizer?",
+            "text": "Ela tá tentando agir naturalmente, mas<n>\ndá pra perceber que está chateada\nde<n>verdade. O que devo dizer?",
             "choice_data_list": [
                 "Fico feliz que você esteja bem.",
                 "Fico feliz que você esteja bem.",
@@ -162,18 +163,18 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Comi até não aguentar mais, te<n>obriguei a\nvir até aqui, te deixei<n>exausto... fiz você\ncuidar de mim e<n>ainda te derrubei na água..."
+            "text": "Comi até não aguentar mais, te obriguei<n>\na vir até aqui, te deixei exausto... fiz<n>você\ncuidar de mim e ainda te derrubei<n>na água..."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Não importa como você\nveja, isso<n>não foi legal.",
+            "text": "Não importa como você veja, isso não<n>foi legal.",
             "choice_data_list": [
                 "Só fico feliz que você tenha se divertido."
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "E foi justamente minha diversão\nque<n>te deu todo esse trabalho! Foi\nassim<n>que você acabou no mar!",
+            "text": "E foi justamente minha diversão\nque te<n>deu todo esse trabalho! Foi\nassim que<n>você acabou no mar!",
             "choice_data_list": [
                 "É isso que torna tudo divertido.",
                 "É isso que torna tudo divertido."
@@ -189,15 +190,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar do que diz, Tosen\nJordan<n>parece feliz."
+            "text": "Apesar do que diz, Tosen Jordan parece<n>feliz."
         },
         {
             "name": "Tosen Jordan",
-            "text": "É claro que tô. Quer dizer,\nolha só o<n>que aconteceu."
+            "text": "É claro que tô. Quer dizer,\nolha só o que<n>aconteceu."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quando algo assim acontece, a única<n>coisa\nque consigo pensar em fazer é<n>escrever\num pedido de desculpas...<n>Devo fazer isso?",
+            "text": "Quando algo assim acontece, a única<n>coisa\nque consigo pensar em fazer é<n>escrever um\npedido de desculpas...<n>Devo fazer isso?",
             "choice_data_list": [
                 "Não precisa disso. Só tente não\npegar um resfriado, tá bom?",
                 "Não precisa disso. Só tente não\npegar um resfriado, tá bom?"
@@ -217,7 +218,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, Tosen Jordan quase<n>\nnão fala mais, como se estivesse<n>\npensando em alguma coisa."
+            "text": "Depois disso, Tosen Jordan quase não<n>fala mais,\ncomo se estivesse pensando<n>em alguma coisa."
         }
     ]
 }

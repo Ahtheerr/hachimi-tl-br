@@ -1,7 +1,8 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "After arriving at the cafeteria for<n>\nlunch, I notice Yukino Bijin staring<n>\nabsentmindedly at the menu.",
+            "text": "After arriving at the cafeteria for\nlunch,<n>I notice Yukino Bijin staring<n>\nabsentmindedly at the menu.",
             "choice_data_list": [
                 "You're really burning a\nhole into that menu there.",
                 "You're really burning a\nhole into that menu there."
@@ -9,11 +10,11 @@
         },
         {
             "name": "Yukino Bijin",
-            "text": "Huh?! That's not what I'm try'n to<n>do!"
+            "text": "Huh?! That's not what I'm try'n to do!"
         },
         {
             "name": "Yukino Bijin",
-            "text": "There's an extra large soba on the<n>menu\nfor a limited time only, and it<n>r'minded\nme of the wanko soba back<n>home..."
+            "text": "There's an extra large soba on the menu<n>\nfor a limited time only, and it r'minded<n>\nme of the wanko soba back home..."
         },
         {
             "name": "Oguri Cap",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "If I remember correctly, you're\nfrom<n>Morioka, right? The\nbirthplace of<n>wanko soba... <i>Gulp...</i>",
+            "text": "If I remember correctly, you're from<n>Morioka,\nright? The birthplace of wanko<n>soba... <i>Gulp...</i>",
             "choice_data_list": [
                 "(She looks like she's about to explode...)"
             ]
@@ -36,34 +37,34 @@
         },
         {
             "name": "Yukino Bijin",
-            "text": "Gee whillikers, sure... But I'm\nno<n>afici'nado, mind you. I've\nonly ever<n>been on refill duty.",
+            "text": "Gee whillikers, sure... But I'm no<n>afici'nado,\nmind you. I've only ever been<n>on refill duty.",
             "choice_data_list": [
-                "Refill duty? You mean\ndishing out more noodles\neach time the customer's bowl is empty?"
+                "Refill duty? You mean dishing out more noodles\neach time the customer's bowl is empty?"
             ]
         },
         {
             "name": "Yukino Bijin",
-            "text": "Righty-roo! It's quite fun. You pour in<n>\na bite-sized serving of soba and say<n>\n\"heeere ya go\" or \"heeere it comes.\""
+            "text": "Righty-roo! It's quite fun. You pour in\na<n>bite-sized serving of soba and say<n>\n\"heeere ya go\" or \"heeere it comes.\""
         },
         {
             "name": "Yukino Bijin",
-            "text": "I wasn't great at the start, so the lady<n>at\nthe restaurant had to keep helping<n>me out."
+            "text": "I wasn't great at the start, so the lady at<n>\nthe restaurant had to keep helping me<n>out."
         },
         {
             "name": "Oguri Cap",
-            "text": "That's all fascinating... So, Yukino,\nif I<n>ask you for some wanko\nsoba, will<n>you serve some up?"
+            "text": "That's all fascinating... So, Yukino, if I<n>ask you\nfor some wanko soba, will you<n>serve some up?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "As if, ya doink head! She just\nsaid<n>she was only a refiller!"
+            "text": "As if, ya doink head! She just\nsaid she<n>was only a refiller!"
         },
         {
             "name": "Yukino Bijin",
-            "text": "Ahaha, I can't make it m'self, but the<n>\nwanko soba from Morioka's really<n>tasty!"
+            "text": "Ahaha, I can't make it m'self, but the<n>\nwanko soba from Morioka's really tasty!"
         },
         {
             "name": "Yukino Bijin",
-            "text": "We've got lotsa other foods 'n fun<n>\nthings too, so you should definitely<n>visit!",
+            "text": "We've got lotsa other foods 'n fun\nthings<n>too, so you should definitely visit!",
             "choice_data_list": [
                 "What kind of things?",
                 "Now I want some wanko soba too.",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Yukino Bijin",
-            "text": "We've got lotsa other foods 'n fun<n>\nthings too, so you should definitely<n>visit!",
+            "text": "We've got lotsa other foods 'n fun\nthings<n>too, so you should definitely visit!",
             "choice_data_list": [
                 "What kind of things?",
                 "Now I want some wanko soba too.",
@@ -81,11 +82,11 @@
         },
         {
             "name": "Yukino Bijin",
-            "text": "Well, let's see... There's a famous<n>\nfestival called the Morioka Sansa<n>Odori."
+            "text": "Well, let's see... There's a famous<n>\nfestival called the Morioka Sansa Odori."
         },
         {
             "name": "Yukino Bijin",
-            "text": "It's got taiko drums, flutes, and<n>people\ndanc'n down the street in a<n>p'rade!",
+            "text": "It's got taiko drums, flutes, and people<n>\ndanc'n down the street in a p'rade!",
             "choice_data_list": [
                 "That must take a heck of a lot of prep work.",
                 "That must take a heck of a lot of prep work."
@@ -93,19 +94,19 @@
         },
         {
             "name": "Yukino Bijin",
-            "text": "Yeah, but all that prep made for a darn<n>\ngood workout, so I actually enjoyed<n>it!"
+            "text": "Yeah, but all that prep made for a darn<n>\ngood workout, so I actually enjoyed it!"
         },
         {
             "name": "Yukino Bijin",
-            "text": "Everyone in town treated me super<n>kindly,\nlike I was their granddaughter.<n>It was a\nlotta fun help'n out with the<n>preparations!"
+            "text": "Everyone in town treated me super<n>kindly,\nlike I was their granddaughter. It<n>was a\nlotta fun help'n out with the<n>preparations!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Sounds like a real nice place. Is that<n>\nwhat your hometown's like too,<n>Oguri?"
+            "text": "Sounds like a real nice place. Is that<n>\nwhat your hometown's like too, Oguri?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah. I remember when Tome and the<n>\nothers taught me the Kasamatsu Ondo<n>\ndance... I hope everyone's doing<n>okay."
+            "text": "Yeah. I remember when Tome and the<n>\nothers taught me the Kasamatsu Ondo<n>\ndance... I hope everyone's doing okay."
         },
         {
             "name": "Yukino Bijin",
@@ -131,15 +132,15 @@
         },
         {
             "name": "Yukino Bijin",
-            "text": "Oh, there's a wanko soba rest'rant<n>round\nhere. D'ya want me to take ya<n>there?"
+            "text": "Oh, there's a wanko soba rest'rant round<n>\nhere. D'ya want me to take ya there?"
         },
         {
             "name": "Yukino Bijin",
-            "text": "It's owned by the lady who showed<n>me\nthe ropes as a refiller back home,<n>so I\ncan vouch for the qual'ty and<n>flavors!"
+            "text": "It's owned by the lady who showed me<n>\nthe ropes as a refiller back home, so I<n>\ncan vouch for the qual'ty and flavors!"
         },
         {
             "name": "Yukino Bijin",
-            "text": "Mmm! Jinkies, her soba always hits<n>the spot!"
+            "text": "Mmm! Jinkies, her soba always hits the<n>spot!"
         },
         {
             "name": "Oguri Cap",
@@ -147,15 +148,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ahhh... So this is what authentic<n>\nwanko soba tastes like."
+            "text": "Ahhh... So this is what authentic\nwanko<n>soba tastes like."
         },
         {
             "name": "Yukino Bijin",
-            "text": "Oh, looks like you're runn'n\nshort on<n>refills. Wouldja like me\nto lend a hand<n>with the serving?"
+            "text": "Oh, looks like you're runn'n short on<n>refills.\nWouldja like me to lend a hand<n>with the serving?"
         },
         {
             "name": "Older Lojista Lady",
-            "text": "Wouldja, Yukino? I know you're\nhere<n>as a customer 'n all, but..."
+            "text": "Wouldja, Yukino? I know you're\nhere as<n>a customer 'n all, but..."
         },
         {
             "name": "Yukino Bijin",
@@ -167,26 +168,26 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "I swear, Oguri, you've got a black<n>\nhole in place of your stomach. I\nknow<n>it's all-you-can-eat here,\nbut go easy<n>on 'em, will ya?"
+            "text": "I swear, Oguri, you've got a black hole<n>in place\nof your stomach. I know it's<n>all-you-can-eat\nhere, but go easy on<n>'em, will ya?"
         },
         {
             "name": "Older Lojista Lady",
-            "text": "S'no problem at all! Seeing my<n>\ncustomers eat'n plenty and leav'n<n>\nsatisfied is what makes me happy."
+            "text": "S'no problem at all! Seeing my\ncustomers<n>eat'n plenty and leav'n\nsatisfied is what<n>makes me happy."
         },
         {
             "name": "Older Lojista Lady",
-            "text": "Thanks, Yukino! Why, you're\na bona<n>fide refill'r now!"
+            "text": "Thanks, Yukino! Why, you're\na bona fide<n>refill'r now!"
         },
         {
             "name": "Older Lojista Lady",
-            "text": "You use to be just a tiny kid carry'n<n>\naround the serv'n tray. Everyone'd<n>\nbe so worried watch'n ya."
+            "text": "You use to be just a tiny kid carry'n<n>around the\nserv'n tray. Everyone'd be so<n>worried watch'n ya."
         },
         {
             "name": "Yukino Bijin",
             "text": "Awww, c'mon now! Shucks."
         },
         {
-            "text": "Yukino Bijin continues refilling\nOguri<n>Cap's bowl until she's full...\nI guess<n>this ended up being a good\ntraining<n>session for everyone."
+            "text": "Yukino Bijin continues refilling Oguri<n>Cap's\nbowl until she's full... I guess this<n>ended up\nbeing a good training session<n>for everyone."
         }
     ]
 }

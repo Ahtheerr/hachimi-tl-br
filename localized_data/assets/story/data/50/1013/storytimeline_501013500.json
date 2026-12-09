@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Durante uma avaliação física de<n>rotina..."
+            "text": "Durante uma avaliação física de rotina..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ahh... Eu sabia! É exatamente\ncomo<n>eu imaginava!",
+            "text": "Ahh... Eu sabia! É exatamente\ncomo eu<n>imaginava!",
             "choice_data_list": [
                 "O que foi?",
                 "O que foi?"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Tenho certeza de que isso se deve<n>\naos nutrientes adequados que\nvenho<n>recebendo graças ao plano\nalimentar<n>que você elaborou para mim."
+            "text": "Tenho certeza de que isso se deve aos<n>nutrientes\nadequados que venho<n>recebendo graças ao\nplano alimentar<n>que você elaborou para mim."
         },
         {
             "name": "Mejiro McQueen",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen e eu renovamos<n>\nnossa determinação de continuar\nnos<n>esforçando juntos."
+            "text": "Mejiro McQueen e eu renovamos\nnossa<n>determinação de\ncontinuar nos<n>esforçando juntos."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Na pista de treino, depois\nde um dia<n>de chuva forte..."
+            "text": "Na pista de treino, depois\nde um dia de<n>chuva forte..."
         },
         {
             "name": "Special Week",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por causa disso, acho que\nperdi toda<n>a minha motivação..."
+            "text": "Por causa disso, acho que perdi\ntoda a<n>minha motivação..."
         }
     ]
 }

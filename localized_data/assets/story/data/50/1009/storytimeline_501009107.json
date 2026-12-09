@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ah, chegou bem na hora. Então<n>vamos."
+            "text": "Ah, chegou bem na hora. Então vamos."
         },
         {
             "name": "Daiwa Scarlet",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hã? Óbvio, não? A gente acabou de<n>\nplanejar minhas metas, não foi?"
+            "text": "Hã? Óbvio, não? A gente acabou\nde<n>planejar minhas metas, não foi?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -40,19 +41,19 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "N-não é nada! Vamos acabar logo<n>com isso!"
+            "text": "N-não é nada! Vamos acabar logo com<n>isso!"
         },
         {
             "name": "Monólogo",
-            "text": "Acompanho Daiwa Scarlet\nenquanto<n>ela faz compras."
+            "text": "Acompanho Daiwa Scarlet\nenquanto ela<n>faz compras."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ufa... Olha só quanta coisa<n>compramos.\nNem percebi que já ficou<n>tão tarde."
+            "text": "Ufa... Olha só quanta coisa compramos.<n>\nNem percebi que já ficou tão tarde."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Como agradecimento, vou comprar<n>\numa bebida para você. Fique aqui.",
+            "text": "Como agradecimento, vou comprar\numa<n>bebida para você. Fique aqui.",
             "choice_data_list": [
                 "Tem certeza?",
                 "Tem certeza?"
@@ -76,14 +77,14 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Isso provavelmente também\nconta<n>como chocolate, não acha?",
+            "text": "Isso provavelmente também\nconta como<n>chocolate, não acha?",
             "choice_data_list": [
                 "Para o Dia de São Valentim?"
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "...Hmph. Você não vai reclamar\nque<n>não é o de verdade, vai?",
+            "text": "...Hmph. Você não vai reclamar\nque não<n>é o de verdade, vai?",
             "choice_data_list": [
                 "Não, eu agradeço.",
                 "Não, eu agradeço."
@@ -95,7 +96,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "De algum jeito, o chocolate quente de<n>\nhoje parece mais doce do que o<n>normal."
+            "text": "De algum jeito, o chocolate quente de<n>\nhoje parece mais doce do que o normal."
         },
         {
             "name": "Daiwa Scarlet",
@@ -133,7 +134,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, meu Dia de São Valentim<n>\n\"agridoce\" com Daiwa Scarlet chega<n>ao fim."
+            "text": "E assim, meu Dia de São Valentim<n>\n\"agridoce\" com Daiwa Scarlet chega ao<n>fim."
         }
     ]
 }

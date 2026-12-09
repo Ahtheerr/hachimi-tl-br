@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Silence Suzuka",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Tudo ao meu redor estava escuro,\ne<n>eu não conseguia ver nada.\nNão é<n>assim que eu quero correr.",
+            "text": "Tudo ao meu redor estava escuro,\ne eu<n>não conseguia ver nada.\nNão é assim<n>que eu quero correr.",
             "choice_data_list": [
-                "Da próxima vez, vamos\nescapar desse bloqueio.",
+                "Da próxima vez, vamos escapar desse bloqueio.",
                 "Você está pensando em desistir?"
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim. Na próxima vez,\nvou correr do<n>meu jeito."
+            "text": "Sim. Na próxima vez, vou correr do meu<n>jeito."
         },
         {
             "name": "Silence Suzuka",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Na verdade, é justamente o\ncontrário.<n>Não vou me permitir\nficar remoendo<n>isso sem parar."
+            "text": "Na verdade, é justamente o contrário.<n>Não\nvou me permitir ficar remoendo isso<n>sem parar."
         },
         {
             "name": "Silence Suzuka",

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -9,7 +10,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Acabo escolhendo alguns biscoitos<n>\ncobertos com chocolate amargo e<n>volto."
+            "text": "Acabo escolhendo alguns biscoitos<n>\ncobertos com chocolate amargo e volto."
         },
         {
             "name": "Narita Taishin",
@@ -35,7 +36,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Espera, isso é sério mesmo para<n>mim?",
+            "text": "Espera, isso é sério mesmo para mim?",
             "choice_data_list": [
                 "É claro!"
             ]
@@ -67,11 +68,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Encaro Taishin confuso e percebo<n>\nque ela está segurando um\nrecipiente<n>cheio de curry seco."
+            "text": "Encaro Taishin confuso e percebo que<n>ela está\nsegurando um recipiente cheio<n>de curry seco."
         },
         {
             "name": "Monólogo",
-            "text": "Ainda não comi, então estou<n>\nmorrendo de fome, e aceito a\ncomida<n>feliz. Mesmo assim...",
+            "text": "Ainda não comi, então estou morrendo<n>de\nfome, e aceito a comida feliz. Mesmo<n>assim...",
             "choice_data_list": [
                 "(Por que ela trouxe comida do nada?!)"
             ]
@@ -85,14 +86,14 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Por que você está agindo como se<n>\nisso fosse uma surpresa enorme?",
+            "text": "Por que você está agindo como se\nisso<n>fosse uma surpresa enorme?",
             "choice_data_list": [
                 "Porque eu não sabia que\nvocê cozinhava tão bem!"
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "Não é nada demais. Eu só aprendi a<n>\ncozinhar porque minha família tem\num<n>negócio. Meus pais estavam<n>\nocupados demais para cuidar de mim."
+            "text": "Não é nada demais. Eu só aprendi a<n>cozinhar\nporque minha família tem um<n>negócio. Meus pais\nestavam ocupados<n>demais para cuidar de mim."
         },
         {
             "name": "Narita Taishin",
@@ -103,7 +104,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não estou mentindo nem exagerando.<n>\nO curry tem uma doçura suave e um<n>\nsabor profundo que me faz pensar se<n>\nnão tem algum ingrediente secreto.",
+            "text": "Não estou mentindo nem exagerando.\nO<n>curry tem uma doçura suave e um\nsabor<n>profundo que me faz pensar se\nnão tem<n>algum ingrediente secreto.",
             "choice_data_list": [
                 "(Hm?)"
             ]
@@ -114,11 +115,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Enfim, tenho um horário\npra cumprir.<n>Até mais."
+            "text": "Enfim, tenho um horário pra cumprir.<n>Até mais."
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin sai correndo como se<n>\nestivesse desesperada para ir<n>embora."
+            "text": "Narita Taishin sai correndo como se<n>\nestivesse desesperada para ir embora."
         },
         {
             "name": "Monólogo",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Estou com tanta fome e o curry está<n>tão\nincrível que termino o prato sem<n>perceber.",
+            "text": "Estou com tanta fome e o curry está tão<n>\nincrível que termino o prato sem<n>perceber.",
             "choice_data_list": [
                 "Obrigado! Estava ótimo!"
             ]
@@ -145,18 +146,18 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Você sabe aquela coisa que você<n>disse\nsobre eu acreditar em mim<n>mesma?",
+            "text": "Você sabe aquela coisa que você disse<n>\nsobre eu acreditar em mim mesma?",
             "choice_data_list": [
                 "Huh? Oh, sim!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Uma vez eu disse a ela que<n>acreditaria\nnela pelo tempo que fosse<n>necessário, até\nque ela também<n>acreditasse em si mesma."
+            "text": "Uma vez eu disse a ela que acreditaria<n>\nnela pelo tempo que fosse necessário,<n>até\nque ela também acreditasse em si<n>mesma."
         },
         {
             "name": "Monólogo",
-            "text": "E eu acreditaria nela mesmo\nque<n>levasse uma vida inteira."
+            "text": "E eu acreditaria nela mesmo\nque levasse<n>uma vida inteira."
         },
         {
             "name": "Narita Taishin",
@@ -164,7 +165,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "E se eu dissesse que agora\nacredito<n>em mim mesma?"
+            "text": "E se eu dissesse que agora\nacredito em<n>mim mesma?"
         },
         {
             "name": "Narita Taishin",
@@ -182,11 +183,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu não diria exatamente com essas<n>palavras,\nmas acho que se ela<n>ganhou confiança\nem si mesma,<n>então isso já é o bastante."
+            "text": "Eu não diria exatamente com essas<n>palavras,\nmas acho que se ela ganhou<n>confiança\nem si mesma, então isso já é o<n>bastante."
         },
         {
             "name": "Monólogo",
-            "text": "Abro a boca para falar, mas ela\nme<n>interrompe antes que eu\nconsiga<n>dizer qualquer coisa."
+            "text": "Abro a boca para falar, mas ela me<n>interrompe\nantes que eu consiga dizer<n>qualquer coisa."
         },
         {
             "name": "Narita Taishin",
@@ -202,7 +203,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin sai correndo como se<n>\nestivesse desesperada para ir<n>embora."
+            "text": "Narita Taishin sai correndo como se<n>\nestivesse desesperada para ir embora."
         },
         {
             "name": "Monólogo",

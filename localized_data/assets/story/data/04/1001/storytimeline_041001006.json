@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Special Week",
@@ -6,22 +7,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "É mais um dia de folga, e enquanto<n>estou saindo para dar uma<n>caminhada, eu vejo a Special Week.<n>Ela está com uma expressão<n>preocupada em seu rosto, então<n>decido ir até ela para uma conversa<n>rápida."
+            "text": "É mais um dia de folga, e enquanto<n>estou saindo\npara dar uma caminhada,<n>eu vejo a Special Week. Ela\nestá com<n>uma expressão preocupada em seu<n>rosto,\nentão decido ir até ela para uma<n>conversa rápida."
         },
         {
             "name": "Special Week",
-            "text": "Ah, Treinador! Agora mesmo, eu tô<n>praticando como ser uma guia<n>turística!",
+            "text": "Ah, Treinador! Agora mesmo, eu tô<n>\npraticando como ser uma guia turística!",
             "choice_data_list": [
                 "Pra quê?"
             ]
         },
         {
             "name": "Special Week",
-            "text": "Bem, minha mãe tá vindo me visitar.<n>Ela disse que queria ver como eu tô<n>indo na escola!"
+            "text": "Bem, minha mãe tá vindo me visitar. Ela<n>disse\nque queria ver como eu tô indo na<n>escola!"
         },
         {
             "name": "Special Week",
-            "text": "Então eu queria dar pra ela um<n>pequeno tour pela área. Eu tenho que<n>parecer que conheço o caminho!"
+            "text": "Então eu queria dar pra ela um pequeno<n>tour pela\nárea. Eu tenho que parecer<n>que conheço o caminho!"
         },
         {
             "name": "Special Week",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Nesse caso, você pode fingir ser a<n>minha mãe? Desse jeito, vai ficar<n>mais parecido com a coisa real.",
+            "text": "Nesse caso, você pode fingir ser a minha<n>mãe?\nDesse jeito, vai ficar mais<n>parecido com a coisa real.",
             "choice_data_list": [
                 "Claro."
             ]
@@ -52,19 +53,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, o Tour Especial da Special<n>Week começa com um início<n>interessante."
+            "text": "E assim, o Tour Especial da Special<n>Week\ncomeça com um início<n>interessante."
         },
         {
             "name": "Special Week",
-            "text": "Uh... Eu acho que é por aqui. Na<n>verdade, pode ter sido por lá. Sim, eu<n>acho que é isso."
+            "text": "Uh... Eu acho que é por aqui. Na<n>verdade,\npode ter sido por lá. Sim, eu<n>acho que é isso."
         },
         {
             "name": "Special Week",
-            "text": "N-não se preocupe! De acordo com<n>meu celular, o shopping deve ser logo<n>em frente!"
+            "text": "N-não se preocupe! De acordo com meu<n>\ncelular, o shopping deve ser logo em<n>frente!"
         },
         {
             "name": "Special Week",
-            "text": "Hã? Pera, eu sei onde a gente tá! Eu<n>tava tão focada no mapa que eu nem<n>notei mais nada!"
+            "text": "Hã? Pera, eu sei onde a gente tá! Eu<n>tava tão\nfocada no mapa que eu nem<n>notei mais nada!"
         },
         {
             "name": "Special Week",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Essa área é bem silenciosa, então é<n>o lugar perfeito pra se esconder um<n>pouco e relaxar!",
+            "text": "Essa área é bem silenciosa, então é o<n>lugar\nperfeito pra se esconder um pouco<n>e relaxar!",
             "choice_data_list": [
                 "Esse é um dos seus lugares favoritos, né?",
                 "Esse é um dos seus lugares favoritos, né?"
@@ -80,27 +81,27 @@
         },
         {
             "name": "Special Week",
-            "text": "Aham! Mesmo não sendo nada<n>parecido com o que você veria lá em<n>Hokkaido."
+            "text": "Aham! Mesmo não sendo nada parecido<n>\ncom o que você veria lá em Hokkaido."
         },
         {
             "name": "Special Week",
-            "text": "Estar aqui me lembra do fato de que,<n>mesmo estando tão longe de casa,<n>minha mãe e eu vivemos debaixo do<n>mesmo céu."
+            "text": "Estar aqui me lembra do fato de que,<n>mesmo estando tão longe\nde casa,<n>minha mãe e eu vivemos debaixo do<n>mesmo céu."
         },
         {
             "name": "Special Week",
-            "text": "Pensar nela me motiva a colocar tudo<n>de mim na minha vida aqui."
+            "text": "Pensar nela me motiva a colocar tudo de<n>mim na minha vida aqui."
         },
         {
             "name": "Special Week",
-            "text": "E depois, no caminho de volta, eu<n>paro no mercado. Eles fazem os<n>legumes em conserva mais incríveis.<n>Eles são tããão bons!"
+            "text": "E depois, no caminho de volta, eu paro<n>no mercado. Eles fazem\nos legumes em<n>conserva mais incríveis. Eles são tããão<n>bons!"
         },
         {
             "name": "Special Week",
-            "text": "Vem, por aqui! Na verdade, tem um<n>atalho que a gente pode pegar pra<n>chegar lá!"
+            "text": "Vem, por aqui! Na verdade, tem um<n>atalho\nque a gente pode pegar pra<n>chegar lá!"
         },
         {
             "name": "Lojista Idosa",
-            "text": "Bem, se não é a Spe! Veio aqui pelo<n>de sempre?"
+            "text": "Bem, se não é a Spe! Veio aqui pelo de<n>sempre?"
         },
         {
             "name": "Special Week",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Ehehe... Os legumes em conserva<n>daqui são perfeitos—uma mistura<n>balanceada de doce e ácido, e<n>continuam super crocantes!<n>\"Especial\" não chega nem a<n>descrever direito! ♪"
+            "text": "Ehehe... Os legumes em conserva daqui<n>são perfeitos—uma\nmistura balanceada<n>de doce e ácido, e continuam super<n>\ncrocantes! \"Especial\" não chega nem a<n>descrever direito! ♪"
         },
         {
             "name": "Special Week",
@@ -120,15 +121,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu fiz isso na máquina de bebidas<n>usando o meu método patenteado de<n>mistura! Quanto ao sabor, bem... dê<n>um gole e descubra você mesma! ♪"
+            "text": "Eu fiz isso na máquina de bebidas<n>usando o meu método patenteado de<n>\nmistura! Quanto ao sabor, bem... dê um<n>gole e descubra você mesma! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Ela coloca o copo de líquido marrom<n>na mesa. Enquanto olho para a<n>mistura peculiar, uma enxurrada de<n>palavras me vêm à mente, mas<n>\"suco\" não é uma delas."
+            "text": "Ela coloca o copo de líquido marrom na<n>mesa. Enquanto\nolho para a mistura<n>peculiar, uma enxurrada de\npalavras me<n>vêm à mente, mas \"suco\" não é uma<n>delas."
         },
         {
             "name": "Special Week",
-            "text": "Eu sempre dou um jeito de preparar<n>um desses sempre que venho aqui<n>pra estudar com a El e as outras!"
+            "text": "Eu sempre dou um jeito de preparar um<n>desses sempre\nque venho aqui pra<n>estudar com a El e as outras!"
         },
         {
             "name": "Special Week",
@@ -136,15 +137,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu sou geralmente a que acaba<n>bebendo a maior parte disso, no<n>entanto... Hahaha..."
+            "text": "Eu sou geralmente a que acaba bebendo<n>a\nmaior parte disso, no entanto...<n>Hahaha..."
         },
         {
             "name": "Special Week",
-            "text": "O gosto desse suco é bem o que<n>você imaginaria! Faz você fazer<n><i>\"Eca!\"</i> Mas eu até que gosto!"
+            "text": "O gosto desse suco é bem o que você<n>imaginaria!\nFaz você fazer <i>\"Eca!\"</i> Mas eu<n>até que gosto!"
         },
         {
             "name": "Special Week",
-            "text": "Ele contém toda a alegria, as risadas<n>e a animação que enchem essa sala<n>sempre que nós estamos aqui. Ele é<n>especial desse jeito.",
+            "text": "Ele contém toda a alegria, as risadas e a<n>animação que enchem\nessa sala sempre<n>que nós estamos aqui. Ele é especial<n>desse jeito.",
             "choice_data_list": [
                 "Bem, eu não posso dizer não pra isso, não é?",
                 "Bem, eu não posso dizer não pra isso, não é?"
@@ -152,11 +153,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Claro que não! Vira tudo de uma vez!<n>Vou pedir um bife de hambúrguer de<n>cenoura pra ajudar a tirar o gosto da<n>sua boca depois."
+            "text": "Claro que não! Vira tudo de uma vez!<n>Vou pedir um bife de\nhambúrguer de<n>cenoura pra ajudar a tirar o gosto da sua<n>boca depois."
         },
         {
             "name": "Special Week",
-            "text": "O gosto deles é um pouco diferente<n>dos que a minha mãe faz, mas não<n>num sentido ruim! Cada mordida tem<n>o seu próprio impacto!",
+            "text": "O gosto deles é um pouco diferente dos<n>que a minha mãe faz, mas\nnão num<n>sentido ruim! Cada mordida tem o seu<n>próprio impacto!",
             "choice_data_list": [
                 "Mal posso esperar pra provar!",
                 "Mal posso esperar pra provar!"
@@ -164,15 +165,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Ehehe... Acho que vou pedir um pra<n>mim também! ♪ Com licença! Dois<n>bifes de hambúrguer de cenoura, por<n>favor!"
+            "text": "Ehehe... Acho que vou pedir um pra mim<n>também! ♪ Com\nlicença! Dois bifes de<n>hambúrguer de cenoura, por favor!"
         },
         {
             "name": "Monólogo",
-            "text": "Após a nossa breve pausa para o<n>almoço, Special Week continua a me<n>mostrar a cidade."
+            "text": "Após a nossa breve pausa para o<n>almoço,\nSpecial Week continua a me<n>mostrar a cidade."
         },
         {
             "name": "Special Week",
-            "text": "Hm-hm-hmmm. ♪ Já é tardinha, né?<n>Acho que a gente devia começar a<n>voltar pra—pera..."
+            "text": "Hm-hm-hmmm. ♪ Já é tardinha, né?<n>Acho que\na gente devia começar a<n>voltar pra—pera..."
         },
         {
             "name": "Special Week",
@@ -180,27 +181,27 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu esqueci totalmente do tour! A<n>gente devia ter ido pros pontos<n>turísticos, mas nós acabamos indo<n>pra todos os meus lugares de<n>sempre!"
+            "text": "Eu esqueci totalmente do tour! A gente<n>devia ter ido pros pontos\nturísticos, mas<n>nós acabamos indo pra todos os meus<n>lugares de sempre!"
         },
         {
             "name": "Special Week",
-            "text": "Deve ter me fugido à cabeça de<n>algum jeito... O que eu faço?"
+            "text": "Deve ter me fugido à cabeça de algum<n>jeito... O que eu faço?"
         },
         {
             "name": "Special Week",
-            "text": "A minha mãe disse que queria ver<n>como eu tô indo aqui... Ela teria ficado<n>tão decepcionada com o meu tour...",
+            "text": "A minha mãe disse que queria ver como<n>eu tô indo aqui...\nEla teria ficado tão<n>decepcionada com o meu tour...",
             "choice_data_list": [
-                "Se esse era o seu objetivo,\neu acho que foi um\ntour perfeito.",
-                "Se esse era o seu objetivo,\neu acho que foi um\ntour perfeito."
+                "Se esse era o seu objetivo, eu acho que foi um\ntour perfeito.",
+                "Se esse era o seu objetivo, eu acho que foi um\ntour perfeito."
             ]
         },
         {
             "name": "Special Week",
-            "text": "M-mas... a gente não conseguiu nem<n>ir no shopping ou ver o rio..."
+            "text": "M-mas... a gente não conseguiu nem ir<n>no shopping ou ver o rio..."
         },
         {
             "name": "Special Week",
-            "text": "Eu achei que seria bom se ela<n>soubesse que eu tava visitando<n>lugares únicos dessa área...",
+            "text": "Eu achei que seria bom se ela soubesse<n>que\neu tava visitando lugares únicos<n>dessa área...",
             "choice_data_list": [
                 "Ela ficaria mais do que aliviada se te visse\nagora.",
                 "Ela ficaria mais do que aliviada se te visse\nagora."
@@ -212,15 +213,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Ah... Acho que eu entendi. Quando eu<n>cheguei aqui, não conseguia distinguir<n>a direita da esquerda. Mas agora eu<n>sei o suficiente pra achar o meu<n>caminho pela cidade!"
+            "text": "Ah... Acho que eu entendi. Quando eu<n>cheguei aqui, não\nconseguia distinguir a<n>direita da esquerda. Mas agora\neu sei o<n>suficiente pra achar o meu caminho pela<n>cidade!"
         },
         {
             "name": "Special Week",
-            "text": "Valeu, Treinador! Eu tava perdendo o<n>foco esse tempo todo. Obrigada por<n>me ajudar a perceber isso!"
+            "text": "Valeu, Treinador! Eu tava perdendo o<n>foco esse\ntempo todo. Obrigada por me<n>ajudar a perceber isso!"
         },
         {
             "name": "Special Week",
-            "text": "Certo! Eu vou dar pra minha mãe um<n>tour que só eu poderia dar! Ela vai<n>ficar feliz com certeza!"
+            "text": "Certo! Eu vou dar pra minha mãe um<n>tour que só\neu poderia dar! Ela vai ficar<n>feliz com certeza!"
         },
         {
             "name": "Monólogo",
@@ -232,18 +233,18 @@
         },
         {
             "name": "Special Week",
-            "text": "Hum... Ah, é verdade! Já que a gente<n>já tá aqui fora, se importa se a gente<n>parar em um último lugar?"
+            "text": "Hum... Ah, é verdade! Já que a gente já<n>tá aqui fora,\nse importa se a gente parar<n>em um último lugar?"
         },
         {
             "name": "Special Week",
-            "text": "Eu quero ir no meu restaurante de<n>lamen favorito! Eles dão umas<n>porções gigantescas!",
+            "text": "Eu quero ir no meu restaurante de lamen<n>\nfavorito! Eles dão umas porções<n>gigantescas!",
             "choice_data_list": [
                 "G-gigantescas?!"
             ]
         },
         {
             "name": "Special Week",
-            "text": "Uhum! O \"Lamen Super Gigantesco<n>XXL\" deles é muito famoso! A tigela é<n>maior que a minha cabeça!"
+            "text": "Uhum! O \"Lamen Super Gigantesco<n>XXL\" deles é\nmuito famoso! A tigela é<n>maior que a minha cabeça!"
         },
         {
             "name": "Special Week",
@@ -251,7 +252,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se a Special Week comer mais do<n>que ela já comeu, isso pode começar<n>a afetar a corrida dela. Eu a sigo<n>apressadamente para garantir que<n>ela fique sob controle."
+            "text": "Se a Special Week comer mais do que<n>ela já comeu,\nisso pode começar a<n>afetar a corrida dela. Eu a sigo<n>\napressadamente para garantir que ela<n>fique sob controle."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One night, as I'm heading home after<n>\nwork, I come across Sakura Chiyono<n>\nO peering curiously at something.",
+            "text": "One night, as I'm heading home after<n>\nwork, I come across Sakura Chiyono\nO<n>peering curiously at something.",
             "choice_data_list": [
                 "What's up?",
                 "What's up?"
@@ -28,7 +29,7 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Oh? HA HA HA HA! Looks like<n>\nyou've caught me red-handed in\nthe<n>midst of my secret training!"
+            "text": "Oh? HA HA HA HA! Looks like you've<n>caught me\nred-handed in the midst of<n>my secret training!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -36,14 +37,14 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "I want to give some to my sister, so<n>\nI'm putting in extra Bakushin effort!",
+            "text": "I want to give some to my sister, so\nI'm<n>putting in extra Bakushin effort!",
             "choice_data_list": [
                 "To your sister..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "The other day, Sakura Bakushin O<n>walked\noff saying she'd realized<n>what her sister\nneeded—and that she<n>had to prepare it alone."
+            "text": "The other day, Sakura Bakushin O<n>walked\noff saying she'd realized what<n>her sister\nneeded—and that she had to<n>prepare it alone."
         },
         {
             "name": "Sakura Chiyono O",
@@ -54,23 +55,23 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Exactly! Talking about it the other day<n>\nbrought back memories of the first<n>\ntime I tried to bake sweets like her."
+            "text": "Exactly! Talking about it the other day<n>\nbrought back memories of the first\ntime<n>I tried to bake sweets like her."
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "They turned out just as badly as they<n>\ndid today! But when she saw me<n>down\nin the dumps, you know what<n>she said?"
+            "text": "They turned out just as badly as they\ndid<n>today! But when she saw me down\nin the<n>dumps, you know what she said?"
         },
         {
             "name": "Bakushin O's Little Sister",
-            "text": "Aw, Big Sis! Delicate work's really<n>not\nyour strong suit, huh? But that's<n>why\nI love them—they remind me of<n>you!"
+            "text": "Aw, Big Sis! Delicate work's really not<n>\nyour strong suit, huh? But that's why\nI<n>love them—they remind me of you!"
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "That's right! That's all there\nis to it!<n>Baking, running—it's all\nabout doing it<n>your own way!"
+            "text": "That's right! That's all there is to it!<n>Baking,\nrunning—it's all about doing it<n>your own way!"
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "My sister doesn't need to copy my<n>\nBakushin. She just has to run like<n>herself!"
+            "text": "My sister doesn't need to copy my<n>\nBakushin. She just has to run like herself!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -82,11 +83,11 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "...Crammed full of my love and<n>support!"
+            "text": "...Crammed full of my love and support!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "It seems you were right to believe in<n>her,\nTrainer. Hehe. Shall we be on our<n>way?",
+            "text": "It seems you were right to believe in her,<n>\nTrainer. Hehe. Shall we be on our way?",
             "choice_data_list": [
                 "Yeah. I think she'll be just fine.",
                 "Yeah. I think she'll be just fine."
@@ -94,7 +95,7 @@
         },
         {
             "name": "Bakushin O's Little Sister",
-            "text": "Huh? A pick-me-up? Oh! These<n>sweets—you\nmade them yourself,<n>didn't you?"
+            "text": "Huh? A pick-me-up? Oh! These<n>sweets—you\nmade them yourself, didn't<n>you?"
         },
         {
             "name": "Bakushin O's Little Sister",
@@ -102,19 +103,19 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "These sweets are your answer, dear<n>\nsister. They're nothing like what\nyou<n>can make, but that's just fine!"
+            "text": "These sweets are your answer, dear<n>\nsister. They're nothing like what\nyou can<n>make, but that's just fine!"
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Your running isn't like mine—and<n>that's\nfine too! Don't let Bakushin<n>hold you back!"
+            "text": "Your running isn't like mine—and that's<n>\nfine too! Don't let Bakushin hold you<n>back!"
         },
         {
             "name": "Bakushin O's Little Sister",
-            "text": "I'll do my best for the race! I'm<n>gonna\ngo all-out Bakushin, just like<n>you!"
+            "text": "I'll do my best for the race! I'm gonna\ngo<n>all-out Bakushin, just like you!"
         },
         {
             "name": "Bakushin O's Little Sister",
-            "text": "<i>Huff... Huff!</i> I've gotta\nBakushin...<n>even harder!"
+            "text": "<i>Huff... Huff!</i> I've gotta Bakushin... even<n>harder!"
         },
         {
             "name": "Sakura Bakushin O",
@@ -122,27 +123,27 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "My running is Bakushin. But that<n>\ndoesn't have to be true for you."
+            "text": "My running is Bakushin. But that\ndoesn't<n>have to be true for you."
         },
         {
             "name": "Bakushin O's Little Sister",
-            "text": "Just like your sweets... I\nhave my<n>own running style?"
+            "text": "Just like your sweets... I\nhave my own<n>running style?"
         },
         {
             "name": "Bakushin O's Little Sister",
-            "text": "I get it. I'm not you, or\nanyone else.<n>I'm me, huh?"
+            "text": "I get it. I'm not you, or anyone else. I'm<n>me, huh?"
         },
         {
             "name": "Bakushin O's Little Sister",
-            "text": "I want to win a race...\nand I'll do it <i>my</i><n>way!"
+            "text": "I want to win a race... and I'll do it <i>my</i><n>way!"
         },
         {
             "name": "Monólogo",
-            "text": "Before long, another Uma Kids<n>\nFootrace Meet rolls around. How\nwill<n>the results turn out this time?"
+            "text": "Before long, another Uma Kids\nFootrace<n>Meet rolls around. How\nwill the results<n>turn out this time?"
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Yes! Yes! Second place! Can you<n>\nbelieve it?! She came in second place!"
+            "text": "Yes! Yes! Second place! Can you\nbelieve<n>it?! She came in second place!"
         },
         {
             "name": "Bakushin O's Little Sister",
@@ -150,11 +151,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Despite the questionable quality\nof<n>the sweets, they helped the\nsisters<n>get through to each other.\nNow their<n>bond is deeper than ever."
+            "text": "Despite the questionable quality of the<n>sweets,\nthey helped the sisters get<n>through to each\nother. Now their bond is<n>deeper than ever."
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Yes! Look, she came sixth! She<n>\nworked so hard, and it paid off!"
+            "text": "Yes! Look, she came sixth! She\nworked<n>so hard, and it paid off!"
         },
         {
             "name": "Bakushin O's Little Sister",
@@ -162,7 +163,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Despite the questionable quality of<n>\nthe sweets, they helped the sisters<n>\nmake a breakthrough. Now, step\nby<n>step, they're making progress."
+            "text": "Despite the questionable quality of the<n>sweets,\nthey helped the sisters make a<n>breakthrough.\nNow, step by step,<n>they're making progress."
         }
     ]
 }

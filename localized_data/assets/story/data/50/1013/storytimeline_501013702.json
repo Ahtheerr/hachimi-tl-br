@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto Mejiro McQueen e eu<n>voltamos\nà academia depois de um<n>passeio, acabo\ntocando no assunto<n>dos passatempos."
+            "text": "Enquanto Mejiro McQueen e eu<n>voltamos\nà academia depois de um<n>passeio, acabo\ntocando no assunto dos<n>passatempos."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não acha um pouco indelicado? Pedir<n>a\numa dama que revele seus<n>segredos?"
+            "text": "Não acha um pouco indelicado? Pedir\na<n>uma dama que revele seus segredos?"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Já que decidiu ultrapassar esse<n>\nlimite, suponho que isso só comprove<n>\nseu interesse genuíno pelo assunto.",
+            "text": "Já que decidiu ultrapassar esse limite,<n>\nsuponho que isso só comprove seu<n>\ninteresse genuíno pelo assunto.",
             "choice_data_list": [
                 "É claro!",
                 "É claro!"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Muito bem, então. Vou compartilhar<n>um\npouquinho com você. Agora,<n>venha comigo."
+            "text": "Muito bem, então. Vou compartilhar um<n>\npouquinho com você. Agora, venha<n>comigo."
         },
         {
             "name": "Monólogo",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Chegamos. Isso não é de<n>\nconhecimento público, mas..."
+            "text": "Chegamos. Isso não é de\nconhecimento<n>público, mas..."
         },
         {
             "name": "Mejiro McQueen",
@@ -38,11 +39,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen gosta de filmes?<n>Parece\num passatempo um tanto<n>comum para\nalguém de uma família<n>como a dela."
+            "text": "Mejiro McQueen gosta de filmes?<n>Parece\num passatempo um tanto comum<n>para\nalguém de uma família como a<n>dela."
         },
         {
             "name": "Monólogo",
-            "text": "Mas, já que viemos até o cinema,<n>\nseria uma pena simplesmente\nvoltar<n>para a academia agora.",
+            "text": "Mas, já que viemos até o cinema, seria<n>uma pena\nsimplesmente voltar para a<n>academia agora.",
             "choice_data_list": [
                 "Quer assistir a um filme agora?",
                 "Quer assistir a um filme agora?"
@@ -54,14 +55,14 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Como se aprecia um filme na<n>\ncompanhia de outra pessoa?",
+            "text": "Como se aprecia um filme na\ncompanhia<n>de outra pessoa?",
             "choice_data_list": [
                 "Como assim?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Eu... simplesmente não sei o que<n>fazer.\nPor algum motivo, estou<n>nervosa..."
+            "text": "Eu... simplesmente não sei o que fazer.<n>\nPor algum motivo, estou nervosa..."
         },
         {
             "name": "Mejiro McQueen",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O que devo escolher? Acho que o<n>filme\nque deixará Mejiro McQueen<n>feliz é...",
+            "text": "O que devo escolher? Acho que o filme<n>\nque deixará Mejiro McQueen feliz é...",
             "choice_data_list": [
                 "<i>Inferno de Cinco Horas</i>",
                 "<i>A Grande Fuga da Prisão</i>"
@@ -81,7 +82,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "<i>Inferno de Cinco Horas!</i> Ora, esse<n>sim é\num filme épico. Originalmente,<n>tinha apenas\ntrês horas e meia de<n>duração, mas..."
+            "text": "<i>Inferno de Cinco Horas!</i> Ora, esse sim\né<n>um filme épico. Originalmente, tinha<n>\napenas três horas e meia de duração,<n>mas..."
         },
         {
             "name": "Mejiro McQueen",
@@ -93,54 +94,54 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ufa. Parecia que tínhamos passado\no<n>dia inteiro lá dentro! Mas sinto\nque<n>minha resistência aumentou\ndepois<n>de assistir ao filme.",
+            "text": "Ufa. Parecia que tínhamos passado o dia<n>\ninteiro lá dentro! Mas sinto que minha<n>\nresistência aumentou depois de assistir<n>ao filme.",
             "choice_data_list": [
                 "Foi difícil aguentar até o fim?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não. Afinal, você estava lá comigo<n>\npara trocarmos olhares e risadas!"
+            "text": "Não. Afinal, você estava lá comigo\npara<n>trocarmos olhares e risadas!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Hehe, suponho que <i>seja</i><n>\nreconfortante ter alguém ao meu\nlado<n>para compartilhar a experiência."
+            "text": "Hehe, suponho que <i>seja</i> reconfortante<n>\nter alguém ao meu lado para<n>\ncompartilhar a experiência."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de sobreviver às cinco horas<n>\nde inferno, Mejiro McQueen parece<n>\nter fortalecido sua força de vontade!"
+            "text": "Depois de sobreviver às cinco horas\nde<n>inferno, Mejiro McQueen parece\nter<n>fortalecido sua força de vontade!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "<i>A Grande Fuga da Prisão!</i> É um filme<n>de\nsuspense sobre um homem que<n>usa sua\nengenhosidade para escapar<n>de uma prisão\nda qual ninguém<n>jamais conseguiu fugir."
+            "text": "<i>A Grande Fuga da Prisão!</i> É um filme de<n>\nsuspense sobre um homem que usa sua<n>\nengenhosidade para escapar de uma<n>prisão\nda qual ninguém jamais<n>conseguiu fugir."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Muito bem. Vamos assistir e<n>\ndescobrir como o prisioneiro<n>\nconseguirá realizar esse grande feito."
+            "text": "Muito bem. Vamos assistir e descobrir<n>como o\nprisioneiro conseguirá realizar<n>esse grande feito."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Minha nossa! Nunca imaginei\nque o<n>protagonista escaparia se\ntornando<n>um ser da quinta dimensão!"
+            "text": "Minha nossa! Nunca imaginei\nque o<n>protagonista escaparia se\ntornando um<n>ser da quinta dimensão!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Para ser sincera, a lógica do filme\nfoi<n>completamente incompreensível\npara<n>mim, mas ainda assim achei\na<n>experiência esclarecedora."
+            "text": "Para ser sincera, a lógica do filme foi<n>\ncompletamente incompreensível para<n>mim, mas\nainda assim achei a<n>experiência esclarecedora."
         },
         {
             "name": "Monólogo",
-            "text": "Foi um filme surpreendentemente<n>\nintelectual. Parece que Mejiro<n>\nMcQueen aprendeu bastante com ele."
+            "text": "Foi um filme surpreendentemente<n>\nintelectual. Parece que Mejiro\nMcQueen<n>aprendeu bastante com ele."
         },
         {
             "name": "Monólogo",
-            "text": "Fico me perguntando como ela<n>\ncomeçou a gostar de filmes.\nCurioso,<n>decido perguntar..."
+            "text": "Fico me perguntando como ela começou<n>a\ngostar de filmes. Curioso, decido<n>perguntar..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Foi uma... mudança de<n>comportamento.\nDesde pequena, eu<n>me dedicava a\npassatempos dignos<n>de uma Mejiro,\ncomo arranjos<n>florais e cerimônia do chá."
+            "text": "Foi uma... mudança de comportamento.<n>\nDesde pequena, eu me dedicava a<n>\npassatempos dignos de uma Mejiro,<n>\ncomo arranjos florais e cerimônia do<n>chá."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Mas, com o tempo, comecei a<n>desejar algo que\nme permitisse<n>relaxar e aliviar o estresse."
+            "text": "Mas, com o tempo, comecei a desejar<n>algo\nque me permitisse relaxar e aliviar<n>o estresse."
         },
         {
             "name": "Mejiro McQueen",
@@ -156,41 +157,41 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Heh. De alguma forma, sinto\nque<n>acabei revelando demais."
+            "text": "Heh. De alguma forma, sinto\nque acabei<n>revelando demais."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Hum... Eu queria lhe dizer que\no<n>tempo que passamos juntos\nhoje<n>foi... bem... agradável."
+            "text": "Hum... Eu queria lhe dizer que o tempo<n>que\npassamos juntos hoje foi... bem...<n>agradável."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Você é um pouco diferente das<n>\npessoas da família Mejiro.",
+            "text": "Você é um pouco diferente\ndas pessoas<n>da família Mejiro.",
             "choice_data_list": [
                 "...Em que sentido?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Com exceção dos meus parentes,<n>\ntodos na família Mejiro costumam<n>\nmanter certa distância de mim."
+            "text": "Com exceção dos meus parentes,\ntodos<n>na família Mejiro costumam\nmanter<n>certa distância de mim."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Desde meu motorista até minha<n>\ntutora particular, todos são\neducados,<n>mas um tanto reservados."
+            "text": "Desde meu motorista até minha\ntutora<n>particular, todos são\neducados, mas um<n>tanto reservados."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Mas você não é assim. Você<n>ultrapassa\nesse limite sem hesitar e...<n>Gosto disso."
+            "text": "Mas você não é assim. Você ultrapassa<n>\nesse limite sem hesitar e... Gosto disso."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Normalmente, não assisto a filmes<n>com os\nempregados ou com alguém<n>com quem mantenho\napenas uma<n>relação profissional. Mas eu...",
+            "text": "Normalmente, não assisto a filmes\ncom<n>os empregados ou com alguém\ncom<n>quem mantenho apenas uma\nrelação<n>profissional. Mas eu...",
             "choice_data_list": [
                 "Espere, está querendo dizer que...?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "N-não é nada! O que acabei de dizer<n>\nfoi um tanto estranho... Deve ser um<n>\nefeito colateral da ida ao cinema."
+            "text": "N-não é nada! O que acabei de dizer\nfoi<n>um tanto estranho... Deve ser um\nefeito<n>colateral da ida ao cinema."
         },
         {
             "name": "Mejiro McQueen",
@@ -202,7 +203,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen vai embora,<n>balançando\nlevemente a cauda.<n>Parece que ela\nse abriu um<n>pouquinho mais comigo."
+            "text": "Mejiro McQueen vai embora,<n>balançando\nlevemente a cauda. Parece<n>que ela\nse abriu um pouquinho mais<n>comigo."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -13,11 +14,11 @@
         },
         {
             "name": "Vodka",
-            "text": "N-não! Não podemos fazer isso!<n>Como\nse eu fosse fazer algo tão<n>patético!"
+            "text": "N-não! Não podemos fazer isso! Como<n>\nse eu fosse fazer algo tão patético!"
         },
         {
             "name": "Vodka",
-            "text": "Sem dor, sem ganho! Isso é que é<n>irado!"
+            "text": "Sem dor, sem ganho! Isso é que é irado!"
         },
         {
             "name": "Vodka",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vodka sofre para aguentar suas<n>\ndores de cabeça lancinantes durante<n>\ntoda a nossa sessão de treino."
+            "text": "Vodka sofre para aguentar suas\ndores<n>de cabeça lancinantes durante\ntoda a<n>nossa sessão de treino."
         }
     ]
 }

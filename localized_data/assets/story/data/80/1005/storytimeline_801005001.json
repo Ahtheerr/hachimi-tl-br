@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ora, olá. Poderia ser meu\nassistente<n>por um momento?",
+            "text": "Ora, olá. Poderia ser meu\nassistente por<n>um momento?",
             "choice_data_list": [
                 "Seu assistente? Para quê?"
             ]
@@ -17,11 +18,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fuji Kiseki me leva até uma garota<n>\nque está chorando. Entendo o motivo<n>\ndas lágrimas dela imediatamente ao<n>\nver seus joelhos recém-ralados."
+            "text": "Fuji Kiseki me leva até uma garota\nque<n>está chorando. Entendo o motivo\ndas<n>lágrimas dela imediatamente\nao ver seus<n>joelhos recém-ralados."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Perdão pela espera, minha pequena<n>\npônei chorona. Agora o show pode<n>\ncomeçar. Não pisque, ou poderá<n>perder!"
+            "text": "Perdão pela espera, minha pequena<n>\npônei chorona. Agora o show pode<n>\ncomeçar. Não pisque, ou poderá perder!"
         },
         {
             "name": "Garota",
@@ -33,13 +34,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Naquele momento, a moeda<n>\ndesaparece da mão de Fuji Kiseki."
+            "text": "Naquele momento, a moeda\ndesaparece<n>da mão de Fuji Kiseki."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sua hora chegou, meu adorável<n>assistente!\nOlhe em seu bolso e me<n>diga o que encontrou!",
+            "text": "Sua hora chegou, meu adorável<n>assistente!\nOlhe em seu bolso e me diga<n>o que encontrou!",
             "choice_data_list": [
-                "Você quer dizer o bolso\nonde você colocou uma\nmo—",
+                "Você quer dizer o bolso onde você colocou uma\nmo—",
                 "Uau! Uma moeda! Que poderes mágicos\nimpressionantes!"
             ]
         },
@@ -49,15 +50,15 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Além disso, aliviar as lágrimas\ndessa<n>doce garota é mais importante\ndo que<n>algo fútil assim, não é?"
+            "text": "Além disso, aliviar as lágrimas dessa<n>\ndoce garota é mais importante\ndo que<n>algo fútil assim, não é?"
         },
         {
             "name": "Garota",
-            "text": "Uau! Como ela foi parar aí?! Mais,<n>mais!"
+            "text": "Uau! Como ela foi parar aí?! Mais, mais!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe! Como eu poderia ignorar<n>pedidos de\nbis tão adoráveis? Muito<n>bem! Vou precisar\nde você mais uma<n>vez, meu fiel assistente!"
+            "text": "Hehe! Como eu poderia ignorar pedidos<n>de\nbis tão adoráveis? Muito bem! Vou<n>precisar\nde você mais uma vez, meu fiel<n>assistente!"
         },
         {
             "name": "Fuji Kiseki",
@@ -69,11 +70,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe, de fato! E eu posso provar!<n>\nAssistente! Vá em frente e veja\no<n>que está no seu outro bolso."
+            "text": "Hehe, de fato! E eu posso provar!<n>Assistente! Vá\nem frente e veja o que<n>está no seu outro bolso."
         },
         {
             "name": "Monólogo",
-            "text": "E o que eu encontro no meu\noutro<n>bolso? Outra moeda, é claro."
+            "text": "E o que eu encontro no meu outro<n>\nbolso? Outra moeda, é claro."
         }
     ]
 }

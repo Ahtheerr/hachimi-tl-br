@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hum... Vou ficar vermelha se<n>continuar\nolhando para mim desse<n>jeito.",
+            "text": "Hum... Vou ficar vermelha se continuar<n>\nolhando para mim desse jeito.",
             "choice_data_list": [
                 "Pare de fingir que está tudo bem."
             ]
@@ -24,19 +25,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Lá está você me encarando de\nnovo.<n>Pare de implicar comigo! Hunf!"
+            "text": "Lá está você me encarando de novo.<n>\nPare de implicar comigo! Hunf!"
         },
         {
             "name": "Super Creek",
-            "text": "...Sinceramente, dói um pouco, mas<n>\nnão é nada com que se preocupar."
-        },
-        {
-            "name": "Super Creek",
-            "text": "Estou falando sério... Tá bom?",
-            "choice_data_list": [
-                "Ainda estou preocupado.",
-                "Vou chorar se descobrir\nque está mentindo, ouviu?"
-            ]
+            "text": "...Sinceramente, dói um pouco, mas\nnão<n>é nada com que se preocupar."
         },
         {
             "name": "Super Creek",
@@ -48,11 +41,19 @@
         },
         {
             "name": "Super Creek",
-            "text": "...Entendo. Bem, não quero\ndeixar<n>você preocupado."
+            "text": "Estou falando sério... Tá bom?",
+            "choice_data_list": [
+                "Ainda estou preocupado.",
+                "Vou chorar se descobrir\nque está mentindo, ouviu?"
+            ]
         },
         {
             "name": "Super Creek",
-            "text": "Tudo bem, então. Não quero abusar<n>\nda sua gentileza, mas só desta vez..."
+            "text": "...Entendo. Bem, não quero\ndeixar você<n>preocupado."
+        },
+        {
+            "name": "Super Creek",
+            "text": "Tudo bem, então. Não quero abusar\nda<n>sua gentileza, mas só desta vez..."
         },
         {
             "name": "Super Creek",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek sorri apesar da dor\npara<n>evitar que eu fique preocupado."
+            "text": "Super Creek sorri apesar da dor para<n>\nevitar que eu fique preocupado."
         },
         {
             "name": "Super Creek",
@@ -68,11 +69,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Desculpe, Treinador. Está\ndoendo<n>bastante, sim."
+            "text": "Desculpe, Treinador. Está doendo<n>bastante, sim."
         },
         {
             "name": "Super Creek",
-            "text": "Ah, e agora? Não quero que você<n>\ntenha trabalho por minha causa..."
+            "text": "Ah, e agora? Não quero que você\ntenha<n>trabalho por minha causa..."
         },
         {
             "name": "Super Creek",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de acalmar Super Creek, que<n>estava\naflita, cuido de seu<n>machucado sem pressa."
+            "text": "Depois de acalmar Super Creek, que<n>estava\naflita, cuido de seu machucado<n>sem pressa."
         },
         {
             "name": "Super Creek",
@@ -88,11 +89,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Se eu fizer você chorar, vou ter que<n>\nassumir meu erro e te consolar."
+            "text": "Se eu fizer você chorar, vou ter\nque<n>assumir meu erro e te consolar."
         },
         {
             "name": "Super Creek",
-            "text": "Vou te dar um abraço <i>enooooorme</i>\ne<n>depois... Ah, é mesmo! Isso\nsignifica<n>que preciso melhorar logo."
+            "text": "Vou te dar um abraço <i>enooooorme</i>\ne<n>depois... Ah, é mesmo! Isso\nsignifica que<n>preciso melhorar logo."
         },
         {
             "name": "Super Creek",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Cuido de Super Creek como ela<n>precisa, e\nela faz carinho na minha<n>cabeça, toda feliz."
+            "text": "Cuido de Super Creek como ela precisa,<n>e\nela faz carinho na minha cabeça, toda<n>feliz."
         }
     ]
 }

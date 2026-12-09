@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tamamo Cross",
@@ -10,7 +11,7 @@
             "choice_data_list": [
                 "Você foi incrível!",
                 "Você foi incrível!",
-                "Vamos tentar vencer a\npróxima corrida também!"
+                "Vamos tentar vencer a próxima corrida também!"
             ]
         },
         {
@@ -19,12 +20,12 @@
             "choice_data_list": [
                 "Você foi incrível!",
                 "Você foi incrível!",
-                "Vamos tentar vencer a\npróxima corrida também!"
+                "Vamos tentar vencer a próxima corrida também!"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "E fui mesmo! Tô me sentindo incrível<n>\nagora! Isso merece uma<n>comemoração!",
+            "text": "E fui mesmo! Tô me sentindo incrível<n>\nagora! Isso merece uma comemoração!",
             "choice_data_list": [
                 "O que você quer comer? O\nque quiser é por minha conta.",
                 "O que você quer comer? O\nque quiser é por minha conta."
@@ -32,7 +33,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Espera, sério?! Posso escolher<n>\n<i>qualquer coisa?!</i> Então já prepara a<n>\ncarteira porque eu não vou pegar<n>leve!"
+            "text": "Espera, sério?! Posso escolher <i>qualquer<n>\ncoisa?!</i> Então já prepara a carteira<n>\nporque eu não vou pegar leve!"
         },
         {
             "name": "Tamamo Cross",
@@ -40,11 +41,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Pera aí... Isso é o que eu sempre<n>\npeço! Hehe, bom, não precisa<n>\nexagerar. Vamos só nos divertir!"
+            "text": "Pera aí... Isso é o que eu sempre\npeço!<n>Hehe, bom, não precisa\nexagerar.<n>Vamos só nos divertir!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Claro! E não tô falando só da\npróxima<n>corrida, mas da seguinte, e\nda<n>seguinte <i>depois</i> dessa também!"
+            "text": "Claro! E não tô falando só da\npróxima<n>corrida, mas da seguinte, e\nda seguinte<n><i>depois</i> dessa também!"
         },
         {
             "name": "Tamamo Cross",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eu não vou parar até me\nchamarem<n>de a melhor do Japão!"
+            "text": "Eu não vou parar até me\nchamarem de a<n>melhor do Japão!"
         }
     ]
 }

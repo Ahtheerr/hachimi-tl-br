@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Primeiro lugar! Treinador!\nEu fiquei<n>em primeiro!",
+            "text": "Primeiro lugar! Treinador! Eu fiquei em<n>primeiro!",
             "choice_data_list": [
                 "Bom trabalho!",
                 "Bom trabalho!"
@@ -18,11 +19,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela ficou em primeiro lugar em uma<n>\nverdadeira corrida G1, e ao fazer<n>isso,\nela se livrou de todas as<n>dúvidas\nsobre suas próprias<n>habilidades."
+            "text": "Ela ficou em primeiro lugar em uma<n>\nverdadeira corrida G1, e ao fazer\nisso,<n>ela se livrou de todas as dúvidas\nsobre<n>suas próprias habilidades."
         },
         {
             "name": "Haru Urara",
-            "text": "Ei, isso significa que eu\nposso entrar<n>na Arima Kinen?"
+            "text": "Ei, isso significa que eu\nposso entrar na<n>Arima Kinen?"
         },
         {
             "name": "Haru Urara",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nesse caso, a única coisa\nque eu<n>posso dizer é...",
+            "text": "Nesse caso, a única coisa que eu posso<n>dizer é...",
             "choice_data_list": [
                 "Dê uma olhada ao seu redor."
             ]
@@ -49,11 +50,11 @@
         },
         {
             "name": "Multidão",
-            "text": "Haru Uraraaaa! Parabéns!\nÓtimo<n>trabalho! Você foi incrível!"
+            "text": "Haru Uraraaaa! Parabéns! Ótimo<n>\ntrabalho! Você foi incrível!"
         },
         {
             "name": "Espectadora A",
-            "text": "Você não disse que queria encarar a<n>\nArima Kinen? Vou estar torcendo por<n>você!"
+            "text": "Você não disse que queria encarar a<n>Arima\nKinen? Vou estar torcendo por<n>você!"
         },
         {
             "name": "Espectadora B",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Uau! Eles todos tão torcendo... por<n>mim!"
+            "text": "Uau! Eles todos tão torcendo... por mim!"
         },
         {
             "name": "Haru Urara",
-            "text": "Isso quer dizer... Que eu tô pronta,<n>né?!",
+            "text": "Isso quer dizer... Que eu tô pronta, né?!",
             "choice_data_list": [
                 "Isso aí, vamos colocar você na Arima Kinen!",
                 "Isso aí, vamos colocar você na Arima Kinen!"
@@ -77,7 +78,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os aplausos dos fãs dela\ncontinuam<n>por um bom tempo."
+            "text": "Os aplausos dos fãs dela\ncontinuam por<n>um bom tempo."
         },
         {
             "name": "Monólogo",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Vocês duas vão entrar na Arima<n>Kinen, né?"
+            "text": "Vocês duas vão entrar na Arima Kinen,<n>né?"
         },
         {
             "name": "Special Week",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "É claro que a gente vai entrar.\nE é<n>claro, eu pretendo ganhar."
+            "text": "É claro que a gente vai entrar.\nE é claro,<n>eu pretendo ganhar."
         },
         {
             "name": "Haru Urara",
@@ -133,15 +134,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ambas estão olhando diretamente<n>\npara a Haru Urara com olhos sérios."
+            "text": "Ambas estão olhando diretamente\npara<n>a Haru Urara com olhos sérios."
         },
         {
             "name": "Haru Urara",
-            "text": "É melhor vocês duas tomarem<n>cuidado!\nEu vou ganhar e ficar em<n>primeiro lugar!"
+            "text": "É melhor vocês duas tomarem cuidado!<n>\nEu vou ganhar e ficar em primeiro lugar!"
         },
         {
             "name": "Monólogo",
-            "text": "Está decidido! Ela vai\ncorrer na Arima<n>Kinen!"
+            "text": "Está decidido! Ela vai correr na Arima<n>Kinen!"
         }
     ]
 }

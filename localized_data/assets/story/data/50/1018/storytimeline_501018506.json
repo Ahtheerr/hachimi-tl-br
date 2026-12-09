@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Um, dois, três, quatro.\nUm, dois, três,<n>quatro!"
+            "text": "Um, dois, três, quatro. Um, dois, três,<n>quatro!"
         },
         {
             "name": "Monólogo",
-            "text": "As habilidades de dança de Air<n>\nGroove são, como esperado,\nde<n>altíssimo nível. No entanto..."
+            "text": "As habilidades de dança de Air Groove<n>são,\ncomo esperado, de altíssimo nível.<n>No entanto..."
         },
         {
             "name": "Air Groove",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Se há algo em sua mente, fale. Você<n>\nnão está se contendo por medo,<n>está?"
+            "text": "Se há algo em sua mente, fale. Você\nnão<n>está se contendo por medo, está?"
         },
         {
             "name": "Monólogo",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Hmm... Seu raciocínio é<n>\nsuficientemente sólido.",
+            "text": "Hmm... Seu raciocínio é suficientemente<n>sólido.",
             "choice_data_list": [
                 "Que bom que fez sentido."
             ]
@@ -53,7 +54,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Preciso colocar seu conselho em<n>\nprática. Seu trabalho é ficar aqui até<n>\nque seja executado adequadamente.",
+            "text": "Preciso colocar seu conselho em\nprática.<n>Seu trabalho é ficar aqui até\nque seja<n>executado adequadamente.",
             "choice_data_list": [
                 "Suponho que você esteja certa.",
                 "Suponho que você esteja certa."
@@ -61,15 +62,15 @@
         },
         {
             "name": "Air Groove",
-            "text": "É melhor manter os olhos fixos em<n>mim."
+            "text": "É melhor manter os olhos fixos em mim."
         },
         {
             "name": "Monólogo",
-            "text": "Ao final da sessão, Air Groove\ncoloca<n>muito mais força em sua\ndança,<n>melhorando sua rotina."
+            "text": "Ao final da sessão, Air Groove coloca<n>muito\nmais força em sua dança,<n>melhorando sua rotina."
         },
         {
             "name": "Air Groove",
-            "text": "Sofisticação? Essa não é uma<n>palavra\nque você usaria sem um bom<n>motivo."
+            "text": "Sofisticação? Essa não é uma palavra<n>\nque você usaria sem um bom motivo."
         },
         {
             "name": "Air Groove",
@@ -81,22 +82,22 @@
         },
         {
             "name": "Air Groove",
-            "text": "...Hmph. Entendo o que quer\ndizer.<n>Não é uma má ideia.",
+            "text": "...Hmph. Entendo o que quer\ndizer. Não<n>é uma má ideia.",
             "choice_data_list": [
                 "Que bom que fez sentido."
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Não fique satisfeito consigo\nmesmo<n>tão rápido, seu tolo!"
+            "text": "Não fique satisfeito consigo\nmesmo tão<n>rápido, seu tolo!"
         },
         {
             "name": "Air Groove",
-            "text": "Vou implementar seu conselho,\ne<n>espero uma análise completa\nda<n>minha performance depois."
+            "text": "Vou implementar seu conselho, e espero<n>uma\nanálise completa da minha<n>performance depois."
         },
         {
             "name": "Air Groove",
-            "text": "Seu trabalho é apontar qualquer falha<n>e me\najudar a alcançar a perfeição.<n>Não pisque!",
+            "text": "Seu trabalho é apontar qualquer falha e<n>me\najudar a alcançar a perfeição. Não<n>pisque!",
             "choice_data_list": [
                 "Entendido."
             ]
@@ -107,7 +108,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao final da sessão, Air Groove\ncoloca<n>mais intenção em sua\ndança,<n>melhorando sua rotina."
+            "text": "Ao final da sessão, Air Groove coloca<n>mais\nintenção em sua dança,<n>melhorando sua rotina."
         }
     ]
 }

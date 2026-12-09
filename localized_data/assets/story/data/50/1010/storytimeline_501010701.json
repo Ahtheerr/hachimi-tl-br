@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hehe. Isso deve animar você! Ah,<n>\nparece que tem mais alguém<n>precisando\nde uma dose de bom<n>humor...",
+            "text": "Hehe. Isso deve animar você! Ah,\nparece<n>que tem mais alguém precisando\nde uma<n>dose de bom humor...",
             "choice_data_list": [
                 "O que você está aprontando?"
             ]
@@ -21,7 +22,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Estou por aqui distribuindo abraços<n>\ncheios de energia para todo mundo<n>\nque parece estar meio pra baixo!"
+            "text": "Estou por aqui distribuindo abraços<n>\ncheios de energia para todo mundo\nque<n>parece estar meio pra baixo!"
         },
         {
             "name": "Taiki Shuttle",

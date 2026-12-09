@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -20,7 +21,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "E eu tava tentando tanto ultrapassar<n>\na pessoa na minha frente."
+            "text": "E eu tava tentando tanto ultrapassar\na<n>pessoa na minha frente."
         },
         {
             "name": "Haru Urara",
@@ -44,11 +45,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "P-por que eu tô chorando?\nEu me<n>diverti tanto..."
+            "text": "P-por que eu tô chorando? Eu me diverti<n>tanto..."
         },
         {
             "name": "Haru Urara",
-            "text": "Mesmo que tenha sido tão divertido,<n>\ne eu queira fazer de novo, eu... <i>Hic...</i>",
+            "text": "Mesmo que tenha sido tão divertido,\ne<n>eu queira fazer de novo, eu... <i>Hic...</i>",
             "choice_data_list": [
                 "Você foi ótima, Urara!",
                 "Você foi ótima, Urara!"
@@ -64,7 +65,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Haru Urara finalmente levou uma<n>\ncorrida a sério e, por causa disso, ela<n>\nse sente mal por perder. Isso é com<n>\ncerteza a prova do seu crescimento."
+            "text": "A Haru Urara finalmente levou uma<n>\ncorrida a sério e, por causa disso, ela\nse<n>sente mal por perder. Isso é com\ncerteza<n>a prova do seu crescimento."
         },
         {
             "name": "Monólogo",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo que não tenha terminado em<n>vitória,\na Haru Urara ainda conseguiu<n>se classificar\ne correr na corrida dos<n>seus sonhos, e só\npor isso, ela<n>deveria estar muito orgulhosa."
+            "text": "Mesmo que não tenha terminado em<n>vitória,\na Haru Urara ainda conseguiu se<n>classificar\ne correr na corrida dos seus<n>sonhos, e só\npor isso, ela deveria estar<n>muito orgulhosa."
         }
     ]
 }

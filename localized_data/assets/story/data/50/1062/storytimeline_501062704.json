@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser e eu estamos<n>\nvoltando depois de um dia fora<n>\nquando ela para de repente."
+            "text": "Matikanetannhauser e eu estamos<n>\nvoltando depois de um dia fora\nquando<n>ela para de repente."
         },
         {
             "name": "Matikanetannhauser",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "A propósito... Você tem\nalgum plano<n>pra mais tarde?",
+            "text": "A propósito... Você tem\nalgum plano pra<n>mais tarde?",
             "choice_data_list": [
                 "Nada em especial."
             ]
@@ -21,11 +22,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Vamos, está na hora do \"você sabe\no<n>quê\". Eu te convido cordialmente\npara<n>a sua turnê de hospitalidade!"
+            "text": "Vamos, está na hora do \"você sabe\no<n>quê\". Eu te convido cordialmente\npara a<n>sua turnê de hospitalidade!"
         },
         {
             "name": "Monólogo",
-            "text": "Eu aceito o convite da<n>Matikanetannhauser\ne nós vamos<n>para o centro comercial."
+            "text": "Eu aceito o convite da<n>Matikanetannhauser\ne nós vamos para o<n>centro comercial."
         },
         {
             "name": "Matikanetannhauser",
@@ -37,11 +38,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, olha só! Eles estão colocando<n>\ntrinta por cento a mais de pasta\nde<n>feijão vermelho agora!"
+            "text": "Ah, olha só! Eles estão colocando trinta<n>por\ncento a mais de pasta de feijão<n>vermelho agora!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Não é trinta por cento de desconto, é<n>trinta\npor cento a <i>mais!</i> A gente <i>tem</i><n>que comprar!"
+            "text": "Não é trinta por cento de desconto, é<n>trinta\npor cento a <i>mais!</i> A gente <i>tem</i> que<n>comprar!"
         },
         {
             "name": "Matikanetannhauser",
@@ -49,14 +50,14 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Parece que esqueci minha\ncarteira.<n>Não! Meu lindo taiyakiii!",
+            "text": "Parece que esqueci minha\ncarteira. Não!<n>Meu lindo taiyakiii!",
             "choice_data_list": [
                 "Deixa que eu pago."
             ]
         },
         {
             "name": "Matikanetannhauser",
-            "text": "O quê? Sério?! Uhu! Seu coração é<n>ainda\nmaior que esses taiyakis<n>super-recheados!"
+            "text": "O quê? Sério?! Uhu! Seu coração é ainda<n>\nmaior que esses taiyakis<n>super-recheados!"
         },
         {
             "name": "Matikanetannhauser",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser fica tão<n>assustada\ncom o calor intenso do<n>taiyaki que\nacaba caindo de bumbum<n>no chão."
+            "text": "Matikanetannhauser fica tão assustada<n>\ncom o calor intenso do taiyaki que<n>\nacaba caindo de bumbum no chão."
         },
         {
             "name": "Matikanetannhauser",
@@ -87,11 +88,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Boa ideia! Vamos pulando até o<n>parque!"
+            "text": "Boa ideia! Vamos pulando até o parque!"
         },
         {
             "name": "Monólogo",
-            "text": "Quando terminamos de comer nossos<n>taiyakis\nno parque, o sol já começou<n>a se pôr."
+            "text": "Quando terminamos de comer nossos<n>taiyakis\nno parque, o sol já começou a<n>se pôr."
         },
         {
             "name": "Monólogo",
@@ -110,7 +111,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ahaha, surpreso, né? Eu chamei de<n>turnê\nde hospitalidade, mesmo a<n>gente só tendo\nandado pelo centro<n>comercial como sempre."
+            "text": "Ahaha, surpreso, né? Eu chamei de turnê<n>\nde hospitalidade, mesmo a gente só<n>tendo\nandado pelo centro comercial<n>como sempre."
         },
         {
             "name": "Matikanetannhauser",
@@ -118,22 +119,22 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Sabe, eu sou tão normal e comum.<n>Não\ntem nada em mim que se<n>destaque..."
+            "text": "Sabe, eu sou tão normal e comum. Não<n>\ntem nada em mim que se destaque..."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Mas mesmo sabendo disso, você\nme<n>recrutou. Por isso achei que seria<n>\nmelhor ser apenas o meu eu comum.",
+            "text": "Mas mesmo sabendo disso, você me<n>\nrecrutou. Por isso achei que seria\nmelhor<n>ser apenas o meu eu comum.",
             "choice_data_list": [
                 "Talvez você tenha razão."
             ]
         },
         {
             "name": "Matikanetannhauser",
-            "text": "E embora dias especiais sejam\nbem<n>divertidos, é do dia a dia\ncomum que<n>eu mais gosto!"
+            "text": "E embora dias especiais sejam bem<n>divertidos,\né do dia a dia comum que eu<n>mais gosto!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Por isso achei que o comum\nseria o<n>melhor pra hoje também!\nViva ser<n>comum! Hip, hip, mun!",
+            "text": "Por isso achei que o comum seria o<n>melhor pra\nhoje também! Viva ser<n>comum! Hip, hip, mun!",
             "choice_data_list": [
                 "Nada supera a hospitalidade da Machitan!",
                 "Nada supera a hospitalidade da Machitan!",
@@ -144,7 +145,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Por isso achei que o comum\nseria o<n>melhor pra hoje também!\nViva ser<n>comum! Hip, hip, mun!",
+            "text": "Por isso achei que o comum seria o<n>melhor pra\nhoje também! Viva ser<n>comum! Hip, hip, mun!",
             "choice_data_list": [
                 "Nada supera a hospitalidade da Machitan!",
                 "Nada supera a hospitalidade da Machitan!",
@@ -155,15 +156,15 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Oooh! É muita gentileza sua dizer<n>isso!\nEstou tão feliz que mal consigo<n>falar!"
+            "text": "Oooh! É muita gentileza sua dizer isso!<n>\nEstou tão feliz que mal consigo falar!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Agora estou com a sensação de que<n>\npreciso fazer algo ainda mais<n>incrível..."
+            "text": "Agora estou com a sensação de que<n>\npreciso fazer algo ainda mais incrível..."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Mas isso é pedir demais pra mim.<n>Ahaha."
+            "text": "Mas isso é pedir demais pra mim. Ahaha."
         },
         {
             "name": "Matikanetannhauser",
@@ -175,11 +176,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "É sempre tão emocionante quando<n>\nestou com você, mesmo quando\ntudo<n>é perfeitamente comum."
+            "text": "É sempre tão emocionante quando<n>\nestou com você, mesmo quando\ntudo é<n>perfeitamente comum."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Como posso dizer... É como se você<n>subisse\no nível do comum um degrau<n>ou dois."
+            "text": "Como posso dizer... É como se você<n>subisse\no nível do comum um degrau ou<n>dois."
         },
         {
             "name": "Matikanetannhauser",

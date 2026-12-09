@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Pra alguém grandona como eu, isso<n>\nnão passa de um arranhãozinho. Tão<n>\npequenininho quanto este quartinho!",
+            "text": "Pra alguém grandona como eu, isso\nnão<n>passa de um arranhãozinho. Tão<n>\npequenininho quanto este quartinho!",
             "choice_data_list": [
                 "Ainda estou preocupado, então,\npor favor, descanse um pouco.",
                 "Da próxima vez, tome mais cuidado."
@@ -18,7 +19,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Só de ouvir isso já estou me<n>sentindo\nnovinha em folha! Viu? Já<n>nem dói ma—"
+            "text": "Só de ouvir isso já estou me sentindo<n>\nnovinha em folha! Viu? Já nem dói ma—"
         },
         {
             "name": "Taiki Shuttle",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de cuidar do ferimento\ndela,<n>dou o resto do dia de folga\npara que<n>possa se recuperar."
+            "text": "Depois de cuidar do ferimento dela, dou<n>o resto\ndo dia de folga para que possa<n>se recuperar."
         },
         {
             "name": "Taiki Shuttle",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah, qual é, Trainer! Você se\npreocupa<n>demais! Olha só pra\nmim, estou em<n>plena forma!"
+            "text": "Ah, qual é, Trainer! Você se preocupa<n>demais!\nOlha só pra mim, estou em<n>plena forma!"
         },
         {
             "name": "Taiki Shuttle",
@@ -50,11 +51,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Esses quartos japoneses são<n>\npequenos demais pra mim..."
+            "text": "Esses quartos japoneses são\npequenos<n>demais pra mim..."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de cuidar desse novo<n>\nferimento, dou o resto do dia de\nfolga<n>para que possa se recuperar."
+            "text": "Depois de cuidar desse novo\nferimento,<n>dou o resto do dia de\nfolga para que<n>possa se recuperar."
         },
         {
             "name": "Taiki Shuttle",
@@ -66,11 +67,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "E só existe uma coisa a fazer quando<n>\nsurge uma grande ameaça... <i>BANG!</i><n>\nAí sim, nunca mais vou me machucar!"
+            "text": "E só existe uma coisa a fazer quando<n>\nsurge uma grande ameaça... <i>BANG!</i>\nAí<n>sim, nunca mais vou me machucar!"
         },
         {
             "name": "Monólogo",
-            "text": "Depois de cuidar do ferimento\ndela,<n>retomamos a sessão de\ntreino a<n>pedido da própria Taiki."
+            "text": "Depois de cuidar do ferimento dela,<n>retomamos\na sessão de treino a pedido<n>da própria Taiki."
         }
     ]
 }

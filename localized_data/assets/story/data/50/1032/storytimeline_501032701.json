@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Tachyon",
-            "text": "Escute só, Treinador! No\nmeu sonho,<n>eu consegui!",
+            "text": "Escute só, Treinador! No\nmeu sonho, eu<n>consegui!",
             "choice_data_list": [
                 "No seu sonho?"
             ]
@@ -13,23 +14,23 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah, que sensação incrível!\nFiquei toda<n>arrepiada!"
+            "text": "Ah, que sensação incrível! Fiquei toda<n>arrepiada!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "É claro que, quando acordei, tinha<n>\nesquecido completamente os<n>segredos."
+            "text": "É claro que, quando acordei, tinha<n>\nesquecido completamente os segredos."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Porém! Aquela sensação de\neuforia<n>que percorreu meu\ncorpo inteiro foi<n>inesquecível!"
+            "text": "Porém! Aquela sensação de euforia que<n>\npercorreu meu corpo inteiro foi<n>inesquecível!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah... Quero sentir aquilo mais\numa<n>vez. Preciso dar um\njeito de tornar<n>isso realidade!"
+            "text": "Ah... Quero sentir aquilo mais uma vez.<n>\nPreciso dar um jeito de tornar isso<n>realidade!"
         },
         {
             "name": "Monólogo",
-            "text": "Agnes Tachyon parece feliz por ter<n>\ntido um bom sonho. Fico feliz que ela<n>\ntenha conseguido descansar bem."
+            "text": "Agnes Tachyon parece feliz por ter\ntido<n>um bom sonho. Fico feliz que\nela tenha<n>conseguido descansar bem."
         }
     ]
 }

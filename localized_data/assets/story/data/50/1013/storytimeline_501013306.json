@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
-            "text": "Bem, esse foi um resultado\nbastante<n>favorável.",
+            "text": "Bem, esse foi um resultado bastante<n>favorável.",
             "choice_data_list": [
                 "A próxima é o Kikuka Sho!"
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Eu só estava imaginando mais uma<n>vez\no caminho até a vitória. Com<n>certeza\ntambém vencerei a próxima<n>corrida!"
+            "text": "Eu só estava imaginando mais uma vez\no<n>caminho até a vitória. Com certeza<n>\ntambém vencerei a próxima corrida!"
         }
     ]
 }

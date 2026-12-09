@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Special Week",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu achei uma máquina de bebidas<n>que\nvende umas bebidas<n>misteriosas..."
+            "text": "Eu achei uma máquina de bebidas\nque<n>vende umas bebidas misteriosas..."
         },
         {
             "name": "Special Week",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Nem sei explicar como eu tô me<n>\nsentindo! Tipo, tenho calor, mas<n>\ntambém frio? E também dói um<n>pouco."
+            "text": "Nem sei explicar como eu tô me<n>\nsentindo! Tipo, tenho calor, mas<n>\ntambém frio? E também dói um pouco."
         },
         {
             "name": "Monólogo",
-            "text": "Special Week continua se\nsentindo<n>mal por um bom tempo..."
+            "text": "Special Week continua se\nsentindo mal<n>por um bom tempo..."
         }
     ]
 }

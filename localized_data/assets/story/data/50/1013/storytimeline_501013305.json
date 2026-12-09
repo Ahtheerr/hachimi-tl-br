@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "E, no ano que vem, poderei\ndisputar<n>as Clássicas, então..."
+            "text": "E, no ano que vem, poderei\ndisputar as<n>Clássicas, então..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Como stayer, quero muito\nvencer o<n>Kikuka Sho e sua prova\npreparatória,<n>o Kobe Shimbun Hai.",
+            "text": "Como stayer, quero muito vencer o<n>Kikuka Sho\ne sua prova preparatória, o<n>Kobe Shimbun Hai.",
             "choice_data_list": [
                 "Então teremos que manter o foco!"
             ],
@@ -29,7 +30,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Sim. Não vou relaxar nos<n>treinamentos.\nManterei minha<n>condição física em dia\npara alcançar o<n>sucesso nos Clássicos!"
+            "text": "Sim. Não vou relaxar nos treinamentos.<n>\nManterei minha condição física em dia<n>\npara alcançar o sucesso nos Clássicos!"
         }
     ]
 }

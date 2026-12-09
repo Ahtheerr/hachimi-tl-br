@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Embora eu esperasse já ter<n>recrutado Manhattan Cafe<n>formalmente, um momento oportuno<n>não surgiu."
+            "text": "Embora eu esperasse já ter recrutado<n>Manhattan\nCafe formalmente, um<n>momento oportuno não surgiu."
         },
         {
             "name": "Novo Treinador A",
@@ -17,14 +18,14 @@
         },
         {
             "name": "Novo Treinador B",
-            "text": "Claro, ela é uma ótima corredora, mas<n>o jeito que ela fica falando sem parar<n>sobre aquela amiga\" imaginária é<n>perturbador. Você não se sente<n>repelido por isso?\"",
+            "text": "Claro, ela é uma ótima corredora, mas o<n>jeito que ela\nfica falando sem parar<n>sobre aquela amiga\" imaginária\né<n>perturbador. Você não se sente repelido<n>por isso?\"",
             "choice_data_list": [
                 "Eu não acho que ela seja imaginária."
             ]
         },
         {
             "name": "Novo Treinador A",
-            "text": "V-você está brincando, certo? Eu<n>posso entender querer apoiá-la,<n>mas..."
+            "text": "V-você está brincando, certo? Eu posso<n>entender querer apoiá-la, mas..."
         },
         {
             "name": "Manhattan Cafe",
@@ -58,9 +59,9 @@
         },
         {
             "name": "Monólogo",
-            "text": "Há muitas corredoras capazes<n>preparadas para entrar na pista hoje.<n>Ela precisará focar em superá-las<n>acima de qualquer coisa. Será que a<n>amiga dela acabará liderando o grupo,<n>eu me pergunto...",
+            "text": "Há muitas corredoras capazes<n>preparadas para entrar na pista hoje.\nEla<n>precisará focar em superá-las acima de<n>qualquer coisa. Será\nque a amiga dela<n>acabará liderando o grupo, eu me<n>pergunto...",
             "choice_data_list": [
-                "Mantenha a calma e corra\nno seu próprio ritmo!"
+                "Mantenha a calma e corra no seu próprio ritmo!"
             ]
         },
         {
@@ -69,14 +70,14 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Eu tinha certeza... de que você não<n>podia vê-la. Mas realmente parece<n>que... você pode...",
+            "text": "Eu tinha certeza... de que você não<n>podia\nvê-la. Mas realmente parece<n>que... você pode...",
             "choice_data_list": [
                 "Desculpe, foi um pouco baixo. Você pode—"
             ]
         },
         {
             "name": "Equipe das Corridas de Teste A",
-            "text": "As corridas de teste estão prestes a<n>começar. Por favor, as corredoras<n>participantes reúnam-se—"
+            "text": "As corridas de teste estão prestes a<n>começar. Por\nfavor, as corredoras<n>participantes reúnam-se—"
         },
         {
             "name": "Manhattan Cafe",
@@ -84,15 +85,15 @@
         },
         {
             "name": "Narradora",
-            "text": "As corredoras estão no portão de<n>largada. E... partiu! A corrida começou."
+            "text": "As corredoras estão no portão de<n>\nlargada. E... partiu! A corrida começou."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(Corra... corra... corra... O cheiro da<n>grama... A areia está boa e firme... Eu<n>estou em ótima forma.)"
+            "text": "(Corra... corra... corra... O cheiro da<n>grama... A\nareia está boa e firme... Eu<n>estou em ótima forma.)"
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(As palavras daquela pessoa...<n>Daquele treinador parecem ter dado<n>leveza aos meus passos. Minha<n>respiração está estável... Sinto que eu<n>poderia correr por muito mais tempo<n>que o normal...)"
+            "text": "(As palavras daquela pessoa... Daquele<n>treinador parecem ter\ndado leveza aos<n>meus passos. Minha respiração está<n>estável...\nSinto que eu poderia correr<n>por muito mais tempo que o normal...)"
         },
         {
             "name": "Manhattan Cafe",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(Mas eu sei que ela está lá... Eu sei<n>que minha amiga está lá na frente...<n>esperando por mim para alcançá-la.)"
+            "text": "(Mas eu sei que ela está lá... Eu sei que<n>minha amiga\nestá lá na frente...<n>esperando por mim para alcançá-la.)"
         },
         {
             "name": "Manhattan Cafe",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(Eu nunca me importei que as<n>pessoas não pudessem acreditar no<n>que não podiam ver... Eu apenas...<n>desejava que elas a respeitassem...)"
+            "text": "(Eu nunca me importei que as pessoas<n>não pudessem acreditar no que\nnão<n>podiam ver... Eu apenas... desejava que<n>elas a respeitassem...)"
         },
         {
             "name": "Manhattan Cafe",
@@ -120,7 +121,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(Justamente porque ela não pode ser<n>vista. Apenas por dizer isso... minha<n>amiga finalmente recebeu o respeito<n>que merece.)"
+            "text": "(Justamente porque ela não pode ser<n>vista. Apenas por dizer\nisso... minha<n>amiga finalmente recebeu o respeito<n>que merece.)"
         },
         {
             "name": "Manhattan Cafe",
@@ -128,11 +129,11 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(Nós suportamos tanto ridículo... Tanta<n>crueldade... Nunca nos deram a<n>mínima...)"
+            "text": "(Nós suportamos tanto ridículo... Tanta<n>\ncrueldade... Nunca nos deram a<n>mínima...)"
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(É hora de correr além de tudo isso...<n>Se eu puder ficar nem que seja um<n>pouco mais perto de você hoje do<n>que estive ontem... então eu...)"
+            "text": "(É hora de correr além de tudo isso... Se<n>eu puder ficar nem que seja\num pouco<n>mais perto de você hoje do que estive<n>ontem... então eu...)"
         },
         {
             "name": "Manhattan Cafe",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Narradora",
-            "text": "Que aceleração! Ela perfura o pelotão<n>como uma agulha! Ela é como uma<n>sombra engolindo tudo diante dela!"
+            "text": "Que aceleração! Ela perfura o pelotão<n>como uma agulha!\nEla é como uma<n>sombra engolindo tudo diante dela!"
         },
         {
             "name": "Monólogo",
@@ -148,15 +149,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Em contraste com as corridas de<n>teste da tarde, a pista esta noite está<n>parada e silenciosa. Manhattan Cafe<n>está diante de mim, pensativa."
+            "text": "Em contraste com as corridas de teste<n>da tarde, a pista esta noite está\nparada<n>e silenciosa. Manhattan Cafe está diante<n>de mim, pensativa."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Por favor, pode me ouvir por um<n>momento? Eu gostaria de lhe contar...<n>sobre a minha amiga..."
+            "text": "Por favor, pode me ouvir por um<n>momento? Eu\ngostaria de lhe contar...<n>sobre a minha amiga..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Na verdade... eu consigo ver muitas,<n>muitas coisas que os outros não<n>conseguem. Existem outros seres...<n>além da minha amiga..."
+            "text": "Na verdade... eu consigo ver muitas,<n>muitas coisas que os outros\nnão<n>conseguem. Existem outros seres... além<n>da minha amiga..."
         },
         {
             "name": "Manhattan Cafe",
@@ -164,27 +165,27 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "\"Não tem como eles existirem.\"<n>\"Sinistro.\" \"É apenas a sua<n>imaginação.\" \"Você está delirando.\"<n>\"Está tudo na sua cabeça.\""
+            "text": "\"Não tem como eles existirem.\"<n>\"Sinistro.\" \"É apenas a sua\nimaginação.\"<n>\"Você está delirando.\" \"Está tudo na sua<n>cabeça.\""
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Aquelas palavras horríveis... Elas<n>apenas serviram para ferir meus<n>preciosos companheiros... Isso me<n>deixou triste também."
+            "text": "Aquelas palavras horríveis... Elas apenas<n>serviram para ferir\nmeus preciosos<n>companheiros... Isso me deixou triste<n>também."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Por causa disso... eu tendia a ficar<n>isolada quando criança. Eu não queria<n>que eles fossem feridos... mais."
+            "text": "Por causa disso... eu tendia a ficar<n>isolada quando\ncriança. Eu não queria<n>que eles fossem feridos... mais."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Eu sempre fui um tanto frágil... As<n>pessoas ao meu redor nunca ficavam<n>surpresas por eu ficar quase sempre<n>quieta."
+            "text": "Eu sempre fui um tanto frágil... As<n>pessoas ao meu redor\nnunca ficavam<n>surpresas por eu ficar quase sempre<n>quieta."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Mas um dia... vi uma garota que se<n>parecia muito comigo, mesmo que<n>apenas por trás... Ela estava<n>correndo."
+            "text": "Mas um dia... vi uma garota que se<n>parecia muito comigo,\nmesmo que<n>apenas por trás... Ela estava correndo."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "E embora eu não pudesse ver o seu<n>rosto... eu podia sentir que ela estava<n>se divertindo. Comecei a me sentir...<n>com inveja..."
+            "text": "E embora eu não pudesse ver o seu<n>rosto... eu podia sentir que\nela estava se<n>divertindo. Comecei a me sentir... com<n>inveja..."
         },
         {
             "name": "Manhattan Cafe",
@@ -192,18 +193,18 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "O mundo lá fora era brilhante...<n>Esmagadoramente. Mas minha<n>amiga... Ela ainda estava correndo...<n>Se divertindo..."
+            "text": "O mundo lá fora era brilhante...<n>Esmagadoramente. Mas\nminha amiga...<n>Ela ainda estava correndo... Se<n>divertindo..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Comecei a me perguntar... do que<n>exatamente eu tinha tanto medo.<n>Mesmo que ninguém acreditasse<n>nela... ela era capaz de correr sem se<n>preocupar..."
+            "text": "Comecei a me perguntar... do que<n>exatamente eu\ntinha tanto medo.<n>Mesmo que ninguém acreditasse\nnela...<n>ela era capaz de correr sem se<n>preocupar..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Desde então... minha amiga tem<n>corrido sempre em frente... Na minha<n>frente...",
+            "text": "Desde então... minha amiga tem corrido<n>\nsempre em frente... Na minha frente...",
             "choice_data_list": [
-                "Consigo ver por que ela\né tão importante para\nvocê.",
-                "Consigo ver por que ela\né tão importante para\nvocê."
+                "Consigo ver por que ela é tão importante para\nvocê.",
+                "Consigo ver por que ela é tão importante para\nvocê."
             ]
         },
         {
@@ -216,7 +217,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Eu não consigo alcançá-la... E ela<n>nunca olha para trás... Só a vi até<n>hoje por trás... enquanto ela corre<n>sempre em frente."
+            "text": "Eu não consigo alcançá-la... E ela nunca<n>olha para trás... Só\na vi até hoje por<n>trás... enquanto ela corre sempre em<n>frente."
         },
         {
             "name": "Manhattan Cafe",
@@ -224,13 +225,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Embora ela esteja me dizendo isso<n>em sua voz baixa habitual, posso<n>sentir o fervor direto que brotou<n>dentro dela."
+            "text": "Embora ela esteja me dizendo isso em<n>sua voz baixa\nhabitual, posso sentir o<n>fervor direto que brotou dentro dela."
         },
         {
             "name": "Manhattan Cafe",
             "text": "... Você ainda não consegue vê-la,<n>certo? Então... Er...",
             "choice_data_list": [
-                "Você pode me contar\nmais sobre ela a qualquer\nmomento."
+                "Você pode me contar mais sobre ela a qualquer\nmomento."
             ]
         },
         {
@@ -258,7 +259,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto compartilho um sorriso com<n>Manhattan Cafe, sinto um forte tapa<n>em minhas costas."
+            "text": "Enquanto compartilho um sorriso com<n>Manhattan\nCafe, sinto um forte tapa em<n>minhas costas."
         },
         {
             "name": "Monólogo",
@@ -266,7 +267,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não há voz — nenhuma palavra dita. E<n>ainda assim... sinto o sentimento<n>vindo de alguém."
+            "text": "Não há voz — nenhuma palavra dita. E<n>ainda\nassim... sinto o sentimento vindo<n>de alguém."
         }
     ]
 }

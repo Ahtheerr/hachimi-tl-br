@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Sumire Stakes é uma corrida<n>aberta,\nentão o nível das<n>competidoras é um\npouco inferior ao<n>das corridas graduadas.",
+            "text": "A Sumire Stakes é uma corrida aberta,<n>\nentão o nível das competidoras é um<n>\npouco inferior ao das corridas<n>graduadas.",
             "color_text_info_list": [
                 "graded races"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Isso tem acontecido de vez em<n>\nquando ultimamente. Mas não\né nada<n>com que se preocupar."
+            "text": "Isso tem acontecido de vez em\nquando<n>ultimamente. Mas não\né nada com que<n>se preocupar."
         },
         {
             "name": "Super Creek",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Eu... preparei omeletes doces para<n>\nnós... e salsichas em formato de<n>polvo—",
+            "text": "Eu... preparei omeletes doces para\nnós...<n>e salsichas em formato de polvo—",
             "choice_data_list": [
                 "Você precisa descansar — agora!"
             ]
@@ -48,7 +49,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek parece estar se sentindo<n>\num pouco melhor depois de sua<n>soneca."
+            "text": "Super Creek parece estar se sentindo\num<n>pouco melhor depois de sua soneca."
         },
         {
             "name": "Super Creek",
@@ -63,11 +64,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "É uma pena que eu não tenha<n>conseguido\nver as flores de sumire<n>com você..."
+            "text": "É uma pena que eu não tenha<n>conseguido\nver as flores de sumire com<n>você..."
         },
         {
             "name": "Super Creek",
-            "text": "Mas vou tentar compensar isso com<n>\num belo resultado nesta corrida."
+            "text": "Mas vou tentar compensar isso com\num<n>belo resultado nesta corrida."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Haru Urara não aparece para o<n>treinamento\nde hoje. Preocupado,<n>vou procurar por ela..."
+            "text": "A Haru Urara não aparece para o<n>treinamento\nde hoje. Preocupado, vou<n>procurar por ela..."
         },
         {
             "name": "Haru Urara",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu fui pro distrito comercial\nhoje!<n>Sabe por quê?"
+            "text": "Eu fui pro distrito comercial hoje! Sabe<n>por quê?"
         },
         {
             "name": "Haru Urara",
-            "text": "É porque eles fizeram uma festa de<n>\n\"Obrigado por sempre me animar!\"<n>pra mim!"
+            "text": "É porque eles fizeram uma festa de<n>\n\"Obrigado por sempre me animar!\" pra<n>mim!"
         },
         {
             "name": "Haru Urara",
-            "text": "Hihi! Eles me deram um monte de<n>doces!\nEmbora <i>eu</i> devesse estar<n>agradecendo a <i>eles!</i>",
+            "text": "Hihi! Eles me deram um monte de doces!<n>\nEmbora <i>eu</i> devesse estar agradecendo a<n><i>eles!</i>",
             "choice_data_list": [
                 "...E o treinamento?",
                 "...E o treinamento?"
@@ -34,7 +35,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Quando eles me disseram que ia ter<n>um\nmonte de doces, eu simplesmente<n>esqueci!"
+            "text": "Quando eles me disseram que ia ter um<n>\nmonte de doces, eu simplesmente<n>esqueci!"
         },
         {
             "name": "Haru Urara",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Isso aí! Eu vou tomar um\nmontão de<n>cuidado! Eu prometo!"
+            "text": "Isso aí! Eu vou tomar um montão\nde<n>cuidado! Eu prometo!"
         }
     ]
 }

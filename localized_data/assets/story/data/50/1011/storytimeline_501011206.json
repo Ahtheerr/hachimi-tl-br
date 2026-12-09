@@ -1,15 +1,16 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Awww yeah! It's here,\nit's here!<n>Today's the day!"
+            "text": "Awww yeah! It's here, it's here! Today's<n>the day!"
         },
         {
             "name": "Reporter A",
-            "text": "We've got the aspiring world champ,<n>\nEl Condor Pasa, the Otherworldly<n>\nFront-Runner, Silence Suzuka, and the<n>\nBeast's Successor, Grass Wonder!"
+            "text": "We've got the aspiring world champ,\nEl<n>Condor Pasa, the Otherworldly<n>\nFront-Runner, Silence Suzuka, and\nthe<n>Beast's Successor, Grass Wonder!"
         },
         {
             "name": "Reporter A",
-            "text": "You're delusional if you don't\nbelieve<n>this is the race of the\ncentury! I better<n>not blink!"
+            "text": "You're delusional if you don't believe<n>this\nis the race of the century! I better<n>not blink!"
         },
         {
             "name": "Special Week",
@@ -28,7 +29,7 @@
             "text": "Oh... Maruzen! You came!"
         },
         {
-            "text": "Of course! How could I\nmiss a rad<n>race like this?"
+            "text": "Of course! How could I miss a rad race<n>like this?"
         },
         {
             "text": "Right, Rudolf? ♪",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "So, you're here as well, Special<n>Week."
+            "text": "So, you're here as well, Special Week."
         },
         {
             "name": "Special Week",
@@ -58,11 +59,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hey now, Spe. Don't hold\nout on us.<n>Get on over here!"
+            "text": "Hey now, Spe. Don't hold\nout on us. Get<n>on over here!"
         },
         {
             "name": "Maruzensky",
-            "text": "You're going to want to remember<n>this race."
+            "text": "You're going to want to remember this<n>race."
         },
         {
             "name": "Maruzensky",
@@ -86,11 +87,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "My resurrection from burnt ash\nis<n>complete. All that remains\nis to spread<n>my wings and fly."
+            "text": "My resurrection from burnt ash is<n>complete.\nAll that remains is to spread<n>my wings and fly."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll soar past the Otherworldly<n>\nFront-Runner and the Phantom\nBird,<n>all the way to the top."
+            "text": "I'll soar past the Otherworldly<n>Front-Runner\nand the Phantom Bird, all<n>the way to the top."
         },
         {
             "name": "Grass Wonder",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe... What happened\nto your usual<n>battle cry?"
+            "text": "Hehe... What happened to your usual<n>battle cry?"
         },
         {
             "name": "El Condor Pasa",
@@ -117,7 +118,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Everything's on the\nline! So don't<n>hold back!"
+            "text": "Everything's on the line! So don't hold<n>back!"
         }
     ]
 }

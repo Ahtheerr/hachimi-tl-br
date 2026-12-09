@@ -1,22 +1,23 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Romance Manga Protagonist",
             "text": "(I need to go home, but I have to tell<n>\nhim how I feel before it's too late!)"
         },
         {
-            "text": "(It's now or never if I want to\nbe<n>honest with my feelings!)"
+            "text": "(It's now or never if I want to\nbe honest<n>with my feelings!)"
         },
         {
             "name": "Romance Manga Protagonist",
-            "text": "Hey, why don't we ride the\nFerris<n>wheel before we go? I'm\nsure the<n>sunset will be beautiful..."
+            "text": "Hey, why don't we ride the Ferris wheel<n>before\nwe go? I'm sure the sunset will be<n>beautiful..."
         },
         {
             "name": "Monólogo",
-            "text": "I'm on the train home with Mejiro<n>\nDober when I hear her sigh."
+            "text": "I'm on the train home with Mejiro\nDober<n>when I hear her sigh."
         },
         {
-            "text": "<i>Sigh...</i> Amusement parks sure are<n>nice...",
+            "text": "<i>Sigh...</i> Amusement parks sure are nice...",
             "choice_data_list": [
                 "What's this about amusement parks?"
             ]
@@ -47,28 +48,20 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "You're so well-prepared that it's<n>scary!",
+            "text": "You're so well-prepared that it's scary!",
             "choice_data_list": [
-                "I mean, it was close to\nthe station, so why not?"
+                "I mean, it was close to the station, so why not?"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "Well, we're here... Are you\nsure this<n>is okay with you?",
+            "text": "Well, we're here... Are you\nsure this is<n>okay with you?",
             "choice_data_list": [
-                "I mean, it was close to\nthe station, so why not?"
+                "I mean, it was close to the station, so why not?"
             ]
         },
         {
-            "text": "Why not? Sometimes I don't\nknow<n>why I put up with you...",
-            "choice_data_list": [
-                "My bad. I'll treat you to\nsomething to make up for it.",
-                "My bad. I'll treat you to\nsomething to make up for it."
-            ]
-        },
-        {
-            "name": "Mejiro Dober",
-            "text": "Oh, don't get me wrong, I'm glad we<n>could\ncome together, but it was just<n>so random...",
+            "text": "Why not? Sometimes I don't\nknow why I<n>put up with you...",
             "choice_data_list": [
                 "My bad. I'll treat you to\nsomething to make up for it.",
                 "My bad. I'll treat you to\nsomething to make up for it."
@@ -76,11 +69,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Hm? He's going to get me<n>something by way\nof apology? Why<n>does this feel so familiar?)"
+            "text": "Oh, don't get me wrong, I'm glad we<n>could\ncome together, but it was just so<n>random...",
+            "choice_data_list": [
+                "My bad. I'll treat you to\nsomething to make up for it.",
+                "My bad. I'll treat you to\nsomething to make up for it."
+            ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Hm? She's going to get me<n>something by way\nof apology? Why<n>does this feel so familiar?)"
+            "text": "(Hm? He's going to get me something by<n>way\nof apology? Why does this feel so<n>familiar?)"
+        },
+        {
+            "name": "Mejiro Dober",
+            "text": "(Hm? She's going to get me something<n>by way\nof apology? Why does this feel<n>so familiar?)"
         },
         {
             "name": "Mejiro Dober",
@@ -98,11 +99,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "As an apology for dragging Mejiro<n>Dober\naround with me, I buy her<n>some juice."
+            "text": "As an apology for dragging Mejiro<n>Dober\naround with me, I buy her some<n>juice."
         },
         {
             "name": "Monólogo",
-            "text": "As an apology for dragging Mejiro<n>Dober\naround with me, I buy her<n>some juice."
+            "text": "As an apology for dragging Mejiro<n>Dober\naround with me, I buy her some<n>juice."
         },
         {
             "name": "Girl A",
@@ -110,7 +111,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Oh no... I think that girl\ndropped her<n>drink.",
+            "text": "Oh no... I think that girl dropped her<n>drink.",
             "choice_data_list": [
                 "Hey, are you okay?",
                 "Hey, are you okay?"
@@ -120,8 +121,8 @@
             "name": "Girl A",
             "text": "<i>Sniffle...</i> I dropped my juice...\nI just<n>bought it too... <i>Hic!</i>",
             "choice_data_list": [
-                "I haven't had any of mine\nyet, so you can have it.",
-                "I haven't had any of mine\nyet, so you can have it."
+                "I haven't had any of mine yet, so you can have it.",
+                "I haven't had any of mine yet, so you can have it."
             ]
         },
         {
@@ -134,11 +135,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(No way... This is exactly what<n>happened\nin the manga! And after<n>this they...)"
+            "text": "(No way... This is exactly what happened<n>\nin the manga! And after this they...)"
         },
         {
             "name": "Mejiro Dober",
-            "text": "(No way... This is exactly what<n>happened\nin the manga! And after<n>this they...)"
+            "text": "(No way... This is exactly what happened<n>\nin the manga! And after this they...)"
         },
         {
             "name": "Mejiro Dober",
@@ -154,13 +155,13 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(What now? It's not like I have\nto<n>follow the plot or anything...)"
+            "text": "(What now? It's not like I have\nto follow<n>the plot or anything...)"
         },
         {
-            "text": "(But I feel bad that Trainer\ndoesn't<n>have anything to drink...\nMaybe I can<n>offer just one sip...)"
+            "text": "(But I feel bad that Trainer\ndoesn't have<n>anything to drink...\nMaybe I can offer<n>just one sip...)"
         },
         {
-            "text": "(No way! I can't possibly do\nthat. I<n>already drank some of it...)",
+            "text": "(No way! I can't possibly do that.\nI<n>already drank some of it...)",
             "choice_data_list": [
                 "Aren't you going to drink that?",
                 "Aren't you going to drink that?"
@@ -174,7 +175,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "After that, we go on numerous\nrides<n>together, but Mejiro Dober is<n>\ndistracted and distant the entire time.",
+            "text": "After that, we go on numerous\nrides<n>together, but Mejiro Dober is\ndistracted<n>and distant the entire time.",
             "choice_data_list": [
                 "Sorry about today.",
                 "Sorry about today."
@@ -184,65 +185,65 @@
             "name": "Mejiro Dober",
             "text": "What are you apologizing for?",
             "choice_data_list": [
-                "You didn't seem to enjoy\nyourself very much..."
+                "You didn't seem to enjoy yourself very much..."
             ]
         },
         {
             "name": "Mejiro Dober",
             "text": "What are you apologizing for?",
             "choice_data_list": [
-                "You didn't seem to enjoy\nyourself very much..."
+                "You didn't seem to enjoy yourself very much..."
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "Oh, I was just... thinking\nabout<n>something..."
+            "text": "Oh, I was just... thinking about<n>something..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Oh, I was just... thinking\nabout<n>something..."
+            "text": "Oh, I was just... thinking about<n>something..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Trainer has been nothing but kind to<n>me\nall day, so why am I acting this<n>way?)"
+            "text": "(Trainer has been nothing but kind to<n>\nme all day, so why am I acting this way?)"
         },
         {
             "name": "Mejiro Dober",
-            "text": "(It's now or never if I want to\nbe<n>honest with my feelings!)"
+            "text": "(It's now or never if I want to\nbe honest<n>with my feelings!)"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Ahem... There's one last ride I\nwant<n>to go on, so come with me."
+            "text": "Ahem... There's one last ride I\nwant to<n>go on, so come with me."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Um, Trainer? I'd like to go on the<n>Ferris\nwheel before we leave... Is that<n>okay?"
+            "text": "Um, Trainer? I'd like to go on the Ferris<n>\nwheel before we leave... Is that okay?"
         },
         {
             "name": "Monólogo",
-            "text": "Following Mejiro Dober's request,<n>\nwe get on the Ferris wheel, and\nwhen<n>we reach the very top..."
+            "text": "Following Mejiro Dober's request, we<n>get on the\nFerris wheel, and when we<n>reach the very top..."
         },
         {
             "name": "Monólogo",
-            "text": "Following Mejiro Dober's request,<n>\nwe get on the Ferris wheel, and\nwhen<n>we reach the very top..."
+            "text": "Following Mejiro Dober's request, we<n>get on the\nFerris wheel, and when we<n>reach the very top..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I, um, just wanted to\nsay... thanks for<n>today."
+            "text": "I, um, just wanted to say... thanks for<n>today."
         },
         {
             "name": "Mejiro Dober",
             "text": "Thank you for today. It <i>was</i> really<n>\nrandom, but I had a lot of fun."
         },
         {
-            "text": "And just to be clear, I did enjoy<n>myself."
+            "text": "And just to be clear, I did enjoy myself."
         },
         {
-            "text": "And I think that's because you're<n>here\nwith me. I just wanted you to<n>know that..."
+            "text": "And I think that's because you're here<n>\nwith me. I just wanted you to know<n>that..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "We should head home soon.\nI don't<n>want to miss curfew.",
+            "text": "We should head home soon.\nI don't want<n>to miss curfew.",
             "choice_data_list": [
                 "Let's come again sometime.",
                 "Let's come again sometime.",
@@ -251,7 +252,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "We should head home soon.\nI don't<n>want to miss curfew.",
+            "text": "We should head home soon.\nI don't want<n>to miss curfew.",
             "choice_data_list": [
                 "Let's come again sometime.",
                 "Let's come again sometime.",
@@ -274,15 +275,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "That'd be nice... Oh, but that flyer<n>says\ncoming in pairs gets you a<n>better deal..."
+            "text": "That'd be nice... Oh, but that flyer says<n>\ncoming in pairs gets you a better deal..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "That'd be nice... Oh, but that flyer<n>says\ncoming in pairs gets you a<n>better deal..."
+            "text": "That'd be nice... Oh, but that flyer says<n>\ncoming in pairs gets you a better deal..."
         },
         {
             "name": "Monólogo",
-            "text": "Hearing about this pair deal, I get<n>curious\nabout our own tickets, and<n>sure enough...",
+            "text": "Hearing about this pair deal, I get<n>curious\nabout our own tickets, and sure<n>enough...",
             "choice_data_list": [
                 "W-we got a couple's discount?!",
                 "W-we got a couple's discount?!"
@@ -294,11 +295,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Wait, so that's why the\nstaff kept<n>smiling at us..."
+            "text": "Wait, so that's why the staff kept smiling<n>at us..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "A-and we rode the <i>Ferris\nwheel</i><n>together too... Ahhh!"
+            "text": "A-and we rode the <i>Ferris\nwheel</i> together<n>too... Ahhh!"
         },
         {
             "name": "Mejiro Dober",
@@ -306,15 +307,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's face turns a\nbrilliant<n>red, but I'm sure it's\nonly because of<n>the sunset..."
+            "text": "Mejiro Dober's face turns a brilliant red,<n>\nbut I'm sure it's only because of the<n>sunset..."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's face turns a\nbrilliant<n>red, but I'm sure it's\nonly because of<n>the sunset..."
+            "text": "Mejiro Dober's face turns a brilliant red,<n>\nbut I'm sure it's only because of the<n>sunset..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "There's going to be a next\ntime?<n>That's... f-fine, but I don't\nknow<n>where I'd want to go...",
+            "text": "There's going to be a next time? That's...<n>\nf-fine, but I don't know where I'd want<n>to go...",
             "choice_data_list": [
                 "We came here because of that manga, right?",
                 "We came here because of that manga, right?"
@@ -330,19 +331,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Where else? Well... they just<n>happened\nto be on Earth during the<n>latest chapter."
+            "text": "Where else? Well... they just happened<n>\nto be on Earth during the latest chapter."
         },
         {
             "name": "Mejiro Dober",
-            "text": "They're usually on volcanic planets<n>\nor in asteroid debris. Sometimes\nthey<n>even go to other worlds."
+            "text": "They're usually on volcanic planets or in<n>asteroid\ndebris. Sometimes they even go<n>to other worlds."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Even on Earth, they're usually\nat<n>places like the Mariana Trench\nor the<n>Bermuda Triangle, so I\ndon't think<n>that'll be much help."
+            "text": "Even on Earth, they're usually at places<n>\nlike the Mariana Trench or the Bermuda<n>\nTriangle, so I don't think that'll be much<n>help."
         },
         {
             "name": "Monólogo",
-            "text": "Hearing that, I can't help but wonder<n>\njust what kind of manga she's<n>reading..."
+            "text": "Hearing that, I can't help but wonder<n>\njust what kind of manga she's reading..."
         }
     ]
 }

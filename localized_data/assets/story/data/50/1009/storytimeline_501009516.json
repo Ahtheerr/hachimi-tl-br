@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mas... é <i>muita</i> comida. Talvez pese<n>demais\npara comer logo antes de<n>uma corrida..."
+            "text": "Mas... é <i>muita</i> comida. Talvez pese<n>demais\npara comer logo antes de uma<n>corrida..."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mas, mas! Eu não posso deixar<n>passar\no primeiro lugar! Eu,<n>justamente eu!"
+            "text": "Mas, mas! Eu não posso deixar passar\no<n>primeiro lugar! Eu, justamente eu!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você tem razão! Ser número um na<n>pista\nvem antes de qualquer tigela de<n>carne!",
+            "text": "Você tem razão! Ser número um na pista<n>\nvem antes de qualquer tigela de carne!",
             "choice_data_list": [
                 "Podemos comer para comemorar sua vitória."
             ]
@@ -44,11 +45,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "V-você tem razão! Vou comer e<n>depois\nqueimar tudo correndo! E se<n>isso\nme ajudar a vencer, melhor<n>ainda!"
+            "text": "V-você tem razão! Vou comer e\ndepois<n>queimar tudo correndo! E se\nisso me<n>ajudar a vencer, melhor ainda!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Então está decidido. Vamos ver se<n>\nisso vai mesmo me tornar número<n>um!"
+            "text": "Então está decidido. Vamos ver se\nisso<n>vai mesmo me tornar número um!"
         }
     ]
 }

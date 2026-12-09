@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "Estamos chegando na reta final!<n>\nVamos ver o que elas têm a oferecer!"
+            "text": "Estamos chegando na reta final!\nVamos<n>ver o que elas têm a oferecer!"
         },
         {
             "name": "Meisho Doto",
@@ -50,7 +51,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Haaah ha ha ha! Espero que\ntenham<n>apreciado o ato de abertura!"
+            "text": "Haaah ha ha ha! Espero que tenham<n>\napreciado o ato de abertura!"
         },
         {
             "name": "T.M. Opera O",
@@ -62,11 +63,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Vocês compreendem? Não, tu já<n>\nsabias, não é? Estou falando <i>contigo.</i>"
+            "text": "Vocês compreendem? Não, tu já\nsabias,<n>não é? Estou falando <i>contigo.</i>"
         },
         {
             "name": "T.M. Opera O",
-            "text": "É a ti que estive esperando. Tu e<n>apenas\ntu... és a quarta atriz deste<n>épico!"
+            "text": "É a ti que estive esperando. Tu e apenas<n>\ntu... és a quarta atriz deste épico!"
         },
         {
             "name": "T.M. Opera O",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu volto para a academia com\na<n>Admire Vega após a corrida."
+            "text": "Eu volto para a academia com\na Admire<n>Vega após a corrida."
         },
         {
             "name": "Monólogo",
@@ -118,7 +119,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Ela ainda está vestindo seu<n>uniforme...\nImagino que seja só a sua<n>distração usual."
+            "text": "Ela ainda está vestindo seu uniforme...<n>\nImagino que seja só a sua distração<n>usual."
         },
         {
             "name": "Admire Vega",
@@ -133,7 +134,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu vou me trocar primeiro,<n>\nobviamente, mas..."
+            "text": "Eu vou me trocar primeiro, obviamente,<n>mas..."
         },
         {
             "name": "Admire Vega",
@@ -141,15 +142,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como no momento em que uma gota<n>\nd'água atinge uma superfície, os<n>olhos\nde Admire Vega se arregalam<n>ao ver\nMeisho Doto correndo com o<n>seu uniforme."
+            "text": "Como no momento em que uma gota<n>\nd'água atinge uma superfície, os olhos<n>de\nAdmire Vega se arregalam ao ver<n>Meisho\nDoto correndo com o seu<n>uniforme."
         },
         {
             "name": "Monólogo",
-            "text": "Ela não consegue desviar o\nolhar —<n>seu foco é inabalável."
+            "text": "Ela não consegue desviar o\nolhar — seu<n>foco é inabalável."
         },
         {
             "name": "Monólogo",
-            "text": "Ela é preenchida por uma\nsúbita<n>vontade de sair correndo.",
+            "text": "Ela é preenchida por uma súbita<n>\nvontade de sair correndo.",
             "choice_data_list": [
                 "Vá em frente!"
             ]
@@ -176,7 +177,7 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Eu sabia que a Admire Vega seria<n>\ndifícil... mas a Opera O foi<n>inacreditável."
+            "text": "Eu sabia que a Admire Vega seria<n>\ndifícil... mas a Opera O foi inacreditável."
         },
         {
             "name": "Narita Top Road",
@@ -184,7 +185,7 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Eu posso ficar <i>muito</i>\nmelhor do que<n>sou agora!"
+            "text": "Eu posso ficar <i>muito</i> melhor do que sou<n>agora!"
         }
     ]
 }

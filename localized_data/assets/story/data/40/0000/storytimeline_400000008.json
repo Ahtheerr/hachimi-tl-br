@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Há uma corrida importante hoje.<n>\nPreciso esquecer esse sonho e ir ver<n>\na <chrname> agora mesmo..."
+            "text": "Há uma corrida importante hoje.\nPreciso<n>esquecer esse sonho e ir ver\na<n><chrname> agora mesmo..."
         }
     ]
 }

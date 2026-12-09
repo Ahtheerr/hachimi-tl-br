@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Shinko Windy",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Grrr! What's with this pimple?!\nHow<n>am I gonna do interviews\nand<n>photoshoots lookin' like this?!"
+            "text": "Grrr! What's with this pimple?! How am I<n>gonna\ndo interviews and photoshoots<n>lookin' like this?!"
         },
         {
             "name": "Shinko Windy",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Shinko Windy seems to be engaged<n>in a\ndifficult struggle against skin<n>troubles..."
+            "text": "Shinko Windy seems to be engaged in a<n>\ndifficult struggle against skin troubles..."
         }
     ]
 }

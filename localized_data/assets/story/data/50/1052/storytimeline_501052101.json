@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Hum, obrigada por tudo o que você<n>fez\npor mim no ano passado! E...<n>ahm..."
+            "text": "Hum, obrigada por tudo o que você\nfez<n>por mim no ano passado! E... ahm..."
         },
         {
             "name": "Haru Urara",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Objetivos... objetivos... Ah! Tipo<n>objetos!\nBeleza, eu pego alguma<n>coisa de alguém!",
+            "text": "Objetivos... objetivos... Ah! Tipo<n>objetos!\nBeleza, eu pego alguma coisa<n>de alguém!",
             "choice_data_list": [
                 "Você só precisa inventar\numa meta para o ano novo."
             ]
@@ -44,7 +45,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu quero correr e ficar\nem primeiro<n>um montão!",
+            "text": "Eu quero correr e ficar em primeiro um<n>montão!",
             "choice_data_list": [
                 "Essa é uma ótima meta!",
                 "Essa é uma ótima meta!"
@@ -59,7 +60,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Isso, isso aí! Não foi isso que eu<n>disse?"
+            "text": "Isso, isso aí! Não foi isso que eu disse?"
         },
         {
             "name": "Haru Urara",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Você é meu treinador de corrida,<n>\nentão você é meu treinador de<n>\n<i>vitórias</i>, também! Hehe. O que acha?",
+            "text": "Você é meu treinador de corrida,\nentão<n>você é meu treinador de\n<i>vitórias</i>,<n>também! Hehe. O que acha?",
             "choice_data_list": [
                 "Pode contar comigo!"
             ]
@@ -80,9 +81,9 @@
             "name": "Monólogo",
             "text": "O que a Haru Urara deveria fazer\npara<n>alcançar o seu objetivo?",
             "choice_data_list": [
-                "Use seu espírito de luta para\nsuperar suas fraquezas!",
+                "Use seu espírito de luta\npara superar suas fraquezas!",
                 "Dormir vai ajudar no crescimento!",
-                "Invente a sua própria\ntécnica mortal original!"
+                "Invente a sua própria técnica mortal original!"
             ]
         },
         {
@@ -94,11 +95,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Bleeeeh! Por que eu tenho que<n>estudar?!"
+            "text": "Bleeeeh! Por que eu tenho que estudar?!"
         },
         {
             "name": "Monólogo",
-            "text": "Se ela nem consegue lembrar de uma<n>\nfrase como \"foco na missão\" direito,<n>\nas habilidades de estudo dela devem<n>\nser péssimas... Como seu treinador,<n>\ntenho que garantir que ela não treine<n>\nsó o corpo, mas a mente também!",
+            "text": "Se ela nem consegue lembrar de uma<n>frase\ncomo \"foco na missão\" direito, as<n>habilidades\nde estudo dela devem ser<n>péssimas... Como\nseu treinador, tenho<n>que garantir que ela\nnão treine só o<n>corpo, mas a mente também!",
             "choice_data_list": [
                 "O importante é manter um espírito de luta!",
                 "O importante é manter um espírito de luta!"
@@ -110,7 +111,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Forte o bastante pra acabar\ncom<n>todos os meus defeitos?!",
+            "text": "Forte o bastante pra acabar\ncom todos<n>os meus defeitos?!",
             "choice_data_list": [
                 "Com certeza!",
                 "Com certeza!"
@@ -122,23 +123,23 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Então desde que eu tenha um espírito<n>\nde luta, eu posso fazer qualquer<n>coisa?!"
+            "text": "Então desde que eu tenha um espírito<n>\nde luta, eu posso fazer qualquer coisa?!"
         },
         {
             "name": "Haru Urara",
-            "text": "Entendido, Treinador! Eu vou pegar<n>\num montão de espíritos de luta!"
+            "text": "Entendido, Treinador! Eu vou pegar\num<n>montão de espíritos de luta!"
         },
         {
             "name": "Haru Urara",
-            "text": "Hmph! Venham a mim, espíritos de<n>\nluta! E entrem na minha barriguinha!"
+            "text": "Hmph! Venham a mim, espíritos de\nluta!<n>E entrem na minha barriguinha!"
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, Haru Urara foca seu<n>espírito\nde luta nos estudos. Se ela<n>vai tirar\nalguma coisa dessa sessão<n>de estudos\nalém de espírito de luta...<n>é um mistério."
+            "text": "Depois disso, Haru Urara foca seu<n>espírito\nde luta nos estudos. Se ela vai<n>tirar\nalguma coisa dessa sessão de<n>estudos\nalém de espírito de luta... é um<n>mistério."
         },
         {
             "name": "Haru Urara",
-            "text": "Hã. Eu preciso dormir? Mas\neu já<n>durmo bastante, sabia?",
+            "text": "Hã. Eu preciso dormir? Mas\neu já durmo<n>bastante, sabia?",
             "choice_data_list": [
                 "Então você precisa dormir ainda mais!"
             ]
@@ -149,7 +150,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Ooh! Entendi agora! Eu tenho que<n>\nlutar com a minha versão do<n>passado!"
+            "text": "Ooh! Entendi agora! Eu tenho que\nlutar<n>com a minha versão do passado!"
         },
         {
             "name": "Haru Urara",
@@ -157,7 +158,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu vou dormir mais do\nque eu já<n>dormi na vida!"
+            "text": "Eu vou dormir mais do que eu já dormi<n>na vida!"
         },
         {
             "name": "Haru Urara",
@@ -165,7 +166,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, Haru Urara tira um<n>longo\ncochilo e dá um descanso ao<n>corpo."
+            "text": "Depois disso, Haru Urara tira um longo<n>\ncochilo e dá um descanso ao corpo."
         },
         {
             "name": "Haru Urara",
@@ -173,7 +174,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "I-isso parece... <i>muito legal!</i> Eu\nquero<n>uma! Eu quero uma!"
+            "text": "I-isso parece... <i>muito legal!</i>\nEu quero<n>uma! Eu quero uma!"
         },
         {
             "name": "Haru Urara",
@@ -181,7 +182,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Algo tipo: AMOR DE CENOURA da<n>Haru Urara!\nTOMADORA DE<n>PRIMEIRO LUGAR da Haru Urara!",
+            "text": "Algo tipo: AMOR DE CENOURA\nda<n>Haru Urara! TOMADORA DE\nPRIMEIRO<n>LUGAR da Haru Urara!",
             "choice_data_list": [
                 "P-parece bom."
             ]
@@ -207,7 +208,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, passamos o dia\ninteiro<n>inventando a técnica mortal\nda Haru<n>Urara. Tenho certeza de\nque isso teve<n>algum benefício..."
+            "text": "Depois disso, passamos o dia inteiro<n>inventando\na técnica mortal da Haru<n>Urara. Tenho\ncerteza de que isso teve<n>algum benefício..."
         }
     ]
 }

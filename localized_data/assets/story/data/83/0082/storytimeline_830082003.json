@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nishino Flower",
-            "text": "This is the perfect amount of extra<n>flour!"
+            "text": "This is the perfect amount of extra flour!"
         },
         {
             "name": "Monólogo",
-            "text": "Nishino Flower enters the\nkitchen with<n>a spring in her\nstep. Interested, I take<n>a peek."
+            "text": "Nishino Flower enters the kitchen with a<n>\nspring in her step. Interested, I take a<n>peek."
         },
         {
             "name": "Nishino Flower",
-            "text": "Sorry for the hold up!\nLet's get it right<n>this time!"
+            "text": "Sorry for the hold up! Let's get it right<n>this time!"
         },
         {
             "name": "Mihono Bourbon",
@@ -26,30 +27,30 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Not just any desserts. The mission\nis<n>to create sweets for a wedding.",
+            "text": "Not just any desserts. The mission\nis to<n>create sweets for a wedding.",
             "choice_data_list": [
                 "Sweets for a wedding?"
             ]
         },
         {
             "name": "Nishino Flower",
-            "text": "Yes, a good friend of\nmine asked me<n>for help."
+            "text": "Yes, a good friend of mine asked me for<n>help."
         },
         {
             "name": "Nishino Flower",
-            "text": "You're going to make desserts\nfor<n>your sister's wedding?"
+            "text": "You're going to make desserts\nfor your<n>sister's wedding?"
         },
         {
             "name": "Flower's Friend",
-            "text": "Yeah, I wanted to go the extra\nmile for<n>her special day! But I\ncouldn't think<n>of any good ideas..."
+            "text": "Yeah, I wanted to go the extra\nmile for<n>her special day! But I\ncouldn't think of<n>any good ideas..."
         },
         {
             "name": "Flower's Friend",
-            "text": "I tried a bunch of different\nsweets, but<n>nothing stuck. If\nonly I were as<n>creative as you..."
+            "text": "I tried a bunch of different sweets, but<n>nothing\nstuck. If only I were as creative<n>as you..."
         },
         {
             "name": "Nishino Flower",
-            "text": "U-um, if you'd like, I can try making a<n>few\ndesserts! They might give you<n>some ideas!"
+            "text": "U-um, if you'd like, I can try making a<n>few\ndesserts! They might give you some<n>ideas!"
         },
         {
             "name": "Flower's Friend",
@@ -57,20 +58,20 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "So here we are. But I've hit a\nwall... I<n>don't know what kinds of\ndessert<n>are suitable for a wedding.",
+            "text": "So here we are. But I've hit a wall... I<n>don't know\nwhat kinds of dessert are<n>suitable for a wedding.",
             "choice_data_list": [
                 "You could ask someone else for help."
             ]
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Affirmative. Flower is currently<n>\nexperiencing a \"deadlock.\"<n>Introducing an\nadditional factor may<n>resolve the issue."
+            "text": "Affirmative. Flower is currently<n>\nexperiencing a \"deadlock.\" Introducing<n>an\nadditional factor may resolve the<n>issue."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Recalling Tracen Academy student<n>\ndatabase... Optimal match found.<n>Flash's\nparents are confectioners by<n>trade.",
+            "text": "Recalling Tracen Academy student<n>\ndatabase... Optimal match found. Flash's<n>\nparents are confectioners by trade.",
             "choice_data_list": [
-                "You should rely on others\nmore, or you'll wear\nyourself out."
+                "You should rely on others more, or you'll wear\nyourself out."
             ]
         },
         {
@@ -79,7 +80,7 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "I'm going to go ask Flash for advice!<n>\nIt might give me some good ideas!"
+            "text": "I'm going to go ask Flash for advice!\nIt<n>might give me some good ideas!"
         },
         {
             "name": "Eishin Flash",
@@ -87,11 +88,11 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "Forty minutes and fifteen seconds<n>\nuntil the dough is done baking. We'll<n>\nready the decorations in the<n>meantime."
+            "text": "Forty minutes and fifteen seconds\nuntil<n>the dough is done baking. We'll\nready<n>the decorations in the meantime."
         },
         {
             "name": "Eishin Flash",
-            "text": "Top it off with equal portions\nof<n>seasonal fruit, then evenly\napply the<n>whipped cream..."
+            "text": "Top it off with equal portions of<n>seasonal\nfruit, then evenly apply the<n>whipped cream..."
         },
         {
             "name": "Eishin Flash",
@@ -99,7 +100,7 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "Wow! Your precision is incredible!<n>And\nthe decorations are so<n>extravagant."
+            "text": "Wow! Your precision is incredible! And<n>\nthe decorations are so extravagant."
         },
         {
             "name": "Eishin Flash",
@@ -107,11 +108,11 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "No... not yet. I can't help but<n>second-guess\nmyself, since I'm just<n>an amateur..."
+            "text": "No... not yet. I can't help but<n>second-guess\nmyself, since I'm just an<n>amateur..."
         },
         {
             "name": "Eishin Flash",
-            "text": "When I was young, my father told\nme<n>that it doesn't matter if you're a\npro<n>or an amateur when putting the<n>\nfinishing touches on confectionery."
+            "text": "When I was young, my father told\nme<n>that it doesn't matter if you're a\npro or<n>an amateur when putting the\nfinishing<n>touches on confectionery."
         },
         {
             "name": "Flash's Father",
@@ -119,11 +120,11 @@
         },
         {
             "name": "Flash's Father",
-            "text": "You can have a detailed recipe\nand<n>the finest ingredients, but only\nwhen<n>you mix in your love do you\nget the<n>delicious final product."
+            "text": "You can have a detailed recipe and the<n>finest\ningredients, but only when you<n>mix in your\nlove do you get the delicious<n>final product."
         },
         {
             "name": "Eishin Flash",
-            "text": "So instead of worrying about the<n>\nresult, have faith in the care you put<n>in."
+            "text": "So instead of worrying about the\nresult,<n>have faith in the care you put in."
         },
         {
             "name": "Nishino Flower",
@@ -131,27 +132,27 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "(Everyone's always helping\nme out,<n>so I want to give back...)"
+            "text": "(Everyone's always helping me\nout, so I<n>want to give back...)"
         },
         {
             "name": "Nishino Flower",
-            "text": "(<i>That's</i> why I jumped at the\nchance<n>to be there for my\nfriend. I can't<n>believe I forgot!)"
+            "text": "(<i>That's</i> why I jumped at the chance to be<n>\nthere for my friend. I can't believe I<n>forgot!)"
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Update detected in Flower's\nstatus.<n>\"Enthusiasm\" parameter\nincreasing.<n>Flash, does this indicate..."
+            "text": "Update detected in Flower's status.<n>\"Enthusiasm\"\nparameter increasing.<n>Flash, does this indicate..."
         },
         {
             "name": "Eishin Flash",
-            "text": "Ja. It seems like she's found her<n>answer."
+            "text": "Ja. It seems like she's found her answer."
         },
         {
             "name": "Nishino Flower",
-            "text": "Some roses to decorate the financier<n>\ncake, and a few African daisies on<n>\nthe meringue... and then to wrap it all<n>\nup in a bouquet of baby's breath..."
+            "text": "Some roses to decorate the financier<n>cake, and\na few African daisies on the<n>meringue... and then\nto wrap it all up in<n>a bouquet of baby's breath..."
         },
         {
             "name": "Nishino Flower",
-            "text": "There! The perfect trio of<n>flowers—love,\nhope, and a wish for<n>happiness."
+            "text": "There! The perfect trio of flowers—love,<n>\nhope, and a wish for happiness."
         },
         {
             "name": "Nishino Flower",
@@ -163,11 +164,11 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "These are the sweets bouquets\nyou<n>devised for Operation Wedding<n>\nDesserts... Are these for us?"
+            "text": "These are the sweets bouquets you<n>devised for\nOperation Wedding<n>Desserts... Are these for us?"
         },
         {
             "name": "Nishino Flower",
-            "text": "Yeah! ♪ They're just the mini<n>versions,\nbut they're full of my<n>gratitude!"
+            "text": "Yeah! ♪ They're just the mini versions,<n>\nbut they're full of my gratitude!"
         },
         {
             "name": "Mihono Bourbon",
@@ -175,7 +176,7 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "Ja... Because they were made with<n>care."
+            "text": "Ja... Because they were made with care."
         }
     ]
 }

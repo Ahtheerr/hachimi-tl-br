@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tosen Jordan",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Ei, Jordan! A gente tá de boa\naqui.<n>Quer colar com a gente?"
+            "text": "Ei, Jordan! A gente tá de boa\naqui. Quer<n>colar com a gente?"
         },
         {
             "name": "Tosen Jordan",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah! Não, não, não. Não\nposso... Deixa<n>pra lá."
+            "text": "Ah! Não, não, não. Não posso... Deixa<n>pra lá."
         },
         {
             "name": "Monólogo",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan está agindo de um<n>jeito\nestranho... Por enquanto,<n>decidimos passar\nna hamburgueria<n>pra comer alguma coisa."
+            "text": "Tosen Jordan está agindo de um jeito<n>\nestranho... Por enquanto, decidimos<n>passar\nna hamburgueria pra comer<n>alguma coisa."
         },
         {
             "name": "Tosen Jordan",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Ooooh! E o que aparece bem na<n>minha\nfrente? Justamente aquilo que<n>eu\n<i>mais</i> preciso pra dar uns chutes?!"
+            "text": "Ooooh! E o que aparece bem na\nminha<n>frente? Justamente aquilo que\neu <i>mais</i><n>preciso pra dar uns chutes?!"
         },
         {
             "name": "Gold Ship",
-            "text": "Que tal uma partida de futebol? Ou<n>quem sabe\nsepak takraw? Ou talvez<n>um pouco de da cau?"
+            "text": "Que tal uma partida de futebol? Ou<n>quem sabe\nsepak takraw? Ou talvez um<n>pouco de da cau?"
         },
         {
             "name": "Tosen Jordan",
@@ -89,11 +90,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "O que deu nela? Será que algum<n>\nalienígena fez um transplante\nde<n>cérebro nela ou algo assim?"
+            "text": "O que deu nela? Será que algum<n>alienígena fez\num transplante de<n>cérebro nela ou algo assim?"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Beleza, agora vamos voltar de<n>\nverdade. Sério, bora. Preciso<n>\ndescansar... Descansar..."
+            "text": "Beleza, agora vamos voltar de verdade.<n>\nSério, bora. Preciso descansar...<n>Descansar..."
         },
         {
             "name": "Funcionário do Restaurante Japonês",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Funcionário da Loja de Cosméticos",
-            "text": "Nossos produtos mais populares —<n>\nque saíram recentemente em grandes<n>\nrevistas — agora estão disponíveis<n>\nnuma nova variedade de cores!"
+            "text": "Nossos produtos mais populares — que<n>saíram\nrecentemente em grandes<n>revistas — agora\nestão disponíveis numa<n>nova variedade de cores!"
         },
         {
             "name": "Tosen Jordan",
@@ -109,14 +110,14 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quero comer comida japonesa! Quero<n>\ndar uma olhada nos cosméticos!<n>\nQuero sair mais com minhas amigas!",
+            "text": "Quero comer comida japonesa! Quero<n>\ndar uma olhada nos cosméticos!\nQuero<n>sair mais com minhas amigas!",
             "choice_data_list": [
                 "J-Jordan?!"
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "Eu me esforcei tanto hoje! Me<n>\nsegurei o máximo que pude!"
+            "text": "Eu me esforcei tanto hoje! Me\nsegurei o<n>máximo que pude!"
         },
         {
             "name": "Tosen Jordan",
@@ -132,7 +133,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "E quando você disse que a gente<n>\npodia ir à pousada outra hora..."
+            "text": "E quando você disse que a gente\npodia<n>ir à pousada outra hora..."
         },
         {
             "name": "Tosen Jordan",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Você faz tanta coisa por mim, e eu<n>não faço\nnada... É tão vergonhoso<n>que chega a doer!"
+            "text": "Você faz tanta coisa por mim, e eu não<n>faço\nnada... É tão vergonhoso que<n>chega a doer!"
         },
         {
             "name": "Tosen Jordan",
@@ -167,7 +168,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Você tá mesmo dizendo que tudo<n>bem?\nProvavelmente vou ser bem<n>exagerada, sabia?",
+            "text": "Você tá mesmo dizendo que tudo bem?<n>\nProvavelmente vou ser bem exagerada,<n>sabia?",
             "choice_data_list": [
                 "Perfeito!",
                 "Exagerada, hein...",
@@ -196,7 +197,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O caminho pela frente ainda é longo,<n>\nmas decido continuar apoiando ela<n>\naté que consiga se virar sozinha."
+            "text": "O caminho pela frente ainda é longo,<n>\nmas decido continuar apoiando ela\naté<n>que consiga se virar sozinha."
         },
         {
             "name": "Tosen Jordan",
@@ -212,15 +213,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Senão, pode ter certeza de que eu<n>\nvou, tipo... tornar sua vida um inferno!"
+            "text": "Senão, pode ter certeza de que eu\nvou,<n>tipo... tornar sua vida um inferno!"
         },
         {
             "name": "Monólogo",
-            "text": "Sua determinação em nunca desistir\né<n>sua maior força. Enquanto\nela tiver<n>isso, com certeza vai\nconseguir<n>alcançar seus objetivos."
+            "text": "Sua determinação em nunca desistir é<n>sua\nmaior força. Enquanto ela tiver isso,<n>com\ncerteza vai conseguir alcançar seus<n>objetivos."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ooooh... Isso é baseado\nnuma<n>experiência real?",
+            "text": "Ooooh... Isso é baseado numa<n>experiência real?",
             "choice_data_list": [
                 "Pode-se dizer que sim.",
                 "Pode-se dizer que sim."
@@ -228,19 +229,19 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Heh... Qualé, conta aí.\nParece bem<n>interessante."
+            "text": "Heh... Qualé, conta aí. Parece bem<n>interessante."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah, me conta qual foi seu maior<n>fracasso!\nQuero saber de todos os<n>seus erros!"
+            "text": "Ah, me conta qual foi seu maior<n>fracasso!\nQuero saber de todos os seus<n>erros!"
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto voltamos pra academia,<n>\nconto pra ela algumas histórias\ndos<n>meus tempos de estudante."
+            "text": "Enquanto voltamos pra academia,\nconto<n>pra ela algumas histórias\ndos meus<n>tempos de estudante."
         },
         {
             "name": "Monólogo",
-            "text": "Ao compartilhar essas histórias,\nsinto<n>que fiquei um pouquinho\nmais<n>próximo de Tosen Jordan."
+            "text": "Ao compartilhar essas histórias, sinto<n>que fiquei\num pouquinho mais próximo<n>de Tosen Jordan."
         }
     ]
 }

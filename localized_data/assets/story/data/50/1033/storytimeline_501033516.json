@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "No meu caminho de volta das<n>\ncompras, vejo Curren Chan\nconvidar<n>Admire Vega para um café."
+            "text": "No meu caminho de volta das\ncompras,<n>vejo Curren Chan convidar\nAdmire Vega<n>para um café."
         },
         {
             "name": "Curren Chan",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Estou indo para casa.\nPasse-me<n>minhas coisas.",
+            "text": "Estou indo para casa. Passe-me minhas<n>coisas.",
             "choice_data_list": [
                 "O que houve?",
                 "O que houve?"
@@ -22,11 +23,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu nunca concordei com isso.<n>\nApenas nos esbarramos por acaso."
+            "text": "Eu nunca concordei com isso.\nApenas<n>nos esbarramos por acaso."
         },
         {
             "name": "Curren Chan",
-            "text": "Eu simplesmente não consigo parar<n>de pensar\nem panquecas. Olha, até o<n>seu treinador\nestá com cara de \"eu<n>quero uma panqueca\".",
+            "text": "Eu simplesmente não consigo parar de<n>pensar\nem panquecas. Olha, até o seu<n>treinador\nestá com cara de \"eu quero<n>uma panqueca\".",
             "choice_data_list": [
                 "Eu estou?",
                 "Eu estou?"
@@ -62,7 +63,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Esta textura... é tão leve no paladar.<n>Você\nacaba comendo mais sem<n>perceber."
+            "text": "Esta textura... é tão leve no paladar.<n>\nVocê acaba comendo mais sem<n>perceber."
         },
         {
             "text": "A panqueca no prato da Admire\nVega<n>desaparece num instante.",
@@ -103,7 +104,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "As camadas de baixo me lembram<n>\nbolo chiffon. São realmente fofas..."
+            "text": "As camadas de baixo me lembram\nbolo<n>chiffon. São realmente fofas..."
         },
         {
             "name": "Curren Chan",
@@ -111,7 +112,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Embora a torre de panquecas fosse<n>para\nser servida a um grupo de<n>pessoas, Admire\nVega acaba<n>comendo a maior parte da pilha."
+            "text": "Embora a torre de panquecas fosse para<n>\nser servida a um grupo de pessoas,<n>Admire\nVega acaba comendo a maior<n>parte da pilha."
         }
     ]
 }

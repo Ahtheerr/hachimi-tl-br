@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "É quase como se aquele terror\nque<n>senti nunca tivesse existido."
+            "text": "É quase como se aquele terror\nque senti<n>nunca tivesse existido."
         },
         {
             "name": "Air Groove",
-            "text": "Agora, estou apenas animada para<n>enfrentar\nSuzuka. Meu coração<n>anseia pelo desafio.",
+            "text": "Agora, estou apenas animada para<n>enfrentar\nSuzuka. Meu coração anseia<n>pelo desafio.",
             "choice_data_list": [
                 "Parece que você colocou todos\nos seus sentimentos em ordem.",
                 "Parece que você colocou todos\nos seus sentimentos em ordem."
@@ -34,7 +35,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "De fato. Tudo o que resta é mirarmos<n>\nna próxima corrida de Suzuka."
+            "text": "De fato. Tudo o que resta é mirarmos\nna<n>próxima corrida de Suzuka."
         },
         {
             "name": "Air Groove",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "É lá que vou desafiar Suzuka mais<n>uma vez!"
+            "text": "É lá que vou desafiar Suzuka mais uma<n>vez!"
         },
         {
             "name": "Air Groove",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Desta vez eu vou desafiá-la sem<n>\numa única gota de medo no coração!"
+            "text": "Desta vez eu vou desafiá-la sem uma<n>\núnica gota de medo no coração!"
         }
     ]
 }

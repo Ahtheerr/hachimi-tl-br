@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E a Seiun Sky fez tudo o que eu\npedi<n>pra ela no acampamento, mas..."
+            "text": "E a Seiun Sky fez tudo o que eu pedi\npra<n>ela no acampamento, mas..."
         },
         {
             "name": "Seiun Sky",
-            "text": "Não, já vira essa página. Isso aqui é<n>uma\nreunião tática secreta! Cê <i>quer</i><n>bolar uma\nestratégia pra Kikuka Sho,<n>não quer?"
+            "text": "Não, já vira essa página. Isso aqui é uma<n>\nreunião tática secreta! Cê <i>quer</i> bolar<n>uma\nestratégia pra Kikuka Sho, não<n>quer?"
         },
         {
             "name": "Monólogo",
@@ -41,18 +42,18 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu poli o meu arsenal de corrida,<n>\nsabia? O suficiente para esmagar<n>\nvocê na Tenno Sho de outono.",
+            "text": "Eu poli o meu arsenal de corrida,\nsabia?<n>O suficiente para esmagar\nvocê na<n>Tenno Sho de outono.",
             "color_text_info_list": [
                 "Tenno Sho de outono"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Mas o que aconteceu com você?\nPor<n>acaso passou o verão inteiro<n>\ntrilhando o caminho da ociosidade?"
+            "text": "Mas o que aconteceu com você?\nPor<n>acaso passou o verão inteiro\ntrilhando o<n>caminho da ociosidade?"
         },
         {
             "name": "Seiun Sky",
-            "text": "...Sei lá. Treinador, vou indo na\nfrente<n>pra entrar no ônibus."
+            "text": "...Sei lá. Treinador, vou indo\nna frente<n>pra entrar no ônibus."
         },
         {
             "name": "King Halo",
@@ -60,14 +61,14 @@
         },
         {
             "name": "King Halo",
-            "text": "Desde a Takarazuka Kinen, ela tem<n>agido\nde forma tão estranha. Será<n>que ela perdeu\no desejo de correr<n>depois de competir\ncontra a Special<n>Week e as outras?",
+            "text": "Desde a Takarazuka Kinen, ela tem<n>agido\nde forma tão estranha. Será que<n>ela perdeu\no desejo de correr depois de<n>competir\ncontra a Special Week e as<n>outras?",
             "choice_data_list": [
                 "Não pode ser isso."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "A Seiun Sky superou obstáculo após<n>\nobstáculo sem desistir uma única vez.<n>\nNão tem como ela jogar a toalha<n>agora."
+            "text": "A Seiun Sky superou obstáculo após<n>\nobstáculo sem desistir uma única vez.<n>\nNão tem como ela jogar a toalha agora."
         },
         {
             "name": "King Halo",
@@ -79,7 +80,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Lembre-se: você não deve ter medo<n>de usar\no chicote quando a cenoura<n>não der jeito."
+            "text": "Lembre-se: você não deve ter medo de<n>usar\no chicote quando a cenoura não<n>der jeito."
         },
         {
             "name": "King Halo",
@@ -87,7 +88,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O acampamento de verão acabou,<n>mas eu\nfiquei com um dever de casa<n>como treinador."
+            "text": "O acampamento de verão acabou, mas<n>eu\nfiquei com um dever de casa como<n>treinador."
         }
     ]
 }

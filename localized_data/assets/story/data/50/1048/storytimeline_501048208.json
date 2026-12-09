@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Fan A",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Fan B",
-            "text": "Eishin Flash, é claro! Ela foi incrível<n>\nno Derby, e imagina que irado seria<n>\nver a campeã do Derby vencer\no<n>Tenno de Outono também?"
+            "text": "Eishin Flash, é claro! Ela foi incrível no<n>Derby,\ne imagina que irado seria ver a<n>campeã do\nDerby vencer o Tenno de<n>Outono também?"
         },
         {
             "name": "Fan C",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Spectator D",
-            "text": "Não, não, olha só pra Grass Wonder!<n>Se ela\ncorrer com tudo, vai levar essa<n>com certeza!"
+            "text": "Não, não, olha só pra Grass Wonder! Se<n>ela\ncorrer com tudo, vai levar essa com<n>certeza!"
         },
         {
             "name": "Spectator E",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "É, tipo... Quero muito que ela\nvença.<n>Ela se esforçou tanto..."
+            "text": "É, tipo... Quero muito que ela\nvença. Ela<n>se esforçou tanto..."
         },
         {
             "name": "Gold City",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Tipo, só o fato de a <i>Golshi</i> ser minha<n>rival\njá é meio vergonhoso. E pior<n>ainda, a gente\nfica disputando pra ver<n>quem é mais burra..."
+            "text": "Tipo, só o fato de a <i>Golshi</i> ser minha<n>rival\njá é meio vergonhoso. E pior ainda,<n>a gente\nfica disputando pra ver quem é<n>mais burra..."
         },
         {
             "name": "Tosen Jordan",
@@ -82,7 +83,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Acho que também aprendi que querer<n>\nvencer é muito importante. E agora<n>não\ntenho mais medo de nenhuma<n>outra\ncorredora, não importa quem<n>seja."
+            "text": "Acho que também aprendi que querer<n>\nvencer é muito importante. E agora não<n>\ntenho mais medo de nenhuma outra<n>\ncorredora, não importa quem seja."
         },
         {
             "name": "Tosen Jordan",
@@ -90,15 +91,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Vou correr mais rápido do que<n>\nqualquer Umamusume que já existiu."
+            "text": "Vou correr mais rápido do que\nqualquer<n>Umamusume que já existiu."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Vou correr tão rápido que vão ter que<n>\nreescrever todos os livros de história,<n>\ne todo mundo vai querer me copiar."
+            "text": "Vou correr tão rápido que vão ter que<n>\nreescrever todos os livros de história,\ne<n>todo mundo vai querer me copiar."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Vou fazer a maior idiotice de todas. E<n>\npreciso que você ache isso incrível.",
+            "text": "Vou fazer a maior idiotice de todas.\nE<n>preciso que você ache isso incrível.",
             "choice_data_list": [
                 "Eu sempre acho você incrível."
             ]
@@ -113,11 +114,11 @@
         },
         {
             "name": "Caster",
-            "text": "Agora, qual Umamusume será que vai<n>\nentrar pra história e deixar sua<n>marca?!"
+            "text": "Agora, qual Umamusume será que vai<n>\nentrar pra história e deixar sua marca?!"
         },
         {
             "name": "Caster",
-            "text": "As corredoras mais fortes, talentosas<n>e\nadoradas estão todas reunidas no<n>paddock!"
+            "text": "As corredoras mais fortes, talentosas e<n>\nadoradas estão todas reunidas no<n>paddock!"
         },
         {
             "name": "Spectator F",
@@ -125,7 +126,7 @@
         },
         {
             "name": "Spectator G",
-            "text": "Ela é popular... mas será que tem<n>\ntanto talento assim? Acho que<n>\nalgumas das outras são melhores..."
+            "text": "Ela é popular... mas será que tem\ntanto<n>talento assim? Acho que\nalgumas das<n>outras são melhores..."
         },
         {
             "name": "Tosen Jordan",
@@ -133,7 +134,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "(Pensem o que quiserem, mas é<n>melhor\nprestarem bastante atenção<n>na corrida.)"
+            "text": "(Pensem o que quiserem, mas é melhor<n>\nprestarem bastante atenção na corrida.)"
         },
         {
             "name": "Tosen Jordan",

@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certa manhã, um panfleto na minha<n>\ncaixa de correio chama minha<n>atenção."
+            "text": "Certa manhã, um panfleto na minha<n>\ncaixa de correio chama minha atenção."
         },
         {
             "name": "Monólogo",
-            "text": "Grande Inauguração do Aquário!<n>\n\"Bem ao lado da estação! Um espaço<n>\ntranquilo perfeito para relaxar!\"",
+            "text": "Grande Inauguração do Aquário!\n\"Bem<n>ao lado da estação! Um espaço<n>\ntranquilo perfeito para relaxar!\"",
             "choice_data_list": [
                 "Isso pode ser uma boa mudança de ares para\n<chrname>."
             ]
@@ -25,15 +26,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Infelizmente, minha aprendiz não está<n>\npor perto. Decido convidá-la na<n>próxima\nvez que a vir e me preparo<n>para sair."
+            "text": "Infelizmente, minha aprendiz não está<n>\npor perto. Decido convidá-la na<n>próxima\nvez que a vir e me preparo para<n>sair."
         },
         {
             "name": "Treinador Veterano A",
-            "text": "Nossa... Olhem só para ela! É como se<n>\nnem fosse a mesma Umamusume!"
+            "text": "Nossa... Olhem só para ela! É como\nse<n>nem fosse a mesma Umamusume!"
         },
         {
             "name": "Treinador Veterano B",
-            "text": "Aquele programa de treinamento<n>\nespecial está fazendo maravilhas por<n>\nela. Ela mal começou, mas é como se<n>já\nestivesse em um nível totalmente<n>novo."
+            "text": "Aquele programa de treinamento<n>\nespecial está fazendo maravilhas por<n>\nela. Ela mal começou, mas é como se já<n>\nestivesse em um nível totalmente novo."
         },
         {
             "name": "Treinadores",
@@ -44,18 +45,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma multidão de pessoas se\nformou<n>por perto. Acabo seguindo\na linha de<n>visão delas, onde vejo..."
+            "text": "Uma multidão de pessoas se\nformou por<n>perto. Acabo seguindo\na linha de visão<n>delas, onde vejo..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Bom trabalho, Meek. Você\ncorreu<n>muito bem hoje.",
+            "text": "Bom trabalho, Meek. Você\ncorreu muito<n>bem hoje.",
             "color_text_info_list": [
                 "Meek"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ainda assim, você perdeu um pouco<n>o\nfoco no final. Se não tivesse<n>perdido, acho\nque poderia ter ido<n>ainda mais rápido."
+            "text": "Ainda assim, você perdeu um pouco o<n>\nfoco no final. Se não tivesse perdido,<n>acho\nque poderia ter ido ainda mais<n>rápido."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -67,25 +68,25 @@
         },
         {
             "name": "Treinador Habilidoso A",
-            "text": "Aquela é a Aoi Kiryuin... Você sabia<n>\nque ela é a herdeira da família<n>Kiryuin?\nEles já formaram mais<n>corredoras\nsuperestrelas do que eu<n>posso contar..."
+            "text": "Aquela é a Aoi Kiryuin... Você sabia\nque<n>ela é a herdeira da família Kiryuin?\nEles<n>já formaram mais corredoras<n>\nsuperestrelas do que eu posso contar..."
         },
         {
             "name": "Treinador Habilidoso A",
-            "text": "Isso! Ela também tirou a nota máxima<n>no\nexame de licença do primeiro<n>período!",
+            "text": "Isso! Ela também tirou a nota máxima no<n>\nexame de licença do primeiro período!",
             "color_text_info_list": [
                 "★★★"
             ]
         },
         {
             "name": "Treinador Habilidoso B",
-            "text": "A Happy Meek não costumava ser<n>\nnada de especial, mas recentemente<n>\nela tem feito um progresso incrível!",
+            "text": "A Happy Meek não costumava ser\nnada<n>de especial, mas recentemente\nela tem<n>feito um progresso incrível!",
             "color_text_info_list": [
                 "Happy Meek"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Parece que a Treinadora Kiryuin e\nsua<n>aprendiz Happy Meek são as\nque<n>estão atraindo toda a atenção."
+            "text": "Parece que a Treinadora Kiryuin e\nsua<n>aprendiz Happy Meek são as\nque estão<n>atraindo toda a atenção."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Isso mesmo! Sinto muito, isso deve<n>ser\nbem repentino, mas... eu sempre<n>te admirei!"
+            "text": "Isso mesmo! Sinto muito, isso deve ser<n>bem\nrepentino, mas... eu sempre te<n>admirei!"
         },
         {
             "name": "Happy Meek",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ah! Sinto muito, Meek!\nEu saí<n>correndo, não foi?"
+            "text": "Ah! Sinto muito, Meek! Eu saí correndo,<n>não foi?"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "E esta é minha aprendiz, Happy<n>\nMeek. Meek, quer dizer olá?"
+            "text": "E esta é minha aprendiz, Happy\nMeek.<n>Meek, quer dizer olá?"
         },
         {
             "name": "Happy Meek",
@@ -135,7 +136,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Bem, você talvez não saiba disso,<n>mas..."
+            "text": "Bem, você talvez não saiba disso, mas..."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -143,7 +144,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Talvez seja estranho, mas sempre<n>me senti\nmais próxima de você por<n>causa disso."
+            "text": "Talvez seja estranho, mas sempre me<n>senti\nmais próxima de você por causa<n>disso."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -155,7 +156,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Você se importaria de nos<n>encontrarmos\nnovamente no futuro?<n>Tenho certeza de que\npodemos<n>aprender muito um com o outro.",
+            "text": "Você se importaria de nos encontrarmos<n>\nnovamente no futuro? Tenho certeza de<n>que\npodemos aprender muito um com o<n>outro.",
             "choice_data_list": [
                 "Eu adoraria!"
             ]
@@ -178,14 +179,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar das palavras da Treinadora<n>Kiryuin,\nHappy Meek continua me<n>encarando... ou,\nmais<n>especificamente, algo em minha mão.",
+            "text": "Apesar das palavras da Treinadora<n>Kiryuin,\nHappy Meek continua me<n>encarando... ou,\nmais especificamente,<n>algo em minha mão.",
             "choice_data_list": [
                 "Você está interessada neste panfleto?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ah... Isso é um panfleto do aquário?<n>Meek,\nvocê estava olhando para isso<n>o tempo todo?",
+            "text": "Ah... Isso é um panfleto do aquário?<n>Meek,\nvocê estava olhando para isso o<n>tempo todo?",
             "choice_data_list": [
                 "Você... quer ir lá conferir?",
                 "Você... quer ir lá conferir?"
@@ -201,7 +202,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Hehe... Ela está realmente se<n>\ndivertindo muito. Eu nunca soube que<n>\na Meek gostava tanto de aquários."
+            "text": "Hehe... Ela está realmente se\ndivertindo<n>muito. Eu nunca soube que\na Meek<n>gostava tanto de aquários."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -212,19 +213,19 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "É que... Bem, o Manual do<n>Treinador—ou\nmelhor, os<n>ensinamentos da família<n>\nKiryuin—afirma que \"as Umamusume<n>\ndevem receber o descanso<n>apropriado.\""
+            "text": "É que... Bem, o Manual do<n>Treinador—ou\nmelhor, os ensinamentos<n>da família\nKiryuin—afirma que \"as<n>Umamusume\ndevem receber o descanso<n>apropriado.\""
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Também diz que o treinador deve<n>\ndeixar a Umamusume por conta<n>própria\ndurante os períodos de<n>descanso.\nAssim ela pode realmente<n>relaxar."
+            "text": "Também diz que o treinador deve\ndeixar<n>a Umamusume por conta própria<n>\ndurante os períodos de descanso.\nAssim<n>ela pode realmente relaxar."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Então, tudo bem eu acompanhá-la?<n>Eu não\nestaria causando estresse a<n>ela, estaria?"
+            "text": "Então, tudo bem eu acompanhá-la? Eu<n>não\nestaria causando estresse a ela,<n>estaria?"
         },
         {
             "name": "Monólogo",
-            "text": "A Treinadora Kiryuin—sempre do tipo<n>\nsério—está preocupada em<n>negligenciar os\nensinamentos de sua<n>família. No entanto..."
+            "text": "A Treinadora Kiryuin—sempre do tipo<n>\nsério—está preocupada em negligenciar<n>os\nensinamentos de sua família. No<n>entanto..."
         },
         {
             "name": "Happy Meek",
@@ -238,7 +239,7 @@
             "name": "Monólogo",
             "text": "Quando olho para Happy Meek...",
             "choice_data_list": [
-                "Eu acho que ela está\nfeliz por você estar aqui."
+                "Eu acho que ela está feliz por você estar aqui."
             ]
         },
         {
@@ -254,15 +255,15 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Parando para pensar, eu nem sabia<n>\nque ela gostava de aquários até<n>hoje."
+            "text": "Parando para pensar, eu nem sabia\nque<n>ela gostava de aquários até hoje."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Talvez... eu ainda não\na entenda<n>realmente..."
+            "text": "Talvez... eu ainda não a entenda<n>realmente..."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de aproveitar o aquário com\na<n>Treinadora Kiryuin, todos voltamos<n>\npara a academia e acompanhamos<n>\nHappy Meek de volta ao dormitório."
+            "text": "Depois de aproveitar o aquário com\na<n>Treinadora Kiryuin, todos voltamos\npara<n>a academia e acompanhamos\nHappy<n>Meek de volta ao dormitório."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -270,22 +271,22 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Você não apenas me convidou para<n>\num dia maravilhoso, mas também\nme<n>ensinou uma lição importante.",
+            "text": "Você não apenas me convidou para\num<n>dia maravilhoso, mas também\nme<n>ensinou uma lição importante.",
             "choice_data_list": [
                 "Eu ensinei?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Sim. Aprender tudo o que puder\nsobre<n>sua aprendiz é praticamente\no ponto<n>um do Manual do Treinador."
+            "text": "Sim. Aprender tudo o que puder\nsobre<n>sua aprendiz é praticamente o\nponto um<n>do Manual do Treinador."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Sempre pensei que isso significasse<n>ter uma\nboa compreensão de suas<n>capacidades físicas."
+            "text": "Sempre pensei que isso significasse ter<n>uma\nboa compreensão de suas<n>capacidades físicas."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Mas, graças à nossa conversa,\nsinto<n>que agora entendo o\nque isso<n>realmente significa.",
+            "text": "Mas, graças à nossa conversa, sinto que<n>\nagora entendo o que isso realmente<n>significa.",
             "choice_data_list": [
                 "Eu não fiz nada de especial..."
             ]
@@ -296,11 +297,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Acho que entendo por que você<n>\nchamou a atenção da diretora agora."
+            "text": "Acho que entendo por que você\nchamou<n>a atenção da diretora agora."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Você se importa sinceramente com<n>\nsua aprendiz—não apenas como<n>\ncorredora, mas como indivíduo. É aí<n>que\nvocê realmente brilha como<n>treinador."
+            "text": "Você se importa sinceramente com sua<n>\naprendiz—não apenas como corredora,<n>\nmas como indivíduo. É aí que você<n>\nrealmente brilha como treinador."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -308,7 +309,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Treinadora Kiryuin e eu voltamos<n>para o\ndormitório dos treinadores,<n>conversando\nsobre teoria de<n>treinamento o caminho todo."
+            "text": "A Treinadora Kiryuin e eu voltamos para<n>o\ndormitório dos treinadores,<n>conversando\nsobre teoria de<n>treinamento o caminho todo."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser aponta para<n>uma máquina\nde garra cheia de<n>pelúcias de Umamusume."
+            "text": "Matikanetannhauser aponta para uma<n>máquina\nde garra cheia de pelúcias de<n>Umamusume."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Elas não são adoráveis? Só de\nver<n>já me dá vontade de ter uma!"
+            "text": "Elas não são adoráveis? Só de\nver já me<n>dá vontade de ter uma!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, mas eu já decidi que hoje eu<n>\nquero pegar uma aranha de pelúcia,<n>\nentão vou ter que ser paciente...",
+            "text": "Ah, mas eu já decidi que hoje eu\nquero<n>pegar uma aranha de pelúcia,\nentão vou<n>ter que ser paciente...",
             "choice_data_list": [
                 "Por que eu não pego uma pra você?",
                 "Por que eu não pego uma pra você?"
@@ -34,7 +35,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ehehe, obrigada! Boa sorte,<n>Treinador!"
+            "text": "Ehehe, obrigada! Boa sorte, Treinador!"
         },
         {
             "name": "Monólogo",

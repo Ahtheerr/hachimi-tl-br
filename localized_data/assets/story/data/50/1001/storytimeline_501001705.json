@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Depois de um passeio juntos, eu<n>acompanho\na Special Week de volta<n>ao dormitório."
+            "text": "Depois de um passeio juntos, eu<n>acompanho\na Special Week de volta ao<n>dormitório."
         },
         {
             "name": "Special Week",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Mas Treinador, eu não\nquero ir pra<n>casa ainda."
+            "text": "Mas Treinador, eu não quero ir pra casa<n>ainda."
         },
         {
             "name": "Special Week",
-            "text": "Agora que tô tão relaxada, sinto que<n>\nconsigo focar de verdade no meu<n>treino."
+            "text": "Agora que tô tão relaxada, sinto que<n>\nconsigo focar de verdade no meu treino."
         },
         {
             "name": "Special Week",
-            "text": "Então posso te pedir pra ficar\ncomigo<n>só mais um pouquinho?",
+            "text": "Então posso te pedir pra ficar\ncomigo só<n>mais um pouquinho?",
             "choice_data_list": [
                 "Claro!"
             ]
@@ -37,7 +38,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Entendi! Esse é o tipo de treino pra<n>\nfazer quando eu tô bem focada!"
+            "text": "Entendi! Esse é o tipo de treino pra\nfazer<n>quando eu tô bem focada!"
         },
         {
             "name": "Special Week",
@@ -45,11 +46,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O passeio deu à Special Week mais<n>\nmotivação do que o normal pra focar<n>no\ntreino, e ela dominou seus sprints<n>finais!"
+            "text": "O passeio deu à Special Week mais<n>\nmotivação do que o normal pra focar no<n>\ntreino, e ela dominou seus sprints finais!"
         },
         {
             "name": "Special Week",
-            "text": "Entendi. Isso vai ser mais difícil do<n>\nque eu pensei, então é melhor<n>encarar\nenquanto eu tenho energia<n>pra isso!"
+            "text": "Entendi. Isso vai ser mais difícil do\nque<n>eu pensei, então é melhor encarar<n>\nenquanto eu tenho energia pra isso!"
         },
         {
             "name": "Special Week",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O passeio deu à Special Week mais<n>\nmotivação do que o normal pra focar<n>\nno treino, e ela dominou as curvas!"
+            "text": "O passeio deu à Special Week mais<n>\nmotivação do que o normal pra focar\nno<n>treino, e ela dominou as curvas!"
         }
     ]
 }

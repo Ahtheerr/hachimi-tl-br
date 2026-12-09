@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Grass Wonder seems to have made<n>\na strong impression in her debut race!"
+            "text": "Grass Wonder seems to have made a<n>\nstrong impression in her debut race!"
         },
         {
             "name": "Grass Wonder",
-            "text": "I'm back, Trainer. Are\nyou still feeling<n>nervous?",
+            "text": "I'm back, Trainer. Are you still feeling<n>nervous?",
             "choice_data_list": [
                 "Not in the slightest!"
             ]
@@ -20,7 +21,7 @@
             "text": "After packing up our things to head<n>back,\nwe step outside only to be<n>immediately\napproached by a waiting<n>figure."
         },
         {
-            "text": "Excuse me, Grass Wonder! May\nI<n>ask you a few quick questions?"
+            "text": "Excuse me, Grass Wonder! May\nI ask<n>you a few quick questions?"
         },
         {
             "text": "Oh, certainly. Go right ahead."
@@ -31,7 +32,7 @@
         },
         {
             "name": "Reporter A",
-            "text": "You displayed amazing potential\nin<n>your debut race! Your\nrunning was a<n>sight to behold!"
+            "text": "You displayed amazing potential in your<n>debut\nrace! Your running was a sight to<n>behold!"
         },
         {
             "name": "Grass Wonder",
@@ -39,11 +40,11 @@
         },
         {
             "name": "Reporter A",
-            "text": "Oh, trust me, I've still got<n>goosebumps!"
+            "text": "Oh, trust me, I've still got goosebumps!"
         },
         {
             "name": "Reporter A",
-            "text": "It's no wonder they call you the\nnext<n>Maruzensky—you really\nare the<n>Beast's Successor!"
+            "text": "It's no wonder they call you\nthe next<n>Maruzensky—you\nreally are the Beast's<n>Successor!"
         },
         {
             "name": "Grass Wonder",
@@ -51,11 +52,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Though the reporter's eyes are alight<n>\nwith excitement, I feel like they're<n>\nseeing too much of Maruzensky\nand<n>not enough of Grass Wonder."
+            "text": "Though the reporter's eyes are alight<n>with\nexcitement, I feel like they're<n>seeing too much of\nMaruzensky and not<n>enough of Grass Wonder."
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder herself must be<n>feeling\nthis dissonance even more<n>acutely.",
+            "text": "Grass Wonder herself must be feeling<n>\nthis dissonance even more acutely.",
             "choice_data_list": [
                 "Pardon me—"
             ]
@@ -69,23 +70,23 @@
             "text": "Allow me."
         },
         {
-            "text": "I try to step in, but Grass\nWonder cuts<n>me off."
+            "text": "I try to step in, but Grass Wonder cuts<n>me off."
         },
         {
             "name": "Monólogo",
-            "text": "Too excited to notice the tension\nin<n>the air, the reporter tries to\npress<n>onward with the interview."
+            "text": "Too excited to notice the tension in the<n>air, the\nreporter tries to press onward<n>with the interview."
         },
         {
             "name": "Reporter A",
-            "text": "So, what's in your racing\nschedule<n>going forward?"
+            "text": "So, what's in your racing\nschedule going<n>forward?"
         },
         {
             "name": "Reporter A",
-            "text": "If you have anything planned, I'd love<n>to\nknow what race we'll be seeing<n>you in next!"
+            "text": "If you have anything planned, I'd love to<n>\nknow what race we'll be seeing you in<n>next!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh yes, I was just about to discuss<n>\nthat very topic with my trainer."
+            "text": "Oh yes, I was just about to discuss\nthat<n>very topic with my trainer."
         },
         {
             "text": "So then, Trainer, is now a good time?",
@@ -95,7 +96,7 @@
             ]
         },
         {
-            "text": "Yes, my heart is set on one in<n>particular."
+            "text": "Yes, my heart is set on one in particular."
         },
         {
             "name": "Grass Wonder",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The Asahi Hai F.S. is well-known to<n>\ndetermine the top junior-year runner,<n>so\nit sounds like a perfect objective<n>for her."
+            "text": "The Asahi Hai F.S. is well-known to<n>\ndetermine the top junior-year runner, so<n>\nit sounds like a perfect objective for her."
         },
         {
             "name": "Monólogo",
@@ -121,18 +122,18 @@
         },
         {
             "name": "Reporter A",
-            "text": "That's the race where Maruzensky<n>set\na new record back in her junior<n>year!"
+            "text": "That's the race where Maruzensky set\na<n>new record back in her junior year!"
         },
         {
             "name": "Reporter A",
             "text": "And now <i>you</i> want to run in it next?!"
         },
         {
-            "text": "Yes, so long as I receive\nmy trainer's<n>permission."
+            "text": "Yes, so long as I receive my trainer's<n>permission."
         },
         {
             "name": "Monólogo",
-            "text": "As long as it wouldn't put<n>unreasonable\nstrain on her schedule,<n>I'd intended\nto approve any race she<n>might name."
+            "text": "As long as it wouldn't put unreasonable<n>\nstrain on her schedule, I'd intended\nto<n>approve any race she might name."
         },
         {
             "name": "Monólogo",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Reporter A",
-            "text": "Now this is a scoop! \"The Successor<n>\nAims for the Junior Crown!\"\nYep, this<n>going on the front page!"
+            "text": "Now this is a scoop! \"The Successor\nAims<n>for the Junior Crown!\" Yep,\nthis going<n>on the front page!"
         },
         {
             "name": "Reporter A",
@@ -155,7 +156,7 @@
             "text": "Now then... just to make sure."
         },
         {
-            "text": "Trainer, may I set the Asahi\nHai F.S.<n>as my next race goal?",
+            "text": "Trainer, may I set the Asahi\nHai F.S. as<n>my next race goal?",
             "choice_data_list": [
                 "Are you sure this is what you want?",
                 "Are you sure this is what you want?"
@@ -167,7 +168,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Maruzensky's performance in the<n>\nAsahi Hai F.S. left a mark on the<n>\nracing world that still burns vividly."
+            "text": "Maruzensky's performance in the\nAsahi<n>Hai F.S. left a mark on the\nracing world<n>that still burns vividly."
         },
         {
             "name": "Monólogo",
@@ -190,11 +191,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Besides, I have no intention\nof<n>running from it anyhow."
+            "text": "Besides, I have no intention\nof running<n>from it anyhow."
         },
         {
             "name": "Grass Wonder",
-            "text": "Bring on the comparisons, I\nsay. I'll<n>take this chance to\nprove myself once<n>and for all."
+            "text": "Bring on the comparisons, I say. I'll take<n>this\nchance to prove myself once and for<n>all."
         },
         {
             "name": "Grass Wonder",
@@ -208,7 +209,7 @@
             "text": "So... I'll ask one more time."
         },
         {
-            "text": "Do I have your permission\nto run in<n>the Asahi Hai F.S.?",
+            "text": "Do I have your permission\nto run in the<n>Asahi Hai F.S.?",
             "choice_data_list": [
                 "Let's show the world what you can do!",
                 "Let's show the world what you can do!"
@@ -224,7 +225,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "And with that, Grass Wonder's next<n>goal\nis decided: the Asahi Hai<n>Futurity Stakes!"
+            "text": "And with that, Grass Wonder's next goal<n>\nis decided: the Asahi Hai Futurity<n>Stakes!"
         }
     ]
 }

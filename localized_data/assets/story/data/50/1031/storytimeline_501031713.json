@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "I'm fine, I'm fine. It's nothing<n>\nserious, so don't worry."
+            "text": "I'm fine, I'm fine. It's nothing\nserious, so<n>don't worry."
         },
         {
             "name": "Ines Fujin",
-            "text": "See, I'm all patched up now, so\nlet's<n>get right back to training!",
+            "text": "See, I'm all patched up now, so\nlet's get<n>right back to training!",
             "choice_data_list": [
                 "Are you sure you're okay?",
                 "Are you sure you're okay?"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Of course I'm sure! I can\nbarely feel<n>the pain anymore!"
+            "text": "Of course I'm sure! I can\nbarely feel the<n>pain anymore!"
         },
         {
             "name": "Ines Fujin",
@@ -45,11 +46,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A little disappointed, Ines\nFujin<n>returns to her dorm."
+            "text": "A little disappointed, Ines\nFujin returns<n>to her dorm."
         },
         {
             "name": "Ines Fujin",
-            "text": "Nice! I knew you'd say yes!\nCome<n>on, let's hit the track!"
+            "text": "Nice! I knew you'd say yes!\nCome on,<n>let's hit the track!"
         },
         {
             "name": "Ines Fujin",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "In the middle of her light jog, Ines<n>\nFujin's face crumples up in pain.",
+            "text": "In the middle of her light jog, Ines\nFujin's<n>face crumples up in pain.",
             "choice_data_list": [
                 "Are you okay?"
             ]
@@ -68,7 +69,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "I'm sorry. And after I acted\nall cool<n>back there. We might\nhave to call it a<n>day after all..."
+            "text": "I'm sorry. And after I acted all cool back<n>there.\nWe might have to call it a day<n>after all..."
         },
         {
             "name": "Monólogo",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "...Phew. Looks like I should be\nokay if<n>I keep the exercises light."
+            "text": "...Phew. Looks like I should be\nokay if I<n>keep the exercises light."
         },
         {
             "name": "Ines Fujin",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "While monitoring her injury, Ines<n>Fujin\ncompletes a light training<n>session."
+            "text": "While monitoring her injury, Ines Fujin<n>\ncompletes a light training session."
         }
     ]
 }

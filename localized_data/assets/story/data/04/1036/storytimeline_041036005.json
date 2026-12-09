@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "It's been some time since I became<n>Air Shakur's trainer. We haven't had<n>any glaring issues, but I do have one<n>concern."
+            "text": "It's been some time since I became Air<n>Shakur's trainer. We\nhaven't had any<n>glaring issues, but I do have one<n>concern."
         },
         {
             "name": "Air Shakur",
@@ -18,19 +19,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "The two of us haven't gotten any<n>closer."
+            "text": "The two of us haven't gotten any closer."
         },
         {
             "name": "Monólogo",
-            "text": "Even on a good day, Air Shakur's<n>attitude towards me is prickly at best.<n>But I want to do everything I can to<n>support her in the Twinkle Series."
+            "text": "Even on a good day, Air Shakur's<n>attitude towards me is prickly at best.<n>\nBut I want to do everything I can to<n>support her in the Twinkle Series."
         },
         {
             "name": "Monólogo",
-            "text": "And for me to do that, she needs to<n>trust me. Obviously it won't happen<n>all at once, but surely I can build up<n>that trust little by little."
+            "text": "And for me to do that, she needs to<n>trust me. Obviously it won't\nhappen all<n>at once, but surely I can build up that<n>trust little by little."
         },
         {
             "name": "Monólogo",
-            "text": "After asking around, I managed to<n>come up with a few ideas to help us<n>get closer. All that's left is to bring<n>them up to Air Shakur!"
+            "text": "After asking around, I managed to come<n>up with a few ideas to\nhelp us get closer.<n>All that's left is to bring them up to Air<n>Shakur!"
         },
         {
             "name": "Air Shakur",
@@ -42,22 +43,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "It's becoming clear that Air Shakur<n>doesn't want to interact with me<n>outside training-related business.",
+            "text": "It's becoming clear that Air Shakur<n>doesn't want to\ninteract with me outside<n>training-related business.",
             "choice_data_list": [
                 "But I won't give up yet!"
             ]
         },
         {
             "name": "Air Shakur",
-            "text": "So now you want to spend the day<n>together, huh? What's gotten into you<n>recently?",
+            "text": "So now you want to spend the day<n>together,\nhuh? What's gotten into you<n>recently?",
             "choice_data_list": [
-                "I just want us to get to\nknow each other better.",
-                "I just want us to get to\nknow each other better."
+                "I just want us to get to know each other better.",
+                "I just want us to get to know each other better."
             ]
         },
         {
             "name": "Air Shakur",
-            "text": "Not necessary. We only formed a<n>contract because I needed a trainer<n>for my debut.",
+            "text": "Not necessary. We only formed a<n>contract\nbecause I needed a trainer for<n>my debut.",
             "choice_data_list": [
                 "But I'll let you pick the place!",
                 "But I'll let you pick the place!"
@@ -65,11 +66,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "We don't even have to talk. All I can<n>hope is that this time together will<n>help her trust me just a little more.<n>Once I explain my intentions to her..."
+            "text": "We don't even have to talk. All I can<n>hope is that this time together will\nhelp<n>her trust me just a little more. Once I<n>explain my intentions to her..."
         },
         {
             "name": "Monólogo",
-            "text": "We don't even have to talk. All I can<n>hope is that this time together will<n>help her trust me just a little more.<n>Once I explain my intentions to her..."
+            "text": "We don't even have to talk. All I can<n>hope is that this time together will\nhelp<n>her trust me just a little more. Once I<n>explain my intentions to her..."
         },
         {
             "name": "Air Shakur",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "All right, fine. Guess I'll just <i>waste</i> a<n>day with this then... You said I could<n>pick the place, right?"
+            "text": "All right, fine. Guess I'll just <i>waste</i> a day<n>with this\nthen... You said I could pick the<n>place, right?"
         },
         {
             "name": "Monólogo",
@@ -88,15 +89,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "One with only single booths at that.<n>Our booths aren't even next to each<n>other... But I did promise she could<n>pick, and I won't go back on my<n>word."
+            "text": "One with only single booths at that. Our<n>booths\naren't even next to each other...<n>But I did promise\nshe could pick, and I<n>won't go back on my word."
         },
         {
             "name": "Monólogo",
-            "text": "But I also don't know when our next<n>outing will be, if ever... So I have to<n>make this work!"
+            "text": "But I also don't know when our next<n>outing\nwill be, if ever... So I have to<n>make this work!"
         },
         {
             "name": "Air Shakur",
-            "text": "What now? This better be good, or<n>I'm kicking you out.",
+            "text": "What now? This better be good, or I'm<n>kicking you out.",
             "choice_data_list": [
                 "Are you hungry?",
                 "Are you hungry?"
@@ -104,7 +105,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "...No, I'm not hungry, nor do I think I<n>will be.",
+            "text": "...No, I'm not hungry, nor do I think I will<n>be.",
             "choice_data_list": [
                 "But it's almost lunchtime..."
             ]
@@ -122,11 +123,11 @@
         },
         {
             "name": "Air Shakur",
-            "text": "All right, if you really wanna be<n>friends or whatever, give me. Some<n>damn. SPACE!"
+            "text": "All right, if you really wanna be friends<n>or\nwhatever, give me. Some damn.<n>SPACE!"
         },
         {
             "name": "Cafe Staff A",
-            "text": "Excuse me, miss, could we speak for<n>a moment?"
+            "text": "Excuse me, miss, could we speak for a<n>moment?"
         },
         {
             "name": "Air Shakur",
@@ -141,15 +142,15 @@
         },
         {
             "name": "Air Shakur",
-            "text": "...Lots of trainers have business-like<n>arrangements with their trainees. And<n>it's not like their race results suffer<n>from that lack of a personal<n>relationship."
+            "text": "...Lots of trainers have business-like<n>arrangements\nwith their trainees. And<n>it's not like their race results\nsuffer from<n>that lack of a personal relationship."
         },
         {
             "name": "Air Shakur",
-            "text": "I'm sure you're aware of that fact<n>too. So I can think of only one reason<n>you'd keep up this stupidity."
+            "text": "I'm sure you're aware of that fact too. So<n>I can think\nof only one reason you'd<n>keep up this stupidity."
         },
         {
             "name": "Air Shakur",
-            "text": "You must believe that us being all<n>buddy-buddy would be good for me.<n>Seeing the loner avoid making friends<n>makes you sad, right?"
+            "text": "You must believe that us being all<n>buddy-buddy would be good for\nme.<n>Seeing the loner avoid making friends<n>makes you sad, right?"
         },
         {
             "name": "Air Shakur",
@@ -157,21 +158,21 @@
         },
         {
             "name": "Air Shakur",
-            "text": "The only partner I need is my PC. So<n>quit inviting me out. Got it?",
+            "text": "The only partner I need is my PC. So quit<n>inviting me out. Got it?",
             "choice_data_list": [
                 "...I make no promises."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Air Shakur doesn't see the need to<n>build relationships with people. I<n>understand that. After all, she made it<n>this far on her own, with only her<n>numbers to guide her.",
+            "text": "Air Shakur doesn't see the need to build<n>relationships\nwith people. I understand<n>that. After all, she made it\nthis far on her<n>own, with only her numbers to guide her.",
             "choice_data_list": [
                 "(But...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "What will happen when she<n>encounters a problem she <i>can't</i><n>solve on her own? I want to prepare<n>for that possibility.",
+            "text": "What will happen when she encounters a<n>problem she <i>can't</i>\nsolve on her own? I<n>want to prepare for that possibility.",
             "choice_data_list": [
                 "I won't give up that easy."
             ]
@@ -182,7 +183,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "As always, you make no sense.<n>Wouldn't it be easier to just do as I<n>say?"
+            "text": "As always, you make no sense. Wouldn't<n>it be easier to just do as I say?"
         },
         {
             "name": "Air Shakur",

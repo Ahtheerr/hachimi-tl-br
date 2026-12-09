@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tokai Teio",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Vou ficar bem colocada desta vez.<n>\nQuer dizer, vou até chegar em<n>primeiro!"
+            "text": "Vou ficar bem colocada desta vez.\nQuer<n>dizer, vou até chegar em primeiro!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Digo, pra mim é fichinha.\nVocê<n>também acha, né?",
+            "text": "Digo, pra mim é fichinha.\nVocê também<n>acha, né?",
             "choice_data_list": [
                 "Sim.",
                 "Sim."
@@ -34,7 +35,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Boa. É isso que eu gosto\nde ouvir,<n>Treinador!"
+            "text": "Boa. É isso que eu gosto de ouvir,<n>Treinador!"
         },
         {
             "name": "Tokai Teio",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Cheia de energia, Tokai\nTeio segue<n>para a pista."
+            "text": "Cheia de energia, Tokai Teio segue para<n>a pista."
         }
     ]
 }

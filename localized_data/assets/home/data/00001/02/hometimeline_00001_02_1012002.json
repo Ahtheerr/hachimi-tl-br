@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Brian",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Ah, sim, gosto bastante... Mas\npor<n>que essa pergunta do nada?"
+            "text": "Ah, sim, gosto bastante... Mas\npor que<n>essa pergunta do nada?"
         },
         {
             "name": "Narita Brian",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "...Você deveria comer\nbem no seu<n>aniversário."
+            "text": "...Você deveria comer bem no seu<n>aniversário."
         },
         {
             "name": "Hishi Amazon",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Como eu disse, hoje é seu<n>aniversário.\nEntão pretendo servir a<n>você a\ncomida mais gostosa que<n>conheço."
+            "text": "Como eu disse, hoje é seu aniversário.<n>\nEntão pretendo servir a você a\ncomida<n>mais gostosa que conheço."
         },
         {
             "name": "Hishi Amazon",
-            "text": "Ah! Ahahaha, você tá falando do<n>curry\nda Hayahide? Bem, sua<n>explicação\nfoi bem malfeita, mas às<n>vezes\nvocê consegue ser um amor,<n>hein?"
+            "text": "Ah! Ahahaha, você tá falando do curry<n>\nda Hayahide? Bem, sua explicação\nfoi<n>bem malfeita, mas às vezes\nvocê<n>consegue ser um amor, hein?"
         },
         {
             "name": "Narita Brian",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Ei, eu não disse isso. Vamos\nprocurar<n>sua irmã e pedir para\nela preparar um<n>curry pra mim?"
+            "text": "Ei, eu não disse isso. Vamos procurar<n>sua irmã\ne pedir para ela preparar um<n>curry pra mim?"
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,14 +19,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "A falta de sinceridade dela é<n>escancarada.\nIsso com certeza<n>significa que...",
+            "text": "A falta de sinceridade dela é<n>escancarada.\nIsso com certeza significa<n>que...",
             "choice_data_list": [
                 "Então você tava planejando matar o treino?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Lógico que não, claro\nque eu nunca<n>faria isso!"
+            "text": "Lógico que não, claro que eu nunca<n>faria isso!"
         },
         {
             "name": "Seiun Sky",
@@ -53,11 +54,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "A luz do sol pode parecer sempre a<n>mesma,\nmas a verdade é que é<n>diferente a cada dia."
+            "text": "A luz do sol pode parecer sempre a<n>mesma,\nmas a verdade é que é diferente<n>a cada dia."
         },
         {
             "name": "Seiun Sky",
-            "text": "Cada raio é único como um floco de<n>neve. Nós\nsó temos um momento<n>para aproveitar cada um."
+            "text": "Cada raio é único como um floco de<n>neve. Nós\nsó temos um momento para<n>aproveitar cada um."
         },
         {
             "name": "Seiun Sky",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Mas, sabe, a gente pode tirar alguma<n>\ncoisa boa de um descansozinho...<n>\nquem sabe... É, provável que não, né?",
+            "text": "Mas, sabe, a gente pode tirar alguma<n>\ncoisa boa de um descansozinho...\nquem<n>sabe... É, provável que não, né?",
             "choice_data_list": [
                 "Provável que não...",
                 "Provável que não..."
@@ -81,7 +82,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se eu forçar, isso com certeza\nvai<n>afetar a motivação dela... Não\ntem<n>como a gente treinar assim."
+            "text": "Se eu forçar, isso com certeza vai\nafetar<n>a motivação dela... Não\ntem como a<n>gente treinar assim."
         },
         {
             "name": "Monólogo",
@@ -101,14 +102,14 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "De jeito nenhum! Eu quero cochilar<n>\nnum pedaço de grama bem macio!",
+            "text": "De jeito nenhum! Eu quero cochilar\nnum<n>pedaço de grama bem macio!",
             "choice_data_list": [
                 "Mas desabar de exaustão na\ngrama ia ser tão gostoso quanto!"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Urgh, então você não vai\ndesistir?<n>Então eu acho que..."
+            "text": "Urgh, então você não vai\ndesistir? Então<n>eu acho que..."
         },
         {
             "name": "Seiun Sky",
@@ -131,7 +132,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Que desabar de exaustão na\ngrama ia<n>ser gostoso. Então\neu corri com tudo<n>que tinha..."
+            "text": "Que desabar de exaustão na grama ia<n>ser\ngostoso. Então eu corri com tudo<n>que tinha..."
         },
         {
             "name": "Monólogo",
@@ -139,18 +140,18 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Agora eu vou deitar aqui e você\nnão<n>pode me impedir! Ahhh... Na\nverdade<n>é bem gostoso mesmo. ♪"
+            "text": "Agora eu vou deitar aqui e você\nnão<n>pode me impedir! Ahhh... Na\nverdade é<n>bem gostoso mesmo. ♪"
         },
         {
             "name": "Seiun Sky",
-            "text": "Acho que escutar você vale a pena<n>às vezes.",
+            "text": "Acho que escutar você vale a pena às<n>vezes.",
             "choice_data_list": [
                 "(Às vezes?)"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Ei, o que você tá fazendo\naí de pé?<n>Vem deitar logo!",
+            "text": "Ei, o que você tá fazendo\naí de pé? Vem<n>deitar logo!",
             "choice_data_list": [
                 "Você quer que eu descanse também?",
                 "Você quer que eu descanse também?"
@@ -158,7 +159,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "É, ninguém tá vendo. Só escorrega<n>pra cá!"
+            "text": "É, ninguém tá vendo. Só escorrega pra<n>cá!"
         },
         {
             "name": "Monólogo",
@@ -177,19 +178,19 @@
         },
         {
             "name": "Estudantes",
-            "text": "Oiiii! Um super sanduíche de<n>\nmenchi-katsu recheadão pooooor<n>favor!"
+            "text": "Oiiii! Um super sanduíche de<n>\nmenchi-katsu recheadão pooooor favor!"
         },
         {
             "name": "Seiun Sky",
-            "text": "Agora é a hora que aquela loja<n>termina\nde fazer o super popular<n>sanduíche\n\"recheadão\" de<n>menchi-katsu.\nCada um pesa um<n>quilo inteiro."
+            "text": "Agora é a hora que aquela loja termina<n>de fazer\no super popular sanduíche<n>\"recheadão\" de\nmenchi-katsu. Cada um<n>pesa um quilo inteiro."
         },
         {
             "name": "Seiun Sky",
-            "text": "Tudo o que eu tenho que fazer é me<n>\ninfiltrar na multidão faminta. Não tem<n>\ncomo o Treinador conseguir passar<n>\npor todo mundo. Aí... Eu venço. ☆"
+            "text": "Tudo o que eu tenho que fazer é me<n>\ninfiltrar na multidão faminta. Não tem<n>\ncomo o Treinador conseguir passar\npor<n>todo mundo. Aí... Eu venço. ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Bem na hora em que me dou conta<n>de que\nela está prestes a fugir, me<n>vem uma ideia.",
+            "text": "Bem na hora em que me dou conta de<n>que\nela está prestes a fugir, me vem uma<n>ideia.",
             "choice_data_list": [
                 "A Sky falou que não quer o seu super\nsanduíche de menchi-katsu recheadão!"
             ]
@@ -204,11 +205,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Usando a galera contra mim?! Ngh...<n>Eu\nnão tenho força pra segurar todo<n>mundo!"
+            "text": "Usando a galera contra mim?! Ngh... Eu<n>\nnão tenho força pra segurar todo<n>mundo!"
         },
         {
             "name": "Seiun Sky",
-            "text": "Tenho que achar uma saída rápido.<n>\nSe eu conseguir dar o fora antes que<n>\nalguém entenda o que tá<n>acontecendo...",
+            "text": "Tenho que achar uma saída rápido.\nSe<n>eu conseguir dar o fora antes que<n>\nalguém entenda o que tá acontecendo...",
             "choice_data_list": [
                 "Por aqui, Sky!",
                 "Por aqui, Sky!"
@@ -216,15 +217,15 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Já tô em maus lençóis! O que eu<n>faço?!"
+            "text": "Já tô em maus lençóis! O que eu faço?!"
         },
         {
             "name": "Seiun Sky",
-            "text": "<i>Arf... Arf...</i> Ugh, que\nestrategista de<n>mão cheia."
+            "text": "<i>Arf... Arf...</i> Ugh, que estrategista de mão<n>cheia."
         },
         {
             "name": "Monólogo",
-            "text": "Eu consigo deter a Seiun Sky, mas<n>\nagora ela parece estar desanimada."
+            "text": "Eu consigo deter a Seiun Sky, mas\nagora<n>ela parece estar desanimada."
         },
         {
             "name": "Seiun Sky",
@@ -232,7 +233,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Pera, de jeito nenhum. Cê deve tá<n>\ncom alguma segundas intenções.",
+            "text": "Pera, de jeito nenhum. Cê deve tá\ncom<n>alguma segundas intenções.",
             "choice_data_list": [
                 "Às vezes a gente só tem que\ndescansar o quanto quisermos."
             ]
@@ -255,7 +256,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Aham. Bom, eu tenho usado esse<n>lugar de\nvez em quando desde antes<n>de ser seu."
+            "text": "Aham. Bom, eu tenho usado esse lugar<n>de\nvez em quando desde antes de ser<n>seu."
         },
         {
             "name": "Seiun Sky",
@@ -270,14 +271,14 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Você sabe que eu não fico jogando<n>\nesses elogios pra qualquer lugar por<n>aí.",
+            "text": "Você sabe que eu não fico jogando<n>\nesses elogios pra qualquer lugar por aí.",
             "choice_data_list": [
                 "É tão incrível assim?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Aham. É isso aí. Bom, te\nvejo quando<n>eu acordar."
+            "text": "Aham. É isso aí. Bom, te\nvejo quando eu<n>acordar."
         },
         {
             "name": "Seiun Sky",
@@ -285,7 +286,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois, eu arrasto o sofá do meu<n>quarto de\nmansinho para que ele<n>pegue sol. Dessa\nforma, a Seiun Sky<n>feliz e dorminhoca pode\ndescansar<n>sob seus confortáveis raios."
+            "text": "Depois, eu arrasto o sofá do meu quarto<n>\nde mansinho para que ele pegue sol.<n>Dessa\nforma, a Seiun Sky feliz e<n>dorminhoca pode\ndescansar sob seus<n>confortáveis raios."
         },
         {
             "name": "Seiun Sky",
@@ -309,18 +310,18 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Sério? Bom, acho que podemos<n>\nrelaxar por aqui hoje."
+            "text": "Sério? Bom, acho que\npodemos relaxar<n>por aqui hoje."
         },
         {
             "name": "Seiun Sky",
-            "text": "E depois disso, bem...\neu corro pra<n>outro lugar.",
+            "text": "E depois disso, bem... eu corro pra outro<n>lugar.",
             "choice_data_list": [
                 "Como?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Nunca se sabe, podem ter alguns<n>\nlugares que eu ainda não te mostrei.",
+            "text": "Nunca se sabe, podem ter alguns\nlugares<n>que eu ainda não te mostrei.",
             "choice_data_list": [
                 "Isso tudo foi parte de algum plano seu?!"
             ]
@@ -335,11 +336,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Pronto pra vir me procurar? Vou ficar<n>\nte esperando! ☆ Hehe, brincadeirinha!"
+            "text": "Pronto pra vir me procurar? Vou ficar\nte<n>esperando! ☆ Hehe, brincadeirinha!"
         },
         {
             "name": "Monólogo",
-            "text": "A Seiun Sky parece totalmente<n>\ncomprometida com o seu estilo\nde<n>vida de matar os treinos."
+            "text": "A Seiun Sky parece totalmente<n>comprometida\ncom o seu estilo de vida<n>de matar os treinos."
         },
         {
             "name": "Seiun Sky",
@@ -351,7 +352,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Você não tem medo de que eu tente<n>\nte enganar e continue matando\no<n>treino pra todo o sempre?",
+            "text": "Você não tem medo de que eu tente te<n>enganar\ne continue matando o treino<n>pra todo o sempre?",
             "choice_data_list": [
                 "Você não vai."
             ]
@@ -369,14 +370,14 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Você sabe que quando fala\nesse tipo<n>de coisa, me dá\nvontade de fazer o<n>contrário, né?",
+            "text": "Você sabe que quando fala esse tipo de<n>coisa,\nme dá vontade de fazer o<n>contrário, né?",
             "choice_data_list": [
                 "Hã?!"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Mas como você tá sendo tão sincero,<n>\neu não posso fazer isso contigo."
+            "text": "Mas como você tá sendo tão sincero,\neu<n>não posso fazer isso contigo."
         },
         {
             "name": "Seiun Sky",
@@ -384,7 +385,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, entre os seus descansos<n>\nperiódicos, a Seiun Sky se esforça<n>muito\ndurante as sessões de<n>treinamento."
+            "text": "E assim, entre os seus descansos<n>\nperiódicos, a Seiun Sky se esforça muito<n>\ndurante as sessões de treinamento."
         }
     ]
 }

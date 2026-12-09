@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,13 +7,13 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "I wonder if the tea party idea was a<n>\nlittle too formal? Maybe we<n>should've\ngone with something more<n>casual."
+            "text": "I wonder if the tea party idea was a\nlittle<n>too formal? Maybe we should've\ngone<n>with something more casual."
         },
         {
             "name": "Satono Diamond",
-            "text": "Do you think so? What kind of\ncasual<n>gathering do you think the<n>\nmaintenance staff would enjoy?",
+            "text": "Do you think so? What kind of casual<n>gathering\ndo you think the maintenance<n>staff would enjoy?",
             "choice_data_list": [
-                "Is this about the thing you were\ndiscussing the other day?"
+                "Is this about the thing you\nwere discussing the other day?"
             ]
         },
         {
@@ -21,26 +22,26 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Indeed. You see, we tried inviting all<n>\nthe staff to join us for a tea party,<n>but..."
+            "text": "Indeed. You see, we tried inviting all\nthe<n>staff to join us for a tea party, but..."
         },
         {
             "name": "Track Maintenance Staff",
-            "text": "A thank-you tea party? Aw, I'm<n>\ntouched, but you don't have\nto do<n>anything like that for me!"
+            "text": "A thank-you tea party? Aw, I'm touched,<n>but\nyou don't have to do anything like<n>that for me!"
         },
         {
             "name": "Track Maintenance Staff",
-            "text": "Maintaining the track is my job. So<n>\nlong as you all can run free of<n>concern,\nthat's more than enough for<n>me!"
+            "text": "Maintaining the track is my job. So\nlong<n>as you all can run free of concern,\nthat's<n>more than enough for me!"
         },
         {
             "name": "Dorm Housemother",
-            "text": "Instead of worrying about us,\njust<n>make sure to eat and sleep\nproperly<n>so you can stay healthy!"
+            "text": "Instead of worrying about us, just make<n>sure to\neat and sleep properly so you<n>can stay healthy!"
         },
         {
             "name": "Satono Diamond",
             "text": "They all turned us down...",
             "choice_data_list": [
-                "So you're thinking of an\nalternative idea now?",
-                "So you're thinking of an\nalternative idea now?"
+                "So you're thinking of an alternative idea now?",
+                "So you're thinking of an alternative idea now?"
             ]
         },
         {
@@ -53,11 +54,11 @@
         },
         {
             "name": "Special Week",
-            "text": "She said it was a thank-you\ngift!<n>She's out on a trip, so she\nasked me<n>to give it to you instead."
+            "text": "She said it was a thank-you gift! She's<n>out on a\ntrip, so she asked me to give it<n>to you instead."
         },
         {
             "name": "Special Week",
-            "text": "She was really happy when you<n>cheered her\non! It gave her the extra<n>boost she needed!"
+            "text": "She was really happy when you cheered<n>her\non! It gave her the extra boost she<n>needed!"
         },
         {
             "name": "Satono Diamond",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "She really didn't have\nto go out of her<n>way to—"
+            "text": "She really didn't have to go out of her<n>way to—"
         },
         {
             "name": "Satono Diamond",
@@ -88,27 +89,27 @@
         },
         {
             "name": "Track Maintenance Staff",
-            "text": "A thank-you tea party? Aw, I'm<n>\ntouched, but you don't have\nto do<n>anything like that for me!"
+            "text": "A thank-you tea party? Aw, I'm touched,<n>but\nyou don't have to do anything like<n>that for me!"
         },
         {
             "name": "Dorm Housemother",
-            "text": "Instead of worrying about us,\njust<n>make sure to eat and sleep\nproperly<n>so you can stay healthy!"
+            "text": "Instead of worrying about us, just make<n>sure to\neat and sleep properly so you<n>can stay healthy!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Could it be the staff felt the same<n>way?"
+            "text": "Could it be the staff felt the same way?"
         },
         {
             "name": "Satono Diamond",
-            "text": "Yes, I see now. They aren't<n>supporting\nus because they want<n>compensation."
+            "text": "Yes, I see now. They aren't supporting\nus<n>because they want compensation."
         },
         {
             "name": "Satono Diamond",
-            "text": "They do so because they wish\nfor us<n>to fulfill our dreams."
+            "text": "They do so because they wish\nfor us to<n>fulfill our dreams."
         },
         {
             "name": "Satono Diamond",
-            "text": "...So words and gifts aren't the\nright<n>way to show our gratitude."
+            "text": "...So words and gifts aren't the\nright way<n>to show our gratitude."
         },
         {
             "name": "Satono Diamond",
@@ -128,11 +129,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Hehe. All right, then. Lend me your<n>ears!"
+            "text": "Hehe. All right, then. Lend me your ears!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Understood! I'll help prepare<n>everything\nand let everyone know,<n>then. ♪"
+            "text": "Understood! I'll help prepare everything<n>\nand let everyone know, then. ♪"
         },
         {
             "name": "Dia and Kitasan",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Special Week",
-            "text": "And that's why we'd love to have<n>your help!"
+            "text": "And that's why we'd love to have your<n>help!"
         },
         {
             "name": "Hishi Amazon",
@@ -148,11 +149,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "We'll have to give our all to make this<n>\nan event to remember! Let's pour\nour<n>very hearts and souls into this!"
+            "text": "We'll have to give our all to make\nthis<n>an event to remember! Let's pour\nour<n>very hearts and souls into this!"
         },
         {
             "name": "Umamusume",
-            "text": "Excuse us! We couldn't help<n>overhearing, but\nwell... Is there<n>anything we can do to help?"
+            "text": "Excuse us! We couldn't help<n>overhearing, but\nwell... Is there anything<n>we can do to help?"
         },
         {
             "name": "Monólogo",

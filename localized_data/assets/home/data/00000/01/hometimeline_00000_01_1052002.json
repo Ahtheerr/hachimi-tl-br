@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Sabe de uma coisa? Comprei um\npão<n>de cenoura todinho para você!"
+            "text": "Sabe de uma coisa? Comprei um\npão de<n>cenoura todinho para você!"
         },
         {
             "name": "Haru Urara",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu deixei na minha mesa, então\nse<n>você sentir fome, é só—"
+            "text": "Eu deixei na minha mesa, então\nse você<n>sentir fome, é só—"
         },
         {
             "name": "Haru Urara",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu <i>realmente</i> comprei para você,\nmas<n>estava com uma cara tão boa\nque eu<n>comi sem nem pensar!"
+            "text": "Eu <i>realmente</i> comprei para você,\nmas<n>estava com uma cara tão\nboa que eu<n>comi sem nem pensar!"
         }
     ]
 }

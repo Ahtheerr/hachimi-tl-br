@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "???",
-            "text": "Por favor! Não quero ser um<n>\nincômodo, mas será que não poderia<n>\nme colocar em contato com ela?"
+            "text": "Por favor! Não quero ser um\nincômodo,<n>mas será que não poderia\nme colocar em<n>contato com ela?"
         },
         {
             "name": "Mejiro Ardan",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao voltar para a academia, vejo um<n>\nhomem perseguindo insistentemente<n>\nMejiro Ardan. Ela claramente\nestá<n>incomodada com a situação.",
+            "text": "Ao voltar para a academia, vejo um<n>homem\nperseguindo insistentemente<n>Mejiro Ardan. Ela\nclaramente está<n>incomodada com a situação.",
             "choice_data_list": [
                 "Está tudo bem por aqui?\nDevo chamar a segurança?"
             ]
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Ah, não precisa... Agradeço sua<n>\npreocupação, mas não será<n>necessário."
+            "text": "Ah, não precisa... Agradeço sua<n>\npreocupação, mas não será necessário."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Este senhor é editor de uma revista.<n>\nPelo visto, minha irmã mais velha\nlhe<n>causou alguns problemas.",
+            "text": "Este senhor é editor de uma revista.\nPelo<n>visto, minha irmã mais velha\nlhe causou<n>alguns problemas.",
             "choice_data_list": [
                 "Sua irmã mais velha?"
             ]
@@ -32,11 +33,11 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é<n>bom e belo neste mundo."
+            "text": "Essa pintura retrata apenas a\nvisão<n>superficial do artista sobre\no que é bom<n>e belo neste mundo."
         },
         {
             "name": "Monólogo",
-            "text": "Seu olhar arrepiante volta à minha<n>mente.\nA princípio, achei que seus<n>olhos pareciam\nlindos fragmentos de<n>gelo cintilante, mas,\npensando melhor,<n>eles se parecem mais com..."
+            "text": "Seu olhar arrepiante volta à minha<n>mente.\nA princípio, achei que seus olhos<n>pareciam\nlindos fragmentos de gelo<n>cintilante, mas,\npensando melhor, eles<n>se parecem mais com..."
         },
         {
             "name": "Mejiro Ardan",
@@ -55,14 +56,14 @@
         },
         {
             "name": "Editor de Revista",
-            "text": "Desde então, não consigo mais entrar<n>em\ncontato com ela... Vir até esta<n>academia\nfoi meu último recurso, e<n>tive a sorte de\nencontrar sua irmã<n>mais nova por aqui!",
+            "text": "Desde então, não consigo mais entrar<n>em\ncontato com ela... Vir até esta<n>academia\nfoi meu último recurso, e tive<n>a sorte de\nencontrar sua irmã mais nova<n>por aqui!",
             "choice_data_list": [
                 "Entendi..."
             ]
         },
         {
             "name": "Editor de Revista",
-            "text": "<i>Snif...</i> O que será que a fez mudar de<n>\nideia tão de repente? Ouvi dizer que<n>\nela era do tipo imprevisível, mas não<n>\nimaginava que fosse <i>tão</i> volúvel!"
+            "text": "<i>Snif...</i> O que será que a fez mudar\nde<n>ideia tão de repente? Ouvi dizer\nque ela<n>era do tipo imprevisível, mas\nnão<n>imaginava que fosse <i>tão</i> volúvel!"
         },
         {
             "name": "Mejiro Ardan",
@@ -70,15 +71,15 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Como você disse, Ramonu é mesmo<n>\nimprevisível, mas não é do tipo que<n>\nvolta atrás numa promessa sem<n>motivo."
+            "text": "Como você disse, Ramonu é mesmo<n>\nimprevisível, mas não é do tipo que<n>\nvolta atrás numa promessa sem motivo."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Não quero ser intrometida, mas<n>poderia me\ndizer se houve algo no<n>ensaio fotográfico\nque talvez tenha<n>desagradado a ela?"
+            "text": "Não quero ser intrometida, mas poderia<n>me\ndizer se houve algo no ensaio<n>fotográfico\nque talvez tenha<n>desagradado a ela?"
         },
         {
             "name": "Editor de Revista",
-            "text": "Bem... O tema gira em torno de\njoias,<n>e Ramonu seria uma delas.",
+            "text": "Bem... O tema gira em torno de\njoias, e<n>Ramonu seria uma delas.",
             "choice_data_list": [
                 "Joias..."
             ]
@@ -89,14 +90,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "De certa forma, ela realmente lembra<n>uma\njoia. Mas, depois de vê-la diante<n>daquela\npintura na galeria, percebi<n>que ela não é\napenas uma pedra<n>preciosa a ser admirada.",
+            "text": "De certa forma, ela realmente lembra<n>uma\njoia. Mas, depois de vê-la diante<n>daquela\npintura na galeria, percebi que<n>ela não é\napenas uma pedra preciosa a<n>ser admirada.",
             "choice_data_list": [
                 "Você explicou a ela o motivo da sua escolha?"
             ]
         },
         {
             "name": "Editor de Revista",
-            "text": "Eu disse que era porque ela é como<n>uma pedra\npreciosa... Acha que foi<n>um motivo ruim?"
+            "text": "Eu disse que era porque ela é como uma<n>pedra\npreciosa... Acha que foi um<n>motivo ruim?"
         },
         {
             "name": "Mejiro Ardan",
@@ -104,15 +105,15 @@
         },
         {
             "name": "Editor de Revista",
-            "text": "Eu? Insincero?! Nunca! Quer dizer,<n>esse\nensaio fotográfico é justamente<n>sobre—"
+            "text": "Eu? Insincero?! Nunca! Quer dizer, esse<n>\nensaio fotográfico é justamente sobre—"
         },
         {
             "name": "Monólogo",
-            "text": "Nesse instante, um carro entra pelos<n>portões\nda academia e para em<n>frente ao dormitório.\nQuem sai do<n>veículo é ninguém menos que..."
+            "text": "Nesse instante, um carro entra pelos<n>portões\nda academia e para em frente<n>ao dormitório.\nQuem sai do veículo é<n>ninguém menos que..."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Obrigada. Por hoje, não precisarei<n>\nmais dos seus serviços."
+            "text": "Obrigada. Por hoje, não\nprecisarei mais<n>dos seus serviços."
         },
         {
             "name": "Mejiro Ardan",
@@ -120,7 +121,7 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Ah, Ardan — que bom encontrá-la.<n>Acabei de\nvoltar de uma compra de<n>vários vestidos."
+            "text": "Ah, Ardan — que bom encontrá-la.<n>Acabei\nde voltar de uma compra de<n>vários vestidos."
         },
         {
             "name": "Mejiro Ramonu",
@@ -128,29 +129,29 @@
         },
         {
             "name": "Editor de Revista",
-            "text": "Espere, Ramonu! Eu... Sou um grande<n>\nfã seu! Um verdadeiro devoto, até!<n>Sou\ncompletamente fascinado por<n>você!",
+            "text": "Espere, Ramonu! Eu... Sou um grande\nfã<n>seu! Um verdadeiro devoto, até! Sou<n>\ncompletamente fascinado por você!",
             "choice_data_list": [
                 "...?!"
             ]
         },
         {
             "name": "Editor de Revista",
-            "text": "Fico completamente encantado com<n>sua beleza\nestonteante na pista... Sua<n>corrida gloriosa\nficou gravada para<n>sempre na minha alma."
+            "text": "Fico completamente encantado com sua<n>beleza\nestonteante na pista... Sua<n>corrida gloriosa\nficou gravada para<n>sempre na minha alma."
         },
         {
             "name": "Editor de Revista",
-            "text": "Acredite quando digo que fiquei<n>\nabsolutamente radiante quando meu<n>chefe\naprovou meu projeto com a<n>condição de que\neu conseguisse<n>convencê-la a participar!"
+            "text": "Acredite quando digo que fiquei<n>\nabsolutamente radiante quando meu<n>chefe\naprovou meu projeto com a<n>condição de\nque eu conseguisse<n>convencê-la a participar!"
         },
         {
             "name": "Editor de Revista",
-            "text": "Eu imploro! Por favor, reconsidere!<n>\nQuero que o mundo conheça sua<n>\nbeleza! Se tiver um pouquinho de<n>\ncompaixão, me dê mais uma chance!",
+            "text": "Eu imploro! Por favor, reconsidere!<n>\nQuero que o mundo conheça sua\nbeleza!<n>Se tiver um pouquinho de\ncompaixão,<n>me dê mais uma chance!",
             "choice_data_list": [
                 "(Wow...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Sua declaração apaixonada<n>convenceu\naté a mim. Mejiro Ardan<n>faz um leve\naceno de cabeça em<n>concordância. Com\ncerteza, uma<n>declaração tão sincera será\nsuficiente<n>para fazê-la mudar de ideia!"
+            "text": "Sua declaração apaixonada convenceu<n>\naté a mim. Mejiro Ardan faz um leve<n>\naceno de cabeça em concordância. Com<n>\ncerteza, uma declaração tão sincera<n>será\nsuficiente para fazê-la mudar de<n>ideia!"
         },
         {
             "name": "Mejiro Ramonu",
@@ -169,26 +170,26 @@
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Infelizmente, não me recordo.\nRecebo<n>tantos pedidos de ensaios<n>\nfotográficos e entrevistas."
+            "text": "Infelizmente, não me recordo. Recebo<n>tantos\npedidos de ensaios fotográficos e<n>entrevistas."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Mas esses olhos seus\nme parecem<n>familiares...",
+            "text": "Mas esses olhos seus me parecem<n>familiares...",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Bem, não tenho motivos para recusar,<n>\ndesde que o dia do ensaio não entre<n>\nem conflito com minha agenda."
+            "text": "Bem, não tenho motivos para recusar,<n>\ndesde que o dia do ensaio não entre\nem<n>conflito com minha agenda."
         },
         {
             "name": "Mejiro Ramonu",
-            "text": "Pois bem, tenho alguns acessórios<n>\npara escolher, então vou me retirar."
+            "text": "Pois bem, tenho alguns acessórios\npara<n>escolher, então vou me retirar."
         },
         {
             "name": "Editor de Revista",
-            "text": "...Hã? Ela acabou de aceitar o<n>ensaio?",
+            "text": "...Hã? Ela acabou de aceitar o ensaio?",
             "choice_data_list": [
                 "Parece que sim."
             ]
@@ -206,18 +207,18 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Ah, Ramonu... Como você pode ser<n>\numa feiticeira tão cruel às vezes..."
+            "text": "Ah, Ramonu... Como você pode ser\numa<n>feiticeira tão cruel às vezes..."
         },
         {
             "name": "Monólogo",
-            "text": "Começo a me perguntar se ela não<n>\nrecusou o convite para o ensaio<n>\nfotográfico inicialmente por mero<n>\ncapricho, ainda mais considerando o<n>\nquanto parecia se divertir com nossa<n>\nconversa e ponderações tão<n>cautelosas...",
+            "text": "Começo a me perguntar se ela não<n>recusou o\nconvite para o ensaio<n>fotográfico inicialmente\npor mero<n>capricho, ainda mais considerando\no<n>quanto parecia se divertir com nossa<n>\nconversa e ponderações tão<n>cautelosas...",
             "choice_data_list": [
                 "(Hm... Então acham que ela é\ncomo uma pedra preciosa, é?)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Ramonu, uma Umamusume<n>que\nbrilha tanto quanto uma joia. Não<n>consigo\ndeixar de pensar que sua<n>beleza maravilhosa\nparece ser<n>quase... sobrenatural."
+            "text": "Mejiro Ramonu, uma Umamusume que<n>\nbrilha tanto quanto uma joia. Não<n>\nconsigo deixar de pensar que sua beleza<n>\nmaravilhosa parece ser quase...<n>sobrenatural."
         }
     ]
 }

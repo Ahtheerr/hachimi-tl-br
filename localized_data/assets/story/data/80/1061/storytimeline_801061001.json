@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Ohohoho! Mas que sorte a sua!\n♪<n>Alegre-se, pois eu lhe concedo\na<n>honra de socializar comigo!",
+            "text": "Ohohoho! Mas que sorte a sua! ♪<n>\nAlegre-se, pois eu lhe concedo\na honra<n>de socializar comigo!",
             "choice_data_list": [
                 "Opa. De onde você veio?",
                 "Opa. De onde você veio?"
@@ -22,14 +23,14 @@
         },
         {
             "name": "King Halo",
-            "text": "Nesse caso, o que você prefere?<n>\nCorrer comigo como parceira ou<n>\npraticar a Recomendação da King?\nEu<n>permitirei que você escolha.",
+            "text": "Nesse caso, o que você prefere? Correr<n>comigo\ncomo parceira ou praticar a<n>Recomendação\nda King? Eu permitirei<n>que você escolha.",
             "choice_data_list": [
                 "O que é a \"Recomendação da King\"?"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Bem, é onde você me recomenda por<n>\nminha maravilhosidade brilhante.<n>Você\ndeve me elogiar continuamente<n>por eu\nser uma pessoa de primeira<n>classe."
+            "text": "Bem, é onde você me recomenda por<n>\nminha maravilhosidade brilhante. Você<n>\ndeve me elogiar continuamente por\neu<n>ser uma pessoa de primeira classe."
         },
         {
             "name": "Monólogo",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Correr em parceria com certeza<n>beneficiaria\na <chrname>,<n>mas me preocupa\nque ela não tenha<n>vigor para correr agora.",
+            "text": "Correr em parceria com certeza<n>beneficiaria\na <chrname>, mas<n>me preocupa\nque ela não tenha vigor<n>para correr agora.",
             "choice_data_list": [
                 "Vou escolher a corrida em parceria.",
                 "Vou escolher a prática da\nRecomendação da King."
@@ -45,15 +46,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Ohohoho! Não é uma escolha nada<n>má!"
+            "text": "Ohohoho! Não é uma escolha nada má!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, acabamos correndo\nem<n>parceria com a King Halo."
+            "text": "E assim, acabamos correndo\nem parceria<n>com a King Halo."
         },
         {
             "name": "King Halo",
-            "text": "Muito bem. Hehe, aqui vamos\nnós!<n>Qual é o meu nome?!"
+            "text": "Muito bem. Hehe, aqui vamos\nnós! Qual<n>é o meu nome?!"
         },
         {
             "name": "King Halo",

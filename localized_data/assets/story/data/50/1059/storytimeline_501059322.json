@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, while Mejiro Dober and I<n>\nare having a meeting in my office..."
+            "text": "One day, while Mejiro Dober and I\nare<n>having a meeting in my office..."
         },
         {
-            "text": "Sorry to interrupt. Trainer,\ndo you<n>have a minute?",
+            "text": "Sorry to interrupt. Trainer,\ndo you have<n>a minute?",
             "choice_data_list": [
                 "Yes, of course."
             ]
@@ -16,18 +17,18 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Mejiro Dober, the URA has selected<n>you as\nthe senior-year Goddess!<n>Congratulations!",
+            "text": "Mejiro Dober, the URA has selected you<n>as\nthe senior-year Goddess!<n>Congratulations!",
             "choice_data_list": [
                 "Wow, that's amazing!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "The title of Goddess is awarded to<n>those\nwho run in races like the<n>Hanshin J.F.,\nTriple Tiara, and Queen<n>Elizabeth II Cup."
+            "text": "The title of Goddess is awarded to those<n>\nwho run in races like the Hanshin J.F.,<n>\nTriple Tiara, and Queen Elizabeth II<n>Cup."
         },
         {
             "name": "Monólogo",
-            "text": "The accolade is awarded to one racer<n>in\neach year: junior, classic, and<n>senior.\nIt's a huge honor for Mejiro<n>Dober\nto be selected to represent her<n>year!",
+            "text": "The accolade is awarded to one racer\nin<n>each year: junior, classic, and senior.\nIt's<n>a huge honor for Mejiro Dober\nto be<n>selected to represent her year!",
             "color_text_info_list": [
                 "junior"
             ]
@@ -46,11 +47,11 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Congratulations! ♪ The award<n>ceremony\nis going to be held in a few<n>days, so\ndon't forget to prepare a<n>speech!"
+            "text": "Congratulations! ♪ The award ceremony<n>\nis going to be held in a few days, so<n>\ndon't forget to prepare a speech!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "I'm sure you'll have quite the<n>audience. ♪"
+            "text": "I'm sure you'll have quite the audience.<n>♪"
         },
         {
             "name": "Mejiro Dober",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I couldn't agree more. We\nhave our<n>work cut out for us."
+            "text": "I couldn't agree more. We\nhave our work<n>cut out for us."
         },
         {
             "name": "Monólogo",
-            "text": "The day of the award ceremony<n>\narrives in the blink of an eye."
+            "text": "The day of the award ceremony\narrives<n>in the blink of an eye."
         },
         {
             "name": "Monólogo",
@@ -77,15 +78,15 @@
         },
         {
             "name": "Male Reporter",
-            "text": "She's fully established her new<n>\nidentity, hasn't she? She has the<n>\nbearing of a newly crowned queen."
+            "text": "She's fully established her new\nidentity,<n>hasn't she? She has the\nbearing of a<n>newly crowned queen."
         },
         {
             "name": "Reporter",
-            "text": "She does! I can't even begin to<n>\nguess what great feats she'll be<n>\naccomplishing from here on out."
+            "text": "She does! I can't even begin to guess<n>what great\nfeats she'll be accomplishing<n>from here on out."
         },
         {
             "name": "Director Akikawa",
-            "text": "Behold, a gift! One of your<n>underclassmen\nhas prepared a<n>bouquet of flowers for you!"
+            "text": "Behold, a gift! One of your<n>underclassmen\nhas prepared a bouquet<n>of flowers for you!"
         },
         {
             "name": "Younger Student",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Younger Student",
-            "text": "I'm training really, really hard\nso I can<n>be just like you!"
+            "text": "I'm training really, really\nhard so I can be<n>just like you!"
         },
         {
             "name": "Mejiro Dober",
@@ -129,7 +130,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "You have your own light inside<n>\nyourself. Keep working hard, but work<n>\nhard as yourself and nobody else."
+            "text": "You have your own light inside\nyourself.<n>Keep working hard, but work\nhard as<n>yourself and nobody else."
         },
         {
             "name": "Mejiro Dober",
@@ -149,11 +150,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "W-well, it's certainly not me! It's<n>just..."
+            "text": "W-well, it's certainly not me! It's just..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Oops, am I smiling? I didn't\nrealize.<n>But I am happy. After all..."
+            "text": "Oops, am I smiling? I didn't\nrealize. But I<n>am happy. After all..."
         },
         {
             "name": "Mejiro Dober",
@@ -169,7 +170,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's incredible<n>accomplishments\nare evident to<n>everyone as the\naward ceremony<n>comes to an end!"
+            "text": "Mejiro Dober's incredible<n>accomplishments\nare evident to<n>everyone as the\naward ceremony comes<n>to an end!"
         }
     ]
 }

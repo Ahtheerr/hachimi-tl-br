@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "O dia em que damos chocolates como<n>forma\nde demonstrar carinho e<n>gratidão! Eu também\nsegui a tradição<n>e preparei estes para você!"
+            "text": "O dia em que damos chocolates como<n>forma\nde demonstrar carinho e gratidão!<n>Eu também\nsegui a tradição e preparei<n>estes para você!"
         },
         {
             "name": "Agnes Tachyon",
@@ -37,9 +38,9 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Eu me esforcei bastante\npara fazer<n>esses chocolates.",
+            "text": "Eu me esforcei bastante\npara fazer esses<n>chocolates.",
             "choice_data_list": [
-                "(Talvez... ela realmente não\nesteja tramando nada!)"
+                "(Talvez... ela realmente\nnão esteja tramando nada!)"
             ]
         },
         {
@@ -48,7 +49,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O chocolate derrete na minha boca<n>com\numa textura cremosa e<n>aveludada,\nrevelando um sabor<n>deliciosamente\ndoce, mas nada<n>enjoativo.",
+            "text": "O chocolate derrete na minha boca com<n>uma\ntextura cremosa e aveludada,<n>revelando um\nsabor deliciosamente<n>doce, mas nada enjoativo.",
             "choice_data_list": [
                 "Está absolutamente delicioso!"
             ]
@@ -59,11 +60,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Mas deixe isso pra lá. Com\nlicença<n>por um instante."
+            "text": "Mas deixe isso pra lá. Com\nlicença por<n>um instante."
         },
         {
             "name": "Monólogo",
-            "text": "Agnes Tachyon se aproxima\ne chega<n>bem pertinho de mim."
+            "text": "Agnes Tachyon se aproxima e\nchega<n>bem pertinho de mim."
         },
         {
             "name": "Agnes Tachyon",
@@ -78,14 +79,14 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Excelente, exatamente o que\neu<n>queria! Foi um sucesso!",
+            "text": "Excelente, exatamente o que\neu queria!<n>Foi um sucesso!",
             "choice_data_list": [
                 "O quê foi?!"
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Não se preocupe com isso!\nConsegui<n>os resultados que queria!\nObrigada<n>pela colaboração, cobaia!"
+            "text": "Não se preocupe com isso!\nConsegui os<n>resultados que queria!\nObrigada pela<n>colaboração, cobaia!"
         },
         {
             "name": "Monólogo",
@@ -101,30 +102,30 @@
         },
         {
             "name": "Umamusume B",
-            "text": "É mesmo! Será que é chocolate de<n>Dia\nde São Valentim? Que cheirinho<n>doce..."
+            "text": "É mesmo! Será que é chocolate de Dia<n>\nde São Valentim? Que cheirinho doce..."
         },
         {
             "name": "Monólogo",
-            "text": "Não demora para eu perceber que<n>meu\ncorpo começou a cheirar a<n>chocolate."
+            "text": "Não demora para eu perceber que meu<n>\ncorpo começou a cheirar a chocolate."
         },
         {
             "name": "Monólogo",
-            "text": "Sinto o sabor adocicado se<n>espalhando pela\nminha boca. Um<n>gosto intenso de chocolate...\nNão, de...<n>carne de porco... e alho...",
+            "text": "Sinto o sabor adocicado se espalhando<n>pela\nminha boca. Um gosto intenso de<n>chocolate...\nNão, de... carne de porco...<n>e alho...",
             "choice_data_list": [
                 "...Espera! Por que isso tem gosto\nde tigela de carne de porco?!"
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "É algo chamado alitiamina, que\né<n>ótimo para aliviar o cansaço."
+            "text": "É algo chamado alitiamina, que\né ótimo<n>para aliviar o cansaço."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Resumindo, combinei ingredientes<n>ricos\nem vitamina B1 e alicina e<n>comprimi tudo\nno chocolate que você<n>comeu mais cedo."
+            "text": "Resumindo, combinei ingredientes ricos<n>\nem vitamina B1 e alicina e comprimi<n>tudo\nno chocolate que você comeu mais<n>cedo."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Fiz isso pensando no seu cansaço. O<n>\nchocolate também tem um efeito<n>calmante\nque ajuda a reduzir a<n>ansiedade, mas\nacaba elevando os<n>níveis de açúcar\nno sangue como<n>efeito colateral."
+            "text": "Fiz isso pensando no seu cansaço. O<n>\nchocolate também tem um efeito<n>calmante\nque ajuda a reduzir a<n>ansiedade, mas\nacaba elevando os<n>níveis de açúcar\nno sangue como efeito<n>colateral."
         },
         {
             "name": "Agnes Tachyon",
@@ -135,7 +136,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah, ótimo! Fico feliz em ouvir isso! É<n>que\nnão fiz nenhum teste de sabor,<n>sabe?"
+            "text": "Ah, ótimo! Fico feliz em ouvir isso! É que<n>\nnão fiz nenhum teste de sabor, sabe?"
         },
         {
             "name": "Agnes Tachyon",
@@ -143,26 +144,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto começa a falar, ela pega<n>um\npedaço do chocolate com sabor<n>de tigela\nde carne de porco e o joga<n>na boca."
+            "text": "Enquanto começa a falar, ela pega um<n>\npedaço do chocolate com sabor de<n>tigela\nde carne de porco e o joga na<n>boca."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hmm? Que interessante. A\ndiferença<n>entre a aparência externa\ne o<n>conteúdo real é enorme."
+            "text": "Hmm? Que interessante. A diferença<n>entre a\naparência externa e o conteúdo<n>real é enorme."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você pensa que está comendo<n>\nchocolate, mas acaba sentindo os<n>\nsabores complexos de uma tigela de<n>\ncarne de porco... Que traição horrível."
+            "text": "Você pensa que está comendo<n>chocolate, mas\nacaba sentindo os<n>sabores complexos de uma\ntigela de<n>carne de porco... Que traição horrível."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "De repente, fiquei com vontade de<n>\ncomer doces. Muito bem, você aí!<n>Faça\nalguma coisa pra mim agora<n>mesmo.",
+            "text": "De repente, fiquei com vontade de<n>\ncomer doces. Muito bem, você aí! Faça<n>\nalguma coisa pra mim agora mesmo.",
             "choice_data_list": [
                 "Agora mesmo?!"
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Vamos, anda, anda! Quero comer<n>doces de\nverdade! Quero uma<n>sobremesa, e é pra já!"
+            "text": "Vamos, anda, anda! Quero comer doces<n>de\nverdade! Quero uma sobremesa, e é<n>pra já!"
         },
         {
             "name": "Agnes Tachyon",
@@ -170,19 +171,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "A pedido dela, vou até a cozinha e<n>\ncomeço a preparar alguns doces."
+            "text": "A pedido dela, vou até a cozinha\ne<n>começo a preparar alguns doces."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de algum tempo, o\naroma de<n>biscoitos de chocolate<n>\nrecém-assados toma conta da<n>cozinha."
+            "text": "Depois de algum tempo, o\naroma de<n>biscoitos de chocolate\nrecém-assados<n>toma conta da cozinha."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Uau! Parecem deliciosos! Meus<n>parabéns\npelo esforço, minha cara<n>cobaia!"
+            "text": "Uau! Parecem deliciosos! Meus parabéns<n>\npelo esforço, minha cara cobaia!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, com esses biscoitos de dar<n>\nágua na boca que preparei, passo um<n>\nDia de São Valentim aconchegante\nao<n>lado de Agnes Tachyon.",
+            "text": "E assim, com esses biscoitos de dar\nágua<n>na boca que preparei, passo um\nDia de<n>São Valentim aconchegante\nao lado de<n>Agnes Tachyon.",
             "choice_data_list": [
                 "(...Espera, o quê?)"
             ]

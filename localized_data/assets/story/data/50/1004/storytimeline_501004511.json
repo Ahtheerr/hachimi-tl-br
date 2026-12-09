@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -26,22 +27,22 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Pode me ajudar a convencer\na<n>Tazuna, por favor?",
+            "text": "Pode me ajudar a convencer\na Tazuna,<n>por favor?",
             "choice_data_list": [
                 "Convencer?"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Sim! A gente se encontrou bem<n>quando\nela terminou um serviço para<n>a diretora."
+            "text": "Sim! A gente se encontrou bem quando<n>\nela terminou um serviço para a diretora."
         },
         {
             "name": "Maruzensky",
-            "text": "Então pensei que poderíamos dar\num<n>rolê juntas e relaxar! Mas\nela não<n>está entrando na onda..."
+            "text": "Então pensei que poderíamos dar um<n>rolê juntas\ne relaxar! Mas ela não está<n>entrando na onda..."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "A diretora está me esperando.<n>\nPreciso voltar logo."
+            "text": "A diretora está me esperando.\nPreciso<n>voltar logo."
         },
         {
             "name": "Maruzensky",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Maruzensky e Tazuna\nse<n>dão muito bem, apesar da relação\nde<n>aluna e assistente da diretora."
+            "text": "Parece que Maruzensky e Tazuna se\ndão<n>muito bem, apesar da relação\nde aluna e<n>assistente da diretora."
         },
         {
             "name": "Maruzensky",
@@ -61,15 +62,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Vai, usa esse telefone modernoso\naí<n>e liga rapidinho para a diretora! ♪"
+            "text": "Vai, usa esse telefone modernoso aí\ne<n>liga rapidinho para a diretora! ♪"
         },
         {
             "name": "Maruzensky",
-            "text": "É só repetir comigo: \"Retornarei\nsem<n>delongas após tomar uma\nlimonada<n>no café com Maruzensky!\" ☆"
+            "text": "É só repetir comigo: \"Retornarei\nsem<n>delongas após tomar uma\nlimonada no<n>café com Maruzensky!\" ☆"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Uma limonada no café... parece<n>\nmesmo bastante agradável...",
+            "text": "Uma limonada no café... parece\nmesmo<n>bastante agradável...",
             "choice_data_list": [
                 "(Está mesmo funcionando.)"
             ]
@@ -84,7 +85,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Maruzensky chega com tudo, mas<n>seu coração\nestá no lugar certo.<n>Porém, também sei\nque Tazuna leva o<n>trabalho muito a sério...",
+            "text": "Maruzensky chega com tudo, mas seu<n>coração\nestá no lugar certo. Porém,<n>também sei\nque Tazuna leva o trabalho<n>muito a sério...",
             "choice_data_list": [
                 "Poderíamos dar uma caminhada\ntranquila de volta à academia.",
                 "Acho que às vezes tudo bem\nse divertir um pouquinho."
@@ -92,7 +93,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, essa é uma ideia interessante.<n>\nAlgum motivo em especial?",
+            "text": "Ah, essa é uma ideia interessante.\nAlgum<n>motivo em especial?",
             "choice_data_list": [
                 "Um papo entre amigos pode\nser bem revigorante, não acha?"
             ]
@@ -107,7 +108,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, você fala como se tivesse<n>escapado\nde uma enrascada! Que<n>desaforo..."
+            "text": "Ei, você fala como se tivesse escapado<n>\nde uma enrascada! Que desaforo..."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -115,7 +116,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, não foi nada demais. Enfim,<n>\nchega desse papinho chocho..."
+            "text": "Ah, não foi nada demais. Enfim,\nchega<n>desse papinho chocho..."
         },
         {
             "name": "Maruzensky",
@@ -131,7 +132,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Outro dia, fui ao quarto dela sem<n>avisar, e\nquando abri aquele armário<n>rangente dela—"
+            "text": "Outro dia, fui ao quarto dela sem avisar,<n>e\nquando abri aquele armário rangente<n>dela—"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -143,7 +144,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Acabamos não falando de segredo<n>nenhum,\nmas consigo ver de relance<n>o quanto as duas\nsão próximas<n>enquanto caminhamos de volta."
+            "text": "Acabamos não falando de segredo<n>nenhum,\nmas consigo ver de relance o<n>quanto as duas\nsão próximas enquanto<n>caminhamos de volta."
         },
         {
             "name": "Maruzensky",
@@ -155,7 +156,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Por que resistir ao inevitável?\nVenha<n>se divertir comigo!"
+            "text": "Por que resistir ao inevitável?\nVenha se<n>divertir comigo!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -167,7 +168,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É claro que sua presença também<n>\nserá obrigatória, Treinador!",
+            "text": "É claro que sua presença também\nserá<n>obrigatória, Treinador!",
             "choice_data_list": [
                 "Eu tinha a sensação de que você diria isso.",
                 "Eu tinha a sensação de que você diria isso."
@@ -175,7 +176,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É claro que sua presença também<n>\nserá obrigatória, Treinador!",
+            "text": "É claro que sua presença também\nserá<n>obrigatória, Treinador!",
             "choice_data_list": [
                 "Eu tinha a sensação de que você diria isso.",
                 "Eu tinha a sensação de que você diria isso."
@@ -183,11 +184,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, você já sacou essa, foi?\nMe<n>conhece bem demais! ☆"
+            "text": "Ah, você já sacou essa, foi?\nMe conhece<n>bem demais! ☆"
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, você já sacou essa, foi?\nMe<n>conhece bem demais! ☆"
+            "text": "Ah, você já sacou essa, foi?\nMe conhece<n>bem demais! ☆"
         },
         {
             "name": "Maruzensky",

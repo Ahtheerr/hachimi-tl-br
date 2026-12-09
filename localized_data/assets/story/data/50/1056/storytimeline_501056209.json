@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Matikanefukukitaru",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Isso faz dele um dos dois lugares<n>\nmais sagrados de Fukuoka, então<n>\nrezar lá certamente vai dar resultado!",
+            "text": "Isso faz dele um dos dois lugares\nmais<n>sagrados de Fukuoka, então\nrezar lá<n>certamente vai dar resultado!",
             "choice_data_list": [
                 "Qual é o outro lugar sagrado?"
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Vamos até lá para comemorar! Hehe!<n>Agora\nestou ainda mais motivada<n>para vencer!"
+            "text": "Vamos até lá para comemorar! Hehe!<n>Agora\nestou ainda mais motivada para<n>vencer!"
         }
     ]
 }

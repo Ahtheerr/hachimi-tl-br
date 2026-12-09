@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Sakura Chiyono O",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Olá. Vocês duas estão indo para<n>algum lugar?"
+            "text": "Olá. Vocês duas estão indo para algum<n>lugar?"
         },
         {
             "name": "Sakura Chiyono O",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Você está livre agora, Yaeno?<n>Gostaria\nde se juntar a nós para um<n>chá?"
+            "text": "Você está livre agora, Yaeno? Gostaria<n>\nde se juntar a nós para um chá?"
         },
         {
             "name": "Mejiro Ardan",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Estou me curando. No entanto...<n>parece\nque o dia em que poderei<n>retornar à\npista ainda está bastante<n>distante."
+            "text": "Estou me curando. No entanto... parece<n>\nque o dia em que poderei retornar à<n>\npista ainda está bastante distante."
         },
         {
             "name": "Yaeno Muteki",
@@ -50,15 +51,15 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Eu perguntei quando eu vou poder<n>\ncorrer de novo, mas o médico não<n>\npôde me dar uma resposta direta."
+            "text": "Eu perguntei quando eu vou poder<n>\ncorrer de novo, mas o médico não\npôde<n>me dar uma resposta direta."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Não adianta ficar remoendo isso. Por<n>\nenquanto, precisamos focar na<n>recuperação\naté estarmos aptas a<n>correr novamente."
+            "text": "Não adianta ficar remoendo isso. Por<n>\nenquanto, precisamos focar na<n>recuperação\naté estarmos aptas a correr<n>novamente."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "...De qualquer forma, não é como se<n>\nalguém estivesse esperando por<n>mim."
+            "text": "...De qualquer forma, não é como se<n>\nalguém estivesse esperando por mim."
         },
         {
             "name": "Yaeno Muteki",
@@ -86,11 +87,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Cada vez que eu correr, todo mundo<n>\nvai se lembrar de vocês duas<n>também!"
+            "text": "Cada vez que eu correr, todo mundo\nvai<n>se lembrar de vocês duas também!"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Eu guardarei os seus lugares na<n>grama!\nEnquanto eu correr, ninguém<n>vai se\nesquecer de nenhuma de<n>vocês duas!"
+            "text": "Eu guardarei os seus lugares na grama!<n>\nEnquanto eu correr, ninguém vai se<n>\nesquecer de nenhuma de vocês duas!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -98,11 +99,11 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Hehe. Bem, não é que você é<n>confiável?"
+            "text": "Hehe. Bem, não é que você é confiável?"
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Nós duas faremos a nossa parte e<n>\nfocaremos na nossa recuperação.<n>\nNão é verdade, Chiyono O?"
+            "text": "Nós duas faremos a nossa parte e<n>focaremos na\nnossa recuperação. Não é<n>verdade, Chiyono O?"
         },
         {
             "name": "Sakura Chiyono O",
@@ -110,11 +111,11 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ehehe... Desculpe por ficar\ntoda<n>deprê agora há pouco..."
+            "text": "Ehehe... Desculpe por ficar\ntoda deprê<n>agora há pouco..."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Vou dar o meu melhor para me curar,<n>\nentão esperem só mais um<n>pouquinho!"
+            "text": "Vou dar o meu melhor para me curar,<n>\nentão esperem só mais um pouquinho!"
         },
         {
             "name": "Yaeno Muteki",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Yaeno Muteki obtém uma alta<n>pontuação\nna pesquisa de<n>popularidade do Arima\nKinen. Quando<n>pergunto se ela quer correr\nnela, ela<n>responde que sim sem hesitar.",
+            "text": "Yaeno Muteki obtém uma alta<n>pontuação\nna pesquisa de popularidade<n>do Arima\nKinen. Quando pergunto se<n>ela quer correr\nnela, ela responde que<n>sim sem hesitar.",
             "choice_data_list": [
                 "Tem certeza de que vai\nficar bem com a distância?",
                 "Tem certeza de que vai\nficar bem com a distância?"
@@ -138,7 +139,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Compreendo a sua preocupação,<n>\nmas já tomei a minha decisão.",
+            "text": "Compreendo a sua preocupação,\nmas já<n>tomei a minha decisão.",
             "choice_data_list": [
                 "Existe algum motivo especial\npara você querer correr nele?",
                 "Existe algum motivo especial\npara você querer correr nele?"
@@ -146,7 +147,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "É raro vê-la insistir em algo assim,<n>\nentão não consigo deixar de<n>perguntar."
+            "text": "É raro vê-la insistir em algo assim,\nentão<n>não consigo deixar de perguntar."
         },
         {
             "name": "Yaeno Muteki",
@@ -154,30 +155,30 @@
         },
         {
             "name": "Monólogo",
-            "text": "Yaeno Muteki me conta sobre a sua<n>promessa\nde manter Sakura Chiyono<n>O e Mejiro Ardan\nvivas nos corações<n>das pessoas ao competir."
+            "text": "Yaeno Muteki me conta sobre a sua<n>promessa\nde manter Sakura Chiyono O e<n>Mejiro Ardan\nvivas nos corações das<n>pessoas ao competir."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "O Arima Kinen é a culminação do ano<n>inteiro,\nentão pensei que isso faria<n>dele o lugar\nsupremo para refrescar a<n>memória de todos.",
+            "text": "O Arima Kinen é a culminação do ano<n>inteiro,\nentão pensei que isso faria dele<n>o lugar\nsupremo para refrescar a<n>memória de todos.",
             "choice_data_list": [
                 "Ok, isso faz sentido."
             ]
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Sendo honesta... sem uma forte<n>obsessão,\nnão tenho certeza se<n>possuo o que é\npreciso para realizar<n>um feito tão grande."
+            "text": "Sendo honesta... sem uma forte<n>obsessão,\nnão tenho certeza se possuo o<n>que é\npreciso para realizar um feito tão<n>grande."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Mas sei que se eu for correr, devo<n>colocar\ncada gota de energia que<n>tenho nisso."
+            "text": "Mas sei que se eu for correr, devo<n>colocar\ncada gota de energia que tenho<n>nisso."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Também estou pensando nas outras<n>corredoras\nque eu sei que estarão<n>competindo."
+            "text": "Também estou pensando nas outras<n>\ncorredoras que eu sei que estarão<n>competindo."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Como uma competidora da\nTríplice<n>Coroa Clássica, não\ntenho escolha<n>senão enfrentá-las."
+            "text": "Como uma competidora da Tríplice<n>Coroa\nClássica, não tenho escolha<n>senão enfrentá-las."
         },
         {
             "name": "Monólogo",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "As arquibancadas estão lotadas de<n>fãs\nque vieram testemunhar o<n>confronto\nentre Tamamo Cross e<n>Oguri Cap."
+            "text": "As arquibancadas estão lotadas de fãs<n>\nque vieram testemunhar o confronto<n>\nentre Tamamo Cross e Oguri Cap."
         },
         {
             "name": "Yaeno Muteki",
@@ -209,11 +210,11 @@
         },
         {
             "name": "Fan C",
-            "text": "Ocê é a mai forte que tem, Tamamo!<n>\nNão dá um palmo pra elas!"
+            "text": "Ocê é a mai forte que tem,\nTamamo!<n>Não dá um palmo pra elas!"
         },
         {
             "name": "Spectator D",
-            "text": "Vai, Oguri Cap! Mostra pra todo<n>\nmundo do que você é feita!"
+            "text": "Vai, Oguri Cap! Mostra pra todo\nmundo<n>do que você é feita!"
         },
         {
             "name": "Monólogo",
@@ -225,11 +226,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "(Mas não posso deixar que isso\nme<n>abale. Devo me manter focada.)"
+            "text": "(Mas não posso deixar que isso me<n>\nabale. Devo me manter focada.)"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "(Tenho que deixar minhas<n>preocupações\nde lado e afiar minha<n>chama\nferoz com a imobilidade da<n>água.)"
+            "text": "(Tenho que deixar minhas preocupações<n>\nde lado e afiar minha chama feroz\ncom a<n>imobilidade da água.)"
         },
         {
             "name": "Yaeno Muteki",

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Kitasan Black",
-            "text": "<i>Arf, arf... Off, off...</i> Eu consegui...<n>\nchegar até o fim... Mas..."
+            "text": "<i>Arf, arf... Off, off...</i> Eu consegui...\nchegar<n>até o fim... Mas..."
         },
         {
             "name": "Kitasan Black",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "(Parece que eu acabei de caminhar<n>\npor uma nevasca feroz. Até os meus<n>\ndedos dos pés estão exaustos...)"
+            "text": "(Parece que eu acabei de caminhar\npor<n>uma nevasca feroz. Até os meus\ndedos<n>dos pés estão exaustos...)"
         },
         {
             "name": "Kitasan Black",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Você está bem?! Precisa de um grito<n>ou três\nde incentivo?! Aqui, pegue um<n>pouco de água!"
+            "text": "Você está bem?! Precisa de um grito ou<n>três\nde incentivo?! Aqui, pegue um<n>pouco de água!"
         },
         {
             "name": "Monólogo",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Leva um bom tempo para a\nKitasan<n>Black se recuperar o\nsuficiente para<n>falar normalmente.",
+            "text": "Leva um bom tempo para a Kitasan<n>Black se\nrecuperar o suficiente para<n>falar normalmente.",
             "choice_data_list": [
                 "Está se sentindo melhor?",
                 "Está se sentindo melhor?"
@@ -53,7 +54,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Sim, acho que sim... Mas uau. Eu<n>\ntinha tanta certeza de que seria forte<n>\no bastante para aguentar a corrida."
+            "text": "Sim, acho que sim... Mas uau. Eu\ntinha<n>tanta certeza de que seria forte\no<n>bastante para aguentar a corrida."
         },
         {
             "name": "Kitasan Black",
@@ -61,10 +62,10 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após refletir um pouco, decido\ncontar<n>a ela sobre a conversa que\nouvi e<n>que está me preocupando.",
+            "text": "Após refletir um pouco, decido\ncontar a<n>ela sobre a conversa que\nouvi e que está<n>me preocupando.",
             "choice_data_list": [
-                "Alguém disse que a distância\nda corrida pode ser o problema.",
-                "Alguém disse que a distância\nda corrida pode ser o problema."
+                "Alguém disse que a distância da\ncorrida pode ser o problema.",
+                "Alguém disse que a distância da\ncorrida pode ser o problema."
             ]
         },
         {
@@ -73,31 +74,31 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não posso dizer com certeza se isso<n>\né verdade. Hoje é a primeira vez que<n>\nela corre em uma corrida G1 tão<n>longa."
+            "text": "Não posso dizer com certeza se isso é<n>\nverdade. Hoje é a primeira vez que ela<n>\ncorre em uma corrida G1 tão longa."
         },
         {
             "name": "Monólogo",
-            "text": "Como treinador dela, eu tinha certeza<n>\nde que ela aguentaria longas<n>distâncias,\nmas depois de vê-la correr<n>hoje, já\nnão posso mais afirmar com<n>certeza."
+            "text": "Como treinador dela, eu tinha certeza<n>\nde que ela aguentaria longas distâncias,<n>\nmas depois de vê-la correr hoje, já\nnão<n>posso mais afirmar com certeza."
         },
         {
             "name": "Kitasan Black",
-            "text": "Hum, o que fazer? Talvez corridas<n>mais\ncurtas sejam mais a minha<n>praia..."
+            "text": "Hum, o que fazer? Talvez corridas\nmais<n>curtas sejam mais a minha praia..."
         },
         {
             "name": "Kitasan Black",
-            "text": "Até agora, eu sempre corri com\ntudo<n>sem prestar muita atenção\nem<n>distâncias e essas coisas."
+            "text": "Até agora, eu sempre corri com tudo<n>sem prestar\nmuita atenção em distâncias<n>e essas coisas."
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Não se preocupe, Kitasan Black!\nNão<n>há nada com que se inquietar!"
+            "text": "Não se preocupe, Kitasan Black!\nNão há<n>nada com que se inquietar!"
         },
         {
             "name": "Monólogo",
-            "text": "Sakura Bakushin O, que esteve<n>ouvindo\nnossa conversa o tempo<n>todo, intromete-se\nno assunto, cheia<n>de confiança."
+            "text": "Sakura Bakushin O, que esteve ouvindo<n>\nnossa conversa o tempo todo,<n>intromete-se\nno assunto, cheia de<n>confiança."
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Hoje foi apenas um acaso.\nVocê está<n>absolutamente bem,\nentão pode ficar<n>tranquila!"
+            "text": "Hoje foi apenas um acaso. Você está<n>\nabsolutamente bem, então pode ficar<n>tranquila!"
         },
         {
             "name": "Kitasan Black",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Heh heh heh! Como eu não teria?<n>\nQuem você acha que é a sua<n>\ntreinadora superespecial, hein?"
+            "text": "Heh heh heh! Como eu não teria? Quem<n>você\nacha que é a sua treinadora<n>superespecial, hein?"
         },
         {
             "name": "Sakura Bakushin O",
@@ -120,11 +121,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dito isso, nunca ouvi ninguém<n>agrupar três\nsprints de 1.200 metros<n>em uma única corrida\nde longa<n>distância de 3.600 metros... Esse<n>\nraciocínio simplesmente não faz<n>sentido."
+            "text": "Dito isso, nunca ouvi ninguém agrupar<n>três\nsprints de 1.200 metros em uma<n>única corrida\nde longa distância de<n>3.600 metros... Esse\nraciocínio<n>simplesmente não faz sentido."
         },
         {
             "name": "Kitasan Black",
-            "text": "Se a Bakushin O diz que eu\nvou ficar<n>bem, então eu posso\nmesmo ficar<n>bem! Né, Treinador?",
+            "text": "Se a Bakushin O diz que eu vou ficar<n>bem, então\neu posso mesmo ficar bem!<n>Né, Treinador?",
             "choice_data_list": [
                 "Uhh, não tenho muita certeza\nse é assim tão simples..."
             ]
@@ -135,7 +136,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Deixando a aptidão de distância de<n>lado,\nnão há muito o que possamos<n>fazer\nalém de observar como as<n>coisas se\ndesenrolam na pista de<n>agora em diante."
+            "text": "Deixando a aptidão de distância de<n>\nlado, não há muito o que possamos<n>\nfazer além de observar como as coisas<n>se\ndesenrolam na pista de agora em<n>diante."
         },
         {
             "name": "Kitasan Black",
@@ -143,7 +144,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "A Kikuka Sho de outono pode ser<n>ainda\nmais difícil. São 3.000 metros. É<n>melhor eu\nfocar nos estudos e treinar<n>muito pesado!",
+            "text": "A Kikuka Sho de outono pode ser ainda<n>\nmais difícil. São 3.000 metros. É melhor<n>eu\nfocar nos estudos e treinar muito<n>pesado!",
             "color_text_info_list": [
                 "Kikuka Sho"
             ]

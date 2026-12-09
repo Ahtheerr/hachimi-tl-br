@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Eu estava andando perto do portão<n>da\nacademia em uma tarde de folga,<n>quando..."
+            "text": "Eu estava andando perto do portão da<n>\nacademia em uma tarde de folga,<n>quando..."
         },
         {
             "name": "Mejiro Ryan",
@@ -22,14 +23,14 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "A Palmer viu a Satono saindo hoje\nde<n>manhã. Pelo visto, ela estava\nindo<n>para a empresa da família dela.",
+            "text": "A Palmer viu a Satono saindo hoje\nde<n>manhã. Pelo visto, ela estava\nindo para<n>a empresa da família dela.",
             "choice_data_list": [
                 "Sério?!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Surpreso com o que estou ouvindo,<n>\npeço mais detalhes à Mejiro Ryan.<n>\nParece que a Satono Diamond foi a<n>\num dos escritórios da família Satono."
+            "text": "Surpreso com o que estou ouvindo,<n>\npeço mais detalhes à Mejiro Ryan.<n>\nParece que a Satono Diamond foi a\num<n>dos escritórios da família Satono."
         },
         {
             "name": "Mejiro Ryan",
@@ -46,27 +47,27 @@
             "name": "Satono Diamond",
             "text": "Alô? Treinador?",
             "choice_data_list": [
-                "Você ainda está no\nescritório da sua família?"
+                "Você ainda está no escritório da sua família?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Digo a ela que a Mejiro Ryan e\nas<n>outras estão preocupadas."
+            "text": "Digo a ela que a Mejiro Ryan e\nas outras<n>estão preocupadas."
         },
         {
             "name": "Satono Diamond",
-            "text": "Oh, eu não queria preocupar\ntodo<n>mundo. Mas eu estou bem.\nAcabei de<n>terminar tudo por aqui.",
+            "text": "Oh, eu não queria preocupar todo<n>mundo. Mas\neu estou bem. Acabei de<n>terminar tudo por aqui.",
             "choice_data_list": [
                 "Já está bem tarde, então eu vou te buscar."
             ]
         },
         {
             "name": "Satono Diamond",
-            "text": "Tem certeza? Tudo bem, então vou<n>avisar\nna recepção para deixarem<n>você entrar."
+            "text": "Tem certeza? Tudo bem, então vou<n>avisar\nna recepção para deixarem você<n>entrar."
         },
         {
             "name": "Monólogo",
-            "text": "Chego ao prédio que a Satono<n>Diamond\nme indicou e vou até o<n>andar onde ela está."
+            "text": "Chego ao prédio que a Satono Diamond<n>\nme indicou e vou até o andar onde ela<n>está."
         },
         {
             "name": "Monólogo",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Funcionário do Grupo Satono",
-            "text": "O que vamos fazer a respeito\nda<n>corrida beneficente?"
+            "text": "O que vamos fazer a respeito\nda corrida<n>beneficente?"
         },
         {
             "name": "Satono Diamond",
@@ -82,15 +83,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Vou falar com minha mãe e ter uma<n>\nideia de como prosseguir antes da<n>\nnossa reunião na semana que vem."
+            "text": "Vou falar com minha mãe e ter uma<n>\nideia de como prosseguir antes da\nnossa<n>reunião na semana que vem."
         },
         {
             "name": "Satono Diamond",
-            "text": "Vamos dar o nosso melhor para atrair<n>o maior\nnúmero possível de pessoas<n>para o evento. ♪"
+            "text": "Vamos dar o nosso melhor para atrair o<n>maior\nnúmero possível de pessoas para<n>o evento. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "O funcionário agradece\nà Satono<n>Diamond e sai.",
+            "text": "O funcionário agradece à Satono<n>Diamond e sai.",
             "choice_data_list": [
                 "Você está organizando\numa corrida beneficente?"
             ]
@@ -101,15 +102,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Nosso grupo está planejando uma<n>\ncorrida beneficente como parte de<n>\nnossas iniciativas filantrópicas."
+            "text": "Nosso grupo está planejando uma<n>\ncorrida beneficente como parte\nde<n>nossas iniciativas filantrópicas."
         },
         {
             "name": "Satono Diamond",
-            "text": "Como integrante da família Satono e<n>como\nUmamusume, quero contribuir<n>de alguma\nforma, mesmo que eu só<n>consiga fazer o\nque está ao meu<n>alcance pessoalmente."
+            "text": "Como integrante da família Satono e<n>como\nUmamusume, quero contribuir de<n>alguma\nforma, mesmo que eu só consiga<n>fazer o\nque está ao meu alcance<n>pessoalmente."
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto ela fala, sua expressão<n>parece mais\ndigna do que o normal.<n>Percebo que ela sente\num forte senso<n>de dever em seu papel aqui.",
+            "text": "Enquanto ela fala, sua expressão parece<n>mais\ndigna do que o normal. Percebo<n>que ela sente\num forte senso de dever<n>em seu papel aqui.",
             "choice_data_list": [
                 "Falou como uma verdadeira\nintegrante da família Satono.",
                 "Falou como uma verdadeira\nintegrante da família Satono.",
@@ -119,7 +120,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto ela fala, sua expressão<n>parece mais\ndigna do que o normal.<n>Percebo que ela sente\num forte senso<n>de dever em seu papel aqui.",
+            "text": "Enquanto ela fala, sua expressão parece<n>mais\ndigna do que o normal. Percebo<n>que ela sente\num forte senso de dever<n>em seu papel aqui.",
             "choice_data_list": [
                 "Falou como uma verdadeira\nintegrante da família Satono.",
                 "Falou como uma verdadeira\nintegrante da família Satono.",
@@ -133,15 +134,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Eu estarei à frente da família um dia,<n>\nentão, até que esse momento chegue,<n>acho\nque seria sensato ampliar meus<n>horizontes."
+            "text": "Eu estarei à frente da família um dia,<n>então,\naté que esse momento chegue,<n>acho que\nseria sensato ampliar meus<n>horizontes."
         },
         {
             "name": "Satono Diamond",
-            "text": "Além disso, fico sempre cheia de<n>motivação\npara dar o meu melhor<n>quando estou\ntrabalhando em nome<n>da família Satono!"
+            "text": "Além disso, fico sempre cheia de<n>motivação\npara dar o meu melhor<n>quando estou\ntrabalhando em nome da<n>família Satono!"
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto ela sorri, fica evidente\npor<n>sua expressão o orgulho que\nela tem<n>em representar sua família."
+            "text": "Enquanto ela sorri, fica evidente\npor sua<n>expressão o orgulho que\nela tem em<n>representar sua família."
         },
         {
             "name": "Mejiro Ryan",
@@ -157,7 +158,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Você fala sério?! Eu adoraria\nouvir<n>mais sobre isso!"
+            "text": "Você fala sério?! Eu adoraria\nouvir mais<n>sobre isso!"
         },
         {
             "name": "Satono Diamond",
@@ -165,15 +166,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Como mencionei antes, sou tanto um<n>\nmembro da família Satono quanto<n>uma atleta."
+            "text": "Como mencionei antes, sou tanto um<n>membro\nda família Satono quanto uma<n>atleta."
         },
         {
             "name": "Satono Diamond",
-            "text": "Posso ainda ser inexperiente, mas<n>\nespero um dia dar contribuições<n>\nsignificativas para o trabalho da<n>minha\nfamília e para o mundo das<n>corridas!"
+            "text": "Posso ainda ser inexperiente, mas<n>espero um dia\ndar contribuições<n>significativas para o trabalho\nda minha<n>família e para o mundo das corridas!"
         },
         {
             "name": "Monólogo",
-            "text": "Satono Diamond não foca apenas\nno<n>presente, mas também no futuro\na<n>longo prazo. Seus olhos brilham\ncom<n>a luz de um futuro promissor."
+            "text": "Satono Diamond não foca apenas no<n>presente,\nmas também no futuro a longo<n>prazo. Seus\nolhos brilham com a luz de<n>um futuro promissor."
         },
         {
             "name": "Mejiro Bright",
@@ -193,15 +194,15 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Hehe. ♪ E já que vou competir, é<n>claro que\nmeu objetivo será terminar<n>em primeiro."
+            "text": "Hehe. ♪ E já que vou competir, é claro<n>que\nmeu objetivo será terminar em<n>primeiro."
         },
         {
             "name": "Satono Diamond",
-            "text": "Com certeza. Não seria uma corrida<n>\nsem uma boa competição! Eu<n>\ntambém darei o meu máximo. ♪"
+            "text": "Com certeza. Não seria uma corrida\nsem<n>uma boa competição! Eu\ntambém darei<n>o meu máximo. ♪"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Ahaha, vocês duas são mesmo<n>\nfarinha do mesmo saco. Parece\nque<n>isso vai ser interessante..."
+            "text": "Ahaha, vocês duas são mesmo farinha<n>do mesmo\nsaco. Parece que isso vai ser<n>interessante..."
         }
     ]
 }

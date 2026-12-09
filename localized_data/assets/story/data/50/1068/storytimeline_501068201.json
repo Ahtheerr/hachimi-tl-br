@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "O St. Lite Kinen — a corrida que<n>\nprecede a Kikuka Sho — está prestes<n>\na começar, e é aqui que o outono da<n>\nKitasan Black começa oficialmente."
+            "text": "O St. Lite Kinen — a corrida que<n>\nprecede a Kikuka Sho — está prestes\na<n>começar, e é aqui que o outono da<n>\nKitasan Black começa oficialmente."
         },
         {
             "name": "Kitasan Black",
-            "text": "Vamos nessa, Treinador! A grande<n>corrida\ntem 3.000 metros, mas<n>primeiro eu só tenho\nque conquistar<n>essa de 2.200 metros!",
+            "text": "Vamos nessa, Treinador! A grande<n>corrida\ntem 3.000 metros, mas primeiro<n>eu só\ntenho que conquistar essa de<n>2.200 metros!",
             "choice_data_list": [
                 "Isso, você consegue!",
                 "Isso, você consegue!"
@@ -18,11 +19,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como as corridas da Kitasan Black<n>só\nvão ficar mais longas daqui para<n>frente,\nela precisa se acostumar com<n>a distância."
+            "text": "Como as corridas da Kitasan Black só<n>\nvão ficar mais longas daqui para frente,<n>\nela precisa se acostumar com a<n>distância."
         },
         {
             "name": "Monólogo",
-            "text": "Devemos conseguir ter uma ideia<n>melhor\nde quão apta ela está para<n>corridas de\nmédia e longa distância<n>neste outono, mas..."
+            "text": "Devemos conseguir ter uma ideia melhor<n>\nde quão apta ela está para corridas de<n>\nmédia e longa distância neste outono,<n>mas..."
         },
         {
             "name": "Kitasan Black",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Espectador A",
-            "text": "Uau, olha como a Kitasan Black está<n>\nanimada. Mas será que ela vai ficar<n>\nbem correndo uma prova tão longa?"
+            "text": "Uau, olha como a Kitasan Black está<n>\nanimada. Mas será que ela vai ficar\nbem<n>correndo uma prova tão longa?"
         },
         {
             "name": "Sakura Bakushin O",
@@ -38,15 +39,15 @@
         },
         {
             "name": "Espectador B",
-            "text": "Rolam boatos de que ela é a aprendiz<n>\nda Sakura Bakushin O. Mas não\nsei<n>não... Não tenho certeza se ela\né uma<n>boa escolha para a Kitasan."
+            "text": "Rolam boatos de que ela é a aprendiz<n>da Sakura\nBakushin O. Mas não sei<n>não... Não tenho\ncerteza se ela é uma<n>boa escolha para a Kitasan."
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "O que é isso?! Como boatos tão\nsem<n>fundamento sobre mim podem\nestar<n>se espalhando assim?!"
+            "text": "O que é isso?! Como boatos\ntão sem<n>fundamento sobre mim\npodem estar se<n>espalhando assim?!"
         },
         {
             "name": "Monólogo",
-            "text": "Não são exatamente sem<n>\nfundamento... Ainda assim..."
+            "text": "Não são exatamente sem\nfundamento...<n>Ainda assim..."
         },
         {
             "name": "Kitasan Black",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Hum, mas você não disse que\nnão<n>tinha certeza se eu daria\nconta não<n>faz muito tempo?",
+            "text": "Hum, mas você não disse que não tinha<n>certeza\nse eu daria conta não faz muito<n>tempo?",
             "choice_data_list": [
                 "Eu não tinha certeza antes, mas\n<i>tenho</i> quase certeza agora.",
                 "Eu não tinha certeza antes, mas\n<i>tenho</i> quase certeza agora."
@@ -65,19 +66,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não posso dar garantias, mas como<n>treinador\ndela, dou minha opinião<n>sincera. Vi de perto\nquanto progresso<n>ela fez neste verão."
+            "text": "Não posso dar garantias, mas como<n>treinador\ndela, dou minha opinião<n>sincera. Vi de\nperto quanto progresso<n>ela fez neste verão."
         },
         {
             "name": "Monólogo",
-            "text": "Sua musculatura, sua forma, seu<n>trabalho\nde pés. Quando se trata de<n>corrida\nde distância, todos esses<n>aspectos\nse encaixam. Sem<n>mencionar que..."
+            "text": "Sua musculatura, sua forma, seu<n>trabalho\nde pés. Quando se trata de<n>corrida\nde distância, todos esses<n>aspectos\nse encaixam. Sem mencionar<n>que..."
         },
         {
             "name": "Monólogo",
-            "text": "A Kitasan Black tem o coração para<n>aguentar\nessas corridas mais longas.<n>No momento,\nestou mais na<n>expectativa do sucesso\ndela do que<n>preocupado com o fracasso."
+            "text": "A Kitasan Black tem o coração para<n>aguentar\nessas corridas mais longas. No<n>momento,\nestou mais na expectativa do<n>sucesso\ndela do que preocupado com o<n>fracasso."
         },
         {
             "name": "Kitasan Black",
-            "text": "Você acha mesmo que eu vou ficar<n>bem?",
+            "text": "Você acha mesmo que eu vou ficar bem?",
             "choice_data_list": [
                 "Vai sim. Não se preocupe.",
                 "Vai sim. Não se preocupe."
@@ -85,7 +86,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Certo... Mesmo que não estivesse<n>\ntudo bem, eu estava preparada para<n>\nnão deixar isso me afetar, mas..."
+            "text": "Certo... Mesmo que não estivesse\ntudo<n>bem, eu estava preparada para\nnão<n>deixar isso me afetar, mas..."
         },
         {
             "name": "Kitasan Black",
@@ -97,15 +98,15 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Não quando a Brusquement está<n>\nficando mais forte e me esperando!<n>\nVou correr como o vento rumo à<n>vitória!"
+            "text": "Não quando a Brusquement está\nficando<n>mais forte e me esperando! Vou\ncorrer<n>como o vento rumo à vitória!"
         },
         {
             "name": "Monólogo",
-            "text": "É isso mesmo. À nossa espera está<n>uma\nprodígio das corridas que a Air<n>Groove\npessoalmente mentorou e<n>treinou."
+            "text": "É isso mesmo. À nossa espera está uma<n>\nprodígio das corridas que a Air Groove<n>\npessoalmente mentorou e treinou."
         },
         {
             "name": "Monólogo",
-            "text": "Esta corrida adicionará outro pico à<n>\nnossa montanha de trabalho duro, a<n>\nqual usaremos como um degrau para<n>\nnos tornarmos ainda mais fortes."
+            "text": "Esta corrida adicionará outro pico à<n>\nnossa montanha de trabalho duro,\na<n>qual usaremos como um degrau\npara nos<n>tornarmos ainda mais fortes."
         }
     ]
 }

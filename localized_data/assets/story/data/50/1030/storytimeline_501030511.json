@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fico me perguntando que tipo de<n>\nlivros Rice Shower costuma ler.",
+            "text": "Fico me perguntando que tipo de\nlivros<n>Rice Shower costuma ler.",
             "choice_data_list": [
                 "Se importa se eu for com você?"
             ]
@@ -33,15 +34,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "<i>Snif...</i> Desculpa, Maninho... E\nvocê<n>veio até aqui com a Rice..."
+            "text": "<i>Snif...</i> Desculpa, Maninho... E\nvocê veio<n>até aqui com a Rice..."
         },
         {
             "name": "Rice Shower",
-            "text": "<i>Snif...</i> Desculpa, Maninha... E\nvocê<n>veio até aqui com a Rice..."
+            "text": "<i>Snif...</i> Desculpa, Maninha... E\nvocê veio<n>até aqui com a Rice..."
         },
         {
             "name": "Rice Shower",
-            "text": "<i>Suspiro...</i> Eu queria\ntanto ler aquele<n>livro...",
+            "text": "<i>Suspiro...</i> Eu queria tanto ler aquele<n>livro...",
             "choice_data_list": [
                 "Você gosta bastante de livros, hein?"
             ]
@@ -98,19 +99,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower e eu visitamos todas\nas<n>livrarias próximas em que<n>\nconseguimos pensar. Então,<n>justamente\nquando o sol começa a<n>se pôr..."
+            "text": "Rice Shower e eu visitamos todas as<n>livrarias\npróximas em que conseguimos<n>pensar. Então,\njustamente quando o sol<n>começa a se pôr..."
         },
         {
             "name": "Rice Shower",
-            "text": "Ah! Maninho! Está aqui! É esse o<n>livro!"
+            "text": "Ah! Maninho! Está aqui! É esse o livro!"
         },
         {
             "name": "Rice Shower",
-            "text": "Ah! Maninha! Está aqui! É esse o<n>livro!"
+            "text": "Ah! Maninha! Está aqui! É esse o livro!"
         },
         {
             "name": "Monólogo",
-            "text": "Nós dois ficamos muito felizes\nao<n>encontrar o último exemplar\nna última<n>livraria que visitamos."
+            "text": "Nós dois ficamos muito felizes ao<n>encontrar o\núltimo exemplar na última<n>livraria que visitamos."
         },
         {
             "name": "Monólogo",
@@ -118,14 +119,14 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hã? Reservar um exemplar? Será<n>que dá...?",
+            "text": "Hã? Reservar um exemplar? Será que<n>dá...?",
             "choice_data_list": [
                 "Vamos perguntar a um funcionário!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Conseguimos reservar um exemplar,<n>\nque chegará na próxima remessa!"
+            "text": "Conseguimos reservar um exemplar,\nque<n>chegará na próxima remessa!"
         },
         {
             "name": "Rice Shower",

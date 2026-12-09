@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Assim que ouço a palavra<n>\"chocolate\",\nlembro que hoje é Dia<n>de São Valentim.",
+            "text": "Assim que ouço a palavra \"chocolate\",<n>\nlembro que hoje é Dia de São Valentim.",
             "choice_data_list": [
                 "Eu diria que fico feliz, sim."
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower sai correndo\nsem dizer<n>mais nada."
+            "text": "Rice Shower sai correndo sem dizer mais<n>nada."
         },
         {
             "name": "Monólogo",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela ergue uma verdadeira montanha<n>\nde chocolates sobre minha mesa."
+            "text": "Ela ergue uma verdadeira montanha\nde<n>chocolates sobre minha mesa."
         },
         {
             "name": "Rice Shower",
@@ -63,7 +64,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Sim. Você não vai querer comer um<n>\nsabor de que não gosta, não é?"
+            "text": "Sim. Você não vai querer comer\num<n>sabor de que não gosta, não é?"
         },
         {
             "name": "Rice Shower",
@@ -71,18 +72,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Rice Shower se esforçou<n>\nbastante para garantir que eu tivesse<n>\num ótimo Dia de São Valentim."
+            "text": "Parece que Rice Shower se esforçou<n>\nbastante para garantir que eu tivesse\num<n>ótimo Dia de São Valentim."
         },
         {
             "name": "Rice Shower",
-            "text": "Ah... o que foi? Não fiz\ndo seu sabor<n>favorito?",
+            "text": "Ah... o que foi? Não fiz do seu sabor<n>favorito?",
             "choice_data_list": [
                 "Posso ficar com todos?"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Hã?! Você consegue mesmo comer<n>tudo isso?!",
+            "text": "Hã?! Você consegue mesmo comer tudo<n>isso?!",
             "choice_data_list": [
                 "Eu vou ficar bem."
             ]
@@ -93,9 +94,9 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece preocupada com\no sabor.<n>Devo tranquilizá-la...",
+            "text": "Ela parece preocupada com o\nsabor.<n>Devo tranquilizá-la...",
             "choice_data_list": [
-                "Se eu não conseguir, você\nme ajuda a terminar?"
+                "Se eu não conseguir, você me ajuda a terminar?"
             ]
         },
         {
@@ -104,7 +105,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Heehee... Eu consigo comer bastante.<n>\nMe avise assim que não conseguir<n>mais!"
+            "text": "Heehee... Eu consigo comer bastante.<n>\nMe avise assim que não conseguir mais!"
         },
         {
             "name": "Rice Shower",
@@ -112,13 +113,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como meu primeiro chocolate de\nDia<n>de São Valentim enquanto Rice<n>\nShower me observa atentamente."
+            "text": "Como meu primeiro chocolate de\nDia de<n>São Valentim enquanto Rice\nShower me<n>observa atentamente."
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece preocupada com\no sabor.<n>Devo tranquilizá-la...",
+            "text": "Ela parece preocupada com o\nsabor.<n>Devo tranquilizá-la...",
             "choice_data_list": [
-                "Quero aceitar todos os\nseus sentimentos, Rice."
+                "Quero aceitar todos os seus sentimentos, Rice."
             ]
         },
         {
@@ -131,15 +132,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mas... se esses chocolates<n>\nrepresentam os meus sentimentos,<n>\nentão eu deveria ter feito mais."
+            "text": "Mas... se esses chocolates representam<n>os meus\nsentimentos, então eu deveria<n>ter feito mais."
         },
         {
             "name": "Rice Shower",
-            "text": "Isso não chega nem perto de mostrar<n>o\nquanto você significa para mim,<n>Maninho."
+            "text": "Isso não chega nem perto de mostrar o<n>\nquanto você significa para mim,<n>Maninho."
         },
         {
             "name": "Rice Shower",
-            "text": "Isso não chega nem perto de mostrar<n>o\nquanto você significa para mim,<n>Maninha."
+            "text": "Isso não chega nem perto de mostrar o<n>\nquanto você significa para mim,<n>Maninha."
         },
         {
             "name": "Monólogo",

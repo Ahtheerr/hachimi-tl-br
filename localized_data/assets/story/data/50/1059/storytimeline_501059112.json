@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I'm trying to get some work done,\nbut<n>I can feel a pair of eyes on me..."
+            "text": "I'm trying to get some work done,\nbut I<n>can feel a pair of eyes on me..."
         },
         {
             "name": "Mejiro Dober",
@@ -14,17 +15,17 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "...I just have to come out and\nsay it.<n>\"Looks like things have\nfinally calmed<n>down for the both\nof us.\" That's all I<n>have to say."
+            "text": "...I just have to come out and say it.<n>\"Looks\nlike things have finally calmed<n>down for\nthe both of us.\" That's all I<n>have to say."
         },
         {
             "text": "She looks busy today..."
         },
         {
-            "text": "Even if I get rejected, all I have\nto do<n>is hand over the voucher.\nThat'll still<n>get the job done."
+            "text": "Even if I get rejected, all I have to do is<n>hand\nover the voucher. That'll still get<n>the job done."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I wonder if I'll just be getting in her<n>way\nif I try inviting her on a trip right<n>now..."
+            "text": "I wonder if I'll just be getting in her way<n>\nif I try inviting her on a trip right now..."
         },
         {
             "name": "Mejiro Dober",
@@ -39,11 +40,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hey, Trainer! Do you want to go to<n>that hot\nspring vacation thing we won<n>on New Year's?!"
+            "text": "Hey, Trainer! Do you want to go to that<n>hot\nspring vacation thing we won on<n>New Year's?!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Trainer! Let's go on that hot spring<n>\nvacation we won back on New<n>Year's!"
+            "text": "Trainer! Let's go on that hot spring<n>\nvacation we won back on New Year's!"
         },
         {
             "name": "Mejiro Dober",
@@ -69,7 +70,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober presses her hands to<n>\nher face as if deliberating something,<n>\nas she stares off into the distance."
+            "text": "Mejiro Dober presses her hands to\nher<n>face as if deliberating something,\nas she<n>stares off into the distance."
         },
         {
             "name": "Mejiro Dober",
@@ -77,11 +78,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Ugh, what am I talking about?\nI'm the<n>one who invited you. I\nshould've<n>made a plan beforehand..."
+            "text": "Ugh, what am I talking about?\nI'm the<n>one who invited you. I\nshould've made a<n>plan beforehand..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Well, this is not going well... This\nwas<n>supposed to be a trip to\nshow you my<n>appreciation too...",
+            "text": "Well, this is not going well... This was<n>supposed\nto be a trip to show you my<n>appreciation too...",
             "choice_data_list": [
                 "What are you saying? This has\nbeen really nice and relaxing."
             ]
@@ -104,7 +105,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "At her words, I look up at the sky.<n>We're\nsurrounded by so much nature<n>that\nthe stars are clearly visible and<n>bright.",
+            "text": "At her words, I look up at the sky. We're<n>\nsurrounded by so much nature that\nthe<n>stars are clearly visible and bright.",
             "choice_data_list": [
                 "Wow, they really are—"
             ]
@@ -118,7 +119,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I've been thinking back on all\nthe<n>time we've spent together."
+            "text": "I've been thinking back on all\nthe time<n>we've spent together."
         },
         {
             "name": "Mejiro Dober",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "You make every little achievement<n>\nsound like a grand accomplishment,<n>\nand you're always trying to do\nthings<n>for others in the shadows."
+            "text": "You make every little achievement<n>sound like\na grand accomplishment, and<n>you're always\ntrying to do things for<n>others in the shadows."
         },
         {
             "name": "Mejiro Dober",
@@ -134,25 +135,25 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "If you don't like something, just say<n>\nit. In fact, it would've been natural\nif<n>you had gotten angry with me\nearlier<n>for not planning anything out."
+            "text": "If you don't like something, just say it. In<n>fact, it\nwould've been natural if you had<n>gotten angry\nwith me earlier for not<n>planning anything out."
         },
         {
             "name": "Mejiro Dober",
-            "text": "You could've refused to come on\nthis<n>trip with me too. You're an adult.\nI'm<n>sure there's someone else you<n>\nwould've rather come and relax with."
+            "text": "You could've refused to come on this<n>\ntrip with me too. You're an adult.\nI'm<n>sure there's someone else you\nwould've<n>rather come and relax with."
         },
         {
-            "text": "But you just nodded and\naccepted<n>my invitation."
+            "text": "But you just nodded and accepted my<n>invitation."
         },
         {
-            "text": "You should advocate for yourself<n>\nmore and speak your mind."
-        },
-        {
-            "name": "Mejiro Dober",
-            "text": "Don't sweep your own wants and<n>needs\nunder the rug just to make me<n>happy."
+            "text": "You should advocate for yourself\nmore<n>and speak your mind."
         },
         {
             "name": "Mejiro Dober",
-            "text": "If you don't want to go somewhere<n>\nor do something... you should say no.",
+            "text": "Don't sweep your own wants and needs<n>\nunder the rug just to make me happy."
+        },
+        {
+            "name": "Mejiro Dober",
+            "text": "If you don't want to go somewhere\nor do<n>something... you should say no.",
             "choice_data_list": [
                 "...I'm not forcing myself to do anything."
             ]
@@ -174,7 +175,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Still, you need to prioritize yourself<n>\nand relax sometimes, got it?"
+            "text": "Still, you need to prioritize yourself\nand<n>relax sometimes, got it?"
         },
         {
             "name": "Mejiro Dober",
@@ -182,11 +183,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober and I stroll slowly\nback<n>to the inn, keeping our eyes\non the<n>twinkling stars above."
+            "text": "Mejiro Dober and I stroll slowly back to<n>the inn,\nkeeping our eyes on the<n>twinkling stars above."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Well then, good night. We're leaving<n>\nat ten in the morning, so make sure—",
+            "text": "Well then, good night. We're leaving\nat<n>ten in the morning, so make sure—",
             "choice_data_list": [
                 "Dober."
             ]
@@ -216,18 +217,18 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hm. The view was breathtaking,\njust<n>like the reviews said. Did you\nenjoy<n>the hot spring too, Trainer?",
+            "text": "Hm. The view was breathtaking,\njust like<n>the reviews said. Did you\nenjoy the hot<n>spring too, Trainer?",
             "choice_data_list": [
                 "Yeah! My skin is so soft now!"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "Right? The reviews mentioned\nhow<n>good the waters are too! I'm\nso glad I<n>decided to invite you."
+            "text": "Right? The reviews mentioned\nhow good<n>the waters are too! I'm\nso glad I decided<n>to invite you."
         },
         {
             "name": "Mejiro Dober",
-            "text": "You've been really busy recently,\nso<n>I've been worried that you\nhaven't<n>been getting enough sleep...",
+            "text": "You've been really busy recently,\nso I've<n>been worried that you\nhaven't been<n>getting enough sleep...",
             "choice_data_list": [
                 "Oh, I've been sleeping fine!"
             ]
@@ -241,10 +242,10 @@
             "text": "..."
         },
         {
-            "text": "Sometimes, it seems like you're<n>\npushing yourself too hard, though."
+            "text": "Sometimes, it seems like you're\npushing<n>yourself too hard, though."
         },
         {
-            "text": "Hey, how about we head\nout for a<n>little night walk?"
+            "text": "Hey, how about we head\nout for a little<n>night walk?"
         },
         {
             "name": "Mejiro Dober",
@@ -252,30 +253,30 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Wow, it's quite dark out here. I guess<n>\nthat's what happens when you don't<n>\nhave the city lights illuminating the<n>sky.",
+            "text": "Wow, it's quite dark out here. I guess<n>\nthat's what happens when you don't<n>\nhave the city lights illuminating the sky.",
             "choice_data_list": [
                 "Are you scared of the dark?"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "I'm fine. Especially since you're<n>here."
+            "text": "I'm fine. Especially since you're here."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hey, Trainer. You were still an<n>assistant\ntrainer when we first met,<n>huh?"
+            "text": "Hey, Trainer. You were still an assistant<n>\ntrainer when we first met, huh?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "I was so much shier back then,\nbut<n>you were so patient and kind.\nThat<n>hasn't changed even now."
+            "text": "I was so much shier back then, but you<n>were so\npatient and kind. That hasn't<n>changed even now."
         },
         {
             "name": "Mejiro Dober",
-            "text": "...And you've never stopped believing<n>in me."
+            "text": "...And you've never stopped believing in<n>me."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hehe. I was looking back on all the<n>\nold training programs you've made<n>\nfor me, from my junior year until now."
+            "text": "Hehe. I was looking back on all the\nold<n>training programs you've made\nfor me,<n>from my junior year until now."
         },
         {
             "name": "Mejiro Dober",
@@ -283,7 +284,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "But it hit me that you've always<n>known\nthat I could keep reaching<n>greater heights.",
+            "text": "But it hit me that you've always known<n>\nthat I could keep reaching greater<n>heights.",
             "choice_data_list": [
                 "Of course I did!"
             ]
@@ -294,7 +295,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "That look has always given\nme so<n>much courage."
+            "text": "That look has always given me so much<n>courage."
         },
         {
             "name": "Mejiro Dober",
@@ -302,19 +303,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "My path hasn't reached its\nend yet.<n>I'm not done running."
+            "text": "My path hasn't reached its\nend yet. I'm<n>not done running."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I want to prove myself as Mejiro<n>Dober,\nand I want to establish myself<n>as a new\nbeacon of light for the<n>Mejiro family."
+            "text": "I want to prove myself as Mejiro Dober,<n>\nand I want to establish myself as a new<n>\nbeacon of light for the Mejiro family."
         },
         {
             "name": "Mejiro Dober",
-            "text": "That's why I won't stop—rather,<n>\nthat's why I <i>can't</i> stop."
+            "text": "That's why I won't stop—rather,\nthat's<n>why I <i>can't</i> stop."
         },
         {
             "name": "Mejiro Dober",
-            "text": "But please, don't just watch me\nfrom<n>the sidelines. One day, there\nwill come<n>a time when I can't\nrun anymore...<n>But until then..."
+            "text": "But please, don't just watch me from the<n>\nsidelines. One day, there will come a<n>time\nwhen I can't run anymore... But until<n>then..."
         },
         {
             "name": "Mejiro Dober",
@@ -329,7 +330,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "In that case though, you can't push<n>\nyourself too hard either. I don't want<n>you\nto try shouldering everything on<n>your own.",
+            "text": "In that case though, you can't push<n>yourself\ntoo hard either. I don't want<n>you to try\nshouldering everything on<n>your own.",
             "choice_data_list": [
                 "All right, I won't."
             ]
@@ -340,7 +341,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Afterward, Mejiro Dober and\nI walk<n>back to the inn while\ndiscussing our<n>plans for the future."
+            "text": "Afterward, Mejiro Dober and I walk<n>back to\nthe inn while discussing our<n>plans for the future."
         },
         {
             "name": "Mejiro Dober",
@@ -351,7 +352,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Nothing. It's just, your pace quickens<n>\nwhen you get absorbed in<n>conversation.",
+            "text": "Nothing. It's just, your pace quickens<n>\nwhen you get absorbed in conversation.",
             "choice_data_list": [
                 "Oh, sorry. Was I going too fast?"
             ]
@@ -366,7 +367,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I sense that Mejiro Dober and\nI have<n>formed an irreplaceable\nbond during<n>this time together."
+            "text": "I sense that Mejiro Dober and I have<n>formed an\nirreplaceable bond during<n>this time together."
         }
     ]
 }

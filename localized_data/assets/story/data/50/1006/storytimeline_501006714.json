@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...\"Pegue leve por alguns dias\", hein?<n>\nAchei que conseguiria aguentar\na dor,<n>mas minha decisão ruim\nacabou se<n>voltando contra mim...",
+            "text": "...\"Pegue leve por alguns dias\", hein?<n>Achei\nque conseguiria aguentar a dor,<n>mas minha\ndecisão ruim acabou se<n>voltando contra mim...",
             "choice_data_list": [
                 "Então você sabia que estava machucada.",
                 "Então você sabia que estava machucada."
@@ -14,11 +15,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Desculpa. Não queria esconder isso<n>\nde você. Só achei que daria conta."
+            "text": "...Desculpa. Não queria esconder isso\nde<n>você. Só achei que daria conta."
         },
         {
             "name": "Oguri Cap",
-            "text": "Não queria parar de correr por\ncausa<n>de um machucadinho.",
+            "text": "Não queria parar de correr por\ncausa de<n>um machucadinho.",
             "choice_data_list": [
                 "Não vamos apressar as coisas.\nDescanse por enquanto.",
                 "Então se recupere logo pra voltar a correr!"
@@ -33,18 +34,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Obrigada... É, correr\nsignifica tudo pra<n>mim.",
+            "text": "Obrigada... É, correr significa tudo pra<n>mim.",
             "choice_data_list": [
                 "Então você deveria focar na sua recuperação."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Entendi. Quero voltar pra\npista o<n>quanto antes..."
+            "text": "Entendi. Quero voltar pra pista o quanto<n>antes..."
         },
         {
             "name": "Monólogo",
-            "text": "Por precaução, decido dar a Oguri Cap<n>\numa última tarefa para o dia:<n>descansar."
+            "text": "Por precaução, decido dar a Oguri Cap<n>\numa última tarefa para o dia: descansar."
         },
         {
             "name": "Oguri Cap",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Quero voltar a correr o\nmais rápido<n>possível..."
+            "text": "Quero voltar a correr o mais rápido<n>possível..."
         },
         {
             "name": "Oguri Cap",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "O médico disse que eu deveria pegar<n>leve.\nHmm, em quem será que eu<n>devo ouvir?"
+            "text": "O médico disse que eu deveria pegar<n>leve.\nHmm, em quem será que eu devo<n>ouvir?"
         },
         {
             "name": "Monólogo",
@@ -68,18 +69,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Me recuperar logo? Isso quer\ndizer<n>que não podemos perder\ntempo.<n>Certo, já sei o que fazer.",
+            "text": "Me recuperar logo? Isso quer\ndizer que<n>não podemos perder\ntempo. Certo, já<n>sei o que fazer.",
             "choice_data_list": [
                 "Qual é o plano?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Só preciso usar o... efeito plabeco...<n>\npra me convencer de que estou bem.<n>\nUma vez conheci alguém na floresta<n>\nque me explicou tudo sobre isso."
+            "text": "Só preciso usar o... efeito plabeco...\npra<n>me convencer de que estou bem.\nUma<n>vez conheci alguém na floresta\nque me<n>explicou tudo sobre isso."
         },
         {
             "name": "Oguri Cap",
-            "text": "Vou me recuperar rapidinho pra voltar<n>\na correr... Vou me recuperar rapidinho<n>\npra voltar a correr... Vou me recuperar<n>\nlogo e <i>vou</i> voltar a correr em breve!"
+            "text": "Vou me recuperar rapidinho pra voltar\na<n>correr... Vou me recuperar rapidinho\npra<n>voltar a correr... Vou me recuperar\nlogo<n>e <i>vou</i> voltar a correr em breve!"
         },
         {
             "name": "Monólogo",

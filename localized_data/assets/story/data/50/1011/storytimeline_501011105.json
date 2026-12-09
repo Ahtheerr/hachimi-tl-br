@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "We've arrived at long last."
         },
         {
-            "text": "Give me a minute to put my luggage<n>in\nmy room, then we can begin<n>discussing—"
+            "text": "Give me a minute to put my luggage in<n>\nmy room, then we can begin discussing—"
         },
         {
             "text": "Yo! Found you, Grass! ♪"
         },
         {
-            "text": "Ah, Maruzen! Is your injury all<n>better?"
+            "text": "Ah, Maruzen! Is your injury all better?"
         },
         {
             "name": "Maruzensky",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe... You're not doing half\nbad<n>these days yourself, Grass."
+            "text": "Hehe... You're not doing half\nbad these<n>days yourself, Grass."
         },
         {
             "name": "Grass Wonder",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I have my sights set on a goal, so I<n>\nmust keep working hard until I reach<n>it."
+            "text": "I have my sights set on a goal, so I\nmust<n>keep working hard until I reach it."
         },
         {
             "name": "Maruzensky",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Maruzen... She looms as large as<n>ever.",
+            "text": "Maruzen... She looms as large as ever.",
             "choice_data_list": [
                 "But you won't be overshadowed anymore!",
                 "But you won't be overshadowed anymore!"
@@ -57,7 +58,7 @@
             "text": "Very true!"
         },
         {
-            "text": "With that, Grass kicks off the summer<n>\ncamp stronger than she was last<n>year!"
+            "text": "With that, Grass kicks off the summer<n>\ncamp stronger than she was last year!"
         }
     ]
 }

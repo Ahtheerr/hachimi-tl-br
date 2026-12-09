@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Comentarista",
@@ -25,15 +26,15 @@
         },
         {
             "name": "Espectador A",
-            "text": "Isso foi fantástico! Eu não sabia o<n>que\nesperar depois de ouvir que ela<n>era\nmais adequada pra corridas de<n>milha..."
+            "text": "Isso foi fantástico! Eu não sabia o que<n>\nesperar depois de ouvir que ela era\nmais<n>adequada pra corridas de milha..."
         },
         {
             "name": "Espectador A",
-            "text": "Mas ela foi impressionante,<n>ganhando\nou perdendo! Ela encarou<n>um desafio\nenorme de frente, sem<n>nem piscar!"
+            "text": "Mas ela foi impressionante, ganhando<n>\nou perdendo! Ela encarou um desafio<n>\nenorme de frente, sem nem piscar!"
         },
         {
             "name": "Espectador B",
-            "text": "A próxima corrida dela vai ser o<n>Arima\nKinen, né? Ooh, mal posso<n>esperar pra ver!",
+            "text": "A próxima corrida dela vai ser o Arima<n>\nKinen, né? Ooh, mal posso esperar pra<n>ver!",
             "color_text_info_list": [
                 "Arima Kinen"
             ]
@@ -42,7 +43,7 @@
             "text": "O público está cheio de elogios\npela<n>vitória da Fuji Kiseki."
         },
         {
-            "text": "Aplausos e vivas apaixonados<n>\nchovem sobre ela das arquibancadas."
+            "text": "Aplausos e vivas apaixonados\nchovem<n>sobre ela das arquibancadas."
         },
         {
             "name": "Umamusume de Cabelo Escuro",
@@ -50,44 +51,44 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Obrigada! Pude correr com toda a<n>minha\nalma graças ao apoio de todos<n>vocês!"
+            "text": "Obrigada! Pude correr com toda a minha<n>\nalma graças ao apoio de todos vocês!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "As cortinas se fecharam para a<n>corrida\nde hoje, mas prometo que um<n>milagre\nainda maior aguarda vocês<n>na próxima!"
+            "text": "As cortinas se fecharam para a corrida<n>\nde hoje, mas prometo que um milagre<n>\nainda maior aguarda vocês na próxima!"
         },
         {
             "name": "Fuji Kiseki",
             "text": "Até logo!"
         },
         {
-            "text": "A Fuji Kiseki faz uma reverência<n>educada\npara as arquibancadas,<n>estala os dedos e..."
+            "text": "A Fuji Kiseki faz uma reverência<n>educada\npara as arquibancadas, estala<n>os dedos e..."
         },
         {
             "name": "Espectadores",
             "text": "Uau! De onde tá vindo essa\nfumaça?!<n>Cadê a Fuji Kiseki?!"
         },
         {
-            "text": "E com isso, ela faz a sua saída<n>graciosa."
+            "text": "E com isso, ela faz a sua saída graciosa."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Só pra saber, o que você acha de<n>encararmos\no Takamatsunomiya<n>Kinen em seguida?",
+            "text": "Só pra saber, o que você acha de<n>encararmos\no Takamatsunomiya Kinen<n>em seguida?",
             "color_text_info_list": [
                 "Takamatsunomiya Kinen"
             ]
         },
         {
-            "text": "Pouco depois de voltarmos de Quioto,<n>a Fuji\nKiseki passa na minha sala e<n>começa uma\nconversa com essa<n>pergunta repentina."
+            "text": "Pouco depois de voltarmos de Quioto, a<n>\nFuji Kiseki passa na minha sala e começa<n>\numa conversa com essa pergunta<n>repentina."
         },
         {
-            "text": "Presumi que ela quisesse correr no<n>Japan Cup\ne no Arima Kinen, mas<n>acho que me enganei.",
+            "text": "Presumi que ela quisesse correr no<n>Japan Cup\ne no Arima Kinen, mas acho<n>que me enganei.",
             "color_text_info_list": [
                 "Japan Cup"
             ]
         },
         {
-            "text": "Como o Takamatsunomiya Kinen é<n>um sprint,\nnão consigo deixar de me<n>perguntar...",
+            "text": "Como o Takamatsunomiya Kinen é um<n>\nsprint, não consigo deixar de me<n>perguntar...",
             "choice_data_list": [
                 "As corridas de longa distância\nestão ficando difíceis demais?",
                 "As corridas de longa distância\nestão ficando difíceis demais?"
@@ -95,15 +96,15 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não é isso! Digo, é verdade que não<n>\nsou muito boa com corridas de longa<n>\ndistância, mas isso não tem nada a<n>ver."
+            "text": "Não é isso! Digo, é verdade que não\nsou<n>muito boa com corridas de longa<n>\ndistância, mas isso não tem nada a ver."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ainda tem umas coisas que eu<n>preciso\nresolver, mas vou discutir<n>tudo com você\nassim que eu estiver<n>pronta, tá bom?"
+            "text": "Ainda tem umas coisas que eu preciso<n>\nresolver, mas vou discutir tudo com<n>você\nassim que eu estiver pronta, tá<n>bom?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Por enquanto, eu posso, por favor,<n>correr\nno Takamatsunomiya Kinen?<n>Desculpa\njogar isso em você, mas<n>tudo bem?"
+            "text": "Por enquanto, eu posso, por favor,<n>correr\nno Takamatsunomiya Kinen?<n>Desculpa\njogar isso em você, mas tudo<n>bem?"
         },
         {
             "text": "Tenho tantas perguntas... mas tenho<n>certeza\nde que ela tem um plano, e<n>confio nela.",
@@ -117,26 +118,26 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tava pensando — eu quero fazer um<n>\nshow ainda maior no meu ano sênior<n>\ndo que fiz como corredora clássica."
+            "text": "Tava pensando — eu quero fazer um<n>\nshow ainda maior no meu ano sênior\ndo<n>que fiz como corredora clássica."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você deve ter visto todos os artigos<n>que\nas pessoas escreveram sobre a<n>minha\ntrajetória na disputa da Tríplice<n>Coroa, né?"
+            "text": "Você deve ter visto todos os artigos que<n>\nas pessoas escreveram sobre a minha<n>\ntrajetória na disputa da Tríplice Coroa,<n>né?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A Fuji Kiseki é impulsionada por<n>\ngritos de apoio enquanto encara<n>\ncorridas contra a sua aptidão."
+            "text": "A Fuji Kiseki é impulsionada por gritos<n>de apoio\nenquanto encara corridas<n>contra a sua aptidão."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Embora a agenda dela ainda não<n>tenha\nsido revelada, as expectativas<n>são altas."
+            "text": "Embora a agenda dela ainda não tenha<n>\nsido revelada, as expectativas são altas."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Estão todos ansiosos pelo próximo<n>\nshow dela. Hehe! Dá um pouco\nde<n>vergonha ser elogiada assim."
+            "text": "Estão todos ansiosos pelo próximo\nshow<n>dela. Hehe! Dá um pouco\nde vergonha<n>ser elogiada assim."
         },
         {
-            "text": "Pensando bem, quase todos\nos<n>artigos que existem estão\ncheios de<n>elogios efusivos a ela."
+            "text": "Pensando bem, quase todos os artigos<n>que\nexistem estão cheios de elogios<n>efusivos a ela."
         },
         {
             "name": "Fuji Kiseki",
@@ -144,16 +145,16 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tenho certeza de que todo mundo tá<n>\nansioso por um milagre ainda maior<n>da\nminha parte, e não posso<n>decepcioná-los!"
+            "text": "Tenho certeza de que todo mundo tá<n>\nansioso por um milagre ainda maior da<n>\nminha parte, e não posso<n>decepcioná-los!"
         },
         {
-            "text": "Os elogios exaltando a Fuji\nKiseki<n>não dão sinais de diminuir."
+            "text": "Os elogios exaltando a Fuji\nKiseki não<n>dão sinais de diminuir."
         },
         {
             "text": "Pelo contrário, o discurso carismático<n>\ndela, a saída milagrosa do local e o<n>\nanúncio teatral aumentaram a sua<n>\npopularidade exponencialmente."
         },
         {
-            "text": "Incontáveis artigos e clipes de vídeo<n>\nsobre ela são carregados todos os<n>dias."
+            "text": "Incontáveis artigos e clipes de vídeo<n>\nsobre ela são carregados todos os dias."
         }
     ]
 }

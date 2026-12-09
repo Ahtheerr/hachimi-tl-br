@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Hmm, talvez? Meu coração\ntá<n>batendo bem rápido."
+            "text": "Hmm, talvez? Meu coração\ntá batendo<n>bem rápido."
         },
         {
             "name": "Tokai Teio",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Sim! Lá vou eu! A lenda\nda Teio<n>começa agora!"
+            "text": "Sim! Lá vou eu! A lenda da Teio começa<n>agora!"
         }
     ]
 }

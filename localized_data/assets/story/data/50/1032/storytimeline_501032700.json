@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Tachyon",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "...Hum, o que era mesmo? Passei a<n>\nnoite em claro fazendo os<n>preparativos...",
+            "text": "...Hum, o que era mesmo? Passei a noite<n>\nem claro fazendo os preparativos...",
             "choice_data_list": [
                 "Você parece estar com sono.",
                 "Você parece estar com sono."
@@ -22,11 +23,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Mas tudo bem... Afinal, você é a<n>\ncobaia. Não vai ter... problema<n>nenhum."
+            "text": "Mas tudo bem... Afinal, você é a\ncobaia.<n>Não vai ter... problema nenhum."
         },
         {
             "name": "Monólogo",
-            "text": "Agnes Tachyon está cochilando o<n>tempo todo.\nParece que ela não<n>descansou o suficiente."
+            "text": "Agnes Tachyon está cochilando o tempo<n>todo.\nParece que ela não descansou o<n>suficiente."
         }
     ]
 }

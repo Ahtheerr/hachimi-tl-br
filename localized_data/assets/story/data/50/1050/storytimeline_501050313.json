@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A multidão está em alvoroço,\nmas<n>consigo ouvir a voz dela me<n>\nchamando em meio ao barulho.",
+            "text": "A multidão está em alvoroço, mas<n>consigo ouvir\na voz dela me chamando<n>em meio ao barulho.",
             "choice_data_list": [
                 "Taishin!"
             ]
@@ -44,11 +45,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Eu não corro porque é tudo o que<n>tenho\nou porque não tenho outra<n>escolha..."
+            "text": "Eu não corro porque é tudo o que tenho<n>\nou porque não tenho outra escolha..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Eu corro porque é isso que\neu quero.<n>Eu <i>quero</i> correr!"
+            "text": "Eu corro porque é isso que\neu quero. Eu<n><i>quero</i> correr!"
         },
         {
             "name": "Narita Taishin",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto recebemos os aplausos\nda<n>plateia, Narita Taishin e eu nos<n>\nalegramos com nossa nova<n>determinação\nde continuar seguindo<n>em frente."
+            "text": "Enquanto recebemos os aplausos\nda<n>plateia, Narita Taishin e eu nos<n>\nalegramos com nossa nova<n>determinação\nde continuar seguindo em<n>frente."
         },
         {
             "name": "Narita Taishin",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ugh, você fica muito vergonhoso<n>quando\nse empolga desse jeito,<n>mas... é."
+            "text": "Ugh, você fica muito vergonhoso<n>\nquando se empolga desse jeito, mas... é."
         },
         {
             "name": "Narita Taishin",
@@ -98,11 +99,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Quero que me ajude a me\npreparar<n>para essa corrida."
+            "text": "Quero que me ajude a me\npreparar para<n>essa corrida."
         },
         {
             "name": "Monólogo",
-            "text": "Com nossos novos objetivos em<n>vista,\nNarita Taishin e eu nos<n>preparamos\npara a Tenno Sho de<n>Primavera!"
+            "text": "Com nossos novos objetivos em vista,<n>\nNarita Taishin e eu nos preparamos\npara<n>a Tenno Sho de Primavera!"
         }
     ]
 }

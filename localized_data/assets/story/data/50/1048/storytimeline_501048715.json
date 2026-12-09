@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "Ufa... Agora vou correr pela margem<n>do rio\ne chegar ao dormitório cinco<n>minutos antes\ndo toque de recolher.<n>Excelente! Hoje tá\ntudo saindo<n>exatamente como planejado."
+            "text": "Ufa... Agora vou correr pela margem do<n>rio\ne chegar ao dormitório cinco minutos<n>antes\ndo toque de recolher. Excelente!<n>Hoje tá\ntudo saindo exatamente como<n>planejado."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Você vai correr <i>naquela</i> área? Não vai<n>\nestar lotada pra caramba? Aquele<n>lugar\ntá bombando no Umasta por<n>causa\ndas cenas noturnas super<n>tranquilas."
+            "text": "Você vai correr <i>naquela</i> área? Não vai<n>\nestar lotada pra caramba? Aquele lugar<n>\ntá bombando no Umasta por causa\ndas<n>cenas noturnas super tranquilas."
         },
         {
             "name": "Eishin Flash",
@@ -18,15 +19,15 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "Só faltam dois minutos pra eu sair.<n>Não\ntenho tempo pra mudar o<n>percurso... Talvez\neu possa encurtar a<n>distância? Ah, mas aí—"
+            "text": "Só faltam dois minutos pra eu sair. Não<n>\ntenho tempo pra mudar o percurso...<n>Talvez\neu possa encurtar a distância?<n>Ah, mas aí—"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Opa, quer que eu te mostre um<n>caminho\nmelhor? É mais perto que o<n>rio."
+            "text": "Opa, quer que eu te mostre um caminho<n>\nmelhor? É mais perto que o rio."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Deixa eu ir com você — eu também<n>queria\npassar na loja de<n>conveniência ali embaixo.",
+            "text": "Deixa eu ir com você — eu também<n>queria\npassar na loja de conveniência ali<n>embaixo.",
             "choice_data_list": [
                 "Tá bom, volta logo!",
                 "Você já correu o bastante por hoje."
@@ -38,11 +39,11 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "Ah, espere um pouco! Primeiro,<n>\npreciso calcular a distância e o tempo!"
+            "text": "Ah, espere um pouco! Primeiro,\npreciso<n>calcular a distância e o tempo!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Tosen Jordan acaba<n>\ncorrendo muito mais do que o normal."
+            "text": "E assim, Tosen Jordan acaba\ncorrendo<n>muito mais do que o normal."
         },
         {
             "name": "Tosen Jordan",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "Correr demais com certeza não\nseria<n>bom. Acredito que esse\nseja um<n>julgamento correto."
+            "text": "Correr demais com certeza não seria<n>bom.\nAcredito que esse seja um<n>julgamento correto."
         },
         {
             "name": "Eishin Flash",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Tá bom, tá bom... Me liga se\nse<n>perder. Vou ficar acordada."
+            "text": "Tá bom, tá bom... Me liga se\nse perder.<n>Vou ficar acordada."
         },
         {
             "name": "Monólogo",

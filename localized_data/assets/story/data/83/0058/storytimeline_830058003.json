@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Oh, you're just the person I wanted<n>\nto see! Could I ask you a favor?",
+            "text": "Oh, you're just the person I wanted\nto<n>see! Could I ask you a favor?",
             "choice_data_list": [
                 "What kind of favor?"
             ]
@@ -17,7 +18,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "And it looks like she's already<n>\nfigured out why I was chosen..."
+            "text": "And it looks like she's already\nfigured<n>out why I was chosen..."
         },
         {
             "name": "Tokai Teio",
@@ -25,11 +26,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "And so I find myself semi-coerced<n>into\nquizzing Mejiro McQueen for<n>information..."
+            "text": "And so I find myself semi-coerced into<n>\nquizzing Mejiro McQueen for<n>information..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Oh, it's you... I regret that you\nhad to<n>witness that unsightly\nexhibition the<n>other day...",
+            "text": "Oh, it's you... I regret that you had to<n>witness\nthat unsightly exhibition the<n>other day...",
             "choice_data_list": [
                 "There's something I want to ask you..."
             ]
@@ -40,35 +41,35 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "I've been posed a certain question<n>and\nI'm having difficulty deducing an<n>answer..."
+            "text": "I've been posed a certain question and<n>\nI'm having difficulty deducing an<n>answer..."
         },
         {
             "name": "Monólogo",
-            "text": "It looks like Mejiro McQueen and<n>\nTokai Teio are both struggling\nwith the<n>same task. In that case..."
+            "text": "It looks like Mejiro McQueen and Tokai<n>Teio are\nboth struggling with the same<n>task. In that case..."
         },
         {
             "name": "Tokai Teio",
-            "text": "Whoa, whoa, hey! What are you<n>\ndoing?! Don't come over here!"
+            "text": "Whoa, whoa, hey! What are you\ndoing?!<n>Don't come over here!"
         },
         {
             "name": "Monólogo",
-            "text": "Since they're having trouble with the<n>\nsame issue, I speed up the process<n>\nby getting them to talk to each other."
+            "text": "Since they're having trouble with the<n>\nsame issue, I speed up the process by<n>\ngetting them to talk to each other."
         },
         {
             "name": "Tokai Teio",
-            "text": "Whaaat?! So you're not\nonto<n>anything either?!"
+            "text": "Whaaat?! So you're not onto anything<n>either?!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Why were you acting so carefree<n>when\nyou didn't even have the<n>answer yet?!"
+            "text": "Why were you acting so carefree when<n>\nyou didn't even have the answer yet?!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "You were the one teasing me as if<n><i>you</i>\nhad already settled on an<n>answer!"
+            "text": "You were the one teasing me as if\n<i>you</i><n>had already settled on an answer!"
         },
         {
             "name": "Tokai Teio",
-            "text": "The heck? I can't believe you went<n>crying to\nthe trainer for help after<n>acting all tough!"
+            "text": "The heck? I can't believe you went<n>crying to\nthe trainer for help after acting<n>all tough!"
         },
         {
             "name": "Mejiro McQueen",
@@ -80,19 +81,19 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "I just didn't want to lose,\nthat's all! I<n>mean, look at you..."
+            "text": "I just didn't want to lose, that's\nall! I<n>mean, look at you..."
         },
         {
             "name": "Tokai Teio",
-            "text": "You've got all these strengths that I<n>don't\nhave. You're patient and you<n>never give\nup, no matter what<n>problem you're facing."
+            "text": "You've got all these strengths that I<n>don't\nhave. You're patient and you<n>never give\nup, no matter what problem<n>you're facing."
         },
         {
             "name": "Tokai Teio",
-            "text": "I got all panicked 'cause I figured\nthat<n>persistence of yours would\nlead you<n>to an answer before me..."
+            "text": "I got all panicked 'cause I figured\nthat<n>persistence of yours would\nlead you to<n>an answer before me..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "I... feel the same, actually. I assumed<n>\nyou'd already found an answer\nusing<n>some unique method that\nnever<n>would have occurred to me.",
+            "text": "I... feel the same, actually. I assumed<n>you'd\nalready found an answer using<n>some unique\nmethod that never would<n>have occurred to me.",
             "choice_data_list": [
                 "Aren't <i>those</i> your answers?"
             ]
@@ -107,39 +108,39 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Each of you has strengths\nthat the<n>other lacks... I see."
+            "text": "Each of you has strengths\nthat the other<n>lacks... I see."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "You mean to say that alone you<n>\nwould each be lacking, but as a\npair<n>you form a complete package?"
+            "text": "You mean to say that alone you\nwould<n>each be lacking, but as a\npair you form a<n>complete package?"
         },
         {
             "name": "Tokai Teio",
-            "text": "Mm, not exactly. It's more like...<n>when I\nwatch McQueen, I can see<n>where I'm lacking."
+            "text": "Mm, not exactly. It's more like... when I<n>\nwatch McQueen, I can see where I'm<n>lacking."
         },
         {
             "name": "Tokai Teio",
-            "text": "So I'm motivated to get stronger and<n>fill in\nthose blanks... 'cause I don't<n>want to lose."
+            "text": "So I'm motivated to get stronger and fill<n>in\nthose blanks... 'cause I don't want to<n>lose."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "We're not perfect. But as long as\nwe<n>continue to compete against one\nother<n>without becoming disheartened,\nthen<n>we can keep getting stronger."
+            "text": "We're not perfect. But as long as we<n>\ncontinue to compete against one\nother<n>without becoming disheartened,\nthen we<n>can keep getting stronger."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "That's the reason you chose us,<n>\ncorrect? This dynamic we share?"
+            "text": "That's the reason you chose us,\ncorrect?<n>This dynamic we share?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Excellent! I was curious as to\nwhat<n>you two would discover..."
+            "text": "Excellent! I was curious as to\nwhat you<n>two would discover..."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "But your answer far exceeded my<n>\nexpectations. As you two compete,<n>you\nencourage each other and<n>influence so\nmany, all while carving<n>out a new path..."
+            "text": "But your answer far exceeded my<n>\nexpectations. As you two compete, you<n>\nencourage each other and influence so<n>\nmany, all while carving out a new path..."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "As you better each other, the\nlight that<n>you shine will illuminate\na path toward<n>the future!"
+            "text": "As you better each other, the light that<n>you\nshine will illuminate a path toward<n>the future!"
         },
         {
             "name": "Tokai Teio",
@@ -159,23 +160,23 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "They both looked so\nbeautiful!<n>Elegant, yet cool!"
+            "text": "They both looked so\nbeautiful! Elegant,<n>yet cool!"
         },
         {
             "name": "Kitasan Black",
-            "text": "I hope we get to be on a\nposter like<n>that someday!"
+            "text": "I hope we get to be on a\nposter like that<n>someday!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Uh-huh! It's gonna happen for\nsure!<n>And that's a promise!"
+            "text": "Uh-huh! It's gonna happen\nfor sure! And<n>that's a promise!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "I see... So that's what she meant\nby<n>\"a light that shines toward\nthe future.\"<n>...Well, that's all the\nmore reason to<n>get stronger."
+            "text": "I see... So that's what she meant by \"a<n>light\nthat shines toward the future.\"<n>...Well,\nthat's all the more reason to get<n>stronger."
         },
         {
             "name": "Tokai Teio",
-            "text": "Uh-huh! Let's get way, way stronger!<n>Then\nwe'll shine so bright that<n>everyone's\ngonna have to cover their<n>eyes!"
+            "text": "Uh-huh! Let's get way, way stronger!<n>\nThen we'll shine so bright that<n>everyone's\ngonna have to cover their<n>eyes!"
         }
     ]
 }

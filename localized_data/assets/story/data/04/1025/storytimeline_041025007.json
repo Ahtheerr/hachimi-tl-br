@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "No acampamento de verão,<n>Manhattan Cafe está se esforçando<n>de forma feroz."
+            "text": "No acampamento de verão, Manhattan<n>\nCafe está se esforçando de forma feroz."
         },
         {
             "name": "Manhattan Cafe",
@@ -36,7 +37,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Certo... Bem, nesse caso... há algo<n>que eu gostaria que você fizesse por<n>mim."
+            "text": "Certo... Bem, nesse caso... há algo que<n>\neu gostaria que você fizesse por mim."
         },
         {
             "name": "Manhattan Cafe",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Manhattan Cafe me pediu para vir<n>assistir à corrida dela esta noite.<n>Quando chego ao local de encontro,<n>percebo que ela está sozinha."
+            "text": "Manhattan Cafe me pediu para vir<n>assistir à corrida dela esta noite.<n>\nQuando chego ao local de encontro,<n>percebo que ela está sozinha."
         },
         {
             "name": "Manhattan Cafe",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Enquanto ela puder me ver... você<n>estará seguro. Ela pode tentar te<n>atrair para longe... no entanto...",
+            "text": "Enquanto ela puder me ver... você<n>estará seguro.\nEla pode tentar te atrair<n>para longe... no entanto...",
             "choice_data_list": [
                 "E se isso acontecer?",
                 "\"E se isso acontecer?\""
@@ -98,7 +99,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Engulo em seco. Não tenho ideia do<n>que acontecerá se ela perder, mas<n>sei que há apenas uma resposta para<n>a pergunta em questão.",
+            "text": "Engulo em seco. Não tenho ideia do que<n>acontecerá se ela perder,\nmas sei que há<n>apenas uma resposta para a pergunta<n>em questão.",
             "choice_data_list": [
                 "Eu sempre acreditarei em você.",
                 "\"Eu sempre acreditarei em você.\""
@@ -110,7 +111,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "As regras são simples. Correremos<n>até aquela pedra grande e<n>voltaremos. A primeira a alcançá-lo<n>novamente será a vencedora."
+            "text": "As regras são simples. Correremos até<n>aquela pedra grande e\nvoltaremos. A<n>primeira a alcançá-lo novamente será a<n>vencedora."
         },
         {
             "name": "Manhattan Cafe",
@@ -118,7 +119,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Eu não vou perder. Eu também...<n>fiquei mais rápida. E é tudo graças à<n>sua orientação..."
+            "text": "Eu não vou perder. Eu também... fiquei<n>mais\nrápida. E é tudo graças à sua<n>orientação..."
         },
         {
             "name": "Manhattan Cafe",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Concordo com a cabeça e dou um<n>passo atrás, então levanto meu braço<n>para dar o sinal de partida.",
+            "text": "Concordo com a cabeça e dou um passo<n>atrás,\nentão levanto meu braço para dar<n>o sinal de partida.",
             "choice_data_list": [
                 "Preparar... Vai!"
             ]
@@ -137,19 +138,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela respira fundo e então corre pela<n>noite adentro. Sua silhueta derrete-se<n>na escuridão sombria, assim como eu<n>testemunhei muitas vezes antes."
+            "text": "Ela respira fundo e então corre pela<n>noite adentro.\nSua silhueta derrete-se<n>na escuridão sombria,\nassim como eu<n>testemunhei muitas vezes antes."
         },
         {
             "name": "Monólogo",
-            "text": "Vejo apenas a sombra dela, mas<n>estranhamente, acho que vejo outro<n>conjunto de pegadas atrás das dela,<n>como se alguém estivesse em sua<n>perseguição.",
+            "text": "Vejo apenas a sombra dela, mas<n>estranhamente,\nacho que vejo outro<n>conjunto de pegadas atrás das\ndela,<n>como se alguém estivesse em sua<n>perseguição.",
             "choice_data_list": [
-                "(\"(A \"coisa\" realmente\nestá aqui, então...)\")",
-                "(\"(A \"coisa\" realmente\nestá aqui, então...)\")"
+                "(\"(A \"coisa\" realmente está aqui, então...)\")",
+                "(\"(A \"coisa\" realmente está aqui, então...)\")"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Posso ver a areia sendo levantada<n>atrás delas, e isso indica que elas<n>estão quase lado a lado. Cafe lidera<n>por pouco, com um olhar feroz<n>estampado em seu rosto."
+            "text": "Posso ver a areia sendo levantada atrás<n>delas, e isso\nindica que elas estão quase<n>lado a lado. Cafe lidera por\npouco, com<n>um olhar feroz estampado em seu rosto."
         },
         {
             "name": "Manhattan Cafe",
@@ -157,7 +158,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "(Correr assim... Ficar mais rápida...<n>Mas você não podia contar a<n>ninguém... porque ninguém consegue<n>te ver...)"
+            "text": "(Correr assim... Ficar mais rápida... Mas<n>você não podia\ncontar a ninguém...<n>porque ninguém consegue te ver...)"
         },
         {
             "name": "Manhattan Cafe",
@@ -169,15 +170,15 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Você não será capaz de vê-la...<n>Ninguém pode, não importa o quanto<n>procurem..."
+            "text": "Você não será capaz de vê-la... Ninguém<n>\npode, não importa o quanto procurem..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Eu sou a única... que a percebe. Ela...<n>ela permanece distante, até mesmo<n>de mim..."
+            "text": "Eu sou a única... que a percebe. Ela... ela<n>\npermanece distante, até mesmo de<n>mim..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Eu tinha certeza... de que você não<n>podia vê-la. Mas realmente parece<n>que... você pode..."
+            "text": "Eu tinha certeza... de que você não<n>podia\nvê-la. Mas realmente parece<n>que... você pode..."
         },
         {
             "name": "Manhattan Cafe",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Um vento forte repentino levanta a<n>areia, bloqueando minha visão. As<n>corredoras devem estar chegando à<n>minha posição a qualquer momento,<n>mas não consigo ver nada."
+            "text": "Um vento forte repentino levanta a<n>areia, bloqueando\nminha visão. As<n>corredoras devem estar chegando à<n>minha\nposição a qualquer momento,<n>mas não consigo ver nada."
         },
         {
             "name": "Manhattan Cafe",
@@ -197,19 +198,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "De repente, e como se fosse um fruto<n>da minha imaginação, a tempestade<n>de vento diminui, e a praia está calma<n>mais uma vez."
+            "text": "De repente, e como se fosse um fruto da<n>minha imaginação, a\ntempestade de<n>vento diminui, e a praia está calma mais<n>uma vez."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Ela... não, <i>ela</i>... se foi. Provavelmente<n>porque... ela foi capaz de fazer o que<n>sempre quis..."
+            "text": "Ela... não, <i>ela</i>... se foi. Provavelmente<n>porque...\nela foi capaz de fazer o que<n>sempre quis..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "E isso era... correr como todas as<n>outras."
+            "text": "E isso era... correr como todas as outras."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Como todas na academia... Ganhar e<n>perder... Ficar mais rápida e mais<n>forte..."
+            "text": "Como todas na academia... Ganhar e<n>\nperder... Ficar mais rápida e mais forte..."
         },
         {
             "name": "Manhattan Cafe",
@@ -217,7 +218,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Se ao menos... eu tivesse percebido<n>antes, então ela talvez não tivesse<n>ido atrás de você...",
+            "text": "Se ao menos... eu tivesse percebido<n>antes,\nentão ela talvez não tivesse ido<n>atrás de você...",
             "choice_data_list": [
                 "Mas ela deve estar feliz agora, certo?",
                 "Mas ela deve estar feliz agora, certo?"
@@ -237,7 +238,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Você... deve ter ficado com medo<n>esse tempo todo... No entanto, foi<n>capaz de seguir em frente... como se<n>não fosse nada."
+            "text": "Você... deve ter ficado com medo esse<n>tempo todo... No\nentanto, foi capaz de<n>seguir em frente... como se não fosse<n>nada."
         },
         {
             "name": "Manhattan Cafe",
@@ -253,7 +254,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Há uma estrela cadente... É como se<n>ela estivesse correndo para longe...<n>noite adentro..."
+            "text": "Há uma estrela cadente... É como se ela<n>\nestivesse correndo para longe... noite<n>adentro..."
         },
         {
             "name": "Manhattan Cafe",
@@ -261,7 +262,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tudo fica em silêncio, e Manhattan<n>Cafe e eu contemplamos o céu<n>noturno por um tempo. Este se tornou<n>verdadeiramente um acampamento<n>de verão inesquecível."
+            "text": "Tudo fica em silêncio, e Manhattan Cafe<n>e eu\ncontemplamos o céu noturno por<n>um tempo. Este se tornou<n>\nverdadeiramente um acampamento de<n>verão inesquecível."
         }
     ]
 }

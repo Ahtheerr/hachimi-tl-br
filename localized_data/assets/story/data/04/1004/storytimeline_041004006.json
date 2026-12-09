@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Tenho planos com a Maruzensky de<n>irmos ver chuteiras juntos, mas ela<n>está um pouco atrasada..."
+            "text": "Tenho planos com a Maruzensky de<n>irmos ver\nchuteiras juntos, mas ela está<n>um pouco atrasada..."
         },
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Já vai! Nossa, outra encomenda?! Só<n>um minu—iaaaah?!",
+            "text": "Já vai! Nossa, outra encomenda?! Só um<n>minu—iaaaah?!",
             "choice_data_list": [
                 "Você está bem?!",
                 "Você está bem?!"
@@ -18,11 +19,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ouço um barulho alto seguido de um<n>grito, então instintivamente abro a<n>porta..."
+            "text": "Ouço um barulho alto seguido de um<n>\ngrito, então instintivamente abro a<n>porta..."
         },
         {
             "name": "Monólogo",
-            "text": "Lá dentro, vejo Maruzensky<n>enterrada sob uma pilha de caixas."
+            "text": "Lá dentro, vejo Maruzensky enterrada<n>sob uma pilha de caixas."
         },
         {
             "name": "Maruzensky",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu amo fazer compras online, e eles<n>mandam cada coisa em uma caixa de<n>papelão separada, sabe? Eu nem<n>percebi que elas tinham empilhado<n>tanto."
+            "text": "Eu amo fazer compras online, e eles<n>mandam cada\ncoisa em uma caixa de<n>papelão separada, sabe?\nEu nem<n>percebi que elas tinham empilhado<n>tanto."
         },
         {
             "name": "Maruzensky",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu <i>sempre</i> dou aquela geral quando<n>recebo visitas. Limpo até os<n>cantinhos mais difíceis."
+            "text": "Eu <i>sempre</i> dou aquela geral quando<n>recebo\nvisitas. Limpo até os cantinhos<n>mais difíceis."
         },
         {
             "name": "Maruzensky",
@@ -61,15 +62,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu derrubei meu telefone entre as<n>caixas esta manhã. Então você<n>chegou enquanto eu ainda tentava<n>procurá-lo."
+            "text": "Eu derrubei meu telefone entre as caixas<n>esta manhã.\nEntão você chegou<n>enquanto eu ainda tentava procurá-lo."
         },
         {
             "name": "Maruzensky",
-            "text": "Eu derrubei meu telefone entre as<n>caixas esta manhã. Então você<n>chegou enquanto eu ainda tentava<n>procurá-lo."
+            "text": "Eu derrubei meu telefone entre as caixas<n>esta manhã.\nEntão você chegou<n>enquanto eu ainda tentava procurá-lo."
         },
         {
             "name": "Maruzensky",
-            "text": "Estou superatrasada, <i>e</i> você<n>presenciou a bagunça em que estou<n>vivendo. <i>Suspiro...</i> Eu devia tentar<n>limpar com mais frequência.",
+            "text": "Estou superatrasada, <i>e</i> você presenciou<n>a bagunça em que estou\nvivendo.<n><i>Suspiro...</i> Eu devia tentar limpar com<n>mais frequência.",
             "choice_data_list": [
                 "Eu vou te ajudar a limpar."
             ]
@@ -84,11 +85,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "...É, com você aqui, vai ser um<n>estouro!"
+            "text": "...É, com você aqui, vai ser um estouro!"
         },
         {
             "name": "Maruzensky",
-            "text": "...É, com você aqui, vai ser um<n>estouro!"
+            "text": "...É, com você aqui, vai ser um estouro!"
         },
         {
             "name": "Maruzensky",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Voltamos para a casa dela e<n>passamos as horas seguintes<n>limpando a enorme quantidade de<n>caixas de papelão."
+            "text": "Voltamos para a casa dela e passamos<n>as horas seguintes\nlimpando a enorme<n>quantidade de caixas de papelão."
         },
         {
             "name": "Maruzensky",
@@ -112,11 +113,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "O jantar é por minha conta. Escolha o<n>que quiser — não faça cerimônia. ♪"
+            "text": "O jantar é por minha conta. Escolha\no<n>que quiser — não faça cerimônia. ♪"
         },
         {
             "name": "Maruzensky",
-            "text": "Eu posso até fazer algo do zero se<n>você quiser. Pode não parecer, mas<n>sou uma cozinheira de mão cheia!",
+            "text": "Eu posso até fazer algo do zero se você<n>quiser. Pode\nnão parecer, mas sou uma<n>cozinheira de mão cheia!",
             "choice_data_list": [
                 "Ah, você cozinha muito?",
                 "Ah, você cozinha muito?"
@@ -124,15 +125,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hm, tanto quanto eu limpo. Eu só não<n>tenho paciência quando é só para<n>mim."
+            "text": "Hm, tanto quanto eu limpo. Eu só não<n>\ntenho paciência quando é só para mim."
         },
         {
             "name": "Maruzensky",
-            "text": "Mas hoje é diferente. Você está aqui,<n>então estou supermotivada! Comida<n>japonesa, francesa, chinesa, o que<n>quiser. ♪"
+            "text": "Mas hoje é diferente. Você está aqui,<n>então estou supermotivada!\nComida<n>japonesa, francesa, chinesa, o que<n>quiser. ♪"
         },
         {
             "name": "Maruzensky",
-            "text": "Mas hoje é diferente. Você está aqui,<n>então estou supermotivada! Comida<n>japonesa, francesa, chinesa, o que<n>quiser. ♪"
+            "text": "Mas hoje é diferente. Você está aqui,<n>então estou supermotivada!\nComida<n>japonesa, francesa, chinesa, o que<n>quiser. ♪"
         },
         {
             "name": "Maruzensky",
@@ -140,11 +141,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de comprarmos os<n>ingredientes, Maruzensky prepara<n>um jantar maravilhoso. Ela prepara e<n>serve prato após prato com maestria."
+            "text": "Depois de comprarmos os ingredientes,<n>Maruzensky prepara um jantar<n>\nmaravilhoso. Ela prepara e serve prato<n>após prato com maestria."
         },
         {
             "name": "Monólogo",
-            "text": "A aparência é ótima e o gosto é ainda<n>melhor. Até um chef profissional<n>ficaria impressionado!"
+            "text": "A aparência é ótima e o gosto é ainda<n>melhor.\nAté um chef profissional ficaria<n>impressionado!"
         },
         {
             "name": "Maruzensky",
@@ -166,11 +167,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu queria compensar pelo dia chato<n>que acabou sendo. Espero que não<n>tenha sido muito incômodo."
+            "text": "Eu queria compensar pelo dia chato que<n>acabou\nsendo. Espero que não tenha<n>sido muito incômodo."
         },
         {
             "name": "Maruzensky",
-            "text": "Eu queria compensar pelo dia chato<n>que acabou sendo. Espero que não<n>tenha sido muito incômodo."
+            "text": "Eu queria compensar pelo dia chato que<n>acabou\nsendo. Espero que não tenha<n>sido muito incômodo."
         },
         {
             "name": "Maruzensky",
@@ -182,29 +183,29 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Embora seja mais fácil falar do que<n>fazer — é um saco. Limpar é uma<n>chatice."
+            "text": "Embora seja mais fácil falar do que fazer<n>\n— é um saco. Limpar é uma chatice."
         },
         {
             "name": "Maruzensky",
-            "text": "Eu não odeio nem nada, mas não é o<n>mesmo que correr ou dançar — eu<n>não consigo me empolgar sozinha."
+            "text": "Eu não odeio nem nada, mas não é o<n>mesmo que correr\nou dançar — eu não<n>consigo me empolgar sozinha."
         },
         {
             "name": "Maruzensky",
-            "text": "...Ah! Que tal você dar uma passada<n>aqui de vez em quando para me ver?<n>Não é uma boa ideia?",
+            "text": "...Ah! Que tal você dar uma passada<n>aqui de vez\nem quando para me ver?<n>Não é uma boa ideia?",
             "choice_data_list": [
                 "Pode deixar."
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "...Ah! Que tal você dar uma passada<n>aqui de vez em quando para me ver?<n>Não é uma boa ideia?",
+            "text": "...Ah! Que tal você dar uma passada<n>aqui de vez\nem quando para me ver?<n>Não é uma boa ideia?",
             "choice_data_list": [
                 "Pode deixar."
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Sério? Como posso te agradecer?<n>...Já sei, que tal mais comida caseira?<n>♪"
+            "text": "Sério? Como posso te agradecer? ...Já<n>\nsei, que tal mais comida caseira? ♪"
         },
         {
             "name": "Maruzensky",
@@ -216,19 +217,19 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu vou ficar motivada para manter<n>meu quarto nos trinques, e<n>poderemos curtir a refeição juntos!"
+            "text": "Eu vou ficar motivada para manter meu<n>quarto\nnos trinques, e poderemos curtir<n>a refeição juntos!"
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, isso é <i>supimpa.</i> A motivação,<n>claro, mas a comida vai ter um gosto<n>muito melhor agora que não estou<n>comendo sozinha!"
+            "text": "Ah, isso é <i>supimpa.</i> A motivação, claro,<n>mas a comida vai ter\num gosto muito<n>melhor agora que não estou comendo<n>sozinha!"
         },
         {
             "name": "Maruzensky",
-            "text": "Meus problemas acabaram, <i>e</i> eu<n>tenho algo pelo que esperar!<n>Obrigada, Treinador. ♪"
+            "text": "Meus problemas acabaram, <i>e</i> eu tenho<n>algo\npelo que esperar! Obrigada,<n>Treinador. ♪"
         },
         {
             "name": "Maruzensky",
-            "text": "Meus problemas acabaram, <i>e</i> eu<n>tenho algo pelo que esperar!<n>Obrigada, Treinadora. ♪"
+            "text": "Meus problemas acabaram, <i>e</i> eu tenho<n>algo\npelo que esperar! Obrigada,<n>Treinadora. ♪"
         },
         {
             "name": "Maruzensky",
@@ -240,15 +241,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "São coisas incrivelmente simples,<n>mas estou ansiosa por elas, mal<n>posso esperar!"
+            "text": "São coisas incrivelmente simples, mas<n>\nestou ansiosa por elas, mal posso<n>esperar!"
         },
         {
             "name": "Maruzensky",
-            "text": "Haha, eu não devia estar tão feliz por<n>precisar que você venha ver o estado<n>do meu quarto."
+            "text": "Haha, eu não devia estar tão feliz por<n>precisar\nque você venha ver o estado do<n>meu quarto."
         },
         {
             "name": "Maruzensky",
-            "text": "...Ah, já sei! Talvez você devesse se<n>mudar para o apartamento ao lado. Aí<n>não precisaria viajar tanto até a<n>minha casa. Né?"
+            "text": "...Ah, já sei! Talvez você devesse se<n>mudar para o apartamento\nao lado. Aí<n>não precisaria viajar tanto até a minha<n>casa. Né?"
         },
         {
             "name": "Maruzensky",
@@ -271,7 +272,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Bem, brincadeiras à parte... adoraria<n>te receber aqui a qualquer hora."
+            "text": "Bem, brincadeiras à parte... adoraria te<n>receber aqui a qualquer hora."
         },
         {
             "name": "Maruzensky",
@@ -279,7 +280,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto ela entra no carro e vai<n>embora, percebo pelo sorriso dela<n>que ela estava me provocando."
+            "text": "Enquanto ela entra no carro e vai<n>embora, percebo\npelo sorriso dela que<n>ela estava me provocando."
         }
     ]
 }

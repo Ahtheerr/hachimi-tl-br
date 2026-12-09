@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "One day, while Shinko Windy\nis<n>having lunch with a friend..."
+            "text": "One day, while Shinko Windy\nis having<n>lunch with a friend..."
         },
         {
             "name": "Shinko Windy",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Huh?! It's n-n-n-nothing!\nIt doesn't<n>hurt at all!"
+            "text": "Huh?! It's n-n-n-nothing! It doesn't hurt<n>at all!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Uh, I mean, sure it hurts, but it's not<n>my\nteeth! I definitely don't have a<n>cavity!"
+            "text": "Uh, I mean, sure it hurts, but it's not my<n>\nteeth! I definitely don't have a cavity!"
         },
         {
             "name": "Shinko Windy",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Though her tooth pain turns out to\nbe<n>just the result of biting too hard,<n>\nWindy's day is nonetheless ruined<n>\nby an unwanted visit to the dentist."
+            "text": "Though her tooth pain turns out to\nbe<n>just the result of biting too hard,<n>\nWindy's day is nonetheless ruined\nby an<n>unwanted visit to the dentist."
         }
     ]
 }

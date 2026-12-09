@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One morning, when I get to my office,<n>Mejiro\nDober is already there waiting<n>for me.",
+            "text": "One morning, when I get to my office,<n>\nMejiro Dober is already there waiting<n>for me.",
             "choice_data_list": [
                 "You're early."
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "N-no I'm not. This is a perfectly<n>\nnormal time to be here."
+            "text": "N-no I'm not. This is a perfectly\nnormal<n>time to be here."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Yeah, the new essential oil I bought<n>\nwas really effective, so I slept well!"
+            "text": "Yeah, the new essential oil I bought\nwas<n>really effective, so I slept well!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Actually, aren't <i>you</i> just late?\nAre<n>you getting enough sleep?",
+            "text": "Actually, aren't <i>you</i> just late?\nAre you<n>getting enough sleep?",
             "choice_data_list": [
                 "I am.",
                 "I am."
@@ -25,7 +26,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "How are you? Are you getting<n>enough sleep?",
+            "text": "How are you? Are you getting enough<n>sleep?",
             "choice_data_list": [
                 "I am.",
                 "I am."
@@ -33,7 +34,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "You should at least try to sleep more<n>\non your days off. Use essential\noils to<n>help you or something.",
+            "text": "You should at least try to sleep\nmore on<n>your days off. Use essential\noils to help<n>you or something.",
             "choice_data_list": [
                 "Thanks for worrying about me.",
                 "Thanks for worrying about me."
@@ -41,7 +42,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "That's good... I still worry about\nyou,<n>though, since you're\nalways pushing<n>yourself so hard.",
+            "text": "That's good... I still worry about you,<n>though,\nsince you're always pushing<n>yourself so hard.",
             "choice_data_list": [
                 "Thanks for worrying about me.",
                 "Thanks for worrying about me."
@@ -49,19 +50,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I-I'm just warning you. I'd be<n>negatively\nimpacted too if something<n>happened to\nyou, so you'd better<n>watch yourself!"
+            "text": "I-I'm just warning you. I'd be negatively<n>\nimpacted too if something happened\nto<n>you, so you'd better watch yourself!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "I should be the one saying that.\nIf<n>you'd like, I can recommend\nyou<n>some essential oils."
+            "text": "I should be the one saying that. If you'd<n>like,\nI can recommend you some<n>essential oils."
         },
         {
             "name": "Monólogo",
-            "text": "I should follow Mejiro Dober's<n>\nexample and get more rest."
+            "text": "I should follow Mejiro Dober's\nexample<n>and get more rest."
         },
         {
             "name": "Monólogo",
-            "text": "I should follow Mejiro Dober's<n>\nexample and get more rest."
+            "text": "I should follow Mejiro Dober's\nexample<n>and get more rest."
         }
     ]
 }

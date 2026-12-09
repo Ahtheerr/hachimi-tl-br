@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dentro de uma delas—uma barraca de<n>\ncachorro-quente de<n>yakisoba—encontro\nTamamo Cross<n>com a cabeça entre as mãos.",
+            "text": "Dentro de uma delas—uma barraca de<n>\ncachorro-quente de yakisoba—encontro<n>\nTamamo Cross com a cabeça entre as<n>mãos.",
             "choice_data_list": [
                 "...O que tá acontecendo?",
                 "...O que tá acontecendo?"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ah, Trainer! Boa hora pra aparecer...<n>\nCê, uh, quer um desses?"
+            "text": "Ah, Trainer! Boa hora pra\naparecer... Cê,<n>uh, quer um desses?"
         },
         {
             "name": "Monólogo",
@@ -29,19 +30,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Imagino que pareça mesmo! Yep,<n>\nentendo <i>totalmente</i> o que você quer<n>dizer."
+            "text": "Imagino que pareça mesmo! Yep,<n>entendo\n<i>totalmente</i> o que você quer<n>dizer."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Então, a dona dessa barraca e eu<n>somos\nbem próximas. Ela tinha uma<n>padaria\nantes, e sempre foi muito boa<n>comigo."
+            "text": "Então, a dona dessa barraca e eu somos<n>\nbem próximas. Ela tinha uma padaria<n>\nantes, e sempre foi muito boa comigo."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ela me dava as casquinhas de pão<n>que\nsobravam de graça, o que<n>ajudava\nbastante a economizar na<n>comida..."
+            "text": "Ela me dava as casquinhas de pão que<n>\nsobravam de graça, o que ajudava<n>\nbastante a economizar na comida..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Então quando ouvi dizer que ela ia<n>abrir uma\nbarraca de yakisoba dog,<n>resolvi ajudar\ntrabalhando aqui pra<n>agradecer. Mas..."
+            "text": "Então quando ouvi dizer que ela ia abrir<n>\numa barraca de yakisoba dog, resolvi<n>ajudar\ntrabalhando aqui pra agradecer.<n>Mas..."
         },
         {
             "name": "Tamamo Cross",
@@ -49,11 +50,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "...Espera, não posso simplesmente<n>\ndesistir e ficar reclamando!\nTenho<n>que fazer alguma coisa!"
+            "text": "...Espera, não posso simplesmente<n>desistir e\nficar reclamando! Tenho que<n>fazer alguma coisa!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Só preciso usar a cabeça e mostrar<n>um pouco\ndaquele talento comercial<n>estilo Naniwa!"
+            "text": "Só preciso usar a cabeça e mostrar um<n>pouco\ndaquele talento comercial estilo<n>Naniwa!"
         },
         {
             "name": "Monólogo",
@@ -73,33 +74,33 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Pode apostar que tive! Vamos fazer<n>uma\npromoção “Encha o Quanto<n>Conseguir”!",
+            "text": "Pode apostar que tive! Vamos fazer uma<n>\npromoção “Encha o Quanto Conseguir”!",
             "choice_data_list": [
                 "Uma... quê?"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Cê sabe, igual aquelas promoções de<n>\npepino! O pessoal pega uma sacola\ne<n>enfia o máximo de pepino que<n>\nconsegue lá dentro! É divertido <i>e</i><n>barato!"
+            "text": "Cê sabe, igual aquelas promoções de<n>\npepino! O pessoal pega uma sacola\ne<n>enfia o máximo de pepino que\nconsegue<n>lá dentro! É divertido <i>e</i> barato!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Vamos pegar essa ideia e deixar\no<n>pessoal colocar o máximo de<n>\nyakisoba que quiser dentro dos pães!"
+            "text": "Vamos pegar essa ideia e deixar\no<n>pessoal colocar o máximo de\nyakisoba<n>que quiser dentro dos pães!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Se a gente jogar as cartas certo,<n>\nconseguimos uma tonelada de<n>yakisoba\ne ainda lucramos gastando<n>pouco!"
+            "text": "Se a gente jogar as cartas certo,<n>\nconseguimos uma tonelada de yakisoba<n>\ne ainda lucramos gastando pouco!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "E como o cliente pode rechear o pão<n>do\njeito que quiser, vai poder comer<n>o quanto\naguentar. Além disso, uma<n>ideia inovadora\ndessas vai chamar<n>atenção com certeza!",
+            "text": "E como o cliente pode rechear o pão do<n>\njeito que quiser, vai poder comer o<n>quanto\naguentar. Além disso, uma ideia<n>inovadora\ndessas vai chamar atenção<n>com certeza!",
             "choice_data_list": [
                 "Genial!"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Certo, resolvido isso, agora só<n>precisamos\ndecidir o preço. É só<n>calcular o custo\ndos ingredientes do<n>macarrão... Como\nisso é uma<n>promoção de “Encha o\nQuanto<n>Conseguir”, acho que dá pra<n>\naumentar o preço só um tiquinho..."
+            "text": "Certo, resolvido isso, agora só<n>precisamos\ndecidir o preço. É só calcular<n>o custo\ndos ingredientes do macarrão...<n>Como\nisso é uma promoção de “Encha o<n>\nQuanto Conseguir”, acho que dá pra<n>\naumentar o preço só um tiquinho..."
         },
         {
             "name": "Tamamo Cross",
@@ -107,15 +108,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Exatamente como Tamamo Cross<n>\nplanejou, a estratégia nada<n>\nconvencional dela atrai uma multidão,<n>\ne esgotamos tudo antes do pôr do<n>sol!"
+            "text": "Exatamente como Tamamo Cross<n>planejou, a\nestratégia nada<n>convencional dela atrai uma\nmultidão, e<n>esgotamos tudo antes do pôr do sol!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "...Yep, numa hora dessas, um ábaco<n>\nrealmente é o melhor amigo da<n>pessoa."
+            "text": "...Yep, numa hora dessas, um ábaco<n>\nrealmente é o melhor amigo da pessoa."
         },
         {
             "name": "Monólogo",
-            "text": "Tamamo Cross começa<n>silenciosamente\na fazer cálculos no<n>ábaco."
+            "text": "Tamamo Cross começa silenciosamente<n>\na fazer cálculos no ábaco."
         },
         {
             "name": "Tamamo Cross",
@@ -123,7 +124,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ah, e também temos que ficar de olho<n>\nna concorrência pra ver os preços<n>\ndeles. Certo, vou lá dar uma<n>espionada!"
+            "text": "Ah, e também temos que ficar de olho<n>\nna concorrência pra ver os preços\ndeles.<n>Certo, vou lá dar uma espionada!"
         },
         {
             "name": "Monólogo",
@@ -135,19 +136,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "O novo esquema de preços da<n>Tamamo Cross\ninclui uma promoção<n>oferecendo dois yakisoba\ndogs por<n>um preço absurdamente reduzido!"
+            "text": "O novo esquema de preços da Tamamo<n>Cross\ninclui uma promoção oferecendo<n>dois yakisoba\ndogs por um preço<n>absurdamente reduzido!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Enquanto eu tava fazendo<n>\nreconhecimento, percebi que muita<n>gente\ncomprava as coisas em<n>quantidade."
+            "text": "Enquanto eu tava fazendo<n>\nreconhecimento, percebi que muita<n>\ngente comprava as coisas em<n>quantidade."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Alguns compravam pros amigos,\nmas<n>Umamusume também costumam<n>\ncomer pra caramba sozinhas!"
+            "text": "Alguns compravam pros amigos,\nmas<n>Umamusume também costumam\ncomer<n>pra caramba sozinhas!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Se vender esses dogs em combo e<n>\natingir nossa meta assim, acho que<n>\ndá pra tirar um lucro bem decente!"
+            "text": "Se vender esses dogs em combo e<n>\natingir nossa meta assim, acho que\ndá<n>pra tirar um lucro bem decente!"
         },
         {
             "name": "Tamamo Cross",
@@ -155,7 +156,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A voz poderosa da Tamamo Cross<n>ecoa\npelas barracas... e logo depois,<n>as vendas\ndos nossos yakisoba<n>dogs disparam!"
+            "text": "A voz poderosa da Tamamo Cross ecoa<n>\npelas barracas... e logo depois, as<n>vendas\ndos nossos yakisoba dogs<n>disparam!"
         },
         {
             "name": "Tamamo Cross",
@@ -166,11 +167,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Nããão! Não consigo pensar\nem<n>nenhuma ideia boa!"
+            "text": "Nããão! Não consigo pensar\nem nenhuma<n>ideia boa!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Mas já estamos sem tempo...<n>Dane-se, tempos\ndesesperados<n>pedem medidas desesperadas!"
+            "text": "Mas já estamos sem tempo... Dane-se,<n>tempos\ndesesperados pedem medidas<n>desesperadas!"
         },
         {
             "name": "Monólogo",
@@ -178,15 +179,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eu não queria fazer isso, mas se<n>\nvendermos 80% desses dogs, a gente<n>\nempata as contas. E se vendermos<n>\n90%, bem... aí já dá um lucro razoável!"
+            "text": "Eu não queria fazer isso, mas se<n>\nvendermos 80% desses dogs, a gente<n>\nempata as contas. E se vendermos\n90%,<n>bem... aí já dá um lucro razoável!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Um verdadeiro comerciante nunca<n>foge\nde um desafio! Tenho que ir com<n>tudo!"
+            "text": "Um verdadeiro comerciante nunca foge<n>\nde um desafio! Tenho que ir com tudo!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Cheguem mais, cheguem mais!<n>\nTemos dogs suuuper baratos aqui!"
+            "text": "Cheguem mais, cheguem mais!\nTemos<n>dogs suuuper baratos aqui!"
         },
         {
             "name": "Monólogo",

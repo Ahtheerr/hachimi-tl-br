@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Biwa Hayahide",
-            "text": "Treinador! Eu consegui!\nFiquei em<n>primeiro lugar!"
+            "text": "Treinador! Eu consegui! Fiquei em<n>primeiro lugar!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Estou chegando mais perto...\nFoi mais<n>um passo rumo ao\naperfeiçoamento<n>da equação da vitória!",
+            "text": "Estou chegando mais perto...\nFoi mais<n>um passo rumo ao\naperfeiçoamento da<n>equação da vitória!",
             "choice_data_list": [
                 "Parabéns!",
                 "Mas não podemos perder o foco agora.",
@@ -15,7 +16,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Estou chegando mais perto...\nFoi mais<n>um passo rumo ao\naperfeiçoamento<n>da equação da vitória!",
+            "text": "Estou chegando mais perto...\nFoi mais<n>um passo rumo ao\naperfeiçoamento da<n>equação da vitória!",
             "choice_data_list": [
                 "Parabéns!",
                 "Mas não podemos perder o foco agora.",
@@ -40,7 +41,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Comemoraremos a nossa\nvitória<n>juntos mais uma vez!"
+            "text": "Comemoraremos a nossa\nvitória juntos<n>mais uma vez!"
         },
         {
             "name": "Biwa Hayahide",
@@ -52,18 +53,18 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "A soberba precede a queda, como<n>dizem. É\npreciso sempre avaliar os<n>erros cometidos\ne aprender com eles<n>para a próxima vez."
+            "text": "A soberba precede a queda, como<n>dizem. É\npreciso sempre avaliar os erros<n>cometidos\ne aprender com eles para a<n>próxima vez."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Falando nisso... Houve alguma falha<n>\nna minha largada... ou na arrancada<n>\nfinal? Sinto que eu poderia passar o<n>dia\ninteiro dissecando o meu<n>desempenho.",
+            "text": "Falando nisso... Houve alguma falha\nna<n>minha largada... ou na arrancada\nfinal?<n>Sinto que eu poderia passar o dia\ninteiro<n>dissecando o meu desempenho.",
             "choice_data_list": [
                 "Por que não damos uma\nrevisada juntos rapidinho?"
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Perfeito! E obrigada por não\nme<n>deixar acomodar na vitória."
+            "text": "Perfeito! E obrigada por não\nme deixar<n>acomodar na vitória."
         },
         {
             "name": "Biwa Hayahide",

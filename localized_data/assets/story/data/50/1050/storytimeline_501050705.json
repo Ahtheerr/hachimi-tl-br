@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -12,7 +13,7 @@
             ]
         },
         {
-            "text": "A pedido de Narita Taishin, vamos a<n>um\nshopping próximo à procura de<n>uma livraria.",
+            "text": "A pedido de Narita Taishin, vamos a um<n>\nshopping próximo à procura de uma<n>livraria.",
             "choice_data_list": [
                 "Então, o que você está querendo comprar?",
                 "Então, o que você está querendo comprar?"
@@ -20,7 +21,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "O quê? Ah, não vou comprar nada<n>para mim."
+            "text": "O quê? Ah, não vou comprar nada para<n>mim."
         },
         {
             "name": "Narita Taishin",
@@ -68,11 +69,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Aquelas... Aquelas ali são parte<n>daquela\nsérie de livros de que a<n>Hayahide gosta?"
+            "text": "Aquelas... Aquelas ali são parte daquela<n>\nsérie de livros de que a Hayahide gosta?"
         },
         {
             "name": "Narita Brian",
-            "text": "Hm... Ah, sim. Lembro de ter visto<n>\nvários deles nas estantes dela."
+            "text": "Hm... Ah, sim. Lembro de ter visto\nvários<n>deles nas estantes dela."
         },
         {
             "name": "Narita Brian",
@@ -84,11 +85,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "A Hayahide é irritantemente<n>intrometida e\ninconveniente, e,<n>quando começa a falar de\nalguma<n>coisa, não tem quem a faça parar..."
+            "text": "A Hayahide é irritantemente intrometida<n>e\ninconveniente, e, quando começa a<n>falar de\nalguma coisa, não tem quem a<n>faça parar..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas... ela também me ajuda<n>bastante."
+            "text": "Mas... ela também me ajuda bastante."
         },
         {
             "name": "Narita Brian",
@@ -96,7 +97,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Ela se mete em tudo, fala das<n>maneiras\nmais esquisitas e tem um<n>jeito de\npensar completamente<n>estranho, mas..."
+            "text": "Ela se mete em tudo, fala das maneiras<n>\nmais esquisitas e tem um jeito de\npensar<n>completamente estranho, mas..."
         },
         {
             "name": "Narita Brian",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Claro, posso ajudar por um<n>tempinho."
+            "text": "Claro, posso ajudar por um tempinho."
         },
         {
             "name": "Narita Taishin",
@@ -136,7 +137,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Pare de se intrometer no que não é<n>da sua\nconta, a menos que queira<n>levar uma surra!"
+            "text": "Pare de se intrometer no que não é da<n>sua\nconta, a menos que queira levar uma<n>surra!"
         },
         {
             "text": "Posso ter irritado Narita Taishin,\nmas<n>ainda assim é reconfortante\nver o<n>quanto ela é atenciosa."
@@ -147,7 +148,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Então, de que tipo de livros você<n>gosta?"
+            "text": "Então, de que tipo de livros você gosta?"
         },
         {
             "text": "Nossa conversa no caminho de\nvolta<n>para casa parece um pouco\nmais<n>animada do que de costume."

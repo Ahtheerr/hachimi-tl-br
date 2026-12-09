@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tokai Teio",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Você me viu cruzar a linha de<n>\nchegada?! Ficou impressionado?!",
+            "text": "Você me viu cruzar a linha de\nchegada?!<n>Ficou impressionado?!",
             "choice_data_list": [
                 "Você foi incrível!"
             ]
@@ -17,11 +18,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Mas eu queria muuuito fazer o sinal<n>de paz\nda Dupla Coroa no círculo dos<n>vencedores..."
+            "text": "Mas eu queria muuuito fazer o sinal de<n>paz\nda Dupla Coroa no círculo dos<n>vencedores..."
         },
         {
             "name": "Monólogo",
-            "text": "A decepção de Tokai Teio por\nnão<n>conseguir chegar ao nível\nde Symboli<n>Rudolf fica evidente."
+            "text": "A decepção de Tokai Teio por não<n>conseguir\nchegar ao nível de Symboli<n>Rudolf fica evidente."
         },
         {
             "name": "Tokai Teio",
@@ -33,18 +34,18 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Mas ficar pra baixo não vai me<n>\najudar a derrotar a Presi! Tenho\nque<n>seguir em frente pra alcançá-la!"
+            "text": "Mas ficar pra baixo não vai me\najudar a<n>derrotar a Presi! Tenho\nque seguir em<n>frente pra alcançá-la!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Então tenho que virar a página e<n>focar na\npróxima corrida! É a última<n>das Clássicas...",
+            "text": "Então tenho que virar a página e focar<n>na\npróxima corrida! É a última das<n>Clássicas...",
             "choice_data_list": [
                 "O Kikuka Sho! É melhor você dar tudo de si!"
             ]
         },
         {
             "name": "Tokai Teio",
-            "text": "Isso! Amanhã eu volto direto pro<n>treino!"
+            "text": "Isso! Amanhã eu volto direto pro treino!"
         },
         {
             "name": "Tokai Teio",
@@ -63,7 +64,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nossa investida para a última corrida<n>\nda Coroa, o Kikuka Sho, começa<n>agora!"
+            "text": "Nossa investida para a última corrida\nda<n>Coroa, o Kikuka Sho, começa agora!"
         }
     ]
 }

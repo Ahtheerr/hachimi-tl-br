@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Não dá tempo de pensar em nada<n>\ndurante a corrida. Mas hoje\nsinto que<n>isso é perfeito pra mim."
+            "text": "Não dá tempo de pensar em\nnada<n>durante a corrida. Mas hoje\nsinto que<n>isso é perfeito pra mim."
         },
         {
             "name": "Vodka",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Vodka",
-            "text": "As respostas vêm pra mim\ndurante<n>as corridas. É tipo..."
+            "text": "As respostas vêm pra mim\ndurante as<n>corridas. É tipo..."
         },
         {
             "name": "Vodka",
@@ -33,11 +34,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Pela primeira vez em um tempo,\ntô<n>aqui de cabeça limpa. Tudo\nque<n>preciso fazer é correr rápido."
+            "text": "Pela primeira vez em um tempo,\ntô aqui<n>de cabeça limpa. Tudo\nque preciso fazer<n>é correr rápido."
         },
         {
             "name": "Vodka",
-            "text": "Isso não é tão ruim... Na real,\nsinto<n>que talvez seja mais fácil\nencontrar<n>respostas em horas assim.",
+            "text": "Isso não é tão ruim... Na real,\nsinto que<n>talvez seja mais fácil\nencontrar<n>respostas em horas assim.",
             "choice_data_list": [
                 "Beleza. Então vamos procurar!",
                 "Beleza. Então vamos procurar!"
@@ -49,7 +50,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Victoria, você pode ser a deusa\nda<n>vitória, mas dispenso as\nbênçãos.<n>Vou vencer do <i>meu</i> jeito!",
+            "text": "Victoria, você pode ser a deusa da<n>vitória, mas\ndispenso as bênçãos. Vou<n>vencer do <i>meu</i> jeito!",
             "color_text_info_list": [
                 "Victoria"
             ]

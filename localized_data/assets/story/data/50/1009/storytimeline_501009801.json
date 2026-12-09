@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "After performing in the town's<n>\nholiday show, Scarlet and Vodka\nget<n>invited to the big after-party."
+            "text": "After performing in the town's\nholiday<n>show, Scarlet and Vodka\nget invited to<n>the big after-party."
         },
         {
             "name": "Vodka",
@@ -18,26 +19,26 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Oh, wow, they even got <i>that</i><n>orchestra!\nI've seen them on TV<n>before, but it's\namazing getting to<n>hear them live!"
+            "text": "Oh, wow, they even got <i>that</i> orchestra!<n>\nI've seen them on TV before, but it's<n>\namazing getting to hear them live!"
         },
         {
             "name": "Monólogo",
-            "text": "Taking a look around, I see tabletop<n>\ngames, lavish decorations, and lively<n>\nevents... Even Vodka and Scarlet<n>have\nput aside their differences for<n>now.",
+            "text": "Taking a look around, I see tabletop<n>\ngames, lavish decorations, and lively<n>\nevents... Even Vodka and Scarlet have<n>\nput aside their differences for now.",
             "choice_data_list": [
                 "You two have fun, okay?"
             ]
         },
         {
             "name": "Magician",
-            "text": "And when I remove the cloth...<n>What's\nthis?! It's the ball you were<n>just holding!"
+            "text": "And when I remove the cloth... What's<n>\nthis?! It's the ball you were just holding!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Huh? B-but how? I was holding\nit<n>just a second ago! Vodka,\ndid you<n>see what happened?"
+            "text": "Huh? B-but how? I was holding it just a<n>second\nago! Vodka, did you see what<n>happened?"
         },
         {
             "name": "Vodka",
-            "text": "Nah, it just suddenly appeared\nunder<n>the thing like real magic! That\nwas so<n>cool! Do it again, do it again!"
+            "text": "Nah, it just suddenly appeared under<n>\nthe thing like real magic! That was\nso<n>cool! Do it again, do it again!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -45,27 +46,27 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Come look! You can see the\ntree<n>outside from here. Santa's\nout giving<n>presents to little kids."
+            "text": "Come look! You can see the tree outside<n>from\nhere. Santa's out giving presents to<n>little kids."
         },
         {
             "name": "Vodka",
-            "text": "Man, I remember sittin' on Mall<n>Santa's\nlap as a kid. Heh. I got in<n>trouble for\nalmost pullin' off his fake<n>beard."
+            "text": "Man, I remember sittin' on Mall Santa's<n>\nlap as a kid. Heh. I got in trouble\nfor<n>almost pullin' off his fake beard."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ahaha, of course <i>you'd</i> be the one<n>\nannoying Santa. Knowing you, I bet<n>you\nkept yanking at his beard<n>anyways."
+            "text": "Ahaha, of course <i>you'd</i> be the one<n>\nannoying Santa. Knowing you, I bet\nyou<n>kept yanking at his beard anyways."
         },
         {
             "name": "Vodka",
-            "text": "Huh?! H-how'd you know\nthat?! I... I<n>don't <i>think</i> I ever told\nyou about it<n>before... or did I?"
+            "text": "Huh?! H-how'd you know that?! I... I<n>don't\n<i>think</i> I ever told you about it<n>before... or did I?"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "No, dummy. I just know what you're<n>like. ♪"
+            "text": "No, dummy. I just know what you're like.<n>♪"
         },
         {
             "name": "Monólogo",
-            "text": "I regroup with Scarlet and Vodka, and<n>\nwe head over to the ritzy dinner<n>buffet."
+            "text": "I regroup with Scarlet and Vodka, and<n>\nwe head over to the ritzy dinner buffet."
         },
         {
             "name": "Daiwa Scarlet",
@@ -81,11 +82,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Whoops, 'scuse me, pardon me,<n>\ncomin' through! ...Hehe, I managed to<n>\nsnag a whole mountain of goodies!"
+            "text": "Whoops, 'scuse me, pardon me,\ncomin'<n>through! ...Hehe, I managed\nto snag a<n>whole mountain of goodies!"
         },
         {
             "name": "Party Guest A",
-            "text": "Aw, look at her running around! A<n>growing\ngirl's gotta have her food,<n>huh? Heheh!"
+            "text": "Aw, look at her running around! A<n>growing\ngirl's gotta have her food, huh?<n>Heheh!"
         },
         {
             "name": "Party Guest B",
@@ -105,11 +106,11 @@
         },
         {
             "name": "Vodka",
-            "text": "W-why?! It's not like what I did was<n>a crime\nagainst manners! Everyone<n>does it at Tracen!"
+            "text": "W-why?! It's not like what I did was a<n>crime\nagainst manners! Everyone does it<n>at Tracen!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "That's a school cafeteria, not a\nfancy<n>party. You're supposed to\nget in line<n>and take modest portions."
+            "text": "That's a school cafeteria, not a\nfancy<n>party. You're supposed to get\nin line<n>and take modest portions."
         },
         {
             "name": "Vodka",
@@ -117,15 +118,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Sorry. I dunno how these fancy<n>places\nwork... I didn't mean to<n>embarrass you two."
+            "text": "Sorry. I dunno how these fancy places<n>\nwork... I didn't mean to embarrass you<n>two."
         },
         {
             "name": "Vodka",
-            "text": "...Y-Y'know what, I think I'm kinda<n>\noutta place here, so I'll just head\nout.<n>You guys enjoy the food!"
+            "text": "...Y-Y'know what, I think I'm kinda\noutta<n>place here, so I'll just head\nout. You<n>guys enjoy the food!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "You're joking, right? I\ncan't believe<n>you, you idiot!"
+            "text": "You're joking, right? I can't\nbelieve you,<n>you idiot!"
         },
         {
             "name": "Vodka",
@@ -133,11 +134,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "I never said you were\nembarrassing<n>or out of place!"
+            "text": "I never said you were\nembarrassing or<n>out of place!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "It's just annoying having people<n>\ntreat someone my age like a little kid!"
+            "text": "It's just annoying having people treat<n>\nsomeone my age like a little kid!"
         },
         {
             "name": "Vodka",
@@ -145,11 +146,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "I mean, you're <i>my</i> rival! Let's show<n>them\nthat we're not just kids running<n>around."
+            "text": "I mean, you're <i>my</i> rival! Let's show them<n>\nthat we're not just kids running around."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Show them that you deserve to\nbe<n>here, just like it's a race!"
+            "text": "Show them that you deserve\nto be here,<n>just like it's a race!"
         },
         {
             "name": "Vodka",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Sure, I'm in! But uh,\nwhat should we<n>do first?"
+            "text": "Sure, I'm in! But uh, what should we do<n>first?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -169,15 +170,15 @@
         },
         {
             "name": "Party Guest B",
-            "text": "Oh, there's that kid again. I wonder<n>\nwhat she and her little friend are up<n>to?"
+            "text": "Oh, there's that kid again. I wonder\nwhat<n>she and her little friend are up to?"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Happy holidays! Is everyone<n>\nenjoying the buffet?"
+            "text": "Happy holidays! Is everyone\nenjoying<n>the buffet?"
         },
         {
             "name": "Vodka",
-            "text": "We're gonna rev the party up even<n>more\nwith a special performance for<n>you all!"
+            "text": "We're gonna rev the party up even more<n>\nwith a special performance for you all!"
         },
         {
             "name": "Scarlet & Vodka",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The two put on an impromptu show.<n>They're\nshockingly coordinated<n>despite the complete\nlack of prep, and<n>the guests love it!"
+            "text": "The two put on an impromptu show.<n>\nThey're shockingly coordinated despite<n>the\ncomplete lack of prep, and the<n>guests love it!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -193,7 +194,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Sure, I'm in! But uh,\nwhat should we<n>do first?"
+            "text": "Sure, I'm in! But uh, what should we do<n>first?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -201,15 +202,15 @@
         },
         {
             "name": "Party Guest B",
-            "text": "Oh, there's that kid again. I wonder<n>\nwhat she and her little friend are up<n>to?"
+            "text": "Oh, there's that kid again. I wonder\nwhat<n>she and her little friend are up to?"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Happy holidays! Is everyone<n>\nenjoying the buffet?"
+            "text": "Happy holidays! Is everyone\nenjoying<n>the buffet?"
         },
         {
             "name": "Vodka",
-            "text": "We're gonna rev the party up even<n>more\nwith a special performance for<n>you all!"
+            "text": "We're gonna rev the party up even more<n>\nwith a special performance for you all!"
         },
         {
             "name": "Scarlet & Vodka",
@@ -217,35 +218,35 @@
         },
         {
             "name": "Monólogo",
-            "text": "The two give the impromptu show<n>\neverything they've got. When they<n>\nwrap up, they both look wiped."
+            "text": "The two give the impromptu show<n>\neverything they've got. When they\nwrap<n>up, they both look wiped."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Good, now let's try this again. I'm<n>\ngoing to get in line for the buffet,\nso<n>follow me and copy what I do."
+            "text": "Good, now let's try this again. I'm\ngoing<n>to get in line for the buffet,\nso follow me<n>and copy what I do."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "First, you take just one plate. Then,<n>\nyou go down the buffet in order,<n>placing\nsmall portions neatly on the<n>plate. And\nmake sure you arrange<n>everything nicely."
+            "text": "First, you take just one plate. Then, you<n>\ngo down the buffet in order, placing<n>\nsmall portions neatly on the plate. And<n>\nmake sure you arrange everything<n>nicely."
         },
         {
             "name": "Vodka",
-            "text": "Whoa... For a second there, I<n>\nwould've believed you were actually<n>\nsome fancy-shmancy rich girl."
+            "text": "Whoa... For a second there, I would've<n>believed\nyou were actually some<n>fancy-shmancy rich girl."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Is that supposed to be a\ncompliment<n>or not?! Ugh, just take\na plate and try<n>it yourself, okay?"
+            "text": "Is that supposed to be a compliment or<n>not?!\nUgh, just take a plate and try it<n>yourself, okay?"
         },
         {
             "name": "Monólogo",
-            "text": "Scarlet walks Vodka through the<n>\nproper etiquette step by step. I\nnotice<n>warm, approving nods from\nthe older<n>patrons around us, so it\nlooks like the<n>operation's a success!"
+            "text": "Scarlet walks Vodka through the proper<n>\netiquette step by step. I notice warm,<n>\napproving nods from the older patrons<n>around\nus, so it looks like the<n>operation's a success!"
         },
         {
             "name": "Monólogo",
-            "text": "After the party, Scarlet and Vodka<n>\nhead back to Tracen with confident,<n>\nsatisfied smiles on their faces."
+            "text": "After the party, Scarlet and Vodka\nhead<n>back to Tracen with confident,\nsatisfied<n>smiles on their faces."
         },
         {
             "name": "Vodka",
-            "text": "Y'know... we should go to another<n>\nfancy party some time! Seein'\nas I<n>know their game now."
+            "text": "Y'know... we should go to another fancy<n>party\nsome time! Seein' as I know their<n>game now."
         },
         {
             "name": "Daiwa Scarlet",
@@ -253,35 +254,35 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "...But I guess you did okay-ish<n>\nenough that I could maybe consider it."
+            "text": "...But I guess you did okay-ish enough<n>\nthat I could maybe consider it."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Good, now let's try this again. I'm<n>\ngoing to get in line for the buffet,\nso<n>follow me and copy what I do."
+            "text": "Good, now let's try this again. I'm\ngoing<n>to get in line for the buffet,\nso follow me<n>and copy what I do."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "First, you take just one plate. Then,<n>\nyou go down the buffet in order,<n>placing\nsmall portions neatly on the<n>plate. And\nmake sure you arrange<n>everything nicely."
+            "text": "First, you take just one plate. Then, you<n>\ngo down the buffet in order, placing<n>\nsmall portions neatly on the plate. And<n>\nmake sure you arrange everything<n>nicely."
         },
         {
             "name": "Vodka",
-            "text": "Whoa... For a second there, I<n>\nwould've believed you were actually<n>\nsome fancy-shmancy rich girl."
+            "text": "Whoa... For a second there, I would've<n>believed\nyou were actually some<n>fancy-shmancy rich girl."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Is that supposed to be a\ncompliment<n>or not?! Ugh, just take\na plate and try<n>it yourself, okay?"
+            "text": "Is that supposed to be a compliment or<n>not?!\nUgh, just take a plate and try it<n>yourself, okay?"
         },
         {
             "name": "Monólogo",
-            "text": "Scarlet walks Vodka through the<n>proper\netiquette step by step. I notice<n>warm,\napproving nods from the older<n>patrons around\nus, so it looks like<n>they're doing okay."
+            "text": "Scarlet walks Vodka through the proper<n>\netiquette step by step. I notice warm,<n>\napproving nods from the older patrons<n>\naround us, so it looks like they're doing<n>okay."
         },
         {
             "name": "Monólogo",
-            "text": "But by the time they get back to<n>Tracen\nafter the party, they're both<n>exhausted."
+            "text": "But by the time they get back to Tracen<n>\nafter the party, they're both exhausted."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Next time I go out with you, it's\ngotta<n>be somewhere casual..."
+            "text": "Next time I go out with you, it's\ngotta be<n>somewhere casual..."
         }
     ]
 }

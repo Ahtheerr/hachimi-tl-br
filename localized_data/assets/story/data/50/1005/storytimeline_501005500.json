@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ai... Por que meus músculos tão<n>\ndoendo? Mas se os músculos dessa<n>\nregião tão doendo, deve significar<n>que..."
+            "text": "Ai... Por que meus músculos tão<n>doendo?\nMas se os músculos dessa<n>região\ntão doendo, deve significar que..."
         },
         {
             "name": "Fuji Kiseki",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não, isso só vai causar preocupação<n>\ndesnecessária. É melhor eu ir na<n>\nenfermaria e ser examinada<n>primeiro..."
+            "text": "Não, isso só vai causar preocupação<n>\ndesnecessária. É melhor eu ir na<n>\nenfermaria e ser examinada primeiro..."
         },
         {
             "name": "Fuji Kiseki",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Fui à enfermaria ver o\nque tinha de<n>errado, e...",
+            "text": "Fui à enfermaria ver o que tinha de<n>errado, e...",
             "choice_data_list": [
                 "E?",
                 "E?"
@@ -41,11 +42,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Desculpa, desculpa. Não culpo você<n>\npor ficar preocupado. Eu também<n>\nfiquei com medo no começo."
+            "text": "Desculpa, desculpa. Não culpo você\npor<n>ficar preocupado. Eu também\nfiquei com<n>medo no começo."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu geralmente nunca fico dolorida<n>\nporque costumava dançar muito, e<n>nunca\nsenti dor nessa área em<n>particular."
+            "text": "Eu geralmente nunca fico dolorida<n>\nporque costumava dançar muito, e<n>\nnunca senti dor nessa área em particular."
         },
         {
             "name": "Fuji Kiseki",
@@ -65,11 +66,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Novas portas se abriram, e agora<n>posso\nvoar ainda mais<n>magnificamente pela\ngrama do que<n>antes... Conto com você para<n>\ncontinuar com o bom trabalho,<n>Treinador!"
+            "text": "Novas portas se abriram, e agora posso<n>\nvoar ainda mais magnificamente pela<n>\ngrama do que antes... Conto com você<n>para\ncontinuar com o bom trabalho,<n>Treinador!"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que a Fuji Kiseki aprendeu<n>\nque ainda tem um longo caminho pela<n>\nfrente em termos de treinamento."
+            "text": "Parece que a Fuji Kiseki aprendeu\nque<n>ainda tem um longo caminho pela\nfrente<n>em termos de treinamento."
         }
     ]
 }

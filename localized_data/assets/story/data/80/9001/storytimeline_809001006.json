@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Tazuna e eu estamos voltando para<n>\ncasa um pouco tarde depois de<n>\naproveitar nosso dia fora, quando..."
+            "text": "Tazuna e eu estamos voltando para\ncasa<n>um pouco tarde depois de\naproveitar<n>nosso dia fora, quando..."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Sinto a presença de alunas.\nDuas...<n>não, três delas?"
+            "text": "Sinto a presença de alunas.\nDuas... não,<n>três delas?"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -29,15 +30,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Assim que diz isso, ela sai\nem<n>disparada noite adentro.",
+            "text": "Assim que diz isso, ela sai\nem disparada<n>noite adentro.",
             "choice_data_list": [
-                "(O que é preocupante.\nAfinal, já está tarde...)",
-                "(O que é preocupante.\nAfinal, já está tarde...)"
+                "(O que é preocupante. Afinal, já está tarde...)",
+                "(O que é preocupante. Afinal, já está tarde...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Decido esperar até a Tazuna voltar<n>\npara poder acompanhá-la até em<n>casa."
+            "text": "Decido esperar até a Tazuna voltar\npara<n>poder acompanhá-la até em casa."
         },
         {
             "name": "Monólogo",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Já chega, Taiki Shuttle! Volte para\no<n>seu dormitório agora mesmo!"
+            "text": "Já chega, Taiki Shuttle! Volte para\no seu<n>dormitório agora mesmo!"
         },
         {
             "name": "Taiki Shuttle",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Até como treinador, devo dizer que a<n>\naceleração da Tazuna é<n>extraordinária!"
+            "text": "Até como treinador, devo dizer que a<n>\naceleração da Tazuna é extraordinária!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -87,14 +88,14 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Hum, é impressão minha ou...\nseus<n>olhos estão brilhando?",
+            "text": "Hum, é impressão minha ou...\nseus olhos<n>estão brilhando?",
             "choice_data_list": [
                 "Diga-me, Tazuna, qual é o seu sonho?"
             ]
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Meu sonho?! Bem... É que as<n>Umamusume\ncresçam com saúde e<n>que as corridas\ncontinuem<n>melhorando por muitos anos..."
+            "text": "Meu sonho?! Bem... É que as<n>Umamusume\ncresçam com saúde e que<n>as corridas\ncontinuem melhorando por<n>muitos anos..."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Sinceramente, <username>!\nVocê<n>me deu um baita susto."
+            "text": "Sinceramente, <username>!\nVocê me<n>deu um baita susto."
         },
         {
             "name": "Tazuna Hayakawa",

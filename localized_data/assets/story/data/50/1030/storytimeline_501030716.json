@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Rice Shower e eu chegamos\nao<n>refeitório para almoçar."
+            "text": "Rice Shower e eu chegamos\nao refeitório<n>para almoçar."
         },
         {
             "name": "Rice Shower",
-            "text": "Fatias de torta de maçã!\nParecem tão<n>gostosas..."
+            "text": "Fatias de torta de maçã! Parecem tão<n>gostosas..."
         },
         {
             "name": "Rice Shower",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "É-é que... nos contos infantis do<n>\nmundo todo, há muitos vilões<n>\ngananciosos que comem demais."
+            "text": "É-é que... nos contos infantis do mundo<n>todo, há\nmuitos vilões gananciosos que<n>comem demais."
         },
         {
             "name": "Rice Shower",
-            "text": "Eu também como bastante...\nE se eu<n>me tornar uma vilã?",
+            "text": "Eu também como bastante...\nE se eu me<n>tornar uma vilã?",
             "choice_data_list": [
                 "Ainda falta muito para isso acontecer."
             ]
@@ -36,7 +37,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, começo a notar que<n>Rice\nShower está prestando bastante<n>atenção\nao tamanho das porções que<n>come."
+            "text": "Depois disso, começo a notar que Rice<n>\nShower está prestando bastante<n>atenção\nao tamanho das porções que<n>come."
         }
     ]
 }

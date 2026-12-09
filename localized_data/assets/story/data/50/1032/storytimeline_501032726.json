@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto estou\npasseando<n>com Agnes Tachyon..."
+            "text": "Um dia, enquanto estou\npasseando com<n>Agnes Tachyon..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Acho que chegou a hora de você<n>desistir e\nbeber minha nova mistura.<n>Prometo que uma\nexperiência<n>completamente nova te espera.",
+            "text": "Acho que chegou a hora de você desistir<n>e\nbeber minha nova mistura. Prometo<n>que uma\nexperiência completamente<n>nova te espera.",
             "choice_data_list": [
                 "Aquela máquina de pegar pelúcias\nali também parece promissora!",
                 "Aquela máquina de pegar pelúcias\nali também parece promissora!"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Beba isso e pode considerar todos os<n>\nprêmios como seus! Agora, anda!<n>Vira! Vira!"
+            "text": "Beba isso e pode considerar todos os<n>\nprêmios como seus! Agora, anda! Vira!<n>Vira!"
         },
         {
             "name": "Agnes Tachyon",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você realmente dá trabalho, meu<n>\npequeno ratinho! Ah, e se os<n>resultados\nnão forem bons, vou fazer<n>você\nexperimentar outra bebida!<n>Entendido?"
+            "text": "Você realmente dá trabalho, meu<n>\npequeno ratinho! Ah, e se os resultados<n>\nnão forem bons, vou fazer você<n>\nexperimentar outra bebida! Entendido?"
         },
         {
             "name": "Monólogo",

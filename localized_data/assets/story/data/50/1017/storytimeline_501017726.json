@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,19 +11,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela aponta para uma máquina de<n>garra.\nOs prêmios parecem ser<n>bichinhos de\npelúcia em formato de<n>Umamusume."
+            "text": "Ela aponta para uma máquina de garra.<n>\nOs prêmios parecem ser bichinhos de<n>\npelúcia em formato de Umamusume."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Que variedade maravilhosa de<n>\nmodelos. São um charme, não acha?"
+            "text": "Que variedade maravilhosa de\nmodelos.<n>São um charme, não acha?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Ficariam perfeitos na sala do<n>conselho\nestudantil... Hmmm, o que<n>fazer..."
+            "text": "Ficariam perfeitos na sala do conselho<n>\nestudantil... Hmmm, o que fazer..."
         },
         {
             "name": "Monólogo",
-            "text": "Symboli Rudolf fica em silêncio,<n>\nencarando as pelúcias.",
+            "text": "Symboli Rudolf fica em\nsilêncio,<n>encarando as pelúcias.",
             "choice_data_list": [
                 "O que foi?",
                 "O que foi?"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Não tenho muita experiência com<n>\nesses centros de entretenimento.<n>\nPara dizer a verdade, nunca joguei<n>\nem uma máquina de garra antes.",
+            "text": "Não tenho muita experiência com esses<n>centros\nde entretenimento. Para dizer a<n>verdade,\nnunca joguei em uma máquina<n>de garra antes.",
             "choice_data_list": [
                 "Quer que eu tente?",
                 "Quer que eu tente?"
@@ -38,7 +39,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Parte de liderar é escolher a\npessoa<n>certa para a tarefa. Eu\nseria uma tola<n>se recusasse."
+            "text": "Parte de liderar é escolher a pessoa<n>certa\npara a tarefa. Eu seria uma tola se<n>recusasse."
         },
         {
             "name": "Symboli Rudolf",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Agora não posso falhar de jeito<n>nenhum!"
+            "text": "Agora não posso falhar de jeito nenhum!"
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Ohohohoho! Minhas queridas<n>tolinhas,\nvocês se preocupam<n>demais! Não há nada\nde errado<n>comigo, absolutamente nada!",
+            "text": "Ohohohoho! Minhas queridas tolinhas,<n>\nvocês se preocupam demais! Não há<n>nada\nde errado comigo, absolutamente<n>nada!",
             "choice_data_list": [
                 "Você está bem mesmo?"
             ]
@@ -37,11 +38,11 @@
         },
         {
             "name": "King Halo",
-            "text": "A-as minhas pernas só se<n>\nembaraçaram um pouco! Nada com<n>\nque vocês tenham que se preocupar!"
+            "text": "A-as minhas pernas só se\nembaraçaram<n>um pouco! Nada com\nque vocês tenham<n>que se preocupar!"
         },
         {
             "name": "Monólogo",
-            "text": "A King Halo pode até estar se<n>fazendo\nde forte, mas é óbvio que ela<n>está\ncansada. Talvez eu devesse<n>mudar\no cronograma de corridas<n>dela..."
+            "text": "A King Halo pode até estar se fazendo<n>de forte,\nmas é óbvio que ela está<n>cansada. Talvez eu\ndevesse mudar o<n>cronograma de corridas dela..."
         }
     ]
 }

@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Brian",
-            "text": "Esqueça. Foi erro meu,\nentão eu<n>mesma resolvo."
+            "text": "Esqueça. Foi erro meu, então eu mesma<n>resolvo."
         },
         {
             "name": "Monólogo",
-            "text": "No caminho para os campos de<n>\ntreinamento, ouço indícios de uma<n>\ndiscussão. Ao me aproximar, vejo<n>uma\npilha enorme de caixas de<n>papelão.",
+            "text": "No caminho para os campos de<n>\ntreinamento, ouço indícios de uma<n>\ndiscussão. Ao me aproximar, vejo uma<n>\npilha enorme de caixas de papelão.",
             "choice_data_list": [
                 "Tem algo errado?",
                 "Tem algo errado?"
@@ -21,7 +22,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Mas Brian, somos todas da mesma<n>equipe!\nÉ claro que ficaríamos felizes<n>em ajudar\nde qualquer maneira que<n>pudermos!",
+            "text": "Mas Brian, somos todas da mesma<n>equipe!\nÉ claro que ficaríamos felizes em<n>ajudar\nde qualquer maneira que<n>pudermos!",
             "choice_data_list": [
                 "Eu vou ajudar também.",
                 "Eu vou ajudar também."
@@ -29,31 +30,31 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, corremos para\nreduzir o<n>excesso de chuteiras."
+            "text": "E assim, corremos para reduzir\no excesso<n>de chuteiras."
         },
         {
             "name": "Special Week",
-            "text": "Corra, não ande, para se inscrever\nna<n>Corrida Comemorativa Silence<n>\nSuzuka! Inscreva-se hoje e\nganhe<n>um par de chuteiras!"
+            "text": "Corra, não ande, para se inscrever na<n>\nCorrida Comemorativa Silence Suzuka!<n>\nInscreva-se hoje e ganhe um par de<n>chuteiras!"
         },
         {
             "name": "Estudante A",
-            "text": "Hein?! Podemos correr com <i>a</i><n>Suzuka?! Er,\ncom licença! Eu gostaria<n>de me inscrever!"
+            "text": "Hein?! Podemos correr com <i>a</i> Suzuka?!<n>Er,\ncom licença! Eu gostaria de me<n>inscrever!"
         },
         {
             "name": "Rice Shower",
-            "text": "N-nooossa! Não acredito que estas<n>\nchuteiras são de graça! Er... \"E\nsão<n>tão fáceis de correr nelas!\""
+            "text": "N-nooossa! Não acredito que estas<n>chuteiras são\nde graça! Er... \"E são tão<n>fáceis de correr nelas!\""
         },
         {
             "name": "Estudante B",
-            "text": "Hm... Parece um pouco suspeito, mas<n>acho\nque não custa nada testar se<n>são de graça..."
+            "text": "Hm... Parece um pouco suspeito, mas<n>acho\nque não custa nada testar se são<n>de graça..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Peguem suas chuteiras aqui! Elas<n>estão\ncom um preço bem razoável —<n>quero dizer,\nde graça! <i>E</i> elas também<n>são as favoritas\nda única e<n>inigualável Narita Brian!"
+            "text": "Peguem suas chuteiras aqui! Elas estão<n>\ncom um preço bem razoável — quero<n>\ndizer, de graça! <i>E</i> elas também são as<n>\nfavoritas da única e inigualável Narita<n>Brian!"
         },
         {
             "name": "Estudante C",
-            "text": "Quer dizer que podemos usar as<n>mesmas\nchuteiras que a Brian?!<n>Nossa... Não sei\nse estarei à altura,<n>mas eu quero um par!"
+            "text": "Quer dizer que podemos usar as mesmas<n>\nchuteiras que a Brian?! Nossa... Não sei<n>\nse estarei à altura, mas eu quero um par!"
         },
         {
             "name": "Monólogo",
@@ -65,11 +66,11 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Ei... Já chega. Vocês não deveriam<n>gastar\nmais do seu tempo<n>consertando meu erro—"
+            "text": "Ei... Já chega. Vocês não deveriam<n>gastar\nmais do seu tempo consertando<n>meu erro—"
         },
         {
             "name": "Winning Ticket",
-            "text": "Mas parando para pensar, estamos<n>indo bem!\nJá entregamos 500, certo?!<n>Não é incrível?!"
+            "text": "Mas parando para pensar, estamos indo<n>bem!\nJá entregamos 500, certo?! Não é<n>incrível?!"
         },
         {
             "name": "Narita Brian",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Exatamente! Nesse ritmo,<n>reduziremos\nnosso estoque a zero<n>rapidinho! A\nquestão é que tipo de<n>estratégia\ndevemos adotar para<n>distribuir o resto."
+            "text": "Exatamente! Nesse ritmo, reduziremos<n>\nnosso estoque a zero rapidinho! A<n>\nquestão é que tipo de estratégia<n>\ndevemos adotar para distribuir o resto."
         },
         {
             "name": "Narita Brian",
@@ -107,7 +108,7 @@
         },
         {
             "name": "???",
-            "text": "Se não houver problema, eu gostaria<n>\nde um par dessas chuteiras."
+            "text": "Se não houver problema, eu\ngostaria de<n>um par dessas chuteiras."
         },
         {
             "name": "Narita Brian",
@@ -115,7 +116,7 @@
         },
         {
             "name": "???",
-            "text": "Se não houver problema, eu gostaria<n>\nde um par dessas chuteiras."
+            "text": "Se não houver problema, eu\ngostaria de<n>um par dessas chuteiras."
         },
         {
             "name": "Narita Brian",
@@ -130,7 +131,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...? Sim. Eu gasto chuteiras bem<n>rápido.\nObrigada por me deixar ficar<n>com elas."
+            "text": "...? Sim. Eu gasto chuteiras bem rápido.<n>\nObrigada por me deixar ficar com elas."
         },
         {
             "name": "Monólogo",

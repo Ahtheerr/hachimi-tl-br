@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje começa o acampamento de<n>\nverão, onde as Umamusumes treinam<n>\npara aprimorar suas habilidades."
+            "text": "Hoje começa o acampamento de\nverão,<n>onde as Umamusumes treinam\npara<n>aprimorar suas habilidades."
         },
         {
             "name": "Taiki Shuttle",
@@ -14,22 +15,22 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Treinos de rachar as costas durante o<n>\ndia e guerras de travesseiros quando<n>\no sol se põe. Esses acampamentos<n>\njaponeses são mesmo uma loucura...",
+            "text": "Treinos de rachar as costas durante o<n>\ndia e guerras de travesseiros quando\no<n>sol se põe. Esses acampamentos<n>\njaponeses são mesmo uma loucura...",
             "choice_data_list": [
                 "(Mas acho que isso não é uma regra...)"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Mas isso não será problema para<n>\nmim! Afinal, vou ser a primeira<n>sprinter\na se tornar a Umamusume do<n>Ano!"
+            "text": "Mas isso não será problema para mim!<n>\nAfinal, vou ser a primeira sprinter\na se<n>tornar a Umamusume do Ano!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Vou arrasar tanto nos treinos <i>quanto</i><n>\nnas guerras de travesseiros!"
+            "text": "Vou arrasar tanto nos treinos\n<i>quanto</i> nas<n>guerras de travesseiros!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim começa um acampamento<n>de\nverão emocionante com Taiki<n>Shuttle!"
+            "text": "E assim começa um acampamento de<n>\nverão emocionante com Taiki Shuttle!"
         }
     ]
 }

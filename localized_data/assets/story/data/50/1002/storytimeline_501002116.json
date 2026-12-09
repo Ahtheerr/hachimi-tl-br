@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,13 +7,13 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Faltam só quatro meses\npara o<n>Tenno Sho de outono!"
+            "text": "Faltam só quatro meses para\no Tenno<n>Sho de outono!"
         },
         {
             "name": "Monólogo",
-            "text": "Para se preparar, quero que ela\ncorra<n>no Mainichi Okan, que também<n>\nacontece no Hipódromo de Tóquio.",
+            "text": "Para se preparar, quero que ela\ncorra no<n>Mainichi Okan, que também\nacontece<n>no Hipódromo de Tóquio.",
             "choice_data_list": [
-                "Queria falar com você\nsobre a próxima corrida..."
+                "Queria falar com você sobre a próxima corrida..."
             ],
             "color_text_info_list": [
                 "Mainichi Okan"
@@ -20,15 +21,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você está pensando no Mainichi<n>Okan?"
+            "text": "Você está pensando no Mainichi Okan?"
         },
         {
             "name": "Monólogo",
-            "text": "Ela já sabe o que está passando<n>pela minha\ncabeça, então eu apenas<n>concordo com um\naceno. Vencer o<n>Mainichi Okan nos deixará\num passo<n>mais perto do Tenno Sho de outono."
+            "text": "Ela já sabe o que está passando pela<n>minha\ncabeça, então eu apenas<n>concordo com um\naceno. Vencer o<n>Mainichi Okan nos deixará\num passo<n>mais perto do Tenno Sho de outono."
         },
         {
             "name": "Monólogo",
-            "text": "Com a próxima corrida já definida, é<n>hora\nde voltar ao treino e levar<n>Silence Suzuka\nainda mais perto de<n>superar seus limites."
+            "text": "Com a próxima corrida já definida, é<n>hora\nde voltar ao treino e levar Silence<n>Suzuka\nainda mais perto de superar seus<n>limites."
         },
         {
             "name": "Silence Suzuka",
@@ -44,11 +45,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "É El Condor Pasa, uma Umamusume<n>dotada\ndo espírito de uma lutadora<n>profissional\ne do grandioso objetivo<n>de se tornar\na corredora mais forte do<n>mundo. Ela\ntambém é colega de<n>turma da Special Week."
+            "text": "É El Condor Pasa, uma Umamusume<n>dotada\ndo espírito de uma lutadora<n>profissional\ne do grandioso objetivo de<n>se tornar a\ncorredora mais forte do<n>mundo. Ela também\né colega de turma<n>da Special Week."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Vamos fazer uma corrida de 2.200<n>\nmetros no sentido horário na pista de<n>\ngrama — não! Uma de 1.800 metros no<n>\nsentido anti-horário também serve!"
+            "text": "Vamos fazer uma corrida de 2.200<n>\nmetros no sentido horário na pista de<n>\ngrama — não! Uma de 1.800 metros\nno<n>sentido anti-horário também serve!"
         },
         {
             "name": "El Condor Pasa",
@@ -60,18 +61,18 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Não seja inconveniente, El.\nSuzuka<n>está no meio do treino."
+            "text": "Não seja inconveniente, El.\nSuzuka está<n>no meio do treino."
         },
         {
             "name": "Monólogo",
-            "text": "E esta é Grass Wonder, uma<n>\nUmamusume refinada, de coração<n>\nsereno e vontade poderosa. Ela<n>também\né colega de turma da Special<n>Week.",
+            "text": "E esta é Grass Wonder, uma<n>Umamusume\nrefinada, de coração<n>sereno e\nvontade poderosa. Ela também<n>é\ncolega de turma da Special Week.",
             "color_text_info_list": [
                 "Grass Wonder"
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ah, qual é! Eu não quero\nesperar até<n>o Mainichi Okan!"
+            "text": "Ah, qual é! Eu não quero\nesperar até o<n>Mainichi Okan!"
         },
         {
             "name": "Grass Wonder",
@@ -86,7 +87,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Só ontem você estava tão\nfrustrada<n>que parecia que ia ch—"
+            "text": "Só ontem você estava tão\nfrustrada que<n>parecia que ia ch—"
         },
         {
             "name": "El Condor Pasa",
@@ -94,7 +95,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Suzuka, estou ansiosa para correr<n>\ncom você no Mainichi Okan."
+            "text": "Suzuka, estou ansiosa para correr\ncom<n>você no Mainichi Okan."
         },
         {
             "name": "Grass Wonder",
@@ -102,11 +103,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Argh! Eu <i>disse</i> que não quero<n>esperar até lá!"
+            "text": "Argh! Eu <i>disse</i> que não quero esperar<n>até lá!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "...Mas a Grass tem razão. Que graça<n>tem uma\nvitória sem uma plateia para<n>testemunhá-la?"
+            "text": "...Mas a Grass tem razão. Que graça tem<n>uma\nvitória sem uma plateia para<n>testemunhá-la?"
         },
         {
             "name": "El Condor Pasa",
@@ -114,7 +115,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Eu preciso te vencer primeiro\nse<n>quiser provar que sou a\ncorredora<n>mais forte do mundo!"
+            "text": "Eu preciso te vencer primeiro se quiser<n>provar\nque sou a corredora mais forte<n>do mundo!"
         },
         {
             "name": "Silence Suzuka",
@@ -142,7 +143,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Perdão. Acabei ouvindo a\nconversa<n>de vocês sem querer."
+            "text": "Perdão. Acabei ouvindo a\nconversa de<n>vocês sem querer."
         },
         {
             "name": "Monólogo",
@@ -150,7 +151,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Parece que o Takarazuka Kinen<n>\ndeixou uma forte impressão nelas."
+            "text": "Parece que o Takarazuka Kinen\ndeixou<n>uma forte impressão nelas."
         },
         {
             "name": "Silence Suzuka",
@@ -162,15 +163,15 @@
         },
         {
             "name": "Air Groove",
-            "text": "Haha, céus. Você é mesmo única.<n>\nVocê realmente não percebe?"
+            "text": "Haha, céus. Você é mesmo única.\nVocê<n>realmente não percebe?"
         },
         {
             "name": "Air Groove",
-            "text": "Você se tornou a personificação da<n>\nambição delas, Suzuka. É a<n>adversária\nque precisam derrotar<n>para seguirem\nem frente em suas<n>jornadas."
+            "text": "Você se tornou a personificação\nda<n>ambição delas, Suzuka. É a\nadversária<n>que precisam derrotar para\nseguirem em<n>frente em suas jornadas."
         },
         {
             "name": "Air Groove",
-            "text": "Em outras palavras, você se tornou\na<n>luz que elas agora perseguem."
+            "text": "Em outras palavras, você se tornou\na luz<n>que elas agora perseguem."
         },
         {
             "name": "Silence Suzuka",
@@ -178,7 +179,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Sim. Você não apenas ilumina o<n>caminho\ndelas rumo ao sucesso,<n>como também\né o obstáculo que<n>precisam superar."
+            "text": "Sim. Você não apenas ilumina o caminho<n>\ndelas rumo ao sucesso, como também\né<n>o obstáculo que precisam superar."
         },
         {
             "name": "Silence Suzuka",
@@ -198,7 +199,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Ainda assim... É como se você<n>\ntivesse tomado tudo de mim..."
+            "text": "Ainda assim... É como se você\ntivesse<n>tomado tudo de mim..."
         },
         {
             "name": "Silence Suzuka",
@@ -206,7 +207,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Não é nada. Eu só estava pensando<n>\nem como você é exatamente aquilo<n>\nque eu almejo me tornar. Só isso."
+            "text": "Não é nada. Eu só estava pensando\nem<n>como você é exatamente aquilo\nque eu<n>almejo me tornar. Só isso."
         },
         {
             "name": "Silence Suzuka",
@@ -214,11 +215,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Não se preocupe. Eu já\naceitei o que<n>aconteceu."
+            "text": "Não se preocupe. Eu já aceitei o que<n>aconteceu."
         },
         {
             "name": "Air Groove",
-            "text": "Eu farei o que devo fazer.\nVocê<n>deveria fazer o mesmo."
+            "text": "Eu farei o que devo fazer.\nVocê deveria<n>fazer o mesmo."
         },
         {
             "name": "Air Groove",
@@ -238,7 +239,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A silhueta de Air Groove é poderosa<n>e\ninabalável enquanto ela se afasta a<n>passos\nfirmes, sempre como um farol<n>de força."
+            "text": "A silhueta de Air Groove é poderosa e<n>\ninabalável enquanto ela se afasta a<n>passos\nfirmes, sempre como um farol de<n>força."
         },
         {
             "name": "Monólogo",

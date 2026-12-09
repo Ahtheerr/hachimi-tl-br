@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "O dia da corrida de estreia da<n>\nMatikanetannhauser finalmente<n>chegou!"
+            "text": "O dia da corrida de estreia da<n>\nMatikanetannhauser finalmente chegou!"
         },
         {
             "name": "Matikanetannhauser",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Meus pais disseram que vão torcer<n>\npor mim lá do restaurante deles."
+            "text": "Meus pais disseram que vão torcer\npor<n>mim lá do restaurante deles."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "...Beleza! Vou arrebentar nessa<n>\ncorrida e levar a vitória para casa!",
+            "text": "...Beleza! Vou arrebentar nessa\ncorrida e<n>levar a vitória para casa!",
             "choice_data_list": [
                 "Certo! Dê o seu melhor lá fora!",
                 "Certo! Dê o seu melhor lá fora!"
@@ -30,11 +31,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com essa promessa feita, seguimos<n>\nentusiasmados para a sala de<n>espera!"
+            "text": "Com essa promessa feita, seguimos<n>\nentusiasmados para a sala de espera!"
         },
         {
             "name": "Monólogo",
-            "text": "Ainda falta um pouco para a corrida.<n>\nAcho que seria bom revisarmos<n>nossa\nestratégia, mas quando me<n>viro para\nfalar com a<n>Matikanetannhauser...",
+            "text": "Ainda falta um pouco para a corrida.<n>\nAcho que seria bom revisarmos nossa<n>\nestratégia, mas quando me viro para<n>\nfalar com a Matikanetannhauser...",
             "choice_data_list": [
                 "..."
             ]
@@ -60,15 +61,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela certamente está motivada,<n>\nembora um pouco distraída."
+            "text": "Ela certamente está motivada,\nembora<n>um pouco distraída."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Enfim, só preciso me concentrar\nde<n>novo e dar o meu melhor!"
+            "text": "Enfim, só preciso me concentrar\nde novo<n>e dar o meu melhor!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, começa a corrida de\nestreia<n>da Matikanetannhauser!"
+            "text": "E assim, começa a corrida de\nestreia da<n>Matikanetannhauser!"
         }
     ]
 }

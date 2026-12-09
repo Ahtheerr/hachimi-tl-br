@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Gyaru A",
-            "text": "Ei, Jordan! Quer sentar\ncom a gente<n>no ônibus?"
+            "text": "Ei, Jordan! Quer sentar com a gente no<n>ônibus?"
         },
         {
             "name": "Gyaru B",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan e eu ficamos<n>\nconversando um pouco por<n>mensagem."
+            "text": "Tosen Jordan e eu ficamos\nconversando<n>um pouco por mensagem."
         }
     ]
 }

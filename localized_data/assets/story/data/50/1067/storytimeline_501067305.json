@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "Elas passaram pela quarta curva\ne<n>estão entrando na reta final!"
+            "text": "Elas passaram pela quarta curva\ne estão<n>entrando na reta final!"
         },
         {
             "name": "Satono Diamond",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Narrador",
-            "text": "A favorita do público, Satono<n>Diamond,\nfalhou em vencer a Satsuki<n>Sho!"
+            "text": "A favorita do público, Satono Diamond,<n>\nfalhou em vencer a Satsuki Sho!"
         },
         {
             "name": "Satono Diamond",
@@ -34,26 +35,26 @@
         },
         {
             "name": "Fã B",
-            "text": "É, parecia que ela estava sofrendo\nali<n>no final. Talvez longas\ndistâncias<n>sejam difíceis para ela.",
+            "text": "É, parecia que ela estava sofrendo ali no<n>final.\nTalvez longas distâncias sejam<n>difíceis para ela.",
             "choice_data_list": [
-                "(Aquele não foi o melhor\nque ela pode fazer.)"
+                "(Aquele não foi o melhor que ela pode fazer.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Algo pareceu estranho durante a<n>corrida.\nSatono Diamond estava<n>claramente\nsentindo-se cansada<n>perto do fim."
+            "text": "Algo pareceu estranho durante a<n>corrida.\nSatono Diamond estava<n>claramente\nsentindo-se cansada perto<n>do fim."
         },
         {
             "name": "Monólogo",
-            "text": "Ela pode ter gastado energia demais<n>\ncorrendo para o hipódromo mais<n>cedo."
+            "text": "Ela pode ter gastado energia demais<n>\ncorrendo para o hipódromo mais cedo."
         },
         {
             "name": "Monólogo",
-            "text": "Mas se ela não tivesse feito isso,<n>não teria\nchegado a tempo para a<n>corrida. Nossas\nmãos estavam<n>atadas, mas ainda assim..."
+            "text": "Mas se ela não tivesse feito isso, não<n>teria\nchegado a tempo para a corrida.<n>Nossas\nmãos estavam atadas, mas ainda<n>assim..."
         },
         {
             "name": "Satono Diamond",
-            "text": "(Foi preciso tudo de mim apenas para<n>\ncorrer todos os 2.000 metros... Eu<n>\nnunca tive chance de primeiro lugar<n>\ncom esse tipo de performance...)"
+            "text": "(Foi preciso tudo de mim apenas para<n>\ncorrer todos os 2.000 metros... Eu\nnunca<n>tive chance de primeiro lugar\ncom esse<n>tipo de performance...)"
         },
         {
             "name": "Satono Diamond",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Hein?! Não há necessidade\nde você<n>se desculpar!"
+            "text": "Hein?! Não há necessidade de você se<n>desculpar!"
         },
         {
             "name": "Satono Diamond",
@@ -84,11 +85,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Mas... logo hoje teve que ter uma<n>\ntempestade. E perder daquele jeito,<n>sem\nser capaz de dar tudo de mim na<n>corrida..."
+            "text": "Mas... logo hoje teve que ter uma<n>\ntempestade. E perder daquele jeito, sem<n>\nser capaz de dar tudo de mim na<n>corrida..."
         },
         {
             "name": "Satono Diamond",
-            "text": "A família Satono está amaldiçoada.<n>\nJamais conseguiremos vencer uma<n>\nG1. E isso vale para mim também...",
+            "text": "A família Satono está amaldiçoada.<n>\nJamais conseguiremos vencer uma\nG1. E<n>isso vale para mim também...",
             "choice_data_list": [
                 "Dia..."
             ]
@@ -107,7 +108,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A declaração de Satono Diamond<n>\nressoa com determinação. Esta onda<n>\nde má sorte parece ter fortalecido sua<n>\ndeterminação em quebrar a maldição."
+            "text": "A declaração de Satono Diamond\nressoa<n>com determinação. Esta onda\nde má<n>sorte parece ter fortalecido sua<n>\ndeterminação em quebrar a maldição."
         }
     ]
 }

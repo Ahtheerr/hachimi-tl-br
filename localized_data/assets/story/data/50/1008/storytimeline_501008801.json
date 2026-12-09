@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, I spot Vodka in the library of<n>all\nplaces. She's even got a book<n>open..."
+            "text": "One day, I spot Vodka in the library of<n>\nall places. She's even got a book open..."
         },
         {
             "name": "Vodka",
-            "text": "AAAAAAGH! None of this\ntheory<n>junk makes SENSE!",
+            "text": "AAAAAAGH! None of this\ntheory junk<n>makes SENSE!",
             "choice_data_list": [
                 "Hey, Vodka. You need some help?",
                 "Hey, Vodka. You need some help?"
@@ -18,11 +19,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "You can't be serious! Do you realize<n>how\nmany people are going to be<n>watching?!"
+            "text": "You can't be serious! Do you realize how<n>\nmany people are going to be watching?!"
         },
         {
             "name": "Vodka",
-            "text": "Course I do! That's why I'm gonna<n>\nshow 'em all who's the coolest!"
+            "text": "Course I do! That's why I'm gonna\nshow<n>'em all who's the coolest!"
         },
         {
             "name": "Vodka",
@@ -30,15 +31,15 @@
         },
         {
             "name": "Vodka",
-            "text": "...And now that I've gone and\nstirred<n>her up, I'm never gonna\nhear the end<n>of it if I blow this."
+            "text": "...And now that I've gone and stirred her<n>up,\nI'm never gonna hear the end of it if<n>I blow this."
         },
         {
             "name": "Vodka",
-            "text": "I've gotta lock in and\nshow Scarlet<n>who's boss!"
+            "text": "I've gotta lock in and show Scarlet who's<n>boss!"
         },
         {
             "name": "Monólogo",
-            "text": "I don't know what they're bickering<n>over\nthis time, but Vodka's gonna<n>have an easier\ntime picking up<n>running tricks on the track.",
+            "text": "I don't know what they're bickering over<n>\nthis time, but Vodka's gonna have an<n>easier\ntime picking up running tricks on<n>the track.",
             "choice_data_list": [
                 "I think you've had enough of\nthe books. Let's do some laps.",
                 "I think you've had enough of\nthe books. Let's do some laps."
@@ -46,7 +47,7 @@
         },
         {
             "name": "Vodka",
-            "text": "...Ohhh, I hear ya! I\nhadn't thought of<n>that!"
+            "text": "...Ohhh, I hear ya! I hadn't thought of<n>that!"
         },
         {
             "name": "Vodka",
@@ -54,7 +55,7 @@
         },
         {
             "name": "Vodka",
-            "text": "<i>Panting...</i> NOW I feel like I'm movin'<n>up!"
+            "text": "<i>Panting...</i> NOW I feel like I'm movin' up!"
         },
         {
             "name": "Vodka",
@@ -69,15 +70,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Yeah, the one they're holding by\nthe<n>station. Scarlet and I got invited."
+            "text": "Yeah, the one they're holding by the<n>\nstation. Scarlet and I got invited."
         },
         {
             "name": "Vodka",
-            "text": "I was trying to read up on table<n>\nmanners and all that junk, but <i>man.</i>"
+            "text": "I was trying to read up on table\nmanners<n>and all that junk, but <i>man.</i>"
         },
         {
             "name": "Vodka",
-            "text": "It's all so damn pretentious, and that<n>\njust ain't me! You were right, I'm<n>better\noff bein' myself—just like<n>running!",
+            "text": "It's all so damn pretentious, and that<n>\njust ain't me! You were right, I'm better<n>\noff bein' myself—just like running!",
             "choice_data_list": [
                 "Wait, wait, WAIT! I didn't realize\nyou were studying for a <i>party!</i>"
             ]
@@ -88,7 +89,7 @@
         },
         {
             "name": "Vodka",
-            "text": "All right, <i>all right.</i> I've got a\nhang of<n>the polite greetings\nand stuff, so<n>gimme a break...",
+            "text": "All right, <i>all right.</i> I've got a hang of the<n>\npolite greetings and stuff, so gimme a<n>break...",
             "choice_data_list": [
                 "Already? I thought you wanted to\nshow everyone how cool you are.",
                 "Already? I thought you wanted to\nshow everyone how cool you are."
@@ -104,7 +105,7 @@
         },
         {
             "name": "Vodka",
-            "text": "And most of all, you made me<n>\nremember what makes me the<n>coolest!"
+            "text": "And most of all, you made me\nremember<n>what makes me the coolest!"
         },
         {
             "name": "Vodka",
@@ -112,7 +113,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "By sheer luck, my misreading the<n>\nsituation seems to have given\nVodka<n>the spark she was missing.",
+            "text": "By sheer luck, my misreading the<n>situation seems\nto have given Vodka the<n>spark she was missing.",
             "choice_data_list": [
                 "Gotcha. Go show 'em who's the coolest!",
                 "Gotcha. Go show 'em who's the coolest!"
@@ -124,7 +125,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Thanks for all the help. I'm glad\nI've<n>got you comin' with me tonight.",
+            "text": "Thanks for all the help. I'm glad I've\ngot<n>you comin' with me tonight.",
             "choice_data_list": [
                 "...Huh? Wait, since when?!\nI'm not prepared at all!",
                 "...Huh? Wait, since when?!\nI'm not prepared at all!"
@@ -136,7 +137,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Well, well. And here I thought\nyou'd<n>be a nervous wreck at\na formal<n>gathering like this."
+            "text": "Well, well. And here I thought you'd be<n>a\nnervous wreck at a formal gathering<n>like this."
         },
         {
             "name": "Daiwa Scarlet",
@@ -144,15 +145,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Haaang on! What do you mean,<n>\n\"normal\"?! I'm bein' <i>extra</i> cool!<n>Look!"
+            "text": "Haaang on! What do you mean,<n>\n\"normal\"?! I'm bein' <i>extra</i> cool! Look!"
         },
         {
             "name": "Monólogo",
-            "text": "The two of them are competitive as<n>\never, but the way they bounce off<n>\neach other livens up the party a lot!"
+            "text": "The two of them are competitive as<n>\never, but the way they bounce off\neach<n>other livens up the party a lot!"
         },
         {
             "name": "Monólogo",
-            "text": "By sheer luck, my misreading the<n>\nsituation seems to have given\nVodka<n>the spark she was missing.",
+            "text": "By sheer luck, my misreading the<n>situation seems\nto have given Vodka the<n>spark she was missing.",
             "choice_data_list": [
                 "Gotcha. Go show 'em who's the coolest!",
                 "Gotcha. Go show 'em who's the coolest!"
@@ -164,7 +165,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Thanks for all the help. I'm glad\nI've<n>got you comin' with me tonight.",
+            "text": "Thanks for all the help. I'm glad I've\ngot<n>you comin' with me tonight.",
             "choice_data_list": [
                 "...Huh? Wait, since when?!\nI'm not prepared at all!",
                 "...Huh? Wait, since when?!\nI'm not prepared at all!"
@@ -172,15 +173,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Huh? ...Oh NO! AAAAA, I'm sorry, I<n>was\nso focused, I completely forgot<n>to tell\nyou! C'mon, hurry and get<n>changed!"
+            "text": "Huh? ...Oh NO! AAAAA, I'm sorry, I was<n>\nso focused, I completely forgot to tell<n>\nyou! C'mon, hurry and get changed!"
         },
         {
             "name": "Monólogo",
-            "text": "Somehow, someway... we make it to<n>the\nparty on time, and bumble our<n>way through\nthe pleasantries without<n>too much issue."
+            "text": "Somehow, someway... we make it to the<n>\nparty on time, and bumble our way<n>through\nthe pleasantries without too<n>much issue."
         },
         {
             "name": "Monólogo",
-            "text": "By sheer luck, my misreading the<n>\nsituation seems to have given\nVodka<n>the spark she was missing.",
+            "text": "By sheer luck, my misreading the<n>situation seems\nto have given Vodka the<n>spark she was missing.",
             "choice_data_list": [
                 "Gotcha. Go be the coolest you've ever been!",
                 "Gotcha. Go be the coolest you've ever been!"
@@ -192,15 +193,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Hehe! You're on! I'll show ya\njust<n>how much I've grown!"
+            "text": "Hehe! You're on! I'll show ya\njust how<n>much I've grown!"
         },
         {
             "name": "Monólogo",
-            "text": "After that, we head out to the party.<n>Vodka\nand Scarlet butt heads as<n>usual, but Vodka\nhandles the<n>formalities astonishingly well."
+            "text": "After that, we head out to the party.<n>Vodka\nand Scarlet butt heads as usual,<n>but Vodka\nhandles the formalities<n>astonishingly well."
         },
         {
             "name": "Vodka",
-            "text": "So, how was I? Extra cool,\njust like I<n>said I'd be, right?"
+            "text": "So, how was I? Extra cool,\njust like I said<n>I'd be, right?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -220,11 +221,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Even after the party's over, the two<n>\nkeep things lively the whole way<n>back."
+            "text": "Even after the party's over, the two<n>\nkeep things lively the whole way back."
         },
         {
             "name": "Monólogo",
-            "text": "By sheer luck, my misreading the<n>\nsituation seems to have given\nVodka<n>the spark she was missing.",
+            "text": "By sheer luck, my misreading the<n>situation seems\nto have given Vodka the<n>spark she was missing.",
             "choice_data_list": [
                 "Gotcha. I know you can be even cooler!",
                 "Gotcha. I know you can be even cooler!"
@@ -236,19 +237,19 @@
         },
         {
             "name": "Vodka",
-            "text": "Hehe! You're on! I'll show ya\njust<n>how much I've grown!"
+            "text": "Hehe! You're on! I'll show ya\njust how<n>much I've grown!"
         },
         {
             "name": "Monólogo",
-            "text": "After that, we head out to the party.<n>Vodka\nand Scarlet butt heads as<n>usual, but Vodka\nhandles the<n>formalities astonishingly well."
+            "text": "After that, we head out to the party.<n>Vodka\nand Scarlet butt heads as usual,<n>but Vodka\nhandles the formalities<n>astonishingly well."
         },
         {
             "name": "Vodka",
-            "text": "I totally nailed that party,\nbut whew,<n>I'm exhausted..."
+            "text": "I totally nailed that party,\nbut whew, I'm<n>exhausted..."
         },
         {
             "name": "Monólogo",
-            "text": "Focusing so hard on etiquette ends<n>\nup draining Vodka, but I think the<n>\nparty was a great experience for her!"
+            "text": "Focusing so hard on etiquette ends\nup<n>draining Vodka, but I think the\nparty<n>was a great experience for her!"
         }
     ]
 }

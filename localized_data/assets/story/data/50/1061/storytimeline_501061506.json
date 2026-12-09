@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Hoje, você terá o privilégio de<n>\nassistir à minha aula de dança real."
+            "text": "Hoje, você terá o privilégio de\nassistir à<n>minha aula de dança real."
         },
         {
             "name": "King Halo",
-            "text": "Você vai ver de pertinho uma dança<n>de\nprimeira classe, então é melhor<n>valorizar!"
+            "text": "Você vai ver de pertinho uma dança de<n>\nprimeira classe, então é melhor<n>valorizar!"
         },
         {
             "name": "King Halo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "King Halo",
-            "text": "É para você gritar \"King\"\naqui, ouviu?<n>Eeee, vai!",
+            "text": "É para você gritar \"King\" aqui, ouviu?<n>Eeee, vai!",
             "choice_data_list": [
                 "Hã?"
             ]
@@ -45,19 +46,19 @@
         },
         {
             "name": "King Halo",
-            "text": "Bem, suponho que não seja\nrazoável<n>esperar que você crie o\nclima de um<n>show inteiro sozinho."
+            "text": "Bem, suponho que não seja razoável<n>esperar que\nvocê crie o clima de um<n>show inteiro sozinho."
         },
         {
             "name": "King Halo",
             "text": "Eu me pergunto se nós deveríamos<n>\nconvidar algumas alunas mais novas<n>\npara ajudar a criar o clima certo...",
             "choice_data_list": [
                 "Aí ia ser igualzinho ao show pra valer!",
-                "Não se preocupe. Eu consigo mandar ver nesse\ngrito com a força de um público inteiro!"
+                "Não se preocupe. Eu consigo mandar ver\nnesse grito com a força de um público inteiro!"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Está decidido, então. Quanto mais<n>\naplausos tiver, mais empolgante vai<n>ser!"
+            "text": "Está decidido, então. Quanto mais<n>\naplausos tiver, mais empolgante vai ser!"
         },
         {
             "name": "King Halo",
@@ -73,7 +74,7 @@
         },
         {
             "name": "King Halo",
-            "text": "E agora, vou mostrar a vocês\numa<n>dança de primeira classe!"
+            "text": "E agora, vou mostrar a vocês\numa dança<n>de primeira classe!"
         },
         {
             "name": "Seguidores da King Halo",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Antes que eu perceba, a aula de<n>\ndança vira uma festa de dança,\nmas<n>é eficaz mesmo assim."
+            "text": "Antes que eu perceba, a aula de dança<n>vira\numa festa de dança, mas é eficaz<n>mesmo assim."
         },
         {
             "name": "King Halo",
@@ -101,7 +102,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Agora então, vamos levar\nessa dança<n>ao limite!"
+            "text": "Agora então, vamos levar essa dança ao<n>limite!"
         },
         {
             "name": "King Halo",
@@ -116,7 +117,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Mais uma vez, com mais\nvontade!<n>Fique no ritmo da batida!",
+            "text": "Mais uma vez, com mais vontade!\nFique<n>no ritmo da batida!",
             "choice_data_list": [
                 "King! ♪ King! ♪"
             ]
@@ -135,7 +136,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A dança da King Halo é realmente<n>uma\nexperiência animada e cheia de<n>energia."
+            "text": "A dança da King Halo é realmente uma<n>\nexperiência animada e cheia de energia."
         }
     ]
 }

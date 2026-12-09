@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
-            "text": "Nada mal, né? Cheguei no\nplacar,<n>afinal de contas."
+            "text": "Nada mal, né? Cheguei no\nplacar, afinal<n>de contas."
         },
         {
             "name": "Nice Nature",
@@ -24,28 +25,28 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Mas não tem nada pra se orgulhar,<n>\nsabe. Eu não ganhei nem nada.",
+            "text": "Mas não tem nada pra se orgulhar,\nsabe.<n>Eu não ganhei nem nada.",
             "choice_data_list": [
                 "É a prova de que você tem potencial. Você\ncom certeza vai vencer da próxima vez!"
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Ué... Não sei como você consegue<n>\ndizer coisas como \"com\ncerteza\" com<n>tanta convicção."
+            "text": "Ué... Não sei como você consegue dizer<n>coisas\ncomo \"com certeza\" com tanta<n>convicção."
         },
         {
             "name": "Nice Nature",
-            "text": "Bom, acho que é bom meu\ntreinador<n>ter confiança em mim."
+            "text": "Bom, acho que é bom meu\ntreinador ter<n>confiança em mim."
         },
         {
             "name": "Nice Nature",
-            "text": "Não vou tão longe a ponto de dizer<n>\nque vou <i>com certeza</i> vencer, mas<n>\npelo menos posso mirar nisso."
+            "text": "Não vou tão longe a ponto de\ndizer que<n>vou <i>com certeza</i> vencer,\nmas pelo<n>menos posso mirar nisso."
         },
         {
             "name": "Nice Nature",
-            "text": "Ah, não vai me dar uma de\nsargento<n>de treinamento! Isso\nnão vai me<n>colocar na linha.",
+            "text": "Ah, não vai me dar uma de sargento de<n>\ntreinamento! Isso não vai me colocar na<n>linha.",
             "choice_data_list": [
-                "Então... você tá satisfeita\nde onde está, então?"
+                "Então... você tá satisfeita de onde está, então?"
             ]
         },
         {
@@ -61,7 +62,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "...Mas se eu ganhar, isso\nsignifica<n>que você vai parar, né?"
+            "text": "...Mas se eu ganhar, isso\nsignifica que<n>você vai parar, né?"
         }
     ]
 }

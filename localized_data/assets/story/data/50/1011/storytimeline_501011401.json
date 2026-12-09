@@ -1,15 +1,16 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Grass Wonder displays incredible<n>\nskill in a pre-debut scrimmage.",
+            "text": "Grass Wonder displays incredible\nskill in<n>a pre-debut scrimmage.",
             "color_text_info_list": [
                 "★★★"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "The media in attendance compare her<n>to\nMaruzensky, a racer known as the<n>\"Beast.\"",
+            "text": "The media in attendance compare her to<n>\nMaruzensky, a racer known as the<n>\"Beast.\"",
             "color_text_info_list": [
                 "Beast",
                 "Maruzensky"
@@ -17,7 +18,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder refuses to play<n>second fiddle,\nand resolves to<n>overcome her upperclassman."
+            "text": "Grass Wonder refuses to play second<n>fiddle,\nand resolves to overcome her<n>upperclassman."
         }
     ]
 }

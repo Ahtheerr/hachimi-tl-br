@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "<i>Arf... Arf...</i> Quase lá! Só mais uma<n>volta!"
+            "text": "<i>Arf... Arf...</i> Quase lá! Só mais uma volta!"
         },
         {
             "name": "Satono Diamond",
-            "text": "...Hum, Treinador. Na verdade, o<n>\nsenhor se importaria se eu fizesse<n>\num exercício adicional hoje?",
+            "text": "...Hum, Treinador. Na verdade, o\nsenhor<n>se importaria se eu fizesse\num exercício<n>adicional hoje?",
             "choice_data_list": [
                 "Você não deveria se forçar tanto..."
             ]
@@ -33,15 +34,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Ela melhorou bastante.\nFicou muito<n>mais rápida..."
+            "text": "Ela melhorou bastante.\nFicou muito mais<n>rápida..."
         },
         {
             "name": "Satono Diamond",
-            "text": "Isso me deixou um pouco nervosa.<n>\nMas, mais do que isso... me deu\numa<n>vontade enorme de correr!"
+            "text": "Isso me deixou um pouco nervosa.\nMas,<n>mais do que isso... me deu\numa vontade<n>enorme de correr!"
         },
         {
             "name": "Satono Diamond",
-            "text": "É como se ela tivesse acendido uma<n>chama\nem mim! Então... por favor,<n>diga que sim!",
+            "text": "É como se ela tivesse acendido uma<n>chama\nem mim! Então... por favor, diga<n>que sim!",
             "choice_data_list": [
                 "Se é assim que você se\nsente, então vá em frente!",
                 "Se é assim que você se\nsente, então vá em frente!",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "É como se ela tivesse acendido uma<n>chama\nem mim! Então... por favor,<n>diga que sim!",
+            "text": "É como se ela tivesse acendido uma<n>chama\nem mim! Então... por favor, diga<n>que sim!",
             "choice_data_list": [
                 "Se é assim que você se\nsente, então vá em frente!",
                 "Se é assim que você se\nsente, então vá em frente!",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Muito obrigada! Certo, vou\ncorrer<n>mais um pouco!"
+            "text": "Muito obrigada! Certo,\nvou correr mais<n>um pouco!"
         },
         {
             "name": "Satono Diamond",
@@ -67,11 +68,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, com pensamentos sobre<n>sua\nrival a impulsionando, Satono<n>Diamond\nrealiza uma brilhante<n>sessão de treino solo."
+            "text": "E assim, com pensamentos sobre sua<n>rival\na impulsionando, Satono Diamond<n>realiza\numa brilhante sessão de treino<n>solo."
         },
         {
             "name": "Satono Diamond",
-            "text": "Amanhã? Hum... eu realmente acho<n>\nque não consigo esperar tanto tempo!",
+            "text": "Amanhã? Hum... eu realmente acho\nque<n>não consigo esperar tanto tempo!",
             "choice_data_list": [
                 "Guarde esses sentimentos\ne deixe-os explodir depois."
             ]
@@ -98,7 +99,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, estudamos a corrida da<n>Kitasan\nBlack atentamente enquanto<n>Satono\nDiamond faz comentários<n>apaixonados."
+            "text": "E assim, estudamos a corrida da Kitasan<n>\nBlack atentamente enquanto Satono<n>\nDiamond faz comentários apaixonados."
         }
     ]
 }

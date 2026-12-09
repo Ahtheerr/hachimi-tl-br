@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Espectador Empolgado",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Espectador Fã de TV",
-            "text": "Sem dúvida alguma das três\ngrandes.<n>Foi o que disseram na TV!"
+            "text": "Sem dúvida alguma das três\ngrandes. Foi<n>o que disseram na TV!"
         },
         {
             "name": "Espectador Empolgado",
-            "text": "Nesse caso, eu aposto que vai\nser a<n>filhinha da mamãe. Sabe, a\nfilha<n>daquela corredora lendária!"
+            "text": "Nesse caso, eu aposto que vai\nser a<n>filhinha da mamãe. Sabe, a\nfilha daquela<n>corredora lendária!"
         },
         {
             "name": "Espectador Fã de TV",
-            "text": "Bem, eu quero que a Special\nWeek<n>ganhe! Eu tava assistindo\na um<n>programa especial onde..."
+            "text": "Bem, eu quero que a Special Week<n>ganhe! Eu\ntava assistindo a um programa<n>especial onde..."
         },
         {
             "name": "King Halo",
@@ -37,15 +38,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Não tenho nada com o que me<n>preocupar!\nEu vou vencer hoje, é só<n>isso!"
+            "text": "Não tenho nada com o que me<n>\npreocupar! Eu vou vencer hoje, é só isso!"
         },
         {
             "name": "King Halo",
-            "text": "Mesmo se <i>for</i> o Derby! Não!<n>\nJustamente <i>porque</i> é o Derby!"
+            "text": "Mesmo se <i>for</i> o Derby! Não!\nJustamente<n><i>porque</i> é o Derby!"
         },
         {
             "name": "King Halo",
-            "text": "Eu vou vencer esta corrida,\nnão<n>importa o que aconteça..."
+            "text": "Eu vou vencer esta corrida,\nnão importa<n>o que aconteça..."
         },
         {
             "name": "King Halo",
@@ -61,7 +62,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Tudo bem. Eu estou bem. Não há<n>\nnada com o que se preocupar..."
+            "text": "Tudo bem. Eu estou bem. Não há\nnada<n>com o que se preocupar..."
         },
         {
             "name": "Monólogo",
@@ -69,11 +70,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu juro! Eles são tão\nbarulhentos!<n>Eu ainda nem saí!"
+            "text": "Eu juro! Eles são tão\nbarulhentos! Eu<n>ainda nem saí!"
         },
         {
             "name": "King Halo",
-            "text": "Ah... Mas isso significa... Por\nquem<n>eles estão torcendo?"
+            "text": "Ah... Mas isso significa... Por\nquem eles<n>estão torcendo?"
         },
         {
             "name": "Special Week",
@@ -85,15 +86,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu vou ganhar o Derby e\nencher<n>todos vocês de orgulho!"
+            "text": "Eu vou ganhar o Derby e\nencher todos<n>vocês de orgulho!"
         },
         {
             "name": "Special Week",
-            "text": "Essa aqui vai para a mãe que me\ndeu<n>à luz e para a mãe que me criou!"
+            "text": "Essa aqui vai para a mãe que me\ndeu à<n>luz e para a mãe que me criou!"
         },
         {
             "name": "Special Week",
-            "text": "Eu vou ser a Umamusume número<n>um do Japão!"
+            "text": "Eu vou ser a Umamusume número um do<n>Japão!"
         }
     ]
 }

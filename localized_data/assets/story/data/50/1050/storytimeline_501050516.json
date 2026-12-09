@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "???",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sobre a mesa diante dela estão<n>\nvários copinhos de gelatina, sucos e<n>\nbarrinhas de bolo em miniatura que<n>\nprometem ser repletos de nutrientes."
+            "text": "Sobre a mesa diante dela estão\nvários<n>copinhos de gelatina, sucos e\nbarrinhas<n>de bolo em miniatura que\nprometem ser<n>repletos de nutrientes."
         },
         {
             "name": "Narita Taishin",
-            "text": "O que tá olhando? Tem algum<n>problema\ncom eu comer alimentos<n>saudáveis?",
+            "text": "O que tá olhando? Tem algum problema<n>\ncom eu comer alimentos saudáveis?",
             "choice_data_list": [
                 "Não, só estava pensando que eles\nrealmente poderiam ajudar você a crescer.",
                 "Não, só estava pensando que eles\nrealmente poderiam ajudar você a crescer."
@@ -34,7 +35,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Hehe, é só esperar! Logo vou\nficar<n>mais alta que todo mundo!",
+            "text": "Hehe, é só esperar! Logo vou\nficar mais<n>alta que todo mundo!",
             "choice_data_list": [
                 "Cuidado para não comer demais.",
                 "Certo! Capriche nos nutrientes!"
@@ -57,7 +58,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "A Ticket, a Hayahide e\neu estamos de<n>olho nela."
+            "text": "A Ticket, a Hayahide e eu estamos de<n>olho nela."
         },
         {
             "name": "Narita Taishin",
@@ -81,7 +82,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Achei que, se ela recebesse a<n>\nquantidade certa de nutrientes,\nisso<n>certamente a ajudaria a\ncrescer e<n>ficar mais forte, mas..."
+            "text": "Achei que, se ela recebesse a<n>quantidade\ncerta de nutrientes, isso<n>certamente a\najudaria a crescer e ficar<n>mais forte, mas..."
         },
         {
             "name": "Narita Taishin",
@@ -89,7 +90,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Tenho me esforçado tanto, mas só<n>\ncresci pros lados! Que história é<n>essa?!"
+            "text": "Tenho me esforçado tanto, mas só\ncresci<n>pros lados! Que história é essa?!"
         },
         {
             "name": "Super Creek",
@@ -97,7 +98,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Tentei impedi-la, mas isso só fez<n>\nvocê escondê-los de mim ainda mais."
+            "text": "Tentei impedi-la, mas isso só fez\nvocê<n>escondê-los de mim ainda mais."
         },
         {
             "name": "Narita Taishin",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin parece decepcionada. A<n>\njornada no fisiculturismo mostra-se<n>\num caminho bastante difícil."
+            "text": "Narita Taishin parece decepcionada.\nA<n>jornada no fisiculturismo mostra-se\num<n>caminho bastante difícil."
         }
     ]
 }

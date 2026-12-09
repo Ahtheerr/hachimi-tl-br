@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "On a day off, I spot Grass Wonder<n>and\nHishi Amazon standing by the<n>front gate."
+            "text": "On a day off, I spot Grass Wonder and<n>\nHishi Amazon standing by the front<n>gate."
         },
         {
             "name": "Grass Wonder",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Sorry you always get stuck carryin'<n>\nbags. Nobody else ever steps up."
+            "text": "Sorry you always get stuck carryin'\nbags.<n>Nobody else ever steps up."
         },
         {
             "name": "Grass Wonder",
@@ -32,7 +33,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Yeah, please! I'll take\nall the help I<n>can get!"
+            "text": "Yeah, please! I'll take all the help I can<n>get!"
         },
         {
             "name": "Grass Wonder",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "We need to stock the kitchen and\nget<n>some house supplies. Which\ndo you<n>wanna take care of?"
+            "text": "We need to stock the kitchen\nand get<n>some house supplies.\nWhich do you<n>wanna take care of?"
         },
         {
             "name": "Grass Wonder",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Grocer",
-            "text": "Our prices can't be beat! We just<n>started\na limited-time sale, so don't<n>miss out!"
+            "text": "Our prices can't be beat! We just started<n>\na limited-time sale, so don't miss out!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Did you hear that? The\ngrocer is<n>having a flash sale."
+            "text": "Did you hear that? The\ngrocer is having<n>a flash sale."
         },
         {
             "name": "Grass Wonder",
@@ -68,15 +69,15 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe, what a coincidence. I\nwas<n>thinking the same thing."
+            "text": "Hehe, what a coincidence. I\nwas thinking<n>the same thing."
         },
         {
             "name": "Hishi Amazon",
-            "text": "Kay, I'll hit up the general store,\nthen.<n>This scene's all you!"
+            "text": "Kay, I'll hit up the general\nstore, then.<n>This scene's all you!"
         },
         {
             "name": "Grass Wonder",
-            "text": "There's already a crowd\nforming at<n>the entrance...",
+            "text": "There's already a crowd\nforming at the<n>entrance...",
             "choice_data_list": [
                 "You sure you're up to this?"
             ]
@@ -102,7 +103,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder swiftly weaves<n>through\nthe swarm of gathering<n>shoppers."
+            "text": "Grass Wonder swiftly weaves through<n>\nthe swarm of gathering shoppers."
         },
         {
             "name": "Grass Wonder",
@@ -114,15 +115,15 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "May I ask that you mind your<n>manners\nand wait in line like the rest<n>of us?"
+            "text": "May I ask that you mind your manners<n>\nand wait in line like the rest of us?"
         },
         {
             "name": "Monólogo",
-            "text": "She skillfully manages to keep the<n>\npushy shopper from shoehorning\nher<n>way into the middle of the line."
+            "text": "She skillfully manages to keep the\npushy<n>shopper from shoehorning\nher way into<n>the middle of the line."
         },
         {
             "name": "Grass Wonder",
-            "text": "Do you mind if I grab a\nfew of these<n>carrots?"
+            "text": "Do you mind if I grab a few of these<n>carrots?"
         },
         {
             "name": "Moça B",
@@ -130,7 +131,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "She confirms with the people\naround<n>her before reaching in to\ngrab a few<n>discounted carrots."
+            "text": "She confirms with the people around her<n>before\nreaching in to grab a few<n>discounted carrots."
         },
         {
             "name": "Grass Wonder",
@@ -141,15 +142,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder downright conquers<n>\nthe flash sale without a single<n>\nblemish on her display of decorum."
+            "text": "Grass Wonder downright conquers\nthe<n>flash sale without a single\nblemish on her<n>display of decorum."
         },
         {
             "name": "Grass Wonder",
-            "text": "Don't be silly. You\nhaven't seen<n>anything yet."
+            "text": "Don't be silly. You haven't seen anything<n>yet."
         },
         {
             "name": "Clerk A",
-            "text": "That's right, folks! You won't\nfind<n>'em cheaper elsewhere!"
+            "text": "That's right, folks! You won't\nfind 'em<n>cheaper elsewhere!"
         },
         {
             "name": "Grass Wonder",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "We pass several more stores\nholding<n>limited time sales and end\nup with a<n>troubling number of bags."
+            "text": "We pass several more stores holding<n>\nlimited time sales and end up\nwith a<n>troubling number of bags."
         },
         {
             "name": "Grass Wonder",
@@ -169,7 +170,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Hahaha! It's all good! Our dormies<n>\neat like there's no tomorrow!"
+            "text": "Hahaha! It's all good! Our dormies\neat<n>like there's no tomorrow!"
         },
         {
             "name": "Grass Wonder",
@@ -177,15 +178,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder's competitive spirit<n>comes\nout in full force, even on<n>shopping trips."
+            "text": "Grass Wonder's competitive spirit comes<n>\nout in full force, even on shopping trips."
         },
         {
             "name": "Grass Wonder",
-            "text": "There are more supplies on the\nlist<n>than groceries, so it'd make\nsense<n>for the two of us to tackle it."
+            "text": "There are more supplies on the\nlist than<n>groceries, so it'd make\nsense for the two<n>of us to tackle it."
         },
         {
             "name": "Hishi Amazon",
-            "text": "Kay! I'll handle the food shoppin',<n>and\nyou can take care of the other<n>stuff!"
+            "text": "Kay! I'll handle the food shoppin', and<n>\nyou can take care of the other stuff!"
         },
         {
             "name": "Grass Wonder",
@@ -209,11 +210,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Saving when you can is important.<n>And\nso is the treat that comes later...<n>Hehe. ♪"
+            "text": "Saving when you can is important. And<n>\nso is the treat that comes later... Hehe.<n>♪"
         },
         {
             "name": "Monólogo",
-            "text": "We check everything off the\nlist, meet<n>back up with Hishi\nAmazon, and give<n>her the change."
+            "text": "We check everything off the list, meet<n>back up\nwith Hishi Amazon, and give her<n>the change."
         },
         {
             "name": "Hishi Amazon",
@@ -221,11 +222,11 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Nice goin', Grass! You're so<n>\nresponsible, I can always count on<n>ya."
+            "text": "Nice goin', Grass! You're so\nresponsible,<n>I can always count on ya."
         },
         {
             "name": "Grass Wonder",
-            "text": "No, no. My trainer\ndeserves a lot of<n>the credit."
+            "text": "No, no. My trainer deserves a lot of the<n>credit."
         },
         {
             "name": "Hishi Amazon",
@@ -237,7 +238,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I was just thinking it'd be nice to<n>\nhave a little tea ceremony together.\nIf<n>you wouldn't mind, that is."
+            "text": "I was just thinking it'd be nice to have a<n>little tea\nceremony together. If you<n>wouldn't mind, that is."
         },
         {
             "name": "Hishi Amazon",
@@ -245,7 +246,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "And so the three of us enjoy\na<n>relaxing teatime together."
+            "text": "And so the three of us enjoy\na relaxing<n>teatime together."
         }
     ]
 }

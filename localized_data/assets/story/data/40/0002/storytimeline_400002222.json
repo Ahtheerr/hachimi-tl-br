@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estamos reunindo membros, e a<n>equipe está\nrealmente começando a<n>tomar forma. Um dia..."
+            "text": "Estamos reunindo membros, e a equipe<n>está\nrealmente começando a tomar<n>forma. Um dia..."
         },
         {
             "name": "Monólogo",
-            "text": "Percebo Rice Shower me olhando<n>\ncomo se quisesse dizer algo.",
+            "text": "Percebo Rice Shower me olhando\ncomo<n>se quisesse dizer algo.",
             "choice_data_list": [
                 "O que houve?",
                 "O que houve?"
@@ -30,19 +31,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower sai correndo do meu<n>\nescritório antes que eu possa<n>impedi-la."
+            "text": "Rice Shower sai correndo do meu<n>\nescritório antes que eu possa impedi-la."
         },
         {
             "name": "Rice Shower",
-            "text": "Eu, er, pensei num nome para a<n>nossa\nequipe. Achei que seria poético<n>nos comparar\na uma flor<n>desabrochando, então, bem..."
+            "text": "Eu, er, pensei num nome para a nossa<n>equipe.\nAchei que seria poético nos<n>comparar a\numa flor desabrochando,<n>então, bem..."
         },
         {
             "name": "Rice Shower",
-            "text": "Eu estava pensando que poderíamos<n>\nnos chamar de \"Desabrochar\nAzul\". O<n>que você acha, Maninho?"
+            "text": "Eu estava pensando que poderíamos\nnos<n>chamar de \"Desabrochar\nAzul\". O que<n>você acha, Maninho?"
         },
         {
             "name": "Monólogo",
-            "text": "Esse pode ser um bom\nnome de<n>equipe! Vou anotar."
+            "text": "Esse pode ser um bom nome\nde equipe!<n>Vou anotar."
         }
     ]
 }

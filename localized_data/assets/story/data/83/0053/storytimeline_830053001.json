@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Antes de tudo, quero agradecer a<n>\ntodo mundo que veio, sô! E quero<n>\ndedicar essa honra à minha mãe, ao<n>\nmeu pai, aos meus amigos... e, claro..."
+            "text": "Antes de tudo, quero agradecer a todo<n>mundo\nque veio, sô! E quero dedicar<n>essa honra à minha\nmãe, ao meu pai,<n>aos meus amigos... e, claro..."
         },
         {
             "name": "Taiki Shuttle",
@@ -18,18 +19,18 @@
         },
         {
             "name": "Rapaz",
-            "text": "O quê?! V-você não tá falando de<n>\nmim, né?! Eu ainda sou só estudante!<n>\nNão sou nenhum diretor incrível..."
+            "text": "O quê?! V-você não tá falando de\nmim,<n>né?! Eu ainda sou só estudante!\nNão sou<n>nenhum diretor incrível..."
         },
         {
             "name": "Umamusume Transeunte",
-            "text": "Peraí, o que tá rolando?! Quer dizer<n>\nque a Taiki participou de um filme e<n>\nganhou algum prêmio?! Caramba!",
+            "text": "Peraí, o que tá rolando?! Quer dizer\nque<n>a Taiki participou de um filme\ne ganhou<n>algum prêmio?! Caramba!",
             "choice_data_list": [
                 "(Uau, sério?!)"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ô, cês aí do fundo! Pode chegar e<n>entrar\nna festa também! A gente<n>preparou\num montão de coisa<n>divertida! ♪",
+            "text": "Ô, cês aí do fundo! Pode chegar e entrar<n>\nna festa também! A gente preparou\num<n>montão de coisa divertida! ♪",
             "choice_data_list": [
                 "Tem certeza que não tem problema?",
                 "Tem certeza que não tem problema?"
@@ -37,7 +38,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Claro que não tem! Primeira regra de<n>\numa party: quanto mais gente,<n>melhor!\nOkay, pessoal, primeiro<n>vamos de..."
+            "text": "Claro que não tem! Primeira regra de<n>\numa party: quanto mais gente, melhor!<n>\nOkay, pessoal, primeiro vamos de..."
         },
         {
             "name": "Taiki Shuttle",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Vamos dançar pro churras ficar ainda<n>\nmais gostoso! Malpassado! ♪ Ao<n>\nponto! ♪ Bem-passado! ♪ E do-si-do!<n>♪"
+            "text": "Vamos dançar pro churras ficar ainda<n>\nmais gostoso! Malpassado! ♪ Ao ponto!<n>\n♪ Bem-passado! ♪ E do-si-do! ♪"
         },
         {
             "name": "Diretor",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "All right! O próximo número é...\nB-18!<n>Alguém aí fez bingo?!",
+            "text": "All right! O próximo número\né... B-18!<n>Alguém aí fez bingo?!",
             "choice_data_list": [
                 "Ah! E-eu! Eu fiz! Bingo!",
                 "Ah! E-eu! Eu fiz! Bingo!"
@@ -64,7 +65,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Oh! Congratulations! Permita que eu<n>\nte entregue seu prêmio fabulous..."
+            "text": "Oh! Congratulations! Permita que eu\nte<n>entregue seu prêmio fabulous..."
         },
         {
             "name": "Taiki Shuttle",
@@ -72,15 +73,15 @@
         },
         {
             "name": "Diretor",
-            "text": "Meu autógrafo?! T-tem certeza\nque<n>isso conta como prêmio?"
+            "text": "Meu autógrafo?! T-tem certeza\nque isso<n>conta como prêmio?"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "All right, pessoal, essa bagunça\nfoi<n>divertida demais da conta!\nBora<n>encerrar com chave de ouro!"
+            "text": "All right, pessoal, essa bagunça\nfoi<n>divertida demais da conta!\nBora encerrar<n>com chave de ouro!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Uau! Fantastic! Agora sim,\nisso é que<n>eu chamo de lindo!"
+            "text": "Uau! Fantastic! Agora sim,\nisso é que eu<n>chamo de lindo!"
         },
         {
             "name": "Taiki Shuttle",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Tô sentindo que vou arrebentar<n>nesse\npapel quando começarmos a<n>filmar!",
+            "text": "Tô sentindo que vou arrebentar nesse<n>\npapel quando começarmos a filmar!",
             "choice_data_list": [
                 "Boa! Boa sorte com as film—pera, o quê?",
                 "Boa! Boa sorte com as film—pera, o quê?"
@@ -104,18 +105,18 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Prêmio? Calma lá com o andor, sô! A<n>\ngente tem que filmar o movie<n>primeiro!"
+            "text": "Prêmio? Calma lá com o andor, sô! A<n>\ngente tem que filmar o movie primeiro!"
         },
         {
             "name": "Diretor",
-            "text": "E antes disso... eu preciso\nmontar<n>uma equipe!",
+            "text": "E antes disso... eu preciso montar uma<n>equipe!",
             "choice_data_list": [
                 "?!"
             ]
         },
         {
             "name": "Diretor",
-            "text": "É que eu tô tentando montar um\nfilme<n>pra um festival estudantil.\nEu não<n>conseguia decidir quem\nchamar pra<n>protagonista, mas aí..."
+            "text": "É que eu tô tentando montar um filme<n>pra um\nfestival estudantil. Eu não<n>conseguia decidir\nquem chamar pra<n>protagonista, mas aí..."
         },
         {
             "name": "Diretor",
@@ -123,18 +124,18 @@
         },
         {
             "name": "Diretor",
-            "text": "Naquele momento, eu soube que ela<n>\nseria perfeita como protagonista,<n>\nentão ofereci o papel na hora!"
+            "text": "Naquele momento, eu soube que ela<n>\nseria perfeita como protagonista,\nentão<n>ofereci o papel na hora!"
         },
         {
             "name": "Diretor",
-            "text": "E ela aceitou! Quando percebi, ela\njá<n>tava falando em colocar tudo em<n>\nmovimento. Achei que ela queria\ndizer<n>preparar as filmagens, mas...",
+            "text": "E ela aceitou! Quando percebi, ela já<n>tava\nfalando em colocar tudo em<n>movimento. Achei\nque ela queria dizer<n>preparar as filmagens, mas...",
             "choice_data_list": [
                 "Mas ela queria dizer organizar uma festa?"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Well, eu tava feliz demais da\nconta! E<n>tem coisa melhor que\nparty quando a<n>gente tá feliz?!"
+            "text": "Well, eu tava feliz demais da conta! E<n>tem coisa\nmelhor que party quando a<n>gente tá feliz?!"
         },
         {
             "name": "Taiki Shuttle",
@@ -142,7 +143,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Então vamos precisar de expedições<n>\nde scouting! Uma pra audições\ne<n>outra pra procurar locações!",
+            "text": "Então vamos precisar de expedições\nde<n>scouting! Uma pra audições\ne outra pra<n>procurar locações!",
             "choice_data_list": [
                 "Você tá planejando mais festas?!",
                 "Você tá planejando mais festas?!"
@@ -150,7 +151,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Acho que esse é o jeito da\nTaiki<n>Shuttle expressar a\nempolgação por<n>aparecer no filme..."
+            "text": "Acho que esse é o jeito da Taiki Shuttle<n>\nexpressar a empolgação por aparecer<n>no filme..."
         }
     ]
 }

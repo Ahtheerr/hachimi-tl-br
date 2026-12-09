@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Umamusume revigorada",
-            "text": "Aaah, agora sim! Nenhum almoço<n>está\ncompleto sem um refrigerante de<n>melão!"
+            "text": "Aaah, agora sim! Nenhum almoço está<n>\ncompleto sem um refrigerante de melão!"
         },
         {
             "name": "Satono Diamond",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Em uma tarde na cafeteria, eu vejo a<n>\nSatono Diamond olhando com muito<n>\ninteresse para o refrigerante de<n>melão\noferecido na máquina de<n>refrigerantes."
+            "text": "Em uma tarde na cafeteria, eu vejo a<n>\nSatono Diamond olhando com muito<n>\ninteresse para o refrigerante de melão<n>\noferecido na máquina de refrigerantes."
         },
         {
             "name": "Satono Diamond",
-            "text": "Tudo bem, eu também irei provar. ♪<n>Este deve\nser o refrigerante de<n>melão, presumo eu?"
+            "text": "Tudo bem, eu também irei provar. ♪<n>Este\ndeve ser o refrigerante de melão,<n>presumo eu?"
         },
         {
             "name": "Monólogo",
-            "text": "Ela pega uma xícara de chá e se<n>prepara\npara colocar um pouco de<n>refrigerante nela.",
+            "text": "Ela pega uma xícara de chá e se prepara<n>\npara colocar um pouco de refrigerante<n>nela.",
             "choice_data_list": [
                 "Ei, espere um segundo!",
                 "Ei, espere um segundo!"
@@ -30,7 +31,7 @@
             "choice_data_list": [
                 "Você vai mesmo beber isso em uma xícara de\nchá?",
                 "Você vai mesmo beber isso em uma xícara de\nchá?",
-                "É a sua primeira vez\nprovando refrigerante de\nmelão?"
+                "É a sua primeira vez provando refrigerante de\nmelão?"
             ]
         },
         {
@@ -39,12 +40,12 @@
             "choice_data_list": [
                 "Você vai mesmo beber isso em uma xícara de\nchá?",
                 "Você vai mesmo beber isso em uma xícara de\nchá?",
-                "É a sua primeira vez\nprovando refrigerante de\nmelão?"
+                "É a sua primeira vez provando refrigerante de\nmelão?"
             ]
         },
         {
             "name": "Satono Diamond",
-            "text": "Bem, sim... Ah, este não é\no jeito<n>correto de se fazer?"
+            "text": "Bem, sim... Ah, este não é\no jeito correto<n>de se fazer?"
         },
         {
             "name": "Satono Diamond",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu explico para a Satono Diamond<n>que\nnormalmente as pessoas bebem<n>refrigerante\nde melão em um copo. No<n>entanto..."
+            "text": "Eu explico para a Satono Diamond que<n>\nnormalmente as pessoas bebem<n>refrigerante\nde melão em um copo. No<n>entanto..."
         },
         {
             "name": "Satono Diamond",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Tenho certeza de que o refrigerante<n>\nde melão ficará extravagante nelas!",
+            "text": "Tenho certeza de que o refrigerante\nde<n>melão ficará extravagante nelas!",
             "choice_data_list": [
                 "Espere, calma lá!",
                 "Espere, calma lá!"
@@ -87,7 +88,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "É sim! Hehe! Estou ficando\ntão<n>animada só de olhar!"
+            "text": "É sim! Hehe! Estou ficando\ntão animada<n>só de olhar!"
         },
         {
             "name": "Satono Diamond",
@@ -98,7 +99,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Esta não pode ser uma pergunta<n>\nestranha... Afinal, chama-se<n>\nrefrigerante de <i>melão</i>, correto?",
+            "text": "Esta não pode ser uma pergunta<n>\nestranha... Afinal, chama-se\nrefrigerante<n>de <i>melão</i>, correto?",
             "choice_data_list": [
                 "Bem, é tipo como o pão de melão também não—"
             ]
@@ -113,7 +114,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sinto como se estivesse falando com<n>um\nser criado em outro planeta. Nada<n>entra na\ncabeça da Satono Diamond,<n>não importa\no quanto eu tente<n>explicar as coisas."
+            "text": "Sinto como se estivesse falando com um<n>\nser criado em outro planeta. Nada entra<n>na\ncabeça da Satono Diamond, não<n>importa\no quanto eu tente explicar as<n>coisas."
         }
     ]
 }

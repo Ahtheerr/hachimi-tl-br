@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estamos no meio do acampamento<n>\nde verão, e Mejiro McQueen e\neu<n>estamos treinando na praia."
+            "text": "Estamos no meio do acampamento\nde<n>verão, e Mejiro McQueen e\neu estamos<n>treinando na praia."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Ufa. Que tal fazermos uma\npausa<n>para nos hidratar?"
+            "text": "...Ufa. Que tal fazermos uma\npausa para<n>nos hidratar?"
         },
         {
             "name": "Mejiro Ryan",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "E-ei! Seu saque é rápido\ndemais! Não<n>tem como!"
+            "text": "E-ei! Seu saque é rápido demais! Não<n>tem como!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Eheheh, mais um ponto para mim!<n>\nDesse jeito, vou vencer com certeza!"
+            "text": "Eheheh, mais um ponto para mim!\nDesse<n>jeito, vou vencer com certeza!"
         },
         {
             "name": "Mejiro McQueen",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "(Essa é Ines Fujin, uma<n>Umamusume\natenciosa que combina<n>perfeitamente com\no papel de irmã<n>mais velha de todas.)",
+            "text": "(Essa é Ines Fujin, uma Umamusume<n>\natenciosa que combina perfeitamente<n>\ncom o papel de irmã mais velha de<n>todas.)",
             "color_text_info_list": [
                 "Ines Fujin"
             ]
@@ -59,7 +60,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Já que vocês estão aqui, por que não<n>entram\ntambém e fazemos uma<n>partida de duplas?"
+            "text": "Já que vocês estão aqui, por que não<n>entram\ntambém e fazemos uma partida<n>de duplas?"
         },
         {
             "name": "Mejiro McQueen",
@@ -67,18 +68,18 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Jogar vôlei de praia parece ser\nútil<n>para fortalecer minhas pernas\ne o<n>abdômen... Muito bem, então."
+            "text": "Jogar vôlei de praia parece ser útil\npara<n>fortalecer minhas pernas e\no abdômen...<n>Muito bem, então."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Terei prazer em participar.\nTreinador,<n>volto já.",
+            "text": "Terei prazer em participar. Treinador,<n>volto já.",
             "choice_data_list": [
                 "Divirta-se!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen e Mejiro Dober<n>\ncontra Mejiro Ryan e Ines Fujin."
+            "text": "Mejiro McQueen e Mejiro Dober\ncontra<n>Mejiro Ryan e Ines Fujin."
         },
         {
             "name": "Monólogo",
@@ -98,27 +99,27 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Ryan, você é incrível! Conseguiu<n>\ntantos pontos sozinha!"
+            "text": "Ryan, você é incrível! Conseguiu\ntantos<n>pontos sozinha!"
         },
         {
             "name": "Monólogo",
-            "text": "O sol escaldante do verão\ncontinua<n>castigando as jogadoras\nenquanto a<n>partida prossegue..."
+            "text": "O sol escaldante do verão continua<n>castigando\nas jogadoras enquanto a<n>partida prossegue..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "<i>Ofegante...</i> Está ficando\ncada vez<n>mais difícil."
+            "text": "<i>Ofegante...</i> Está ficando cada vez mais<n>difícil."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Sim, o calor está me deixando<n>exausta\nmais rápido do que de<n>costume."
+            "text": "Sim, o calor está me deixando exausta<n>\nmais rápido do que de costume."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Além disso, a postura exigida pelo<n>\nvôlei torna tudo ainda mais cansativo."
+            "text": "Além disso, a postura exigida pelo\nvôlei<n>torna tudo ainda mais cansativo."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "<i>Ofegante...</i> É, realmente\ncansa<n>bastante... mas..."
+            "text": "<i>Ofegante...</i> É, realmente cansa<n>bastante... mas..."
         },
         {
             "name": "Mejiro Ryan",
@@ -158,11 +159,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Sim. Eu deveria saber que não\nera<n>uma boa ideia jogar um\nesporte com<n>bola contra a Ryan."
+            "text": "Sim. Eu deveria saber que não era uma<n>boa\nideia jogar um esporte com bola<n>contra a Ryan."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ainda assim, de onde será que\nela<n>tira tanta competitividade?",
+            "text": "Ainda assim, de onde será que\nela tira<n>tanta competitividade?",
             "choice_data_list": [
                 "Talvez da força física dela?",
                 "Acho que é pura força de vontade.",
@@ -171,7 +172,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ainda assim, de onde será que\nela<n>tira tanta competitividade?",
+            "text": "Ainda assim, de onde será que\nela tira<n>tanta competitividade?",
             "choice_data_list": [
                 "Talvez da força física dela?",
                 "Acho que é pura força de vontade.",
@@ -184,11 +185,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "O treinamento com pesos da Ryan<n>\ncertamente vai muito além do<n>normal..."
+            "text": "O treinamento com pesos da Ryan<n>\ncertamente vai muito além do normal..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Mas, se for isso mesmo, será que<n>passar\nmais tempo na academia<n>também me\najudaria a melhorar<n>minha força competitiva?",
+            "text": "Mas, se for isso mesmo, será que passar<n>mais\ntempo na academia também me<n>ajudaria\na melhorar minha força<n>competitiva?",
             "choice_data_list": [
                 "Devemos intensificar seu treino com pesos?"
             ]
@@ -199,7 +200,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, acrescento mais<n>\nexercícios com pesos à rotina de<n>\nMejiro McQueen, conforme ela pediu."
+            "text": "No dia seguinte, acrescento mais<n>\nexercícios com pesos à rotina de\nMejiro<n>McQueen, conforme ela pediu."
         },
         {
             "name": "Mejiro McQueen",
@@ -207,11 +208,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Entendo. Sim, no fim das contas,\ntudo<n>se resume a isso, não é?"
+            "text": "Entendo. Sim, no fim das contas,\ntudo se<n>resume a isso, não é?"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Muito bem, nesse caso, vou seguir<n>\no exemplo dela e tentar fortalecer<n>\nminha própria força de vontade."
+            "text": "...Muito bem, nesse caso, vou seguir\no<n>exemplo dela e tentar fortalecer\nminha<n>própria força de vontade."
         },
         {
             "name": "Mejiro McQueen",
@@ -226,7 +227,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Por favor, me dê um tempo para<n>pensar!"
+            "text": "Por favor, me dê um tempo para pensar!"
         }
     ]
 }

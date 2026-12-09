@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, a caminho do treino, ouço<n>\nHaru Urara cantando para si mesma."
+            "text": "Um dia, a caminho do treino, ouço\nHaru<n>Urara cantando para si mesma."
         },
         {
             "name": "Haru Urara",
@@ -17,19 +18,19 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Oh, olá, Treinador! É uma canção de<n>torcida\nque eu inventei para a nossa<n>equipe!"
+            "text": "Oh, olá, Treinador! É uma canção de<n>\ntorcida que eu inventei para a nossa<n>equipe!"
         },
         {
             "name": "Haru Urara",
-            "text": "Você sabia que os times de beisebol<n>cantam\nmúsicas de torcida para<n>ficarem empolgados?"
+            "text": "Você sabia que os times de beisebol<n>cantam\nmúsicas de torcida para ficarem<n>empolgados?"
         },
         {
             "name": "Haru Urara",
-            "text": "Eu descobri isso ontem em\num gibi<n>que eu estava lendo!"
+            "text": "Eu descobri isso ontem em\num gibi que<n>eu estava lendo!"
         },
         {
             "name": "Monólogo",
-            "text": "Haru Urara estufa o peito com<n>orgulho. Estou\ncurioso para ver o que<n>ela criou até agora.",
+            "text": "Haru Urara estufa o peito com orgulho.<n>Estou\ncurioso para ver o que ela criou<n>até agora.",
             "choice_data_list": [
                 "Posso ouvir a música?"
             ]
@@ -51,33 +52,33 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Sim! Ah, mas eu posso\ninventar<n>mais... Deixa eu ver..."
+            "text": "Sim! Ah, mas eu posso\ninventar mais...<n>Deixa eu ver..."
         },
         {
             "name": "Haru Urara",
-            "text": "Vamos lá, vamos lá! Corra rápido<n>como\num guepardo! Corra rápido,<n>corra\nrápido! Dispare como um<n>coelhinho!"
+            "text": "Vamos lá, vamos lá! Corra rápido como<n>\num guepardo! Corra rápido, corra<n>\nrápido! Dispare como um coelhinho!"
         },
         {
             "name": "Haru Urara",
-            "text": "Pisca, pisca faz o elefante!\nRrrr, rrrr<n>faz o urso!",
+            "text": "Pisca, pisca faz o elefante! Rrrr, rrrr faz<n>o urso!",
             "choice_data_list": [
                 "(De onde está vindo isso?)"
             ]
         },
         {
             "name": "Haru Urara",
-            "text": "Coax, coax faz o sapinho!\nFlap, flap<n>faz a borboleta!"
+            "text": "Coax, coax faz o sapinho!\nFlap, flap faz<n>a borboleta!"
         },
         {
             "name": "Haru Urara",
-            "text": "Agora vamos dançar, todo mundo<n>junto!\nVamos nos divertir, todo<n>mundo junto!",
+            "text": "Agora vamos dançar, todo mundo junto!<n>\nVamos nos divertir, todo mundo junto!",
             "choice_data_list": [
                 "(Por que tem dança no meio agora?!)"
             ]
         },
         {
             "name": "Haru Urara",
-            "text": "Lá, lá, lá! Lá-ri-lá! Bam-bam-bum!<n>\nBrilha, brilha, estala!"
+            "text": "Lá, lá, lá! Lá-ri-lá! Bam-bam-bum!\nBrilha,<n>brilha, estala!"
         },
         {
             "name": "Haru Urara",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, virou moda na equipe<n>\nimprovisar canções de torcida na<n>hora, e\n<chrname> também<n>entrou na onda."
+            "text": "Depois disso, virou moda na equipe<n>\nimprovisar canções de torcida na hora, e<n>\n<chrname> também entrou na<n>onda."
         }
     ]
 }

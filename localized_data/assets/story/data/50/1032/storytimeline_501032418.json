@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "The day of the Arima Kinen is here.<n>Everyone\nis focused on the upcoming<n>showdown\nbetween Agnes Tachyon<n>and Manhattan Cafe."
+            "text": "The day of the Arima Kinen is here.<n>Everyone\nis focused on the upcoming<n>showdown\nbetween Agnes Tachyon and<n>Manhattan Cafe."
         },
         {
             "name": "Monólogo",
-            "text": "She has the fruits of her research,\nthe<n>support of her fans, and\nthe<n>motivation to beat her rival."
+            "text": "She has the fruits of her research, the<n>support of\nher fans, and the motivation<n>to beat her rival."
         },
         {
             "name": "Monólogo",
-            "text": "With all the reagents necessary to<n>reach\nthe limits of Umamusume<n>potential, Agnes\nTachyon is ready for<n>the Arima Kinen!"
+            "text": "With all the reagents necessary to reach<n>\nthe limits of Umamusume potential,<n>Agnes\nTachyon is ready for the Arima<n>Kinen!"
         }
     ]
 }

@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje é o primeiro dia do<n>acampamento\nde verão. É um período<n>de treino\nintenso onde as corredoras<n>\npodem melhorar suas habilidades."
+            "text": "Hoje é o primeiro dia do acampamento<n>de\nverão. É um período de treino<n>intenso onde as\ncorredoras podem<n>melhorar suas habilidades."
         },
         {
             "name": "Gold Ship",
-            "text": "Finalmente, chegou a hora da nossa<n>excursão\nescolar com pernoite<n>aprovada pela escola!"
+            "text": "Finalmente, chegou a hora da nossa<n>excursão\nescolar com pernoite aprovada<n>pela escola!"
         },
         {
             "name": "Gold Ship",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Afinal, isso aqui é uma festa do<n>pijama..."
+            "text": "Afinal, isso aqui é uma festa do pijama..."
         },
         {
             "name": "Gold Ship",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Só de pensar nisso já tô ficando tão<n>\nanimada que não consigo ficar<n>parada!"
+            "text": "Só de pensar nisso já tô ficando tão<n>\nanimada que não consigo ficar parada!"
         },
         {
             "name": "Monólogo",
-            "text": "Várias horas depois, nosso\nônibus<n>chega ao acampamento."
+            "text": "Várias horas depois, nosso\nônibus chega<n>ao acampamento."
         },
         {
             "name": "Gold Ship",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de ficar agitada demais na<n>viagem, a\nGold Ship está<n>praticamente sonâmbula agora!",
+            "text": "Depois de ficar agitada demais na<n>viagem, a\nGold Ship está praticamente<n>sonâmbula agora!",
             "choice_data_list": [
                 "A-acorda!",
                 "A-acorda!"
@@ -46,7 +47,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Estou com um pressentimento ruim<n>sobre\nesta viagem, mas ainda vou<n>dar o meu\nmelhor para garantir que<n>tudo corra bem!"
+            "text": "Estou com um pressentimento ruim<n>sobre\nesta viagem, mas ainda vou dar o<n>meu\nmelhor para garantir que tudo corra<n>bem!"
         }
     ]
 }

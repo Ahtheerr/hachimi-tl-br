@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "Então essa é uma corrida G1... O<n>\nclima daqui é realmente diferente."
+            "text": "Então essa é uma corrida G1... O\nclima<n>daqui é realmente diferente."
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas acho que vou me sair bem. Lá<n>em\nKasamatsu, só tínhamos pistas de<n>terra, mas\neu corria distâncias de<n>milha o tempo todo."
+            "text": "Mas acho que vou me sair bem. Lá em<n>\nKasamatsu, só tínhamos pistas de terra,<n>mas\neu corria distâncias de milha o<n>tempo todo."
         },
         {
             "name": "Oguri Cap",
-            "text": "Gosto de corridas de curta\ndistância.<n>É bom não precisar me\npreocupar<n>com nada além de correr.",
+            "text": "Gosto de corridas de curta distância. É<n>bom não\nprecisar me preocupar com<n>nada além de correr.",
             "choice_data_list": [
                 "Vá lá e se divirta!",
                 "Vá lá e se divirta!"

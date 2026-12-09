@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Tem uma coisa que quero te dar.<n>Aqui."
+            "text": "Tem uma coisa que quero te dar. Aqui."
         },
         {
             "name": "Monólogo",
-            "text": "Ela me entrega um saquinho<n>transparente\ncom chocolates<n>cuidadosamente embrulhados."
+            "text": "Ela me entrega um saquinho<n>transparente com\nchocolates<n>cuidadosamente embrulhados."
         },
         {
             "name": "Oguri Cap",
-            "text": "Pensei em tentar fazer chocolate,\njá<n>que é Dia de São Valentim.",
+            "text": "Pensei em tentar fazer chocolate,\njá que<n>é Dia de São Valentim.",
             "choice_data_list": [
                 "Você mesma fez esses chocolates?",
                 "Você mesma fez esses chocolates?"
@@ -26,15 +27,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Sim. A Creek me ensinou,\nentão<n>devem estar gostosos."
+            "text": "Sim. A Creek me ensinou,\nentão devem<n>estar gostosos."
         },
         {
             "name": "Oguri Cap",
-            "text": "Precisei de algumas tentativas\naté<n>acertar, e quando terminei,\njá estava<n>tão tarde assim..."
+            "text": "Precisei de algumas tentativas até<n>acertar, e\nquando terminei, já estava<n>tão tarde assim..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Queria expressar direitinho minha<n>\ngratidão por tudo que você fez por<n>mim.",
+            "text": "Queria expressar direitinho minha<n>\ngratidão por tudo que você fez por mim.",
             "choice_data_list": [
                 "Agradeço muito!"
             ]
@@ -49,7 +50,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas nunca tinha percebido como é<n>\nbom dar chocolate pra outra pessoa.",
+            "text": "Mas nunca tinha percebido como é\nbom<n>dar chocolate pra outra pessoa.",
             "choice_data_list": [
                 "Mas por que atrás do prédio da escola?"
             ]
@@ -60,7 +61,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Foi aqui que todo mundo me deu<n>\nchocolates quando cheguei... Embora<n>\nhoje em dia as pessoas costumem<n>\nme entregar em qualquer lugar."
+            "text": "Foi aqui que todo mundo me deu<n>\nchocolates quando cheguei... Embora<n>\nhoje em dia as pessoas costumem\nme<n>entregar em qualquer lugar."
         },
         {
             "name": "Monólogo",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Agora, porém, ela é alguém com<n>quem\ntodos podem compartilhar seus<n>sentimentos\na qualquer hora e em<n>qualquer lugar. Dá\npra dizer que ela<n>nasceu pra ser popular."
+            "text": "Agora, porém, ela é alguém com quem<n>\ntodos podem compartilhar seus<n>sentimentos\na qualquer hora e em<n>qualquer lugar. Dá\npra dizer que ela<n>nasceu pra ser popular."
         },
         {
             "name": "Oguri Cap",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "São os resultados de todas as<n>nossas\ntentativas. Acho que<n>derretemos\nuns 20 quilos de<n>chocolate no total.",
+            "text": "São os resultados de todas as nossas<n>\ntentativas. Acho que derretemos\nuns 20<n>quilos de chocolate no total.",
             "choice_data_list": [
                 "20 quilos?!"
             ]
@@ -97,7 +98,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Mesmo que não tenham ficado<n>perfeitos, tenho\norgulho de cada um<n>deles. Também pretendo\ncomer,<n>então vamos aproveitar juntos!"
+            "text": "Mesmo que não tenham ficado<n>perfeitos,\ntenho orgulho de cada um<n>deles. Também\npretendo comer, então<n>vamos aproveitar juntos!"
         },
         {
             "name": "Monólogo",
@@ -117,19 +118,19 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Meu coração estava disparado<n>enquanto\nesperava por você — e não<n>do mesmo\njeito que fica quando<n>estou correndo."
+            "text": "Meu coração estava disparado<n>enquanto\nesperava por você — e não do<n>mesmo\njeito que fica quando estou<n>correndo."
         },
         {
             "name": "Oguri Cap",
-            "text": "Fiquei pensando se deveria\nte dar<n>muito mais chocolate..."
+            "text": "Fiquei pensando se deveria\nte dar muito<n>mais chocolate..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas, quando terminei essa\nleva,<n>percebi que era <i>isso.</i>"
+            "text": "Mas, quando terminei essa\nleva, percebi<n>que era <i>isso.</i>"
         },
         {
             "name": "Oguri Cap",
-            "text": "Pensei muito em você enquanto<n>preparava\ntudo. Todos esses<n>pensamentos estão\nreunidos nessa<n>única leva de chocolates."
+            "text": "Pensei muito em você enquanto<n>preparava\ntudo. Todos esses<n>pensamentos estão\nreunidos nessa única<n>leva de chocolates."
         },
         {
             "name": "Oguri Cap",
@@ -137,7 +138,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Aproveito o pouquinho de Dia de São<n>\nValentim que ainda resta ao lado da<n>\nOguri Cap, que está um pouquinho<n>\nmais tímida do que o normal."
+            "text": "Aproveito o pouquinho de Dia de São<n>Valentim\nque ainda resta ao lado da<n>Oguri Cap, que está\num pouquinho mais<n>tímida do que o normal."
         }
     ]
 }

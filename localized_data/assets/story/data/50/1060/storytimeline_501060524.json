@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
@@ -20,7 +21,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Não foi um primeiro lugar<n>impressionante,\nnem um segundo<n>lugar acirrado."
+            "text": "Não foi um primeiro lugar<n>impressionante,\nnem um segundo lugar<n>acirrado."
         },
         {
             "name": "Nice Nature",
@@ -31,7 +32,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "É, eu sei. Posso não parecer,\nmas tô<n>feliz com isso."
+            "text": "É, eu sei. Posso não parecer,\nmas tô feliz<n>com isso."
         },
         {
             "name": "Nice Nature",
@@ -39,18 +40,18 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Mas pensando no futuro, preciso<n>\nsubir um pouco o nível. Ou até dois.",
+            "text": "Mas pensando no futuro, preciso\nsubir<n>um pouco o nível. Ou até dois.",
             "choice_data_list": [
                 "Vamos mirar num primeiro\nlugar sólido da próxima vez!"
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Epa, não vamos fazer loucura! Você<n>\nao menos sabe o que isso significa?"
+            "text": "Epa, não vamos fazer loucura! Você\nao<n>menos sabe o que isso significa?"
         },
         {
             "name": "Nice Nature",
-            "text": "Primeiro de tudo, não é parte do seu<n>\ntrabalho me pagar um sushi gostoso<n>\npra comemorar o terceiro lugar?",
+            "text": "Primeiro de tudo, não é parte do seu<n>\ntrabalho me pagar um sushi gostoso\npra<n>comemorar o terceiro lugar?",
             "choice_data_list": [
                 "Então, vou te pagar um sushi ainda mais\nchique quando você chegar em primeiro!",
                 "Então, vou te pagar um sushi ainda mais\nchique quando você chegar em primeiro!"
@@ -66,7 +67,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Aaarg! Não é justo usar\nsushi contra<n>mim desse jeito!"
+            "text": "Aaarg! Não é justo usar\nsushi contra mim<n>desse jeito!"
         }
     ]
 }

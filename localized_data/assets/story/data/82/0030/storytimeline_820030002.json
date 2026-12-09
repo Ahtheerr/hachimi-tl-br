@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Girl with Red Hat",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "It looks like those girls are having\na<n>fight. Just as I'm about to\ngo see if<n>things are okay, two\nfamiliar faces<n>get there first."
+            "text": "It looks like those girls are having a<n>fight.\nJust as I'm about to go see if<n>things are\nokay, two familiar faces get<n>there first."
         },
         {
             "name": "Ines Fujin",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "I'd like to hear what\nhappened here,<n>but... Hm..."
+            "text": "I'd like to hear what happened here,<n>but... Hm..."
         },
         {
             "name": "Ines Fujin",
@@ -50,18 +51,18 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Wait, Ines. Didn't you just say<n>\nmoney's pretty tight for you this<n>month?"
+            "text": "Wait, Ines. Didn't you just say money's<n>\npretty tight for you this month?"
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh, that's right! Payday's\nstill a ways<n>off...",
+            "text": "Oh, that's right! Payday's still a ways<n>off...",
             "choice_data_list": [
                 "I can pay for you all, if you'd like."
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Wait, really?! I'll take you\nup on your<n>offer, then!"
+            "text": "Wait, really?! I'll take you up on your<n>offer, then!"
         },
         {
             "name": "Girls",
@@ -76,11 +77,11 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Looks like you're both feeling better<n>now.\nSo, what were you fighting<n>about anyway?"
+            "text": "Looks like you're both feeling better<n>now.\nSo, what were you fighting about<n>anyway?"
         },
         {
             "name": "Girl with Red Hat",
-            "text": "She told me she's moving\naway!<n>Just like that!"
+            "text": "She told me she's moving away! Just like<n>that!"
         },
         {
             "name": "Girl with Short Hair",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Girl with Red Hat",
-            "text": "So you're not gonna play with me<n>anymore,\nhuh? Then go! Go and play<n>with all your\nnew friends and forget<n>all about me!"
+            "text": "So you're not gonna play with me<n>anymore,\nhuh? Then go! Go and play<n>with all your\nnew friends and forget all<n>about me!"
         },
         {
             "name": "Girl with Red Hat",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "But I also spend time with my\nother<n>classmates and meet up\nwith friends<n>who live far away."
+            "text": "But I also spend time with my other<n>classmates\nand meet up with friends who<n>live far away."
         },
         {
             "name": "Mejiro Ryan",
@@ -120,22 +121,22 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "That's right! So even if you're\nfar<n>apart, you'll still be best\nfriends as<n>long as you want to be!"
+            "text": "That's right! So even if you're far apart,<n>you'll\nstill be best friends as long as you<n>want to be!"
         },
         {
             "name": "Girl with Red Hat",
-            "text": "Okay... <i>Sniff...</i> Sorry for getting mad at<n>\nyou. I wanna be friends with you<n>forever."
+            "text": "Okay... <i>Sniff...</i> Sorry for getting mad at<n>\nyou. I wanna be friends with you forever."
         },
         {
             "name": "Girl with Short Hair",
-            "text": "Th-then let's do it! Let's\nbe best<n>friends for life!"
+            "text": "Th-then let's do it! Let's be best friends<n>for life!"
         },
         {
             "name": "Girl with Red Hat",
             "text": "O-okay!",
             "choice_data_list": [
                 "It's great that you two made up!",
-                "Now you won't be lonely\neven if you're apart."
+                "Now you won't be lonely even if you're apart."
             ]
         },
         {
@@ -144,19 +145,19 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "You're very welcome! All's\nwell that<n>ends well, huh?"
+            "text": "You're very welcome! All's\nwell that ends<n>well, huh?"
         },
         {
             "name": "Monólogo",
-            "text": "After parting with the two little girls,<n>we\nall start walking back to the<n>academy."
+            "text": "After parting with the two little girls, we<n>\nall start walking back to the academy."
         },
         {
             "name": "Ines Fujin",
-            "text": "Hey Ryan, what would you do if I<n>\nwent away somewhere really far?"
+            "text": "Hey Ryan, what would you do if I\nwent<n>away somewhere really far?"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Huh? I'd be sad, but... our bond's<n>\nstrong enough to survive any<n>distance."
+            "text": "Huh? I'd be sad, but... our bond's\nstrong<n>enough to survive any distance."
         },
         {
             "name": "Mejiro Ryan",
@@ -164,31 +165,31 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Aw, come on, let me hear what you<n>said\nagain! What was that about our<n>bond?"
+            "text": "Aw, come on, let me hear what you said<n>\nagain! What was that about our bond?"
         },
         {
             "name": "Girl with Red Hat",
-            "text": "But we won't be able to play<n>\nwhenever we want anymore..."
+            "text": "But we won't be able to play\nwhenever<n>we want anymore..."
         },
         {
             "name": "Ines Fujin",
-            "text": "You can still call each other and meet<n>up on\nweekends! That way, you<n>won't be lonely\neven if you can't be<n>together every day!"
+            "text": "You can still call each other and meet<n>up\non weekends! That way, you won't be<n>lonely\neven if you can't be together<n>every day!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "And you'll have even more fun\nwhen<n>you do get to see each\nother because<n>it'll be so special!"
+            "text": "And you'll have even more fun when you<n>do get\nto see each other because it'll be<n>so special!"
         },
         {
             "name": "Girl with Short Hair",
-            "text": "Ooh, okay! Yeah, it won't\nfeel so<n>lonely that way!"
+            "text": "Ooh, okay! Yeah, it won't\nfeel so lonely<n>that way!"
         },
         {
             "name": "Girl with Red Hat",
-            "text": "Ehehe! Let's call each other lots and<n>lots!"
+            "text": "Ehehe! Let's call each other lots and lots!"
         },
         {
             "name": "Ines Fujin",
-            "text": "How about you shake hands, then?<n>\nNot to say goodbye, but to promise<n>\nthat you'll see each other again!"
+            "text": "How about you shake hands, then?\nNot<n>to say goodbye, but to promise\nthat<n>you'll see each other again!"
         }
     ]
 }

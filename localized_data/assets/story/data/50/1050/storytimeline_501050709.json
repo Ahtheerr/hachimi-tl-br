@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -6,7 +7,7 @@
             "choice_data_list": [
                 "Mas você correu muito bem!",
                 "Mas você correu muito bem!",
-                "Da próxima vez, pode\ntentar ficar em primeiro!"
+                "Da próxima vez, pode tentar ficar em primeiro!"
             ]
         },
         {
@@ -15,7 +16,7 @@
             "choice_data_list": [
                 "Mas você correu muito bem!",
                 "Mas você correu muito bem!",
-                "Da próxima vez, pode\ntentar ficar em primeiro!"
+                "Da próxima vez, pode tentar ficar em primeiro!"
             ]
         },
         {
@@ -33,7 +34,7 @@
             "name": "Narita Taishin",
             "text": "Não foi justamente por eu não ter<n>\nnenhum ponto forte que perdi?",
             "choice_data_list": [
-                "Mas você tem! Posso apontá-los\nenquanto assistimos juntos às\ngravações das suas corridas."
+                "Mas você tem! Posso apontá-los enquanto\nassistimos juntos às gravações das suas corridas."
             ]
         },
         {
@@ -42,7 +43,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "(Acho que assistir às minhas\ncorridas<n>anteriores para analisá-las\nnão é uma<n>ideia tão ruim.)"
+            "text": "(Acho que assistir às minhas corridas<n>anteriores\npara analisá-las não é uma<n>ideia tão ruim.)"
         },
         {
             "text": "Alguns dias depois, entrego as<n>gravações a\nNarita Taishin, junto com<n>algumas anotações\nsobre seu<n>desempenho nas corridas."
@@ -60,7 +61,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "E vou me erguer muito acima das<n>outras, para\nque ninguém nunca mais<n>fale mal de mim!",
+            "text": "E vou me erguer muito acima das outras,<n>para\nque ninguém nunca mais fale mal<n>de mim!",
             "choice_data_list": [
                 "Isso aí! É esse o espírito!",
                 "Isso aí! É esse o espírito!"
@@ -75,7 +76,7 @@
             ]
         },
         {
-            "text": "Assim que voltamos, analiso o<n>\ncronograma de treinos dela e<n>converso\nsobre a próxima corrida,<n>mas..."
+            "text": "Assim que voltamos, analiso o<n>\ncronograma de treinos dela e converso<n>\nsobre a próxima corrida, mas..."
         },
         {
             "name": "Narita Taishin",
@@ -83,10 +84,10 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Vou vencer a próxima, então\npara de<n>se preocupar tanto!"
+            "text": "Vou vencer a próxima, então\npara de se<n>preocupar tanto!"
         },
         {
-            "text": "Apesar de estar de saco cheio\nde<n>mim, Narita Taishin está\ndecidida a<n>conquistar a vitória."
+            "text": "Apesar de estar de saco cheio de mim,<n>Narita\nTaishin está decidida a<n>conquistar a vitória."
         }
     ]
 }

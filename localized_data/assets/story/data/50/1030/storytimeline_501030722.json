@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Vejo Rice Shower na praça,<n>segurando\na cabeça e parecendo<n>estar com dor."
+            "text": "Vejo Rice Shower na praça, segurando\na<n>cabeça e parecendo estar com dor."
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, m-maninho... Não se\npreocupe.<n>Não é nada...",
+            "text": "Ah, m-maninho... Não se\npreocupe. Não<n>é nada...",
             "choice_data_list": [
                 "Não parece que não seja nada.",
                 "Não parece que não seja nada."
@@ -14,7 +15,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, m-maninha... Não se\npreocupe.<n>Não é nada...",
+            "text": "Ah, m-maninha... Não se\npreocupe. Não<n>é nada...",
             "choice_data_list": [
                 "Não parece que não seja nada.",
                 "Não parece que não seja nada."
@@ -26,7 +27,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Para falar a verdade, estou com dor<n>de\ncabeça desde esta manhã. Mas<n>não acho\nque seja um resfriado nem<n>nada assim."
+            "text": "Para falar a verdade, estou com dor de<n>\ncabeça desde esta manhã. Mas não acho<n>\nque seja um resfriado nem nada assim."
         },
         {
             "name": "Rice Shower",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que a dor de cabeça de Rice<n>\nShower está incomodando bastante.<n>Queria\npoder fazer alguma coisa para<n>ajudá-la."
+            "text": "Parece que a dor de cabeça de Rice<n>Shower\nestá incomodando bastante.<n>Queria\npoder fazer alguma coisa para<n>ajudá-la."
         }
     ]
 }

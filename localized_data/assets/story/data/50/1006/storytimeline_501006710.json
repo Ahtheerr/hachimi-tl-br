@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "Ei... Desculpa por ter\nperdido daquele<n>jeito."
+            "text": "Ei... Desculpa por ter perdido daquele<n>jeito."
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas agora não é hora de ficar na<n>fossa."
+            "text": "Mas agora não é hora de ficar na fossa."
         },
         {
             "name": "Oguri Cap",
-            "text": "Afinal, não vou conseguir aproveitar<n>\nminha refeição pós-corrida\nse estiver<n>de cabeça baixa.",
+            "text": "Afinal, não vou conseguir aproveitar<n>minha\nrefeição pós-corrida se estiver de<n>cabeça baixa.",
             "choice_data_list": [
                 "Tenho certeza de que você\nvai se sair melhor na próxima!",
                 "Tenho certeza de que você\nvai se sair melhor na próxima!",
@@ -20,7 +21,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Afinal, não vou conseguir aproveitar<n>\nminha refeição pós-corrida\nse estiver<n>de cabeça baixa.",
+            "text": "Afinal, não vou conseguir aproveitar<n>minha\nrefeição pós-corrida se estiver de<n>cabeça baixa.",
             "choice_data_list": [
                 "Tenho certeza de que você\nvai se sair melhor na próxima!",
                 "Tenho certeza de que você\nvai se sair melhor na próxima!",
@@ -42,14 +43,14 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Que corrida incrível. Na\npróxima você<n>consegue!"
+            "text": "Que corrida incrível. Na próxima você<n>consegue!"
         },
         {
             "name": "Oguri Cap",
-            "text": "...Da próxima vez, quero\nconquistar o<n>primeiro lugar e\ndeixar todo mundo<n>orgulhoso!"
+            "text": "...Da próxima vez, quero conquistar o<n>primeiro\nlugar e deixar todo mundo<n>orgulhoso!"
         },
         {
-            "text": "A mensagem de casa parece ter<n>renovado\na determinação de Oguri<n>Cap para vencer."
+            "text": "A mensagem de casa parece ter<n>renovado\na determinação de Oguri Cap<n>para vencer."
         },
         {
             "name": "Oguri Cap",
@@ -60,7 +61,7 @@
             ]
         },
         {
-            "text": "Com Oguri Cap cheia de<n>determinação,\ncomeçamos uma<n>sessão de treino improvisada."
+            "text": "Com Oguri Cap cheia de determinação,<n>\ncomeçamos uma sessão de treino<n>improvisada."
         }
     ]
 }

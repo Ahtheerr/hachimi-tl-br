@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Na volta para casa depois de\num<n>passeio, Silence Suzuka de\nrepente<n>para no meio do caminho."
+            "text": "Na volta para casa depois de\num<n>passeio, Silence Suzuka de\nrepente para<n>no meio do caminho."
         },
         {
             "name": "Silence Suzuka",
@@ -18,15 +19,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sigo a direção do seu\nolhar e vejo<n>um fliperama."
+            "text": "Sigo a direção do seu olhar e vejo um<n>fliperama."
         },
         {
             "name": "Monólogo",
-            "text": "Logo na entrada, há uma máquina\nde<n>garra cheia de globos de\nneve dos<n>mais variados tipos."
+            "text": "Logo na entrada, há uma máquina de<n>garra\ncheia de globos de neve dos mais<n>variados tipos."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu só estava pensando\nem como<n>eles são bonitos.",
+            "text": "Eu só estava pensando em\ncomo eles<n>são bonitos.",
             "choice_data_list": [
                 "Quer ir dar uma olhada?"
             ]
@@ -41,18 +42,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Entramos e vamos direto\naté a<n>máquina de garra."
+            "text": "Entramos e vamos direto\naté a máquina<n>de garra."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hum... eu devo apertar este\nbotão<n>para mover a garra, certo?",
+            "text": "Hum... eu devo apertar este\nbotão para<n>mover a garra, certo?",
             "choice_data_list": [
                 "Tem certeza de que consegue?"
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim, está tudo bem. Não\nprecisa se<n>preocupar."
+            "text": "Sim, está tudo bem. Não precisa se<n>preocupar."
         },
         {
             "name": "Monólogo",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hã? Não faça isso! Por\nque está indo<n>para lá?!"
+            "text": "Hã? Não faça isso! Por que está indo<n>para lá?!"
         },
         {
             "name": "Monólogo",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Consigo imaginar como\nficaria bonito<n>no meu quarto...",
+            "text": "Consigo imaginar como ficaria\nbonito<n>no meu quarto...",
             "choice_data_list": [
                 "Você consegue!",
                 "Você consegue!",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Consigo imaginar como\nficaria bonito<n>no meu quarto...",
+            "text": "Consigo imaginar como ficaria\nbonito<n>no meu quarto...",
             "choice_data_list": [
                 "Você consegue!",
                 "Você consegue!",
@@ -110,11 +111,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Poderia me dar alguns conselhos?<n>\nComo faz antes de uma corrida?"
+            "text": "Poderia me dar alguns conselhos?\nComo<n>faz antes de uma corrida?"
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka parece decidida\na<n>conseguir um globo de neve,\nentão eu<n>lhe dou algumas dicas."
+            "text": "Silence Suzuka parece decidida a<n>conseguir um\nglobo de neve, então eu<n>lhe dou algumas dicas."
         },
         {
             "name": "Silence Suzuka",
@@ -142,7 +143,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A garra leva um globo de\nneve até o<n>compartimento de\nretirada e o solta lá<n>dentro!"
+            "text": "A garra leva um globo de neve até o<n>\ncompartimento de retirada e o solta lá<n>dentro!"
         },
         {
             "name": "Silence Suzuka",
@@ -157,11 +158,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Essa bela paisagem nevada será<n>minha\npara admirar sempre que eu<n>quiser."
+            "text": "Essa bela paisagem nevada será minha<n>\npara admirar sempre que eu quiser."
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka parece muito<n>satisfeita\nconsigo mesma enquanto<n>leva seu\nnovo globo de neve para<n>casa."
+            "text": "Silence Suzuka parece muito satisfeita<n>\nconsigo mesma enquanto leva seu\nnovo<n>globo de neve para casa."
         },
         {
             "name": "Silence Suzuka",
@@ -200,7 +201,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Porque, se você mudasse de ideia<n>depois,\nnão sei se eu conseguiria<n>abrir mão dele...",
+            "text": "Porque, se você mudasse de ideia<n>depois,\nnão sei se eu conseguiria abrir<n>mão dele...",
             "choice_data_list": [
                 "Consegui este para você."
             ]
@@ -215,11 +216,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Quando eu decidir, você\nserá o<n>primeiro a saber."
+            "text": "Quando eu decidir, você será o primeiro<n>a saber."
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka parece estar de\nbom<n>humor enquanto leva seu\nnovo globo<n>de neve para casa."
+            "text": "Silence Suzuka parece estar de\nbom<n>humor enquanto leva seu\nnovo globo de<n>neve para casa."
         }
     ]
 }

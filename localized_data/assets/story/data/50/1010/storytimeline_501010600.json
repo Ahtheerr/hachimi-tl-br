@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,14 +11,14 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah, oi, Trainer! Tem que\navisar<n>quando entrar!",
+            "text": "Ah, oi, Trainer! Tem que avisar quando<n>entrar!",
             "choice_data_list": [
-                "Desculpe, parecia que\nvocê estava concentrada."
+                "Desculpe, parecia que você estava concentrada."
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hehe, e estava mesmo! Uma<n>\nverdadeira cowgirl sabe que precisa<n>\nentrar no clima antes de um duelo!"
+            "text": "Hehe, e estava mesmo! Uma\nverdadeira<n>cowgirl sabe que precisa\nentrar no clima<n>antes de um duelo!"
         },
         {
             "name": "Taiki Shuttle",

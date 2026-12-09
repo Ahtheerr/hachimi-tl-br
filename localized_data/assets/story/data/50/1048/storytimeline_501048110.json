@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Juntos, conseguimos passar com<n>\nsucesso pelos três primeiros\nanos<n>cruciais da carreira dela."
+            "text": "Juntos, conseguimos passar com sucesso<n>pelos\ntrês primeiros anos cruciais da<n>carreira dela."
         },
         {
             "name": "Tosen Jordan",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aí sim. Então vou chamar umas<n>amigas.",
+            "text": "Aí sim. Então vou chamar umas amigas.",
             "choice_data_list": [
                 "Qual é..."
             ]
@@ -36,14 +37,14 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Tem <i>certeza</i> de que não tem<n>problema? Não\nse importa de pagar<n>pra gente também?",
+            "text": "Tem <i>certeza</i> de que não tem problema?<n>Não\nse importa de pagar pra gente<n>também?",
             "choice_data_list": [
                 "Não se preocupem com isso."
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "Isso mesmo. Não é como se eu<n>\npudesse comemorar todo o meu<n>\nesforço sem minhas amigas.",
+            "text": "Isso mesmo. Não é como se eu\npudesse<n>comemorar todo o meu\nesforço sem<n>minhas amigas.",
             "choice_data_list": [
                 "(Você não precisa agir como\nse não fosse nada também...)"
             ]
@@ -54,11 +55,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Eu nunca teria chegado tão longe<n>sem vocês."
+            "text": "Eu nunca teria chegado tão longe sem<n>vocês."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Vocês sempre estiveram do meu<n>lado,\ndesde minha estreia até o Tenno<n>de Outono."
+            "text": "Vocês sempre estiveram do meu lado,<n>desde\nminha estreia até o Tenno de<n>Outono."
         },
         {
             "name": "Tosen Jordan",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Enfim, bora comer! A City vai\nse<n>juntar a nós no karaokê. ☆"
+            "text": "Enfim, bora comer! A City vai\nse juntar a<n>nós no karaokê. ☆"
         },
         {
             "name": "Gyarus",
@@ -82,7 +83,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Óbvio! Ah, isso me lembrou! Você<n>pode\nreservar uma sala naquele<n>karaokê pra gente?"
+            "text": "Óbvio! Ah, isso me lembrou! Você pode<n>\nreservar uma sala naquele karaokê pra<n>gente?"
         },
         {
             "name": "Tosen Jordan",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Fechou! Então bora se mexer,<n>Jordan!"
+            "text": "Fechou! Então bora se mexer, Jordan!"
         },
         {
             "name": "Tosen Jordan",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "E aí, qual é a boa? ☆ Se vocês vão<n>fazer\nalguma coisa divertida, não<n>podem\ndeixar a boa e velha Golshi de<n>fora! ☆"
+            "text": "E aí, qual é a boa? ☆ Se vocês vão fazer<n>\nalguma coisa divertida, não podem<n>\ndeixar a boa e velha Golshi de fora! ☆"
         },
         {
             "name": "Gold Ship",
@@ -122,7 +123,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Mandei mensagem ontem, mas\nela<n>só visualizou e não respondeu!",
+            "text": "Mandei mensagem ontem, mas\nela só<n>visualizou e não respondeu!",
             "choice_data_list": [
                 "O que você falou pra ela?",
                 "O que você falou pra ela?"
@@ -130,15 +131,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Bom... sabe como é, agradeci e tal.<n>Ela\nme ajudou bastante, do jeito<n>dela..."
+            "text": "Bom... sabe como é, agradeci e tal. Ela<n>\nme ajudou bastante, do jeito dela..."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah, qualé! Não me faz\nfalar isso em<n>voz alta!"
+            "text": "Ah, qualé! Não me faz falar isso em voz<n>alta!"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Enfim, você também vai com a\ngente<n>pro karaokê, Treinador.\nVai ficar de<n>guarda-costas.",
+            "text": "Enfim, você também vai com a gente<n>pro\nkaraokê, Treinador. Vai ficar de<n>guarda-costas.",
             "choice_data_list": [
                 "E também tenho que garantir que todas\nvocês voltem antes do toque de recolher.",
                 "E também tenho que garantir que todas\nvocês voltem antes do toque de recolher."
@@ -146,7 +147,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "<i>Suspiro...</i> Não tem como te<n>\nconvencer? Você é muito certinho.\nCê<n>é o que, meu guarda-costas?",
+            "text": "<i>Suspiro...</i> Não tem como te convencer?<n>Você é\nmuito certinho. Cê é o que, meu<n>guarda-costas?",
             "choice_data_list": [
                 "Foi você que disse que eu era!",
                 "Foi você que disse que eu era!"
@@ -158,7 +159,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim começa a festa para<n>comemorar\ntodo o esforço de Tosen<n>Jordan."
+            "text": "E assim começa a festa para comemorar<n>\ntodo o esforço de Tosen Jordan."
         }
     ]
 }

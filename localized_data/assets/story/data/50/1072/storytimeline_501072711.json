@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Yaeno Muteki",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Ngh! Não há limite para as<n>\nprofundezas da minha inexperiência?!",
+            "text": "Ngh! Não há limite para as\nprofundezas<n>da minha inexperiência?!",
             "choice_data_list": [
                 "Não há necessidade de apressar as coisas.",
                 "A sua maior inimiga é a fraqueza\ndentro do seu próprio coração."
@@ -26,7 +27,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Aprendi uma lição importante. Não<n>posso\nme deixar influenciar pelos<n>resultados.\nDevo continuar a seguir<n>em frente!"
+            "text": "Aprendi uma lição importante. Não<n>posso\nme deixar influenciar pelos<n>resultados.\nDevo continuar a seguir em<n>frente!"
         },
         {
             "name": "Yaeno Muteki",
@@ -34,15 +35,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "É como o senhor diz. No tempo que\neu<n>perder me lamentando, as outras<n>\ncorredoras apenas melhorarão e<n>\naumentarão a distância entre nós."
+            "text": "É como o senhor diz. No tempo que eu<n>perder\nme lamentando, as outras<n>corredoras apenas\nmelhorarão e<n>aumentarão a distância entre nós."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Agora é a hora de eu\ncerrar os<n>dentes e treinar!"
+            "text": "Agora é a hora de eu cerrar os dentes e<n>treinar!"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Muito obrigada por abrir os meus<n>\nolhos. Vou me esforçar para nunca<n>\nmais perder o meu rumo de novo!"
+            "text": "Muito obrigada por abrir os meus\nolhos.<n>Vou me esforçar para nunca\nmais perder<n>o meu rumo de novo!"
         }
     ]
 }

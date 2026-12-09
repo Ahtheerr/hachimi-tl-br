@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Desculpe, Treinador... Posso<n>\ndescansar aqui um pouquinho?",
+            "text": "Desculpe, Treinador... Posso\ndescansar<n>aqui um pouquinho?",
             "choice_data_list": [
                 "Você não está se sentindo bem?",
                 "Você não está se sentindo bem?"
@@ -14,11 +15,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Não é bem isso... Uma amiga\nminha<n>pediu ajuda com as tarefas<n>\ndomésticas que tinham se<n>acumulado."
+            "text": "Não é bem isso... Uma amiga\nminha<n>pediu ajuda com as tarefas\ndomésticas<n>que tinham se acumulado."
         },
         {
             "name": "Super Creek",
-            "text": "Estou limpando a casa e lavando<n>\nroupas desde esta manhã..."
+            "text": "Estou limpando a casa e lavando\nroupas<n>desde esta manhã..."
         },
         {
             "name": "Super Creek",

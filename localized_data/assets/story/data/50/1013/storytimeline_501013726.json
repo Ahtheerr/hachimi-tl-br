@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, saio para passear\ncom<n>Mejiro McQueen."
+            "text": "Certo dia, saio para passear\ncom Mejiro<n>McQueen."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ora, veja só, Treinador.\nQue pelúcia<n>adorável."
+            "text": "Ora, veja só, Treinador. Que pelúcia<n>adorável."
         },
         {
             "name": "Monólogo",
-            "text": "Sigo o olhar de Mejiro McQueen e<n>vejo\npelúcias de Umamusume<n>expostas como\nprêmios em uma<n>máquina de pegar bichinhos."
+            "text": "Sigo o olhar de Mejiro McQueen e vejo<n>\npelúcias de Umamusume expostas como<n>\nprêmios em uma máquina de pegar<n>bichinhos."
         },
         {
             "name": "Mejiro McQueen",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "N-não, claro que não. Apenas\nfiquei<n>um pouco curiosa."
+            "text": "N-não, claro que não. Apenas\nfiquei um<n>pouco curiosa."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Além disso, esse jogo parece\ndifícil.<n>Não conseguiria ganhar.",
+            "text": "Além disso, esse jogo parece\ndifícil. Não<n>conseguiria ganhar.",
             "choice_data_list": [
                 "Então vou ganhar uma para você.",
                 "Então vou ganhar uma para você."
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Agora não posso falhar de jeito<n>nenhum!"
+            "text": "Agora não posso falhar de jeito nenhum!"
         }
     ]
 }

@@ -1,21 +1,22 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "A Vodka está no meu escritório,<n>\nsupostamente com algum pedido."
         },
         {
-            "text": "Escuta só, Treinador. Eu só\ndormi<n>quatro horas ontem à noite!",
+            "text": "Escuta só, Treinador. Eu só dormi\nquatro<n>horas ontem à noite!",
             "choice_data_list": [
                 "O quê? Por quê?"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Eu fiquei acordada treinando os<n>braços,\ne aí acabou ficando tarde pra<n>caramba."
+            "text": "Eu fiquei acordada treinando os braços,<n>\ne aí acabou ficando tarde pra caramba."
         },
         {
             "name": "Vodka",
-            "text": "Bom, quatro horas talvez não\nsejam<n>o bastante pra alguns, mas\npra mim é<n>mais que suficiente..."
+            "text": "Bom, quatro horas talvez não sejam o<n>bastante\npra alguns, mas pra mim é mais<n>que suficiente..."
         },
         {
             "name": "Vodka",
@@ -23,11 +24,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Ah! Isso não foi porque eu\ntô com<n>sono nem nada!"
+            "text": "Ah! Isso não foi porque eu\ntô com sono<n>nem nada!"
         },
         {
             "name": "Monólogo",
-            "text": "Desde então, Vodka tem ficado<n>\nacordada até tarde para se gabar\nde<n>que não precisa dormir..."
+            "text": "Desde então, Vodka tem ficado<n>acordada até\ntarde para se gabar de<n>que não precisa dormir..."
         }
     ]
 }

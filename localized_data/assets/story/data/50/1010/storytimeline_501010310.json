@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Fan B",
-            "text": "Foi eletrizante! Assisti a tudo<n>\nprendendo a respiração!"
+            "text": "Foi eletrizante! Assisti a tudo\nprendendo<n>a respiração!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Obrigada, obrigada! Foi emocionante\no<n>bastante para vocês?"
+            "text": "Obrigada, obrigada! Foi\nemocionante o<n>bastante para vocês?"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Bem, não pretendo parar tão\ncedo!<n>Vou continuar correndo\nassim, sem<n>diminuir o ritmo!"
+            "text": "Bem, não pretendo parar tão cedo! Vou<n>\ncontinuar correndo assim, sem diminuir<n>o ritmo!"
         },
         {
             "name": "Espectadores",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Isso aí! Segunda vitória em uma\nG1<n>de velocidade garantida!"
+            "text": "Isso aí! Segunda vitória em uma\nG1 de<n>velocidade garantida!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Consegui ver o brilho nos olhos\nde<n>todo mundo! Não tenho dúvidas\nde<n>que vocês me adoraram!"
+            "text": "Consegui ver o brilho nos olhos de todo<n>mundo!\nNão tenho dúvidas de que vocês<n>me adoraram!"
         },
         {
             "name": "Taiki Shuttle",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Estas minhas pernas\nainda têm muito<n>a oferecer!",
+            "text": "Estas minhas pernas ainda têm muito a<n>oferecer!",
             "choice_data_list": [
                 "Vamos manter esse ritmo!"
             ]
@@ -49,11 +50,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Agora que terminamos por aqui, já<n>tenho uma\nideia de qual será nossa<n>próxima corrida!"
+            "text": "Agora que terminamos por aqui, já<n>tenho\numa ideia de qual será nossa<n>próxima corrida!"
         },
         {
             "name": "Monólogo",
-            "text": "É claro que vamos encerrar o ano<n>com a\nmesma corrida do ano<n>passado: a disputa\npara decidir a<n>Rainha da Milha do outono...",
+            "text": "É claro que vamos encerrar o ano com a<n>\nmesma corrida do ano passado: a<n>disputa\npara decidir a Rainha da Milha<n>do outono...",
             "choice_data_list": [
                 "É a Mile Championship!",
                 "É a Mile Championship!"
@@ -73,7 +74,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com o objetivo ambicioso de<n>dominar por\ncompleto as provas de<n>uma milha de nível\nG1, bem como as<n>provas de velocidade\nde nível G1 no<n>outono, Taiki Shuttle volta\nsuas<n>atenções para o Mile Championship!"
+            "text": "Com o objetivo ambicioso de dominar<n>por\ncompleto as provas de uma milha de<n>nível\nG1, bem como as provas de<n>velocidade\nde nível G1 no outono, Taiki<n>Shuttle volta\nsuas atenções para o Mile<n>Championship!"
         }
     ]
 }

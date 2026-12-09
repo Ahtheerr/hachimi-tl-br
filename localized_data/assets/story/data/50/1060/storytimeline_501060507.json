@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Nice Nature recebeu uma carta de fã e<n>mil\ntsurus de origami, que eu entrego<n>a ela."
+            "text": "Nice Nature recebeu uma carta de fã e<n>mil\ntsurus de origami, que eu entrego a<n>ela."
         },
         {
             "name": "Nice Nature",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Digo, sério, esse fã fez mil\ntsurus de<n>origami pra uma\npersonagem<n>secundária como eu..."
+            "text": "Digo, sério, esse fã fez mil tsurus de<n>origami\npra uma personagem secundária<n>como eu..."
         },
         {
             "name": "Nice Nature",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela arruma os tsurus<n>cuidadosamente\nna janela e vamos<n>para o treino."
+            "text": "Ela arruma os tsurus cuidadosamente\nna<n>janela e vamos para o treino."
         }
     ]
 }

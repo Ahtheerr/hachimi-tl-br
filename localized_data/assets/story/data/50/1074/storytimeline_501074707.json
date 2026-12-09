@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, eu e a Mejiro Bright<n>\nvisitamos o santuário para rezar\npela<n>melhora da condição dela."
+            "text": "Um dia, eu e a Mejiro Bright\nvisitamos o<n>santuário para rezar\npela melhora da<n>condição dela."
         },
         {
             "name": "Mejiro Bright",
@@ -17,19 +18,19 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Logo estaremos na presença do<n>divino, então\nnossas mentes também<n>devem estar puras."
+            "text": "Logo estaremos na presença do divino,<n>então\nnossas mentes também devem<n>estar puras."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Agora, segure o cabo com a mão<n>\ndireita e lave a mão esquerda."
+            "text": "Agora, segure o cabo com a mão\ndireita<n>e lave a mão esquerda."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Em seguida, pegue o cabo com\na<n>mão esquerda já limpa..."
+            "text": "Em seguida, pegue o cabo\ncom a mão<n>esquerda já limpa..."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Agora que nossas mentes e corpos<n>estão\nimaculados, vamos atravessar<n>o portal torii."
+            "text": "Agora que nossas mentes e corpos estão<n>\nimaculados, vamos atravessar o portal<n>torii."
         },
         {
             "name": "Monólogo",
@@ -39,8 +40,8 @@
             "name": "Mejiro Bright",
             "text": "Isso conclui nossa visita ao santuário.<n>\nObrigada mais uma vez por me<n>acompanhar.",
             "choice_data_list": [
-                "Essa visita ao santuário\nfoi bem... adequada.",
-                "Essa visita ao santuário\nfoi bem... adequada."
+                "Essa visita ao santuário foi bem... adequada.",
+                "Essa visita ao santuário foi bem... adequada."
             ]
         },
         {
@@ -53,7 +54,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Mas simplesmente alcançar essas<n>alturas\nnão basta. Devo ser elegante,<n>magnífica e\ndigna em cada passo do<n>caminho também."
+            "text": "Mas simplesmente alcançar essas alturas<n>\nnão basta. Devo ser elegante, magnífica<n>e\ndigna em cada passo do caminho<n>também."
         },
         {
             "name": "Mejiro Bright",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Estar em uma condição um pouco<n>pior\ndo que o normal não é desculpa<n>para um\ncomportamento desleixado<n>em público."
+            "text": "Estar em uma condição um pouco pior<n>\ndo que o normal não é desculpa para um<n>\ncomportamento desleixado em público."
         },
         {
             "name": "Monólogo",
-            "text": "Isso faz sentido. E é exatamente o<n>tipo\nde lógica que eu esperaria da<n>Mejiro\nBright. Nesse caso, não quero<n>nada mais\ndo que ajudá-la a alcançar<n>essas alturas."
+            "text": "Isso faz sentido. E é exatamente o tipo<n>\nde lógica que eu esperaria da Mejiro<n>\nBright. Nesse caso, não quero nada mais<n>\ndo que ajudá-la a alcançar essas alturas."
         },
         {
             "name": "Mejiro Bright",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Você reparou? ♪ A nuvem que<n>\npairava sobre mim se dissipou!",
+            "text": "Você reparou? ♪ A nuvem que\npairava<n>sobre mim se dissipou!",
             "choice_data_list": [
                 "Nossas preces valeram a pena!",
                 "Nossas preces valeram a pena!"
@@ -81,14 +82,14 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Eu absolutamente devo expressar<n>minha\ngratidão. Treinador, você se<n>juntaria a mim?",
+            "text": "Eu absolutamente devo expressar minha<n>\ngratidão. Treinador, você se juntaria a<n>mim?",
             "choice_data_list": [
                 "Com certeza!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ela está se sentindo melhor de novo.<n>Eu\ntambém tenho que mostrar o quão<n>grato estou."
+            "text": "Ela está se sentindo melhor de novo. Eu<n>\ntambém tenho que mostrar o quão grato<n>estou."
         },
         {
             "name": "Mejiro Bright",
@@ -107,14 +108,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela ficou de pé por\ntanto<n>tempo que perdeu o equilíbrio.",
+            "text": "Parece que ela ficou de pé por tanto<n>\ntempo que perdeu o equilíbrio.",
             "choice_data_list": [
                 "Vamos encerrar por hoje e ir para casa."
             ]
         },
         {
             "name": "Mejiro Bright",
-            "text": "Sim... Suponho que essas coisas<n>\nlevam tempo, afinal de contas."
+            "text": "Sim... Suponho que essas coisas\nlevam<n>tempo, afinal de contas."
         }
     ]
 }

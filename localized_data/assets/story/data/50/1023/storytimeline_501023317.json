@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "E então? O que achou da minha<n>corrida hoje?",
+            "text": "E então? O que achou da minha corrida<n>hoje?",
             "choice_data_list": [
                 "Você foi demais!"
             ]
@@ -36,11 +37,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Sim. Eu queria tanto vencer esta<n>corrida, e\nas minhas pernas não me<n>deixaram na mão."
+            "text": "Sim. Eu queria tanto vencer esta corrida,<n>e\nas minhas pernas não me deixaram na<n>mão."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Foi totalmente diferente de quando<n>\nelas falharam comigo no passado,<n>\nbem na hora em que eu precisava<n>\ncorrer um pouco mais rápido...",
+            "text": "Foi totalmente diferente de quando elas<n>\nfalharam comigo no passado, bem na<n>hora em\nque eu precisava correr um<n>pouco mais rápido...",
             "choice_data_list": [
                 "Que maravilha.",
                 "Que maravilha."
@@ -56,7 +57,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Será que agora eu consigo<n>alcançá-la...?",
+            "text": "Será que agora eu consigo alcançá-la...?",
             "choice_data_list": [
                 "Tenho certeza absoluta de que sim."
             ]
@@ -67,15 +68,15 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Foi exatamente para isso que<n>trabalhamos\ntão duro na minha<n>equação da vitória."
+            "text": "Foi exatamente para isso que<n>trabalhamos\ntão duro na minha equação<n>da vitória."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Para que eu possa finalmente vencer<n>a Brian."
+            "text": "Para que eu possa finalmente vencer a<n>Brian."
         },
         {
             "name": "Monólogo",
-            "text": "Faltam mais dois meses para o Arima<n>\nKinen. Resta apenas um curto período<n>\naté o tão aguardado duelo entre<n>irmãs."
+            "text": "Faltam mais dois meses para o Arima<n>\nKinen. Resta apenas um curto período<n>\naté o tão aguardado duelo entre irmãs."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Reporter",
-            "text": "I've heard the good news, Oguri!<n>Looks\nlike they're having an event to<n>mark the\nrelease of your plushie!<n>Congratulations!"
+            "text": "I've heard the good news, Oguri! Looks<n>\nlike they're having an event to mark the<n>\nrelease of your plushie! Congratulations!"
         },
         {
             "name": "Oguri Cap",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Reporter",
-            "text": "Your family must be so proud of their<n>\nlittle star! I'd love to get the scoop on<n>\ntheir heartwarming reaction. When<n>\nare they available for an interview?"
+            "text": "Your family must be so proud of their<n>\nlittle star! I'd love to get the scoop on<n>\ntheir heartwarming reaction. When\nare<n>they available for an interview?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Well, my parents are back\nin my<n>hometown, so—"
+            "text": "Well, my parents are back in my<n>hometown, so—"
         },
         {
             "name": "Reporter",
-            "text": "Oh, I don't mind talking over the<n>\nphone! Sooo, if you would just tell\nme<n>your family's phone number..."
+            "text": "Oh, I don't mind talking over the\nphone!<n>Sooo, if you would just tell\nme your<n>family's phone number..."
         },
         {
             "name": "Oguri Cap",
@@ -30,20 +31,20 @@
         },
         {
             "name": "Monólogo",
-            "text": "Interview or not, asking for personal<n>\ninformation is unacceptable. As a<n>member\nof the academy, I can't<n>stand idly by.",
+            "text": "Interview or not, asking for personal<n>\ninformation is unacceptable. As a<n>member\nof the academy, I can't stand<n>idly by.",
             "choice_data_list": [
                 "Please contact the academy if you have any\nfurther questions."
             ]
         },
         {
             "name": "Reporter",
-            "text": "Huh, and who might you be? Th-that<n>\nbadge... Haha, you must be from the<n>\nacademy, eh? Well, I'll be on my<n>way, then!"
+            "text": "Huh, and who might you be? Th-that<n>\nbadge... Haha, you must be from the<n>\nacademy, eh? Well, I'll be on my way,<n>then!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks for saving me. I had a feeling<n>\nthat reporter didn't have good<n>intentions.",
+            "text": "Thanks for saving me. I had a feeling<n>that\nreporter didn't have good<n>intentions.",
             "choice_data_list": [
-                "You should turn reporters\ndown the second you\nthink it's suspicious."
+                "You should turn reporters down the second you\nthink it's suspicious."
             ]
         },
         {
@@ -64,11 +65,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Maybe I'd be letting everyone\ndown.<n>Is that not true?"
+            "text": "Maybe I'd be letting everyone\ndown. Is<n>that not true?"
         },
         {
             "name": "Monólogo",
-            "text": "It's clear she regards her fans<n>\nhighly... but that makes what I'm<n>\nabout to say all the more important.",
+            "text": "It's clear she regards her fans\nhighly...<n>but that makes what I'm\nabout to say all<n>the more important.",
             "choice_data_list": [
                 "You need to be firm in turning them down.",
                 "You need to be firm in turning them down."
@@ -92,17 +93,17 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "I guess that means I should protect<n>\nmyself... so I can protect their<n>treasure."
+            "text": "I guess that means I should protect<n>\nmyself... so I can protect their treasure."
         },
         {
             "name": "Oguri Cap",
-            "text": "Okay, I see where you're coming<n>from.\nI'll make sure to refuse next<n>time."
+            "text": "Okay, I see where you're coming from.<n>\nI'll make sure to refuse next time."
         },
         {
             "name": "Oguri Cap",
-            "text": "...I wonder if I'll really be\nable to do it<n>properly, though.",
+            "text": "...I wonder if I'll really be able\nto do it<n>properly, though.",
             "choice_data_list": [
-                "If you can't do it yourself,\nask an adult for help.",
+                "If you can't do it yourself, ask an adult for help.",
                 "I'll teach you a special phrase."
             ]
         },
@@ -120,7 +121,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Yes. The way you handled the<n>conversation\nearlier was very<n>impressive. Plus, you\njust happen to<n>be from the academy."
+            "text": "Yes. The way you handled the<n>conversation\nearlier was very impressive.<n>Plus, you\njust happen to be from the<n>academy."
         },
         {
             "name": "Oguri Cap",
@@ -128,19 +129,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "I'm taken aback by her frank<n>request.\nEverything she said is true,<n>but...",
+            "text": "I'm taken aback by her frank request.<n>\nEverything she said is true, but...",
             "choice_data_list": [
-                "You're really straightforward...\nalmost to a fault.",
-                "You're really straightforward...\nalmost to a fault."
+                "You're really straightforward... almost to a fault.",
+                "You're really straightforward... almost to a fault."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Yeah, I've heard. My mom\noften<n>praised me for it."
+            "text": "Yeah, I've heard. My mom\noften praised<n>me for it."
         },
         {
             "name": "Monólogo",
-            "text": "Later on, I see Oguri Cap\ncandidly<n>asking other adults in\nthe academy<n>various questions."
+            "text": "Later on, I see Oguri Cap candidly<n>asking\nother adults in the academy<n>various questions."
         },
         {
             "name": "Oguri Cap",
@@ -151,15 +152,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "That's... exactly what\nyou told the<n>reporter!"
+            "text": "That's... exactly what you told the<n>reporter!"
         },
         {
             "name": "Oguri Cap",
-            "text": "And the reporter ran off the second<n>\nthey heard those words. Hmmm..."
+            "text": "And the reporter ran off the second\nthey<n>heard those words. Hmmm..."
         },
         {
             "name": "Monólogo",
-            "text": "Just as she finishes speaking,\na<n>woman runs over to us."
+            "text": "Just as she finishes speaking,\na woman<n>runs over to us."
         },
         {
             "name": "Equipe",
@@ -171,7 +172,7 @@
         },
         {
             "name": "Equipe",
-            "text": "Oh. Wait, what?! Weren't we<n>\nscheduled to have a meeting about<n>\nmanufacturing your plushie today?"
+            "text": "Oh. Wait, what?! Weren't we\nscheduled<n>to have a meeting about\nmanufacturing<n>your plushie today?"
         },
         {
             "name": "Oguri Cap",
@@ -179,7 +180,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seems like it'll take a little\nmore work<n>before she can use\nher special<n>phrase properly."
+            "text": "Seems like it'll take a little more work<n>before\nshe can use her special phrase<n>properly."
         }
     ]
 }

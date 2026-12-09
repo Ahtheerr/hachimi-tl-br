@@ -1,15 +1,16 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Vodka",
-            "text": "É minha estreia nas corridas! Uau,\nsó<n>de falar em voz alta já soa irado!",
+            "text": "É minha estreia nas corridas! Uau,\nsó de<n>falar em voz alta já soa irado!",
             "color_text_info_list": [
                 "★★★"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Treinador, a gente tá aqui\nmesmo,<n>né? O paddock vai estar\nmesmo lá<n>quando eu sair, né?",
+            "text": "Treinador, a gente tá aqui mesmo, né?<n>O\npaddock vai estar mesmo lá quando<n>eu sair, né?",
             "choice_data_list": [
                 "É! Claro!",
                 "É! Claro!"
@@ -25,7 +26,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vodka dá um passo corajoso à<n>frente\ne olha ao redor do paddock.<n>Então..."
+            "text": "Vodka dá um passo corajoso à frente\ne<n>olha ao redor do paddock. Então..."
         },
         {
             "name": "Vodka",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Tem algo meio errado...\nAlguma coisa<n>tá diferente!",
+            "text": "Tem algo meio errado...\nAlguma coisa tá<n>diferente!",
             "choice_data_list": [
                 "O que foi?",
                 "O que foi?"
@@ -49,7 +50,7 @@
         },
         {
             "name": "Umamusume Rival B",
-            "text": "A primeira corrida, hein? Vai ser<n>\nbasicamente como um treino. Nada<n>demais. ♪"
+            "text": "A primeira corrida, hein? Vai ser<n>basicamente\ncomo um treino. Nada<n>demais. ♪"
         },
         {
             "name": "Vodka",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Beleza! Vou mostrar pra elas\ncomo é<n>o entusiasmo <i>de verdade</i>!",
+            "text": "Beleza! Vou mostrar pra elas\ncomo é o<n>entusiasmo <i>de verdade</i>!",
             "choice_data_list": [
                 "Esse é o espírito!",
                 "Esse é o espírito!"
@@ -77,7 +78,7 @@
         },
         {
             "name": "Espectador Masculino",
-            "text": "Será que é só papo? Imagina ela<n>\nperder depois de falar tudo isso?<n>Hah!"
+            "text": "Será que é só papo? Imagina ela\nperder<n>depois de falar tudo isso? Hah!"
         },
         {
             "name": "Vodka",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Se eu acabar perdendo pra essas<n>\ncorredoras meia-boca, isso vai\nfazer<n>de mim a mais fraca?",
+            "text": "Se eu acabar perdendo pra essas<n>corredoras\nmeia-boca, isso vai fazer de<n>mim a mais fraca?",
             "choice_data_list": [
                 "...Acho que sim.",
                 "...Acho que sim."
@@ -93,7 +94,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Uauuu, sério?! Isso é tão tosco...\nTipo,<n>o cúmulo da tosquice!"
+            "text": "Uauuu, sério?! Isso é tão tosco...\nTipo, o<n>cúmulo da tosquice!"
         },
         {
             "name": "Vodka",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Torço por ela o mais alto que consigo.<n>\nVendo ela tão animada assim,<n>acredito\nque Vodka vai chegar longe<n>de verdade!"
+            "text": "Torço por ela o mais alto que consigo.<n>\nVendo ela tão animada assim, acredito<n>\nque Vodka vai chegar longe de verdade!"
         }
     ]
 }

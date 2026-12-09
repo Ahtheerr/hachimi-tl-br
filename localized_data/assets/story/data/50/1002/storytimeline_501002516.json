@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Minha próxima corrida está<n>\nchegando. O que fazer...",
+            "text": "Minha próxima corrida está\nchegando.<n>O que fazer...",
             "choice_data_list": [
                 "O que está te preocupando?"
             ]
@@ -33,11 +34,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Estou especialmente interessada<n>\nneste aqui, o Parfait Jumbo Iglu."
+            "text": "Estou especialmente interessada\nneste<n>aqui, o Parfait Jumbo Iglu."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas com a próxima corrida<n>chegando,\npreciso ter muito cuidado<n>com o que como...",
+            "text": "Mas com a próxima corrida chegando,<n>\npreciso ter muito cuidado com o que<n>como...",
             "choice_data_list": [
                 "Que tal dividirmos?",
                 "Não se preocupe com isso.\nHora de se dar ao luxo!"
@@ -53,11 +54,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tinha razão em se preocupar.<n>\nEsse parfait deve estar lotado\nde<n>calorias. Essa neve tem mais\nchance<n>de dar azia do que friagem."
+            "text": "Ela tinha razão em se preocupar. Esse<n>parfait\ndeve estar lotado de calorias.<n>Essa neve tem\nmais chance de dar azia<n>do que friagem."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Bom, se você diz, deve\nestar tudo<n>bem. Certo?",
+            "text": "Bom, se você diz, deve estar tudo bem.<n>Certo?",
             "choice_data_list": [
                 "Você pode queimar tudo correndo depois."
             ]

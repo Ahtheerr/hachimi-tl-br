@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Acontece que Tokai Teio não é a<n>única\nainda na sala de aula — Mejiro<n>McQueen,\nDaiwa Scarlet e Vodka<n>também estão lá."
+            "text": "Acontece que Tokai Teio não é a única<n>\nainda na sala de aula — Mejiro<n>McQueen,\nDaiwa Scarlet e Vodka<n>também estão lá."
         },
         {
             "name": "Monólogo",
@@ -31,7 +32,7 @@
             ]
         },
         {
-            "text": "Ora, muito obrigada. Acho que vou<n>\nficar com o de castanha, então."
+            "text": "Ora, muito obrigada. Acho que vou\nficar<n>com o de castanha, então."
         },
         {
             "name": "Daiwa Scarlet",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eeei! Esses cupcakes eram pra ser<n>pra <i>mim!</i>",
+            "text": "Eeei! Esses cupcakes eram pra ser pra<n><i>mim!</i>",
             "choice_data_list": [
                 "Por que não dividem?",
                 "Por que vocês não disputam por ele?"
@@ -66,7 +67,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No instante em que termino de<n>explicar,\nos olhos de Tokai Teio<n>brilham."
+            "text": "No instante em que termino de explicar,<n>\nos olhos de Tokai Teio brilham."
         },
         {
             "name": "Tokai Teio",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Está bem, está bem! Minha nossa!<n>\nMas só um pedacinho, entendido?"
+            "text": "Está bem, está bem! Minha nossa!\nMas<n>só um pedacinho, entendido?"
         },
         {
             "name": "Tokai Teio",
@@ -118,7 +119,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela vai treinar com o ânimo\nlá em<n>cima e dá tudo de si."
+            "text": "Ela vai treinar com o ânimo\nlá em cima e<n>dá tudo de si."
         },
         {
             "name": "Tokai Teio",
@@ -142,15 +143,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Nem pensar! Eu não sei nadinha<n>sobre ela!"
+            "text": "Nem pensar! Eu não sei nadinha sobre<n>ela!"
         },
         {
             "name": "Vodka",
-            "text": "Se for pra fazer quiz, tem\nque ser<n>sobre motos!"
+            "text": "Se for pra fazer quiz, tem que ser sobre<n>motos!"
         },
         {
             "name": "Tokai Teio",
-            "text": "O quêêê? Mas eu não sei nadinha<n>sobre isso!",
+            "text": "O quêêê? Mas eu não sei nadinha sobre<n>isso!",
             "choice_data_list": [
                 "Que tal uma corrida, pra ficar justo?"
             ]
@@ -161,7 +162,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No segundo em que terminam de<n>falar,\nas duas disparam para a saída,<n>ambas\ntentando ser a primeira a<n>passar pela porta."
+            "text": "No segundo em que terminam de falar,<n>\nas duas disparam para a saída, ambas<n>\ntentando ser a primeira a passar pela<n>porta."
         },
         {
             "name": "Daiwa Scarlet",
@@ -169,7 +170,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "O que faremos com estes cupcakes?<n>\nParece que aquelas duas se<n>\nesqueceram completamente deles.",
+            "text": "O que faremos com estes cupcakes?<n>\nParece que aquelas duas se\nesqueceram<n>completamente deles.",
             "choice_data_list": [
                 "Eu levo para elas.",
                 "Eu levo para elas."
@@ -177,7 +178,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Obrigada. Boa sorte com aquelas<n>duas!"
+            "text": "Obrigada. Boa sorte com aquelas duas!"
         },
         {
             "name": "Tokai Teio",
@@ -189,11 +190,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de uma corrida acalorada,\nas<n>duas não conseguem concordar<n>\nsobre quem chegou primeiro."
+            "text": "Depois de uma corrida acalorada,\nas<n>duas não conseguem concordar\nsobre<n>quem chegou primeiro."
         },
         {
             "name": "Monólogo",
-            "text": "Elas continuam a disputa em todo tipo<n>de\ndesafio, mas acabam decidindo<n>tudo com\numa rodada de pedra, papel<n>e tesoura."
+            "text": "Elas continuam a disputa em todo tipo<n>de\ndesafio, mas acabam decidindo tudo<n>com\numa rodada de pedra, papel e<n>tesoura."
         },
         {
             "name": "Monólogo",
@@ -201,7 +202,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "De qualquer forma, os desafios de<n>hoje\nderam a Tokai Teio uma ótima<n>experiência."
+            "text": "De qualquer forma, os desafios de hoje<n>\nderam a Tokai Teio uma ótima<n>experiência."
         }
     ]
 }

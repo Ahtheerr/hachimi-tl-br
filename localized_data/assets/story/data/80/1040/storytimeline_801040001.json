@@ -1,7 +1,8 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Certa manhã na entrada da<n>academia..."
+            "text": "Certa manhã na entrada da academia..."
         },
         {
             "name": "Gold City",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Aff, não é como se eu fosse me<n>atrasar,\nentão acho que vou sem<n>pressa.",
+            "text": "Aff, não é como se eu fosse me atrasar,<n>\nentão acho que vou sem pressa.",
             "choice_data_list": [
                 "A aula não começa logo?",
                 "É, não faz sentido correr.",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Parece que o horário do meu<n>despertador\nestava errado... <i>Suspiro...</i><n>É melhor eu\nme apressar. Valeu, de<n>qualquer forma."
+            "text": "Parece que o horário do meu<n>despertador\nestava errado... <i>Suspiro...</i> É<n>melhor eu\nme apressar. Valeu, de<n>qualquer forma."
         },
         {
             "name": "Gold City",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Espera, mas eu ainda posso<n>conseguir\nse eu correr. Bom, a gente<n>se vê. É\nbom você não se atrasar<n>também!"
+            "text": "Espera, mas eu ainda posso conseguir\nse<n>eu correr. Bom, a gente se vê. É\nbom<n>você não se atrasar também!"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
-            "text": "Ai! Urgh... Meu braço está\ntodo rígido<n>e dolorido.",
+            "text": "Ai! Urgh... Meu braço está\ntodo rígido e<n>dolorido.",
             "choice_data_list": [
                 "Seus músculos estão doloridos?"
             ]
@@ -13,11 +14,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Fiquei girando minha arma de<n>brinquedo\nno dedo, o que me deixou<n>toda\nempolgada... e o resto você já<n>sabe."
+            "text": "Fiquei girando minha arma de brinquedo<n>\nno dedo, o que me deixou toda<n>\nempolgada... e o resto você já sabe."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "<i>Suspiro...</i> Espero que\nisso não dure<n>muito. Ai..."
+            "text": "<i>Suspiro...</i> Espero que isso não dure<n>muito. Ai..."
         },
         {
             "name": "Monólogo",

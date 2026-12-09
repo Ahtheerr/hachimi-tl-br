@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Taiki Shuttle e eu estamos voltando<n>\nde um passeio quando decidimos dar<n>\numa passada no centro comercial."
+            "text": "Taiki Shuttle e eu estamos voltando\nde<n>um passeio quando decidimos dar\numa<n>passada no centro comercial."
         },
         {
             "name": "Taiki Shuttle",
@@ -17,18 +18,18 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Venham participar do nosso sorteio<n>\nde Ano-Novo! O grande prêmio deste<n>\nano é uma viagem para duas<n>pessoas\na uma estação de águas<n>termais!",
+            "text": "Venham participar do nosso sorteio\nde<n>Ano-Novo! O grande prêmio deste\nano<n>é uma viagem para duas pessoas\na uma<n>estação de águas termais!",
             "color_text_info_list": [
                 "hot spring vacation"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Quem ganhar o primeiro prêmio levará<n>um\ndelicioso hambúrguer de cenoura<n>especial!\nO segundo prêmio é um<n>saco cheio de\ncenouras! E quem<n>ganhar o terceiro prêmio\npoderá levar<n>uma única cenoura para casa!"
+            "text": "Quem ganhar o primeiro prêmio levará<n>um\ndelicioso hambúrguer de cenoura<n>especial!\nO segundo prêmio é um saco<n>cheio de\ncenouras! E quem ganhar o<n>terceiro prêmio\npoderá levar uma única<n>cenoura para casa!"
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Vocês aí! Gostariam de tentar a<n>sorte?"
+            "text": "Vocês aí! Gostariam de tentar a sorte?"
         },
         {
             "name": "Taiki Shuttle",
@@ -51,11 +52,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "...E assim, recebemos\num bilhete para<n>o sorteio."
+            "text": "...E assim, recebemos um bilhete para o<n>sorteio."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Só temos uma chance! Parece bem<n>\ndifícil conseguir alguma coisa..."
+            "text": "Só temos uma chance! Parece bem\ndifícil<n>conseguir alguma coisa..."
         },
         {
             "name": "Taiki Shuttle",
@@ -75,7 +76,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Minha nossa! Temos uma vencedora<n>do\ngrande prêmio! Venha buscar seu<n>cupom\npara a viagem às águas<n>termais! Parabéns!"
+            "text": "Minha nossa! Temos uma vencedora do<n>\ngrande prêmio! Venha buscar seu cupom<n>\npara a viagem às águas termais!<n>Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Consegui, Trainer! Então,\nquando<n>vamos viajar?",
+            "text": "Consegui, Trainer! Então, quando vamos<n>viajar?",
             "choice_data_list": [
                 "V-você quer ir comigo?",
                 "V-você quer ir comigo?"
@@ -102,7 +103,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Quando você quer ir? Talvez<n>amanhã... Ou\ndepois de amanhã? Ou<n>que tal agora mesmo?!\nCerto, vamos<n>arrumar nossas coisas e partir!",
+            "text": "Quando você quer ir? Talvez amanhã...<n>Ou\ndepois de amanhã? Ou que tal agora<n>mesmo?!\nCerto, vamos arrumar nossas<n>coisas e partir!",
             "choice_data_list": [
                 "E-espera um pouco! Vamos\ndeixar para mais tarde!",
                 "E-espera um pouco! Vamos\ndeixar para mais tarde!"
@@ -114,19 +115,19 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hmm. Está querendo dizer que ainda<n>\nnão me esforcei o bastante para<n>\nmerecer uma viagem às águas<n>termais?"
+            "text": "Hmm. Está querendo dizer que ainda<n>\nnão me esforcei o bastante para<n>\nmerecer uma viagem às águas termais?"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "E que seria um desperdício ir\nsem<n>estar cansada? Isso sim\né espírito<n>japonês de verdade!"
+            "text": "E que seria um desperdício ir sem estar<n>\ncansada? Isso sim é espírito japonês de<n>verdade!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Entendi! Então vamos quando chegar<n>\na hora certa! É uma promessa!"
+            "text": "Entendi! Então vamos quando\nchegar a<n>hora certa! É uma promessa!"
         },
         {
             "name": "Monólogo",
-            "text": "Seria bom usar a viagem como<n>\nrecompensa quando ela alcançar<n>\nalgum objetivo importante..."
+            "text": "Seria bom usar a viagem como<n>\nrecompensa quando ela alcançar\nalgum<n>objetivo importante..."
         },
         {
             "name": "Monólogo",
@@ -134,7 +135,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Parece que temos outra vencedora do<n>\nprimeiro prêmio! Parabéns! Você<n>ganhou\num hambúrguer de cenoura<n>especial!"
+            "text": "Parece que temos outra vencedora do<n>\nprimeiro prêmio! Parabéns! Você ganhou<n>\num hambúrguer de cenoura especial!"
         },
         {
             "name": "Monólogo",
@@ -149,11 +150,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Mas esse hambúrguer enorme<n>\nparece estar cheio de energia!"
+            "text": "Mas esse hambúrguer enorme\nparece<n>estar cheio de energia!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hehe. Além disso, um pedaço de<n>carne tão\ngrande me lembra minha<n>família lá de casa!"
+            "text": "Hehe. Além disso, um pedaço de carne<n>tão\ngrande me lembra minha família lá<n>de casa!"
         },
         {
             "name": "Taiki Shuttle",
@@ -169,11 +170,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, Taiki Shuttle devora o<n>\nhambúrguer especial e recupera<n>energia\nsuficiente para durar até o dia<n>seguinte."
+            "text": "Depois disso, Taiki Shuttle devora o<n>\nhambúrguer especial e recupera energia<n>\nsuficiente para durar até o dia seguinte."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Temos uma vencedora do segundo<n>\nprêmio! Que dia de sorte! Você vai<n>levar\num saco cheio de cenouras<n>para casa!"
+            "text": "Temos uma vencedora do segundo<n>\nprêmio! Que dia de sorte! Você vai levar<n>\num saco cheio de cenouras para casa!"
         },
         {
             "name": "Monólogo",
@@ -192,15 +193,15 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Já que ganhamos tantas, que\ntal<n>convidarmos todo mundo do<n>\ndormitório para um grande<n>churrasco?!"
+            "text": "Já que ganhamos tantas, que\ntal<n>convidarmos todo mundo do\ndormitório<n>para um grande churrasco?!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Tenho certeza de que vai ser uma<n>festa\ne tanto! Vamos começar agora<n>mesmo!"
+            "text": "Tenho certeza de que vai ser uma festa<n>\ne tanto! Vamos começar agora mesmo!"
         },
         {
             "name": "Monólogo",
-            "text": "Naquela noite, todos aproveitam<n>\nbastante o churrasco, cujo<n>\ningrediente principal são as cenouras."
+            "text": "Naquela noite, todos aproveitam<n>\nbastante o churrasco, cujo\ningrediente<n>principal são as cenouras."
         },
         {
             "name": "Funcionário do Sorteio",
@@ -226,15 +227,15 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Muito bem, já sei o que vamos\nfazer!<n>Vamos continuar fazendo\ncompras<n>até conseguir outro bilhete!"
+            "text": "Muito bem, já sei o que vamos\nfazer!<n>Vamos continuar fazendo\ncompras até<n>conseguir outro bilhete!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Não vai sair barato, mas preciso<n>\ndaquele grande prêmio... Ah, até<n>\naceito o primeiro ou o segundo!"
+            "text": "Não vai sair barato, mas preciso<n>\ndaquele grande prêmio... Ah, até\naceito<n>o primeiro ou o segundo!"
         },
         {
             "name": "Monólogo",
-            "text": "Consigo convencer Taiki Shuttle a<n>abandonar\nsua obsessão pelo sorteio<n>e praticamente\na arrasto de volta para<n>a academia."
+            "text": "Consigo convencer Taiki Shuttle a<n>abandonar\nsua obsessão pelo sorteio e<n>praticamente\na arrasto de volta para a<n>academia."
         },
         {
             "name": "Funcionário do Sorteio",
@@ -249,11 +250,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Uff... Esse sorteio é bem cruel. Acho<n>que\na vida não é só alegria e flores,<n>hein?"
+            "text": "Uff... Esse sorteio é bem cruel. Acho que<n>\na vida não é só alegria e flores, hein?"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Então é assim que termina\nmeu<n>primeiro sorteio..."
+            "text": "Então é assim que termina\nmeu primeiro<n>sorteio..."
         },
         {
             "name": "Monólogo",

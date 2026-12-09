@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Enquanto caminho pelo corredor,<n>vejo\nMejiro McQueen vindo em<n>minha\ndireção, com uma aparência<n>abatida."
+            "text": "Enquanto caminho pelo corredor,\nvejo<n>Mejiro McQueen vindo em minha<n>\ndireção, com uma aparência abatida."
         },
         {
             "name": "Mejiro McQueen",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Como uma orgulhosa integrante da<n>distinta\nfamília Mejiro, devo<n>suportar... uma dor\nde cabeça tão<n>insignificante quanto esta."
+            "text": "Como uma orgulhosa integrante da<n>distinta\nfamília Mejiro, devo suportar...<n>uma dor\nde cabeça tão insignificante<n>quanto esta."
         },
         {
             "name": "Mejiro McQueen",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen está sofrendo\nde<n>uma dor de cabeça."
+            "text": "Mejiro McQueen está sofrendo\nde uma<n>dor de cabeça."
         }
     ]
 }

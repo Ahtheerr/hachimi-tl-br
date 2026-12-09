@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Everyone's gonna leave me behind...<n>And I\nwon't have a chance of<n>winnin' anymore!"
+            "text": "Everyone's gonna leave me behind...<n>And\nI won't have a chance of winnin'<n>anymore!"
         },
         {
             "name": "Shinko Windy",
@@ -41,22 +42,22 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Hmph. I guess I'll listen to\nyour<n>advice. But just this once!"
+            "text": "Hmph. I guess I'll listen to\nyour advice.<n>But just this once!"
         },
         {
             "name": "Shinko Windy",
-            "text": "And in exchange, you\ngotta do<n>whatever I say!",
+            "text": "And in exchange, you gotta do whatever<n>I say!",
             "choice_data_list": [
                 "Anything you need!"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "First, go buy some apples! Then I<n>want\nya to cut 'em up into nice little<n>bunnies!"
+            "text": "First, go buy some apples! Then I want<n>\nya to cut 'em up into nice little bunnies!"
         },
         {
             "name": "Monologue",
-            "text": "I acquiesce to all of Shinko\nWindy's<n>demands, and she\nthankfully rests<n>like I want her to."
+            "text": "I acquiesce to all of Shinko Windy's<n>demands,\nand she thankfully rests like I<n>want her to."
         },
         {
             "name": "Monologue",
@@ -64,7 +65,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Gotcha! So I can run as long as I<n>\ndon't overdo it. Right! No take backs!"
+            "text": "Gotcha! So I can run as long as I\ndon't<n>overdo it. Right! No take backs!"
         },
         {
             "name": "Shinko Windy",
@@ -72,18 +73,18 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Ow, owwwiiieee! It's throbbin' real<n>bad!",
+            "text": "Ow, owwwiiieee! It's throbbin' real bad!",
             "choice_data_list": [
                 "...Let's go back and rest up."
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "...Fine, but only for today! I'll be all<n>\nhealed up by tomorrow for sure!"
+            "text": "...Fine, but only for today! I'll be\nall<n>healed up by tomorrow for sure!"
         },
         {
             "name": "Monologue",
-            "text": "I somehow calm the flustered Shinko<n>\nWindy and convince her to take it<n>\neasy for a while as she recovers."
+            "text": "I somehow calm the flustered Shinko<n>\nWindy and convince her to take\nit easy<n>for a while as she recovers."
         },
         {
             "name": "Shinko Windy",
@@ -103,11 +104,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Wicked! Then I'mma keep running<n>like this!"
+            "text": "Wicked! Then I'mma keep running like<n>this!"
         },
         {
             "name": "Monologue",
-            "text": "Shinko Windy continues her training<n>\nwithout overdoing it, and she's\nable<n>to overcome her injury."
+            "text": "Shinko Windy continues her\ntraining<n>without overdoing it, and\nshe's able to<n>overcome her injury."
         }
     ]
 }

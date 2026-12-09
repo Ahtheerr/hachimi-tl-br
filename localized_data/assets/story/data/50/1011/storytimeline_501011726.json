@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh? Trainer, look at all of those<n>\nUmamusume plushies. They seem\nto<n>be prizes for that claw machine."
+            "text": "Oh? Trainer, look at all of those<n>\nUmamusume plushies. They seem\nto be<n>prizes for that claw machine."
         },
         {
             "name": "Grass Wonder",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder is clearly interested,<n>\nbut the shop's atmosphere is\nmaking<n>her a little uncomfortable."
+            "text": "Grass Wonder is clearly interested,\nbut<n>the shop's atmosphere is\nmaking her a<n>little uncomfortable."
         },
         {
             "name": "Grass Wonder",
-            "text": "It's hard to see much of anything<n>from here.\nI wonder if there's a<n>plushie of Spe or El.",
+            "text": "It's hard to see much of anything from<n>here.\nI wonder if there's a plushie of Spe<n>or El.",
             "choice_data_list": [
                 "I'll get one for you!",
                 "I'll get one for you!"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Just watching from the sidelines<n>\nwouldn't feel right. If only there\nwere<n>a way I could help you, then\nit would<n>be like a joint effort.",
+            "text": "Just watching from the sidelines<n>wouldn't\nfeel right. If only there were a<n>way I could\nhelp you, then it would be<n>like a joint effort.",
             "choice_data_list": [
                 "Would you cheer me on?"
             ]
@@ -41,7 +42,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll give it my all. Go,\ngo, Trainer! Go,<n>go!"
+            "text": "I'll give it my all. Go, go, Trainer! Go,<n>go!"
         },
         {
             "name": "Monólogo",

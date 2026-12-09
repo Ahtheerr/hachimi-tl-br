@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Não importa quantas vezes a Haru<n>\nUrara perca, ela nunca desiste!"
+            "text": "Não importa quantas vezes a Haru\nUrara<n>perca, ela nunca desiste!"
         },
         {
             "name": "Monólogo",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Ah, já sei! Eu devia entrar\nnuma<n>corrida onde só tem eu!"
+            "text": "Ah, já sei! Eu devia entrar\nnuma corrida<n>onde só tem eu!"
         },
         {
             "name": "Haru Urara",
@@ -31,7 +32,7 @@
             ]
         },
         {
-            "text": "Ah, sério? Por um segundo eu achei<n>\nque tinha tirado a sorte grande."
+            "text": "Ah, sério? Por um segundo eu achei\nque<n>tinha tirado a sorte grande."
         },
         {
             "name": "Transeunte A",
@@ -43,7 +44,7 @@
         },
         {
             "name": "Transeunte B",
-            "text": "Você tem tentado tanto!\nEu tô<n>torcendo por você!"
+            "text": "Você tem tentado tanto!\nEu tô torcendo<n>por você!"
         },
         {
             "name": "Transeunte C",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Transeunte E",
-            "text": "Eu adoro que você continue em<n>frente não\nimporta quantas vezes<n>perca! Nunca desista!"
+            "text": "Eu adoro que você continue em frente<n>não\nimporta quantas vezes perca! Nunca<n>desista!"
         },
         {
             "text": "Uau! Uhum! Beleza!",
@@ -72,15 +73,15 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Todo mundo tá tão animado pra me<n>ver correr!"
+            "text": "Todo mundo tá tão animado pra me ver<n>correr!"
         },
         {
             "name": "Haru Urara",
-            "text": "Eu quero correr ainda mais! Aí\neles<n>vão ficar <i>realmente</i> animados!"
+            "text": "Eu quero correr ainda mais! Aí eles\nvão<n>ficar <i>realmente</i> animados!"
         },
         {
             "name": "Monólogo",
-            "text": "A motivação da Haru Urara dispara!<n>Foi uma\nboa ideia ela entrar em<n>corridas para ganhar\nexperiência e<n>aumentar a sua base de fãs.",
+            "text": "A motivação da Haru Urara dispara! Foi<n>uma\nboa ideia ela entrar em corridas<n>para ganhar\nexperiência e aumentar a<n>sua base de fãs.",
             "choice_data_list": [
                 "Vamos continuar com o ótimo\ntrabalho e entrar em mais corridas!"
             ]
@@ -89,7 +90,7 @@
             "text": "Beleza!"
         },
         {
-            "text": "Talvez ao fazê-la entrar em corridas,<n>\nHaru Urara encontre uma corrida para<n>\naspirar... Quando ela encontrar essa<n>\ncorrida dos sonhos, farei o que puder<n>\npara ajudá-la a alcançá-la e <i>ganhar!</i>"
+            "text": "Talvez ao fazê-la entrar em corridas,<n>Haru Urara\nencontre uma corrida para<n>aspirar... Quando\nela encontrar essa<n>corrida dos sonhos, farei o\nque puder<n>para ajudá-la a alcançá-la e <i>ganhar!</i>"
         }
     ]
 }

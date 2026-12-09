@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Winning Ticket",
-            "text": "Uau! Isso é um acessório\nde teatro?!<n>É tão detalhado!"
+            "text": "Uau! Isso é um acessório de\nteatro?! É<n>tão detalhado!"
         },
         {
             "name": "Estudante do Clube de Teatro",
-            "text": "Hehehe. Obrigada! Fui eu que fiz. Se<n>tem\numa coisa que sei fazer bem, é<n>esse tipo\nde trabalho manual cheio de<n>detalhes."
+            "text": "Hehehe. Obrigada! Fui eu que fiz. Se<n>tem\numa coisa que sei fazer bem, é esse<n>tipo\nde trabalho manual cheio de<n>detalhes."
         },
         {
             "name": "Narita Taishin",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Estudante do Clube de Teatro",
-            "text": "Todas essas peças têm um grande<n>\nvalor sentimental, mas a sala do<n>\nclube vai ficar lotada se continuarmos<n>\nguardando tudo. Por isso, estou<n>\ntentando decidir o que jogar fora."
+            "text": "Todas essas peças têm um grande valor<n>\nsentimental, mas a sala do clube vai<n>ficar\nlotada se continuarmos guardando<n>tudo. Por\nisso, estou tentando decidir o<n>que jogar fora."
         },
         {
             "name": "Winning Ticket",
-            "text": "É, tem bastante coisa mesmo. Ah,\njá<n>sei! Que tal eu te dar uma mão?"
+            "text": "É, tem bastante coisa mesmo. Ah,\njá sei!<n>Que tal eu te dar uma mão?"
         },
         {
             "name": "Winning Ticket",
-            "text": "Taishin, vou ajudá-la,\nentão pode ir<n>na frente!"
+            "text": "Taishin, vou ajudá-la, então pode ir na<n>frente!"
         },
         {
             "name": "Narita Taishin",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Estudante do Clube de Teatro",
-            "text": "Muito obrigada a vocês duas!<n>Agradeço\npela ajuda. E, como<n>prometido, aqui\nestá o que você<n>queria, Taishin."
+            "text": "Muito obrigada a vocês duas! Agradeço<n>\npela ajuda. E, como prometido, aqui<n>\nestá o que você queria, Taishin."
         },
         {
             "name": "Narita Taishin",
@@ -54,7 +55,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "É aquela caminha em miniatura de<n>antes...\nFoi isso que você pediu em<n>troca de ajudar?"
+            "text": "É aquela caminha em miniatura de<n>antes...\nFoi isso que você pediu em troca<n>de ajudar?"
         },
         {
             "name": "Narita Taishin",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "O quêêê?! Quer dizer, você é bem<n>\npequenininha, mas não vai ser difícil<n>\ndormir toda espremida aí dentro?!\nSó<n>de imaginar já me dá agonia!"
+            "text": "O quêêê?! Quer dizer, você é bem<n>\npequenininha, mas não vai ser difícil<n>\ndormir toda espremida aí dentro?!\nSó de<n>imaginar já me dá agonia!"
         },
         {
             "name": "Narita Taishin",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao passar pelo portão da academia<n>\nno fim da tarde, vejo Winning\nTicket<n>olhando inquieta ao redor.",
+            "text": "Ao passar pelo portão da academia\nno<n>fim da tarde, vejo Winning\nTicket<n>olhando inquieta ao redor.",
             "choice_data_list": [
                 "Aconteceu alguma coisa?",
                 "Aconteceu alguma coisa?"
@@ -82,7 +83,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Tenho quase certeza de que vi a<n>\nTaishin agora há pouco, mas ela<n>\ndesapareceu. Onde será que foi<n>parar..."
+            "text": "Tenho quase certeza de que vi a\nTaishin<n>agora há pouco, mas ela\ndesapareceu.<n>Onde será que foi parar..."
         },
         {
             "name": "Winning Ticket",
@@ -98,7 +99,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ahh, aí está você. Ainda está<n>tristinho?\nSua bolinha de pelos boba.<n>Aqui,\ntrouxe uma caminha nova para<n>você."
+            "text": "Ahh, aí está você. Ainda está tristinho?<n>\nSua bolinha de pelos boba. Aqui,\ntrouxe<n>uma caminha nova para você."
         },
         {
             "name": "Gatinho Preto",
@@ -106,11 +107,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Por que está se esfregando em mim<n>toda? Está\ntentando me bajular?<n>Enfim, essa deve ser\numa boa<n>substituta para aquela sua almofada."
+            "text": "Por que está se esfregando em mim<n>toda? Está\ntentando me bajular? Enfim,<n>essa deve ser\numa boa substituta para<n>aquela sua almofada."
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin observa o filhote\ncom<n>um olhar carinhoso enquanto\nele se<n>acomoda na caminha.",
+            "text": "Narita Taishin observa o filhote com um<n>olhar\ncarinhoso enquanto ele se<n>acomoda na caminha.",
             "choice_data_list": [
                 "(É melhor não interromper ela.)",
                 "Esse é um presente para o gato?"
@@ -118,11 +119,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Bem quando estou prestes a dizer a<n>Winning\nTicket que devemos voltar<n>para a academia..."
+            "text": "Bem quando estou prestes a dizer a<n>Winning\nTicket que devemos voltar para<n>a academia..."
         },
         {
             "name": "Winning Ticket",
-            "text": "Uaaaaah! Que coisa mais<n>emocionaante!"
+            "text": "Uaaaaah! Que coisa mais emocionaante!"
         },
         {
             "name": "Narita Taishin",
@@ -130,11 +131,11 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Taishin! Não acredito que você<n>ajudou\no clube de teatro só pra<n>conseguir\num presente praquele<n>filhotinho!\nVocê tem um coração tão<n>bondoso!"
+            "text": "Taishin! Não acredito que você ajudou o<n>clube\nde teatro só pra conseguir um<n>presente praquele\nfilhotinho! Você tem<n>um coração tão bondoso!"
         },
         {
             "name": "Narita Taishin",
-            "text": "C-cala a boca! E para de me<n>perseguir\ncomo uma esquisita, sério!<n>Cai fora!"
+            "text": "C-cala a boca! E para de me perseguir<n>\ncomo uma esquisita, sério! Cai fora!"
         },
         {
             "name": "Gatinho Preto",
@@ -146,7 +147,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ele fugiu por sua causa e por essa<n>\nsua boca de megafone! Fique\nquieta!<n>Ou melhor, vá embora daqui!"
+            "text": "Ele fugiu por sua causa e por essa\nsua<n>boca de megafone! Fique\nquieta! Ou<n>melhor, vá embora daqui!"
         },
         {
             "name": "Winning Ticket",
@@ -158,11 +159,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O filhote observa de longe enquanto<n>\nas duas se agitam e discutem. Sua<n>\nexpressão parece misturar<n>perplexidade\ne diversão em partes<n>iguais."
+            "text": "O filhote observa de longe enquanto\nas<n>duas se agitam e discutem. Sua<n>\nexpressão parece misturar perplexidade<n>\ne diversão em partes iguais."
         },
         {
             "name": "Narita Taishin",
-            "text": "Hã?! Há quanto tempo vocês estão<n>aí?!"
+            "text": "Hã?! Há quanto tempo vocês estão aí?!"
         },
         {
             "name": "Winning Ticket",
@@ -170,31 +171,31 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Ei, fale baixo! Você vai assustar\no<n>gato e fazer ele fugir. Aff!"
+            "text": "Ei, fale baixo! Você vai assustar\no gato e<n>fazer ele fugir. Aff!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Esse santuário tem um programa<n>\ncomunitário de cuidado de gatos, e<n>\neles estão cuidando deste pequenino."
+            "text": "Esse santuário tem um programa<n>\ncomunitário de cuidado de gatos, e\neles<n>estão cuidando deste pequenino."
         },
         {
             "name": "Narita Taishin",
-            "text": "A almofada favorita dele estava toda<n>\ndestruída, então não tinha mais onde<n>\ndormir. Ele também parecia bem<n>\ntristinho por causa disso, então... É."
+            "text": "A almofada favorita dele estava toda<n>destruída,\nentão não tinha mais onde<n>dormir. Ele também\nparecia bem<n>tristinho por causa disso, então... É."
         },
         {
             "name": "Winning Ticket",
-            "text": "S-sério?! Eu não fazia ideia de que<n>havia\numa história tão triste por trás<n>disso tudo!"
+            "text": "S-sério?! Eu não fazia ideia de que havia<n>\numa história tão triste por trás disso<n>tudo!"
         },
         {
             "name": "Winning Ticket",
-            "text": "Preciso contar essa história<n>emocionante\npara todo mundo!<n>Espera aí, vou\nvoltar à academia e<n>espalhar a notícia!"
+            "text": "Preciso contar essa história emocionante<n>\npara todo mundo! Espera aí, vou\nvoltar<n>à academia e espalhar a notícia!"
         },
         {
             "name": "Narita Taishin",
-            "text": "O quê?! Não faz isso,\nTicket! Ei! Volta<n>aqui, droga!"
+            "text": "O quê?! Não faz isso, Ticket!\nEi! Volta<n>aqui, droga!"
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin sai correndo\natrás de<n>Winning Ticket, furiosa,\nenquanto o<n>filhote se enrosca todo,\nsatisfeito, em<n>sua nova caminha."
+            "text": "Narita Taishin sai correndo atrás de<n>Winning\nTicket, furiosa, enquanto o<n>filhote se enrosca\ntodo, satisfeito, em<n>sua nova caminha."
         }
     ]
 }

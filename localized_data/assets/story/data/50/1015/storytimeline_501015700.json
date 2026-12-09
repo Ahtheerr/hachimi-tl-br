@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "T.M. Opera O",
@@ -10,19 +11,19 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "De fato. Meu encontro com a\nlua<n>cheia durou a noite inteira."
+            "text": "De fato. Meu encontro com a\nlua cheia<n>durou a noite inteira."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Seu maravilhoso brilho branco<n>\nadentrou meu quarto. Encantada, abri<n>\na janela e então senti sua presença."
+            "text": "Seu maravilhoso brilho branco\nadentrou<n>meu quarto. Encantada, abri\na janela e<n>então senti sua presença."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Senti a solidão e o anseio daquela<n>que\nsó pode me visitar uma vez por<n>mês!"
+            "text": "Senti a solidão e o anseio daquela que<n>\nsó pode me visitar uma vez por mês!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Para aquela pobre lua, recitei os feitos<n>\nheroicos da Soberana até o<n>amanhecer.",
+            "text": "Para aquela pobre lua, recitei os feitos<n>\nheroicos da Soberana até o amanhecer.",
             "choice_data_list": [
                 "Não é de admirar que esteja cansada!",
                 "Não é de admirar que esteja cansada!"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Encerro o encontro mais cedo para<n>que\nOpera O possa descansar um<n>pouco."
+            "text": "Encerro o encontro mais cedo para que<n>\nOpera O possa descansar um pouco."
         }
     ]
 }

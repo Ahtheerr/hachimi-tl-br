@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -17,22 +18,22 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "O-oh, qual é! Não é como se eu<n>\nestivesse nervosa nem nada!\nBom,<n>talvez só um pouquinho!"
+            "text": "O-oh, qual é! Não é como se\neu<n>estivesse nervosa nem nada!\nBom, talvez<n>só um pouquinho!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu fiz um monte de treinos em\ndupla<n>pra me preparar e tudo\nmais. Não tem<n>como eu perder!"
+            "text": "Eu fiz um monte de treinos em dupla pra<n>me\npreparar e tudo mais. Não tem como<n>eu perder!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Se eu quero superar a Presi, não<n>\nposso deixar meu embalo morrer<n>aqui!",
+            "text": "Se eu quero superar a Presi, não\nposso<n>deixar meu embalo morrer aqui!",
             "choice_data_list": [
                 "Mostre a eles o quanto você treinou duro!"
             ]
         },
         {
             "name": "Tokai Teio",
-            "text": "É, com certeza! Já consigo até\nsentir<n>o gostinho da vitória!"
+            "text": "É, com certeza! Já consigo até\nsentir o<n>gostinho da vitória!"
         }
     ]
 }

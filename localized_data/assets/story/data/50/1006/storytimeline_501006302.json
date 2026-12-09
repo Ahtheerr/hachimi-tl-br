@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "No caminho de volta de um passeio,<n>\neu e a Oguri Cap damos uma<n>\npassada no centro comercial."
+            "text": "No caminho de volta de um\npasseio, eu<n>e a Oguri Cap damos\numa passada no<n>centro comercial."
         },
         {
             "name": "Oguri Cap",
-            "text": "Que cheirinho bom... Nessa hora do<n>dia, o\ncentro comercial sempre me dá<n>água na boca."
+            "text": "Que cheirinho bom... Nessa hora do dia,<n>o\ncentro comercial sempre me dá água<n>na boca."
         },
         {
             "name": "Oguri Cap",
@@ -14,14 +15,14 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Cheguem mais e tentem a sorte no<n>\nnosso sorteio de Ano-Novo! O grande<n>\nprêmio deste ano é uma viagem para<n>\nduas pessoas a uma fonte termal!",
+            "text": "Cheguem mais e tentem a sorte no<n>nosso sorteio\nde Ano-Novo! O grande<n>prêmio deste ano é uma\nviagem para<n>duas pessoas a uma fonte termal!",
             "color_text_info_list": [
                 "hot spring vacation"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Quem ganhar o primeiro prêmio leva<n>\num hambúrguer de cenoura especial!<n>\nO segundo prêmio é um saco cheio de<n>\ncenouras! E quem ficar em terceiro<n>lugar\npode levar uma única cenoura<n>pra casa!"
+            "text": "Quem ganhar o primeiro prêmio leva\num<n>hambúrguer de cenoura especial!\nO<n>segundo prêmio é um saco cheio de<n>\ncenouras! E quem ficar em terceiro lugar<n>\npode levar uma única cenoura pra casa!"
         },
         {
             "name": "Funcionário do Sorteio",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Como eu poderia recusar a chance<n>de\nganhar um hambúrguer de<n>cenoura especial?"
+            "text": "Como eu poderia recusar a chance de<n>\nganhar um hambúrguer de cenoura<n>especial?"
         },
         {
             "name": "Oguri Cap",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Só uma vez... Uma vezinha só\njá<n>basta. Você vai deixar, né?"
+            "text": "Só uma vez... Uma vezinha só\njá basta.<n>Você vai deixar, né?"
         },
         {
             "name": "Oguri Cap",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Preciso aproveitar essa oportunidade<n>\nao máximo. Aquele hambúrguer\nde<n>cenoura especial vai ser meu!",
+            "text": "Preciso aproveitar essa oportunidade\nao<n>máximo. Aquele hambúrguer\nde cenoura<n>especial vai ser meu!",
             "choice_data_list": [
                 "Espera, primeiro precisamos\nconseguir um bilhete do sorteio!",
                 "Espera, primeiro precisamos\nconseguir um bilhete do sorteio!"
@@ -73,7 +74,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "...E assim conseguimos\num bilhete do<n>sorteio."
+            "text": "...E assim conseguimos um bilhete do<n>sorteio."
         },
         {
             "name": "Oguri Cap",
@@ -81,15 +82,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com um olhar determinado, a Oguri<n>Cap segura\na alavanca da roleta do<n>sorteio. Sou tomado\npor uma<n>sensação parecida com aquele<n>\nfriozinho na barriga antes de uma<n>corrida."
+            "text": "Com um olhar determinado, a Oguri<n>Cap\nsegura a alavanca da roleta do<n>sorteio. Sou\ntomado por uma sensação<n>parecida com aquele\nfriozinho na<n>barriga antes de uma corrida."
         },
         {
             "name": "Monólogo",
-            "text": "Ela dá uma girada poderosa, e uma<n>bolinha\nde plástico cai pela abertura<n>da roleta..."
+            "text": "Ela dá uma girada poderosa, e uma<n>bolinha\nde plástico cai pela abertura da<n>roleta..."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Caramba! Temos uma ganhadora do<n>\ngrande prêmio! Venha pegar seu<n>cupom\npara a viagem às fontes<n>termais! Parabéns!"
+            "text": "Caramba! Temos uma ganhadora do<n>\ngrande prêmio! Venha pegar seu cupom<n>\npara a viagem às fontes termais!<n>Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Eu realmente ganhei uma\nviagem<n>para as fontes termais?!",
+            "text": "Eu realmente ganhei uma\nviagem para as<n>fontes termais?!",
             "choice_data_list": [
                 "Isso mesmo! É o grande prêmio!",
                 "Isso mesmo! É o grande prêmio!"
@@ -112,22 +113,22 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Sério? Tudo o que ouvi foi<n>\n\"hambúrguer de cenoura especial\".",
+            "text": "Sério? Tudo o que ouvi foi\n\"hambúrguer<n>de cenoura especial\".",
             "choice_data_list": [
                 "Ficou decepcionada por não ter ganhado esse?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "...Não, de jeito nenhum.\nIsso é muito<n>melhor!"
+            "text": "...Não, de jeito nenhum. Isso é muito<n>melhor!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Eu <i>adoro</i> fontes termais. Costumava<n>visitar\naqueles lugares escondidos<n>com fontes\ntermais na minha cidade<n>natal o tempo todo."
+            "text": "Eu <i>adoro</i> fontes termais. Costumava<n>visitar\naqueles lugares escondidos com<n>fontes\ntermais na minha cidade natal o<n>tempo todo."
         },
         {
             "name": "Oguri Cap",
-            "text": "Então vou poder ir a uma fonte<n>termal...",
+            "text": "Então vou poder ir a uma fonte termal...",
             "choice_data_list": [
                 "Por que não convida uma amiga?"
             ]
@@ -138,18 +139,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ei, você pode guardar esse\ncupom<n>pra mim por um tempinho?",
+            "text": "Ei, você pode guardar esse\ncupom pra<n>mim por um tempinho?",
             "choice_data_list": [
                 "Claro... Mas por quê?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Acho que não importa muito quem eu<n>escolha.\nNão posso simplesmente<n>pedir pra alguém\nlargar tudo e ir<n>comigo. Todo mundo tem\nseus<n>próprios compromissos — inclusive<n>eu."
+            "text": "Acho que não importa muito quem eu<n>escolha.\nNão posso simplesmente pedir<n>pra alguém\nlargar tudo e ir comigo.<n>Todo mundo tem\nseus próprios<n>compromissos — inclusive eu."
         },
         {
             "name": "Oguri Cap",
-            "text": "É melhor você guardar por enquanto.<n>Do jeito\nque sou, provavelmente vou<n>acabar colocando\no cupom na<n>máquina de lavar por engano."
+            "text": "É melhor você guardar por enquanto.<n>Do jeito\nque sou, provavelmente vou<n>acabar colocando\no cupom na máquina<n>de lavar por engano."
         },
         {
             "name": "Oguri Cap",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Parece que temos mais uma<n>ganhadora do\nprimeiro prêmio!<n>Parabéns! Você ganhou\num<n>hambúrguer de cenoura especial!"
+            "text": "Parece que temos mais uma ganhadora<n>do\nprimeiro prêmio! Parabéns! Você<n>ganhou\num hambúrguer de cenoura<n>especial!"
         },
         {
             "name": "Monólogo",
@@ -176,7 +177,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Então esse é o hambúrguer de<n>cenoura\nespecial! Não acredito no<n>tamanho dele!"
+            "text": "Então esse é o hambúrguer de cenoura<n>\nespecial! Não acredito no tamanho dele!"
         },
         {
             "name": "Oguri Cap",
@@ -188,11 +189,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Não se preocupe. Eu não seria tão<n>\nboba a ponto de comer isso aqui."
+            "text": "Não se preocupe. Eu não seria tão\nboba<n>a ponto de comer isso aqui."
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas vamos voltar logo antes que eu<n>perca\no controle e engula tudo de<n>uma vez!"
+            "text": "Mas vamos voltar logo antes que eu<n>perca\no controle e engula tudo de uma<n>vez!"
         },
         {
             "name": "Monólogo",
@@ -200,7 +201,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Temos uma ganhadora do segundo<n>\nprêmio! Que dia de sorte! Você vai<n>levar\num saco cheio de cenouras pra<n>casa!"
+            "text": "Temos uma ganhadora do segundo<n>\nprêmio! Que dia de sorte! Você vai levar<n>\num saco cheio de cenouras pra casa!"
         },
         {
             "name": "Monólogo",
@@ -231,15 +232,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "É praticamente a mesma coisa que<n>\nganhar o hambúrguer! É... Acho que<n>\nhoje é mesmo meu dia de sorte!"
+            "text": "É praticamente a mesma coisa que<n>\nganhar o hambúrguer! É... Acho que\nhoje<n>é mesmo meu dia de sorte!"
         },
         {
             "name": "Monólogo",
-            "text": "Eu e a Oguri Cap voltamos felizes pra<n>\ncasa, com os braços cheios de<n>cenouras."
+            "text": "Eu e a Oguri Cap voltamos felizes pra<n>\ncasa, com os braços cheios de cenouras."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Olha só! Você ganhou o terceiro<n>\nprêmio! Aqui está sua cenoura!"
+            "text": "Olha só! Você ganhou o terceiro\nprêmio!<n>Aqui está sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -262,7 +263,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Teve uma vez, quando eu era mais<n>\nnova, que fiquei com uma fome<n>\nabsurda na minha cidade natal."
+            "text": "Teve uma vez, quando eu era mais\nnova,<n>que fiquei com uma fome\nabsurda na<n>minha cidade natal."
         },
         {
             "name": "Oguri Cap",
@@ -270,11 +271,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Aquela cenoura era <i>muito</i> mais doce<n>do\nque qualquer outra que eu já tinha<n>comido."
+            "text": "Aquela cenoura era <i>muito</i> mais doce do<n>\nque qualquer outra que eu já tinha<n>comido."
         },
         {
             "name": "Oguri Cap",
-            "text": "Aposto que essa vai ter o mesmo<n>gosto."
+            "text": "Aposto que essa vai ter o mesmo gosto."
         },
         {
             "name": "Monólogo",
@@ -282,7 +283,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Ahhh, que pena! Parece que você não<n>\nganhou nada! Mas leve este pacote<n>\nde lenços como prêmio de<n>consolação."
+            "text": "Ahhh, que pena! Parece que você não<n>\nganhou nada! Mas leve este pacote de<n>\nlenços como prêmio de consolação."
         },
         {
             "name": "Monólogo",

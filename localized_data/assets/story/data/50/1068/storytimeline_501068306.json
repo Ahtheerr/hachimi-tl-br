@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "(Eu consigo ouvi-los... Ouço em\nalto e<n>bom som! Eles querem que\nesta<n>corrida se anime ainda mais!)"
+            "text": "(Eu consigo ouvi-los... Ouço em\nalto e<n>bom som! Eles querem que\nesta corrida<n>se anime ainda mais!)"
         },
         {
             "name": "Kitasan Black",
-            "text": "(Agora eu entendo. Corridas são<n>como\nfestivais! E se for esse o<n>caso...)"
+            "text": "(Agora eu entendo. Corridas são\ncomo<n>festivais! E se for esse o caso...)"
         },
         {
             "name": "Kitasan Black",
-            "text": "(Vou ter que assumir a liderança e ser<n>\na Umamusume que dita o ritmo para<n>\ntodos! Este é o meu festival! Certo...)"
+            "text": "(Vou ter que assumir a liderança e ser\na<n>Umamusume que dita o ritmo para<n>\ntodos! Este é o meu festival! Certo...)"
         },
         {
             "name": "Kitasan Black",
@@ -26,38 +27,38 @@
         },
         {
             "name": "Espectador A",
-            "text": "Caramba, olha a Kitasan Black! Ela<n>\nera uma completa desconhecida<n>\nquando começou, mas olha só agora."
+            "text": "Caramba, olha a Kitasan Black! Ela\nera<n>uma completa desconhecida\nquando<n>começou, mas olha só agora."
         },
         {
             "name": "Espectador B",
-            "text": "Aquela corrida dela sempre mexe<n>com\no coração! E agora, ela até<n>conseguiu\na Tríplice Coroa! Ela é fera<n>mesmo..."
+            "text": "Aquela corrida dela sempre mexe com\no<n>coração! E agora, ela até conseguiu\na<n>Tríplice Coroa! Ela é fera mesmo..."
         },
         {
             "name": "Monólogo",
-            "text": "Nem mesmo seu ídolo, Tokai Teio,<n>\nconseguiu a Tríplice Coroa. Sua<n>\nperformance vibrante parece ter<n>convencido\naté os fãs mais teimosos<n>a notá-la."
+            "text": "Nem mesmo seu ídolo, Tokai Teio,<n>\nconseguiu a Tríplice Coroa. Sua<n>\nperformance vibrante parece ter<n>convencido\naté os fãs mais teimosos a<n>notá-la."
         },
         {
             "name": "Kitasan Black",
             "text": "Treinador! Nature! Muito obrigada!",
             "choice_data_list": [
-                "Parabéns por vencer a\nTríplice Coroa, Kitasan!"
+                "Parabéns por vencer a Tríplice Coroa, Kitasan!"
             ]
         },
         {
             "name": "Kitasan Black",
-            "text": "Eu não teria conseguido sem vocês<n>dois!"
+            "text": "Eu não teria conseguido sem vocês dois!"
         },
         {
             "name": "Nice Nature",
-            "text": "Então, o que achou? Conseguiu<n>\ncorrer de um jeito que não desse\nàs<n>pessoas a chance de notar que a<n>\nestrela da corrida estava faltando?"
+            "text": "Então, o que achou? Conseguiu correr<n>de um\njeito que não desse às pessoas a<n>chance de\nnotar que a estrela da corrida<n>estava faltando?"
         },
         {
             "name": "Kitasan Black",
-            "text": "Hum, bem... Não tenho certeza do que<n>as\npessoas notaram ou pensaram,<n>mas..."
+            "text": "Hum, bem... Não tenho certeza do que<n>\nas pessoas notaram ou pensaram, mas..."
         },
         {
             "name": "Kitasan Black",
-            "text": "Consegui correr do jeito que <i>eu</i><n>queria!\nParecia que eu estava<n>fazendo meu próprio\nfestival hoje!<n>Um festival da Kitasan!"
+            "text": "Consegui correr do jeito que <i>eu</i> queria!<n>\nParecia que eu estava fazendo meu<n>próprio\nfestival hoje! Um festival da<n>Kitasan!"
         },
         {
             "name": "Nice Nature",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Então acho que no meu caso\nseria<n>um \"festival da Nice Nature\"..."
+            "text": "Então acho que no meu caso seria\num<n>\"festival da Nice Nature\"..."
         },
         {
             "name": "Nice Nature",
@@ -73,15 +74,15 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Retiro o que eu disse. A Kitasan é<n>realmente\numa corredora estrela,<n>afinal de contas."
+            "text": "Retiro o que eu disse. A Kitasan é<n>realmente\numa corredora estrela, afinal<n>de contas."
         },
         {
             "name": "Nice Nature",
-            "text": "A capacidade dela de se recuperar<n>\napós um revés é incrível demais.<n>Nossa,\nnão tem como eu me<n>comparar a ela."
+            "text": "A capacidade dela de se recuperar\napós<n>um revés é incrível demais. Nossa,\nnão<n>tem como eu me comparar a ela."
         },
         {
             "name": "Monólogo",
-            "text": "Nice Nature dá de ombros, impotente,<n>mas\nseu sorriso não desaparece nem<n>um pouco."
+            "text": "Nice Nature dá de ombros, impotente,<n>mas\nseu sorriso não desaparece nem um<n>pouco."
         },
         {
             "name": "Tokai Teio",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Aquela primeira vez que te vi correr<n>\nme inspirou mais do que você<n>imagina."
+            "text": "Aquela primeira vez que te vi correr\nme<n>inspirou mais do que você imagina."
         },
         {
             "name": "Kitasan Black",
@@ -109,11 +110,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "...É. Parabéns, Kita. Estou tão feliz por<n>\nvocê como se eu mesma tivesse<n>vencido."
+            "text": "...É. Parabéns, Kita. Estou tão feliz por<n>\nvocê como se eu mesma tivesse vencido."
         },
         {
             "name": "Tokai Teio",
-            "text": "...Ou melhor, eu ia dizer\nisso até ver a<n>corrida."
+            "text": "...Ou melhor, eu ia dizer isso até ver a<n>corrida."
         },
         {
             "name": "Kitasan Black",
@@ -125,15 +126,15 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Mas as coisas mudaram agora. Você<n>\nfez o que eu não consegui, e gravou<n>\nseu nome nos livros de história."
+            "text": "Mas as coisas mudaram agora. Você\nfez<n>o que eu não consegui, e gravou\nseu<n>nome nos livros de história."
         },
         {
             "name": "Tokai Teio",
-            "text": "Você sempre será conhecida como<n>\numa campeã da Tríplice Coroa agora."
+            "text": "Você sempre será conhecida como\numa<n>campeã da Tríplice Coroa agora."
         },
         {
             "name": "Kitasan Black",
-            "text": "T-Teio... Mas foi só sorte eu ter<n>\nconseguido correr em todas\nas<n>corridas da Tríplice Coroa."
+            "text": "T-Teio... Mas foi só sorte eu ter<n>conseguido\ncorrer em todas as corridas<n>da Tríplice Coroa."
         },
         {
             "name": "Kitasan Black",
@@ -141,11 +142,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Sorte não teve nada a ver com isso.<n>Sua\nresistência foi o que te fez<n>passar pelas\ncorridas de outono que<n>eu não consegui."
+            "text": "Sorte não teve nada a ver com isso. Sua<n>\nresistência foi o que te fez passar pelas<n>\ncorridas de outono que eu não consegui."
         },
         {
             "name": "Tokai Teio",
-            "text": "Foi a sua força e a força de todos<n>que\nte apoiam que te trouxeram até<n>aqui,\nentão tenha orgulho da sua<n>conquista."
+            "text": "Foi a sua força e a força de todos que\nte<n>apoiam que te trouxeram até aqui,<n>\nentão tenha orgulho da sua conquista."
         },
         {
             "name": "Kitasan Black",
@@ -153,7 +154,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Seus olhos não mudaram nada desde<n>\nque você era criança. Você está<n>sempre\nolhando direto para o que<n>deseja."
+            "text": "Seus olhos não mudaram nada desde<n>\nque você era criança. Você está sempre<n>\nolhando direto para o que deseja."
         },
         {
             "name": "Tokai Teio",
@@ -161,23 +162,23 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "O dia em que você estaria\nno meu<n>nível, quero dizer."
+            "text": "O dia em que você estaria\nno meu nível,<n>quero dizer."
         },
         {
             "name": "Monólogo",
-            "text": "O ar infantil e despreocupado de<n>Tokai\nTeio não é encontrado em lugar<n>nenhum."
+            "text": "O ar infantil e despreocupado de Tokai<n>\nTeio não é encontrado em lugar<n>nenhum."
         },
         {
             "name": "Monólogo",
-            "text": "Agora, sua expressão assemelha-se<n>\nclaramente à de uma campeã,<n>\ntransbordando frustração e espírito<n>de luta."
+            "text": "Agora, sua expressão assemelha-se<n>\nclaramente à de uma campeã,<n>\ntransbordando frustração e espírito de<n>luta."
         },
         {
             "name": "Tokai Teio",
-            "text": "É melhor eu ir indo, Kita. Obrigada por<n>me\ndeixar dizer as coisas como elas<n>são."
+            "text": "É melhor eu ir indo, Kita. Obrigada por<n>\nme deixar dizer as coisas como elas são."
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu simplesmente não resisti\ndepois<n>de ver sua corrida. Você foi\nmuito<n>bem lá fora. Até mais, então."
+            "text": "Eu simplesmente não resisti depois\nde<n>ver sua corrida. Você foi muito\nbem lá<n>fora. Até mais, então."
         },
         {
             "name": "Kitasan Black",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Kitasan Black faz uma reverência<n>\npara Tokai Teio até que ela\nsaia<n>completamente de vista."
+            "text": "Kitasan Black faz uma reverência para<n>Tokai\nTeio até que ela saia<n>completamente de vista."
         },
         {
             "name": "Monólogo",
@@ -193,11 +194,11 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Você agora é uma campeã da Tríplice<n>\nCoroa, jovem gafanhoto Bakushin.<n>\nNão tenho mais nada a te ensinar!"
+            "text": "Você agora é uma campeã da Tríplice<n>\nCoroa, jovem gafanhoto Bakushin.\nNão<n>tenho mais nada a te ensinar!"
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Esta presidente de classe aqui<n>\ncruzou seu caminho de fato, mas<n>\nagora ela deve partir. Outras almas<n>\npobres precisam de uma mãozinha."
+            "text": "Esta presidente de classe aqui cruzou<n>seu\ncaminho de fato, mas agora ela<n>deve partir.\nOutras almas pobres<n>precisam de uma mãozinha."
         },
         {
             "name": "Kitasan Black",
@@ -209,15 +210,15 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Bakushin O... Você me ensinou\nalgo<n>de extrema importância!"
+            "text": "Bakushin O... Você me ensinou\nalgo de<n>extrema importância!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Bakushin é fazer! Não importa o quê<n>e\nnão importa quando, você deve<n>continuar!"
+            "text": "Bakushin é fazer! Não importa o quê e<n>não\nimporta quando, você deve<n>continuar!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Pode parecer simples, mas nunca<n>\ndesistir e seguir sempre em frente\né<n>fundamental além das palavras!"
+            "text": "Pode parecer simples, mas nunca\ndesistir<n>e seguir sempre em frente\né fundamental<n>além das palavras!"
         },
         {
             "name": "Kitasan Black",
@@ -225,23 +226,23 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Bom! Continue seguindo em frente!<n>\nNo Clube da Vitória onde fui ensinada,<n>\nescrevi que o kanji para \"progresso\"<n>\ndeveria ser lido como \"Bakushin\"!"
+            "text": "Bom! Continue seguindo em frente! No<n>\nClube da Vitória onde fui ensinada,<n>\nescrevi que o kanji para \"progresso\"<n>\ndeveria ser lido como \"Bakushin\"!"
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Meu professor tirou pontos quando<n>\nfiz isso na prova de ortografia,\nmas<n>ei! Enfim, vejo você por aí!\nBakushin<n>para o seu próprio amanhã!"
+            "text": "Meu professor tirou pontos quando fiz<n>isso na\nprova de ortografia, mas ei!<n>Enfim, vejo você\npor aí! Bakushin para o<n>seu próprio amanhã!"
         },
         {
             "name": "Monólogo",
-            "text": "E então, Sakura Bakushin O<n>\ndesaparece da mesma forma que<n>\nchegou — com um estrondo sônico."
+            "text": "E então, Sakura Bakushin O\ndesaparece<n>da mesma forma que\nchegou — com um<n>estrondo sônico."
         },
         {
             "name": "Kitasan Black",
-            "text": "Nosso próprio amanhã... Ela tem<n>razão. O\namanhã não chega só para<n>mim. O próximo é—"
+            "text": "Nosso próprio amanhã... Ela tem razão.<n>O\namanhã não chega só para mim. O<n>próximo é—"
         },
         {
             "name": "Monólogo",
-            "text": "Kitasan Black venceu a Tríplice<n>\nCoroa, mas há outra história inédita<n>\ncomeçando sob a chuva torrencial."
+            "text": "Kitasan Black venceu a Tríplice\nCoroa,<n>mas há outra história inédita\ncomeçando<n>sob a chuva torrencial."
         },
         {
             "name": "Kitasan Black",
@@ -253,7 +254,7 @@
         },
         {
             "name": "Narrador",
-            "text": "Satono Diamond chegou em primeiro<n>\nna sua corrida de estreia! Isso<n>mesmo,\nesta corredora de 500<n>milhões de\ncarats conquistou a<n>vitória! Ela\né um verdadeiro diamante<n>bruto!"
+            "text": "Satono Diamond chegou em primeiro na<n>sua\ncorrida de estreia! Isso mesmo, esta<n>corredora\nde 500 milhões de carats<n>conquistou a\nvitória! Ela é um<n>verdadeiro diamante bruto!"
         },
         {
             "name": "Kitasan Black",
@@ -261,7 +262,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Aposto que você vai conseguir<n>vencer\numa corrida G1 sem<n>problemas se\nfizer isso, o que<n>significa que poderá\nrealizar seu<n>desejo, e então... e então!"
+            "text": "Aposto que você vai conseguir vencer<n>\numa corrida G1 sem problemas se\nfizer<n>isso, o que significa que poderá\nrealizar<n>seu desejo, e então... e então!"
         },
         {
             "name": "Satono Diamond",
@@ -269,11 +270,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Então siga em frente e me observe<n>\ncom atenção! No ano que vem,<n>quando\na Tríplice Coroa Clássica<n>acabar..."
+            "text": "Então siga em frente e me observe com<n>\natenção! No ano que vem, quando\na<n>Tríplice Coroa Clássica acabar..."
         },
         {
             "name": "Satono Diamond",
-            "text": "Vamos correr juntas no palco onde<n>\nas melhores atletas clássicas e<n>\nveteranas se reúnem, o Arima Kinen!",
+            "text": "Vamos correr juntas no palco onde\nas<n>melhores atletas clássicas e\nveteranas se<n>reúnem, o Arima Kinen!",
             "color_text_info_list": [
                 "senior",
                 "Arima Kinen"
@@ -293,11 +294,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Vou começar com tudo! O Kikuka Sho<n>foi meu\npequeno festival da Kitasan,<n>mas o Arima\né um festival de fim de<n>ano de verdade!"
+            "text": "Vou começar com tudo! O Kikuka Sho<n>foi\nmeu pequeno festival da Kitasan,<n>mas o\nArima é um festival de fim de ano<n>de verdade!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Aposto que meu pai vai adorar!<n>\nTenho que garantir que a\nempolgação<n>vá para o nível vinte!"
+            "text": "Aposto que meu pai vai adorar! Tenho<n>que\ngarantir que a empolgação vá para<n>o nível vinte!"
         }
     ]
 }

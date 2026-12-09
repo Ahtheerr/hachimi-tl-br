@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "Recebemos o outono aqui no<n>Hipódromo\nde Quioto com a última<n>corrida da\nsérie Tríplice Tiara — a<n>Shuka Sho!"
+            "text": "Recebemos o outono aqui no<n>Hipódromo\nde Quioto com a última<n>corrida da\nsérie Tríplice Tiara — a Shuka<n>Sho!"
         },
         {
             "name": "Narrador",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Antes de começar a corrida,\nhá algo<n>que desejo lhe dizer.",
+            "text": "Antes de começar a corrida,\nhá algo que<n>desejo lhe dizer.",
             "choice_data_list": [
                 "O que foi?"
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Prometo que hoje farei\njus a todo o<n>seu esforço.",
+            "text": "Prometo que hoje farei jus a todo o seu<n>esforço.",
             "choice_data_list": [
                 "Eu sei que você irá."
             ]

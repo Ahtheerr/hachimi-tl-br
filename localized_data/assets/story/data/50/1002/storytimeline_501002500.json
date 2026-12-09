@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -8,8 +9,8 @@
             "name": "Silence Suzuka",
             "text": "Estou pronta.",
             "choice_data_list": [
-                "Estou ansioso para ver\no quanto você melhorou.",
-                "Estou ansioso para ver\no quanto você melhorou."
+                "Estou ansioso para ver o quanto você melhorou.",
+                "Estou ansioso para ver o quanto você melhorou."
             ]
         },
         {
@@ -34,7 +35,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "E a paisagem que antes parecia<n>distante\nficou tão nítida. Foi uma<n>sensação incrível."
+            "text": "E a paisagem que antes parecia distante<n>\nficou tão nítida. Foi uma sensação<n>incrível."
         },
         {
             "name": "Monólogo",

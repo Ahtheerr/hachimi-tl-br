@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(Eu aguento. Mais importante,\npreciso<n>ir para o treino...)"
+            "text": "(Eu aguento. Mais importante,\npreciso ir<n>para o treino...)"
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega prioriza o treino em vez<n>\ndos seus problemas de pele seca."
+            "text": "Admire Vega prioriza o treino em\nvez<n>dos seus problemas de pele seca."
         }
     ]
 }

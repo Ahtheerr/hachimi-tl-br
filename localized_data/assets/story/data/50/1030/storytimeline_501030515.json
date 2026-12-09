@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Respira fundo, respira\nfundo...<n>Inspira... e solta...",
+            "text": "Respira fundo, respira fundo... Inspira...<n>e solta...",
             "choice_data_list": [
                 "Está nervosa?"
             ]
@@ -17,15 +18,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mas eu recebi as perguntas\nantes e<n>pude praticar minhas\nrespostas,<n>então vai ficar tudo bem!"
+            "text": "Mas eu recebi as perguntas\nantes e pude<n>praticar minhas\nrespostas, então vai<n>ficar tudo bem!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela ainda está falando quando\no<n>entrevistador vem correndo\naté nós,<n>desesperado."
+            "text": "Ela ainda está falando quando o<n>entrevistador\nvem correndo até nós,<n>desesperado."
         },
         {
             "name": "Entrevistador A",
-            "text": "Com licença, Rice Shower.\nSinto muito,<n>mas..."
+            "text": "Com licença, Rice Shower. Sinto muito,<n>mas..."
         },
         {
             "name": "Rice Shower",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Entrevistador A",
-            "text": "As perguntas que enviamos\npara<n>você, na verdade, eram\ndestinadas a<n>outra entrevista..."
+            "text": "As perguntas que enviamos para você,<n>na\nverdade, eram destinadas a outra<n>entrevista..."
         },
         {
             "name": "Entrevistador A",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Entrevistador A",
-            "text": "Peço sinceríssimas desculpas! Sei<n>que você\npreparou respostas para<n>aquelas perguntas..."
+            "text": "Peço sinceríssimas desculpas! Sei que<n>você\npreparou respostas para aquelas<n>perguntas..."
         },
         {
             "name": "Fotográfo A",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Até a equipe da entrevista parece<n>\npreocupada. Também estou<n>pensando\nno que deveríamos fazer,<n>quando..."
+            "text": "Até a equipe da entrevista parece<n>\npreocupada. Também estou pensando<n>\nno que deveríamos fazer, quando..."
         },
         {
             "name": "Rice Shower",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Pode... me perguntar o que quiser!<n>Tudo\nbem mesmo que sejam<n>perguntas\npara as quais eu não me<n>preparei!",
+            "text": "Pode... me perguntar o que quiser!\nTudo<n>bem mesmo que sejam perguntas\npara<n>as quais eu não me preparei!",
             "choice_data_list": [
                 "Rice!"
             ]
@@ -76,7 +77,7 @@
         },
         {
             "name": "Entrevistador A",
-            "text": "R-realmente? Se você tiver\ncerteza,<n>isso nos ajudaria muito.",
+            "text": "R-realmente? Se você tiver\ncerteza, isso<n>nos ajudaria muito.",
             "choice_data_list": [
                 "Se estiver tudo bem para você,\nentão deixe-a fazer a entrevista.",
                 "Se estiver tudo bem para você,\nentão deixe-a fazer a entrevista."
@@ -92,7 +93,7 @@
         },
         {
             "name": "Fotográfo A",
-            "text": "Bom, se vocês dois estão\nde acordo...<n>Obrigado."
+            "text": "Bom, se vocês dois estão de acordo...<n>Obrigado."
         },
         {
             "name": "Entrevistador A",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower responde às perguntas<n>\ncom confiança, e a entrevista<n>\ntranscorre sem nenhum problema."
+            "text": "Rice Shower responde às perguntas\ncom<n>confiança, e a entrevista\ntranscorre sem<n>nenhum problema."
         },
         {
             "name": "Rice Shower",
@@ -142,7 +143,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "O que mais me apoiou... e\nme deu<n>mais coragem..."
+            "text": "O que mais me apoiou...\ne me deu mais<n>coragem..."
         },
         {
             "name": "Rice Shower",
@@ -166,7 +167,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe. É constrangedor\nfalar isso de<n>mim mesma.",
+            "text": "Hehe. É constrangedor falar isso de mim<n>mesma.",
             "choice_data_list": [
                 "Você cresceu e tanto.",
                 "Você cresceu e tanto."
@@ -174,11 +175,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "...Isso é porque você acreditou na<n>Rice."
+            "text": "...Isso é porque você acreditou na Rice."
         },
         {
             "name": "Rice Shower",
-            "text": "...Isso é porque você acreditou na<n>Rice."
+            "text": "...Isso é porque você acreditou na Rice."
         },
         {
             "name": "Rice Shower",

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "E a primeira a cruzar a linha de<n>\nchegada é... Matikanetannhauser!"
+            "text": "E a primeira a cruzar a linha de\nchegada<n>é... Matikanetannhauser!"
         },
         {
             "name": "Monólogo",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Espectador A",
-            "text": "Estou tão feliz que ela ganhou!\nEla se<n>saiu muito bem!"
+            "text": "Estou tão feliz que ela\nganhou! Ela se<n>saiu muito bem!"
         },
         {
             "name": "Espectador A",
-            "text": "Obrigada por compartilhar\nsua<n>coragem comigo!"
+            "text": "Obrigada por compartilhar sua coragem<n>comigo!"
         },
         {
             "name": "Espectador B",
@@ -30,11 +31,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os gritos ensurdecedores engolem<n>\nMatikanetannhauser enquanto ela<n>\nolha para as arquibancadas da<n>grama."
+            "text": "Os gritos ensurdecedores engolem<n>\nMatikanetannhauser enquanto ela\nolha<n>para as arquibancadas da grama."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Tem tantos rostos sorrindo!\nTantos,<n>mas tantos!"
+            "text": "Tem tantos rostos sorrindo! Tantos, mas<n>tantos!"
         },
         {
             "name": "Matikanetannhauser",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Narrador",
-            "text": "E a estrela da corrida de hoje é<n>\nMatikanetannhauser! Ela dedica sua<n>\ntão esperada vitória aos<n>espectadores!"
+            "text": "E a estrela da corrida de hoje é<n>\nMatikanetannhauser! Ela dedica sua\ntão<n>esperada vitória aos espectadores!"
         },
         {
             "name": "Matikanetannhauser",
@@ -54,11 +55,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "He-he! Eu venci. Acho que isso me<n>dá\no direito de me gabar um<n>pouquinho."
+            "text": "He-he! Eu venci. Acho que isso me dá\no<n>direito de me gabar um pouquinho."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Por hora, é hora de ir\ncomer algo bem<n>gostoso."
+            "text": "Por hora, é hora de ir comer algo bem<n>gostoso."
         },
         {
             "name": "Jovem Umamusume A",
@@ -78,11 +79,11 @@
         },
         {
             "name": "Jovem Umamusume A",
-            "text": "Na verdade, eu sou a mais lenta do<n>\nmeu clube. Eu nunca venço e não<n>tenho\ntalento nenhum. M-mas,<n>mesmo assim..."
+            "text": "Na verdade, eu sou a mais lenta do\nmeu<n>clube. Eu nunca venço e não tenho<n>\ntalento nenhum. M-mas, mesmo assim..."
         },
         {
             "name": "Jovem Umamusume A",
-            "text": "Não vou deixar isso me parar! Eu<n>quero\ndar o meu melhor, igualzinho a<n>você!"
+            "text": "Não vou deixar isso me parar! Eu quero<n>\ndar o meu melhor, igualzinho a você!"
         },
         {
             "name": "Matikanetannhauser",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser observa as<n>\ncostas da garota até ela sumir de<n>vista."
+            "text": "Matikanetannhauser observa as costas<n>\nda garota até ela sumir de vista."
         },
         {
             "name": "Matikanetannhauser",
@@ -133,7 +134,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Entendeu, Treinador? Vamos<n>\ncontinuar dando o nosso máximo!"
+            "text": "Entendeu, Treinador? Vamos\ncontinuar<n>dando o nosso máximo!"
         },
         {
             "name": "Monólogo",
@@ -141,7 +142,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "...Ops! Acho que esqueci meu\ncelular<n>na sala de espera!"
+            "text": "...Ops! Acho que esqueci meu\ncelular na<n>sala de espera!"
         }
     ]
 }

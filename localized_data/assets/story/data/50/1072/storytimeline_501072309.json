@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "Ela se desgarrou do pelotão e cruzou<n>\na linha de chegada! A vencedora é..."
+            "text": "Ela se desgarrou do pelotão e cruzou\na<n>linha de chegada! A vencedora é..."
         },
         {
             "name": "Monólogo",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Alta é a muralha que é a\nTríplice<n>Coroa Clássica."
+            "text": "Alta é a muralha que é a Tríplice Coroa<n>Clássica."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Por um instante, o espírito de luta da<n>Yaeno\nfoi como uma dança de<n>chamas, ardendo alto\no suficiente<n>para incinerar o próprio céu."
+            "text": "Por um instante, o espírito de luta da<n>Yaeno\nfoi como uma dança de chamas,<n>ardendo\nalto o suficiente para incinerar<n>o próprio céu."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "O fato de ela ter controle sobre<n>\ntamanha intensidade é digno de<n>louvor."
+            "text": "O fato de ela ter controle sobre<n>\ntamanha intensidade é digno de louvor."
         },
         {
             "name": "Yaeno Muteki",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Contudo, eu brilharei intensamente\nno<n>Japanese Derby..."
+            "text": "Contudo, eu brilharei\nintensamente no<n>Japanese Derby..."
         },
         {
             "name": "Mejiro Ardan",
@@ -81,18 +82,18 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Eu queria vencer... Queria\nconquistar<n>a vitória para o vovô!",
+            "text": "Eu queria vencer... Queria\nconquistar a<n>vitória para o vovô!",
             "choice_data_list": [
                 "Então vença o Japanese Derby."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Eu juro redobrar os meus esforços<n>\npara ajudá-la a alcançar este<n>objetivo."
+            "text": "Eu juro redobrar os meus esforços\npara<n>ajudá-la a alcançar este objetivo."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Sim... Da próxima vez... Da próxima<n>\nvez, eu vencerei com certeza..."
+            "text": "Sim... Da próxima vez... Da próxima\nvez,<n>eu vencerei com certeza..."
         },
         {
             "name": "Yaeno Muteki",
@@ -100,15 +101,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Não, escolher fazer uso do\nmeu<n>espírito competitivo foi<n>\ndefinitivamente a escolha certa."
+            "text": "Não, escolher fazer uso do meu espírito<n>\ncompetitivo foi definitivamente a<n>escolha certa."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Assim como foi aprender a temperar<n>\nas minhas chamas ferozes com\na<n>calmaria das águas tranquilas."
+            "text": "Assim como foi aprender a temperar\nas<n>minhas chamas ferozes com\na calmaria<n>das águas tranquilas."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Eu continuarei no caminho que o<n>vovô\nme mostrou e provarei que<n>cresci!"
+            "text": "Eu continuarei no caminho que o vovô<n>\nme mostrou e provarei que cresci!"
         },
         {
             "name": "Yaeno Muteki",
@@ -116,7 +117,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Yaeno Muteki está disposta a<n>\nderramar sangue, suor e lágrimas por<n>\nseu sonho ardente, e é o meu papel<n>\ncomo seu treinador ajudá-la a<n>realizá-lo.",
+            "text": "A Yaeno Muteki está disposta a<n>\nderramar sangue, suor e lágrimas por<n>\nseu sonho ardente, e é o meu papel<n>\ncomo seu treinador ajudá-la a realizá-lo.",
             "choice_data_list": [
                 "Isso mesmo! E eu juro guiá-la até a vitória!",
                 "Isso mesmo! E eu juro guiá-la até a vitória!"
@@ -128,7 +129,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Yaeno Muteki faz a sua declaração<n>em voz\nalta, com lágrimas brilhando<n>em seus olhos."
+            "text": "A Yaeno Muteki faz a sua declaração<n>em voz\nalta, com lágrimas brilhando em<n>seus olhos."
         }
     ]
 }

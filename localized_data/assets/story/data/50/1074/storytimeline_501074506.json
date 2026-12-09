@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Treinador, você estaria disposto a<n>\nobservar minha sequência de dança<n>\npara uma nova composição musical?"
+            "text": "Treinador, você estaria disposto a<n>\nobservar minha sequência de dança\npara<n>uma nova composição musical?"
         },
         {
             "name": "Mejiro Bright",
-            "text": "Esta será a minha primeira vez<n>fazendo a\nmúsica inteira de uma só<n>vez, então gostaria\nde ouvir sua<n>opinião sobre a performance.",
+            "text": "Esta será a minha primeira vez fazendo a<n>\nmúsica inteira de uma só vez, então<n>gostaria\nde ouvir sua opinião sobre a<n>performance.",
             "choice_data_list": [
                 "Com certeza!"
             ]
@@ -48,15 +49,15 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Ohhh. Dessa forma, eu poderia\nme<n>sincronizar com minha dupla\nde<n>dança. Que ideia promissora."
+            "text": "Ohhh. Dessa forma, eu poderia\nme<n>sincronizar com minha dupla\nde dança.<n>Que ideia promissora."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Agora, quem eu devo convidar para<n>se\njuntar a mim em uma sessão de<n>prática?"
+            "text": "Agora, quem eu devo convidar para se<n>\njuntar a mim em uma sessão de prática?"
         },
         {
             "name": "Mejiro Bright",
-            "text": "...Ah, sim. A Dober também está<n>\npraticando essa mesma música.\nVou<n>convidá-la imediatamente."
+            "text": "...Ah, sim. A Dober também está<n>praticando essa\nmesma música. Vou<n>convidá-la imediatamente."
         },
         {
             "name": "Mejiro Dober",
@@ -64,7 +65,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Com certeza, Dober. Estou\nansiosa<n>para dançar com você."
+            "text": "Com certeza, Dober. Estou\nansiosa para<n>dançar com você."
         },
         {
             "name": "Mejiro Dober",
@@ -72,27 +73,27 @@
         },
         {
             "name": "Monólogo",
-            "text": "O primeiro verso corre muito bem,<n>\nmas os movimentos da Mejiro Dober<n>\ncomeçam a desacelerar<n>gradualmente..."
+            "text": "O primeiro verso corre muito bem,\nmas<n>os movimentos da Mejiro Dober<n>\ncomeçam a desacelerar gradualmente..."
         },
         {
             "name": "Monólogo",
-            "text": "É como se ela estivesse\npresa em<n>câmera lenta."
+            "text": "É como se ela estivesse presa em câmera<n>lenta."
         },
         {
             "name": "Mejiro Dober",
-            "text": "H-hein? Que estranho... De alguma<n>\nforma, não consigo evitar de<n>\nacompanhar os movimentos da<n>Bright..."
+            "text": "H-hein? Que estranho... De alguma<n>\nforma, não consigo evitar de<n>\nacompanhar os movimentos da Bright..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Isso pode ser pedir demais só\npara<n>mim. Espere um momento,\npor favor.<n>Vou buscar a Ryan."
+            "text": "Isso pode ser pedir demais só para mim.<n>Espere\num momento, por favor. Vou<n>buscar a Ryan."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Sou imensamente grata por sua<n>\najuda nesta empreitada, Ryan."
+            "text": "Sou imensamente grata por sua\najuda<n>nesta empreitada, Ryan."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Não esquenta, Bright! Eu\naguento<n>isso o dia todo!"
+            "text": "Não esquenta, Bright! Eu\naguento isso o<n>dia todo!"
         },
         {
             "name": "Mejiro Ryan",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os passos da Ryan são cheios de<n>\nenergia! Na maior parte do tempo?<n>\n...Mais ou menos? ...Só um<n>pouquiiinho?"
+            "text": "Os passos da Ryan são cheios de<n>\nenergia! Na maior parte do tempo?<n>\n...Mais ou menos? ...Só um pouquiiinho?"
         },
         {
             "name": "Mejiro Ryan",
@@ -108,11 +109,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que a energia relaxada\nda<n>Mejiro Bright é contagiosa..."
+            "text": "Parece que a energia relaxada\nda Mejiro<n>Bright é contagiosa..."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Uma sugestão excelente, de fato.<n>Posso\nsimplesmente aumentar o<n>tempo mais tarde."
+            "text": "Uma sugestão excelente, de fato. Posso<n>\nsimplesmente aumentar o tempo mais<n>tarde."
         },
         {
             "name": "Mejiro Bright",
@@ -124,11 +125,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "...Essa música sempre foi tão<n>relaxante?"
+            "text": "...Essa música sempre foi tão relaxante?"
         },
         {
             "name": "Monólogo",
-            "text": "Em algum momento, enquanto<n>assistia\nà dança tranquila da Mejiro<n>Bright...",
+            "text": "Em algum momento, enquanto assistia\nà<n>dança tranquila da Mejiro Bright...",
             "choice_data_list": [
                 "(Meu foco está começando a se perder...)"
             ]
@@ -142,15 +143,15 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Meu horário de recolher se\naproxima,<n>então gostaria de\nencerrar a aula de<n>hoje em breve..."
+            "text": "Meu horário de recolher se aproxima,<n>então\ngostaria de encerrar a aula de<n>hoje em breve..."
         },
         {
             "name": "Monólogo",
-            "text": "Olhando ao redor, vejo que a noite<n>\ncaiu sem que eu percebesse..."
+            "text": "Olhando ao redor, vejo que a\nnoite caiu<n>sem que eu percebesse..."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que o estilo de dança\nrelaxado<n>da Mejiro Bright faz\nvocê perder a<n>noção do tempo..."
+            "text": "Parece que o estilo de dança relaxado<n>da Mejiro\nBright faz você perder a<n>noção do tempo..."
         }
     ]
 }

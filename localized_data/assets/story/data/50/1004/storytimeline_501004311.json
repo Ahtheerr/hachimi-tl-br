@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Espectador A",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Fico tão feliz que todos tenham<n>\ngostado da corrida. Parece que\neles<n>se divertiram bastante!"
+            "text": "Fico tão feliz que todos tenham gostado<n>da\ncorrida. Parece que eles se divertiram<n>bastante!"
         },
         {
             "name": "Special Week",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Vamos continuar ajudando uma\nà<n>outra a melhorar... como rivais!"
+            "text": "Vamos continuar ajudando uma\nà outra<n>a melhorar... como rivais!"
         },
         {
             "name": "Special Week",
@@ -54,11 +55,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Sim, ainda tenho muito\nmais corrida<n>no tanque!"
+            "text": "Sim, ainda tenho muito mais corrida no<n>tanque!"
         },
         {
             "name": "Maruzensky",
-            "text": "Vamos continuar mostrando a todo<n>mundo\nque somos o desafio mais<n>valioso!"
+            "text": "Vamos continuar mostrando a todo<n>\nmundo que somos o desafio mais<n>valioso!"
         }
     ]
 }

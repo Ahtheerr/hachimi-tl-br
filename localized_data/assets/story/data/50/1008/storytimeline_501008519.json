@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Uma Vodka com cara de muito<n>cansada\nvem andando na minha<n>direção."
+            "text": "Uma Vodka com cara de muito cansada<n>\nvem andando na minha direção."
         },
         {
             "name": "Vodka",
-            "text": "<i>Suspiro...</i> Que sonho foi\naquele ontem<n>à noite?"
+            "text": "<i>Suspiro...</i> Que sonho foi aquele ontem à<n>noite?"
         },
         {
             "name": "Vodka",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Vodka",
-            "text": "A gente pode pegar leve no treino<n>hoje?"
+            "text": "A gente pode pegar leve no treino hoje?"
         }
     ]
 }

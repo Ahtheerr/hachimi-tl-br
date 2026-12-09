@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "The day of the Tokai Stakes has<n>arrived."
+            "text": "The day of the Tokai Stakes has arrived."
         },
         {
             "name": "Wonder Acute",
-            "text": "Ooh, how exciting. The\nrace is about<n>to begin."
+            "text": "Ooh, how exciting. The race is about to<n>begin."
         },
         {
             "name": "Biko Pegasus",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Her eyes are shut tight. By visualizing<n>\nthe track in the darkness of her\nmind,<n>she's plunging herself into\na state of<n>deep concentration."
+            "text": "Her eyes are shut tight. By visualizing<n>the track\nin the darkness of her mind,<n>she's plunging\nherself into a state of<n>deep concentration."
         },
         {
             "name": "Shinko Windy",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Monologue",
-            "text": "We've practiced this technique<n>countless\ntimes now. As a result, her<n>precision and\nfocus have both<n>improved considerably."
+            "text": "We've practiced this technique<n>countless\ntimes now. As a result, her<n>precision and\nfocus have both improved<n>considerably."
         },
         {
             "name": "Shinko Windy",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "The spectators and other racers<n>\ndon't matter. All I need to do is\nrun to<n>the finish line. All right!",
+            "text": "The spectators and other racers don't<n>matter.\nAll I need to do is run to the<n>finish line. All right!",
             "choice_data_list": [
                 "Do your best. I know you've got this!",
                 "Do your best. I know you've got this!"

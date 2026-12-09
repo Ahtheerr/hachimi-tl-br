@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Narita Taishin sofreu uma lesão,<n>\nentão eu a trouxe para a enfermaria.",
+            "text": "Narita Taishin sofreu uma lesão,\nentão<n>eu a trouxe para a enfermaria.",
             "choice_data_list": [
                 "Você está bem, Taishin?!",
                 "Você está bem, Taishin?!"
@@ -52,11 +53,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não temos tempo para ficar<n>\ndescansando! Você, mais do que<n>\nninguém, deveria saber disso!"
+            "text": "Não temos tempo para ficar<n>descansando! Você,\nmais do que<n>ninguém, deveria saber disso!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Se eu continuar sendo impedida\nde<n>treinar assim, vou continuar\nsendo<n>uma fracote para sempre!",
+            "text": "Se eu continuar sendo impedida\nde<n>treinar assim, vou continuar\nsendo uma<n>fracote para sempre!",
             "choice_data_list": [
                 "Você precisa descansar,\nsenão nunca vai se recuperar.",
                 "Você precisa descansar,\nsenão nunca vai se recuperar."
@@ -76,19 +77,19 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Claro que não! Não sou nenhuma<n>idiota\nque quer ouvir esse tipo de<n>besteira!"
+            "text": "Claro que não! Não sou nenhuma idiota<n>\nque quer ouvir esse tipo de besteira!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Droga! É melhor essa lesão\nsarar<n>num piscar de olhos!"
+            "text": "Droga! É melhor essa lesão\nsarar num<n>piscar de olhos!"
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin concorda em ir para a<n>\ncama, embora com bastante<n>relutância."
+            "text": "Narita Taishin concorda em ir para a<n>\ncama, embora com bastante relutância."
         },
         {
             "name": "Monólogo",
-            "text": "Fico impressionado com a maneira<n>\ncomo ela tenta voltar a ficar de pé<n>\napesar da lesão. Garanto que vou<n>\napoiá-la com todas as minhas forças."
+            "text": "Fico impressionado com a maneira\ncomo<n>ela tenta voltar a ficar de pé\napesar da<n>lesão. Garanto que vou\napoiá-la com<n>todas as minhas forças."
         },
         {
             "name": "Narita Taishin",
@@ -96,7 +97,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "É legal ouvir isso, mas\ncaramba...<n>Você é muito irritante."
+            "text": "É legal ouvir isso, mas caramba...\nVocê é<n>muito irritante."
         },
         {
             "name": "Narita Taishin",
@@ -115,7 +116,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como resultado, Narita Taishin acaba<n>\nagravando sua lesão durante o<n>\ntreinamento e é obrigada a<n>descansar."
+            "text": "Como resultado, Narita Taishin\nacaba<n>agravando sua lesão durante o<n>\ntreinamento e é obrigada a descansar."
         },
         {
             "name": "Narita Taishin",
@@ -138,7 +139,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin mostra do que é capaz<n>e\nconclui seu treinamento do dia com<n>tudo."
+            "text": "Narita Taishin mostra do que é capaz e<n>\nconclui seu treinamento do dia com<n>tudo."
         }
     ]
 }

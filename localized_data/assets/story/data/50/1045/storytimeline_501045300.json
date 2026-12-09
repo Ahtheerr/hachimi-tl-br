@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "O acampamento de verão está<n>\nchegando ao fim. Nós nos tornamos<n>\numa equipe realmente formidável<n>\nenquanto relaxávamos durante o<n>verão."
+            "text": "O acampamento de verão está<n>\nchegando ao fim. Nós nos tornamos\numa<n>equipe realmente formidável\nenquanto<n>relaxávamos durante o verão."
         },
         {
             "name": "Monólogo",
-            "text": "Nervosamente, verifico como\nSuper<n>Creek está. Será que ela\nestá se<n>sentindo bem agora?"
+            "text": "Nervosamente, verifico como Super<n>Creek\nestá. Será que ela está se<n>sentindo bem agora?"
         },
         {
             "name": "Super Creek",
-            "text": "Hmm, não sei explicar direito... Sinto<n>como\nse... um osso tivesse saído do<n>lugar.",
+            "text": "Hmm, não sei explicar direito... Sinto<n>\ncomo se... um osso tivesse saído do<n>lugar.",
             "choice_data_list": [
                 "Um osso?"
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Sim! Como uma espinha de peixe\nque<n>ficou presa na sua garganta\nsabe-se<n>lá por quanto tempo."
+            "text": "Sim! Como uma espinha de peixe que<n>ficou presa\nna sua garganta sabe-se lá<n>por quanto tempo."
         },
         {
             "name": "Super Creek",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Tenho meu leal Treinador\naqui para<n>me apoiar! Hehe! ♪"
+            "text": "Tenho meu leal Treinador\naqui para me<n>apoiar! Hehe! ♪"
         },
         {
             "name": "Monólogo",
@@ -48,7 +49,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "As Clássicas... Elas ainda\nestão lá<n>fora, esperando para\nserem<n>conquistadas, não estão?"
+            "text": "As Clássicas... Elas ainda estão lá fora,<n>\nesperando para serem conquistadas,<n>não estão?"
         },
         {
             "name": "Monólogo",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Desde que consigamos chegar à<n>Kikuka\nSho, sei que Super Creek<n>poderá mostrar\na todos do que ela é<n>realmente capaz."
+            "text": "Desde que consigamos chegar à Kikuka<n>\nSho, sei que Super Creek poderá<n>mostrar\na todos do que ela é realmente<n>capaz."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por algum motivo, ela está usando<n>\nseu traje de corrida exclusivo e,\nalém<n>do mais, não para de rir. Só há\numa<n>conclusão que posso tirar disso.",
+            "text": "Por algum motivo, ela está usando seu<n>traje de\ncorrida exclusivo e, além do<n>mais, não para de\nrir. Só há uma<n>conclusão que posso tirar disso.",
             "choice_data_list": [
                 "King... Você pirou de vez?"
             ]
@@ -25,13 +26,13 @@
         },
         {
             "name": "King Halo",
-            "text": "Você ainda está meio dormindo ou o<n>quê?\nTire a poeira desse seu cérebro!<n>Eu vou\ndar uma sessão de<n>autógrafos aqui!"
+            "text": "Você ainda está meio dormindo ou o<n>\nquê? Tire a poeira desse seu cérebro! Eu<n>\nvou dar uma sessão de autógrafos aqui!"
         },
         {
             "name": "Monólogo",
             "text": "Pego a minha agenda para conferir\nos<n>meus compromissos da semana.",
             "choice_data_list": [
-                "Vejamos, a sua sessão\nde autógrafos deve ser..."
+                "Vejamos, a sua sessão de autógrafos deve ser..."
             ]
         },
         {
@@ -48,7 +49,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Nós colocamos uma placa tão linda<n>para\nanunciar! Por que não tem<n>ninguém aqui?!\nSerá que eles estão<n>simplesmente ignorando\no fato de<n>que eu tenho um evento hoje?!",
+            "text": "Nós colocamos uma placa tão linda para<n>\nanunciar! Por que não tem ninguém<n>aqui?!\nSerá que eles estão simplesmente<n>ignorando\no fato de que eu tenho um<n>evento hoje?!",
             "choice_data_list": [
                 "Ei, tem certeza de que o evento\nestava marcado para hoje?",
                 "Ei, tem certeza de que o evento\nestava marcado para hoje?"
@@ -56,7 +57,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Mas é claro. Você mesmo disse na<n>nossa\nreunião que seria nesta<n>semana, na..."
+            "text": "Mas é claro. Você mesmo disse na nossa<n>\nreunião que seria nesta semana, na..."
         },
         {
             "name": "King Halo",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nós olhamos para a placa colocada<n>para\nanunciar a sessão. Ela mostra a<n>data como...",
+            "text": "Nós olhamos para a placa colocada para<n>\nanunciar a sessão. Ela mostra a data<n>como...",
             "choice_data_list": [
                 "Olha, está marcado para amanhã."
             ]
@@ -79,7 +80,7 @@
         },
         {
             "name": "King Halo",
-            "text": "...E é por isso que nós estamos\naqui<n><i>hoje</i> para inspecionar o local\ne aliviar<n>o estresse no parque!",
+            "text": "...E é por isso que nós estamos\naqui <i>hoje</i><n>para inspecionar o local\ne aliviar o<n>estresse no parque!",
             "choice_data_list": [
                 "..."
             ]
@@ -90,19 +91,19 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu sou a primeira classe das<n>primeiras\nclasses — na verdade, sou<n>a conquistadora\nde primeira classe de<n>corridas G1 em todas\nas distâncias!<n>E já faz uma eternidade desde\nque<n>qualquer um de nós teve uma folga.",
+            "text": "Eu sou a primeira classe das primeiras<n>classes\n— na verdade, sou a<n>conquistadora de\nprimeira classe de<n>corridas G1 em todas as\ndistâncias! E já<n>faz uma eternidade desde\nque qualquer<n>um de nós teve uma folga.",
             "choice_data_list": [
-                "Você com certeza\nconquistou coisas incríveis.",
-                "Você com certeza\nconquistou coisas incríveis."
+                "Você com certeza conquistou coisas incríveis.",
+                "Você com certeza conquistou coisas incríveis."
             ]
         },
         {
             "name": "King Halo",
-            "text": "Certamente tem sido uma\njornada<n>digna de uma King."
+            "text": "Certamente tem sido uma\njornada digna<n>de uma King."
         },
         {
             "name": "King Halo",
-            "text": "E eu não cheguei aqui seguindo os<n>\npassos de ninguém, mas forjando o<n>meu\npróprio e magnífico... desvio no<n>caminho.",
+            "text": "E eu não cheguei aqui seguindo os<n>\npassos de ninguém, mas forjando o meu<n>\npróprio e magnífico... desvio no<n>caminho.",
             "choice_data_list": [
                 "Acho que dá para dizer que estamos\nfazendo um desvio hoje também."
             ]
@@ -117,13 +118,13 @@
         },
         {
             "name": "Kawakami Princess",
-            "text": "Você também veio se divertir?! Se for<n>\no caso, por que a gente não queima<n>\num pneu naqueles karts ali per—"
+            "text": "Você também veio se divertir?! Se for\no<n>caso, por que a gente não queima\num<n>pneu naqueles karts ali per—"
         },
         {
             "name": "Kawakami Princess",
-            "text": "O que é isso?! O seu treinador tá com<n>\nvocê?! Vocês dois tão aqui... a<n>trabalho?",
+            "text": "O que é isso?! O seu treinador tá com<n>\nvocê?! Vocês dois tão aqui... a trabalho?",
             "choice_data_list": [
-                "Hã, não... Na verdade, a\ngente tá aqui porque—"
+                "Hã, não... Na verdade, a gente tá aqui porque—"
             ]
         },
         {
@@ -132,7 +133,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Ahem. Eu estou aqui para fazer um<n>\nlevantamento da área em preparação<n>para\na minha sessão de autógrafos<n>de amanhã."
+            "text": "Ahem. Eu estou aqui para fazer um<n>\nlevantamento da área em preparação<n>para\na minha sessão de autógrafos de<n>amanhã."
         },
         {
             "name": "Kawakami Princess",
@@ -140,11 +141,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Sem dúvida, eu sou. No entanto,<n>acabei de\nterminar os meus<n>preparativos, então por que\nnão<n>aproveitamos o nosso tempo aqui<n>juntas?"
+            "text": "Sem dúvida, eu sou. No entanto, acabei<n>de\nterminar os meus preparativos, então<n>por que\nnão aproveitamos o nosso<n>tempo aqui juntas?"
         },
         {
             "name": "King Halo",
-            "text": "Treinador, eu lhe concedo a<n>permissão para\nnos entreter da<n>melhor maneira possível!",
+            "text": "Treinador, eu lhe concedo a permissão<n>para\nnos entreter da melhor maneira<n>possível!",
             "choice_data_list": [
                 "<i>Eu</i> é que tenho que entreter vocês?!",
                 "<i>Eu</i> é que tenho que entreter vocês?!"
@@ -152,7 +153,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Mas é claro! Não é o seu dever me<n>apoiar\nde todas as formas possíveis<n>o tempo todo?"
+            "text": "Mas é claro! Não é o seu dever me<n>apoiar\nde todas as formas possíveis o<n>tempo todo?"
         },
         {
             "name": "King Halo",
@@ -168,7 +169,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A King Halo tem um dia fantástico no<n>\nparque de diversões e, no dia<n>seguinte,\napresenta a sua sessão de<n>autógrafos\ncom o seu charme da<n>realeza habitual."
+            "text": "A King Halo tem um dia fantástico no<n>\nparque de diversões e, no dia seguinte,<n>\napresenta a sua sessão de autógrafos<n>\ncom o seu charme da realeza habitual."
         },
         {
             "name": "Monólogo",
@@ -183,19 +184,19 @@
         },
         {
             "name": "Mãe da King Halo",
-            "text": "Obrigada por sempre cuidar tão bem<n>\nda minha filha. Eu liguei hoje porque<n>\nhá algo que desejo lhe perguntar."
+            "text": "Obrigada por sempre cuidar tão bem\nda<n>minha filha. Eu liguei hoje porque\nhá<n>algo que desejo lhe perguntar."
         },
         {
             "name": "Mãe da King Halo",
-            "text": "Por acaso você sabe dizer se ela<n>\nainda gosta das mesmas estampas<n>\nque gostava quando era criança?"
+            "text": "Por acaso você sabe dizer se ela\nainda<n>gosta das mesmas estampas\nque gostava<n>quando era criança?"
         },
         {
             "name": "King Halo",
-            "text": "Hm? Será que é alguém ligando<n>sobre\nfazer mais uma sessão de<n>autógrafos?"
+            "text": "Hm? Será que é alguém ligando sobre<n>\nfazer mais uma sessão de autógrafos?"
         },
         {
             "name": "Monólogo",
-            "text": "...Tenho a sensação de que também<n>vou\nacompanhar a King Halo nesse<n>novo desvio."
+            "text": "...Tenho a sensação de que também vou<n>\nacompanhar a King Halo nesse novo<n>desvio."
         }
     ]
 }

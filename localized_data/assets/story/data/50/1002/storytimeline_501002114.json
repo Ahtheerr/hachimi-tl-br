@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Nossa, olha a Spe. O pneu que\nela<n>está puxando é enorme.",
+            "text": "Nossa, olha a Spe. O pneu que\nela está<n>puxando é enorme.",
             "choice_data_list": [
                 "Ela tá se esforçando, hein?",
                 "Ela tá se esforçando, hein?"
@@ -38,11 +39,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka aceita, e as duas vão<n>correr\njuntas após nossa sessão de<n>treino."
+            "text": "Silence Suzuka aceita, e as duas vão<n>\ncorrer juntas após nossa sessão de<n>treino."
         },
         {
             "name": "Monólogo",
-            "text": "Special Week persegue Silence<n>Suzuka\ncom toda a força, mas Suzuka<n>consegue\nmanter a dianteira sem<n>suar muito."
+            "text": "Special Week persegue Silence Suzuka<n>\ncom toda a força, mas Suzuka consegue<n>\nmanter a dianteira sem suar muito."
         },
         {
             "name": "Silence Suzuka",
@@ -54,7 +55,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Urgh... Ainda não tô pronta.\nPreciso<n>me esforçar mais..."
+            "text": "Urgh... Ainda não tô pronta.\nPreciso me<n>esforçar mais..."
         },
         {
             "name": "Silence Suzuka",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Opa, Spe! Correndo em dupla de<n>novo?"
+            "text": "Opa, Spe! Correndo em dupla de novo?"
         },
         {
             "name": "Special Week",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Ultimamente ela tem vindo aqui todo<n>dia,\ncorrendo em dupla com qualquer<n>uma,\nmesmo depois do horário de<n>treino."
+            "text": "Ultimamente ela tem vindo aqui todo<n>\ndia, correndo em dupla com qualquer<n>\numa, mesmo depois do horário de<n>treino."
         },
         {
             "name": "Seiun Sky",
@@ -98,7 +99,7 @@
         },
         {
             "name": "Special Week",
-            "text": "A-ahaha... Perdi a sensação nas<n>pernas.",
+            "text": "A-ahaha... Perdi a sensação nas pernas.",
             "choice_data_list": [
                 "Você não acha que tem se esforçado demais?"
             ]
@@ -133,7 +134,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você não para um segundo, correndo<n>de\nmanhã e de noite, mesmo depois<n>do treino..."
+            "text": "Você não para um segundo, correndo de<n>\nmanhã e de noite, mesmo depois do<n>treino..."
         },
         {
             "name": "Silence Suzuka",
@@ -161,15 +162,15 @@
         },
         {
             "name": "Special Week",
-            "text": "É. Mas agora, eu ainda\nnão sou boa o<n>suficiente."
+            "text": "É. Mas agora, eu ainda não sou boa o<n>suficiente."
         },
         {
             "name": "Special Week",
-            "text": "Por isso tenho me esforçado\ntanto<n>todo dia — pra melhorar!"
+            "text": "Por isso tenho me esforçado\ntanto todo<n>dia — pra melhorar!"
         },
         {
             "name": "Special Week",
-            "text": "Todo dia, aos pouquinhos, eu tô<n>\ntentando chegar mais perto de me<n>\ntornar a melhor Umamusume do<n>Japão!"
+            "text": "Todo dia, aos pouquinhos, eu tô<n>\ntentando chegar mais perto de me<n>\ntornar a melhor Umamusume do Japão!"
         },
         {
             "name": "Silence Suzuka",
@@ -188,7 +189,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "(Aquele pneu enorme... Corrida de<n>manhã\ncedo... Corrida em dupla à<n>noite... O quanto\nela se esforçou para<n>me alcançar...)"
+            "text": "(Aquele pneu enorme... Corrida de<n>manhã\ncedo... Corrida em dupla à<n>noite... O\nquanto ela se esforçou para<n>me alcançar...)"
         },
         {
             "name": "Silence Suzuka",
@@ -200,7 +201,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois, Silence Suzuka convence a<n>exausta\nSpecial Week a voltar ao<n>dormitório antes\nque o sol se ponha<n>completamente."
+            "text": "Depois, Silence Suzuka convence a<n>exausta\nSpecial Week a voltar ao<n>dormitório\nantes que o sol se ponha<n>completamente."
         },
         {
             "name": "Monólogo",
@@ -232,11 +233,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não é a primeira vez que Silence<n>Suzuka\nse vê cercada por<n>Umamusume arrasadas\npor não<n>conseguirem acompanhá-la."
+            "text": "Não é a primeira vez que Silence Suzuka<n>\nse vê cercada por Umamusume<n>arrasadas\npor não conseguirem<n>acompanhá-la."
         },
         {
             "name": "Monólogo",
-            "text": "Mas, até agora, ela não se importava<n>— ou\nmelhor, nem percebia que isso<n>acontecia."
+            "text": "Mas, até agora, ela não se importava —<n>ou\nmelhor, nem percebia que isso<n>acontecia."
         },
         {
             "name": "Silence Suzuka",
@@ -244,7 +245,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Agora, uma mudança\ncomeçou a<n>surgir dentro dela."
+            "text": "Agora, uma mudança\ncomeçou a surgir<n>dentro dela."
         }
     ]
 }

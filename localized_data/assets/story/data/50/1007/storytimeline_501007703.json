@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "No caminho de casa depois de fazer<n>umas\ncompras, Gold Ship gesticula<n>para mim."
+            "text": "No caminho de casa depois de fazer<n>umas\ncompras, Gold Ship gesticula para<n>mim."
         },
         {
             "name": "Gold Ship",
-            "text": "Ei, é este parque! Foi aqui que a<n>\ngente topou com a princesa, lembra?",
+            "text": "Ei, é este parque! Foi aqui que a\ngente<n>topou com a princesa, lembra?",
             "choice_data_list": [
                 "Ah sim, eu lembro dela.",
                 "Ah sim, eu lembro dela."
@@ -18,7 +19,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Mas foi um choque, né? Saber que<n>\nela veio do futuro pra salvar nosso<n>\nplaneta daquelas feras verdes.",
+            "text": "Mas foi um choque, né? Saber que\nela<n>veio do futuro pra salvar nosso\nplaneta<n>daquelas feras verdes.",
             "choice_data_list": [
                 "É impressão minha ou você\nmudou a história dela?",
                 "É impressão minha ou você\nmudou a história dela?"
@@ -38,15 +39,15 @@
         },
         {
             "name": "Garoto A",
-            "text": "Você ouviu as coisas que essa doida<n>\nfica sempre resmungando sozinha?"
+            "text": "Você ouviu as coisas que essa doida\nfica<n>sempre resmungando sozinha?"
         },
         {
             "name": "Menina A",
-            "text": "Ah, sim! Outro dia, eu vi ela<n>desenhando\num monte de coisa na<n>areia e\ndizendo que tava \"fazendo<n>mágica\"!"
+            "text": "Ah, sim! Outro dia, eu vi ela desenhando<n>\num monte de coisa na areia e\ndizendo<n>que tava \"fazendo mágica\"!"
         },
         {
             "name": "Menina B",
-            "text": "Isso é tããão estranho. Você não tá<n>meio\nvelhinha pra brincar de faz de<n>conta?"
+            "text": "Isso é tããão estranho. Você não tá meio<n>\nvelhinha pra brincar de faz de conta?"
         },
         {
             "name": "Garota Misteriosa",
@@ -69,7 +70,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Qualquer um que mete o nariz\nonde<n>não é chamado assim é\nporque tá<n>entediado, certeza."
+            "text": "Qualquer um que mete o nariz onde não<n>é\nchamado assim é porque tá entediado,<n>certeza."
         },
         {
             "name": "Gold Ship",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "De repente, Gold Ship dá um salto,<n>faz um\narco no céu e aterrissa com<n>perfeição."
+            "text": "De repente, Gold Ship dá um salto, faz<n>\num arco no céu e aterrissa com<n>perfeição."
         },
         {
             "name": "Gold Ship",
@@ -105,19 +106,19 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Heh... Faz 700 milhões de anos<n>\ndesde o nosso último encontro..."
+            "text": "Heh... Faz 700 milhões de anos\ndesde o<n>nosso último encontro..."
         },
         {
             "name": "Gold Ship",
-            "text": "Eu venho te caçando desde a era\ndo<n>gelo Esturtiana, e agora você<n>\nfinalmente está em minhas mãos!"
+            "text": "Eu venho te caçando desde a era\ndo<n>gelo Esturtiana, e agora você\nfinalmente<n>está em minhas mãos!"
         },
         {
             "name": "Gold Ship",
-            "text": "Prepare-se! Vamos acabar com isso<n>\nde uma vez por todas, aqui e agora!"
+            "text": "Prepare-se! Vamos acabar com isso\nde<n>uma vez por todas, aqui e agora!"
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship me lança um olhar,<n>indicando\nque é a minha vez de falar.<n>Eu limpo\na garganta e assumo o meu<n>papel.",
+            "text": "Gold Ship me lança um olhar, indicando<n>\nque é a minha vez de falar. Eu limpo\na<n>garganta e assumo o meu papel.",
             "choice_data_list": [
                 "Uahahaha! Eu vou devorar todos vocês!",
                 "Heh, assim que eu escapar para o\nfuturo, vocês nunca vão me pegar!"
@@ -133,7 +134,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Ah, pelo amor de Deus! Vocês<n>\n<i>querem</i> ser comidos no jantar?!"
+            "text": "Ah, pelo amor de Deus! Vocês\n<i>querem</i><n>ser comidos no jantar?!"
         },
         {
             "name": "Gold Ship",
@@ -141,7 +142,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Vocês vão mesmo ficar aí parados<n>\npra ver? Lá vem em três! Dois! Um!"
+            "text": "Vocês vão mesmo ficar aí parados\npra<n>ver? Lá vem em três! Dois! Um!"
         },
         {
             "name": "Crianças",
@@ -149,15 +150,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "As crianças ficam totalmente<n>absorvidas\nna história improvisada<n>da Gold Ship e se\ndivertem correndo<n>até ficarem exaustas."
+            "text": "As crianças ficam totalmente absorvidas<n>\nna história improvisada da Gold Ship e<n>se\ndivertem correndo até ficarem<n>exaustas."
         },
         {
             "name": "Garoto A",
-            "text": "<i>Arf... Arf...</i> Hoje... foi\naté que meio<n>divertido..."
+            "text": "<i>Arf... Arf...</i> Hoje... foi até que meio<n>divertido..."
         },
         {
             "name": "Menina A",
-            "text": "<i>Arf... Arf...</i> É! Eu não\ncorria assim faz<n>tempo!"
+            "text": "<i>Arf... Arf...</i> É! Eu não corria assim faz<n>tempo!"
         },
         {
             "name": "Gold Ship",
@@ -165,7 +166,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Olha, se o mundo ficar chato demais<n>pra\nvocês, cabe a vocês dar um<n>tcham nas coisas!"
+            "text": "Olha, se o mundo ficar chato demais pra<n>\nvocês, cabe a vocês dar um tcham nas<n>coisas!"
         },
         {
             "name": "Garota Misteriosa",
@@ -173,23 +174,23 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Pera, isso foi bem profundo, não foi?<n>\nSerá que eu ganho uma menção<n>\nhonrosa especial da URA por essa?"
+            "text": "Pera, isso foi bem profundo, não\nfoi?<n>Será que eu ganho uma menção\nhonrosa<n>especial da URA por essa?"
         },
         {
             "name": "Gold Ship",
-            "text": "Beleza, Treinador! Tô pronta pra<n>minha\nrecompensa! Não vou pedir<n>muito, mas\numa permissão especial<n>pra morar\nem Marte já seria um bom<n>começo!"
+            "text": "Beleza, Treinador! Tô pronta pra minha<n>\nrecompensa! Não vou pedir muito,\nmas<n>uma permissão especial pra morar\nem<n>Marte já seria um bom começo!"
         },
         {
             "name": "Monólogo",
-            "text": "O sol se põe no nosso dia agitado<n>\ncom as gargalhadas animadas\nda<n>Gold Ship ecoando pelo ar."
+            "text": "O sol se põe no nosso dia agitado\ncom<n>as gargalhadas animadas\nda Gold Ship<n>ecoando pelo ar."
         },
         {
             "name": "Gold Ship",
-            "text": "Eu não vou deixar você escapar<n>\ndesta vez! Muito bem, então..."
+            "text": "Eu não vou deixar você escapar\ndesta<n>vez! Muito bem, então..."
         },
         {
             "name": "Gold Ship",
-            "text": "Ei, pirralhos! Me sigam para a<n>\nfloresta! É lá que a máquina do\ntempo<n>do vilão está escondida!"
+            "text": "Ei, pirralhos! Me sigam para a floresta! É<n>lá que\na máquina do tempo do vilão<n>está escondida!"
         },
         {
             "name": "Garoto A",
@@ -197,15 +198,15 @@
         },
         {
             "name": "Menina A",
-            "text": "Esquece isso, máquinas do tempo<n>nem existem!"
+            "text": "Esquece isso, máquinas do tempo nem<n>existem!"
         },
         {
             "name": "Gold Ship",
-            "text": "Cara, vocês crianças não sabem<n>mesmo\no jeito certo de brincar numa<n>floresta, né?"
+            "text": "Cara, vocês crianças não sabem mesmo<n>o\njeito certo de brincar numa floresta,<n>né?"
         },
         {
             "name": "Gold Ship",
-            "text": "Pô, aposto que vocês nem sabem<n>\ncomo curtir uma boa trilha no mato!"
+            "text": "Pô, aposto que vocês nem sabem\ncomo<n>curtir uma boa trilha no mato!"
         },
         {
             "name": "Gold Ship",
@@ -213,7 +214,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Uau! Olhem debaixo daquela árvore!<n>\nVocês estão vendo a peça da<n>\nmáquina do tempo enterrada ali?"
+            "text": "Uau! Olhem debaixo daquela\nárvore!<n>Vocês estão vendo a peça\nda máquina<n>do tempo enterrada ali?"
         },
         {
             "name": "Menina A",
@@ -221,7 +222,7 @@
         },
         {
             "name": "Garoto A",
-            "text": "Hã? Pera, segura aí um segundo!<n>\nRealmente <i>tem</i> alguma coisa! Tá<n>vendo?"
+            "text": "Hã? Pera, segura aí um segundo!<n>\nRealmente <i>tem</i> alguma coisa! Tá vendo?"
         },
         {
             "name": "Menina B",
@@ -237,7 +238,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Ei, não precisa ficar todo nervosinho<n>\ncom isso. A gente vai achar o\ntesouro<n>enterrado nessa mata com\ncerteza! O<n>tesouro pirata, quero dizer!"
+            "text": "Ei, não precisa ficar todo nervosinho<n>com isso.\nA gente vai achar o tesouro<n>enterrado nessa\nmata com certeza! O<n>tesouro pirata, quero dizer!"
         },
         {
             "name": "Crianças",
@@ -249,7 +250,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, as crianças seguem a<n>\nliderança (questionável) da Gold Ship<n>em\numa grande caça ao tesouro na<n>mata."
+            "text": "Depois disso, as crianças seguem a<n>\nliderança (questionável) da Gold Ship<n>\nem uma grande caça ao tesouro na<n>mata."
         }
     ]
 }

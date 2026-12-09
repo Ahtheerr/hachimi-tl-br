@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Professora",
-            "text": "Com licença, Treinador! Gostaria\nde<n>conversar com você sobre\na prova<n>recente da Jordan..."
+            "text": "Com licença, Treinador! Gostaria de<n>conversar\ncom você sobre a prova<n>recente da Jordan..."
         },
         {
             "name": "Tosen Jordan",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Normalmente, os alunos precisam<n>continuar\nrefazendo as provas até<n>conseguirem\npassar. Quanto mais<n>tempo isso\ndemora, menos tempo<n>sobra pra treinar."
+            "text": "Normalmente, os alunos precisam<n>continuar\nrefazendo as provas até<n>conseguirem\npassar. Quanto mais tempo<n>isso\ndemora, menos tempo sobra pra<n>treinar."
         },
         {
             "name": "Monólogo",
-            "text": "Passar numa prova também traz uma<n>\nsensação de conquista, o que com<n>\ncerteza vai ter um efeito positivo no<n>\ndesenvolvimento dela como<n>corredora.",
+            "text": "Passar numa prova também traz uma<n>\nsensação de conquista, o que com<n>\ncerteza vai ter um efeito positivo no<n>\ndesenvolvimento dela como corredora.",
             "choice_data_list": [
                 "Não quer \"vencer\" essa prova?",
                 "Não quer \"vencer\" essa prova?"
@@ -54,7 +55,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan está encarando a folha<n>\nde questões em cima da carteira."
+            "text": "Tosen Jordan está encarando a folha\nde<n>questões em cima da carteira."
         },
         {
             "name": "Tosen Jordan",
@@ -83,20 +84,20 @@
             "name": "Tosen Jordan",
             "text": "É... O que é isso?",
             "choice_data_list": [
-                "Tente ler em voz alta enquanto\nfaz uma corrida leve!"
+                "Tente ler em voz alta\nenquanto faz uma corrida leve!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Entrego a ela um bloco de anotações<n>\ncom todas as fórmulas que precisa<n>\nsaber pra prova de recuperação."
+            "text": "Entrego a ela um bloco de anotações<n>\ncom todas as fórmulas que precisa\nsaber<n>pra prova de recuperação."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Enquanto corro? Nem pensar! Que<n>\nvergonha! Não vou fazer isso!"
+            "text": "Enquanto corro? Nem pensar!\nQue<n>vergonha! Não vou fazer isso!"
         },
         {
             "name": "Monólogo",
-            "text": "A ciência diz que exercícios leves<n>podem\najudar na memorização. Pra<n>uma Umamusume,\nestudar enquanto<n>corre parece perfeito.",
+            "text": "A ciência diz que exercícios leves<n>podem\najudar na memorização. Pra uma<n>Umamusume,\nestudar enquanto corre<n>parece perfeito.",
             "choice_data_list": [
                 "Então vai deixar essa prova te derrotar?",
                 "Então vai deixar essa prova te derrotar?"
@@ -112,7 +113,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Tangente! É igual! Seno\ndividido por<n>cosseno!",
+            "text": "Tangente! É igual! Seno dividido por<n>cosseno!",
             "choice_data_list": [
                 "Qual é a equação do movimento?!"
             ]
@@ -126,23 +127,23 @@
         },
         {
             "name": "Professora",
-            "text": "Muito bem, Jordan! Você passou em<n>\ntodas as provas de recuperação!"
+            "text": "Muito bem, Jordan! Você passou\nem<n>todas as provas de recuperação!"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Muito bem? Eu sei. Sou boa demais,<n>né?"
+            "text": "Muito bem? Eu sei. Sou boa demais, né?"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Bom, principalmente porque meu<n>Treinador\nme fez fazer aquele<n>exercício ridículo."
+            "text": "Bom, principalmente porque meu<n>Treinador\nme fez fazer aquele exercício<n>ridículo."
         },
         {
             "name": "Professora",
-            "text": "Ah, você recebeu dicas de estudo do<n>\nseu Treinador? Então existe algum<n>\nmétodo secreto que funciona com<n>\nvocê? Vou ter que pedir os detalhes."
+            "text": "Ah, você recebeu dicas de estudo do<n>\nseu Treinador? Então existe algum<n>\nmétodo secreto que funciona com\nvocê?<n>Vou ter que pedir os detalhes."
         },
         {
             "name": "Tosen Jordan",
-            "text": "...Sinceramente, acho que não\né uma<n>boa ideia. Copiar o\nTreinador não vai<n>pegar nada bem."
+            "text": "...Sinceramente, acho que não é uma<n>boa ideia.\nCopiar o Treinador não vai<n>pegar nada bem."
         },
         {
             "name": "Tosen Jordan",
@@ -150,19 +151,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dou uma olhada no exercício que<n>\nTosen Jordan está resolvendo.<n>Parece\nser uma demonstração<n>matemática."
+            "text": "Dou uma olhada no exercício que\nTosen<n>Jordan está resolvendo. Parece\nser uma<n>demonstração matemática."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Então n é um número ímpar, o que<n>significa\nque n é igual a 2k + 1, e<n>depois..."
+            "text": "Então n é um número ímpar, o que<n>\nsignifica que n é igual a 2k + 1, e<n>depois..."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Hmm... Tem alguma coisa errada. O<n>que\nfoi mesmo que a professora<n>disse antes..."
+            "text": "Hmm... Tem alguma coisa errada. O que<n>\nfoi mesmo que a professora disse<n>antes..."
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan pega a borracha e<n>\napaga completamente a equação que<n>\ntinha resolvido até aquele momento."
+            "text": "Tosen Jordan pega a borracha e\napaga<n>completamente a equação que\ntinha<n>resolvido até aquele momento."
         },
         {
             "name": "Tosen Jordan",
@@ -174,14 +175,14 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Porque com certeza eu tava fazendo<n>\ntudo errado. Pra que continuar se já<n>\nsei que vou levar um baita X<n>vermelho?",
+            "text": "Porque com certeza eu tava fazendo<n>\ntudo errado. Pra que continuar se já sei<n>\nque vou levar um baita X vermelho?",
             "choice_data_list": [
-                "Você deveria escrever\nmesmo que esteja errado."
+                "Você deveria escrever mesmo que esteja errado."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Como é uma demonstração, ela\nainda<n>pode ganhar pontos parciais\npelas<n>partes corretas, mesmo que\nacabe<n>chegando à resposta errada.",
+            "text": "Como é uma demonstração, ela ainda<n>pode\nganhar pontos parciais pelas<n>partes corretas,\nmesmo que acabe<n>chegando à resposta errada.",
             "choice_data_list": [
                 "Também quero que sua professora\nveja o quanto você tá se esforçando.",
                 "Também quero que sua professora\nveja o quanto você tá se esforçando."
@@ -193,7 +194,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "<i>Suspiro...</i> Você é Treinador até\no<n>último fio de cabelo mesmo.",
+            "text": "<i>Suspiro...</i> Você é Treinador até\no último<n>fio de cabelo mesmo.",
             "choice_data_list": [
                 "Como assim?"
             ]
@@ -204,30 +205,30 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan continua resolvendo<n>seus\nexercícios de prática com<n>dedicação."
+            "text": "Tosen Jordan continua resolvendo seus<n>\nexercícios de prática com dedicação."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quase passei na prova de<n>recuperação.\nVou ter que fazer de<n>novo.",
+            "text": "Quase passei na prova de recuperação.<n>\nVou ter que fazer de novo.",
             "choice_data_list": [
                 "Que pena..."
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "Mas da próxima vez eu passo, com<n>\ncerteza. Até meu professor disse<n>isso,\nporque tenho me esforçado pra<n>caramba."
+            "text": "Mas da próxima vez eu passo, com<n>\ncerteza. Até meu professor disse isso,<n>\nporque tenho me esforçado pra<n>caramba."
         },
         {
             "name": "Monólogo",
-            "text": "Tenho a impressão de que ela\nestá<n>mais motivada do que de\ncostume no<n>treino de hoje."
+            "text": "Tenho a impressão de que ela está mais<n>\nmotivada do que de costume no treino<n>de hoje."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Falando sério, você acha que\nestudar<n>é, tipo, importante?"
+            "text": "Falando sério, você acha que\nestudar é,<n>tipo, importante?"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aposto que você também não<n>consegue resolver\nessas questões.<n>Vai, fala a verdade, você\nesqueceu<n>todas essas fórmulas, né?"
+            "text": "Aposto que você também não consegue<n>\nresolver essas questões. Vai, fala a<n>verdade,\nvocê esqueceu todas essas<n>fórmulas, né?"
         },
         {
             "name": "Monólogo",
@@ -235,7 +236,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece ser matemática, mais<n>especificamente\nprobabilidade.<n>Observando melhor, envolve<n>\ncombinações, o que significa que...",
+            "text": "Parece ser matemática, mais<n>especificamente\nprobabilidade.<n>Observando melhor,\nenvolve<n>combinações, o que significa que...",
             "choice_data_list": [
                 "Ééé, qual era mesmo essa fórmula?"
             ]
@@ -246,7 +247,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "É como se todo o conhecimento<n>tivesse\nsumido da minha cabeça<n>assim que\nolhei pra questão. Eu era<n>até boa em\nmatemática quando<n>estava na escola...",
+            "text": "É como se todo o conhecimento tivesse<n>\nsumido da minha cabeça assim que\nolhei<n>pra questão. Eu era até boa em<n>\nmatemática quando estava na escola...",
             "choice_data_list": [
                 "Mas lembro que me esforcei\nbastante pra estudar."
             ]
@@ -276,7 +277,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pego um bloco de anotações e<n>escrevo o\nexercício em que ela<n>estava trabalhando.",
+            "text": "Pego um bloco de anotações e escrevo<n>o\nexercício em que ela estava<n>trabalhando.",
             "choice_data_list": [
                 "Vamos ver quem consegue resolver primeiro!"
             ]
@@ -287,11 +288,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Você já começou a resolver!<n>\nTrapaça! Nada de sair na frente!"
+            "text": "Você já começou a resolver!\nTrapaça!<n>Nada de sair na frente!"
         },
         {
             "name": "Professora",
-            "text": "Deixa eu ver se entendi... Você<n>também\nquer fazer a prova de<n>recuperação?",
+            "text": "Deixa eu ver se entendi... Você também<n>\nquer fazer a prova de recuperação?",
             "choice_data_list": [
                 "Acho que isso vai motivar bastante a Jordan!"
             ]
@@ -302,7 +303,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Quanto aos resultados... Bem,<n>digamos apenas\nque foi uma boa<n>competição para nós dois."
+            "text": "Quanto aos resultados... Bem, digamos<n>apenas\nque foi uma boa competição<n>para nós dois."
         }
     ]
 }

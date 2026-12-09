@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que ela está de olho em uma<n>máquina\nde garra cheia de pelúcias<n>de Umamusume.",
+            "text": "Percebo que ela está de olho em uma<n>máquina\nde garra cheia de pelúcias de<n>Umamusume.",
             "choice_data_list": [
                 "Você quer uma pelúcia?",
                 "Você quer uma pelúcia?"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "...Sim, deixa para lá. Vamos nos<n>\napressar para voltar e treinar."
+            "text": "...Sim, deixa para lá. Vamos nos\napressar<n>para voltar e treinar."
         },
         {
             "name": "Admire Vega",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela dá um passo à frente, mas vira\na<n>cabeça como se alguém tivesse<n>\npuxado seu cabelo. Acho que ela\nestá<n>apenas se fazendo de forte.",
+            "text": "Ela dá um passo à frente, mas vira a<n>cabeça\ncomo se alguém tivesse puxado<n>seu cabelo.\nAcho que ela está apenas se<n>fazendo de forte.",
             "choice_data_list": [
                 "Vou pegar uma para você."
             ]
@@ -48,7 +49,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não posso falhar agora de jeito<n>nenhum!"
+            "text": "Não posso falhar agora de jeito nenhum!"
         }
     ]
 }

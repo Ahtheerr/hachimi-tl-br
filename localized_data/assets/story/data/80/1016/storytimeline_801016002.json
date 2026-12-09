@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um grande grupo de estudantes está<n>\ntreinando junto, mas meus olhos<n>\ngradualmente caem sobre a figura<n>\nsolitária observando-os de longe."
+            "text": "Um grande grupo de estudantes está<n>treinando\njunto, mas meus olhos<n>gradualmente caem\nsobre a figura<n>solitária observando-os de longe."
         },
         {
             "name": "Narita Brian",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Hm, vamos fazer uma sessão\nde<n>treino em grupo com todo\nmundo que<n>ainda está por aqui..."
+            "text": "Hm, vamos fazer uma sessão de treino<n>em grupo\ncom todo mundo que ainda<n>está por aqui..."
         },
         {
             "name": "Umamusume B",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Não. Procurem outra pessoa\npara<n>suas brincadeirinhas."
+            "text": "Não. Procurem outra pessoa\npara suas<n>brincadeirinhas."
         },
         {
             "name": "Umamusume B",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Brian recusa a oferta de forma<n>\ntão ríspida que não consigo evitar\nme<n>perguntar se há um motivo para\nela<n>não querer correr com elas..."
+            "text": "Narita Brian recusa a oferta de forma<n>tão ríspida\nque não consigo evitar me<n>perguntar se há um\nmotivo para ela não<n>querer correr com elas..."
         },
         {
             "name": "Monólogo",
-            "text": "Naquele dia, no meu caminho para<n>casa\napós a escola, eu a vejo<n>correndo na pista."
+            "text": "Naquele dia, no meu caminho para casa<n>\napós a escola, eu a vejo correndo na<n>pista."
         },
         {
             "name": "Narita Brian",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Então me deixe em paz.\nVocê está<n>me distraindo.",
+            "text": "Então me deixe em paz.\nVocê está me<n>distraindo.",
             "choice_data_list": [
                 "Só não exagere.",
                 "Só não exagere.",
@@ -55,7 +56,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Então me deixe em paz.\nVocê está<n>me distraindo.",
+            "text": "Então me deixe em paz.\nVocê está me<n>distraindo.",
             "choice_data_list": [
                 "Só não exagere.",
                 "Só não exagere.",
@@ -69,7 +70,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Era só isso que veio dizer?\nPosso<n>voltar ao treino logo?",
+            "text": "Era só isso que veio dizer?\nPosso voltar<n>ao treino logo?",
             "choice_data_list": [
                 "Tome cuidado."
             ]
@@ -80,7 +81,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Brian me dispensa secamente<n>\ne continua correndo novamente."
+            "text": "Narita Brian me dispensa secamente\ne<n>continua correndo novamente."
         },
         {
             "name": "Narita Brian",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Brian sai correndo\nsem olhar<n>para trás."
+            "text": "Narita Brian sai correndo sem olhar para<n>trás."
         }
     ]
 }

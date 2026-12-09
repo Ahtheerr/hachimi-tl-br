@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
-            "text": "Desculpe por fazer você perder<n>\ntempo cuidando do meu machucado...",
+            "text": "Desculpe por fazer você perder\ntempo<n>cuidando do meu machucado...",
             "choice_data_list": [
                 "Não se preocupe com isso. Está doendo?"
             ]
@@ -13,7 +14,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Mal me machuquei. É algo tão leve<n>\nque consigo cuidar disso sozinha...",
+            "text": "Mal me machuquei. É algo tão leve\nque<n>consigo cuidar disso sozinha...",
             "choice_data_list": [
                 "Ainda quero ajudar no que puder.",
                 "Isso faz parte do trabalho de um treinador."
@@ -21,7 +22,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Mal me machuquei. É algo tão leve<n>\nque consigo cuidar disso sozinha...",
+            "text": "Mal me machuquei. É algo tão leve\nque<n>consigo cuidar disso sozinha...",
             "choice_data_list": [
                 "Ainda quero ajudar no que puder.",
                 "Isso faz parte do trabalho de um treinador."
@@ -29,7 +30,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Ora, não posso recusar uma\noferta<n>tão adorável assim."
+            "text": "Ora, não posso recusar uma\noferta tão<n>adorável assim."
         },
         {
             "name": "Super Creek",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Claro, suponho que a culpa seja<n>minha...\nEntão, me desculpe por te<n>deixar preocupado."
+            "text": "Claro, suponho que a culpa seja minha...<n>\nEntão, me desculpe por te deixar<n>preocupado."
         },
         {
             "name": "Monólogo",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek força um sorriso, mas<n>\nainda parece abatida. Enquanto cuido<n>\ndela, ela faz carinho na minha cabeça."
+            "text": "Super Creek força um sorriso, mas\nainda<n>parece abatida. Enquanto cuido\ndela,<n>ela faz carinho na minha cabeça."
         },
         {
             "name": "Super Creek",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Você costuma ser tão fofo, mas\nagora<n>está com essa expressão\nséria e<n>madura no rosto..."
+            "text": "Você costuma ser tão fofo, mas agora<n>está\ncom essa expressão séria e madura<n>no rosto..."
         },
         {
             "name": "Super Creek",
@@ -85,11 +86,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Assim que eu melhorar, vou me<n>dedicar\naos treinos com todas as<n>minhas forças."
+            "text": "Assim que eu melhorar, vou me dedicar<n>\naos treinos com todas as minhas forças."
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek sorri alegremente<n>\nenquanto cuido de seu machucado."
+            "text": "Super Creek sorri alegremente\nenquanto<n>cuido de seu machucado."
         }
     ]
 }

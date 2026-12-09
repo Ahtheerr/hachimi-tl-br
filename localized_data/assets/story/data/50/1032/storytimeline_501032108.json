@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Organizador do Fã fest",
-            "text": "Isso mesmo! É o evento principal\ndo<n>Fã Fest! Queremos que você\nparticipe<n>de qualquer jeito!"
+            "text": "Isso mesmo! É o evento principal do Fã<n>Fest!\nQueremos que você participe de<n>qualquer jeito!"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que alguns organizadores<n>estão\nandando pelo campus à<n>procura de Umamusume."
+            "text": "Parece que alguns organizadores estão<n>andando\npelo campus à procura de<n>Umamusume."
         },
         {
             "name": "Organizador do Fã fest",
-            "text": "Como a sessão de fotos funciona em<n>\nesquema de rodízio, só precisamos<n>de\numa horinha sua. E, o mais<n>importante,\nvocê poderá conhecer<n>seus fãs!"
+            "text": "Como a sessão de fotos funciona em<n>\nesquema de rodízio, só precisamos de<n>\numa horinha sua. E, o mais importante,<n>\nvocê poderá conhecer seus fãs!"
         },
         {
             "name": "Agnes Tachyon",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O organizador parece estar cheio de<n>\nexpectativas... Mas, infelizmente,<n>Agnes\nTachyon detesta, acima de<n>tudo, qualquer\ncoisa que considere<n>uma perda de tempo.",
+            "text": "O organizador parece estar cheio de<n>\nexpectativas... Mas, infelizmente, Agnes<n>\nTachyon detesta, acima de tudo,<n>qualquer\ncoisa que considere uma perda<n>de tempo.",
             "choice_data_list": [
                 "(Aposto que ela vai recusar...)"
             ]
@@ -44,19 +45,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eis que Agnes Tachyon decide<n>participar\nda sessão de fotos durante<n>o Fan Fest."
+            "text": "Eis que Agnes Tachyon decide participar<n>\nda sessão de fotos durante o Fan Fest."
         },
         {
             "name": "Monólogo",
-            "text": "Assim que o organizador vai embora,<n>\npergunto a ela, por curiosidade, por<n>que\naceitou participar da sessão de<n>fotos."
+            "text": "Assim que o organizador vai embora,<n>\npergunto a ela, por curiosidade, por que<n>\naceitou participar da sessão de fotos."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ultimamente, tenho ficado cada vez<n>mais\ncuriosa sobre os poderes que<n>surgem de\nfatores como<n>\"entusiasmo\" e \"paixão\"."
+            "text": "Ultimamente, tenho ficado cada vez<n>mais\ncuriosa sobre os poderes que<n>surgem de\nfatores como \"entusiasmo\" e<n>\"paixão\"."
         },
         {
             "name": "Monólogo",
-            "text": "É surpreendente que Agnes Tachyon,<n>\ntão apaixonada pela ciência,<n>demonstre\ntanto interesse por<n>questões emocionais.",
+            "text": "É surpreendente que Agnes Tachyon,<n>\ntão apaixonada pela ciência, demonstre<n>\ntanto interesse por questões<n>emocionais.",
             "choice_data_list": [
                 "Bom, isso é novo"
             ]
@@ -67,7 +68,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "O grau de esforço muscular depende<n>tanto\nde fatores psicológicos quanto<n>fisiológicos.\nJá foi comprovado que o<n>desempenho motor\nestá ligado ao<n>nível de atividade do córtex\ncerebral e<n>do sistema nervoso central!"
+            "text": "O grau de esforço muscular depende<n>tanto\nde fatores psicológicos quanto<n>fisiológicos.\nJá foi comprovado que o<n>desempenho\nmotor está ligado ao nível<n>de atividade do\ncórtex cerebral e do<n>sistema nervoso central!"
         },
         {
             "name": "Agnes Tachyon",
@@ -75,11 +76,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "O efeito que a torcida de uma multidão<n>\nexerce sobre uma pessoa depende<n>de vários\nfatores psicológicos. No<n>caso de mulheres\nhumanas<n>adolescentes, essa relação tem<n>\nsignificância estatística comprovada,<n>mas..."
+            "text": "O efeito que a torcida de uma multidão<n>\nexerce sobre uma pessoa depende de<n>vários\nfatores psicológicos. No caso de<n>mulheres\nhumanas adolescentes, essa<n>relação tem\nsignificância estatística<n>comprovada, mas..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Será que podemos chegar à mesma<n>\nconclusão no caso das<n>Umamusume...?\nEsse é o objetivo<n>deste estudo.",
+            "text": "Será que podemos chegar à mesma<n>\nconclusão no caso das Umamusume...?<n>\nEsse é o objetivo deste estudo.",
             "choice_data_list": [
                 "(Sobre o que ela está falando?)"
             ]
@@ -114,7 +115,7 @@
         },
         {
             "name": "Fan B",
-            "text": "Não acredito que estou vendo você<n>\npessoalmente! Você é demais!"
+            "text": "Não acredito que estou vendo\nvocê<n>pessoalmente! Você é demais!"
         },
         {
             "name": "Agnes Tachyon",
@@ -125,11 +126,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo sabendo que ela está<n>fazendo isso\npor causa da pesquisa,<n>fico sem palavras\ndiante dessa cena<n>tão diferente do habitual."
+            "text": "Mesmo sabendo que ela está fazendo<n>isso\npor causa da pesquisa, fico sem<n>palavras\ndiante dessa cena tão diferente<n>do habitual."
         },
         {
             "name": "Monólogo",
-            "text": "Por fim, a sessão de fotos chega ao<n>fim."
+            "text": "Por fim, a sessão de fotos chega ao fim."
         },
         {
             "name": "Agnes Tachyon",
@@ -144,61 +145,61 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Um grande aumento na respiração e<n>nos\nbatimentos cardíacos, pupilas<n>dilatadas...\nTodos apresentaram<n>essas reações,\nembora em<n>intensidades diferentes."
+            "text": "Um grande aumento na respiração e nos<n>\nbatimentos cardíacos, pupilas<n>dilatadas...\nTodos apresentaram essas<n>reações,\nembora em intensidades<n>diferentes."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Acredito que me vejam como algum<n>tipo de\nrecompensa. Heh,<n>simplesmente fascinante.\nQuero<n>descobrir o que mais vem por aí."
+            "text": "Acredito que me vejam como algum tipo<n>de\nrecompensa. Heh, simplesmente<n>fascinante.\nQuero descobrir o que mais<n>vem por aí."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Sim, sim. Muito bom. O número das<n>\nminhas cobaias aumentou. Pode-se<n>\ndizer que é o fruto do nosso trabalho!",
+            "text": "Sim, sim. Muito bom. O número das<n>\nminhas cobaias aumentou. Pode-se\ndizer<n>que é o fruto do nosso trabalho!",
             "choice_data_list": [
                 "..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Como ela consegue ser sempre tão<n>\nfiel a si mesma... Fico sem palavras."
+            "text": "Como ela consegue ser sempre tão\nfiel a<n>si mesma... Fico sem palavras."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hmm? Pode ficar tranquilo, você<n>\nainda é minha cobaia número um."
+            "text": "Hmm? Pode ficar tranquilo, você\nainda<n>é minha cobaia número um."
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que ela está dizendo\nisso<n>para me tranquilizar."
+            "text": "Percebo que ela está dizendo\nisso para<n>me tranquilizar."
         },
         {
             "name": "Monólogo",
-            "text": "De qualquer forma, os<n>acontecimentos\ndeste Fan Fest<n>parecem ter\nestimulado bastante<n>Agnes Tachyon."
+            "text": "De qualquer forma, os acontecimentos<n>\ndeste Fan Fest parecem ter\nestimulado<n>bastante Agnes Tachyon."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "<i>Ufa...</i> Foi mais cansativo\ndo que eu<n>imaginava!",
+            "text": "<i>Ufa...</i> Foi mais cansativo do que eu<n>imaginava!",
             "choice_data_list": [
                 "Você parecia estar se divertindo."
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Foi essa a impressão que passei?<n>Acho\nque não consegui me conter<n>diante da\npossibilidade de encontrar<n>mais cobaias."
+            "text": "Foi essa a impressão que passei? Acho<n>\nque não consegui me conter diante da<n>\npossibilidade de encontrar mais cobaias."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Além disso, é uma oportunidade<n>raríssima de\nobservar de perto<n>pessoas demonstrando\nreações<n>emocionais tão intensas!"
+            "text": "Além disso, é uma oportunidade<n>raríssima\nde observar de perto pessoas<n>demonstrando\nreações emocionais tão<n>intensas!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ao me verem, a respiração e os<n>batimentos\ncardíacos delas pareciam<n>oscilar\nvisivelmente, evidenciando<n>uma estimulação\ndo sistema nervoso<n>dopaminérgico."
+            "text": "Ao me verem, a respiração e os<n>batimentos\ncardíacos delas pareciam<n>oscilar\nvisivelmente, evidenciando uma<n>estimulação\ndo sistema nervoso<n>dopaminérgico."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Sendo assim, quanto mais corridas\neu<n>vencer, mais seus sistemas de<n>\nrecompensa serão estimulados.<n>Nesse\nritmo, talvez chegue o dia em<n>que só\nde me verem, elas comecem a<n>chorar."
+            "text": "Sendo assim, quanto mais corridas eu<n>vencer,\nmais seus sistemas de<n>recompensa serão\nestimulados. Nesse<n>ritmo, talvez chegue o dia\nem que só de<n>me verem, elas comecem a chorar."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hehehehe... Minha nossa, como\nesse<n>conceito de fandom é intrigante.",
+            "text": "Hehehehe... Minha nossa, como esse<n>\nconceito de fandom é intrigante.",
             "choice_data_list": [
                 "...Mas como você se sentiu\ndurante a sessão de fotos?",
                 "...Mas como você se sentiu\ndurante a sessão de fotos?"
@@ -210,7 +211,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Foi... em termos subjetivos e em<n>todos\nos sentidos da palavra...<n>efervescente."
+            "text": "Foi... em termos subjetivos e em todos<n>\nos sentidos da palavra... efervescente."
         },
         {
             "name": "Agnes Tachyon",
@@ -218,7 +219,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Embora não tenha sido da maneira<n>\nque eu imaginava, parece que\nela<n>encontrou seu próprio jeito\nde<n>aproveitar a sessão de fotos."
+            "text": "Embora não tenha sido da maneira que<n>eu\nimaginava, parece que ela encontrou<n>seu\npróprio jeito de aproveitar a sessão<n>de fotos."
         },
         {
             "name": "Monólogo",
@@ -226,7 +227,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hehehehe! Agora me lembrei! \"E se<n>\nvocê olhar por muito tempo para um<n>\nabismo, o abismo também olhará<n>\npara dentro de você\", ou algo assim.",
+            "text": "Hehehehe! Agora me lembrei! \"E se\nvocê<n>olhar por muito tempo para um\nabismo,<n>o abismo também olhará\npara dentro de<n>você\", ou algo assim.",
             "choice_data_list": [
                 "Que significa?",
                 "Que significa?"
@@ -238,15 +239,15 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Talvez chegue o dia em que eu<n>\ntambém me emocione a ponto de<n>\nchorar só de ouvir os gritos da<n>torcida."
+            "text": "Talvez chegue o dia em que eu\ntambém<n>me emocione a ponto de\nchorar só de<n>ouvir os gritos da torcida."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Mas, se esse fenômeno estiver<n>diretamente\nrelacionado a uma<n>melhora na velocidade,\nentão estou<n>disposta a pagar esse preço."
+            "text": "Mas, se esse fenômeno estiver<n>diretamente\nrelacionado a uma melhora<n>na velocidade,\nentão estou disposta a<n>pagar esse preço."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que este Fã Fest foi\numa<n>experiência especialmente<n>\nestimulante para Agnes Tachyon."
+            "text": "Parece que este Fã Fest foi uma<n>experiência\nespecialmente estimulante<n>para Agnes Tachyon."
         }
     ]
 }

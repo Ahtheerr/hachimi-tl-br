@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Gold Ship",
@@ -13,14 +14,14 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Se eles tiverem a audácia de\nrealizar<n>o Satsuki Sho no seu mês\nde novo,<n>eu estarei aqui por você!",
+            "text": "Se eles tiverem a audácia de\nrealizar o<n>Satsuki Sho no seu mês\nde novo, eu<n>estarei aqui por você!",
             "choice_data_list": [
                 "...Hein?"
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "Estes punhos vão arder com a<n>mesma\nfúria pelo seu bem no ano<n>que vem!"
+            "text": "Estes punhos vão arder com a mesma<n>\nfúria pelo seu bem no ano que vem!"
         },
         {
             "name": "Gold Ship",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela sai em disparada antes que eu<n>possa\ninformá-la que apenas<n>corredoras no ano\nclassic podem<n>participar do Satsuki Sho..."
+            "text": "Ela sai em disparada antes que eu possa<n>\ninformá-la que apenas corredoras no<n>ano\nclassic podem participar do Satsuki<n>Sho..."
         }
     ]
 }

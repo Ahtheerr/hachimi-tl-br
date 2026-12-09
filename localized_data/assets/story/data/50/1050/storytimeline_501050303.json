@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -9,7 +10,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Nem um pouco. Aliás, essa\nnão é<n>hora de ficar cansada."
+            "text": "Nem um pouco. Aliás, essa\nnão é hora<n>de ficar cansada."
         },
         {
             "name": "Narita Taishin",
@@ -20,7 +21,7 @@
             "text": "Vamos, vambora."
         },
         {
-            "text": "Sua expressão tranquila não muda,<n>mas\npercebo que seus passos estão<n>muito\nmais confiantes do que antes<n>da corrida."
+            "text": "Sua expressão tranquila não muda, mas<n>\npercebo que seus passos estão muito<n>\nmais confiantes do que antes da corrida."
         },
         {
             "name": "Narita Taishin",
@@ -31,24 +32,24 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Tem algum problema com isso\nou<n>quer levar outro chute?",
+            "text": "Tem algum problema com isso\nou quer<n>levar outro chute?",
             "choice_data_list": [
                 "Não, nenhum..."
             ]
         },
         {
-            "text": "Ainda sinto o impacto do chute que<n>\nela me deu antes da corrida, então<n>\nbalanço a cabeça apressadamente."
+            "text": "Ainda sinto o impacto do chute que\nela<n>me deu antes da corrida, então\nbalanço<n>a cabeça apressadamente."
         },
         {
-            "text": "Se ela estivesse falando sério,\ntenho<n>certeza de que poderia ter\nme<n>mandado para o hospital. Então,<n>\nimagino que tenha pegado leve..."
-        },
-        {
-            "name": "Narita Taishin",
-            "text": "Enfim, sobre minha próxima corrida...<n>\nOu melhor, acho que isso tem mais a<n>\nver com meus planos para o futuro."
+            "text": "Se ela estivesse falando sério, tenho<n>certeza de\nque poderia ter me mandado<n>para o hospital.\nEntão, imagino que<n>tenha pegado leve..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Quero tentar conquistar a\nTríplice<n>Coroa Clássica.",
+            "text": "Enfim, sobre minha próxima corrida...<n>\nOu melhor, acho que isso tem mais a\nver<n>com meus planos para o futuro."
+        },
+        {
+            "name": "Narita Taishin",
+            "text": "Quero tentar conquistar\na Tríplice<n>Coroa Clássica.",
             "choice_data_list": [
                 "...!"
             ],
@@ -58,11 +59,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Se quero calar a boca de todos\nque<n>duvidam de mim, não posso\nparticipar<n>de qualquer corrida."
+            "text": "Se quero calar a boca de todos que<n>duvidam de\nmim, não posso participar<n>de qualquer corrida."
         },
         {
             "name": "Narita Taishin",
-            "text": "Minha única opção é vencer a Satsuki<n>\nSho, a Derby Japonesa e a Kikuka<n>\nSho, onde apenas as melhores\nse<n>reúnem pra disputar a vitória.",
+            "text": "Minha única opção é vencer a Satsuki<n>Sho, a\nDerby Japonesa e a Kikuka Sho,<n>onde apenas\nas melhores se reúnem pra<n>disputar a vitória.",
             "color_text_info_list": [
                 "Satsuki Sho",
                 "Derby Japonesa",
@@ -78,7 +79,7 @@
             ]
         },
         {
-            "text": "No entanto, ainda falta bastante para<n>a\nSatsuki Sho. Seria melhor<n>inscrevê-la\nem algumas corridas<n>juniores\npara que ganhe mais<n>experiência.",
+            "text": "No entanto, ainda falta bastante\npara a<n>Satsuki Sho. Seria melhor\ninscrevê-la em<n>algumas corridas juniores\npara que<n>ganhe mais experiência.",
             "color_text_info_list": [
                 "juniores"
             ]
@@ -98,13 +99,13 @@
             ]
         },
         {
-            "text": "Assim como a Satsuki Sho, a Hopeful<n>\nStakes é uma corrida de 2.000 metros<n>\nrealizada no Hipódromo de<n>Nakayama.",
+            "text": "Assim como a Satsuki Sho, a Hopeful<n>\nStakes é uma corrida de 2.000 metros<n>\nrealizada no Hipódromo de Nakayama.",
             "color_text_info_list": [
                 "Hopeful Stakes"
             ]
         },
         {
-            "text": "Explico a ela que seria uma boa<n>\noportunidade para sentir como\nserá<n>uma competição de verdade."
+            "text": "Explico a ela que seria uma boa<n>\noportunidade para sentir como\nserá uma<n>competição de verdade."
         },
         {
             "name": "Narita Taishin",
@@ -119,7 +120,7 @@
             ]
         },
         {
-            "text": "Assim, definimos a Hopeful Stakes<n>\ncomo nosso próximo objetivo!"
+            "text": "Assim, definimos a Hopeful Stakes\ncomo<n>nosso próximo objetivo!"
         }
     ]
 }

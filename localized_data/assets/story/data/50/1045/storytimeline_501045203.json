@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Expectador A",
-            "text": "Meu Deus, chegou! A Arima\ndeste<n>ano está incrível! As três\ngrandes<n>estrelas vão correr!",
+            "text": "Meu Deus, chegou! A Arima deste ano<n>está\nincrível! As três grandes estrelas<n>vão correr!",
             "color_text_info_list": [
                 "Arima"
             ]
@@ -13,7 +14,7 @@
         },
         {
             "name": "Host A",
-            "text": "Primeiro, temos a campeã não<n>coroada\ndo ano das Clássicas! Como<n>corredora\nregional, ela não participou<n>da Tríplice\nCoroa, mas seu poder é<n>inegável!"
+            "text": "Primeiro, temos a campeã não coroada<n>\ndo ano das Clássicas! Como corredora<n>\nregional, ela não participou da Tríplice<n>\nCoroa, mas seu poder é inegável!"
         },
         {
             "name": "Host A",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Host A",
-            "text": "Em seguida, temos a campeã<n>absoluta\nda categoria sênior. A<n>pequena gigante\nbranca, com tantas<n>vitórias em G1!",
+            "text": "Em seguida, temos a campeã absoluta<n>\nda categoria sênior. A pequena gigante<n>\nbranca, com tantas vitórias em G1!",
             "color_text_info_list": [
                 "G1"
             ]
@@ -39,7 +40,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Isso aí! Hora de mostrar a todo<n>\nmundo do que essa garota de Osaka<n>\né capaz! Vou acabar com todas elas!"
+            "text": "Isso aí! Hora de mostrar a todo\nmundo<n>do que essa garota de Osaka\né capaz!<n>Vou acabar com todas elas!"
         },
         {
             "name": "Host A",
@@ -55,7 +56,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Cê não tá levando isso a sério! É<n>isso.\nCabô. Podem encerrar o show,<n>pessoal!"
+            "text": "Cê não tá levando isso a sério! É isso.<n>\nCabô. Podem encerrar o show, pessoal!"
         },
         {
             "name": "Super Creek",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Obrigada. Até a Tamtam estava<n>preocupada\ncomigo e com toda a<n>minha jornada até aqui."
+            "text": "Obrigada. Até a Tamtam estava<n>preocupada\ncomigo e com toda a minha<n>jornada até aqui."
         },
         {
             "name": "Super Creek",
-            "text": "Vou retribuir esse carinho dando\no<n>meu melhor na corrida! ♪"
+            "text": "Vou retribuir esse carinho dando\no meu<n>melhor na corrida! ♪"
         }
     ]
 }

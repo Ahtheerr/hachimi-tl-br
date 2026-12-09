@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Tenno Sho de Outono, a\nJapan Cup<n>e a Arima Kinen."
+            "text": "A Tenno Sho de Outono, a\nJapan Cup e<n>a Arima Kinen."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen conseguiu vencer<n>as três. E\no que vem depois é uma<n>chuva de presentes."
+            "text": "Mejiro McQueen conseguiu vencer as<n>três. E\no que vem depois é uma chuva de<n>presentes."
         },
         {
             "name": "Mejiro McQueen",
@@ -33,11 +34,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Foi graças à sua ajuda que consegui<n>\nvencer as duas Tenno Sho no mesmo<n>\nano, um feito inédito para a família<n>Mejiro,\nalém da Tríplice Coroa de<n>Outono Sênior."
+            "text": "Foi graças à sua ajuda que consegui<n>\nvencer as duas Tenno Sho no mesmo<n>ano,\num feito inédito para a família<n>Mejiro,\nalém da Tríplice Coroa de<n>Outono Sênior."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Por tudo isso, sou imensamente<n>\ngrata. Muito, muito obrigada..."
+            "text": "Por tudo isso, sou imensamente\ngrata.<n>Muito, muito obrigada..."
         },
         {
             "name": "Monólogo",
@@ -56,11 +57,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Satono. Não, você não está<n>\natrapalhando. Em que podemos<n>ajudar?"
+            "text": "Satono. Não, você não está<n>\natrapalhando. Em que podemos ajudar?"
         },
         {
             "name": "Satono Diamond",
-            "text": "Vim parabenizar vocês. Parabéns\npela<n>Tríplice Coroa de Outono Sênior!"
+            "text": "Vim parabenizar vocês. Parabéns pela<n>\nTríplice Coroa de Outono Sênior!"
         },
         {
             "name": "Mejiro McQueen",
@@ -72,22 +73,22 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Foi o maior pacote que recebemos:<n>\numa máquina de pegar pelúcias<n>\ndourada, cheia de bonequinhos meus.",
+            "text": "Foi o maior pacote que recebemos:\numa<n>máquina de pegar pelúcias\ndourada,<n>cheia de bonequinhos meus.",
             "choice_data_list": [
                 "(E também foi o presente <i>mais pesado</i>!)"
             ]
         },
         {
             "name": "Satono Diamond",
-            "text": "Não, só isso não basta! Por isso\nvim<n>falar com você pessoalmente."
+            "text": "Não, só isso não basta! Por isso\nvim falar<n>com você pessoalmente."
         },
         {
             "name": "Satono Diamond",
-            "text": "Você é realmente incrível, McQueen.<n>\nLembrei disso quando a vi correr<n>outro dia."
+            "text": "Você é realmente incrível, McQueen.<n>\nLembrei disso quando a vi correr outro<n>dia."
         },
         {
             "name": "Satono Diamond",
-            "text": "Você se tornou um exemplo\nainda<n>mais brilhante para todas\nnós. Nunca<n>estive tão feliz."
+            "text": "Você se tornou um exemplo ainda mais<n>\nbrilhante para todas nós. Nunca estive<n>tão feliz."
         },
         {
             "name": "Satono Diamond",
@@ -119,19 +120,19 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Estou ansiosa para competir com<n>você. O\ndesafio que representa vai<n>me impulsionar\na alcançar patamares<n>ainda mais altos."
+            "text": "Estou ansiosa para competir com você.<n>O\ndesafio que representa vai me<n>impulsionar\na alcançar patamares ainda<n>mais altos."
         },
         {
             "name": "Satono Diamond",
-            "text": "Está bem. Sei que um dia vou<n>conseguir!"
+            "text": "Está bem. Sei que um dia vou conseguir!"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen já conquistou<n>muitas\ncoisas, mas não pretende<n>parar por aí. Seu\ncoração dispara de<n>expectativa diante da\npossibilidade de<n>ganhar uma nova rival."
+            "text": "Mejiro McQueen já conquistou muitas<n>\ncoisas, mas não pretende parar por aí.<n>Seu\ncoração dispara de expectativa<n>diante da\npossibilidade de ganhar uma<n>nova rival."
         },
         {
             "name": "Satono Diamond",
-            "text": "A propósito, está gostando da<n>\nmáquina de pegar pelúcias?"
+            "text": "A propósito, está gostando da\nmáquina<n>de pegar pelúcias?"
         },
         {
             "name": "Mejiro McQueen",
@@ -139,7 +140,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Hmm? Como você já sabia o que<n>havia dentro\nda caixa, presumi que já<n>tivesse jogado."
+            "text": "Hmm? Como você já sabia o que havia<n>dentro\nda caixa, presumi que já tivesse<n>jogado."
         },
         {
             "name": "Mejiro McQueen",
@@ -147,7 +148,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "E-eu certamente pretendo pegar<n>\ntodas as pelúcias algum dia!",
+            "text": "E-eu certamente pretendo pegar\ntodas<n>as pelúcias algum dia!",
             "choice_data_list": [
                 "(Deu mole.)",
                 "(Deu mole.)"
@@ -155,7 +156,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen se tornou campeã<n>da\nTríplice Coroa de Outono Sênior. Só<n>o\ntempo dirá o que ela conquistará a<n>seguir!"
+            "text": "Mejiro McQueen se tornou campeã da<n>\nTríplice Coroa de Outono Sênior. Só o<n>\ntempo dirá o que ela conquistará a<n>seguir!"
         }
     ]
 }

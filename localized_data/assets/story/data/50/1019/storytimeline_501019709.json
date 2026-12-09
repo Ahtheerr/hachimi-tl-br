@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Digital",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "Did you see the girl who took first?!<n>\nMmm-mmm! The way she gleamed<n>\nwhen she crossed the finish line!"
+            "text": "Did you see the girl who took first?!<n>\nMmm-mmm! The way she gleamed\nwhen<n>she crossed the finish line!"
         },
         {
             "name": "Agnes Digital",
-            "text": "<i>Sigh...</i> Amazing. That there\nis<n>maxed-out divinity.",
+            "text": "<i>Sigh...</i> Amazing. That there\nis maxed-out<n>divinity.",
             "choice_data_list": [
                 "Congrats on placing!",
                 "Next time, I want <i>you</i> taking first!",
@@ -19,7 +20,7 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "<i>Sigh...</i> Amazing. That there\nis<n>maxed-out divinity.",
+            "text": "<i>Sigh...</i> Amazing. That there\nis maxed-out<n>divinity.",
             "choice_data_list": [
                 "Congrats on placing!",
                 "Next time, I want <i>you</i> taking first!",
@@ -32,7 +33,7 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "But whatever I achieved is thanks\nto<n>the Umamusume! They're\nthe reason<n>why I push myself."
+            "text": "But whatever I achieved is thanks\nto the<n>Umamusume! They're\nthe reason why I<n>push myself."
         },
         {
             "name": "Agnes Digital",
@@ -48,11 +49,11 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "I guess I didn't have the\nheart to be<n>first today..."
+            "text": "I guess I didn't have the heart to be first<n>today..."
         },
         {
             "name": "Agnes Digital",
-            "text": "I need to get my act together and<n>\nwork harder to do my oshis proud!"
+            "text": "I need to get my act together and\nwork<n>harder to do my oshis proud!"
         }
     ]
 }

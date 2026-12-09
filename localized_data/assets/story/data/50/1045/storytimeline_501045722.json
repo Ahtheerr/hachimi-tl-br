@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hehe! Você é uma alma tão gentil.<n>Estou bem."
+            "text": "Hehe! Você é uma alma tão gentil. Estou<n>bem."
         },
         {
             "name": "Super Creek",
-            "text": "Estou com uma leve dor de cabeça,<n>\nmas tenho certeza de que vou\nficar<n>novinha em folha rapidinho."
+            "text": "Estou com uma leve dor de cabeça,\nmas<n>tenho certeza de que vou\nficar novinha<n>em folha rapidinho."
         },
         {
             "name": "Super Creek",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar do que diz, ela parece estar<n>sentindo\ndor. É melhor eu ficar de<n>olho nela."
+            "text": "Apesar do que diz, ela parece estar<n>\nsentindo dor. É melhor eu ficar de olho<n>nela."
         }
     ]
 }

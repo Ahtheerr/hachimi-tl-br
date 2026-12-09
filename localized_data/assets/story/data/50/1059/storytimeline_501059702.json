@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "I'm making my way home with<n>\nMejiro Dober after checking out the<n>\nstores around the station when..."
+            "text": "I'm making my way home with\nMejiro<n>Dober after checking out the\nstores<n>around the station when..."
         },
         {
             "name": "Girl A",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Girl's Father",
-            "text": "All right, but we're only\nstaying for a<n>little while."
+            "text": "All right, but we're only staying for a<n>little while."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Huh. I didn't know there\nwas a<n>festival today.",
+            "text": "Huh. I didn't know there was a festival<n>today.",
             "choice_data_list": [
                 "Would you like to go take a look?"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "What?! N-no... I never said I wanted<n>to!",
+            "text": "What?! N-no... I never said I wanted to!",
             "choice_data_list": [
                 "Well, <i>I'd</i> like to check it out, so let's go.",
                 "Well, <i>I'd</i> like to check it out, so let's go."
@@ -29,7 +30,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "No, it's all right. I just didn't\nknow it<n>was happening.",
+            "text": "No, it's all right. I just didn't\nknow it was<n>happening.",
             "choice_data_list": [
                 "Well, <i>I'd</i> like to check it out, so let's go.",
                 "Well, <i>I'd</i> like to check it out, so let's go."
@@ -65,7 +66,7 @@
         },
         {
             "name": "Dober's Father",
-            "text": "I'm here on a business trip. I was<n>\njust on my way to see you, Berry!"
+            "text": "I'm here on a business trip. I was\njust on<n>my way to see you, Berry!"
         },
         {
             "name": "Mejiro Dober",
@@ -77,11 +78,11 @@
         },
         {
             "name": "Dober's Father",
-            "text": "You must be her trainer. Thank you<n>for\nalways taking care of my<n>daughter.\nI've heard so much about<n>you."
+            "text": "You must be her trainer. Thank you\nfor<n>always taking care of my daughter.\nI've<n>heard so much about you."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I-it's not like I talk about you\nall the<n>time! I just keep him\nupdated on how<n>things are going."
+            "text": "I-it's not like I talk about you all the<n>time! I just\nkeep him updated on how<n>things are going."
         },
         {
             "name": "Mejiro Dober",
@@ -89,11 +90,11 @@
         },
         {
             "name": "Dober's Father",
-            "text": "Dober says she really appreciates all<n>\nyou do for her. Keep up the good<n>work!"
+            "text": "Dober says she really appreciates all\nyou<n>do for her. Keep up the good work!"
         },
         {
             "name": "Dober's Father",
-            "text": "Dober says she really appreciates all<n>\nyou do for her. Keep up the good<n>work!"
+            "text": "Dober says she really appreciates all\nyou<n>do for her. Keep up the good work!"
         },
         {
             "name": "Mejiro Dober",
@@ -101,15 +102,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Stop being such a busybody,\nDad! I<n>can thank her myself."
+            "text": "Stop being such a busybody,\nDad! I can<n>thank her myself."
         },
         {
             "name": "Dober's Father",
-            "text": "A festival, eh? Brings back<n>\nmemories... I remember taking\nyou to<n>one when you were little."
+            "text": "A festival, eh? Brings back\nmemories... I<n>remember taking\nyou to one when you<n>were little."
         },
         {
             "name": "Dober's Father",
-            "text": "A festival, eh? Brings back<n>\nmemories... I remember taking\nyou to<n>one when you were little."
+            "text": "A festival, eh? Brings back\nmemories... I<n>remember taking\nyou to one when you<n>were little."
         },
         {
             "name": "Mejiro Dober",
@@ -117,11 +118,11 @@
         },
         {
             "name": "Dober's Father",
-            "text": "At the very end of the festival,\nthey<n>sent up the fireworks, and\nyou<n>reacted in the sweetest way."
+            "text": "At the very end of the festival, they sent<n>up the\nfireworks, and you reacted in the<n>sweetest way."
         },
         {
             "name": "Young Dober",
-            "text": "Wow! Look at all the shooting\nstars! I<n>have to hurry and make\na wish<n>before they're gone!"
+            "text": "Wow! Look at all the shooting stars! I<n>have to\nhurry and make a wish before<n>they're gone!"
         },
         {
             "name": "Dober's Father",
@@ -129,11 +130,11 @@
         },
         {
             "name": "Young Dober",
-            "text": "What?! No way, they're definitely<n>shooting\nstars! They're gonna make<n>my wish come true!"
+            "text": "What?! No way, they're definitely<n>shooting\nstars! They're gonna make my<n>wish come true!"
         },
         {
             "name": "Young Dober",
-            "text": "Star light, star bright, I wish to become<n>a\nbig, strong racer who can win any<n>race!"
+            "text": "Star light, star bright, I wish to become\na<n>big, strong racer who can win any race!"
         },
         {
             "name": "Dober's Father",
@@ -152,11 +153,11 @@
         },
         {
             "name": "Dober's Father",
-            "text": "Haha. I'm just glad you're doing<n>\nwell. Ever since you started<n>\ncompeting, I've been worried you've<n>\nbeen pushing yourself too hard."
+            "text": "Haha. I'm just glad you're doing well.<n>Ever\nsince you started competing, I've<n>been worried\nyou've been pushing<n>yourself too hard."
         },
         {
             "name": "Dober's Father",
-            "text": "Haha. I'm just glad you're doing<n>\nwell. Ever since you started<n>\ncompeting, I've been worried you've<n>\nbeen pushing yourself too hard."
+            "text": "Haha. I'm just glad you're doing well.<n>Ever\nsince you started competing, I've<n>been worried\nyou've been pushing<n>yourself too hard."
         },
         {
             "name": "Dober's Father",
@@ -164,15 +165,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Dad! How many times do I have to<n>tell\nyou to stop... Ugh, never mind.<n>Bye, Dad."
+            "text": "Dad! How many times do I have to tell<n>\nyou to stop... Ugh, never mind. Bye,<n>Dad."
         },
         {
             "name": "Mejiro Dober",
-            "text": "<i>Sigh.</i> I thought I'd grown after\nI<n>started competing seriously..."
+            "text": "<i>Sigh.</i> I thought I'd grown after\nI started<n>competing seriously..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "But if I'm still making him worry, it<n>\nmust mean I have a long way to go.",
+            "text": "But if I'm still making him worry, it\nmust<n>mean I have a long way to go.",
             "choice_data_list": [
                 "Hey, no need to get down about that."
             ]
@@ -209,11 +210,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I don't need you giving me a pep\ntalk!<n>I'm going to win all my races\nand<n>make a name for myself!"
+            "text": "I don't need you giving me a pep talk!<n>I'm going\nto win all my races and make a<n>name for myself!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "...You're right. Instead of sitting<n>\naround and being sad about\nit, I need<n>to do something."
+            "text": "...You're right. Instead of sitting around<n>and\nbeing sad about it, I need to do<n>something."
         },
         {
             "name": "Mejiro Dober",
@@ -225,11 +226,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's determination<n>\ngleams brilliantly in her intense gaze."
+            "text": "Mejiro Dober's determination\ngleams<n>brilliantly in her intense gaze."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's determination<n>\ngleams brilliantly in her intense gaze."
+            "text": "Mejiro Dober's determination\ngleams<n>brilliantly in her intense gaze."
         },
         {
             "name": "Mejiro Dober",
@@ -241,7 +242,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "...How can you know? You're not<n>him.",
+            "text": "...How can you know? You're not him.",
             "choice_data_list": [
                 "I could tell how important you are to him.",
                 "I could tell how important you are to him."
@@ -253,11 +254,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Oh... Then you get how I feel, right? It<n>\nhurts because I know how much he<n>loves me. I\ndon't want to make him<n>worried all the time."
+            "text": "Oh... Then you get how I feel, right? It<n>hurts\nbecause I know how much he loves<n>me. I\ndon't want to make him worried all<n>the time."
         },
         {
             "name": "Mejiro Dober",
-            "text": "<i>Sigh.</i> Maybe if I grow stronger,\nhe'll<n>see I can stand on my own."
+            "text": "<i>Sigh.</i> Maybe if I grow stronger,\nhe'll see I<n>can stand on my own."
         },
         {
             "name": "Mejiro Dober",
@@ -265,11 +266,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Though she acts annoyed at\nher<n>father, her drive to grow\nas a racer is<n>sincere and firm."
+            "text": "Though she acts annoyed at her father,<n>her\ndrive to grow as a racer is sincere<n>and firm."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's determination<n>\ngleams brilliantly in her intense gaze."
+            "text": "Mejiro Dober's determination\ngleams<n>brilliantly in her intense gaze."
         }
     ]
 }

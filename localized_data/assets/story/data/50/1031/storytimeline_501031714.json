@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I rush Ines Fujin to the infirmary as<n>\nshe's suffered an injury during<n>training."
+            "text": "I rush Ines Fujin to the infirmary as\nshe's<n>suffered an injury during training."
         },
         {
             "name": "Ines Fujin",
-            "text": "Sorry, I kind of messed up there.<n>Guess\nI won't be making my shift<n>today..."
+            "text": "Sorry, I kind of messed up there. Guess\nI<n>won't be making my shift today..."
         },
         {
             "name": "Ines Fujin",
-            "text": "But I really don't want\nto skip out on<n>training..."
+            "text": "But I really don't want to skip out on<n>training..."
         },
         {
             "name": "Ines Fujin",
-            "text": "Hey, um, I think I can grit my teeth<n>\nthrough the pain, so can we have<n>\njust a light training session?",
+            "text": "Hey, um, I think I can grit my teeth<n>through the\npain, so can we have just a<n>light training session?",
             "choice_data_list": [
                 "You should rest for now.",
                 "Okay, let's do what we can."
@@ -21,14 +22,14 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Ngh... I guess that's for the\nbest. It'd<n>be a real problem\nif this injury got<n>any worse..."
+            "text": "Ngh... I guess that's for the best. It'd be<n>a\nreal problem if this injury got any<n>worse..."
         },
         {
             "name": "Ines Fujin",
-            "text": "Okay, I get it. I'll rest up today so I<n>\ncan recover as soon as possible..."
+            "text": "Okay, I get it. I'll rest up today so\nI can<n>recover as soon as possible..."
         },
         {
-            "text": "Disappointed, Ines Fujin\nreturns to<n>her dorm."
+            "text": "Disappointed, Ines Fujin returns to her<n>dorm."
         },
         {
             "name": "Ines Fujin",
@@ -40,18 +41,18 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Ugh... I barely even put any\nweight on<n>it and it's killing me..."
+            "text": "Ugh... I barely even put any\nweight on it<n>and it's killing me..."
         },
         {
             "name": "Ines Fujin",
-            "text": "We just started training,\nand I'm<n>already done...",
+            "text": "We just started training, and I'm already<n>done...",
             "choice_data_list": [
                 "Maybe it's best if you keep\nthe moving to a minimum."
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Yeah, maybe... Okay, I'll\njust take it<n>easy today."
+            "text": "Yeah, maybe... Okay, I'll just take it<n>easy today."
         },
         {
             "text": "Frustrated, Ines Fujin returns to her<n>dorm."
@@ -62,14 +63,14 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Phew. I think I can handle\nthis level of<n>exercise."
+            "text": "Phew. I think I can handle this level of<n>exercise."
         },
         {
             "name": "Ines Fujin",
-            "text": "If I keep this up until my injury\nheals,<n>I won't have to worry\nabout getting<n>rusty. What a relief!"
+            "text": "If I keep this up until my injury heals, I<n>won't\nhave to worry about getting rusty.<n>What a relief!"
         },
         {
-            "text": "While monitoring her injury, Ines<n>Fujin\ncompletes a light training<n>session."
+            "text": "While monitoring her injury, Ines Fujin<n>\ncompletes a light training session."
         }
     ]
 }

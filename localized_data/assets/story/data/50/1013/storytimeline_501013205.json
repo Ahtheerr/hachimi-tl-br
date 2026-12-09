@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Está chovendo desde o início da<n>manhã. A\npista está em péssimas<n>condições, mas..."
+            "text": "Está chovendo desde o início da manhã.<n>A\npista está em péssimas condições,<n>mas..."
         },
         {
             "name": "Mejiro McQueen",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Nem as condições da pista nem os<n>\nolhares atentos do público vão me<n>abalar."
+            "text": "Nem as condições da pista nem os<n>olhares\natentos do público vão me<n>abalar."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Todo o esforço que dedicamos a<n>\nisso... Toda a experiência que adquiri<n>\ncompetindo contra minhas rivais..."
+            "text": "Todo o esforço que dedicamos a\nisso...<n>Toda a experiência que adquiri<n>\ncompetindo contra minhas rivais..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Tudo isso me dá forças e\nme<n>impulsiona para a frente."
+            "text": "Tudo isso me dá forças e me\nimpulsiona<n>para a frente."
         },
         {
             "name": "Mejiro McQueen",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A determinação que brota nos olhos<n>\nde Mejiro McQueen começa a\nbrilhar<n>como uma chama ardente!",
+            "text": "A determinação que brota nos\nolhos de<n>Mejiro McQueen começa\na brilhar como<n>uma chama ardente!",
             "choice_data_list": [
                 "Estou ansioso pela sua vitória!",
                 "Estou ansioso pela sua vitória!"
@@ -46,7 +47,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Corresponderei às suas expectativas<n>\ncom toda a minha força e<n>determinação."
+            "text": "Corresponderei às suas expectativas<n>\ncom toda a minha força e determinação."
         }
     ]
 }

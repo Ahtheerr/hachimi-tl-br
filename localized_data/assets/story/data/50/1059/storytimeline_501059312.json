@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,25 +15,25 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "I came here to deliver good news!<n>\nThe thing is, because of how well\nyou<n>did during your classic year..."
+            "text": "I came here to deliver good news!\nThe<n>thing is, because of how well\nyou did<n>during your classic year..."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "The URA has selected you as the<n>\nclassic-year Goddess!<n>Congratulations!",
+            "text": "The URA has selected you as the<n>\nclassic-year Goddess! Congratulations!",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "The title of Goddess is awarded to<n>those\nwho run in races like the<n>Hanshin J.F.,\nTriple Tiara, and Queen<n>Elizabeth II Cup.",
+            "text": "The title of Goddess is awarded to those<n>\nwho run in races like the Hanshin J.F.,<n>\nTriple Tiara, and Queen Elizabeth II<n>Cup.",
             "color_text_info_list": [
                 "Queen Elizabeth II Cup"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "The accolade is awarded to one racer<n>in\neach year: junior, classic, and<n>senior.\nIt's a huge honor for Mejiro<n>Dober\nto be selected to represent her<n>year!",
+            "text": "The accolade is awarded to one racer\nin<n>each year: junior, classic, and senior.\nIt's<n>a huge honor for Mejiro Dober\nto be<n>selected to represent her year!",
             "color_text_info_list": [
                 "junior"
             ]
@@ -50,7 +51,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Congratulations! ♪ The award<n>ceremony\nis going to be held in a few<n>days, so\ndon't forget to prepare a<n>speech!"
+            "text": "Congratulations! ♪ The award ceremony<n>\nis going to be held in a few days, so<n>\ndon't forget to prepare a speech!"
         },
         {
             "name": "Mejiro Dober",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Announcer",
-            "text": "Now, let's hear a word from this<n>year's\nclassic-year Goddess, Mejiro<n>Dober!"
+            "text": "Now, let's hear a word from this year's<n>\nclassic-year Goddess, Mejiro Dober!"
         },
         {
             "name": "Monólogo",
@@ -92,19 +93,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I'd like to express my sincere<n>\ngratitude for being chosen as the<n>\nrecipient of such a magnificent award."
+            "text": "I'd like to express my sincere\ngratitude<n>for being chosen as the\nrecipient of such<n>a magnificent award."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Moving forward, I hope my<n>performance\ncontinues to live up to<n>this achievement..."
+            "text": "Moving forward, I hope my performance<n>\ncontinues to live up to this<n>achievement..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "And I'll do my best so I can stand on<n>this\nstage once again during my<n>senior year."
+            "text": "And I'll do my best so I can stand on this<n>\nstage once again during my senior year."
         },
         {
             "name": "Monólogo",
-            "text": "The hall erupts with renewed<n>applause and\nadmiring murmurs at<n>Mejiro Dober's words."
+            "text": "The hall erupts with renewed applause<n>and\nadmiring murmurs at Mejiro Dober's<n>words."
         },
         {
             "name": "Mejiro Dober",
@@ -115,15 +116,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I-I wasn't trying to be cool!\nI just<n>wanted to make my\ndetermination<n>clear to everyone..."
+            "text": "I-I wasn't trying to be cool! I just wanted<n>to\nmake my determination clear to<n>everyone..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "C-cool?! Me?! I was just trying to<n>make\nmy determination clear to<n>everyone! Oh..."
-        },
-        {
-            "name": "Mejiro Dober",
-            "text": "But still..."
+            "text": "C-cool?! Me?! I was just trying to make<n>\nmy determination clear to everyone!<n>Oh..."
         },
         {
             "name": "Mejiro Dober",
@@ -131,19 +128,23 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I can't exactly take those words<n>back...\nJust help me make them come<n>true, okay?"
+            "text": "But still..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I can't take them back, so I have\nto<n>make those words a reality\nnow.<n>Let's do our best, Trainer."
+            "text": "I can't exactly take those words back...<n>\nJust help me make them come true,<n>okay?"
+        },
+        {
+            "name": "Mejiro Dober",
+            "text": "I can't take them back, so I have to<n>make those\nwords a reality now. Let's do<n>our best, Trainer."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's growth is evident to<n>everyone\nas the award ceremony<n>comes to an end!"
+            "text": "Mejiro Dober's growth is evident to<n>everyone\nas the award ceremony comes<n>to an end!"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's growth is evident to<n>everyone\nas the award ceremony<n>comes to an end!"
+            "text": "Mejiro Dober's growth is evident to<n>everyone\nas the award ceremony comes<n>to an end!"
         }
     ]
 }

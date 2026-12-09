@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Matikanefukukitaru corre até mim<n>\ncom um enorme sorriso no rosto!"
+            "text": "Matikanefukukitaru corre até mim\ncom<n>um enorme sorriso no rosto!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Chegou a hora da adivinhação<n>reversa! O\ngrande momento<n>finalmente chegou, Treinador!",
+            "text": "Chegou a hora da adivinhação reversa!<n>O\ngrande momento finalmente chegou,<n>Treinador!",
             "choice_data_list": [
                 "O que é adivinhação reversa?"
             ]
@@ -17,7 +18,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Quero que <i>você</i> preveja o meu<n>futuro."
+            "text": "Quero que <i>você</i> preveja o meu futuro."
         },
         {
             "name": "Matikanefukukitaru",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Prever o futuro não faz parte das<n>\nminhas habilidades, mas, antes que<n>\neu consiga dizer qualquer coisa..."
+            "text": "Prever o futuro não faz parte das\nminhas<n>habilidades, mas, antes que\neu consiga<n>dizer qualquer coisa..."
         },
         {
             "name": "Manhattan Cafe",
@@ -48,11 +49,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Sempre tão enigmática e misteriosa...<n>\nVocê continua caminhando na<n>fronteira\nentre este mundo e o outro<n>até agora?"
+            "text": "Sempre tão enigmática e misteriosa...<n>\nVocê continua caminhando na fronteira<n>\nentre este mundo e o outro até agora?"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "E você acabou de dizer que teve uma<n>visão?\nE essa visão era sobre o meu<n>futuro?"
+            "text": "E você acabou de dizer que teve uma<n>\nvisão? E essa visão era sobre o meu<n>futuro?"
         },
         {
             "name": "Manhattan Cafe",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Você apareceu no meu sonho ontem<n>à noite..."
+            "text": "Você apareceu no meu sonho ontem à<n>noite..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Então, o que você viu? Com certeza<n>um\nsonho de alguém tão misteriosa<n>quanto\nvocê deve conter alguma pista<n>para mim."
+            "text": "Então, o que você viu? Com certeza um<n>\nsonho de alguém tão misteriosa quanto<n>\nvocê deve conter alguma pista para<n>mim."
         },
         {
             "name": "Matikanefukukitaru",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Bom, estávamos no\ntreino de hoje...<n>e você...",
+            "text": "Bom, estávamos no treino de hoje... e<n>você...",
             "choice_data_list": [
                 "Espera um pouco!",
                 "Espera um pouco!"
@@ -88,7 +89,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tenho um péssimo pressentimento<n>\nquanto a isso. Chamo Manhattan<n>Cafe\nde lado para conversar em<n>particular."
+            "text": "Tenho um péssimo pressentimento<n>\nquanto a isso. Chamo Manhattan Cafe<n>\nde lado para conversar em particular."
         },
         {
             "name": "Manhattan Cafe",
@@ -104,11 +105,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ei! Treinadooor. Cafeeee. Vocês não<n>podem\nficar escondendo os detalhes<n>de mim."
+            "text": "Ei! Treinadooor. Cafeeee. Vocês não<n>podem\nficar escondendo os detalhes de<n>mim."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Me contem! O que aconteceu comigo<n>no sonho?",
+            "text": "Me contem! O que aconteceu comigo no<n>sonho?",
             "choice_data_list": [
                 "Você chegou em último.",
                 "Você atropelou a concorrência."
@@ -116,23 +117,23 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "C-como é que é?! Isso é verdade,<n>Cafe?!"
+            "text": "C-como é que é?! Isso é verdade, Cafe?!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eu cheguei em último?! Tipo, nem\ntive<n>a menor chance?! Nem uma\nchance<n>do... do... chupacabra?!"
+            "text": "Eu cheguei em último?! Tipo, nem\ntive a<n>menor chance?! Nem uma\nchance do...<n>do... chupacabra?!"
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Sim... você foi encurralada por uma<n>\nsombra negra... Ela a alcançou por<n>trás..."
+            "text": "Sim... você foi encurralada por uma<n>\nsombra negra... Ela a alcançou por trás..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Nããão pode ser! Mas, considerando<n>\nque foi um <i>sonho seu</i>, deve\nhaver<n>alguma verdade nisso..."
+            "text": "Nããão pode ser! Mas, considerando que<n>foi um\n<i>sonho seu</i>, deve haver alguma<n>verdade nisso..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Se o chupacabra me pegar, acabou<n>para mim..."
+            "text": "Se o chupacabra me pegar, acabou para<n>mim..."
         },
         {
             "name": "Monólogo",
@@ -144,11 +145,11 @@
         },
         {
             "name": "Leading Racer",
-            "text": "H-hã?! Fukukitaru?! Por que\nvocê<n>está tão desesperada..."
+            "text": "H-hã?! Fukukitaru?! Por que\nvocê está<n>tão desesperada..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "É melhor correr rápido, ou o<n>\nchupacabra também vai pegar você!<n>\nAquele monstro sugador de sangue!"
+            "text": "É melhor correr rápido, ou o\nchupacabra<n>também vai pegar você!\nAquele monstro<n>sugador de sangue!"
         },
         {
             "name": "Corredora na Liderança",
@@ -156,11 +157,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela começa a pressionar a corredora<n>\nque está na liderança. Parece que sua<n>\nansiedade acabou lhe dando um<n>impulso."
+            "text": "Ela começa a pressionar a corredora\nque<n>está na liderança. Parece que sua<n>\nansiedade acabou lhe dando um<n>impulso."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eu venci?! E não só isso, ainda\ndeixei<n>todo mundo comendo poeira?!"
+            "text": "Eu venci?! E não só isso, ainda deixei<n>\ntodo mundo comendo poeira?!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -172,11 +173,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eia! Vamos puxar essa vitória para<n>cá!"
+            "text": "Eia! Vamos puxar essa vitória para cá!"
         },
         {
             "name": "Monólogo",
-            "text": "Acabei mentindo para ela, mas a fé<n>\ninabalável de Matikanefukukitaru\nno<n>presságio lhe dá forças para<n>\nconquistar uma vitória esmagadora."
+            "text": "Acabei mentindo para ela, mas a fé<n>inabalável\nde Matikanefukukitaru no<n>presságio lhe dá\nforças para conquistar<n>uma vitória esmagadora."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Cheguem mais e tentem a sorte no<n>\nnosso sorteio de Ano-Novo! O grande<n>\nprêmio deste ano é uma viagem pra<n>\numa fonte termal para duas pessoas!",
+            "text": "Cheguem mais e tentem a sorte no<n>nosso sorteio\nde Ano-Novo! O grande<n>prêmio deste ano é uma\nviagem pra uma<n>fonte termal para duas pessoas!",
             "color_text_info_list": [
                 "hot spring vacation"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Quem ganhar o primeiro prêmio leva<n>um\nhambúrguer de cenoura especial!<n>O segundo\nprêmio é um cesto cheio<n>de cenouras! E quem\nganhar o<n>terceiro prêmio leva uma cenoura!"
+            "text": "Quem ganhar o primeiro prêmio leva um<n>\nhambúrguer de cenoura especial! O<n>segundo\nprêmio é um cesto cheio de<n>cenouras! E quem\nganhar o terceiro<n>prêmio leva uma cenoura!"
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Não percam essa oportunidade!<n>Peguem\num bilhete e girem a roleta<n>pra concorrer!"
+            "text": "Não percam essa oportunidade! Peguem<n>\num bilhete e girem a roleta pra<n>concorrer!"
         },
         {
             "name": "Tosen Jordan",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Que estranho, tenho certeza de\nque<n>tinha um bilhete no meu\nbolso... Será<n>que tá na bolsa?"
+            "text": "Que estranho, tenho certeza de que<n>tinha um\nbilhete no meu bolso... Será<n>que tá na bolsa?"
         },
         {
             "name": "Monólogo",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah! Tá na capinha do celular! Comprei<n>\numa nova pro Ano-Novo! Só coloquei<n>o\nbilhete entre a capinha e o celular<n>e—UAAH!"
+            "text": "Ah! Tá na capinha do celular! Comprei<n>uma\nnova pro Ano-Novo! Só coloquei o<n>bilhete\nentre a capinha e o celular<n>e—UAAH!"
         },
         {
             "name": "Monólogo",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Caramba! Temos uma vencedora do<n>\ngrande prêmio! Venha pegar seu<n>cupom\npra viagem às fontes termais!<n>Parabéns!"
+            "text": "Caramba! Temos uma vencedora do<n>\ngrande prêmio! Venha pegar seu cupom<n>\npra viagem às fontes termais! Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -110,7 +111,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Caraca! Isso é incrível, Treinador!<n>\nVocê ganhou o grande prêmio!",
+            "text": "Caraca! Isso é incrível, Treinador!\nVocê<n>ganhou o grande prêmio!",
             "choice_data_list": [
                 "Pelo visto, valeu a pena tirar o bilhete!",
                 "Pelo visto, valeu a pena tirar o bilhete!"
@@ -124,7 +125,7 @@
             "name": "Tosen Jordan",
             "text": "Meu celular... quebrou...",
             "choice_data_list": [
-                "Foi pelo grande prêmio!\nQue troca maravilhosa!"
+                "Foi pelo grande prêmio! Que troca maravilhosa!"
             ]
         },
         {
@@ -133,7 +134,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "É um cupom pra uma viagem às<n>fontes termais,\nné? Hehe, quem será<n>que eu devia levar...",
+            "text": "É um cupom pra uma viagem às fontes<n>termais,\nné? Hehe, quem será que eu<n>devia levar...",
             "choice_data_list": [
                 "Você tem várias amizades pra escolher.",
                 "Você tem várias amizades pra escolher."
@@ -141,7 +142,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Né?! Como vou escolher só uma<n>pessoa?\nQuero ir com todo mundo,<n>mas tô sem grana!"
+            "text": "Né?! Como vou escolher só uma pessoa?<n>\nQuero ir com todo mundo, mas tô sem<n>grana!"
         },
         {
             "name": "Tosen Jordan",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "...Parece que ainda falta um tempão<n>\npra ele vencer. Acho que vou\npensar<n>com calma em quem levar.",
+            "text": "...Parece que ainda falta um tempão\npra<n>ele vencer. Acho que vou\npensar com<n>calma em quem levar.",
             "choice_data_list": [
                 "Bom, espero que você se divirta quando for!"
             ]
@@ -172,7 +173,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Você é muito burro também. Devia<n>estar\ntentando se candidatar agora<n>mesmo."
+            "text": "Você é muito burro também. Devia estar<n>\ntentando se candidatar agora mesmo."
         },
         {
             "name": "Tosen Jordan",
@@ -180,7 +181,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Temos mais uma vencedora do<n>primeiro\nprêmio! Parabéns! Você<n>ganhou um\nhambúrguer de cenoura<n>especial!"
+            "text": "Temos mais uma vencedora do primeiro<n>\nprêmio! Parabéns! Você ganhou um<n>\nhambúrguer de cenoura especial!"
         },
         {
             "name": "Monólogo",
@@ -203,7 +204,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "É mesmo? Que bom saber!\nAqui está<n>seu prêmio!"
+            "text": "É mesmo? Que bom saber! Aqui está seu<n>prêmio!"
         },
         {
             "name": "Tosen Jordan",
@@ -219,15 +220,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Odeio quando você faz essa\ncara...<n>Como se estivesse me\ntratando que<n>nem criancinha. Aff..."
+            "text": "Odeio quando você faz essa cara...<n>Como se\nestivesse me tratando que nem<n>criancinha. Aff..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela diz isso, mas sua cauda está<n>erguida e\nbalançando rapidinho.<n>Parece que ela ficou\nmuito feliz por<n>ganhar o primeiro prêmio."
+            "text": "Ela diz isso, mas sua cauda está erguida<n>e\nbalançando rapidinho. Parece que ela<n>ficou\nmuito feliz por ganhar o primeiro<n>prêmio."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Temos uma vencedora do segundo<n>\nprêmio! Hoje é seu dia de sorte!<n>Você\nvai levar um cesto cheio de<n>cenouras!"
+            "text": "Temos uma vencedora do segundo<n>\nprêmio! Hoje é seu dia de sorte! Você<n>\nvai levar um cesto cheio de cenouras!"
         },
         {
             "name": "Monólogo",
@@ -253,7 +254,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quem eu devia chamar?! A City, claro.<n>\nE a Palmer e a Helios, as de sempre!<n>\nAh, também devia chamar a Tickezo."
+            "text": "Quem eu devia chamar?! A City, claro.\nE<n>a Palmer e a Helios, as de sempre!\nAh,<n>também devia chamar a Tickezo."
         },
         {
             "name": "Tosen Jordan",
@@ -276,7 +277,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela coloca uma única cenoura\nna<n>palma da minha mão."
+            "text": "Ela coloca uma única cenoura\nna palma<n>da minha mão."
         },
         {
             "name": "Tosen Jordan",
@@ -288,7 +289,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Olha só! Você ganhou o terceiro<n>\nprêmio! Aqui está sua cenoura!"
+            "text": "Olha só! Você ganhou o terceiro\nprêmio!<n>Aqui está sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -301,12 +302,12 @@
             "name": "Tosen Jordan",
             "text": "Uma única cenoura...",
             "choice_data_list": [
-                "Não é lá essas coisas,\nmas... já é alguma coisa."
+                "Não é lá essas coisas, mas... já é alguma coisa."
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "Tanto faz. Se eu tivesse\ntentado,<n>provavelmente não\nteria ganhado<n>nada, então..."
+            "text": "Tanto faz. Se eu tivesse tentado,<n>\nprovavelmente não teria ganhado nada,<n>então..."
         },
         {
             "name": "Funcionário do Sorteio",
@@ -328,7 +329,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Haha, meu deus, cada um tá\nde um<n>tamanho diferente. Poxa,\npelo menos<n>faz tudo igualzinho.",
+            "text": "Haha, meu deus, cada um tá de um<n>tamanho\ndiferente. Poxa, pelo menos<n>faz tudo igualzinho.",
             "choice_data_list": [
                 "...Eu dei o meu melhor.",
                 "...Eu dei o meu melhor."
@@ -362,11 +363,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Deixa pra lá. Será que consigo<n>\nconsertar meu celular?"
+            "text": "Deixa pra lá. Será que consigo\nconsertar<n>meu celular?"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Acho que tinha algum\nseguro ou<n>coisa assim...",
+            "text": "Acho que tinha algum seguro ou coisa<n>assim...",
             "choice_data_list": [
                 "Vou com você."
             ]

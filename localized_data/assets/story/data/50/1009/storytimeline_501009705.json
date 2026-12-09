@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet e eu estamos voltando<n>\ndepois de um dia fora, quando, de<n>repente..."
+            "text": "Daiwa Scarlet e eu estamos voltando<n>depois\nde um dia fora, quando, de<n>repente..."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Chuva?! Só pode estar de<n>brincadeira!",
+            "text": "Chuva?! Só pode estar de brincadeira!",
             "choice_data_list": [
                 "Corre!",
                 "Corre!"
@@ -14,11 +15,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Corremos para nos abrigar\ndebaixo<n>de uma árvore próxima."
+            "text": "Corremos para nos abrigar\ndebaixo de<n>uma árvore próxima."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Argh, sério?! Eu sei que estava<n>\nnublado hoje, mas a previsão\ndisse<n>que não ia chover!"
+            "text": "Argh, sério?! Eu sei que estava nublado<n>\nhoje, mas a previsão disse que não ia<n>chover!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -47,19 +48,19 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hehe, isso está ficando bem<n>divertido!"
+            "text": "Hehe, isso está ficando bem divertido!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Abre o olho aí atrás! Se não se<n>\napressar, vou deixar você para trás!"
+            "text": "Abre o olho aí atrás! Se não se\napressar,<n>vou deixar você para trás!"
         },
         {
             "name": "Monólogo",
-            "text": "Corremos todo o caminho de volta<n>até a\nacademia. Daiwa Scarlet parece<n>bem feliz."
+            "text": "Corremos todo o caminho de volta até a<n>\nacademia. Daiwa Scarlet parece bem<n>feliz."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você tem razão. Não posso me dar ao<n>luxo de\npegar um resfriado. Espero<n>que pare logo..."
+            "text": "Você tem razão. Não posso me dar ao<n>luxo de\npegar um resfriado. Espero que<n>pare logo..."
         },
         {
             "name": "Daiwa Scarlet",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Para sua sorte, não tenho mais\nnada<n>para fazer, então posso muito\nbem<n>ouvir. Hehe, acho que essa\nchuva foi<n>uma bênção disfarçada!"
+            "text": "Para sua sorte, não tenho mais nada<n>para fazer,\nentão posso muito bem<n>ouvir. Hehe, acho\nque essa chuva foi<n>uma bênção disfarçada!"
         },
         {
             "name": "Monólogo",
@@ -79,7 +80,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela ouve com total atenção\naté a<n>chuva diminuir."
+            "text": "Ela ouve com total atenção até a chuva<n>diminuir."
         }
     ]
 }

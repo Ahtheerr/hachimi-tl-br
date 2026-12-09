@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Satono Diamond se machuca\ndurante<n>o treino, então eu a levo\nàs pressas<n>para a enfermaria."
+            "text": "Satono Diamond se machuca durante o<n>treino,\nentão eu a levo às pressas para a<n>enfermaria."
         },
         {
             "name": "Satono Diamond",
@@ -17,15 +18,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Mas... se eu apenas descansar,<n>meus\nsonhos ficarão cada vez mais<n>distantes."
+            "text": "Mas... se eu apenas descansar, meus<n>\nsonhos ficarão cada vez mais distantes."
         },
         {
             "name": "Satono Diamond",
-            "text": "Descansar pode muito bem ser\na<n>melhor opção... mas eu quero\nsuperar<n>isso e crescer ainda mais!"
+            "text": "Descansar pode muito bem ser a melhor<n>opção...\nmas eu quero superar isso e<n>crescer ainda mais!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Tenho certeza de que posso\nsuperar<n>a dor... Você me deixaria\ncontinuar<n>treinando, por favor?",
+            "text": "Tenho certeza de que posso\nsuperar a<n>dor... Você me deixaria\ncontinuar<n>treinando, por favor?",
             "choice_data_list": [
                 "Não posso deixar você se forçar demais.",
                 "...Tudo bem. Eu confio em você.",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Tenho certeza de que posso\nsuperar<n>a dor... Você me deixaria\ncontinuar<n>treinando, por favor?",
+            "text": "Tenho certeza de que posso\nsuperar a<n>dor... Você me deixaria\ncontinuar<n>treinando, por favor?",
             "choice_data_list": [
                 "Não posso deixar você se forçar demais.",
                 "...Tudo bem. Eu confio em você.",
@@ -43,7 +44,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Mas... enquanto eu fico sentada<n>descansando,\ntodas as outras estão<n>lá fora melhorando.",
+            "text": "Mas... enquanto eu fico sentada<n>descansando,\ntodas as outras estão lá<n>fora melhorando.",
             "choice_data_list": [
                 "Você ainda pode vencê-las.",
                 "Você ainda pode vencê-las."
@@ -59,7 +60,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após receber atendimento médico,<n>\nSatono Diamond volta para o<n>\ndormitório com um olhar<n>decepcionado."
+            "text": "Após receber atendimento médico,<n>\nSatono Diamond volta para o<n>\ndormitório com um olhar decepcionado."
         },
         {
             "name": "Satono Diamond",
@@ -67,7 +68,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "(Eu ficarei bem. Eu\nconsigo aguentar<n>isso...)"
+            "text": "(Eu ficarei bem. Eu consigo aguentar<n>isso...)"
         },
         {
             "name": "Satono Diamond",
@@ -87,15 +88,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de colocar muito esforço\nnela,<n>a lesão dela acaba\ndemorando<n>bastante para cicatrizar."
+            "text": "Depois de colocar muito esforço nela, a<n>lesão\ndela acaba demorando bastante<n>para cicatrizar."
         },
         {
             "name": "Satono Diamond",
-            "text": "(Acho que posso aguentar esse nível<n>de dor!)"
+            "text": "(Acho que posso aguentar esse nível de<n>dor!)"
         },
         {
             "name": "Satono Diamond",
-            "text": "(Apenas um passo de cada\nvez. Não<n>se esforce demais!)"
+            "text": "(Apenas um passo de cada\nvez. Não se<n>esforce demais!)"
         },
         {
             "name": "Satono Diamond",
@@ -103,11 +104,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "<i>Arf... Arf...</i> Hehe, eu\nconsegui! Não<n>cedi à dor!"
+            "text": "<i>Arf... Arf...</i> Hehe, eu consegui! Não cedi<n>à dor!"
         },
         {
             "name": "Monólogo",
-            "text": "Mantendo atenção total em suas<n>lesões,\nSatono Diamond consegue<n>terminar seu\ntreino com uma<n>autodisciplina surpreendente."
+            "text": "Mantendo atenção total em suas lesões,<n>\nSatono Diamond consegue terminar seu<n>\ntreino com uma autodisciplina<n>surpreendente."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Eu cumprimento Air Groove quando<n>ela retorna\nde sua impressionante<n>atuação na Oka Sho."
+            "text": "Eu cumprimento Air Groove quando ela<n>retorna\nde sua impressionante atuação<n>na Oka Sho."
         },
         {
             "name": "Air Groove",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Vamos voltar. Quero revisar a\ncorrida<n>de hoje e começar a traçar<n>\nestratégias para a Japanese Oaks.",
+            "text": "Vamos voltar. Quero revisar a\ncorrida de<n>hoje e começar a traçar\nestratégias para<n>a Japanese Oaks.",
             "choice_data_list": [
                 "Pode deixar!",
                 "Pode deixar!"
@@ -34,7 +35,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Japanese Oaks está chegando<n>\nrápido. Não podemos nos dar ao luxo<n>\nde descansar sobre nossos louros!"
+            "text": "A Japanese Oaks está chegando\nrápido.<n>Não podemos nos dar ao luxo\nde<n>descansar sobre nossos louros!"
         }
     ]
 }

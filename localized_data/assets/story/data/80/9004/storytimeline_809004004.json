@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Treinadora Kiryuin",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Certo! Não posso ficar assim para<n>sempre! Eu\ntenho que fazer algo,<n>senão nada vai mudar!"
+            "text": "Certo! Não posso ficar assim para<n>sempre! Eu\ntenho que fazer algo, senão<n>nada vai mudar!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ah, com uma saudação, claro. \"Olá,<n>Treinador\n<username>. Bom<n>trabalho lá—\"",
+            "text": "Ah, com uma saudação, claro. \"Olá,<n>\nTreinador <username>. Bom trabalho<n>lá—\"",
             "choice_data_list": [
                 "Olá, Treinadora Kiryuin!"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "O-o quê?! Treinador<n><username>?!",
+            "text": "O-o quê?! Treinador <username>?!",
             "choice_data_list": [
                 "Estava me procurando?",
                 "Estava me procurando?"
@@ -37,11 +38,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "N-na verdade... Bem, eu\nestava<n>apenas pensando..."
+            "text": "N-na verdade... Bem, eu\nestava apenas<n>pensando..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "V-você por acaso teria algum<n>interesse\nem ir ao karaokê, por<n>ventura?!",
+            "text": "V-você por acaso teria algum interesse<n>\nem ir ao karaokê, por ventura?!",
             "choice_data_list": [
                 "Teria, por ventura!",
                 "Na verdade não..."
@@ -57,7 +58,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A sugestão dela é um pouco<n>\nrepentina, mas eu aceito ir ao<n>\nkaraokê com a Treinadora Kiryuin."
+            "text": "A sugestão dela é um pouco repentina,<n>mas eu\naceito ir ao karaokê com a<n>Treinadora Kiryuin."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Sinceramente... eu nem consigo<n>lembrar há\nquantos anos foi a última<n>vez que eu fui."
+            "text": "Sinceramente... eu nem consigo lembrar<n>há\nquantos anos foi a última vez que eu<n>fui."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Esqueci completamente como isso<n>funciona.\nTemos que ligar para a<n>recepção para\npedir as músicas<n>usando este telefone?",
+            "text": "Esqueci completamente como isso<n>funciona.\nTemos que ligar para a<n>recepção para\npedir as músicas usando<n>este telefone?",
             "choice_data_list": [
                 "Na verdade, você usa o tablet ali..."
             ]
@@ -95,7 +96,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Desculpe por te convidar\nassim tão<n>de repente!",
+            "text": "Desculpe por te convidar assim tão de<n>repente!",
             "choice_data_list": [
                 "Aconteceu alguma coisa?"
             ]
@@ -118,11 +119,11 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Que loucura. Eu e meu treinador<n>\nvamos ao fliperama o tempo\ntodo nos<n>meus dias de folga!"
+            "text": "Que loucura. Eu e meu treinador vamos<n>ao\nfliperama o tempo todo nos meus<n>dias de folga!"
         },
         {
             "name": "Umamusume A",
-            "text": "Minha treinadora adora jogar<n>\nvideogame. Ela é muiiiito boa neles.<n>\nEla até me ajudou a melhorar!"
+            "text": "Minha treinadora adora jogar<n>videogame. Ela é\nmuiiiito boa neles. Ela<n>até me ajudou a melhorar!"
         },
         {
             "name": "Happy Meek",
@@ -134,34 +135,34 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Tenho vergonha de dizer isso,\nmas...<n>eu não tenho nenhum hobby."
+            "text": "Tenho vergonha de dizer isso,\nmas... eu<n>não tenho nenhum hobby."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Eu gosto de ler manuais de<n>treinadores,\najustar regimes de treino<n>e analisar dados.\nMas essas coisas<n>não contam como hobbies..."
+            "text": "Eu gosto de ler manuais de treinadores,<n>\najustar regimes de treino e analisar<n>dados.\nMas essas coisas não contam<n>como hobbies..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Então não há nada que eu possa<n>\nfazer para me divertir com a Meek!"
+            "text": "Então não há nada que eu possa\nfazer<n>para me divertir com a Meek!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Mas não quero que ela esteja<n>\nsempre entediada por causa disso!",
+            "text": "Mas não quero que ela esteja\nsempre<n>entediada por causa disso!",
             "choice_data_list": [
                 "Então foi por isso que você teve a ideia do\nkaraokê?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Sim... lembrei da minha mãe me<n>\nlevando quando eu era bem pequena."
+            "text": "Sim... lembrei da minha mãe me\nlevando<n>quando eu era bem pequena."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Aquela foi a última vez que fui,\nmas<n>pensei que, se começasse a\nir mais,<n>poderia chamar de hobby!"
+            "text": "Aquela foi a última vez que fui,\nmas<n>pensei que, se começasse a ir\nmais,<n>poderia chamar de hobby!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Parece que nunca faço nada além de<n>\nestudar... Foi assim que passei minha<n>vida\nestudantil inteira, e mesmo<n>agora, eu..."
+            "text": "Parece que nunca faço nada além de<n>\nestudar... Foi assim que passei minha<n>vida\nestudantil inteira, e mesmo agora,<n>eu..."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -176,7 +177,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Se estiver tudo bem para\nvocê, eu<n>vou primeiro!"
+            "text": "Se estiver tudo bem para você, eu vou<n>primeiro!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -184,11 +185,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Kiryuin pode só conhecer músicas<n>infantis,\nmas a voz dela é<n>inegavelmente algo belo."
+            "text": "A Kiryuin pode só conhecer músicas<n>infantis,\nmas a voz dela é inegavelmente<n>algo belo."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "<i>Cof, cof...</i> Nossa, acho que posso<n>estar\nperdendo a voz de tanto cantar.<n>Haha..."
+            "text": "<i>Cof, cof...</i> Nossa, acho que posso estar<n>\nperdendo a voz de tanto cantar. Haha..."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -203,11 +204,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Er, Treinador <username>...\nSe<n>você não se importasse..."
+            "text": "Er, Treinador <username>...\nSe você<n>não se importasse..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Você me acompanharia no meu novo<n>\n\"hobby\" de novo em algum<n>momento?"
+            "text": "Você me acompanharia no meu novo<n>\n\"hobby\" de novo em algum momento?"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -226,7 +227,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Treinadora Kiryuin parece\nestar<n>muito animada enquanto<n>\nconversamos no caminho de volta."
+            "text": "A Treinadora Kiryuin parece\nestar muito<n>animada enquanto\nconversamos no<n>caminho de volta."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -234,7 +235,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Desculpe por lançar uma pergunta<n>\ntão estranha em você do nada..."
+            "text": "Desculpe por lançar uma pergunta\ntão<n>estranha em você do nada..."
         },
         {
             "name": "Treinadora Kiryuin",

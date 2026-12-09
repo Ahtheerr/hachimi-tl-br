@@ -1,15 +1,16 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
-            "text": "Ufa! Foi divertido! Eu tava\nvoando<n>pela pista dessa vez!",
+            "text": "Ufa! Foi divertido! Eu tava\nvoando pela<n>pista dessa vez!",
             "choice_data_list": [
                 "Você acabou de correr numa corrida bem\nprestigiosa. Como você está se sentindo?"
             ]
         },
         {
             "name": "Haru Urara",
-            "text": "Hmmm... Não sei. Corridas<n>pris-ti-gio-sas\ndeviam dar uma<n>sensação diferente?"
+            "text": "Hmmm... Não sei. Corridas<n>pris-ti-gio-sas\ndeviam dar uma sensação<n>diferente?"
         },
         {
             "name": "Haru Urara",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não importa a corrida, a Haru Urara é<n>\nsempre a mesma. Eu diria que esse é<n>\num dos pontos fortes dela, exceto<n>que..."
+            "text": "Não importa a corrida, a Haru Urara é<n>\nsempre a mesma. Eu diria que esse é um<n>\ndos pontos fortes dela, exceto que..."
         },
         {
             "name": "Monólogo",
-            "text": "Ficar um pouco nervosa pode na<n>\nverdade resultar em um desempenho<n>\nmelhor. Então decido sugerir que ela<n>\nenfrente uma corrida de nível mais<n>alto.",
+            "text": "Ficar um pouco nervosa pode na<n>\nverdade resultar em um desempenho<n>\nmelhor. Então decido sugerir que ela<n>\nenfrente uma corrida de nível mais alto.",
             "choice_data_list": [
                 "Que tal encarar uma corrida G1 agora?",
                 "Que tal encarar uma corrida G1 agora?"
@@ -33,7 +34,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "É um nome tão legal! Sim, vamos<n>nessa!",
+            "text": "É um nome tão legal! Sim, vamos nessa!",
             "choice_data_list": [
                 "Que tal a February Stakes então?",
                 "Que tal a February Stakes então?"
@@ -41,15 +42,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se ela estiver cercada de\npessoas<n>que se esforçam, talvez\nisso mude a<n>mentalidade dela!"
+            "text": "Se ela estiver cercada de pessoas que se<n>\nesforçam, talvez isso mude a<n>mentalidade dela!"
         },
         {
             "name": "Haru Urara",
-            "text": "February Stakes? Sinto que já\nouvi<n>isso antes... Mas ah, bem!"
+            "text": "February Stakes? Sinto que já\nouvi isso<n>antes... Mas ah, bem!"
         },
         {
             "name": "Haru Urara",
-            "text": "Beleza, vamos tentar essa\ncorrida<n>Fada Linda Stakes!",
+            "text": "Beleza, vamos tentar essa\ncorrida Fada<n>Linda Stakes!",
             "choice_data_list": [
                 "February Stakes!",
                 "February Stakes!"
@@ -57,14 +58,14 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Hã? Não foi isso que eu disse? Os<n>\nnomes dessas corridas são tão<n>difíceis..."
+            "text": "Hã? Não foi isso que eu disse? Os\nnomes<n>dessas corridas são tão difíceis..."
         },
         {
-            "text": "Febru... Fada... Feby...\nComo que era<n>mesmo?!"
+            "text": "Febru... Fada... Feby... Como que era<n>mesmo?!"
         },
         {
             "name": "Monólogo",
-            "text": "Com isso, decidimos a próxima<n>\ncorrida para mirar. No entanto..."
+            "text": "Com isso, decidimos a próxima\ncorrida<n>para mirar. No entanto..."
         },
         {
             "name": "Monólogo",

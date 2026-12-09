@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Ei, eu te conheço. Ehehe,\nvocê me<n>ouviu agora pouco?"
+            "text": "Ei, eu te conheço. Ehehe,\nvocê me ouviu<n>agora pouco?"
         },
         {
             "name": "Tokai Teio",
@@ -18,14 +19,14 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Ela me disse que o segredo para<n>corridas de\nlonga distância é manter<n>um ritmo constante\ne sugeriu que eu<n>tentasse treinos de ritmo."
+            "text": "Ela me disse que o segredo para<n>corridas de\nlonga distância é manter um<n>ritmo constante\ne sugeriu que eu<n>tentasse treinos de ritmo."
         },
         {
             "name": "Tokai Teio",
             "text": "Mas correr num ritmo definido é\num<n>saco! É MUITO melhor correr\no mais<n>rápido que eu puder!",
             "choice_data_list": [
-                "Você deve correr do jeito\nque melhor se adapta\na você!",
-                "Mas pense em como\nserá bom dar o sprint final\napós se segurar."
+                "Você deve correr do jeito que melhor se adapta\na você!",
+                "Mas pense em como será bom dar o sprint final\napós se segurar."
             ]
         },
         {
@@ -38,15 +39,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela consegue focar\nmuito<n>melhor em sua corrida\nenquanto<n>treina do jeito que quer."
+            "text": "Parece que ela consegue focar muito<n>melhor em\nsua corrida enquanto treina<n>do jeito que quer."
         },
         {
             "name": "Tokai Teio",
-            "text": "Ahhh, entendi! Talvez você tenha<n>\nrazão! Um sprint total depois\nde uma<n>corrida ritmada, hein?"
+            "text": "Ahhh, entendi! Talvez você tenha\nrazão!<n>Um sprint total depois\nde uma corrida<n>ritmada, hein?"
         },
         {
             "name": "Tokai Teio",
-            "text": "Aposto que vai ser muito melhor do<n>que só\ncorrer normalmente! Hehe,<n>que ótima ideia!"
+            "text": "Aposto que vai ser muito melhor do que<n>só\ncorrer normalmente! Hehe, que ótima<n>ideia!"
         },
         {
             "name": "Tokai Teio",

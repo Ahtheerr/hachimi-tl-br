@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Já faz alguns dias que comecei<n>minha vida como treinador na<n>Academia Tracen."
+            "text": "Já faz alguns dias que comecei minha<n>\nvida como treinador na Academia<n>Tracen."
         },
         {
             "name": "???",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto caminhava pelo distrito<n>comercial, percebo uma Umamusume<n>parada no meio do caminho."
+            "text": "Enquanto caminhava pelo distrito<n>comercial, percebo\numa Umamusume<n>parada no meio do caminho."
         },
         {
             "name": "???",
-            "text": "GPS não está respondendo no<n>momento. Detectando uma mudança<n>no estado emocional — \"desespero\"<n>identificado.",
+            "text": "GPS não está respondendo no<n>momento. Detectando uma\nmudança no<n>estado emocional — \"desespero\"<n>identificado.",
             "choice_data_list": [
                 "...Ei, o que houve?",
                 "...Ei, o que houve?"
@@ -22,23 +23,23 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "...Distintivo de treinador da Academia<n>Tracen confirmado. Olá. Meu nome é<n>Mihono Bourbon."
+            "text": "...Distintivo de treinador da Academia<n>Tracen\nconfirmado. Olá. Meu nome é<n>Mihono Bourbon."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Estou vivenciando \"desespero\" no<n>momento porque sou incapaz de<n>localizar a nova loja de<n>equipamentos de treino."
+            "text": "Estou vivenciando \"desespero\" no<n>momento porque sou\nincapaz de<n>localizar a nova loja de equipamentos<n>de treino."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Ao indagar, um transeunte me instruiu<n>a caminhar em linha reta por<n>aproximadamente cem metros. No<n>entanto, os dados fornecidos<n>parecem incorretos."
+            "text": "Ao indagar, um transeunte me instruiu a<n>caminhar\nem linha reta por<n>aproximadamente cem metros. No<n>\nentanto, os dados fornecidos parecem<n>incorretos."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Além disso, meu dispositivo móvel<n>está com mau funcionamento. Sou<n>incapaz de acessar o GPS."
+            "text": "Além disso, meu dispositivo móvel está<n>com mau\nfuncionamento. Sou incapaz<n>de acessar o GPS."
         },
         {
             "name": "Monólogo",
-            "text": "Sentindo sua óbvia confusão, pego<n>meu celular e começo a pesquisar na<n>internet.",
+            "text": "Sentindo sua óbvia confusão, pego meu<n>\ncelular e começo a pesquisar na<n>internet.",
             "choice_data_list": [
                 "Deixa que eu te dou uma mão."
             ]
@@ -49,10 +50,10 @@
         },
         {
             "name": "Monólogo",
-            "text": "Encontro a loja rapidamente — a<n>meros 42 metros de distância.<n>Apertando os olhos, consigo avistar a<n>placa daqui.",
+            "text": "Encontro a loja rapidamente — a meros<n>42 metros de\ndistância. Apertando os<n>olhos, consigo avistar a placa daqui.",
             "choice_data_list": [
-                "É só caminhar mais um\npouco naquela direção e\nvocê verá.",
-                "É só caminhar mais um\npouco naquela direção e\nvocê verá."
+                "É só caminhar mais um pouco naquela direção e\nvocê verá.",
+                "É só caminhar mais um pouco naquela direção e\nvocê verá."
             ]
         },
         {
@@ -64,7 +65,7 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Se possível, por favor, quantifique<n>\"mais um pouco\" em termos<n>numéricos.",
+            "text": "Se possível, por favor, quantifique\n\"mais<n>um pouco\" em termos numéricos.",
             "choice_data_list": [
                 "Hum, uns 40 metros, eu acho?"
             ]
@@ -78,11 +79,11 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Obrigada por confirmar que a loja<n>está a 42 metros à frente. Parece que<n>meu informante original calculou mal<n>a distância."
+            "text": "Obrigada por confirmar que a loja está a<n>42 metros à frente.\nParece que meu<n>informante original calculou mal a<n>distância."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Independentemente, isso poderia ter<n>sido evitado se eu tivesse feito<n>pesquisas suficientes. Vou registrar<n>este evento no meu banco de dados<n>para evitar ocorrências futuras."
+            "text": "Independentemente, isso poderia ter<n>sido evitado se eu\ntivesse feito<n>pesquisas suficientes. Vou registrar este<n>evento\nno meu banco de dados para<n>evitar ocorrências futuras."
         },
         {
             "name": "Mihono Bourbon",
@@ -90,30 +91,30 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Destino — 42 metros à frente.<n>Iniciando navegação.",
+            "text": "Destino — 42 metros à frente. Iniciando<n>navegação.",
             "choice_data_list": [
                 "(Ela é bem estranha, com certeza...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Fico observando enquanto ela segue<n>pela rua, e então desaparece na loja<n>correta."
+            "text": "Fico observando enquanto ela segue<n>pela\nrua, e então desaparece na loja<n>correta."
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte a esse encontro<n>estranho, dou uma passada em uma<n>corrida simulada, esperando recrutar<n>algumas alunas."
+            "text": "No dia seguinte a esse encontro<n>estranho, dou uma passada\nem uma<n>corrida simulada, esperando recrutar<n>algumas alunas."
         },
         {
             "name": "Novo Treinador",
-            "text": "Ei, a Mihono Bourbon não está aqui<n>hoje? Ouvi dizer que ela se saiu bem<n>nas corridas antes de entrar na<n>Tracen."
+            "text": "Ei, a Mihono Bourbon não está aqui<n>hoje? Ouvi dizer que\nela se saiu bem nas<n>corridas antes de entrar na Tracen."
         },
         {
             "name": "Treinadora Habilidosa",
-            "text": "Ah, aquela aluna ciborgue? Acho que<n>a vi por aí, mas eu não criaria<n>esperanças se fosse você."
+            "text": "Ah, aquela aluna ciborgue? Acho que a<n>vi por\naí, mas eu não criaria esperanças<n>se fosse você."
         },
         {
             "name": "Monólogo",
-            "text": "As vozes de treinadores animados se<n>abafam enquanto todos reúnem<n>informações. Um zumbido elétrico<n>preenche o ar enquanto o relógio faz<n>a contagem regressiva."
+            "text": "As vozes de treinadores animados se<n>abafam enquanto\ntodos reúnem<n>informações. Um zumbido elétrico<n>preenche\no ar enquanto o relógio faz a<n>contagem regressiva."
         },
         {
             "name": "Monólogo",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O som dos portões se abrindo ecoa<n>pelo estádio enquanto as<n>participantes disparam pela pista."
+            "text": "O som dos portões se abrindo ecoa pelo<n>estádio\nenquanto as participantes<n>disparam pela pista."
         },
         {
             "name": "Novo Treinador",
@@ -129,7 +130,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Liderando o pelotão está Mihono<n>Bourbon, determinada a colocar<n>distância entre ela e o resto."
+            "text": "Liderando o pelotão está Mihono<n>Bourbon,\ndeterminada a colocar<n>distância entre ela e o resto."
         },
         {
             "name": "Mihono Bourbon",
@@ -137,11 +138,11 @@
         },
         {
             "name": "Treinadora Habilidosa",
-            "text": "Os rumores estavam certos — a<n>rapidez dela é realmente de outro<n>nível. Essa novata vai mudar o jogo<n>para as velocistas!"
+            "text": "Os rumores estavam certos — a rapidez<n>dela é realmente de\noutro nível. Essa<n>novata vai mudar o jogo para as<n>velocistas!"
         },
         {
             "name": "Monólogo",
-            "text": "Mihono Bourbon avança à frente de<n>suas oponentes com uma força<n>esmagadora. Sua figura solitária se<n>aproxima rapidamente da chegada."
+            "text": "Mihono Bourbon avança à frente de<n>suas oponentes com uma força<n>\nesmagadora. Sua figura solitária se<n>aproxima rapidamente da chegada."
         },
         {
             "name": "Mihono Bourbon",
@@ -149,7 +150,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sem perder a liderança sequer uma<n>vez, ela cruza calmamente a linha de<n>chegada em uma demonstração<n>convincente de força.",
+            "text": "Sem perder a liderança sequer uma vez,<n>ela cruza calmamente a\nlinha de<n>chegada em uma demonstração<n>convincente de força.",
             "choice_data_list": [
                 "(Que talento absurdo!)",
                 "(Que talento absurdo!)"
@@ -157,7 +158,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Um sentimento de total admiração me<n>invade — é quase difícil acreditar que<n>a Umamusume perdida que conheci<n>dias atrás é a mesma pessoa!"
+            "text": "Um sentimento de total admiração me<n>invade — é quase difícil acreditar\nque a<n>Umamusume perdida que conheci dias<n>atrás é a mesma pessoa!"
         },
         {
             "name": "Novo Treinador",
@@ -169,7 +170,7 @@
         },
         {
             "name": "Treinadora Habilidosa",
-            "text": "Você chegou tarde demais. Ela já<n>tem um treinador.",
+            "text": "Você chegou tarde demais. Ela já tem<n>um treinador.",
             "choice_data_list": [
                 "O quê?!"
             ]
@@ -183,19 +184,19 @@
         },
         {
             "name": "Novo Treinador",
-            "text": "Parece que ela está com um veterano<n>também. Ah, mais sorte na próxima,<n>eu acho."
+            "text": "Parece que ela está com um veterano<n>\ntambém. Ah, mais sorte na próxima, eu<n>acho."
         },
         {
             "name": "Treinadora Habilidosa",
-            "text": "Estou surpresa que você não sabia.<n>Aquele treinador vive se gabando de<n>como fará da Bourbon a velocista<n>perfeita."
+            "text": "Estou surpresa que você não sabia.<n>Aquele treinador vive\nse gabando de<n>como fará da Bourbon a velocista<n>perfeita."
         },
         {
             "name": "Monólogo",
-            "text": "Aceitando a derrota relutantemente,<n>decido apoiar silenciosamente<n>Mihono Bourbon dos bastidores."
+            "text": "Aceitando a derrota relutantemente,<n>decido apoiar\nsilenciosamente Mihono<n>Bourbon dos bastidores."
         },
         {
             "name": "Monólogo",
-            "text": "Com o sol já posto há muito tempo,<n>começo a fazer meu caminho de volta<n>para casa — apenas para notar<n>alguém na pista."
+            "text": "Com o sol já posto há muito tempo,<n>começo a fazer meu caminho\nde volta<n>para casa — apenas para notar alguém<n>na pista."
         },
         {
             "name": "Mihono Bourbon",
@@ -206,22 +207,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela está fazendo um<n>treino noturno sozinha."
+            "text": "Parece que ela está fazendo um treino<n>noturno sozinha."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Hah... 1.800 metros concluídos. 1.200<n>metros restantes. Tempo — 2:04.<n>Rapidez insuficiente para atingir o<n>alvo!"
+            "text": "Hah... 1.800 metros concluídos. 1.200<n>metros restantes.\nTempo — 2:04.<n>Rapidez insuficiente para atingir o alvo!"
         },
         {
             "name": "Monólogo",
-            "text": "Curioso, escuto Mihono Bourbon<n>calculando seu tempo e distância —<n>até que algo me atinge.",
+            "text": "Curioso, escuto Mihono Bourbon<n>calculando seu\ntempo e distância — até<n>que algo me atinge.",
             "choice_data_list": [
                 "(Espere... 3.000 metros?!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Minha mente vacila com o número. É<n>praticamente inédito que corredoras<n>pré-estreia tentem distâncias tão<n>longas. O risco de lesão é grande<n>demais!"
+            "text": "Minha mente vacila com o número. É<n>praticamente\ninédito que corredoras<n>pré-estreia tentem distâncias\ntão<n>longas. O risco de lesão é grande<n>demais!"
         },
         {
             "name": "Mihono Bourbon",
@@ -240,7 +241,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Em pânico, corro para o lado de<n>Mihono Bourbon para ver como ela<n>está."
+            "text": "Em pânico, corro para o lado de Mihono<n>\nBourbon para ver como ela está."
         }
     ]
 }

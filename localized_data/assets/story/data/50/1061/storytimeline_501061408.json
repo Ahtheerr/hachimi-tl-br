@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Com sua tão aguardada estreia nas<n>\ncorridas chegando, a King Halo<n>declara\ncom uma risada poderosa e<n>confiante\nde que ela será a primeira a<n>estrear."
+            "text": "Com sua tão aguardada estreia nas<n>\ncorridas chegando, a King Halo declara<n>\ncom uma risada poderosa e confiante\nde<n>que ela será a primeira a estrear."
         },
         {
             "name": "Monólogo",
-            "text": "No meio disso, a gente vê a estreia<n>recente\nda Grass Wonder sendo<n>elogiada em\num programa de TV na<n>sala de espera.",
+            "text": "No meio disso, a gente vê a estreia<n>recente\nda Grass Wonder sendo<n>elogiada em\num programa de TV na sala<n>de espera.",
             "choice_data_list": [
                 "Grass Wonder"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Acontece que a King Halo não foi a<n>primeira\na estrear. Mas isso não<n>importa, porque\no nosso objetivo é<n>conquistar o primeiro\nlugar. Chegou a<n>hora de ir lá fora e vencer!"
+            "text": "Acontece que a King Halo não foi a<n>primeira\na estrear. Mas isso não importa,<n>porque\no nosso objetivo é conquistar o<n>primeiro\nlugar. Chegou a hora de ir lá<n>fora e vencer!"
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Spectator B",
-            "text": "Essa é a McQueen que conhecemos!<n>\nEla conseguiu de novo!"
+            "text": "Essa é a McQueen que conhecemos!\nEla<n>conseguiu de novo!"
         },
         {
             "name": "Mejiro Ryan",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Spectator C",
-            "text": "Você é uma verdadeira guerreira,<n>Ryan!"
+            "text": "Você é uma verdadeira guerreira, Ryan!"
         },
         {
             "name": "Spectator D",
-            "text": "<i>Snif...</i> Você lutou até o\nfim! Foi incrível,<n>Ryan!"
+            "text": "<i>Snif...</i> Você lutou até o fim! Foi incrível,<n>Ryan!"
         },
         {
             "name": "Mejiro Ryan",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Spectator E",
-            "text": "Vocês, Mejiro, são mesmo<n>\nextraordinários! Muito bem, vocês<n>duas!"
+            "text": "Vocês, Mejiro, são mesmo<n>\nextraordinários! Muito bem, vocês duas!"
         },
         {
             "name": "Spectator F",
@@ -46,15 +47,15 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "E-eles também estão falando de<n>mim?"
+            "text": "E-eles também estão falando de mim?"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Estão sim, Ryan! Você\nmostrou sua<n>força até o fim!"
+            "text": "Estão sim, Ryan! Você\nmostrou sua força<n>até o fim!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Todos ficaram encantados com a<n>\ndemonstração da sua força! Com o<n>\nfato de nunca ter desistido, nunca\nter<n>recuado diante do desafio!"
+            "text": "Todos ficaram encantados com a<n>demonstração\nda sua força! Com o fato<n>de nunca ter\ndesistido, nunca ter<n>recuado diante do desafio!"
         },
         {
             "name": "Mejiro Ryan",
@@ -62,19 +63,19 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "É-é como se... como se eles me<n>\nconhecessem melhor do que eu<n>mesma."
+            "text": "É-é como se... como se eles me<n>\nconhecessem melhor do que eu mesma."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "O que significa que...\neu realmente<n>sou forte."
+            "text": "O que significa que... eu realmente sou<n>forte."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "...É! Você tem razão! Muito obrigada<n>\npor torcerem por mim, pessoal!"
+            "text": "...É! Você tem razão! Muito obrigada\npor<n>torcerem por mim, pessoal!"
         },
         {
             "name": "Monólogo",
-            "text": "Embora Mejiro McQueen não tenha<n>\nconquistado o primeiro lugar na<n>Takarazuka\nKinen, ela saiu vitoriosa<n>na disputa\nentre as integrantes da<n>família Mejiro."
+            "text": "Embora Mejiro McQueen não tenha<n>\nconquistado o primeiro lugar na<n>Takarazuka\nKinen, ela saiu vitoriosa na<n>disputa\nentre as integrantes da família<n>Mejiro."
         },
         {
             "name": "Mejiro McQueen",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Meu próximo objetivo será a Tenno<n>\nSho de Outono, após minha vitória\nna<n>edição de Primavera — conquistar\nas<n>duas Tenno Sho no mesmo ano."
+            "text": "Meu próximo objetivo será a Tenno\nSho<n>de Outono, após minha vitória\nna<n>edição de Primavera — conquistar\nas<n>duas Tenno Sho no mesmo ano."
         },
         {
             "name": "Mejiro McQueen",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Quero mostrar a ela e a todos\nos<n>outros membros da minha\nfamília um<n>novo caminho a seguir.",
+            "text": "Quero mostrar a ela e a todos\nos outros<n>membros da minha\nfamília um novo<n>caminho a seguir.",
             "choice_data_list": [
                 "Vamos conseguir!"
             ]
@@ -113,7 +114,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma chama brilha nos olhos de<n>Mejiro\nMcQueen enquanto ela mira<n>esse novo\nobjetivo: vencer as<n>Tenno Sho de\nPrimavera e de Outono<n>em sequência."
+            "text": "Uma chama brilha nos olhos de Mejiro<n>\nMcQueen enquanto ela mira esse novo<n>\nobjetivo: vencer as Tenno Sho de<n>\nPrimavera e de Outono em sequência."
         }
     ]
 }

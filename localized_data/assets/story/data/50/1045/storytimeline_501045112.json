@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Depois de vencermos várias corridas,<n>Super\nCreek começa a receber<n>diversas propostas."
+            "text": "Depois de vencermos várias corridas,<n>Super\nCreek começa a receber diversas<n>propostas."
         },
         {
             "name": "Monólogo",
-            "text": "Entrevistas para revistas, anúncios<n>\npublicitários e até participações na\nTV.<n>Nossos dias ficam completamente<n>\nlotados, só tentando dar conta\nde<n>todos os pedidos, até que...",
+            "text": "Entrevistas para revistas, anúncios<n>publicitários\ne até participações na TV.<n>Nossos dias\nficam completamente<n>lotados, só tentando\ndar conta de todos<n>os pedidos, até que...",
             "choice_data_list": [
                 "Parece que finalmente as\ncoisas estão se acalmando.",
                 "Parece que finalmente as\ncoisas estão se acalmando."
@@ -14,7 +15,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Pois é. Finalmente podemos<n>\ndescansar um pouco."
+            "text": "Pois é. Finalmente podemos\ndescansar<n>um pouco."
         },
         {
             "name": "Super Creek",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Esta é a oportunidade perfeita para<n>irmos\na uma fonte termal! O que<n>acha? Podemos\nusar o cupom que<n>ganhei naquele sorteio."
+            "text": "Esta é a oportunidade perfeita para<n>irmos\na uma fonte termal! O que acha?<n>Podemos\nusar o cupom que ganhei<n>naquele sorteio."
         },
         {
             "name": "Monólogo",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Nossa folga começa amanhã, então<n>esta\né a oportunidade perfeita, não<n>acha?",
+            "text": "Nossa folga começa amanhã, então esta<n>\né a oportunidade perfeita, não acha?",
             "choice_data_list": [
                 "Você tem razão. Vamos!",
                 "Você tem razão. Vamos!"
@@ -38,14 +39,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, no dia seguinte, Super<n>\nCreek e eu partimos para uma<n>\npousada com fontes termais."
+            "text": "E assim, no dia seguinte, Super Creek e<n>eu\npartimos para uma pousada com<n>fontes termais."
         },
         {
             "name": "Super Creek",
             "text": "Ora, que lugar encantador!",
             "choice_data_list": [
-                "Pelo visto, é tão famoso que\njá apareceu em revistas.",
-                "Pelo visto, é tão famoso que\njá apareceu em revistas."
+                "Pelo visto, é tão famoso\nque já apareceu em revistas.",
+                "Pelo visto, é tão famoso\nque já apareceu em revistas."
             ]
         },
         {
@@ -70,7 +71,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Sua pele está tão macia agora! E<n>\nvocê também parece muito feliz!",
+            "text": "Sua pele está tão macia agora! E\nvocê<n>também parece muito feliz!",
             "choice_data_list": [
                 "Sim. Todo o meu cansaço... desapareceu.",
                 "Sim. Todo o meu cansaço... desapareceu."
@@ -89,7 +90,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Não é todo dia que podemos fazer<n>uma\nviagem dessas para uma fonte<n>termal. Você\nprecisa relaxar e<n>aproveitar ao máximo! ♪"
+            "text": "Não é todo dia que podemos fazer uma<n>\nviagem dessas para uma fonte termal.<n>Você\nprecisa relaxar e aproveitar ao<n>máximo! ♪"
         },
         {
             "name": "Super Creek",
@@ -97,7 +98,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Não estava delicioso? ♪ Agora,<n>vamos\nexperimentar tempurá de<n>vegetais silvestres."
+            "text": "Não estava delicioso? ♪ Agora, vamos<n>\nexperimentar tempurá de vegetais<n>silvestres."
         },
         {
             "name": "Super Creek",
@@ -105,15 +106,15 @@
         },
         {
             "name": "Super Creek",
-            "text": "Parece que seus ombros já estão<n>\nbem relaxados. Agora vamos\ncuidar<n>dos braços e das pernas..."
+            "text": "Parece que seus ombros já estão bem<n>relaxados.\nAgora vamos cuidar dos<n>braços e das pernas..."
         },
         {
             "name": "Super Creek",
-            "text": "A pressão está boa assim? Vou<n>\nmassagear até a ponta dos seus<n>dedos! ♪"
+            "text": "A pressão está boa assim? Vou<n>\nmassagear até a ponta dos seus dedos!<n>♪"
         },
         {
             "name": "Super Creek",
-            "text": "E depois da massagem, vem\na<n>limpeza das orelhas! Venha\napoiar a<n>cabeça no meu colo! ♪"
+            "text": "E depois da massagem, vem a limpeza<n>das\norelhas! Venha apoiar a cabeça no<n>meu colo! ♪"
         },
         {
             "name": "Super Creek",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, recebo uma sessão<n>\ncompleta de mimos da Super Creek."
+            "text": "E assim, recebo uma sessão\ncompleta de<n>mimos da Super Creek."
         },
         {
             "name": "Super Creek",
@@ -140,18 +141,18 @@
         },
         {
             "name": "Super Creek",
-            "text": "E também é o meu jeito de<n>agradecer!",
+            "text": "E também é o meu jeito de agradecer!",
             "choice_data_list": [
                 "Agradecer pelo quê?"
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Você ficou ao meu lado durante a<n>\nArima Kinen e durante todo o período<n>\nque a antecedeu também, então..."
+            "text": "Você ficou ao meu lado durante a\nArima<n>Kinen e durante todo o período\nque a<n>antecedeu também, então..."
         },
         {
             "name": "Super Creek",
-            "text": "Queria demonstrar o quanto sou<n>grata! ♪",
+            "text": "Queria demonstrar o quanto sou grata!<n>♪",
             "choice_data_list": [
                 "Se é assim, então pode me mimar à vontade!",
                 "Se é assim, então pode me mimar à vontade!"
@@ -163,11 +164,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Amanhã voltaremos à nossa\nrotina<n>de sempre, mas..."
+            "text": "Amanhã voltaremos à nossa\nrotina de<n>sempre, mas..."
         },
         {
             "name": "Super Creek",
-            "text": "Deixe-me mimar você assim\nde vez<n>em quando, está bem?",
+            "text": "Deixe-me mimar você assim\nde vez em<n>quando, está bem?",
             "choice_data_list": [
                 "Claro!",
                 "Claro!"

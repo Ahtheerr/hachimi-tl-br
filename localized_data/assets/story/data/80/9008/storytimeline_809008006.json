@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje, vim visitar uma galeria de\narte<n>com Light Hello para fugir\num pouco<n>da correria do dia a dia."
+            "text": "Hoje, vim visitar uma galeria de\narte<n>com Light Hello para fugir um\npouco da<n>correria do dia a dia."
         },
         {
             "name": "Light Hello",
@@ -12,7 +13,7 @@
             "name": "Light Hello",
             "text": "É de tirar o fôlego. Estou quase<n>\ntransbordando de inspiração!",
             "choice_data_list": [
-                "Alguma obra chamou sua\natenção em particular?"
+                "Alguma obra chamou sua atenção em particular?"
             ]
         },
         {
@@ -24,11 +25,11 @@
         },
         {
             "name": "Light Hello",
-            "text": "O caminho percorrido pelos visitantes<n>\npela galeria! Dá para perceber o<n>cuidado\ndedicado à iluminação e à<n>ordem\nem que as obras foram<n>dispostas."
+            "text": "O caminho percorrido pelos visitantes<n>\npela galeria! Dá para perceber o<n>\ncuidado dedicado à iluminação e à<n>\nordem em que as obras foram dispostas."
         },
         {
             "name": "Light Hello",
-            "text": "Tudo foi planejado nos mínimos<n>\ndetalhes e realmente ajudou a<n>\nrealçar a beleza das obras de arte.",
+            "text": "Tudo foi planejado nos mínimos<n>\ndetalhes e realmente ajudou a\nrealçar a<n>beleza das obras de arte.",
             "choice_data_list": [
                 "É uma maneira bem peculiar\nde enxergar as coisas."
             ]
@@ -39,15 +40,15 @@
         },
         {
             "name": "Light Hello",
-            "text": "Talvez eu não consiga desligar meu<n>\nlado profissional... Não, pensando<n>\nbem, acho que tenho esse hábito<n>\ndesde que me conheço por gente."
+            "text": "Talvez eu não consiga desligar meu\nlado<n>profissional... Não, pensando\nbem, acho<n>que tenho esse hábito\ndesde que me<n>conheço por gente."
         },
         {
             "name": "Light Hello",
-            "text": "Sempre preferi apoiar os outros em<n>\nseus objetivos a correr atrás de<n>\ngrandes sonhos para mim mesma."
+            "text": "Sempre preferi apoiar os outros\nem seus<n>objetivos a correr atrás de\ngrandes<n>sonhos para mim mesma."
         },
         {
             "name": "Light Hello",
-            "text": "Embora talvez eu simplesmente\nnão<n>tivesse talento suficiente\npara<n>alcançar a grandeza. Haha...",
+            "text": "Embora talvez eu simplesmente\nnão<n>tivesse talento suficiente\npara alcançar<n>a grandeza. Haha...",
             "choice_data_list": [
                 "Acho que essa dedicação,\npor si só, já é um talento."
             ]
@@ -58,7 +59,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "O-obrigada por dizer isso. Eu, ah,<n>bem..."
+            "text": "O-obrigada por dizer isso. Eu, ah, bem..."
         },
         {
             "name": "Light Hello",
@@ -66,15 +67,15 @@
         },
         {
             "name": "Light Hello",
-            "text": "Colocar em prática o que<n>aprendemos é\numa parte essencial<n>do planejamento de\nprojetos! Que tal<n>experimentarmos? Vamos!"
+            "text": "Colocar em prática o que aprendemos é<n>\numa parte essencial do planejamento de<n>\nprojetos! Que tal experimentarmos?<n>Vamos!"
         },
         {
             "name": "Light Hello",
-            "text": "Ufa... Bem, pelo menos terminei, mas<n>\npintar paisagens é um desafio e<n>tanto."
+            "text": "Ufa... Bem, pelo menos terminei, mas<n>\npintar paisagens é um desafio e tanto."
         },
         {
             "name": "Light Hello",
-            "text": "Copiar o que vemos parece\nsimples o<n>bastante. Mas, na\nprática, não é bem<n>assim..."
+            "text": "Copiar o que vemos parece simples o<n>\nbastante. Mas, na prática, não é bem<n>assim..."
         },
         {
             "name": "Light Hello",
@@ -85,18 +86,18 @@
         },
         {
             "name": "Light Hello",
-            "text": "Uau! Você está sendo modesto<n>\ndemais! Sua pintura ficou linda!"
+            "text": "Uau! Você está sendo modesto\ndemais!<n>Sua pintura ficou linda!"
         },
         {
             "name": "Light Hello",
-            "text": "Os traços estão magníficos! A<n>espessura\ne a profundidade dão um<n>toque muito\nespecial ao clima geral da<n>pintura.",
+            "text": "Os traços estão magníficos! A espessura<n>\ne a profundidade dão um toque muito<n>\nespecial ao clima geral da pintura.",
             "choice_data_list": [
                 "O-obrigado mesmo."
             ]
         },
         {
             "name": "Light Hello",
-            "text": "E as expressões delicadas dos<n>transeuntes\naquecem meu coração!<n>Você tem uma ótima\npersonalidade e<n>ainda por cima leva jeito\npara a arte...<n>O que você não sabe fazer?!",
+            "text": "E as expressões delicadas dos<n>transeuntes\naquecem meu coração!<n>Você tem uma ótima\npersonalidade e<n>ainda por cima leva jeito\npara a arte... O<n>que você não sabe fazer?!",
             "choice_data_list": [
                 "Você está exagerando!"
             ]
@@ -111,7 +112,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "Viu? Nossas pinturas são como água<n>e vinho.",
+            "text": "Viu? Nossas pinturas são como água e<n>vinho.",
             "choice_data_list": [
                 "Acho sua obra incrível."
             ]
@@ -125,18 +126,18 @@
         },
         {
             "name": "Light Hello",
-            "text": "Hum... E quanto aos defeitos? Pode<n>\nfazer críticas construtivas, eu<n>aguento...",
+            "text": "Hum... E quanto aos defeitos? Pode<n>\nfazer críticas construtivas, eu aguento...",
             "choice_data_list": [
                 "O uso das cores aqui está excelente."
             ]
         },
         {
             "name": "Light Hello",
-            "text": "M-mas! A perspectiva está<n>completamente\nerrada. Ter um olhar<n>apurado para\nos detalhes não<n>significa que eu\nconsiga reproduzi-los<n>bem no papel!"
+            "text": "M-mas! A perspectiva está<n>completamente\nerrada. Ter um olhar<n>apurado para\nos detalhes não significa<n>que eu\nconsiga reproduzi-los bem no<n>papel!"
         },
         {
             "name": "Instrutor de Workshop",
-            "text": "Ora, mas a capacidade de observação<n>\né essencial para representar\nas<n>coisas por meio da arte."
+            "text": "Ora, mas a capacidade de observação\né<n>essencial para representar\nas coisas por<n>meio da arte."
         },
         {
             "name": "Light Hello",
@@ -155,7 +156,7 @@
         },
         {
             "name": "Light Hello",
-            "text": "A-acho que sim... E também\ndevo<n>conseguir aplicar o que\naprendi aqui<n>ao planejar eventos."
+            "text": "A-acho que sim... E também devo<n>conseguir\naplicar o que aprendi aqui ao<n>planejar eventos."
         },
         {
             "name": "Light Hello",
@@ -167,7 +168,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Envergonhada, Light Hello sai<n>apressada\npara se preparar para ir<n>embora.\nNo entanto, percebo que ela<n>guarda\ncuidadosamente a pintura<n>dentro da bolsa."
+            "text": "Envergonhada, Light Hello sai<n>apressada\npara se preparar para ir<n>embora. No\nentanto, percebo que ela<n>guarda\ncuidadosamente a pintura<n>dentro da bolsa."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "Tem umas corredoras muito boas<n>\nparticipando dessa corrida. Não é à<n>toa\nque ela se chama Mile<n>Championship."
+            "text": "Tem umas corredoras muito boas<n>\nparticipando dessa corrida. Não é à toa<n>\nque ela se chama Mile Championship."
         },
         {
             "name": "Oguri Cap",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tenho confiança de que a Oguri\nCap<n>vai conseguir. Vencer essa\ncorrida vai<n>consolidar tanto suas\nhabilidades<n>quanto sua popularidade.",
+            "text": "Tenho confiança de que a Oguri Cap vai<n>\nconseguir. Vencer essa corrida vai<n>consolidar\ntanto suas habilidades<n>quanto sua popularidade.",
             "choice_data_list": [
                 "Vamos conquistar essa corrida!"
             ]
@@ -21,7 +22,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Vou me tornar a campeã das\ncorridas<n>de milha, pode esperar!"
+            "text": "Vou me tornar a campeã das\ncorridas de<n>milha, pode esperar!"
         }
     ]
 }

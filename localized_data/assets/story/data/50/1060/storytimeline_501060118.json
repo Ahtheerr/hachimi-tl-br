@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
@@ -21,11 +22,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Nice Nature duvida de sua própria<n>\nforça. Ela simplesmente não tem<n>\nconfiança. Não importa em qual<n>\ncorrida ela entre, isso não vai mudar."
+            "text": "A Nice Nature duvida de sua própria<n>força. Ela\nsimplesmente não tem<n>confiança. Não importa\nem qual corrida<n>ela entre, isso não vai mudar."
         },
         {
             "name": "Monólogo",
-            "text": "Sua ansiedade é aparente pelo jeito<n>como\nela continua desviando o olhar.<n>Acho que é\nalgo que ela não<n>consegue se livrar, mesmo\nsabendo<n>o que deveria fazer. Nesse caso...",
+            "text": "Sua ansiedade é aparente pelo jeito<n>como\nela continua desviando o olhar.<n>Acho que é\nalgo que ela não consegue<n>se livrar, mesmo\nsabendo o que deveria<n>fazer. Nesse caso...",
             "choice_data_list": [
                 "Seria legal ir para algum lugar\nem que a gente pudesse turistar."
             ]
@@ -34,7 +35,7 @@
             "name": "Nice Nature",
             "text": "Oh?",
             "choice_data_list": [
-                "Já que vamos fazer uma\nviagem, a gente podia aproveitar."
+                "Já que vamos fazer uma viagem,\na gente podia aproveitar."
             ]
         },
         {
@@ -61,11 +62,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Pfff, ahahaha! É, você tem toda a<n>\nrazão! É uma viagem, afinal de<n>contas."
+            "text": "Pfff, ahahaha! É, você tem toda a\nrazão!<n>É uma viagem, afinal de contas."
         },
         {
             "name": "Nice Nature",
-            "text": "Picles e vagalumes me parece\numa<n>boa ideia. Aproveitando,\npodemos<n>escolher corridas por lá..."
+            "text": "Picles e vagalumes me parece\numa boa<n>ideia. Aproveitando,\npodemos escolher<n>corridas por lá..."
         },
         {
             "name": "Nice Nature",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Me avisa com antecedência se a<n>gente for\nmesmo, tá bom? Quero ter<n>tempo de dar\numa olhada nos pontos<n>turísticos e tals.",
+            "text": "Me avisa com antecedência se a gente<n>for\nmesmo, tá bom? Quero ter tempo de<n>dar\numa olhada nos pontos turísticos e<n>tals.",
             "choice_data_list": [
                 "Mas é claro!"
             ]
@@ -92,11 +93,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não é uma má ideia ela correr na<n>\nKyoto Shimbun Hai e na Naruo\nKinen<n>antes da Kokura Kinen."
+            "text": "Não é uma má ideia ela correr na Kyoto<n>Shimbun\nHai e na Naruo Kinen antes da<n>Kokura Kinen."
         },
         {
             "name": "Monólogo",
-            "text": "Espero que essas corridas ajudem a<n>\nNice Nature a ganhar alguma<n>confiança..."
+            "text": "Espero que essas corridas ajudem a Nice<n>\nNature a ganhar alguma confiança..."
         }
     ]
 }

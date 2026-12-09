@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Gold Ship",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Isso dá um total de sete\nredondinhos!<n>A pergunta é: do quê?!",
+            "text": "Isso dá um total de sete\nredondinhos! A<n>pergunta é: do quê?!",
             "choice_data_list": [
                 "O número de melancias que\nvocê quebrou no acampamento.",
                 "O número de cascas de cigarra que\nvocê coletou no acampamento."
@@ -29,7 +30,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Você já sabe o esquema! Como<n>castigo\npor responder errado, você<n>tem que\nvoltar andando para a<n>academia! Tchau!"
+            "text": "Você já sabe o esquema! Como castigo<n>\npor responder errado, você tem que<n>\nvoltar andando para a academia! Tchau!"
         },
         {
             "name": "Monólogo",

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Just as Ines Fujin and I complete\nthe<n>day's training regimen..."
@@ -9,24 +10,24 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh yeah, I've got a delivery job\nlined<n>up after this. I think I might\nuse it to<n>get some solo training in.",
+            "text": "Oh yeah, I've got a delivery job\nlined up<n>after this. I think I might\nuse it to get<n>some solo training in.",
             "choice_data_list": [
                 "Solo training?"
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Yeah! I usually use my bike when I'm<n>making\ndeliveries, but this time I'll<n>use my legs!"
+            "text": "Yeah! I usually use my bike when I'm<n>making\ndeliveries, but this time I'll use<n>my legs!"
         },
         {
             "name": "Ines Fujin",
             "text": "Being able to sweat it out on my shift<n>makes\ndelivering the perfect job for<n>training!"
         },
         {
-            "text": "Ines Fujin might be raring to go, but<n>\nshe could very well overexert herself<n>\nif she delivers everything on foot...",
+            "text": "Ines Fujin might be raring to go, but\nshe<n>could very well overexert herself\nif she<n>delivers everything on foot...",
             "choice_data_list": [
                 "Do your best!",
-                "You'll strain yourself, so\nride your bike instead."
+                "You'll strain yourself, so ride your bike instead."
             ]
         },
         {
@@ -34,18 +35,18 @@
             "text": "Thanks! Okay, off I go!"
         },
         {
-            "text": "Ines Fujin makes her deliveries\nwith<n>all the vigor she can muster,\nbuilding<n>up her strength in the process."
+            "text": "Ines Fujin makes her deliveries with\nall<n>the vigor she can muster, building\nup her<n>strength in the process."
         },
         {
             "name": "Ines Fujin",
-            "text": "...Well, I guess if I end up exhausting<n>\nmyself, I won't be in any state\nto do<n>my regular training..."
+            "text": "...Well, I guess if I end up exhausting<n>myself, I\nwon't be in any state to do my<n>regular training..."
         },
         {
             "name": "Ines Fujin",
-            "text": "Got it! If that's what you\nthink's best,<n>I'll go on my bike!"
+            "text": "Got it! If that's what you\nthink's best, I'll<n>go on my bike!"
         },
         {
-            "text": "Earnestly heeding my request, Ines<n>\nFujin takes care not to overwork<n>herself."
+            "text": "Earnestly heeding my request, Ines Fujin<n>\ntakes care not to overwork herself."
         }
     ]
 }

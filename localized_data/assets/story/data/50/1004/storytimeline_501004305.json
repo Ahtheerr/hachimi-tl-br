@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Maruzensky",
@@ -16,11 +17,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É, estou <i>exausta</i>... Pode me\ncobrir<n>com mais uns elogios?"
+            "text": "É, estou <i>exausta</i>... Pode me\ncobrir com<n>mais uns elogios?"
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe, brincadeirinha! Tenho uma<n>\nentrevista chegando, então ainda<n>\npreciso me esforçar mais um<n>pouquinho!",
+            "text": "Hehe, brincadeirinha! Tenho uma<n>\nentrevista chegando, então ainda<n>\npreciso me esforçar mais um pouquinho!",
             "choice_data_list": [
                 "E a próxima é o Satsuki Sho!",
                 "E a próxima é o Satsuki Sho!"
@@ -39,7 +40,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É uma baita corrida — vai ser tão<n>\nemocionante! Vamos fazer tudo o que<n>pudermos\npara nos preparar para o<n>Satsuki Sho!",
+            "text": "É uma baita corrida — vai ser tão<n>emocionante!\nVamos fazer tudo o que<n>pudermos\npara nos preparar para o<n>Satsuki Sho!",
             "color_text_info_list": [
                 "Satsuki Sho"
             ]
@@ -50,7 +51,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, o Spring Stakes, o prelúdio<n>\ndas Clássicas, chega ao fim."
+            "text": "E assim, o Spring Stakes, o prelúdio\ndas<n>Clássicas, chega ao fim."
         },
         {
             "name": "Monólogo",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Aquele é... o treinador da<n>Maruzensky?"
+            "text": "Aquele é... o treinador da Maruzensky?"
         },
         {
             "name": "Special Week",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Special Week",
-            "text": "...Eita! Ah, não — isso\nera para ser<n>segredo!"
+            "text": "...Eita! Ah, não — isso era para ser<n>segredo!"
         },
         {
             "name": "Special Week",
-            "text": "Você não viu nada, ok? Vou me meter<n>\nem encrenca se alguém descobrir<n>\nque estou correndo tão tarde!",
+            "text": "Você não viu nada, ok? Vou me meter<n>\nem encrenca se alguém descobrir\nque<n>estou correndo tão tarde!",
             "choice_data_list": [
                 "Não se force demais, ok?",
                 "Não se force demais, ok?"
@@ -86,11 +87,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Ehehe... Eu gosto mesmo de\ncorrer.<n>Pouco a pouco, sinto de\nverdade que<n>estou melhorando."
+            "text": "Ehehe... Eu gosto mesmo de correr.<n>Pouco a\npouco, sinto de verdade que<n>estou melhorando."
         },
         {
             "name": "Special Week",
-            "text": "Estou até chegando mais perto de<n>correr\ncom alguém como a<n>Maruzensky..."
+            "text": "Estou até chegando mais perto de correr<n>\ncom alguém como a Maruzensky..."
         },
         {
             "name": "Special Week",
@@ -98,7 +99,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu e a Grass estamos ansiosas para<n>ver\na Maruzensky correr, então, por<n>favor,\ndiga a ela para mandar ver de<n>verdade!",
+            "text": "Eu e a Grass estamos ansiosas para ver\na<n>Maruzensky correr, então, por favor,<n>\ndiga a ela para mandar ver de verdade!",
             "choice_data_list": [
                 "Vou dizer!",
                 "Vou dizer!"
@@ -110,11 +111,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A jovem aluna, correndo\natrás de<n>seu exemplo..."
+            "text": "A jovem aluna, correndo atrás de seu<n>exemplo..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece tão feliz ao ir embora.\nÉ<n>um contraste gritante com o\nestado<n>recente da Maruzensky..."
+            "text": "Ela parece tão feliz ao ir embora. É um<n>contraste\ngritante com o estado recente<n>da Maruzensky..."
         }
     ]
 }

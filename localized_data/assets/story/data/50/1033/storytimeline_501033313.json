@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "E aquela a conquistar a glória nesta<n>\ncorrida final da Tríplice Coroa<n>Clássica é—"
+            "text": "E aquela a conquistar a glória nesta<n>\ncorrida final da Tríplice Coroa Clássica<n>é—"
         },
         {
             "name": "Narrador",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(Isso não é o bastante! Não chega<n>\nnem <i>perto</i> de compensar o que eu<n>fiz!)"
+            "text": "(Isso não é o bastante! Não chega\nnem<n><i>perto</i> de compensar o que eu fiz!)"
         },
         {
             "name": "Admire Vega",
@@ -38,26 +39,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu volto para o meu quarto para<n>pensar\nem nossos objetivos de<n>corrida."
+            "text": "Eu volto para o meu quarto para\npensar<n>em nossos objetivos de corrida."
         },
         {
             "name": "Monólogo",
-            "text": "O comportamento de Admire Vega<n>\nnão parece ter mudado mesmo\napós<n>sua vitória no Kikuka Sho."
+            "text": "O comportamento de Admire Vega\nnão<n>parece ter mudado mesmo\napós sua<n>vitória no Kikuka Sho."
         },
         {
             "name": "Monólogo",
             "text": "Ela ainda se sente tão\nangustiada<n>quanto sempre."
         },
         {
-            "text": "Se ela quiser continuar dedicando\nas<n>suas conquistas à sua falecida\nirmã,<n>o Arima Kinen no final do ano\npode<n>ser seu próximo objetivo.",
+            "text": "Se ela quiser continuar dedicando as<n>suas\nconquistas à sua falecida irmã, o<n>Arima Kinen\nno final do ano pode ser<n>seu próximo objetivo.",
             "color_text_info_list": [
                 "Arima Kinen"
             ]
         },
         {
-            "text": "Ou talvez ela prefira a Tríplice Coroa<n>de\nPrimavera Sênior, para a qual<n>também\nestive preparando materiais,<n>por precaução.",
+            "text": "Ou talvez ela prefira a Tríplice Coroa de<n>\nPrimavera Sênior, para a qual também<n>\nestive preparando materiais, por<n>precaução.",
             "choice_data_list": [
-                "Ou talvez... a gente deva\nesquecer de tudo isso."
+                "Ou talvez... a gente deva esquecer de tudo isso."
             ],
             "color_text_info_list": [
                 "Sênior"
@@ -65,11 +66,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Para alcançar seu objetivo, acho que<n>ela\nprecisa tirar uma pausa mais<n>prolongada."
+            "text": "Para alcançar seu objetivo, acho que ela<n>\nprecisa tirar uma pausa mais<n>prolongada."
         },
         {
             "name": "Monólogo",
-            "text": "Nesse caso, visar o Takarazuka\nKinen<n>no próximo verão seria o\nmelhor. Eu<n>começo a compilar os\ndocumentos<n>para apresentar a ela.",
+            "text": "Nesse caso, visar o Takarazuka Kinen no<n>\npróximo verão seria o melhor. Eu<n>começo a\ncompilar os documentos para<n>apresentar a ela.",
             "color_text_info_list": [
                 "Takarazuka Kinen"
             ]
@@ -102,13 +103,13 @@
             "text": "...Oi. Para onde você está indo?\nJá<n>passou do toque de recolher."
         },
         {
-            "text": "Treinamento noturno.\nJá solicitei a<n>permissão."
+            "text": "Treinamento noturno. Já solicitei a<n>permissão."
         },
         {
             "text": "Treinamento, é..."
         },
         {
-            "text": "Você... discutiu isso com seu<n>treinador?"
+            "text": "Você... discutiu isso com seu treinador?"
         },
         {
             "name": "Narita Top Road",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Nós terminamos uma corrida ontem<n>\nmesmo. Você poderia pelo menos<n>tentar\ndescansar um pouco mais<n>antes de—"
+            "text": "Nós terminamos uma corrida ontem<n>\nmesmo. Você poderia pelo menos tentar<n>\ndescansar um pouco mais antes de—"
         },
         {
             "name": "Admire Vega",
@@ -176,7 +177,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sua rejeição afiada ecoa\natravés do<n>ar parado da noite."
+            "text": "Sua rejeição afiada ecoa\natravés do ar<n>parado da noite."
         },
         {
             "name": "Narita Top Road",
@@ -200,15 +201,15 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Então não chegue mais perto.\nNão<n>jogue a sua luz sobre mim."
+            "text": "Então não chegue mais perto.\nNão jogue<n>a sua luz sobre mim."
         },
         {
             "name": "Admire Vega",
-            "text": "Senão eu não conseguirei enxergá-la.<n>\nEu não conseguirei mais falar com<n>ela."
+            "text": "Senão eu não conseguirei enxergá-la.\nEu<n>não conseguirei mais falar com ela."
         },
         {
             "name": "Admire Vega",
-            "text": "A luz das estrelas não consegue me<n>\nalcançar a não ser que eu esteja no<n>\nescuro. Tenho que ficar na<n>escuridão..."
+            "text": "A luz das estrelas não consegue me<n>\nalcançar a não ser que eu esteja no<n>\nescuro. Tenho que ficar na escuridão..."
         },
         {
             "name": "Admire Vega",
@@ -220,11 +221,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A noite está pintada em uma<n>\nprofunda e sombria escuridão..."
+            "text": "A noite está pintada em uma\nprofunda e<n>sombria escuridão..."
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto a fraca luz das estrelas<n>\nbrilha sobre meus documentos\npara o<n>Takarazuka Kinen."
+            "text": "Enquanto a fraca luz das estrelas brilha<n>sobre\nmeus documentos para o<n>Takarazuka Kinen."
         }
     ]
 }

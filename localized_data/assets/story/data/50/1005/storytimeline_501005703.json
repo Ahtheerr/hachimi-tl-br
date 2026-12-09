@@ -1,35 +1,36 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "A Fuji Kiseki e eu estamos voltando<n>\npara casa depois de um dia de folga."
+            "text": "A Fuji Kiseki e eu estamos voltando\npara<n>casa depois de um dia de folga."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu quero te agradecer de verdade<n>por ter me\nacompanhado àquela<n>exposição um tempo atrás."
+            "text": "Eu quero te agradecer de verdade\npor<n>ter me acompanhado àquela\nexposição<n>um tempo atrás."
         },
         {
             "name": "Fuji Kiseki",
             "text": "O que me diz de darmos uma olhada<n>\nnaquele evento do panfleto na sua<n>mesa?"
         },
         {
-            "text": "Eu lembro desse panfleto. Pelo jeito,<n>\nvai rolar uma experiência imersiva\nde<n>\"escape room\" no shopping."
+            "text": "Eu lembro desse panfleto. Pelo jeito,\nvai<n>rolar uma experiência imersiva\nde<n>\"escape room\" no shopping."
         },
         {
-            "text": "Os participantes que conseguirem<n>\nescapar de um elenco de zumbis<n>dentro\ndo tempo limite ganham um<n>prêmio."
+            "text": "Os participantes que conseguirem<n>\nescapar de um elenco de zumbis dentro<n>\ndo tempo limite ganham um prêmio."
         },
         {
-            "text": "Isso chamou minha atenção porque a<n>\nlista de prêmios inclui um modelo<n>novo de\ncalçado feito sob medida<n>para Umamusume."
-        },
-        {
-            "name": "Fuji Kiseki",
-            "text": "Podemos ir juntos. Afinal de contas,<n>\neu sou uma ótima corredora!"
+            "text": "Isso chamou minha atenção porque a<n>lista\nde prêmios inclui um modelo novo<n>de\ncalçado feito sob medida para<n>Umamusume."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Vou retribuir o favor\ncom uma vitória<n>incrível!"
+            "text": "Podemos ir juntos. Afinal de contas,\neu<n>sou uma ótima corredora!"
         },
         {
-            "text": "Não tenho como recusar a oferta dela,<n>\nentão partimos depressa para o<n>evento!"
+            "name": "Fuji Kiseki",
+            "text": "Vou retribuir o favor com uma vitória<n>incrível!"
+        },
+        {
+            "text": "Não tenho como recusar a oferta dela,<n>\nentão partimos depressa para o evento!"
         },
         {
             "name": "Equipe do Evento",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Equipe do Evento",
-            "text": "Estão todos prontos? Podem<n>começar!"
+            "text": "Estão todos prontos? Podem começar!"
         },
         {
             "name": "Zumbis",
@@ -45,19 +46,19 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Uau, a maquiagem deles está<n>\nimpecá—digo, que zumbis<n>assustadores!"
+            "text": "Uau, a maquiagem deles está<n>\nimpecá—digo, que zumbis assustadores!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eles são tão rápidos. Será que o<n>elen—cof,\ncof! Será que esses zumbis<n>eram\nUmamusume quando estavam<n>vivos?"
+            "text": "Eles são tão rápidos. Será que o<n>\nelen—cof, cof! Será que esses zumbis<n>\neram Umamusume quando estavam<n>vivos?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Opa, lá vêm eles! Vamos sair de<n>fininho!"
+            "text": "Opa, lá vêm eles! Vamos sair de fininho!"
         },
         {
             "name": "Participante Homem",
-            "text": "Não, por favor! Não cheguem perto!<n>\nSó faltam dez minutos! Gaaah!"
+            "text": "Não, por favor! Não cheguem perto!\nSó<n>faltam dez minutos! Gaaah!"
         },
         {
             "name": "Fuji Kiseki",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Isso não é nada bom! Temos que\ndar<n>o fora daqui rápido! Vamos!"
+            "text": "Isso não é nada bom! Temos que\ndar o<n>fora daqui rápido! Vamos!"
         },
         {
             "name": "Fuji Kiseki",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Onde nós estamos? Hm, consigo ver<n>\no primeiro andar da sacada, então<n>\ndevemos estar no segundo andar.<n>\nPrecisamos achar um esconderijo,<n>rápido."
+            "text": "Onde nós estamos? Hm, consigo ver\no<n>primeiro andar da sacada, então<n>\ndevemos estar no segundo andar.<n>\nPrecisamos achar um esconderijo,<n>rápido."
         },
         {
             "name": "Zumbis",
@@ -103,10 +104,10 @@
             "text": "Um ataque em pinça?! Isso é mau..."
         },
         {
-            "text": "Estamos cercados por zumbis. Já<n>\nseria difícil para a Fuji Kiseki fugir<n>\nsozinha, muito menos nós dois<n>juntos!"
+            "text": "Estamos cercados por zumbis. Já\nseria<n>difícil para a Fuji Kiseki fugir\nsozinha,<n>muito menos nós dois juntos!"
         },
         {
-            "text": "Eu quebro a cabeça pensando em<n>uma\nsaída. Para garantir que ela<n>escape\ne vença com segurança, eu<n>preciso...",
+            "text": "Eu quebro a cabeça pensando em uma<n>\nsaída. Para garantir que ela escape\ne<n>vença com segurança, eu preciso...",
             "choice_data_list": [
                 "Pegar a Fuji Kiseki no colo e\npular para o primeiro andar.",
                 "Servir de isca."
@@ -121,14 +122,14 @@
             "text": "Grrr!"
         },
         {
-            "text": "Os zumbis estão quase em cima da<n>\ngente. Não há tempo para explicar.\nEu<n>a pego no colo e a seguro firme."
+            "text": "Os zumbis estão quase em cima da<n>\ngente. Não há tempo para explicar.\nEu a<n>pego no colo e a seguro firme."
         },
         {
             "name": "Fuji Kiseki",
             "text": "T-Treinador?!"
         },
         {
-            "text": "Eu salto! E pousamos no primeiro<n>andar."
+            "text": "Eu salto! E pousamos no primeiro andar."
         },
         {
             "name": "Equipe do Evento",
@@ -142,15 +143,15 @@
             ]
         },
         {
-            "text": "E assim, o evento termina e nós<n>\nsaímos de mãos vazias devido\nao<n>meu excesso de entusiasmo."
+            "text": "E assim, o evento termina e nós saímos<n>de mãos\nvazias devido ao meu excesso<n>de entusiasmo."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não me olhe com essa cara! Estique<n>logo esse\ntornozelo para eu colocar<n>uma compressa."
+            "text": "Não me olhe com essa cara! Estique logo<n>esse\ntornozelo para eu colocar uma<n>compressa."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu não acredito que você realmente<n>\nfez isso. Se você tivesse me contado<n>\no que planejava fazer, eu poderia<n>ter..."
+            "text": "Eu não acredito que você realmente\nfez<n>isso. Se você tivesse me contado o\nque<n>planejava fazer, eu poderia ter..."
         },
         {
             "name": "Fuji Kiseki",
@@ -158,7 +159,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você me pegou no colo e pulou<n>porque\nnão queria que eu<n>machucasse\nas minhas pernas, não<n>foi?",
+            "text": "Você me pegou no colo e pulou\nporque<n>não queria que eu machucasse\nas minhas<n>pernas, não foi?",
             "choice_data_list": [
                 "B-Bom..."
             ]
@@ -180,22 +181,22 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E, nas raras vezes em que me<n>protegeram,\neu sempre me senti<n>super mal com isso."
+            "text": "E, nas raras vezes em que me<n>protegeram,\neu sempre me senti super<n>mal com isso."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas com você... Não sei bem\no que é,<n>só sei que é diferente."
+            "text": "Mas com você... Não sei bem\no que é, só<n>sei que é diferente."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A única coisa que sinto agora é<n>\nalegria. Obrigada por me proteger.\nDo<n>fundo do meu coração."
+            "text": "A única coisa que sinto agora é\nalegria.<n>Obrigada por me proteger.\nDo fundo do<n>meu coração."
         },
         {
             "text": "Ela dá um passo na minha direção..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Deixando isso de lado, você ainda<n>\nestá machucado. Como punição, eu<n>\nvou te levar nas costas até em casa!",
+            "text": "Deixando isso de lado, você ainda\nestá<n>machucado. Como punição, eu\nvou te<n>levar nas costas até em casa!",
             "choice_data_list": [
                 "E-Espera!"
             ]
@@ -205,7 +206,7 @@
             "text": "Para de se debater! É isso que você<n>\nganha por ser tão inconsequente."
         },
         {
-            "text": "Fuji Kiseki caminha em direção ao<n>\npôr do sol me carregando nas costas.<n>\nNão consigo ver o seu rosto, mas<n>\nsinto a felicidade irradiando dela."
+            "text": "Fuji Kiseki caminha em direção ao pôr<n>do sol me\ncarregando nas costas. Não<n>consigo ver o seu\nrosto, mas sinto a<n>felicidade irradiando dela."
         },
         {
             "name": "Fuji Kiseki",
@@ -213,7 +214,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não! De jeito nenhum! Não posso<n>\ndeixar você fazer isso! Se alguém vai<n>\nservir de isca, esse alguém serei e—",
+            "text": "Não! De jeito nenhum! Não posso\ndeixar<n>você fazer isso! Se alguém vai\nservir de<n>isca, esse alguém serei e—",
             "choice_data_list": [
                 "Você consegue! Você consegue\nfugir, mas só se for sozinha!",
                 "Você consegue! Você consegue\nfugir, mas só se for sozinha!"
@@ -232,7 +233,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu não esquecerei do seu\nsacrifício!<n>Vou vencer por você!"
+            "text": "Eu não esquecerei do seu\nsacrifício! Vou<n>vencer por você!"
         },
         {
             "name": "Fuji Kiseki",
@@ -240,59 +241,59 @@
         },
         {
             "name": "Participante Mulher Capturada A",
-            "text": "Uau! Parece que todos os zumbis<n>\nestão indo atrás da última pes—que<n>\nloucura! Aquela não é a Fuji Kiseki?!"
+            "text": "Uau! Parece que todos os zumbis\nestão<n>indo atrás da última pes—que\nloucura!<n>Aquela não é a Fuji Kiseki?!"
         },
         {
             "name": "Participante Mulher Capturada B",
-            "text": "Pera, o quê? Ai, meu Deus, é ela<n>\nmesma! Ela tá correndo feito louca!"
+            "text": "Pera, o quê? Ai, meu Deus, é ela\nmesma!<n>Ela tá correndo feito louca!"
         },
         {
             "name": "Fuji Kiseki",
             "text": "Raaaaah!"
         },
         {
-            "text": "Fuji Kiseki dá uma última arrancada<n>\nde velocidade e evita por muito pouco<n>\nas garras da horda de zumbis! Ela<n>\npassa voando por eles e vence!"
+            "text": "Fuji Kiseki dá uma última arrancada\nde<n>velocidade e evita por muito\npouco as<n>garras da horda de zumbis!\nEla passa<n>voando por eles e vence!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ufa! Eu consegui! Aqueles zumbis<n>eram\ntão rápidos que eu quase fui<n>pega.",
+            "text": "Ufa! Eu consegui! Aqueles zumbis eram<n>\ntão rápidos que eu quase fui pega.",
             "choice_data_list": [
                 "Isso foi incrível!"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Obrigada, mas eu não teria<n>conseguido sem\naquele feitiço que<n>você lançou em mim.",
+            "text": "Obrigada, mas eu não teria conseguido<n>sem\naquele feitiço que você lançou em<n>mim.",
             "choice_data_list": [
                 "Que feitiço?"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você não se lembra? Você\ndisse:<n>\"Você consegue!\""
+            "text": "Você não se lembra? Você\ndisse: \"Você<n>consegue!\""
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você não se lembra? Você\ndisse:<n>\"Você consegue!\""
+            "text": "Você não se lembra? Você\ndisse: \"Você<n>consegue!\""
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Depois de ouvir essas palavras, eu<n>sabia\nque eu <i>tinha</i> que conseguir.<n>Você botou tanta\nfé em mim, eu não<n>podia te decepcionar.",
+            "text": "Depois de ouvir essas palavras, eu sabia<n>que\neu <i>tinha</i> que conseguir. Você botou<n>tanta\nfé em mim, eu não podia te<n>decepcionar.",
             "choice_data_list": [
                 "Fuji..."
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe! Suas palavras literalmente\ntêm<n>um poder mágico sobre mim!"
+            "text": "Hehe! Suas palavras literalmente\ntêm um<n>poder mágico sobre mim!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Elas me deram muito mais força do<n>\nque eu jamais poderia imaginar. Sou<n>\ninvencível enquanto você estiver<n>comigo!"
+            "text": "Elas me deram muito mais força do\nque<n>eu jamais poderia imaginar. Sou<n>\ninvencível enquanto você estiver<n>comigo!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu sinto que poderia correr<n>literalmente\naté o fim do mundo com<n>uma única\npalavra mágica de<n>incentivo sua."
+            "text": "Eu sinto que poderia correr literalmente<n>\naté o fim do mundo com uma única<n>\npalavra mágica de incentivo sua."
         },
         {
             "name": "Fuji Kiseki",
@@ -300,10 +301,10 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "De qualquer forma, foi um evento<n>\nmuito divertido! Temos que fazer\nisso<n>de novo qualquer dia desses."
+            "text": "De qualquer forma, foi um evento\nmuito<n>divertido! Temos que fazer\nisso de novo<n>qualquer dia desses."
         },
         {
-            "text": "A Fuji Kiseki e eu ficamos<n>planejando\nnosso próximo passeio<n>juntos enquanto\nvoltamos sem<n>pressa para casa."
+            "text": "A Fuji Kiseki e eu ficamos planejando<n>\nnosso próximo passeio juntos enquanto<n>\nvoltamos sem pressa para casa."
         }
     ]
 }

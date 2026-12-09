@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Algum tempo depois, ouço uma batida<n>na porta da sala da equipe de<n>treinamento."
+            "text": "Algum tempo depois, ouço uma batida<n>na\nporta da sala da equipe de<n>treinamento."
         },
         {
             "name": "Mejiro Dober",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Er, o que você disse antes ainda é<n>verdade? Você ainda está disposto a<n>me apoiar?",
+            "text": "Er, o que você disse antes ainda é<n>verdade?\nVocê ainda está disposto a me<n>apoiar?",
             "choice_data_list": [
                 "Fico muito feliz em te ver, Dober.",
                 "Claro que estou, Dober."
@@ -30,15 +31,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Então, por favor. Você pode me<n>ajudar a vencer?"
+            "text": "Então, por favor. Você pode me ajudar<n>a vencer?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Se não se importar... Por favor, me<n>ajude a vencer."
+            "text": "Se não se importar... Por favor, me ajude<n>a vencer."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Esta próxima corrida de treino é<n>minha última chance de oferecer uma<n>vitória para a Treinadora.",
+            "text": "Esta próxima corrida de treino é minha<n>última\nchance de oferecer uma vitória<n>para a Treinadora.",
             "choice_data_list": [
                 "Nós vamos vencer — juntos."
             ]
@@ -61,7 +62,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela certamente tem o que é preciso<n>para ser uma excelente corredora, e<n>sua melhora diária é tangível.<n>Algumas preocupações persistem, no<n>entanto.",
+            "text": "Ela certamente tem o que é preciso para<n>ser uma\nexcelente corredora, e sua<n>melhora diária é tangível.\nAlgumas<n>preocupações persistem, no entanto.",
             "choice_data_list": [
                 "Foi um ótimo tempo, Dober.",
                 "Foi um ótimo tempo, Dober."
@@ -73,30 +74,30 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Obrigada. Senti que esse foi um dos<n>meus melhores também. Mas mesmo<n>assim..."
+            "text": "Obrigada. Senti que esse foi um dos<n>meus\nmelhores também. Mas mesmo<n>assim..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Estou preocupada em não conseguir<n>repetir esses tipos de resultados na<n>frente de uma multidão."
+            "text": "Estou preocupada em não conseguir<n>repetir esses\ntipos de resultados na<n>frente de uma multidão."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Estou preocupada em não conseguir<n>repetir esses tipos de resultados na<n>frente de uma multidão."
+            "text": "Estou preocupada em não conseguir<n>repetir esses\ntipos de resultados na<n>frente de uma multidão."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Vou fazer mais uma. Por favor,<n>marque meu tempo de novo."
+            "text": "Vou fazer mais uma. Por favor, marque<n>meu tempo de novo."
         },
         {
             "name": "Monólogo",
-            "text": "Tendo compartilhado seus<n>pensamentos, ela decola mais uma<n>vez. Parece que os bloqueios mentais<n>são bem profundos.",
+            "text": "Tendo compartilhado seus<n>pensamentos, ela decola mais uma\nvez.<n>Parece que os bloqueios mentais são<n>bem profundos.",
             "choice_data_list": [
                 "Se eu pudesse fazer alguma coisa... qualquer\ncoisa..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ao vê-la continuar dando o seu<n>melhor, um pensamento me ocorre."
+            "text": "Ao vê-la continuar dando o seu melhor,<n>um pensamento me ocorre."
         },
         {
             "name": "Mejiro Dober",
@@ -104,21 +105,21 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo antes de eu assumir as<n>funções principais de treino, notei<n>uma coisa sobre a maneira como ela<n>corre pela pista.",
+            "text": "Mesmo antes de eu assumir as funções<n>principais de treino,\nnotei uma coisa<n>sobre a maneira como ela corre pela<n>pista.",
             "choice_data_list": [
                 "(Ela nunca olha realmente para as\narquibancadas, não é?)"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "Bem, não, mas isso não é normal?<n>Quando estou correndo, só quero<n>focar na pista.",
+            "text": "Bem, não, mas isso não é normal?<n>Quando\nestou correndo, só quero focar<n>na pista.",
             "choice_data_list": [
-                "Você pode estar se\nesforçando demais para não\nolhar para elas."
+                "Você pode estar se esforçando demais para não\nolhar para elas."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Talvez pensar demais em não olhar<n>para as arquibancadas esteja<n>causando uma quebra em sua<n>concentração geral."
+            "text": "Talvez pensar demais em não olhar para<n>as arquibancadas\nesteja causando uma<n>quebra em sua concentração geral."
         },
         {
             "name": "Mejiro Dober",
@@ -132,12 +133,12 @@
             "name": "Mejiro Dober",
             "text": "O que... você quer tentar?",
             "choice_data_list": [
-                "Mesmo que seja por apenas um segundo, por\nque você não tenta olhar\npara os espectadores?"
+                "Mesmo que seja por apenas um segundo, por\nque você não tenta olhar para os espectadores?"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "O quê?! E-eu não consigo fazer isso...<n>Eu sou tão—",
+            "text": "O quê?! E-eu não consigo fazer isso... Eu<n>sou tão—",
             "choice_data_list": [
                 "Eu estarei bem ali, torcendo por você.",
                 "Eu estarei bem ali, torcendo por você."
@@ -164,19 +165,19 @@
         },
         {
             "name": "Air Groove",
-            "text": "É, sem dúvida, devido aos rumores<n>da aposentadoria daquela treinadora<n>famosa. Provavelmente há muitos<n>treinadores querendo recrutar a<n>Dober."
+            "text": "É, sem dúvida, devido aos rumores da<n>aposentadoria\ndaquela treinadora<n>famosa. Provavelmente há\nmuitos<n>treinadores querendo recrutar a Dober."
         },
         {
             "name": "Air Groove",
-            "text": "Embora se saiba que ela ainda<n>encontra algumas dificuldades, ela<n>ainda <i>é</i> uma Mejiro, afinal de contas."
+            "text": "Embora se saiba que ela ainda encontra<n>algumas\ndificuldades, ela ainda <i>é</i> uma<n>Mejiro, afinal de contas."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Acho que sim... Mas será que ela vai<n>ficar bem? Ela tem se esforçado<n>demais, e estou preocupada que ela<n>acabe se machucando."
+            "text": "Acho que sim... Mas será que ela vai<n>ficar bem? Ela tem se esforçado\ndemais,<n>e estou preocupada que ela acabe se<n>machucando."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Hmm... Ryan, acho que você não<n>deveria se preocupar. Ela com<n>certeza ficará bem."
+            "text": "Hmm... Ryan, acho que você não deveria<n>\nse preocupar. Ela com certeza ficará<n>bem."
         },
         {
             "name": "Air Groove",
@@ -188,11 +189,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Treinadora... Ela com certeza veio me<n>ver hoje, não veio? Eu quero vencer.<n>Eu quero vencer! Quero vencer por<n>ela hoje!)"
+            "text": "(Treinadora... Ela com certeza veio me<n>ver hoje, não veio? Eu\nquero vencer. Eu<n>quero vencer! Quero vencer por ela<n>hoje!)"
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Mas... é tudo igual... Meu batimento<n>cardíaco está insuportavelmente<n>alto...)",
+            "text": "(Mas... é tudo igual... Meu batimento<n>\ncardíaco está insuportavelmente alto...)",
             "choice_data_list": [
                 "Dober, aqui!",
                 "Dober, aqui!"
@@ -216,7 +217,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Por que você está gritando... Seu<n>bobo."
+            "text": "Por que você está gritando... Seu bobo."
         },
         {
             "name": "Mejiro Dober",
@@ -224,11 +225,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Está prestes a começar — a corrida<n>final que a treinadora-chefe da<n>Mejiro Dober poderá presidir."
+            "text": "Está prestes a começar — a corrida final<n>que a\ntreinadora-chefe da Mejiro Dober<n>poderá presidir."
         },
         {
             "name": "Monólogo",
-            "text": "Está prestes a começar — a corrida<n>final que a treinadora-chefe da<n>Mejiro Dober poderá presidir."
+            "text": "Está prestes a começar — a corrida final<n>que a\ntreinadora-chefe da Mejiro Dober<n>poderá presidir."
         },
         {
             "name": "Monólogo",
@@ -240,11 +241,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Meu batimento cardíaco ainda está<n>tão alto... Ainda acho que não consigo<n>correr exatamente como faço nos<n>treinos.)"
+            "text": "(Meu batimento cardíaco ainda está tão<n>alto... Ainda acho\nque não consigo<n>correr exatamente como faço nos<n>treinos.)"
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Eu odeio ser o centro das atenções.<n>Os gritos, os vivas, a própria<n>sensação da presença deles... Não<n>quero olhar para quem está rindo de<n>mim...)"
+            "text": "(Eu odeio ser o centro das atenções. Os<n>gritos,\nos vivas, a própria sensação da<n>presença deles...\nNão quero olhar para<n>quem está rindo de mim...)"
         },
         {
             "name": "Mejiro Dober",
@@ -252,7 +253,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Mas mesmo assim! Existem<n>pessoas ali que realmente acreditam<n>em mim!)"
+            "text": "(Mas mesmo assim! Existem pessoas\nali<n>que realmente acreditam em mim!)"
         },
         {
             "name": "Mejiro Dober",
@@ -268,19 +269,19 @@
         },
         {
             "name": "Treinador-chefe",
-            "text": "Primeiro lugar... Bell, foi uma corrida<n>maravilhosa. Estou tão feliz por você,<n>e agora —"
+            "text": "Primeiro lugar... Bell, foi uma corrida<n>\nmaravilhosa. Estou tão feliz por você, e<n>agora —"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Treinadora. Muito obrigada por vir<n>hoje."
+            "text": "Treinadora. Muito obrigada por vir hoje."
         },
         {
             "name": "Treinador-chefe",
-            "text": "Hehe, eu é que deveria te agradecer!<n>Estou tão feliz por ter podido te ver<n>vencer. Agora não resta nada na<n>minha mente antes de me aposentar."
+            "text": "Hehe, eu é que deveria te agradecer!<n>Estou tão\nfeliz por ter podido te ver<n>vencer. Agora não resta\nnada na minha<n>mente antes de me aposentar."
         },
         {
             "name": "Treinador-chefe",
-            "text": "Ah, espere, é mentira. Tem uma coisa.<n>Bell, o que você planeja fazer agora?"
+            "text": "Ah, espere, é mentira. Tem uma coisa.<n>\nBell, o que você planeja fazer agora?"
         },
         {
             "name": "Mejiro Dober",
@@ -291,11 +292,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Eu pretendo continuar treinando com<n>o nosso treinador assistente."
+            "text": "Eu pretendo continuar treinando com o<n>nosso treinador assistente."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Você não vai dizer \"não\" depois de<n>tudo isso, vai?\""
+            "text": "Você não vai dizer \"não\" depois de tudo<n>isso, vai?\""
         },
         {
             "name": "Mejiro Dober",
@@ -303,11 +304,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com a bênção da mulher que se<n>aposenta, concluo o contrato para me<n>tornar o novo treinador da Mejiro<n>Dober."
+            "text": "Com a bênção da mulher que se<n>aposenta, concluo o\ncontrato para me<n>tornar o novo treinador da Mejiro<n>Dober."
         },
         {
             "name": "Monólogo",
-            "text": "Com a bênção da mulher que se<n>aposenta, concluo o contrato para me<n>tornar a nova treinadora da Mejiro<n>Dober."
+            "text": "Com a bênção da mulher que se<n>aposenta, concluo o\ncontrato para me<n>tornar a nova treinadora da Mejiro<n>Dober."
         }
     ]
 }

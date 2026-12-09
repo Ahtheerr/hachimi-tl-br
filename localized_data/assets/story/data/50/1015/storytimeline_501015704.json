@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Treinador, você se lembra da<n>\nprincesa de pijama, não é?"
+            "text": "Treinador, você se lembra da\nprincesa<n>de pijama, não é?"
         },
         {
             "name": "Monólogo",
-            "text": "A princesa de pijama? Ela deve<n>\nestar falando da fã que escapou\ndo<n>hospital para conhecê-la."
+            "text": "A princesa de pijama? Ela deve estar<n>falando\nda fã que escapou do hospital<n>para conhecê-la."
         },
         {
             "name": "T.M. Opera O",
@@ -21,7 +22,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "É simples. Vamos até lá amanhã<n>\ncedinho e iluminaremos o caminho<n>\ncom meu sorriso deslumbrante!"
+            "text": "É simples. Vamos até lá amanhã\ncedinho<n>e iluminaremos o caminho\ncom meu<n>sorriso deslumbrante!"
         },
         {
             "name": "Monólogo",
@@ -68,7 +69,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Afinal, eu sou única no\nmundo... Ainda<n>assim!"
+            "text": "Afinal, eu sou única no mundo... Ainda<n>assim!"
         },
         {
             "name": "T.M. Opera O",
@@ -80,7 +81,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ó, bela Princesa de Pijama, não tema!<n>\nPois eu conheço a sua verdadeira<n>força!"
+            "text": "Ó, bela Princesa de Pijama, não tema!<n>\nPois eu conheço a sua verdadeira força!"
         },
         {
             "name": "Garota de Pijamas",
@@ -88,11 +89,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Meu querido amigo! As lágrimas dela<n>\nsão um sinal de fraqueza? Qual é o<n>\nsignificado que elas carregam?<n>Diga-me!"
+            "text": "Meu querido amigo! As lágrimas dela<n>\nsão um sinal de fraqueza? Qual é o<n>\nsignificado que elas carregam? Diga-me!"
         },
         {
             "name": "Monólogo",
-            "text": "O significado por trás das lágrimas<n>dela?\nA pergunta me pega de<n>surpresa, mas\nentendo o quanto a<n>resposta será importante.",
+            "text": "O significado por trás das lágrimas dela?<n>A\npergunta me pega de surpresa, mas<n>entendo\no quanto a resposta será<n>importante.",
             "choice_data_list": [
                 "Prova de coragem!",
                 "Arrependimento, com certeza!",
@@ -105,11 +106,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Exatamente! As lágrimas são<n>\nnecessárias para reunir a coragem de<n>\nenfrentar aquilo que está diante de<n>nós!"
+            "text": "Exatamente! As lágrimas são necessárias<n>\npara reunir a coragem de enfrentar<n>\naquilo que está diante de nós!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Não fraqueza, mas um espírito\nque se<n>ergue para desafiar aquilo\nque se<n>coloca em seu caminho!"
+            "text": "Não fraqueza, mas um espírito que se<n>ergue para\ndesafiar aquilo que se coloca<n>em seu caminho!"
         },
         {
             "name": "Garota de Pijamas",
@@ -128,11 +129,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Opera O está olhando diretamente<n>para\nmim. Isso só pode significar que<n>“o\ndragão” é o papel que devo<n>desempenhar."
+            "text": "Opera O está olhando diretamente\npara<n>mim. Isso só pode significar que “o<n>\ndragão” é o papel que devo<n>desempenhar."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Esse dragão é a encarnação da\nsua<n>fraqueza! Vá em frente e acabe\ncom<n>isso de uma vez por todas!"
+            "text": "Esse dragão é a encarnação da sua<n>\nfraqueza! Vá em frente e acabe\ncom isso<n>de uma vez por todas!"
         },
         {
             "name": "Garota de Pijamas",
@@ -148,7 +149,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Isso mesmo! Agora, mire no\ndragão!<n>Sua sagrada determinação<n>\ndespedaçará qualquer monstro!"
+            "text": "Isso mesmo! Agora, mire no dragão! Sua<n>sagrada\ndeterminação despedaçará<n>qualquer monstro!"
         },
         {
             "name": "Garota de Pijamas",
@@ -171,15 +172,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Princesa, parece que você não<n>\nprecisa mais de uma escolta."
+            "text": "Princesa, parece que você não\nprecisa<n>mais de uma escolta."
         },
         {
             "name": "Garota de Pijamas",
-            "text": "Eu... posso ir sozinha!\nNão vou fugir<n>de novo!"
+            "text": "Eu... posso ir sozinha! Não vou fugir de<n>novo!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Muito bem. Por ora, despeço-me de<n>\nvocê, ó bela e corajosa princesa.",
+            "text": "Muito bem. Por ora, despeço-me\nde<n>você, ó bela e corajosa princesa.",
             "choice_data_list": [
                 "Eu nunca chegarei aos seus pés, Opera O.",
                 "Eu nunca chegarei aos seus pés, Opera O."
@@ -187,23 +188,23 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Não precisa. Seu dragão\nfoi<n>convincente o bastante."
+            "text": "Não precisa. Seu dragão\nfoi convincente<n>o bastante."
         },
         {
             "name": "Monólogo",
-            "text": "Alguns dias depois, chega uma\ncarta<n>da menina. Ela diz que a\ncirurgia foi<n>um sucesso e que\nquer devolver o<n>espelho. E mais..."
+            "text": "Alguns dias depois, chega uma carta da<n>\nmenina. Ela diz que a cirurgia foi um<n>sucesso\ne que quer devolver o espelho.<n>E mais..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela pretende entregá-lo<n>pessoalmente, mas\ndesta vez estará<n>usando roupas para o dia."
+            "text": "Ela pretende entregá-lo pessoalmente,<n>mas\ndesta vez estará usando roupas<n>para o dia."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ahh, de fato! O arrependimento é a<n>\nfonte de sua dor! São lágrimas de<n>\nalguém que anseia por seguir em<n>frente!"
+            "text": "Ahh, de fato! O arrependimento é\na<n>fonte de sua dor! São lágrimas de<n>\nalguém que anseia por seguir em frente!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "É por isso que brilham com tanta<n>\nintensidade! Elas se agarram<n>\ndesesperadamente à esperança!"
+            "text": "É por isso que brilham com tanta<n>intensidade!\nElas se agarram<n>desesperadamente à esperança!"
         },
         {
             "name": "Garota de Pijamas",
@@ -222,11 +223,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Opera O está olhando diretamente<n>para\nmim. Isso só pode significar que<n>“o lorde\ndemônio” é o papel que<n>devo desempenhar."
+            "text": "Opera O está olhando diretamente para<n>\nmim. Isso só pode significar que “o lorde<n>\ndemônio” é o papel que devo<n>desempenhar."
         },
         {
             "name": "T.M. Opera O",
-            "text": "O Lorde Demônio é a encarnação do<n>seu\nmedo! Mostre a todos que<n>estiverem em\nseu caminho que você<n><i>vai</i> seguir em frente!"
+            "text": "O Lorde Demônio é a encarnação do<n>seu\nmedo! Mostre a todos que estiverem<n>em\nseu caminho que você <i>vai</i> seguir em<n>frente!"
         },
         {
             "name": "Garota de Pijamas",
@@ -242,7 +243,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Isso mesmo! Agora, mire no\ndemônio!<n>Sua sagrada determinação<n>\ndespedaçará qualquer monstro!"
+            "text": "Isso mesmo! Agora, mire no\ndemônio!<n>Sua sagrada determinação\ndespedaçará<n>qualquer monstro!"
         },
         {
             "name": "Garota de Pijamas",
@@ -265,15 +266,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Princesa, parece que você não<n>\nprecisa mais de uma escolta."
+            "text": "Princesa, parece que você não\nprecisa<n>mais de uma escolta."
         },
         {
             "name": "Garota de Pijamas",
-            "text": "Eu... posso ir sozinha!\nNão vou fugir<n>de novo!"
+            "text": "Eu... posso ir sozinha! Não vou fugir de<n>novo!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Muito bem. Por ora, despeço-me de<n>\nvocê, ó bela e corajosa princesa.",
+            "text": "Muito bem. Por ora, despeço-me\nde<n>você, ó bela e corajosa princesa.",
             "choice_data_list": [
                 "Eu sou um lorde da melancolia, hein...",
                 "Eu sou um lorde da melancolia, hein..."
@@ -281,7 +282,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Por favor, não deixe que\nisso<n>estrague seu humor."
+            "text": "Por favor, não deixe que\nisso estrague<n>seu humor."
         },
         {
             "name": "T.M. Opera O",
@@ -289,15 +290,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Alguns dias depois, chega uma\ncarta<n>da menina. Ela diz que a\ncirurgia foi<n>um sucesso e que\nquer devolver o<n>espelho. E mais..."
+            "text": "Alguns dias depois, chega uma carta da<n>\nmenina. Ela diz que a cirurgia foi um<n>sucesso\ne que quer devolver o espelho.<n>E mais..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela pretende entregá-lo<n>pessoalmente, mas\ndesta vez estará<n>usando roupas para o dia."
+            "text": "Ela pretende entregá-lo pessoalmente,<n>mas\ndesta vez estará usando roupas<n>para o dia."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Sim! Ter dúvidas é o que significa<n>\nestar viva, Princesa! São essas<n>\ndúvidas que a tornarão forte!"
+            "text": "Sim! Ter dúvidas é o que significa estar<n>viva,\nPrincesa! São essas dúvidas que a<n>tornarão forte!"
         },
         {
             "name": "Garota de Pijamas",
@@ -305,7 +306,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "De fato! E elas traçam o caminho<n>diante\nde você! Portanto, não há<n>problema algum\nem seu caminho ser<n>diferente do meu!"
+            "text": "De fato! E elas traçam o caminho diante<n>\nde você! Portanto, não há problema<n>algum\nem seu caminho ser diferente do<n>meu!"
         },
         {
             "name": "Garota de Pijamas",
@@ -317,18 +318,18 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Derrote a névoa fantasma que<n>\nencobre o caminho à sua frente!",
+            "text": "Derrote a névoa fantasma que\nencobre<n>o caminho à sua frente!",
             "choice_data_list": [
                 "A névoa fantasma?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Opera O está olhando diretamente<n>para\nmim. Isso só pode significar que<n>“a névoa\nfantasma” é o papel que<n>devo desempenhar."
+            "text": "Opera O está olhando diretamente para<n>\nmim. Isso só pode significar que “a<n>névoa\nfantasma” é o papel que devo<n>desempenhar."
         },
         {
             "name": "T.M. Opera O",
-            "text": "A névoa é tudo aquilo que já a<n>\nassustou! Vá em frente e acabe\ncom<n>isso de uma vez por todas!"
+            "text": "A névoa é tudo aquilo que já a assustou!<n>Vá em\nfrente e acabe com isso de uma<n>vez por todas!"
         },
         {
             "name": "Garota de Pijamas",
@@ -355,7 +356,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Princesa, não desvie os olhos! Você<n>\ntem o que é preciso para vencer!"
+            "text": "Princesa, não desvie os olhos! Você\ntem<n>o que é preciso para vencer!"
         },
         {
             "name": "Garota de Pijamas",
@@ -366,19 +367,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, a névoa fantasma é<n>\nderrotada pelas mãos da menina."
+            "text": "E assim, a névoa fantasma é\nderrotada<n>pelas mãos da menina."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Princesa, parece que você não<n>\nprecisa mais de uma escolta."
+            "text": "Princesa, parece que você não\nprecisa<n>mais de uma escolta."
         },
         {
             "name": "Garota de Pijamas",
-            "text": "Eu... posso ir sozinha!\nNão vou fugir<n>de novo!"
+            "text": "Eu... posso ir sozinha! Não vou fugir de<n>novo!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Muito bem. Por ora, despeço-me de<n>\nvocê, ó bela e corajosa princesa."
+            "text": "Muito bem. Por ora, despeço-me\nde<n>você, ó bela e corajosa princesa."
         },
         {
             "name": "T.M. Opera O",
@@ -390,11 +391,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Alguns dias depois, chega uma\ncarta<n>da menina. Ela diz que a\ncirurgia foi<n>um sucesso e que\nquer devolver o<n>espelho. E mais..."
+            "text": "Alguns dias depois, chega uma carta da<n>\nmenina. Ela diz que a cirurgia foi um<n>sucesso\ne que quer devolver o espelho.<n>E mais..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela pretende entregá-lo<n>pessoalmente, mas\ndesta vez estará<n>usando roupas para o dia."
+            "text": "Ela pretende entregá-lo pessoalmente,<n>mas\ndesta vez estará usando roupas<n>para o dia."
         }
     ]
 }

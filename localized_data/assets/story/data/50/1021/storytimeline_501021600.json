@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tamamo Cross",
-            "text": "Eu simplesmente adoro a sensação<n>\nantes de uma corrida! É eletrizante,<n>tipo\nter sido atingida por um<n>relâmpago!",
+            "text": "Eu simplesmente adoro a sensação\nantes<n>de uma corrida! É eletrizante, tipo\nter<n>sido atingida por um relâmpago!",
             "choice_data_list": [
                 "Tá nervosa?"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Bem, tô sim. Mas é aquele<n>\nnervosismo na medida certa pra<n>\ndeixar tudo mais emocionante!"
+            "text": "Bem, tô sim. Mas é aquele nervosismo<n>na\nmedida certa pra deixar tudo mais<n>emocionante!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Não dá pra vencer só na força bruta.<n>Cê\ntem que correr com a cabeça no<n>lugar!",
+            "text": "Não dá pra vencer só na força bruta. Cê<n>\ntem que correr com a cabeça no lugar!",
             "choice_data_list": [
                 "Eu sei que você consegue!",
                 "Eu sei que você consegue!"
@@ -21,11 +22,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hehe, pode apostar que consigo!<n>\nMantém as expectativas lá no alto<n>hoje!"
+            "text": "Hehe, pode apostar que consigo!<n>\nMantém as expectativas lá no alto hoje!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Relaxa aí e até mais tarde! Você tá<n>\nprestes a ver do que o Relâmpago<n>\nBranco <i>realmente</i> é capaz!"
+            "text": "Relaxa aí e até mais tarde! Você tá<n>prestes a ver\ndo que o Relâmpago<n>Branco <i>realmente</i> é capaz!"
         }
     ]
 }

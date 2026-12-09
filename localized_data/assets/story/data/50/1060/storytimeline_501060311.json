@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Espectadores",
-            "text": "Manda ver, Nice Nature!\nVocê foi<n>incrível lá!"
+            "text": "Manda ver, Nice Nature! Você foi<n>incrível lá!"
         },
         {
             "name": "Espectadores",
-            "text": "Fiquei chateado que a Teio não<n>\ncorreu, mas... você manda muito bem!"
+            "text": "Fiquei chateado que a Teio não\ncorreu,<n>mas... você manda muito bem!"
         },
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Treinador! Eu corri do meu\npróprio<n>jeito, não foi?",
+            "text": "Treinador! Eu corri do meu\npróprio jeito,<n>não foi?",
             "choice_data_list": [
                 "Isso aí!",
                 "Isso aí!"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Bom, se é assim que a Kikuka Sho<n>acaba\npra mim, não tenho do que<n>reclamar! Vou\naté me dar uns<n>tapinhas nas costas!",
+            "text": "Bom, se é assim que a Kikuka Sho acaba<n>\npra mim, não tenho do que reclamar!<n>\nVou até me dar uns tapinhas nas costas!",
             "choice_data_list": [
                 "Eu lhe apresento agora... o\nprêmio de \"Bom Trabalho\"!"
             ]
@@ -37,7 +38,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu dei um troféu de origami para a<n>Nice\nNature na Kokura Kinen pra dar<n>um\ngás na confiança dela. Como ela<n>já\nestava esperando por um, fiz de<n>novo."
+            "text": "Eu dei um troféu de origami para a\nNice<n>Nature na Kokura Kinen pra dar\num gás<n>na confiança dela. Como ela já\nestava<n>esperando por um, fiz de novo."
         },
         {
             "name": "Nice Nature",
@@ -49,15 +50,15 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Aí você pode me dar os\nparabéns<n>pelo meu sucesso. ♪"
+            "text": "Aí você pode me dar os\nparabéns pelo<n>meu sucesso. ♪"
         },
         {
             "name": "Nice Nature",
-            "text": "...Brincadeirinha. Não posso\nme achar<n>muito. Não teria sido\nassim se a Teio<n>estivesse aqui."
+            "text": "...Brincadeirinha. Não posso me achar<n>muito.\nNão teria sido assim se a Teio<n>estivesse aqui."
         },
         {
             "name": "Nice Nature",
-            "text": "Será que ela tá bem... e o\nquão grave<n>foi a lesão..."
+            "text": "Será que ela tá bem... e o\nquão grave foi<n>a lesão..."
         },
         {
             "name": "Nice Nature",
@@ -95,14 +96,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Nice Nature fez bonito na Kikuka<n>Sho e\ntem uma base de fãs forte.<n>Com certeza ela\ndá conta de encarar<n>a Arima Kinen agora!",
+            "text": "A Nice Nature fez bonito na Kikuka Sho<n>e\ntem uma base de fãs forte. Com<n>certeza ela\ndá conta de encarar a Arima<n>Kinen agora!",
             "color_text_info_list": [
                 "Arima Kinen"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Sem falar que a Arima Kinen vai<n>reunir\nalgumas das corredoras de<n>maior\ndestaque deste ano. Correr<n>contra\nelas vai ajudá-la a crescer<n>ainda mais."
+            "text": "Sem falar que a Arima Kinen vai reunir<n>\nalgumas das corredoras de maior<n>\ndestaque deste ano. Correr contra\nelas<n>vai ajudá-la a crescer ainda mais."
         },
         {
             "name": "Nice Nature",
@@ -110,11 +111,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Seria a corrida perfeita pra retribuir o<n>\ncarinho de quem sempre me apoia."
+            "text": "Seria a corrida perfeita pra retribuir\no<n>carinho de quem sempre me apoia."
         },
         {
             "name": "Nice Nature",
-            "text": "...Pode até ser impossível de eu<n>\nganhar. Mesmo que eu participe, tudo<n>\npode ir por água abaixo assim que\nos<n>portões abrirem. Ainda assim..."
+            "text": "...Pode até ser impossível de eu ganhar.<n>Mesmo\nque eu participe, tudo pode ir<n>por água abaixo\nassim que os portões<n>abrirem. Ainda assim..."
         },
         {
             "name": "Nice Nature",
@@ -125,7 +126,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, decidimos que a última<n>corrida\ndo seu Ano clássico será a<n>Arima Kinen!"
+            "text": "E assim, decidimos que a última corrida<n>\ndo seu Ano clássico será a Arima Kinen!"
         }
     ]
 }

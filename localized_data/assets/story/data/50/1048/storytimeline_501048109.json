@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tosen Jordan",
-            "text": "Aff... Já chegou a época das festas<n>de novo?"
+            "text": "Aff... Já chegou a época das festas de<n>novo?"
         },
         {
             "name": "Winning Ticket",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Olha, até tem uma cartinha junto!<n>\nVocê <i>tem</i> que comer tudo, Jordan!"
+            "text": "Olha, até tem uma cartinha junto!\nVocê<n><i>tem</i> que comer tudo, Jordan!"
         },
         {
             "name": "Tosen Jordan",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Quer saber? Não. Ia dar trabalho<n>\ndemais cozinhar tudo isso."
+            "text": "Quer saber? Não. Ia dar trabalho\ndemais<n>cozinhar tudo isso."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Melhor dividir com todo mundo da<n>escola.\nTickezo, me dá uma mão<n>amanhã?\nVou entregar tudo pra moça<n>da cantina."
+            "text": "Melhor dividir com todo mundo da<n>escola.\nTickezo, me dá uma mão<n>amanhã? Vou\nentregar tudo pra moça<n>da cantina."
         },
         {
             "name": "Winning Ticket",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Ei, Treinador da Jordan!\nPor favor,<n>fique com isso!"
+            "text": "Ei, Treinador da Jordan!\nPor favor, fique<n>com isso!"
         },
         {
             "name": "Monólogo",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Tem até caranguejo e\ntudo mais.<n>Pode se servir.",
+            "text": "Tem até caranguejo e tudo mais. Pode<n>se servir.",
             "choice_data_list": [
                 "Você não vai comer?",
                 "Você não vai comer?"
@@ -69,15 +70,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Nah. Esse é um dos hobbies da<n>\nminha mãe. Ela manda coisas pras<n>\npessoas e faz elas cozinharem."
+            "text": "Nah. Esse é um dos hobbies da\nminha<n>mãe. Ela manda coisas pras\npessoas e<n>faz elas cozinharem."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Mesmo <i>sabendo</i> que eu não gosto<n>de cozinhar."
+            "text": "Mesmo <i>sabendo</i> que eu não gosto de<n>cozinhar."
         },
         {
             "name": "Monólogo",
-            "text": "As caixas estão cheias de<n>ingredientes\nde primeira, desde<n>cenouras e acelga\nchinesa até frutos<n>do mar congelados.",
+            "text": "As caixas estão cheias de ingredientes<n>\nde primeira, desde cenouras e acelga<n>\nchinesa até frutos do mar congelados.",
             "choice_data_list": [
                 "Sua família é rica?",
                 "Sua família é rica?"
@@ -93,7 +94,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Cada ingrediente está<n>cuidadosamente\nembalado, e há uma<n>carta com instruções\nde como<n>preparar tudo no micro-ondas."
+            "text": "Cada ingrediente está cuidadosamente<n>\nembalado, e há uma carta com<n>instruções\nde como preparar tudo no<n>micro-ondas."
         },
         {
             "name": "Tosen Jordan",
@@ -101,19 +102,19 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "É, talvez... Mas, mesmo assim, o\nque<n>eu vou fazer com tanta comida?"
+            "text": "É, talvez... Mas, mesmo assim, o que\neu<n>vou fazer com tanta comida?"
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan se inclina e pega a<n>carta\npresa no topo de uma das<n>caixas."
+            "text": "Tosen Jordan se inclina e pega a carta<n>\npresa no topo de uma das caixas."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aproveitar toda essa comida<n>deliciosa?\nTô fora. A comida da<n>academia já é boa."
+            "text": "Aproveitar toda essa comida deliciosa?<n>\nTô fora. A comida da academia já é boa."
         },
         {
             "name": "Tosen Jordan",
-            "text": "E eu falei pra ela não me mandar<n>nada."
+            "text": "E eu falei pra ela não me mandar nada."
         },
         {
             "name": "Tosen Jordan",
@@ -144,7 +145,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Antes tava bem sem graça. Tipo,<n>\nnada a ver com o clima das festas!"
+            "text": "Antes tava bem sem graça. Tipo,\nnada a<n>ver com o clima das festas!"
         },
         {
             "name": "Tosen Jordan",
@@ -164,7 +165,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Então você também sabe\ncozinhar. É<n>um gênio, por acaso?",
+            "text": "Então você também sabe\ncozinhar. É um<n>gênio, por acaso?",
             "choice_data_list": [
                 "Só segui as instruções."
             ]
@@ -175,11 +176,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Bom, se minha mãe mandar mais<n>coisas\nano que vem, você pode<n>cozinhar de novo."
+            "text": "Bom, se minha mãe mandar mais coisas<n>\nano que vem, você pode cozinhar de<n>novo."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Não me importo, desde\nque eu só<n>precise comer."
+            "text": "Não me importo, desde que eu só<n>precise comer."
         },
         {
             "name": "Tosen Jordan",
@@ -195,7 +196,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Uau. Então você colocou tudo inteiro<n>na\npanela? Que engraçado. Foi no<n>improviso, né?",
+            "text": "Uau. Então você colocou tudo inteiro na<n>\npanela? Que engraçado. Foi no<n>improviso, né?",
             "choice_data_list": [
                 "Foi isso que as instruções mandaram fazer..."
             ]
@@ -213,7 +214,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aqui... Vou ler pra você, beleza?\nDiz<n>pra colocar a água na panela e<n>\nadicionar o pacotinho de caldo.<n>Depois..."
+            "text": "Aqui... Vou ler pra você, beleza?\nDiz pra<n>colocar a água na panela e\nadicionar o<n>pacotinho de caldo. Depois..."
         },
         {
             "name": "Tosen Jordan",
@@ -239,11 +240,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "É engraçado comer hot pot assim<n>com\nvocê. Tem mó clima de<n>Ano-Novo."
+            "text": "É engraçado comer hot pot assim com<n>\nvocê. Tem mó clima de Ano-Novo."
         },
         {
             "name": "Tosen Jordan",
-            "text": "<i>Suspiro...</i> Nem pensar, de jeito<n>\nnenhum. Isso é muito estranho.",
+            "text": "<i>Suspiro...</i> Nem pensar, de jeito\nnenhum.<n>Isso é muito estranho.",
             "choice_data_list": [
                 "A comida tava boa, pelo menos, né?",
                 "A comida tava boa, pelo menos, né?"
@@ -259,7 +260,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Acho que vou ligar pra minha mãe.<n>\nVou contar que comemos tudo<n>juntos."
+            "text": "Acho que vou ligar pra minha mãe.\nVou<n>contar que comemos tudo juntos."
         },
         {
             "name": "Tosen Jordan",
@@ -267,7 +268,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, Tosen Jordan liga\npara<n>a família do meu escritório."
+            "text": "Depois disso, Tosen Jordan liga\npara a<n>família do meu escritório."
         }
     ]
 }

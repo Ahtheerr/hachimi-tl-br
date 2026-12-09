@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
-            "text": "A Rice conseguiu... Completei\na<n>corrida! Fiz minha estreia!",
+            "text": "A Rice conseguiu... Completei\na corrida!<n>Fiz minha estreia!",
             "choice_data_list": [
                 "Você foi ótima!",
                 "Você foi ótima!"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com sua estreia oficialmente<n>concluída,\nRice deu seu primeiro<n>passo adiante."
+            "text": "Com sua estreia oficialmente concluída,<n>\nRice deu seu primeiro passo adiante."
         },
         {
             "name": "Monólogo",
@@ -38,18 +39,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Além de ter a oportunidade de<n>\nestudar as outras corredoras, assistir<n>\na outras corridas certamente será<n>\numa boa experiência. No entanto..."
+            "text": "Além de ter a oportunidade de estudar<n>as outras\ncorredoras, assistir a outras<n>corridas certamente\nserá uma boa<n>experiência. No entanto..."
         },
         {
             "name": "Rice Shower",
-            "text": "Uau... Tem tanta gente.\nParece até<n>uma corrida G1...",
+            "text": "Uau... Tem tanta gente.\nParece até uma<n>corrida G1...",
             "color_text_info_list": [
                 "G1"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Hã? Espera, achei que você tinha dito<n>\nque a corrida de hoje nem era<n>graduada.",
+            "text": "Hã? Espera, achei que você tinha dito<n>\nque a corrida de hoje nem era graduada.",
             "color_text_info_list": [
                 "graduada",
                 "★★★"
@@ -68,11 +69,11 @@
         },
         {
             "name": "Caster",
-            "text": "Ela diminui a distância e assume a<n>\nliderança! Mas não para por aí!<n>Continua\navançando, avançando,<n>avançaaando..."
+            "text": "Ela diminui a distância e assume a<n>\nliderança! Mas não para por aí! Continua<n>\navançando, avançando, avançaaando..."
         },
         {
             "name": "Caster",
-            "text": "E ela conseguiu! Mihono Bourbon<n>cruza\na linha de chegada em primeiro<n>lugar!"
+            "text": "E ela conseguiu! Mihono Bourbon cruza<n>\na linha de chegada em primeiro lugar!"
         },
         {
             "name": "Monólogo",
@@ -80,19 +81,19 @@
         },
         {
             "name": "Expectador A",
-            "text": "Uau. As corridas das Clássicas vão<n>\nser incríveis no ano que vem. Com<n>\ncerteza vou torcer pela Mihono<n>Bourbon."
+            "text": "Uau. As corridas das Clássicas vão ser<n>\nincríveis no ano que vem. Com certeza<n>\nvou torcer pela Mihono Bourbon."
         },
         {
             "name": "Expectador B",
-            "text": "Eu também! Ela com certeza vai<n>\nconquistar a Tríplice Coroa! Temos<n>\nque assistir a todas as corridas dela."
+            "text": "Eu também! Ela com certeza vai<n>\nconquistar a Tríplice Coroa! Temos\nque<n>assistir a todas as corridas dela."
         },
         {
             "name": "Rice Shower",
-            "text": "...Todos estão sorrindo\npor causa da<n>Bourbon."
+            "text": "...Todos estão sorrindo por causa da<n>Bourbon."
         },
         {
             "name": "Rice Shower",
-            "text": "Os gritos de comemoração... são<n>muito\nmais altos do que quando eu<n>corri..."
+            "text": "Os gritos de comemoração... são muito<n>\nmais altos do que quando eu corri..."
         },
         {
             "name": "Rice Shower",
@@ -132,10 +133,10 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ela está me fazendo pensar... que\naté<n>eu posso realizar o impossível.",
+            "text": "Ela está me fazendo pensar... que\naté eu<n>posso realizar o impossível.",
             "choice_data_list": [
-                "Você também quer correr\nnas corridas clássicas?",
-                "Você também quer correr\nnas corridas clássicas?"
+                "Você também quer correr nas corridas clássicas?",
+                "Você também quer correr nas corridas clássicas?"
             ]
         },
         {
@@ -144,7 +145,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Correr nas corridas clássicas<n>significa\nenfrentar as outras<n>corredoras que\nestrearam no mesmo<n>ano que ela."
+            "text": "Correr nas corridas clássicas significa<n>\nenfrentar as outras corredoras que<n>\nestrearam no mesmo ano que ela."
         },
         {
             "name": "Monólogo",
@@ -152,7 +153,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Será que eu... consigo mesmo<n>\nalcançá-la? Ela parece estar tão<n>longe.",
+            "text": "Será que eu... consigo mesmo<n>\nalcançá-la? Ela parece estar tão longe.",
             "choice_data_list": [
                 "Você pode fazer qualquer coisa."
             ]
@@ -178,7 +179,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Estou com um pouco de medo...\nmas<n>não quero continuar sendo\numa<n>garota inútil para sempre."
+            "text": "Estou com um pouco de medo... mas não<n>quero\ncontinuar sendo uma garota inútil<n>para sempre."
         },
         {
             "name": "Rice Shower",
@@ -190,7 +191,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas, primeiro, como aquecimento<n>\npara a jornada rumo à Tríplice Coroa,<n>\ndecidimos participar da Spring Stakes.",
+            "text": "Mas, primeiro, como aquecimento\npara<n>a jornada rumo à Tríplice Coroa,<n>\ndecidimos participar da Spring Stakes.",
             "color_text_info_list": [
                 "Spring Stakes"
             ]

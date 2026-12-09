@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Em uma cena rara, vejo Air Groove<n>\nolhando fixamente para o celular<n>apesar\nda corrida estar prestes a<n>começar.",
+            "text": "Em uma cena rara, vejo Air Groove<n>\nolhando fixamente para o celular apesar<n>\nda corrida estar prestes a começar.",
             "choice_data_list": [
                 "Está tudo bem?",
                 "Está tudo bem?"
@@ -10,15 +11,15 @@
         },
         {
             "name": "Air Groove",
-            "text": "Dober acabou de me mandar uma<n>\nmensagem. Ela disse que veio<n>assistir."
+            "text": "Dober acabou de me mandar uma<n>\nmensagem. Ela disse que veio assistir."
         },
         {
             "name": "Air Groove",
-            "text": "Se ela está assistindo, então não<n>tenho\nescolha a não ser cumprir meu<n>desafio."
+            "text": "Se ela está assistindo, então não tenho<n>\nescolha a não ser cumprir meu desafio."
         },
         {
             "name": "Monólogo",
-            "text": "Posso sentir que Air Groove está<n>pronta! Eu\nsó preciso mandá-la para<n>a pista e confiar\nque ela dará tudo de<n>si nesta corrida."
+            "text": "Posso sentir que Air Groove está pronta!<n>Eu\nsó preciso mandá-la para a pista e<n>confiar\nque ela dará tudo de si nesta<n>corrida."
         }
     ]
 }

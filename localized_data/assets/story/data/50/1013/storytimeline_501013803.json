@@ -1,27 +1,28 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É hora do intervalo no acampamento<n>\nde verão. Encontro Mejiro McQueen<n>\nfolheando um livro bem volumoso.",
+            "text": "É hora do intervalo no acampamento\nde<n>verão. Encontro Mejiro McQueen<n>\nfolheando um livro bem volumoso.",
             "choice_data_list": [
                 "Que tipo de livro você está lendo?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Oh, está interessado também,<n>Treinador?\nGostaria de se juntar a<n>mim?"
+            "text": "Oh, está interessado também,<n>\nTreinador? Gostaria de se juntar a mim?"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen me chama para<n>perto. Sento-me\nao lado dela e dou<n>uma olhada no livro..."
+            "text": "Mejiro McQueen me chama para\nperto.<n>Sento-me ao lado dela\ne dou uma<n>olhada no livro..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "É uma coletânea de fotografias que<n>registra\nos momentos gloriosos das<n>Mejiro."
+            "text": "É uma coletânea de fotografias que<n>\nregistra os momentos gloriosos das<n>Mejiro."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Esta é apenas uma das muitas fotos.<n>\nEla mostra uma placa conquistada<n>após\numa árdua jornada de 3.200<n>metros, uma\nlembrança muito<n>importante para minha avó."
+            "text": "Esta é apenas uma das muitas fotos. Ela<n>\nmostra uma placa conquistada após uma<n>\nárdua jornada de 3.200 metros, uma<n>\nlembrança muito importante para minha<n>avó."
         },
         {
             "name": "Mejiro McQueen",
@@ -29,11 +30,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Eu também quero alcançar esse<n>auge. Vou\nrealizar o mesmo sonho<n>que os Mejiro\nde gerações<n>passadas tanto prezaram."
+            "text": "Eu também quero alcançar esse auge.<n>Vou\nrealizar o mesmo sonho que os<n>Mejiro\nde gerações passadas tanto<n>prezaram."
         },
         {
             "name": "Monólogo",
-            "text": "Ela observa cada foto do álbum\ncom<n>calma. Seus olhos revelam as<n>\nemoções que crescem dentro dela."
+            "text": "Ela observa cada foto do álbum\ncom<n>calma. Seus olhos revelam as\nemoções<n>que crescem dentro dela."
         },
         {
             "name": "Mejiro McQueen",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A foto mostra uma bela paisagem<n>vista\ndo alto de uma colina. Ao<n>observá-la,\nquase consigo ouvir a<n>brisa assobiando.",
+            "text": "A foto mostra uma bela paisagem vista<n>\ndo alto de uma colina. Ao observá-la,<n>\nquase consigo ouvir a brisa assobiando.",
             "choice_data_list": [
                 "...Que lugar lindo.",
                 "...Que lugar lindo."
@@ -57,7 +58,7 @@
         },
         {
             "name": "???",
-            "text": "Ora, essa é uma foto tirada por uma<n>\nde nossas antecessoras durante\no<n>próprio acampamento de verão."
+            "text": "Ora, essa é uma foto tirada por uma\nde<n>nossas antecessoras durante o\npróprio<n>acampamento de verão."
         },
         {
             "name": "Mejiro McQueen",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Hehe. Gostaria que eu contasse onde<n>\nesta foto foi tirada? Devo avisar\nque<n>a subida é um tanto íngreme."
+            "text": "Hehe. Gostaria que eu contasse onde<n>\nesta foto foi tirada? Devo avisar\nque a<n>subida é um tanto íngreme."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Ardan explica o caminho,<n>\ncomparando a caminhada a uma<n>\nsessão de treinamento desafiadora."
+            "text": "Mejiro Ardan explica o caminho,<n>\ncomparando a caminhada a uma\nsessão<n>de treinamento desafiadora."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Segundo as instruções de Ardan,<n>\nprimeiro entramos no matagal à<n>\nesquerda e subimos a encosta até o<n>\ntopo. Muito bem, vamos nos<n>apressar!"
+            "text": "Segundo as instruções de Ardan,<n>\nprimeiro entramos no matagal à<n>\nesquerda e subimos a encosta até o<n>\ntopo. Muito bem, vamos nos apressar!"
         },
         {
             "name": "Mejiro McQueen",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "<i>Ofegante, ofegante...</i> Treinador,<n>acredito\nque ainda temos um bom<n>caminho pela frente!"
+            "text": "<i>Ofegante, ofegante...</i> Treinador,<n>acredito que\nainda temos um bom<n>caminho pela frente!"
         },
         {
             "name": "Mejiro McQueen",
@@ -96,22 +97,22 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "<i>Ofegante, ofegante...</i> O mato é\ndenso<n>e há insetos por toda parte.\nSuponho<n>que isso faça parte de\nestar em<n>contato com a natureza..."
+            "text": "<i>Ofegante, ofegante...</i> O mato é denso e<n>há\ninsetos por toda parte. Suponho que<n>isso faça\nparte de estar em contato com<n>a natureza..."
         },
         {
             "name": "Monólogo",
-            "text": "Apesar dos obstáculos, Mejiro<n>McQueen\ndecide continuar. Aponto no<n>mapa um\ndesvio que poderia facilitar<n>o caminho.",
+            "text": "Apesar dos obstáculos, Mejiro McQueen<n>\ndecide continuar. Aponto no mapa um<n>\ndesvio que poderia facilitar o caminho.",
             "choice_data_list": [
-                "(...Não quero que ela se\nesforce ainda mais.)"
+                "(...Não quero que ela se esforce ainda mais.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Não há estrada por aqui para<n>\nseguirmos. Além disso..."
+            "text": "Não há estrada por aqui\npara seguirmos.<n>Além disso..."
         },
         {
             "name": "Monólogo",
-            "text": "A paisagem que encontraremos<n>certamente será\nigual à da foto. Por<n>mais bela que seja..."
+            "text": "A paisagem que encontraremos<n>certamente\nserá igual à da foto. Por<n>mais bela que seja..."
         },
         {
             "name": "Mejiro McQueen",
@@ -124,13 +125,13 @@
             "name": "Mejiro McQueen",
             "text": "...Mas ainda não chegamos lá.",
             "choice_data_list": [
-                "Por que você faz tanta questão\nde ver essa paisagem?",
-                "Por que você faz tanta questão\nde ver essa paisagem?"
+                "Por que você faz tanta\nquestão de ver essa paisagem?",
+                "Por que você faz tanta\nquestão de ver essa paisagem?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Oh! Bem, é porque...\nSó a vi na<n>fotografia..."
+            "text": "Oh! Bem, é porque... Só a vi na<n>fotografia..."
         },
         {
             "name": "Mejiro McQueen",
@@ -138,14 +139,14 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Vou ficar bem, Treinador. Enquanto<n>sua\nmão estiver aqui para me guiar,<n>posso\nseguir em frente, passando<n>por esta velha\nponte e deixando<n>meus receios para trás.",
+            "text": "Vou ficar bem, Treinador. Enquanto sua<n>\nmão estiver aqui para me guiar, posso<n>\nseguir em frente, passando por esta<n>velha\nponte e deixando meus receios<n>para trás.",
             "choice_data_list": [
                 "...Entendo."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Seguro sua mão, atravessamos a<n>ponte e\nsubimos as colinas. Nós dois<n>seguimos em\nfrente, sem olhar para<n>trás nem uma vez..."
+            "text": "Seguro sua mão, atravessamos a ponte e<n>\nsubimos as colinas. Nós dois seguimos<n>em\nfrente, sem olhar para trás nem uma<n>vez..."
         },
         {
             "name": "Mejiro McQueen",
@@ -164,26 +165,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "Esperava que fosse igual à foto. Mas<n>a\nrealidade é muito mais vibrante. O<n>perfume\ndas flores envolve meus<n>sentidos..."
+            "text": "Esperava que fosse igual à foto. Mas\na<n>realidade é muito mais vibrante. O<n>\nperfume das flores envolve meus<n>sentidos..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Como eu imaginava, não devemos<n>nos\ncontentar com uma simples foto<n>ou um sonho."
+            "text": "...Como eu imaginava, não devemos nos<n>\ncontentar com uma simples foto ou um<n>sonho."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Se tivéssemos interrompido nossa<n>jornada,\ncomo poderíamos ter<n>sentido o doce\nperfume das flores ou<n>o farfalhar das\nfolhas? Toda essa<n>beleza teria se perdido.",
+            "text": "Se tivéssemos interrompido nossa<n>jornada,\ncomo poderíamos ter sentido o<n>doce\nperfume das flores ou o farfalhar<n>das\nfolhas? Toda essa beleza teria se<n>perdido.",
             "choice_data_list": [
                 "...McQueen?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "A realidade é muito mais bela.\nMais<n>bela do que uma foto, do que\nminha<n>imaginação ou meus sonhos."
+            "text": "A realidade é muito mais bela.\nMais bela<n>do que uma foto, do que\nminha<n>imaginação ou meus sonhos."
         },
         {
             "name": "Monólogo",
-            "text": "Seu olhar não se limita àquela<n>\npaisagem. Ele vai além, em direção<n>\nao caminho de seus sonhos..."
+            "text": "Seu olhar não se limita àquela paisagem.<n>Ele vai\nalém, em direção ao caminho de<n>seus sonhos..."
         },
         {
             "name": "Monólogo",
@@ -194,11 +195,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Quero conquistar o primeiro lugar\nna<n>Tenno Sho de Primavera."
+            "text": "Quero conquistar o primeiro\nlugar na<n>Tenno Sho de Primavera."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Por todas as pessoas que apoiaram<n>\nminha avó, minha família e a mim.<n>\nQuero tornar realidade o sonho\nque<n>elas depositaram em nós."
+            "text": "Por todas as pessoas que apoiaram<n>minha\navó, minha família e a mim. Quero<n>tornar\nrealidade o sonho que elas<n>depositaram em nós."
         },
         {
             "name": "Mejiro McQueen",
@@ -206,7 +207,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seu objetivo não mudou desde o dia<n>em que\nnos conhecemos: vencer a<n>Tenno Sho, uma\nmeta há muito<n>almejada pela família Mejiro."
+            "text": "Seu objetivo não mudou desde o dia em<n>que\nnos conhecemos: vencer a Tenno<n>Sho, uma\nmeta há muito almejada pela<n>família Mejiro."
         },
         {
             "name": "Mejiro McQueen",
@@ -214,7 +215,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Peço desculpas, acabei me<n>empolgando\num pouco. Daqui, parece<n>que o céu\nestá tão próximo. É<n>maravilhoso.",
+            "text": "Peço desculpas, acabei me empolgando<n>\num pouco. Daqui, parece que o céu\nestá<n>tão próximo. É maravilhoso.",
             "choice_data_list": [
                 "Talvez seus antecessores quisessem\ncompartilhar seus sonhos da mesma maneira.",
                 "Talvez seus antecessores quisessem\ncompartilhar seus sonhos da mesma maneira."
@@ -222,7 +223,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Oh! Talvez seja por isso que<n>\nincluíram esta foto no álbum...",
+            "text": "Oh! Talvez seja por isso que\nincluíram<n>esta foto no álbum...",
             "choice_data_list": [
                 "Vamos tirar nossa própria foto para\nsimbolizar nossa determinação.",
                 "Vamos tirar nossa própria foto para\nsimbolizar nossa determinação.",
@@ -231,7 +232,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Oh! Talvez seja por isso que<n>\nincluíram esta foto no álbum...",
+            "text": "Oh! Talvez seja por isso que\nincluíram<n>esta foto no álbum...",
             "choice_data_list": [
                 "Vamos tirar nossa própria foto para\nsimbolizar nossa determinação.",
                 "Vamos tirar nossa própria foto para\nsimbolizar nossa determinação.",
@@ -256,15 +257,15 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Vamos nos lembrar de como esta<n>\npaisagem, preservada em uma\nfoto<n>por meus antecessores, era\nmuito<n>mais bela na realidade."
+            "text": "Vamos nos lembrar de como esta<n>paisagem,\npreservada em uma foto por<n>meus\nantecessores, era muito mais bela<n>na realidade."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Assim, nós dois poderemos realizar<n>um\nsonho muito mais belo do que<n>qualquer\nfoto ou desejo seria capaz<n>de retratar."
+            "text": "Assim, nós dois poderemos realizar um<n>\nsonho muito mais belo do que qualquer<n>\nfoto ou desejo seria capaz de retratar."
         },
         {
             "name": "Monólogo",
-            "text": "E assim, fico mais um pouco<n>apreciando\na paisagem ao lado de<n>Mejiro McQueen."
+            "text": "E assim, fico mais um pouco apreciando<n>\na paisagem ao lado de Mejiro McQueen."
         }
     ]
 }

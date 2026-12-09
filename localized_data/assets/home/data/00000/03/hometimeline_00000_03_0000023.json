@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Inari One",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Ah! Minhas desculpas. Eu\nestava<n>perdida em um devaneio."
+            "text": "Ah! Minhas desculpas. Eu estava\nperdida<n>em um devaneio."
         },
         {
             "name": "Yaeno Muteki",
@@ -22,15 +23,15 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "A cabeça? A cauda?\nPeixinho, qual<n><i>você</i> prefere?"
+            "text": "A cabeça? A cauda?\nPeixinho, qual <i>você</i><n>prefere?"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Você acabou de <i>pedir</i> a\nopinião do<n>seu inimigo?!"
+            "text": "Você acabou de <i>pedir</i> a\nopinião do seu<n>inimigo?!"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hmm, mas é verdade que perguntar<n>diretamente\nao inimigo pode abrir um<n>caminho para novas\npercepções!<n>Você me mostrou a direção!"
+            "text": "Hmm, mas é verdade que perguntar<n>diretamente\nao inimigo pode abrir um<n>caminho para novas\npercepções! Você<n>me mostrou a direção!"
         },
         {
             "name": "Mejiro Ardan",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Inari One",
-            "text": "Errr... Não sei o que tá pegando com<n>vocês\nduas, mas podemos comer<n>isso logo?"
+            "text": "Errr... Não sei o que tá pegando com<n>vocês\nduas, mas podemos comer isso<n>logo?"
         }
     ]
 }

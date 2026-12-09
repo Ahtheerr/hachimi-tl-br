@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É Dia de São Valentim. Muitas<n>\nUmamusume passeiam felizes\npor aí<n>carregando chocolates."
+            "text": "É Dia de São Valentim. Muitas<n>Umamusume\npasseiam felizes por aí<n>carregando chocolates."
         },
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Desculpe incomodar tão tarde. Mas<n>\neu fiz uns chocolates para você...",
+            "text": "Desculpe incomodar tão tarde. Mas\neu<n>fiz uns chocolates para você...",
             "choice_data_list": [
                 "Hm?"
             ]
@@ -28,7 +29,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "No começo eu não sabia bem o\nque<n>fazer, por isso acabei vindo\ntão tarde.<n>Sinto muito mesmo.",
+            "text": "No começo eu não sabia bem o que<n>fazer, por\nisso acabei vindo tão tarde.<n>Sinto muito mesmo.",
             "choice_data_list": [
                 "Que isso. Fico muito grato. Obrigado.",
                 "Que isso. Fico muito grato. Obrigado."
@@ -40,7 +41,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Recebo a caixa de\nchocolates que ela<n>preparou."
+            "text": "Recebo a caixa de chocolates que ela<n>preparou."
         },
         {
             "name": "Silence Suzuka",
@@ -51,19 +52,19 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Esses não são os chocolates\ntípicos<n>de Dia de São Valentim."
+            "text": "Esses não são os chocolates\ntípicos de<n>Dia de São Valentim."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você está sempre tão ocupado,<n>então... achei\nque deveria fazer algo<n>com valor nutritivo."
+            "text": "Você está sempre tão ocupado, então...<n>achei\nque deveria fazer algo com valor<n>nutritivo."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Então, veja... eu os fiz usando<n>vegetais\nque ajudam a combater a<n>fadiga."
+            "text": "Então, veja... eu os fiz usando vegetais<n>\nque ajudam a combater a fadiga."
         },
         {
             "name": "Monólogo",
-            "text": "Abro a caixa e vejo que ela está<n>cheia de\nchips de vegetais cobertos<n>de chocolate.",
+            "text": "Abro a caixa e vejo que ela está cheia<n>de\nchips de vegetais cobertos de<n>chocolate.",
             "choice_data_list": [
                 "Parecem incríveis!"
             ]
@@ -82,15 +83,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Os chocolates que estavam<n>mostrando\neram bem diferentes dos<n>meus."
+            "text": "Os chocolates que estavam mostrando<n>\neram bem diferentes dos meus."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Isso me fez pensar que eu talvez<n>\ndevesse ter tentado algo... mais<n>delicado."
+            "text": "Isso me fez pensar que eu talvez devesse<n>\nter tentado algo... mais delicado."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas eu não levo muito jeito\npara<n>esse tipo de coisa.",
+            "text": "Mas eu não levo muito jeito\npara esse<n>tipo de coisa.",
             "choice_data_list": [
                 "Eles ficaram uma graça."
             ]
@@ -105,7 +106,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu não sabia bem de que\ntipo de<n>doce você gosta..."
+            "text": "Eu não sabia bem de que\ntipo de doce<n>você gosta..."
         },
         {
             "name": "Silence Suzuka",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Abro a caixa e vejo dois mochis<n>\nbranquinhos, moldados com cuidado<n>em\nvolta do morango e da pasta doce<n>de feijão.",
+            "text": "Abro a caixa e vejo dois mochis<n>branquinhos,\nmoldados com cuidado em<n>volta do\nmorango e da pasta doce de<n>feijão.",
             "choice_data_list": [
                 "Estão com uma cara deliciosa!"
             ]
@@ -132,14 +133,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como ela fez dois, acho que\nseria<n>bom comermos juntos.",
+            "text": "Como ela fez dois, acho que\nseria bom<n>comermos juntos.",
             "choice_data_list": [
                 "Vamos comer um cada um."
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hã?! Ah, não... essa não\nera a minha<n>intenção!",
+            "text": "Hã?! Ah, não... essa não era a minha<n>intenção!",
             "choice_data_list": [
                 "Tudo bem. Vamos comer juntos!"
             ]
@@ -150,7 +151,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nós dois enchemos a boca com os<n>doces.\nO equilíbrio entre o azedinho<n>do morango\ne a doçura da pasta de<n>feijão é perfeito!"
+            "text": "Nós dois enchemos a boca com os<n>doces.\nO equilíbrio entre o azedinho do<n>morango\ne a doçura da pasta de feijão é<n>perfeito!"
         },
         {
             "name": "Silence Suzuka",
@@ -158,7 +159,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Passo um Dia de São Valentim cheio<n>\nde carinho com Silence Suzuka."
+            "text": "Passo um Dia de São Valentim cheio\nde<n>carinho com Silence Suzuka."
         }
     ]
 }

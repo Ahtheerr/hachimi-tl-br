@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Vodka",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu venci, Treinador!\nPeguei o primeiro<n>lugar!"
+            "text": "Eu venci, Treinador! Peguei o primeiro<n>lugar!"
         },
         {
             "name": "Vodka",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Se você ficar animado assim toda vez<n>\nque eu vencer, vai se cansar<n>rapidinho.",
+            "text": "Se você ficar animado assim toda vez<n>\nque eu vencer, vai se cansar rapidinho.",
             "choice_data_list": [
                 "O-o que você quer dizer?"
             ]
@@ -49,11 +50,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Sabe, a estrada para ser irada não<n>tem fim!"
+            "text": "Sabe, a estrada para ser irada não tem<n>fim!"
         },
         {
             "name": "Vodka",
-            "text": "Já dei o primeiro passo, então\nagora<n>é hora de pisar fundo!"
+            "text": "Já dei o primeiro passo, então\nagora é<n>hora de pisar fundo!"
         },
         {
             "name": "Vodka",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Esta pista é minha de agora em<n>diante!\nVou correr feito louca e vencer<n>todas!",
+            "text": "Esta pista é minha de agora em diante!<n>\nVou correr feito louca e vencer todas!",
             "choice_data_list": [
                 "Eu adoro essa confiança!",
                 "Eu adoro essa confiança!"
@@ -73,7 +74,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu estaria decepcionando você\ne<n>todo mundo que torce por mim."
+            "text": "Eu estaria decepcionando você e\ntodo<n>mundo que torce por mim."
         },
         {
             "name": "Vodka",
@@ -81,7 +82,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Então não se preocupa, Treinador! Eu<n>\nvou continuar sempre sendo irada!"
+            "text": "Então não se preocupa, Treinador!\nEu<n>vou continuar sempre sendo irada!"
         }
     ]
 }

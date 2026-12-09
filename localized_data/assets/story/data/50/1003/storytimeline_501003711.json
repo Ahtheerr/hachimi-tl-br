@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tokai Teio",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Não posso mais perder. Preciso<n>\nvencer, e preciso vencer agora!"
+            "text": "Não posso mais perder. Preciso\nvencer,<n>e preciso vencer agora!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Treinador! Anda logo e me\ninscreve<n>em outra corrida!"
+            "text": "Treinador! Anda logo e me\ninscreve em<n>outra corrida!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Para cada vez que eu perco, preciso<n>\nvencer pelo menos o dobro! Tenho<n>\nque provar que não sou fraca!",
+            "text": "Para cada vez que eu perco, preciso<n>\nvencer pelo menos o dobro! Tenho\nque<n>provar que não sou fraca!",
             "choice_data_list": [
                 "Você precisa de tempo para\ndescansar antes da próxima corrida.",
                 "Ser impaciente não vai ajudar em nada!"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Não tenho tempo para fazer pausa!<n>Não\nposso continuar sendo uma<n>perdedora assim!",
+            "text": "Não tenho tempo para fazer pausa! Não<n>\nposso continuar sendo uma perdedora<n>assim!",
             "choice_data_list": [
                 "Você é uma corredora forte.\nAlgumas derrotas não mudam isso.",
                 "Você é uma corredora forte.\nAlgumas derrotas não mudam isso."
@@ -38,11 +39,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Desculpa, perdi de vista o que é<n>importante.\nVou garantir que meu<n>corpo descanse direito."
+            "text": "Desculpa, perdi de vista o que é<n>importante.\nVou garantir que meu corpo<n>descanse direito."
         },
         {
             "name": "Tokai Teio",
-            "text": "E aí vou arrasar totalmente\nna<n>próxima corrida!"
+            "text": "E aí vou arrasar totalmente na próxima<n>corrida!"
         },
         {
             "name": "Tokai Teio",
@@ -50,11 +51,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu sei disso, mas... Não\ngosto de me<n>sentir assim."
+            "text": "Eu sei disso, mas... Não gosto de me<n>sentir assim."
         },
         {
             "name": "Tokai Teio",
-            "text": "Me sentir tão fraca. É horrível. Não<n>\naguento mais nem um segundo<n>disso!",
+            "text": "Me sentir tão fraca. É horrível. Não<n>\naguento mais nem um segundo disso!",
             "choice_data_list": [
                 "Então só tem uma coisa a fazer."
             ]
@@ -72,11 +73,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu vou. Vou ficar tão forte que<n>ninguém\nnunca mais vai conseguir<n>passar por mim!"
+            "text": "Eu vou. Vou ficar tão forte que ninguém<n>\nnunca mais vai conseguir passar por<n>mim!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Vou recuperar aquela vitória, aqueles<n>gritos\ne meu orgulho com estas duas<n>pernas!"
+            "text": "Vou recuperar aquela vitória, aqueles<n>\ngritos e meu orgulho com estas duas<n>pernas!"
         }
     ]
 }

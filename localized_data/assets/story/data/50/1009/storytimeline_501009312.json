@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -6,18 +7,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet olha\npensativa para o<n>horizonte.",
+            "text": "Daiwa Scarlet olha pensativa para o<n>horizonte.",
             "choice_data_list": [
                 "Scarlet?"
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eek?! Que diabos! Não me assusta<n>assim!"
+            "text": "Eek?! Que diabos! Não me assusta assim!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "J-Já está na hora de treinar, é?<n>Hmph, sem\nproblema! Estou pronta<n>quando quiser!",
+            "text": "J-Já está na hora de treinar, é? Hmph,<n>sem\nproblema! Estou pronta quando<n>quiser!",
             "choice_data_list": [
                 "De uniforme escolar?"
             ]
@@ -28,7 +29,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Tá bom, talvez eu tenha me<n>expressado mal!"
+            "text": "Tá bom, talvez eu tenha me expressado<n>mal!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -40,7 +41,7 @@
         },
         {
             "name": "TV",
-            "text": "Todos os olhos estão voltados\npara<n>as atletas talentosas do\nDerby<n>Japonês deste ano..."
+            "text": "Todos os olhos estão voltados para as<n>atletas\ntalentosas do Derby Japonês<n>deste ano..."
         },
         {
             "name": "Daiwa Scarlet",
@@ -67,7 +68,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ela entrou no Oka Sho, depois mudou<n>\ncompletamente de rumo e trocou de<n>\nturnê. Ela desistiu no meio do<n>caminho\nfeito uma covarde! Isso era<n>para ser\nirado? Pra mim parece bem<n>ridículo!"
+            "text": "Ela entrou no Oka Sho, depois mudou<n>\ncompletamente de rumo e trocou de<n>\nturnê. Ela desistiu no meio do caminho<n>\nfeito uma covarde! Isso era para ser<n>\nirado? Pra mim parece bem ridículo!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -101,31 +102,31 @@
         },
         {
             "name": "Espectador A",
-            "text": "Faz muito tempo que não vejo<n>alguém\ntrocar de turnê. Anos, no<n>mínimo..."
+            "text": "Faz muito tempo que não vejo alguém<n>\ntrocar de turnê. Anos, no mínimo..."
         },
         {
             "name": "Espectador B",
-            "text": "Eu queria muito ver a Vodka seguir\na<n>rota normal e correr o Japanese<n>\nOaks, como a Scarlet. Ela poderia<n>\nmesmo ter tomado o trono da<n>Rainha..."
+            "text": "Eu queria muito ver a Vodka seguir\na<n>rota normal e correr o Japanese\nOaks,<n>como a Scarlet. Ela poderia\nmesmo ter<n>tomado o trono da Rainha..."
         },
         {
             "name": "Espectador A",
-            "text": "Nah, isso teria sido clichê demais.<n>\nAssim é muito mais interessante."
+            "text": "Nah, isso teria sido clichê demais.\nAssim<n>é muito mais interessante."
         },
         {
             "name": "Espectador B",
-            "text": "Pra mim não. Só parece\nque ela fugiu<n>da Tiara."
+            "text": "Pra mim não. Só parece que ela fugiu da<n>Tiara."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Parece que nem todo mundo\nestá<n>feliz com o que ela fez."
+            "text": "Parece que nem todo mundo\nestá feliz<n>com o que ela fez."
         },
         {
             "name": "Locutor",
-            "text": "O pelotão da frente passou pela<n>árvore\ngrande e entrou na reta final!<n>Quem vai\navançar para assumir a<n>liderança?!"
+            "text": "O pelotão da frente passou pela árvore<n>\ngrande e entrou na reta final! Quem\nvai<n>avançar para assumir a liderança?!"
         },
         {
             "name": "Locutor",
-            "text": "E é a Vodka! Vodka rompeu o<n>pelotão...\nmas parece estar sofrendo!<n>Ela\nnão consegue ultrapassar a<n>frente!"
+            "text": "E é a Vodka! Vodka rompeu o\npelotão...<n>mas parece estar sofrendo!\nEla não<n>consegue ultrapassar a frente!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -133,7 +134,7 @@
         },
         {
             "name": "Espectador B",
-            "text": "Viu, o que eu falei? Ela devia ter ido<n>para\no Japanese Oaks, não para o<n>Derby."
+            "text": "Viu, o que eu falei? Ela devia ter ido<n>\npara o Japanese Oaks, não para o<n>Derby."
         },
         {
             "name": "Monólogo",
@@ -149,19 +150,19 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O que você está <i>fazendo?!</i>\nVai<n>mesmo perder agora?!"
+            "text": "O que você está <i>fazendo?!</i>\nVai mesmo<n>perder agora?!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mostra pra eles por que você\nestá<n>aqui! Se recomponha e corra\ncomo eu<n>sei que você consegue!"
+            "text": "Mostra pra eles por que você\nestá aqui!<n>Se recomponha e corra\ncomo eu sei que<n>você consegue!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mostra que você não\nestava só<n>fugindo de mim!"
+            "text": "Mostra que você não estava só fugindo<n>de mim!"
         },
         {
             "name": "Locutor",
-            "text": "Espera... Vodka está arrancando!\nEla<n>conseguiu! Usou sua\narrancada para<n>romper a disputa!"
+            "text": "Espera... Vodka está arrancando! Ela<n>conseguiu!\nUsou sua arrancada para<n>romper a disputa!"
         },
         {
             "name": "Locutor",
@@ -177,11 +178,11 @@
         },
         {
             "name": "Espectador B",
-            "text": "Você tem razão. Meu coração<n>\ndisparou! Ela foi irada demais!"
+            "text": "Você tem razão. Meu coração\ndisparou!<n>Ela foi irada demais!"
         },
         {
             "name": "Espectador B",
-            "text": "Nunca vou esquecer esta\ncorrida pelo<n>resto da minha vida!"
+            "text": "Nunca vou esquecer esta corrida\npelo<n>resto da minha vida!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -204,7 +205,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mas... por que não consigo\ntirar isso<n>da cabeça?"
+            "text": "Mas... por que não consigo tirar isso da<n>cabeça?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -224,11 +225,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "É só uma bobagem que ela vive<n>soltando. Não\nsignifica nada<n>concreto... Então por que..."
+            "text": "É só uma bobagem que ela vive<n>soltando. Não\nsignifica nada concreto...<n>Então por que..."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Treinador, eu não aguento\nisso!<n>Preciso derrotar ela!"
+            "text": "Treinador, eu não aguento\nisso! Preciso<n>derrotar ela!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -236,15 +237,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma chama brilhante arde\nnos olhos<n>da Daiwa Scarlet."
+            "text": "Uma chama brilhante arde\nnos olhos da<n>Daiwa Scarlet."
         },
         {
             "name": "Monólogo",
-            "text": "Ela ainda não consegue enxergar<n>\nmuito bem aonde essa busca pelo<n>\n\"número um\" vai levá-la, mas..."
+            "text": "Ela ainda não consegue enxergar\nmuito<n>bem aonde essa busca pelo\n\"número um\"<n>vai levá-la, mas..."
         },
         {
             "name": "Monólogo",
-            "text": "Acho que encontramos uma grande<n>\npista. A próxima é o Shuka Sho,\na<n>última corrida da Tríplice Tiara."
+            "text": "Acho que encontramos uma grande<n>\npista. A próxima é o Shuka Sho,\na última<n>corrida da Tríplice Tiara."
         }
     ]
 }

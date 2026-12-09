@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "<i>Ofegante, arf...</i> Ufa... Certo, terminei as<n>voltas! Vamos voltar para o campus,<n>Machan."
+            "text": "<i>Ofegante, arf...</i> Ufa... Certo, terminei as<n>\nvoltas! Vamos voltar para o campus,<n>Machan."
         },
         {
             "name": "Aston Machan",
@@ -37,26 +38,26 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O pombo estava sem vida. Eu não<n>sabia o que fazer. Desviei o olhar por<n>um instante e, quando percebi, ela já<n>tinha ido embora."
+            "text": "O pombo estava sem vida. Eu não sabia<n>o que fazer. Desviei o\nolhar por um<n>instante e, quando percebi, ela já tinha<n>ido embora."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ela é uma garota estranha, está<n>sempre andando sozinha por aí.<n>Talvez tenha simplesmente ido<n>enterrar o pássaro em algum lugar,<n>mas, mesmo assim..."
+            "text": "Ela é uma garota estranha, está sempre<n>andando\nsozinha por aí. Talvez tenha<n>simplesmente ido enterrar\no pássaro em<n>algum lugar, mas, mesmo assim..."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ela parece o tipo de pessoa que<n>poderia simplesmente desaparecer<n>misteriosamente algum dia, então<n>estou meio preocupada...",
+            "text": "Ela parece o tipo de pessoa que poderia<n>simplesmente desaparecer<n>\nmisteriosamente algum dia, então estou<n>meio preocupada...",
             "choice_data_list": [
                 "Você realmente acha que ela\npoderia ter desaparecido?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Conversei com Aston Machan<n>algumas vezes nos últimos dias, mas<n>nunca senti isso vindo dela."
+            "text": "Conversei com Aston Machan algumas<n>vezes nos\núltimos dias, mas nunca senti<n>isso vindo dela."
         },
         {
             "name": "Monólogo",
-            "text": "De qualquer forma, tenho certeza de<n>que ela deve estar em choque.<n>Concordo em procurá-la e saio do<n>campus."
+            "text": "De qualquer forma, tenho certeza de<n>que ela deve estar\nem choque.<n>Concordo em procurá-la e saio do<n>campus."
         },
         {
             "name": "Aston Machan",
@@ -64,34 +65,34 @@
         },
         {
             "name": "Monólogo",
-            "text": "Encontro Aston Machan no mesmo<n>viaduto sob o qual ela e Fofinha<n>haviam tirado uma soneca juntas."
+            "text": "Encontro Aston Machan no mesmo<n>viaduto sob o\nqual ela e Fofinha haviam<n>tirado uma soneca juntas."
         },
         {
             "name": "Monólogo",
-            "text": "Ela se levanta, e diante dela há um<n>montinho de terra que parece ter sido<n>feito há pouco."
+            "text": "Ela se levanta, e diante dela há um<n>montinho\nde terra que parece ter sido<n>feito há pouco."
         },
         {
             "name": "Aston Machan",
-            "text": "Já que você é uma pomba branca,<n>será que flores brancas são suas<n>favoritas? Ou talvez vermelhas?<n>Também vi algumas amarelas ali."
+            "text": "Já que você é uma pomba branca, será<n>que flores brancas são suas\nfavoritas?<n>Ou talvez vermelhas? Também vi<n>algumas amarelas ali."
         },
         {
             "name": "Aston Machan",
-            "text": "Eu deveria, pelo menos, ter<n>perguntado qual era sua cor favorita.<n>Machan falhou nessa parte.",
+            "text": "Eu deveria, pelo menos, ter perguntado<n>qual\nera sua cor favorita. Machan falhou<n>nessa parte.",
             "choice_data_list": [
                 "(Ela está lidando com isso\nmelhor do que imaginei...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ela não parece ter chorado. Em vez<n>disso, está de frente para a pequena<n>lápide, conversando calmamente com<n>ela."
+            "text": "Ela não parece ter chorado. Em vez<n>disso, está de frente\npara a pequena<n>lápide, conversando calmamente com<n>ela."
         },
         {
             "name": "Aston Machan",
-            "text": "Não se preocupe, tirei muitas fotos e<n>gravei muitos vídeos seus. Prometo<n>que nunca vou me esquecer de você,<n>Senhorita Fofinha."
+            "text": "Não se preocupe, tirei muitas fotos e<n>gravei muitos vídeos seus.\nPrometo que<n>nunca vou me esquecer de você,<n>Senhorita Fofinha."
         },
         {
             "name": "Aston Machan",
-            "text": "Sua lembrança está segura com a<n>Machan. Você vai voar pelo céu para<n>sempre dentro do meu coração."
+            "text": "Sua lembrança está segura com a<n>Machan. Você vai\nvoar pelo céu para<n>sempre dentro do meu coração."
         },
         {
             "name": "Aston Machan",
@@ -103,44 +104,44 @@
         },
         {
             "name": "Aston Machan",
-            "text": "Bem, sou uma Umamusume, então<n>tenho mais músculos do que os<n>humanos.",
+            "text": "Bem, sou uma Umamusume, então tenho<n>\nmais músculos do que os humanos.",
             "choice_data_list": [
                 "Não foi isso que eu quis dizer..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ela desapareceu junto com o corpo<n>sem vida de sua amiga Fofinha,<n>então pensei que talvez tivesse sido<n>tomada pelo luto. Explico que era isso<n>que eu queria dizer."
+            "text": "Ela desapareceu junto com o corpo sem<n>vida de sua amiga\nFofinha, então pensei<n>que talvez tivesse sido tomada\npelo<n>luto. Explico que era isso que eu queria<n>dizer."
         },
         {
             "name": "Aston Machan",
-            "text": "Entendi, esse tipo de \"força\". Já vi<n>muitas pessoas ficarem tristes<n>quando alguém morre."
+            "text": "Entendi, esse tipo de \"força\". Já vi<n>muitas\npessoas ficarem tristes quando<n>alguém morre."
         },
         {
             "name": "Aston Machan",
-            "text": "Mas eu vejo as coisas de outra<n>maneira. A vida sempre segue o<n>mesmo curso. Foi isso que aprendi<n>no hospital.",
+            "text": "Mas eu vejo as coisas de outra maneira.<n>A vida sempre\nsegue o mesmo curso. Foi<n>isso que aprendi no hospital.",
             "choice_data_list": [
                 "Você ficou internada?"
             ]
         },
         {
             "name": "Aston Machan",
-            "text": "Minha mãe é médica, então, enquanto<n>eu crescia, o hospital era meu<n>parquinho. O hospital é um lugar onde<n>a vida segue seu curso."
+            "text": "Minha mãe é médica, então, enquanto<n>eu crescia, o hospital era\nmeu<n>parquinho. O hospital é um lugar onde a<n>vida segue seu curso."
         },
         {
             "name": "Aston Machan",
-            "text": "Ela flui de montante para jusante.<n>Toda vida nasce, então segue seu<n>curso e, inevitavelmente, chega ao<n>mar.",
+            "text": "Ela flui de montante para jusante. Toda<n>vida nasce,\nentão segue seu curso e,<n>inevitavelmente, chega ao mar.",
             "choice_data_list": [
                 "...?"
             ]
         },
         {
             "name": "Aston Machan",
-            "text": "Não há exceções. Senhorita Fofinha,<n>você e eu... Todos nós chegaremos<n>ao mar."
+            "text": "Não há exceções. Senhorita Fofinha,<n>você\ne eu... Todos nós chegaremos ao<n>mar."
         },
         {
             "name": "Aston Machan",
-            "text": "Assim como precisamos de oxigênio<n>para respirar, as nuvens estão fora<n>do nosso alcance e o sol se põe ao<n>anoitecer, isso faz parte da realidade."
+            "text": "Assim como precisamos de oxigênio<n>para respirar,\nas nuvens estão fora do<n>nosso alcance e o sol se\npõe ao<n>anoitecer, isso faz parte da realidade."
         },
         {
             "name": "Aston Machan",
@@ -148,15 +149,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fico sem palavras. Sem perceber<n>minha confusão, ou simplesmente<n>sem se importar, ela continua."
+            "text": "Fico sem palavras. Sem perceber minha<n>confusão,\nou simplesmente sem se<n>importar, ela continua."
         },
         {
             "name": "Aston Machan",
-            "text": "O que <i>é</i> triste é ser esquecido. Seria<n>triste se você e eu nos<n>esquecêssemos da Fofinha."
+            "text": "O que <i>é</i> triste é ser esquecido. Seria<n>triste\nse você e eu nos esquecêssemos<n>da Fofinha."
         },
         {
             "name": "Aston Machan",
-            "text": "Por isso, o mais importante é a marca<n>que deixamos para trás. Um vestígio<n>que continua existindo mesmo depois<n>que partimos.",
+            "text": "Por isso, o mais importante é a marca<n>que deixamos para trás.\nUm vestígio que<n>continua existindo mesmo depois que<n>partimos.",
             "choice_data_list": [
                 "(A marca que deixamos para trás...)"
             ]
@@ -167,15 +168,15 @@
         },
         {
             "name": "Aston Machan",
-            "text": "Meu sonho... é me tornar um<n>mascote."
+            "text": "Meu sonho... é me tornar um mascote."
         },
         {
             "name": "Monólogo",
-            "text": "Eu havia concluído precipitadamente<n>que o motivo de ela querer ser um<n>mascote era receber atenção."
+            "text": "Eu havia concluído precipitadamente<n>que o motivo\nde ela querer ser um<n>mascote era receber atenção."
         },
         {
             "name": "Monólogo",
-            "text": "Mas agora tenho certeza de que<n>estava enganado. O verdadeiro<n>motivo é simples, humilde e, ainda<n>assim, de partir o coração..."
+            "text": "Mas agora tenho certeza de que estava<n>enganado. O verdadeiro\nmotivo é<n>simples, humilde e, ainda assim, de<n>partir o coração..."
         },
         {
             "name": "Aston Machan",
@@ -193,8 +194,8 @@
             "name": "Aston Machan",
             "text": "Sim?",
             "choice_data_list": [
-                "Por que você quer ter\nseus próprios produtos?",
-                "Por que você quer ter\nseus próprios produtos?"
+                "Por que você quer ter seus próprios produtos?",
+                "Por que você quer ter seus próprios produtos?"
             ]
         },
         {
@@ -207,11 +208,11 @@
         },
         {
             "name": "Aston Machan",
-            "text": "A Machan vai participar do Encontro<n>da Tracen amanhã e vai ser um<n>grande acontecimento, então você<n>deveria vir assistir."
+            "text": "A Machan vai participar do Encontro da<n>Tracen amanhã e vai\nser um grande<n>acontecimento, então você deveria vir<n>assistir."
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, procuramos flores<n>juntas para colocar na lápide. Ainda<n>não consegui ouvi-la colocar a<n>resposta em palavras."
+            "text": "Depois disso, procuramos flores juntas<n>para colocar na lápide.\nAinda não<n>consegui ouvi-la colocar a resposta em<n>palavras."
         }
     ]
 }

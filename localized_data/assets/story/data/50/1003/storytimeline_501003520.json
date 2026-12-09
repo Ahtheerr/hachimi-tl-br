@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Hmph! Na próxima eu vou ganhar<n>com certeza!"
+            "text": "Hmph! Na próxima eu vou ganhar com<n>certeza!"
         },
         {
             "name": "Tokai Teio",
@@ -33,11 +34,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu notei uma corredora muito\nboa<n>recentemente, mas\nquando tentei<n>falar com ela..."
+            "text": "Eu notei uma corredora\nmuito boa<n>recentemente, mas\nquando tentei falar<n>com ela..."
         },
         {
             "name": "Tokai Teio",
-            "text": "Ei! A gente correu juntas outro dia,<n>né?"
+            "text": "Ei! A gente correu juntas outro dia, né?"
         },
         {
             "name": "Umamusume A",
@@ -45,11 +46,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu sou Tokai Teio! A monarca<n>invencível\nque vai derrubar a<n>Imperadora!"
+            "text": "Eu sou Tokai Teio! A monarca invencível<n>\nque vai derrubar a Imperadora!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Achei você muuuito legal quando<n>\nultrapassou todo mundo! Quer\ncorrer<n>comigo qualquer hora?"
+            "text": "Achei você muuuito legal quando<n>ultrapassou\ntodo mundo! Quer correr<n>comigo qualquer hora?"
         },
         {
             "name": "Umamusume A",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Hehe. Foi mega divertido, né? Eu<n>sabia\nque você ia dar uma boa<n>disputa!"
+            "text": "Hehe. Foi mega divertido, né? Eu\nsabia<n>que você ia dar uma boa disputa!"
         },
         {
             "name": "Umamusume A",
-            "text": "Ugh! Pra você isso é só\ndiversão e<n>brincadeira?"
+            "text": "Ugh! Pra você isso é só diversão e<n>brincadeira?"
         },
         {
             "name": "Umamusume A",
-            "text": "Isso não acabou... É melhor correr<n>comigo\nde novo! E se prepara,<n>porque da próxima\nvez não vai ser só<n>por \"diversão\"!"
+            "text": "Isso não acabou... É melhor correr<n>\ncomigo de novo! E se prepara, porque<n>da\npróxima vez não vai ser só por<n>\"diversão\"!"
         },
         {
             "name": "Tokai Teio",
@@ -81,7 +82,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Bom, se a gente vai correr mais, por<n>que não\nsaímos juntas pra nos<n>conhecermos melhor? ♪"
+            "text": "Bom, se a gente vai correr mais, por que<n>não\nsaímos juntas pra nos conhecermos<n>melhor? ♪"
         },
         {
             "name": "Umamusume A",
@@ -93,11 +94,11 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Nunca ouvi esse ditado na minha<n>vida."
+            "text": "Nunca ouvi esse ditado na minha vida."
         },
         {
             "name": "Tokai Teio",
-            "text": "Bom, agora ouviu! Vamos pegar\nuns<n>mini parfaits na cafeteria. ♪"
+            "text": "Bom, agora ouviu! Vamos pegar\nuns mini<n>parfaits na cafeteria. ♪"
         },
         {
             "name": "Umamusume A",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Então é isso, a gente corre uma<n>contra\na outra no tempo livre desde<n>então.",
+            "text": "Então é isso, a gente corre uma contra\na<n>outra no tempo livre desde então.",
             "choice_data_list": [
                 "Treino não é suficiente pra você?",
                 "Treino não é suficiente pra você?",
@@ -115,7 +116,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Então é isso, a gente corre uma<n>contra\na outra no tempo livre desde<n>então.",
+            "text": "Então é isso, a gente corre uma contra\na<n>outra no tempo livre desde então.",
             "choice_data_list": [
                 "Treino não é suficiente pra você?",
                 "Treino não é suficiente pra você?",
@@ -125,7 +126,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Não é isso. Eu só tô me divertindo!<n>\nFico super empolgada quando<n>\nenfrento uma adversária forte!"
+            "text": "Não é isso. Eu só tô me divertindo!\nFico<n>super empolgada quando\nenfrento uma<n>adversária forte!"
         },
         {
             "name": "Tokai Teio",
@@ -133,7 +134,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Mais corridas <i>e</i> mais\namigas! Como<n>não amar? ♪",
+            "text": "Mais corridas <i>e</i> mais amigas! Como não<n>amar? ♪",
             "choice_data_list": [
                 "Só não exagere demais, tá?",
                 "Só não exagere demais, tá?"
@@ -141,15 +142,15 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu tô ótima! Precisa de muito\nmais<n>que isso pra cansar <i>euzinha!</i>"
+            "text": "Eu tô ótima! Precisa de muito\nmais que<n>isso pra cansar <i>euzinha!</i>"
         },
         {
             "name": "Tokai Teio",
-            "text": "A gente vai correr na Areia\nagora!<n>Ooh, mal posso esperar! ♪"
+            "text": "A gente vai correr na Areia\nagora! Ooh,<n>mal posso esperar! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Bom, parece que a nova amiga de<n>Tokai\nTeio tem sido uma boa<n>influência para ela."
+            "text": "Bom, parece que a nova amiga de Tokai<n>\nTeio tem sido uma boa influência para<n>ela."
         },
         {
             "name": "Tokai Teio",
@@ -157,18 +158,18 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Ah, e outro dia ela me contou o<n>\nsegredo para se afastar do pelotão!"
+            "text": "Ah, e outro dia ela me contou o\nsegredo<n>para se afastar do pelotão!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Esqueci os detalhes, mas<n>basicamente você\ntem que entrar<n>numa brecha tipo <i>vup,</i> depois<n>\ndisparar tipo <i>fiuu,</i> aí vai tipo <i>vruuush!</i>",
+            "text": "Esqueci os detalhes, mas basicamente<n>\nvocê tem que entrar numa brecha tipo<n><i>vup,</i>\ndepois disparar tipo <i>fiuu,</i> aí vai<n>tipo <i>vruuush!</i>",
             "choice_data_list": [
                 "Va-o quê?"
             ]
         },
         {
             "name": "Tokai Teio",
-            "text": "<i>Vup, fiuu, vruuush!</i> Dã! Ah, eu\nmal<n>posso <i>esperar</i> pra testar\nisso na<n>minha próxima corrida! ♪"
+            "text": "<i>Vup, fiuu, vruuush!</i> Dã! Ah, eu mal posso<n><i>esperar</i>\npra testar isso na minha próxima<n>corrida! ♪"
         },
         {
             "name": "Monólogo",
@@ -176,7 +177,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas, bem, parece que a nova amiga<n>de Tokai\nTeio tem sido uma boa<n>influência para ela."
+            "text": "Mas, bem, parece que a nova amiga de<n>Tokai\nTeio tem sido uma boa influência<n>para ela."
         }
     ]
 }

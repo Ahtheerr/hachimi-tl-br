@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -9,11 +10,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "...Tudo começa de verdade\nquando a<n>Rice sair."
+            "text": "...Tudo começa de verdade quando a<n>Rice sair."
         },
         {
             "name": "Rice Shower",
-            "text": "Não achei que meu coração fosse<n>\nbater tão forte. Hehehe... Acho\nque<n>estou mesmo com medo.",
+            "text": "Não achei que meu coração fosse\nbater<n>tão forte. Hehehe... Acho\nque estou<n>mesmo com medo.",
             "choice_data_list": [
                 "Você vai se sair muito bem."
             ]

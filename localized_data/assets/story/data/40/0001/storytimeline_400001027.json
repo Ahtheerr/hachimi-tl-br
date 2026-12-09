@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,19 +11,19 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "CONCORDO! Não é mesmo?\nMas isso<n>é apenas o começo!"
+            "text": "CONCORDO! Não é mesmo?\nMas isso é<n>apenas o começo!"
         },
         {
             "name": "Monólogo",
-            "text": "Ouço vozes vindo de uma sala<n>\npróxima e decido dar uma espiada."
+            "text": "Ouço vozes vindo de uma sala\npróxima<n>e decido dar uma espiada."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "DECLARAÇÃO! Prometo transformar<n>\neste ginásio em um centro inigualável<n>\nde excelência esportiva! Vou<n>\naumentá-lo dez... não, cem vezes!"
+            "text": "DECLARAÇÃO! Prometo transformar<n>\neste ginásio em um centro inigualável\nde<n>excelência esportiva! Vou\naumentá-lo<n>dez... não, cem vezes!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Cem vezes... Incrível! Simplesmente<n>\nincrível! Apenas a diretora da<n>estimada\nAcademia Tracen realizaria<n>tal feito!",
+            "text": "Cem vezes... Incrível! Simplesmente<n>\nincrível! Apenas a diretora da estimada<n>\nAcademia Tracen realizaria tal feito!",
             "choice_data_list": [
                 "Quanto espaço você acha que nós temos?!"
             ]
@@ -37,15 +38,15 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Oh, puxa... eu também tenho culpa.<n>\nMe empolguei um pouco com o\namor<n>da diretora pelas Umamusume."
+            "text": "Oh, puxa... eu também tenho culpa.\nMe<n>empolguei um pouco com o\namor da<n>diretora pelas Umamusume."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Mas a força desse amor é apenas<n>\numa parte do que a torna tão incrível."
+            "text": "Mas a força desse amor é apenas uma<n>\nparte do que a torna tão incrível."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Poderia lhe pedir um comentário?\nDa<n>sua perspectiva como treinador,\nqual<n>a sua opinião sobre a diretora?"
+            "text": "Poderia lhe pedir um comentário?\nDa<n>sua perspectiva como treinador,\nqual a<n>sua opinião sobre a diretora?"
         },
         {
             "name": "Diretora Akikawa",
@@ -57,38 +58,38 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "EMBARAÇO! Sinto-me bastante<n>tímida,\nsendo elogiada de forma tão<n>franca!"
+            "text": "EMBARAÇO! Sinto-me bastante tímida,<n>\nsendo elogiada de forma tão franca!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Mas ainda tenho muito espaço\npara<n>crescer. Ainda há muito a ser\nfeito<n>pelas Umamusume do mundo."
+            "text": "Mas ainda tenho muito espaço\npara<n>crescer. Ainda há muito a ser\nfeito pelas<n>Umamusume do mundo."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "PORTANTO! Por favor, guarde a<n>\npalavra \"respeito\" para depois que\neu<n>fizer da URA Finale um sucesso!"
+            "text": "PORTANTO! Por favor, guarde a\npalavra<n>\"respeito\" para depois que\neu fizer da<n>URA Finale um sucesso!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "INSPIRADOR! Que pessoa<n>\nverdadeiramente maravilhosa a<n>diretora é!",
+            "text": "INSPIRADOR! Que pessoa<n>\nverdadeiramente maravilhosa a diretora<n>é!",
             "choice_data_list": [
                 "(O estilo de fala da diretora\nestá se espalhando!)"
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Mesmo sabendo que tem o respeito<n>\nde seus treinadores, ela se recusa\na<n>ceder em sua própria melhoria!"
+            "text": "Mesmo sabendo que tem o respeito\nde<n>seus treinadores, ela se recusa\na ceder<n>em sua própria melhoria!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Claramente, ela não tem intenção de<n>parar\naté fornecer um palco onde<n>Umamusume de\ntodo o mundo<n>possam brilhar! Simplesmente<n>\nincrível! Preciso escrever sobre isso!"
+            "text": "Claramente, ela não tem intenção de<n>parar\naté fornecer um palco onde<n>Umamusume de\ntodo o mundo possam<n>brilhar! Simplesmente\nincrível! Preciso<n>escrever sobre isso!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "PERMISSÃO CONCEDIDA! Enquanto<n>\na Academia Tracen espalha sua<n>\ninfluência pelo globo, por todos os<n>meios,\ndocumente cada movimento<n>nosso!"
+            "text": "PERMISSÃO CONCEDIDA! Enquanto a<n>\nAcademia Tracen espalha sua influência<n>\npelo globo, por todos os meios,<n>\ndocumente cada movimento nosso!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "E você! Treinador <username>!<n>\nVamos fazer o nosso máximo para<n>\najudar cada Umamusume a brilhar!",
+            "text": "E você! Treinador <username>!\nVamos<n>fazer o nosso máximo para\najudar cada<n>Umamusume a brilhar!",
             "choice_data_list": [
                 "A-afirmativo!"
             ]
@@ -103,31 +104,31 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas estou tão inspirado pela paixão<n>\nda diretora que volto a treinar a<n>\n<chrname> com entusiasmo<n>renovado."
+            "text": "Mas estou tão inspirado pela paixão\nda<n>diretora que volto a treinar a<n>\n<chrname> com entusiasmo<n>renovado."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "CHOCANTE! A Tazuna<n>*frequentemente*\nme avisa para<n>pensar antes de falar..."
+            "text": "CHOCANTE! A Tazuna<n>*frequentemente*\nme avisa para pensar<n>antes de falar..."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Mas por favor, CLEMÊNCIA! Garanto<n>a você,\napenas desejo ajudar<n>nossas Umamusume\na darem o seu<n>melhor nas corridas!"
+            "text": "Mas por favor, CLEMÊNCIA! Garanto a<n>você,\napenas desejo ajudar nossas<n>Umamusume\na darem o seu melhor nas<n>corridas!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Entendo, então o comportamento<n>\nerrático da diretora é tudo por causa<n>\ndo seu amor pelas Umamusume..."
+            "text": "Entendo, então o comportamento<n>\nerrático da diretora é tudo por causa\ndo<n>seu amor pelas Umamusume..."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "E-em outras palavras, você diria que<n>está\ncomprometida em dar às suas<n>alunas\ntodo o apoio de que elas<n>precisarem?"
+            "text": "E-em outras palavras, você diria que<n>\nestá comprometida em dar às suas<n>alunas\ntodo o apoio de que elas<n>precisarem?"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Isso significa que você busca cuidar<n>delas\nnão apenas do nascimento à<n>formatura,\nmas após a aposentadoria<n>e até a velhice?!"
+            "text": "Isso significa que você busca cuidar<n>delas\nnão apenas do nascimento à<n>formatura,\nmas após a aposentadoria e<n>até a velhice?!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "PRECISAMENTE! Por meio desta<n>\njuro apoiar a vida de todas as<n>\nUmamusume! Acredito piamente que<n>\nisso dará um artigo maravilhoso!",
+            "text": "PRECISAMENTE! Por meio desta juro<n>apoiar\na vida de todas as Umamusume!<n>Acredito\npiamente que isso dará um<n>artigo maravilhoso!",
             "choice_data_list": [
                 "T-Tazunaaa!"
             ]
@@ -146,11 +147,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mais vez, Tazuna avisa<n>rigorosamente\na diretora para pensar<n>antes de falar."
+            "text": "Mais vez, Tazuna avisa rigorosamente\na<n>diretora para pensar antes de falar."
         },
         {
             "name": "Monólogo",
-            "text": "Mas estou tão inspirado pela paixão<n>\nda diretora que volto a treinar a<n>\n<chrname> com entusiasmo<n>renovado."
+            "text": "Mas estou tão inspirado pela paixão\nda<n>diretora que volto a treinar a<n>\n<chrname> com entusiasmo<n>renovado."
         }
     ]
 }

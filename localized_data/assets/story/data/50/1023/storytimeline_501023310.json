@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Biwa Hayahide",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Perdi a conta de quantas vezes os<n>\ngritos bobos dela me animaram."
+            "text": "Perdi a conta de quantas vezes os\ngritos<n>bobos dela me animaram."
         },
         {
             "name": "Biwa Hayahide",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Por que nada está funcionando?\nPor<n>que não consigo..."
+            "text": "Por que nada está funcionando?\nPor que<n>não consigo..."
         },
         {
             "name": "Biwa Hayahide",
@@ -33,17 +34,17 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Obrigada, mas... não foi\no suficiente.<n>Eu perdi."
+            "text": "Obrigada, mas... não foi o suficiente. Eu<n>perdi."
         },
         {
             "name": "Biwa Hayahide",
             "text": "..."
         },
         {
-            "text": "Ela fica em silêncio de novo,\ne não<n>sei bem o que dizer."
+            "text": "Ela fica em silêncio de novo,\ne não sei<n>bem o que dizer."
         },
         {
-            "text": "Antes que eu consiga pensar em<n>\nalguma coisa, uma voz corta o ar."
+            "text": "Antes que eu consiga pensar em\nalguma<n>coisa, uma voz corta o ar."
         },
         {
             "name": "Repórter da Revista",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Repórter da Revista",
-            "text": "Isso mesmo! Sou da revista\nWinning<n>Step Weekly! Você tem\num tempinho<n>para uma entrevista?"
+            "text": "Isso mesmo! Sou da revista\nWinning Step<n>Weekly! Você tem\num tempinho para<n>uma entrevista?"
         },
         {
             "name": "Winning Ticket",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Eu <i>amei</i>. Toda aquela empolgação e a<n>gritaria\nda torcida? Foi incrível<n>demais! Parecia até\nque eu tava num<n>sonho... Mas quer saber?"
+            "text": "Eu <i>amei</i>. Toda aquela empolgação e a<n>gritaria\nda torcida? Foi incrível demais!<n>Parecia até\nque eu tava num sonho...<n>Mas quer saber?"
         },
         {
             "name": "Winning Ticket",
@@ -87,7 +88,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Hehe, tá tudo bem. Eu dei o meu<n>\nmelhor. Vencer o Derby era o meu<n>\nsonho há tanto tempo, e eu treinei\no<n>mais pesado que pude pra isso."
+            "text": "Hehe, tá tudo bem. Eu dei o meu<n>melhor. Vencer\no Derby era o meu<n>sonho há tanto tempo, e\neu treinei o<n>mais pesado que pude pra isso."
         },
         {
             "name": "Winning Ticket",
@@ -110,7 +111,7 @@
             "text": "..."
         },
         {
-            "text": "A Biwa Hayahide não diz uma<n>palavra\nsequer ao voltar para a sala<n>de espera."
+            "text": "A Biwa Hayahide não diz uma palavra<n>\nsequer ao voltar para a sala de espera."
         },
         {
             "text": "Ela está tão abatida quanto\nficou no<n>Satsuki Sho...",
@@ -123,7 +124,7 @@
             "text": "...!"
         },
         {
-            "text": "Os ombros dela dão um sobressalto.<n>\nPelo visto ela lembra, e parece\nimersa<n>em pensamentos.",
+            "text": "Os ombros dela dão um sobressalto.<n>Pelo visto\nela lembra, e parece imersa<n>em pensamentos.",
             "choice_data_list": [
                 "O que tem passado pela\nsua cabeça desde então?",
                 "O que tem passado pela\nsua cabeça desde então?"
@@ -131,7 +132,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Às vezes, parece até que você<n>\nconsegue ler a minha mente..."
+            "text": "Às vezes, parece até que você\nconsegue<n>ler a minha mente..."
         },
         {
             "name": "Biwa Hayahide",
@@ -143,15 +144,15 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Já perdi duas vezes. Primeiro para\na<n>Taishin no Satsuki Sho, e agora\npara<n>a Ticket no Japanese Derby."
+            "text": "Já perdi duas vezes. Primeiro para\na<n>Taishin no Satsuki Sho, e agora\npara a<n>Ticket no Japanese Derby."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Planejamos para tantos cenários e<n>\ntentamos antecipar tantas variáveis.<n>Mas\nelas simplesmente têm algo que<n>me falta."
+            "text": "Planejamos para tantos cenários e<n>\ntentamos antecipar tantas variáveis.<n>Mas\nelas simplesmente têm algo que me<n>falta."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Estou com medo. Não sei <i>o que</i> é<n>\nesse algo, mas, se não for um<n>simples\ndescuido... Se for algo que<n>me falta por\nnatureza, então<n>vencê-las é impossível.",
+            "text": "Estou com medo. Não sei <i>o que</i> é\nesse<n>algo, mas, se não for um simples<n>\ndescuido... Se for algo que me falta por<n>\nnatureza, então vencê-las é impossível.",
             "choice_data_list": [
                 "Não precisa se preocupar."
             ]
@@ -167,10 +168,10 @@
             "text": "A Biwa Hayahide é extremamente<n>\ninteligente. Inteligente o bastante\npara<n>descobrir quase tudo sozinha."
         },
         {
-            "text": "É por isso que ela sempre tenta<n>resolver\ntudo por conta própria,<n>mesmo diante\nde um desafio<n>intransponível. Mas, às\nvezes, ela<n>precisa de um empurrãozinho.",
+            "text": "É por isso que ela sempre tenta resolver<n>\ntudo por conta própria, mesmo diante<n>\nde um desafio intransponível. Mas, às<n>\nvezes, ela precisa de um empurrãozinho.",
             "choice_data_list": [
-                "Por que não tenta imitar\nos pontos fortes delas?",
-                "Por que não tenta imitar\nos pontos fortes delas?"
+                "Por que não tenta imitar os pontos fortes delas?",
+                "Por que não tenta imitar os pontos fortes delas?"
             ]
         },
         {
@@ -186,7 +187,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Entendo onde você quer chegar, mas<n>as\nduas têm pontos fortes<n>completamente\ndiferentes. Durante<n>as corridas, elas são...",
+            "text": "Entendo onde você quer chegar, mas as<n>\nduas têm pontos fortes completamente<n>\ndiferentes. Durante as corridas, elas<n>são...",
             "choice_data_list": [
                 "Sim, mas como elas são <i>fora</i> das pistas?"
             ]
@@ -208,7 +209,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Pensei a mesma coisa sobre ela<n>antes do\nDerby. A garra dela me<n>deixou boquiaberta."
+            "text": "Pensei a mesma coisa sobre ela antes do<n>\nDerby. A garra dela me deixou<n>boquiaberta."
         },
         {
             "name": "Biwa Hayahide",
@@ -216,7 +217,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Eu dei o meu melhor. Vencer o Derby<n>\nera o meu sonho há tanto tempo, e eu<n>\ntreinei o mais pesado que pude pra<n>isso."
+            "text": "Eu dei o meu melhor. Vencer o Derby<n>\nera o meu sonho há tanto tempo, e eu<n>\ntreinei o mais pesado que pude pra isso."
         },
         {
             "name": "Biwa Hayahide",
@@ -228,11 +229,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Sim... As duas têm uma\nvontade de<n>ferro de evoluir."
+            "text": "Sim... As duas têm uma\nvontade de ferro<n>de evoluir."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Elas têm a disposição de fazer o que<n>for\npreciso, mesmo que levem o<n>corpo ao limite."
+            "text": "Elas têm a disposição de fazer o que for<n>\npreciso, mesmo que levem o corpo ao<n>limite."
         },
         {
             "name": "Biwa Hayahide",
@@ -247,14 +248,14 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Meu corpo aguenta o tranco. Estou<n>\nmais forte do que quando era criança."
+            "text": "Meu corpo aguenta o tranco. Estou\nmais<n>forte do que quando era criança."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Não quero sentir o gosto amargo da<n>\nderrota nunca mais e, para garantir<n>\nisso, preciso me cobrar muito mais!"
+            "text": "Não quero sentir o gosto amargo da<n>\nderrota nunca mais e, para garantir\nisso,<n>preciso me cobrar muito mais!"
         },
         {
-            "text": "Mesmo depois que voltamos do<n>\nHipódromo de Tóquio para a<n>academia, a\ndeterminação dela<n>continua firme como aço."
+            "text": "Mesmo depois que voltamos do<n>\nHipódromo de Tóquio para a academia,<n>a\ndeterminação dela continua firme<n>como aço."
         },
         {
             "name": "Biwa Hayahide",
@@ -264,7 +265,7 @@
             "text": "E assim, com uma determinação\nque<n>beira a obsessão..."
         },
         {
-            "text": "A Biwa Hayahide foca todas as\nsuas<n>atenções na última prova da\nTríplice<n>Coroa Clássica: o Kikuka Sho."
+            "text": "A Biwa Hayahide foca todas as suas<n>\natenções na última prova da Tríplice<n>\nCoroa Clássica: o Kikuka Sho."
         }
     ]
 }

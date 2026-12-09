@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Brian",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Treinador, pensa em algum<n>\ntreinamento extra para mim.",
+            "text": "Treinador, pensa em algum\ntreinamento<n>extra para mim.",
             "choice_data_list": [
                 "Está planejando treinar sozinha?",
                 "Está planejando treinar sozinha?"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Sim. Preciso continuar praticando se<n>quiser\nalcançar as corredoras de<n>ponta algum dia."
+            "text": "Sim. Preciso continuar praticando se<n>quiser\nalcançar as corredoras de ponta<n>algum dia."
         },
         {
             "name": "Narita Taishin",
@@ -54,15 +55,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin está completamente<n>empolgada\ne continua seu<n>treinamento extra até\nquase chegar a<n>hora do toque de recolher."
+            "text": "Narita Taishin está completamente<n>empolgada\ne continua seu treinamento<n>extra até\nquase chegar a hora do toque<n>de recolher."
         },
         {
             "name": "Narita Taishin",
-            "text": "Se é assim, então vou mudar meu<n>\nritmo pra acompanhar o da Brian!"
+            "text": "Se é assim, então vou mudar meu\nritmo<n>pra acompanhar o da Brian!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Não vou ficar mais forte se não<n>treinar no\nmesmo ritmo de alguém<n>melhor do que eu!"
+            "text": "Não vou ficar mais forte se não treinar<n>no\nmesmo ritmo de alguém melhor do<n>que eu!"
         },
         {
             "name": "Biwa Hayahide",
@@ -74,11 +75,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "\"Esmague todas correndo do seu<n>próprio\njeito, em vez de se forçar a<n>correr como\noutra pessoa. É muito<n>melhor assim, e\nvocê também pode<n>ficar mais forte.\""
+            "text": "\"Esmague todas correndo do seu<n>próprio\njeito, em vez de se forçar a<n>correr como\noutra pessoa. É muito<n>melhor assim, e\nvocê também pode ficar<n>mais forte.\""
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Pessoalmente, também sugiro que<n>\nvocê corra no seu próprio ritmo.",
+            "text": "Pessoalmente, também sugiro que\nvocê<n>corra no seu próprio ritmo.",
             "choice_data_list": [
                 "Parece mesmo coisa dela.",
                 "Parece mesmo coisa dela."

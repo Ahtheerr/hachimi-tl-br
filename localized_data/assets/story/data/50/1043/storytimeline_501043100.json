@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Shinko Windy",
@@ -13,11 +14,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Bwahahahaha!<n>MWAHAHAHAHAHA!"
+            "text": "Bwahahahaha! MWAHAHAHAHAHA!"
         },
         {
             "name": "Lackeys",
-            "text": "Ooohh! It's Wicked Windy! Outta the<n>\nway! The boss is comin' through!<n>\nMan, check out her awesome aura..."
+            "text": "Ooohh! It's Wicked Windy! Outta\nthe<n>way! The boss is comin' through!\nMan,<n>check out her awesome aura..."
         },
         {
             "name": "Shinko Windy",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Lackey A",
-            "text": "Yes, Great One! Everyone can't stop<n>\ntalking about how Shinko Windy's<n>'bout\nto be running in the Twinkle<n>Series!",
+            "text": "Yes, Great One! Everyone can't stop<n>\ntalking about how Shinko Windy's 'bout<n>\nto be running in the Twinkle Series!",
             "color_text_info_list": [
                 "Shinko Windy",
                 "Twinkle Series"
@@ -41,11 +42,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "I'll conquer each and every one\nof<n>those shiny racecourses..."
+            "text": "I'll conquer each and every one\nof those<n>shiny racecourses..."
         },
         {
             "name": "Shinko Windy",
-            "text": "And bring the world to its knees! I'll<n>\nstrike fear into the hearts of everyone<n>\nas they grovel beneath my feet!"
+            "text": "And bring the world to its knees! I'll<n>\nstrike fear into the hearts of everyone\nas<n>they grovel beneath my feet!"
         },
         {
             "name": "Lackeys",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "I'll sink my fangs so deep into the<n>tracks,\nracing's never gonna be the<n>same!"
+            "text": "I'll sink my fangs so deep into the tracks,<n>\nracing's never gonna be the same!"
         },
         {
             "name": "Lackeys",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "MWAHAHA! Yesss, look at me! I<n>\nneed more... MORE gazes my way!"
+            "text": "MWAHAHA! Yesss, look at me! I\nneed<n>more... MORE gazes my way!"
         },
         {
             "name": "Shinko Windy",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Monologue",
-            "text": "At last, my journey with Shinko<n>\nWindy to compete in the Twinkle<n>\nSeries has begun. Except..."
+            "text": "At last, my journey with Shinko\nWindy<n>to compete in the Twinkle\nSeries has<n>begun. Except..."
         },
         {
             "name": "Shinko Windy",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Leaping in from a nearby roof is<n>Shinko\nWindy. I'm glad to see she<n>can face\nthe morning brimming with<n>energy, but...",
+            "text": "Leaping in from a nearby roof is Shinko<n>\nWindy. I'm glad to see she can face the<n>\nmorning brimming with energy, but...",
             "choice_data_list": [
                 "You're gonna injure your legs\njumping from up high like that."
             ]
@@ -107,13 +108,13 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Gotta make sure these legs\nare in top<n>condition so they\ncan tear the track to<n>shreds! ♪"
+            "text": "Gotta make sure these legs are in top<n>condition\nso they can tear the track to<n>shreds! ♪"
         },
         {
             "name": "Monologue",
-            "text": "She'll listen to what I say as long\nas<n>it's for racing. She's a bit of a<n>\nprankster, but deep down, she's<n>\nserious about the Twinkle Series.",
+            "text": "She'll listen to what I say as long as it's<n>for\nracing. She's a bit of a prankster, but<n>deep\ndown, she's serious about the<n>Twinkle Series.",
             "choice_data_list": [
-                "All right, then. Let's\nget straight to training!"
+                "All right, then. Let's get straight to training!"
             ]
         },
         {
@@ -126,7 +127,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Shinko Windy plants her foot in the<n>\ndirt still wet from last night's rain\nand<n>kicks off with all her might. She\nflies<n>down the track, paying no mind\nto the<n>splattering mud in her wake!",
+            "text": "Shinko Windy plants her foot in the dirt<n>still\nwet from last night's rain and kicks<n>off with\nall her might. She flies down the<n>track, paying\nno mind to the splattering<n>mud in her wake!",
             "choice_data_list": [
                 "(Her power never ceases to impress me!)"
             ]
@@ -137,27 +138,27 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Whoa! It's only morning, but\nyou're<n>all muddy, Windy!\nRunning in dirt must<n>be hard..."
+            "text": "Whoa! It's only morning, but you're all<n>\nmuddy, Windy! Running in dirt must be<n>hard..."
         },
         {
             "name": "Shinko Windy",
-            "text": "Heehee! Aren't I cool?! Bein'<n>covered\nin mud is the badge of a<n>baddie!"
+            "text": "Heehee! Aren't I cool?! Bein' covered\nin<n>mud is the badge of a baddie!"
         },
         {
             "name": "Umamusume A",
-            "text": "R-right... But wouldn't you\nrather run<n>on turf? After all,\nthat's where all the<n>eyes are at."
+            "text": "R-right... But wouldn't you rather run on<n>turf?\nAfter all, that's where all the eyes<n>are at."
         },
         {
             "name": "Monologue",
-            "text": "Actually, I'm curious about that as<n>well.\nFor someone who craves<n>attention, it's\nstrange that she<n>wouldn't choose turf."
+            "text": "Actually, I'm curious about that as well.<n>\nFor someone who craves attention, it's<n>\nstrange that she wouldn't choose turf."
         },
         {
             "name": "Monologue",
-            "text": "Turf races draw not only most of the<n>\nfans, but most of the competitors as<n>\nwell. Dirt, on the other hand... has\na<n>reputation for doing the opposite."
+            "text": "Turf races draw not only most of the<n>\nfans, but most of the competitors as<n>\nwell. Dirt, on the other hand... has a<n>\nreputation for doing the opposite."
         },
         {
             "name": "Shinko Windy",
-            "text": "Urgh... Something's just kinda off<n>\nabout turf. It's too green and serene."
+            "text": "Urgh... Something's just kinda off\nabout<n>turf. It's too green and serene."
         },
         {
             "name": "Shinko Windy",
@@ -169,29 +170,29 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "'Sides, doing the same thing as<n>\neverybody else just 'cause it's<n>\npopular or whatever is boring.",
+            "text": "'Sides, doing the same thing as<n>everybody else\njust 'cause it's popular or<n>whatever is boring.",
             "choice_data_list": [
                 "(I get it...)"
             ]
         },
         {
             "name": "Monologue",
-            "text": "She wants to stand out in her\nown<n>way... Fitting for a girl with\nher<n>mischievous disposition."
+            "text": "She wants to stand out in her own way...<n>Fitting\nfor a girl with her mischievous<n>disposition."
         },
         {
             "name": "Monologue",
-            "text": "And at the end of the day, her true<n>\nweapon is her power, which makes<n>\nher a better fit for dirt over turf<n>anyway.",
+            "text": "And at the end of the day, her true<n>\nweapon is her power, which makes her\na<n>better fit for dirt over turf anyway.",
             "choice_data_list": [
                 "(Whatever the reason, she's\nright to have chosen dirt.)"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "I may be a dirt racer, but I'mma\ngrab<n>more headlines than any of\nthose<n>Goody Two-shoes on turf!"
+            "text": "I may be a dirt racer, but I'mma\ngrab<n>more headlines than any of\nthose Goody<n>Two-shoes on turf!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Trainer! I wanna do another run!<n>We've\ngot no time to be just<n>standin' around!",
+            "text": "Trainer! I wanna do another run! We've<n>\ngot no time to be just standin' around!",
             "choice_data_list": [
                 "Yeah! Let's give it our all!",
                 "Yeah! Let's give it our all!"
@@ -207,11 +208,11 @@
         },
         {
             "name": "Teacher A",
-            "text": "Windy! Dozing off again?\nWe're in<n>the middle of class!"
+            "text": "Windy! Dozing off again?\nWe're in the<n>middle of class!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Ugh... Shut up... Lemme have a few<n>Z's!\nI trained a whole bunch this<n>morning!"
+            "text": "Ugh... Shut up... Lemme have a few Z's!\nI<n>trained a whole bunch this morning!"
         },
         {
             "name": "Shinko Windy",
@@ -227,25 +228,25 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "URGAAAH?! Hands off! I'mma<n>bite'cha!",
+            "text": "URGAAAH?! Hands off! I'mma bite'cha!",
             "choice_data_list": [
                 "That voice... Is that Windy?!"
             ]
         },
         {
             "name": "Teacher B",
-            "text": "Oh, you're her trainer, yes? Would<n>you\ndo something about her? She's<n>nothing\nbut trouble, inside and outside<n>of class!",
+            "text": "Oh, you're her trainer, yes? Would you<n>\ndo something about her? She's nothing<n>\nbut trouble, inside and outside of class!",
             "choice_data_list": [
-                "I-I'd like to hear what\nshe has to say first!"
+                "I-I'd like to hear what she has to say first!"
             ]
         },
         {
             "name": "Monologue",
-            "text": "It wouldn't be right to make a<n>\none-sided decision! I calm Shinko<n>\nWindy down and ask what happened."
+            "text": "It wouldn't be right to make a\none-sided<n>decision! I calm Shinko\nWindy down and<n>ask what happened."
         },
         {
             "name": "Monologue",
-            "text": "Turns out she was definitely out\nof<n>line. So we both apologize\nand I give<n>her a stern talking-to."
+            "text": "Turns out she was definitely out of line.<n>So we\nboth apologize and I give her a<n>stern talking-to."
         },
         {
             "name": "Shinko Windy",
@@ -261,11 +262,11 @@
         },
         {
             "name": "Monologue",
-            "text": "Her behavior has to be coming\nfrom<n>her insatiable competitive\nspirit and<n>yearning for recognition..."
+            "text": "Her behavior has to be coming from\nher<n>insatiable competitive spirit\nand<n>yearning for recognition..."
         },
         {
             "name": "Monologue",
-            "text": "If she can channel those emotions<n>into\nher running, I have no doubt<n>she'll leave\na clear, distinct mark on<n>the racing world.",
+            "text": "If she can channel those emotions into<n>\nher running, I have no doubt she'll leave<n>\na clear, distinct mark on the racing<n>world.",
             "choice_data_list": [
                 "You'll stand out more on the\ntrack than by doing little pranks."
             ]
@@ -276,11 +277,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "No duh! That's 'cause I'm\nthe<n>strongest out there!"
+            "text": "No duh! That's 'cause I'm the strongest<n>out there!"
         },
         {
             "name": "Shinko Windy",
-            "text": "The second they see me burst outta<n>that\ngate, everyone's eyes will be<n>glued to me!",
+            "text": "The second they see me burst outta that<n>\ngate, everyone's eyes will be glued to<n>me!",
             "choice_data_list": [
                 "Guess we'd better get to training then!"
             ]
@@ -291,7 +292,7 @@
         },
         {
             "name": "Monologue",
-            "text": "She may be a handful, but I\nbelieve<n>she'll be a real force on\nthe<n>racetrack. First things first,\nI've got to<n>get her ready to debut."
+            "text": "She may be a handful, but I believe<n>she'll\nbe a real force on the racetrack.<n>First things\nfirst, I've got to get her<n>ready to debut."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Fui dormir no horário adequado<n>\nontem à noite, mas tive um pesadelo.",
+            "text": "Fui dormir no horário adequado\nontem à<n>noite, mas tive um pesadelo.",
             "choice_data_list": [
                 "O que você sonhou?"
             ]
@@ -21,7 +22,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Urgh... Desculpe, não consigo\ncontar<n>mais. Só de pensar nisso,\njá começo<n>a tremer de medo."
+            "text": "Urgh... Desculpe, não consigo contar<n>mais. Só\nde pensar nisso, já começo a<n>tremer de medo."
         },
         {
             "name": "Mejiro McQueen",

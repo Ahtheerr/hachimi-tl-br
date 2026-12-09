@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Grass Wonder",
-            "text": "Ah, the moment is almost upon\nus.<n>Hehe, I can't wait to see\nhow this<n>race will turn out.",
+            "text": "Ah, the moment is almost upon us.<n>Hehe, I\ncan't wait to see how this race<n>will turn out.",
             "choice_data_list": [
                 "You sound sure of yourself.",
                 "You sound sure of yourself."
@@ -10,7 +11,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Yes. I always aim to keep my\nusual<n>composure. Fretting\nwon't lead to<n>good results."
+            "text": "Yes. I always aim to keep my usual<n>composure.\nFretting won't lead to good<n>results."
         },
         {
             "name": "Grass Wonder",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "The drive that propels me isn't\nmeant<n>to be seen. It stays\nhidden, a quiet<n>flame in my heart."
+            "text": "The drive that propels me isn't meant to<n>be\nseen. It stays hidden, a quiet flame in<n>my heart."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'm fully prepared. All that remains\nis<n>to calmly go out there and win. ♪"
+            "text": "I'm fully prepared. All that remains\nis to<n>calmly go out there and win. ♪"
         }
     ]
 }

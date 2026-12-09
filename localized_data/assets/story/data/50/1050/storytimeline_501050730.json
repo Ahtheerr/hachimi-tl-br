@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
-            "text": "Uau, você conseguiu mesmo. Acho<n>\nque essa máquina não é viciada."
+            "text": "Uau, você conseguiu mesmo. Acho\nque<n>essa máquina não é viciada."
         },
         {
             "name": "Narita Taishin",
-            "text": "O que você vai fazer\ncom todos<n>esses, afinal?",
+            "text": "O que você vai fazer com todos esses,<n>afinal?",
             "choice_data_list": [
                 "Acha que consegue levar todas para casa?",
                 "Acha que consegue levar todas para casa?"
@@ -25,7 +26,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "<i>Suspiro...</i> Tudo bem. Vou ficar com<n><i>uma.</i>"
+            "text": "<i>Suspiro...</i> Tudo bem. Vou ficar com <i>uma.</i>"
         },
         {
             "name": "Narita Taishin",

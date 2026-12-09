@@ -1,29 +1,30 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro McQueen",
             "text": "<i>Sigh...</i>"
         },
         {
-            "text": "Um dia, percebo que Mejiro McQueen<n>parece\num pouco mais cansada do<n>que de costume."
+            "text": "Um dia, percebo que Mejiro McQueen<n>parece\num pouco mais cansada do que<n>de costume."
         },
         {
-            "text": "Decido levá-la ao refeitório para<n>\nrelaxar depois do nosso treinamento."
+            "text": "Decido levá-la ao refeitório para\nrelaxar<n>depois do nosso treinamento."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Agradeço muito por isso, Treinador.<n>Já estou\nme sentindo um pouco<n>melhor graças a você.",
+            "text": "Agradeço muito por isso, Treinador. Já<n>estou\nme sentindo um pouco melhor<n>graças a você.",
             "choice_data_list": [
                 "Tem alguma ideia do motivo\nde estar tão cansada?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Para falar a verdade, minha sessão<n>\nde estudos ontem à noite durou\num<n>pouco mais do que o normal."
+            "text": "Para falar a verdade, minha sessão\nde<n>estudos ontem à noite durou\num pouco<n>mais do que o normal."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não pude contar com a ajuda da<n>minha\ncolega de quarto, Ikuno, como<n>costumo fazer.",
+            "text": "Não pude contar com a ajuda da minha<n>\ncolega de quarto, Ikuno, como costumo<n>fazer.",
             "choice_data_list": [
                 "Como assim?"
             ]
@@ -34,7 +35,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ela não só é muito dedicada aos<n>estudos,\ncomo também é muito<n>atenciosa com os outros."
+            "text": "Ela não só é muito dedicada aos<n>estudos, como\ntambém é muito<n>atenciosa com os outros."
         },
         {
             "name": "Mejiro McQueen",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Gostaria que ela desse mais atenção<n>aos\npróprios sonhos. Digo isso não<n>apenas\ncomo amiga, mas também<n>como rival."
+            "text": "Gostaria que ela desse mais atenção aos<n>\npróprios sonhos. Digo isso não apenas<n>\ncomo amiga, mas também como rival."
         },
         {
             "text": "Quando estou prestes a responder..."
@@ -57,18 +58,18 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Acredito ter ouvido meu nome sendo<n>\nmencionado. Precisam de alguma<n>coisa?"
+            "text": "Acredito ter ouvido meu nome sendo<n>\nmencionado. Precisam de alguma coisa?"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ah, não é nada! Não estávamos<n>\nfalando de nada importante."
+            "text": "Ah, não é nada! Não estávamos\nfalando<n>de nada importante."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Que situação constrangedora...<n>Espero\nque ela não tenha ouvido<n>nossa conversa!"
+            "text": "Que situação constrangedora... Espero<n>\nque ela não tenha ouvido nossa<n>conversa!"
         },
         {
-            "text": "Mejiro McQueen só quer que Ikuno<n>Dictus\nse concentre em correr, mas<n>suas intenções\npodem ser mal<n>interpretadas. Preciso\ndesviar a<n>conversa de alguma forma.",
+            "text": "Mejiro McQueen só quer que Ikuno<n>Dictus\nse concentre em correr, mas suas<n>intenções\npodem ser mal interpretadas.<n>Preciso\ndesviar a conversa de alguma<n>forma.",
             "choice_data_list": [
                 "Ela estava falando sobre\ncomo você é uma boa amiga.",
                 "Ela estava falando sobre\ncomo você é uma boa amiga.",
@@ -77,7 +78,7 @@
             ]
         },
         {
-            "text": "Mejiro McQueen só quer que Ikuno<n>Dictus\nse concentre em correr, mas<n>suas intenções\npodem ser mal<n>interpretadas. Preciso\ndesviar a<n>conversa de alguma forma.",
+            "text": "Mejiro McQueen só quer que Ikuno<n>Dictus\nse concentre em correr, mas suas<n>intenções\npodem ser mal interpretadas.<n>Preciso\ndesviar a conversa de alguma<n>forma.",
             "choice_data_list": [
                 "Ela estava falando sobre\ncomo você é uma boa amiga.",
                 "Ela estava falando sobre\ncomo você é uma boa amiga.",
@@ -102,7 +103,7 @@
             "text": "Isso é de grande ajuda quando\nestou<n>cuidando de todos."
         },
         {
-            "text": "Como treinador dela, também pude<n>\nperceber essas qualidades na Mejiro<n>\nMcQueen. Ela é sincera e<n>responsável.",
+            "text": "Como treinador dela, também pude<n>\nperceber essas qualidades na Mejiro<n>\nMcQueen. Ela é sincera e responsável.",
             "choice_data_list": [
                 "Acho que entendi o que quer dizer."
             ]
@@ -113,14 +114,14 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Sabia que concordaria! McQueen\nnão<n>é apenas dedicada, também é<n>\nesforçada e aprende rápido. Além<n>disso..."
+            "text": "Sabia que concordaria! McQueen\nnão é<n>apenas dedicada, também é\nesforçada e<n>aprende rápido. Além disso..."
         },
         {
-            "text": "Ikuno Dictus começa<n>inesperadamente\na falar como se<n>estivesse fazendo\numa avaliação de<n>desempenho."
+            "text": "Ikuno Dictus começa inesperadamente\na<n>falar como se estivesse fazendo\numa<n>avaliação de desempenho."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "...E é tudo. Obrigada por esta<n>\nconversa tão valiosa, Treinador."
+            "text": "...E é tudo. Obrigada por esta\nconversa<n>tão valiosa, Treinador."
         },
         {
             "name": "Ikuno Dictus",
@@ -132,14 +133,14 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Chega de falar sobre mim. Gostaria<n>que você\nse concentrasse mais em si<n>mesma, Ikuno."
+            "text": "Chega de falar sobre mim. Gostaria que<n>você\nse concentrasse mais em si mesma,<n>Ikuno."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Agradeço sua preocupação. No<n>entanto,\nestou cuidando muito bem de<n>mim\nmesma, então não precisa se<n>preocupar."
+            "text": "Agradeço sua preocupação. No entanto,<n>\nestou cuidando muito bem de mim<n>\nmesma, então não precisa se preocupar."
         },
         {
-            "text": "Enquanto Mejiro McQueen fica sem<n>\njeito ao receber elogios, Ikuno Dictus<n>\nos aceita com tranquilidade. Acho que<n>\nconsegui ter um vislumbre de como<n>\nfunciona a relação entre as duas."
+            "text": "Enquanto Mejiro McQueen fica sem<n>\njeito ao receber elogios, Ikuno Dictus\nos<n>aceita com tranquilidade. Acho que<n>\nconsegui ter um vislumbre de como<n>\nfunciona a relação entre as duas."
         },
         {
             "name": "Mejiro McQueen",
@@ -151,26 +152,26 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "No entanto, não precisa se preocupar.<n>Sempre\ntomo cuidado para não<n>ultrapassar meus\nlimites. O que mais<n>me preocupa agora é..."
+            "text": "No entanto, não precisa se preocupar.<n>Sempre\ntomo cuidado para não<n>ultrapassar meus\nlimites. O que mais me<n>preocupa agora é..."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "McQueen, está tudo bem? Pergunto<n>\nporque você parece bastante<n>cansada."
+            "text": "McQueen, está tudo bem? Pergunto<n>\nporque você parece bastante cansada."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "N-não precisa se preocupar comigo!<n>\nEstou perfeitamente bem, de<n>verdade!"
+            "text": "N-não precisa se preocupar comigo!<n>\nEstou perfeitamente bem, de verdade!"
         },
         {
             "name": "Ikuno Dictus",
-            "text": "É mesmo? Bem, se não for<n>\nnecessário, não insistirei no assunto."
+            "text": "É mesmo? Bem, se não for\nnecessário,<n>não insistirei no assunto."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não! Não quis dizer que\nnão seja<n>necessário..."
+            "text": "Não! Não quis dizer que não seja<n>necessário..."
         },
         {
-            "text": "Parece que Mejiro McQueen sente<n>\numa mistura de gratidão e culpa pela<n>\natenção e pelo cuidado de Ikuno<n>Dictus.",
+            "text": "Parece que Mejiro McQueen sente\numa<n>mistura de gratidão e culpa pela<n>\natenção e pelo cuidado de Ikuno Dictus.",
             "choice_data_list": [
                 "Ela provavelmente se sente mal por\nfazer você se preocupar tanto com ela."
             ]
@@ -181,7 +182,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "E-eu não disse nada disso! Por\nfavor,<n>pare de falar por mim\ncomo se eu<n>fosse uma criança!"
+            "text": "E-eu não disse nada disso! Por favor,<n>pare de\nfalar por mim como se eu fosse<n>uma criança!"
         },
         {
             "name": "Ikuno Dictus",
@@ -193,10 +194,10 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ah, por favor! Você também não,<n>Ikuno!"
+            "text": "Ah, por favor! Você também não, Ikuno!"
         },
         {
-            "text": "Ao ver Mejiro McQueen toda sem<n>\njeito, Ikuno Dictus simplesmente<n>sorri."
+            "text": "Ao ver Mejiro McQueen toda sem\njeito,<n>Ikuno Dictus simplesmente sorri."
         }
     ]
 }

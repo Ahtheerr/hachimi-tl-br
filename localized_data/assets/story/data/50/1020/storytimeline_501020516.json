@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "<i>Bocejo...</i> Nada como um bom<n>\ndescanso para curar a alma."
+            "text": "<i>Bocejo...</i> Nada como um bom\ndescanso<n>para curar a alma."
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe, parece que você vai<n>escorregar\npro mundo dos sonhos<n>com a\nxícara de chá ainda na mão,<n>Sei.",
+            "text": "Hehe, parece que você vai escorregar<n>\npro mundo dos sonhos com a\nxícara de<n>chá ainda na mão, Sei.",
             "choice_data_list": [
                 "O que as duas estão aprontando?",
                 "O que as duas estão aprontando?"
@@ -18,26 +19,26 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Opa e aí, Treinador. A gente só tá<n>fazendo\numa cerimônia de chá ao ar<n>livre."
+            "text": "Opa e aí, Treinador. A gente só tá<n>\nfazendo uma cerimônia de chá ao ar<n>livre."
         },
         {
             "name": "Grass Wonder",
-            "text": "Gostaria de se juntar a nós? Não<n>precisa se\npreocupar com<n>etiqueta—apenas aproveite."
+            "text": "Gostaria de se juntar a nós? Não precisa<n>se\npreocupar com etiqueta—apenas<n>aproveite."
         },
         {
             "name": "Grass Wonder",
-            "text": "Nós trouxemos guloseimas mais\ndo<n>que suficientes também, hehe. ♪",
+            "text": "Nós trouxemos guloseimas mais do\nque<n>suficientes também, hehe. ♪",
             "choice_data_list": [
                 "Eu adoraria!"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Não tem nada melhor do que\nrelaxar<n>na natureza. Festinhas de\nchá ao ar<n>livre são as melhores."
+            "text": "Não tem nada melhor do que\nrelaxar na<n>natureza. Festinhas de\nchá ao ar livre<n>são as melhores."
         },
         {
             "name": "Grass Wonder",
-            "text": "Com certeza. ♪ Bem então,\nvamos<n>dar início à cerimônia?"
+            "text": "Com certeza. ♪ Bem então,\nvamos dar<n>início à cerimônia?"
         },
         {
             "name": "Seiun Sky",
@@ -45,11 +46,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Tudo que eu quero é um belo\ncochilo<n>no calorzinho do sol."
+            "text": "Tudo que eu quero é um belo\ncochilo no<n>calorzinho do sol."
         },
         {
             "name": "Seiun Sky",
-            "text": "Ah, pera lá. Mas eu também quero<n>\num pouco desses doces... Eles têm\no<n>equilíbrio exato de doçura—eu\npoderia<n>comer o prato inteiro. ♪",
+            "text": "Ah, pera lá. Mas eu também quero um<n>pouco\ndesses doces... Eles têm o<n>equilíbrio exato de\ndoçura—eu poderia<n>comer o prato inteiro. ♪",
             "choice_data_list": [
                 "Não coma demais!",
                 "É difícil parar depois que começa, né?"
@@ -57,7 +58,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Tá bem, tá bem. Credo. Ei, contanto<n>que eu\nqueime as calorias depois,<n>não tem problema.",
+            "text": "Tá bem, tá bem. Credo. Ei, contanto<n>que eu\nqueime as calorias depois, não<n>tem problema.",
             "choice_data_list": [
                 "Isso significa que você não\nvai poder matar o treino."
             ]
@@ -68,15 +69,15 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Você está certíssimo. É essencial<n>\nmanter um equilíbrio entre o quanto<n>\ncomemos e o quanto nos<n>exercitamos."
+            "text": "Você está certíssimo. É essencial\nmanter<n>um equilíbrio entre o quanto\ncomemos e<n>o quanto nos exercitamos."
         },
         {
             "name": "Grass Wonder",
-            "text": "Então, vamos correr\njuntas depois<n>disso, Sei. ♪"
+            "text": "Então, vamos correr juntas depois disso,<n>Sei. ♪"
         },
         {
             "name": "Seiun Sky",
-            "text": "Pera um instantinho aí, foi por\nisso<n>que você convidou meu\ntreinador pra<n>se juntar à gente?!"
+            "text": "Pera um instantinho aí, foi por isso que<n>você\nconvidou meu treinador pra se<n>juntar à gente?!"
         },
         {
             "name": "Grass Wonder",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A preocupação meio camuflada da<n>Grass\nWonder dá certo, e a Seiun Sky<n>acaba se\nexercitando para queimar<n>as calorias a mais."
+            "text": "A preocupação meio camuflada da<n>Grass\nWonder dá certo, e a Seiun Sky<n>acaba se\nexercitando para queimar as<n>calorias a mais."
         },
         {
             "name": "Seiun Sky",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Doces deliciosos com o sabor<n>simples, mas\nrefinado do chá,<n>formam uma dupla imbatível."
+            "text": "Doces deliciosos com o sabor simples,<n>mas\nrefinado do chá, formam uma dupla<n>imbatível."
         },
         {
             "name": "Grass Wonder",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Nya-ha-ha! Eu tô no paraíso aqui! Vou<n>\nexperimentar um pouquinho de tudo.<n>♪"
+            "text": "Nya-ha-ha! Eu tô no paraíso aqui! Vou<n>\nexperimentar um pouquinho de tudo. ♪"
         },
         {
             "name": "Monólogo",

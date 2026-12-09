@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Gold Ship está machucada,\nentão a<n>levo para a enfermaria."
+            "text": "Gold Ship está machucada,\nentão a levo<n>para a enfermaria."
         },
         {
             "name": "Gold Ship",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Aghhh... Aqui. Espera,\nnão, do outro<n>LAAAADO!"
+            "text": "Aghhh... Aqui. Espera, não, do outro<n>LAAAADO!"
         },
         {
             "name": "Gold Ship",
-            "text": "Eu não aguento mais! Prefiro só<n>arrancar\na casca da ferida e acabar<n>logo com isso!",
+            "text": "Eu não aguento mais! Prefiro só arrancar<n>\na casca da ferida e acabar logo com<n>isso!",
             "choice_data_list": [
                 "Tudo bem. Estou aqui com você.",
                 "Tudo bem. Estou aqui com você.",
@@ -27,7 +28,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Eu não aguento mais! Prefiro só<n>arrancar\na casca da ferida e acabar<n>logo com isso!",
+            "text": "Eu não aguento mais! Prefiro só arrancar<n>\na casca da ferida e acabar logo com<n>isso!",
             "choice_data_list": [
                 "Tudo bem. Estou aqui com você.",
                 "Tudo bem. Estou aqui com você.",
@@ -47,7 +48,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Nesse caso, eu também vou precisar<n>de\nuns mangás e videogames pra<n>passar\no tempo enquanto me<n>recupero... Ah, e—",
+            "text": "Nesse caso, eu também vou precisar de<n>\nuns mangás e videogames pra passar o<n>\ntempo enquanto me recupero... Ah, e—",
             "choice_data_list": [
                 "Descanse um pouco.",
                 "Descanse um pouco."
@@ -59,7 +60,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship se recupera totalmente<n>\napós descansar, mas minha carteira<n>\ntem que ser enviada para a UTI."
+            "text": "Gold Ship se recupera totalmente\napós<n>descansar, mas minha carteira\ntem que<n>ser enviada para a UTI."
         },
         {
             "name": "Gold Ship",
@@ -67,7 +68,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Ah, isso parece divertido! Beleza,<n>bora!"
+            "text": "Ah, isso parece divertido! Beleza, bora!"
         },
         {
             "name": "Gold Ship",
@@ -83,11 +84,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Putz grila! A dor ricocheteou na<n>parede\ne me acertou de volta duas<n>vezes\nmais forte! Faz parar, faz<n>paraaaa!"
+            "text": "Putz grila! A dor ricocheteou na parede<n>\ne me acertou de volta duas vezes\nmais<n>forte! Faz parar, faz paraaaa!"
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship se contorce de dor por<n>\nalguns minutos, depois fica largada<n>\nque nem uma boneca de pano."
+            "text": "Gold Ship se contorce de dor por\nalguns<n>minutos, depois fica largada\nque nem<n>uma boneca de pano."
         },
         {
             "name": "Gold Ship",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Mas não adianta reclamar! Temos<n>que bolar\num regime de treino mais<n>seguro. Não só por\nmim, mas pelos<n>meus fãs intergalácticos!",
+            "text": "Mas não adianta reclamar! Temos que<n>bolar\num regime de treino mais seguro.<n>Não só\npor mim, mas pelos meus fãs<n>intergalácticos!",
             "choice_data_list": [
                 "Nós?",
                 "\"Nós\"?"
@@ -103,22 +104,22 @@
         },
         {
             "name": "Gold Ship",
-            "text": "É, claro que você vai ajudar! Como<n>\nmeus fãs vão dormir à noite se a<n>gente\nnão avisar que tá todo mundo<n>focado?",
+            "text": "É, claro que você vai ajudar! Como\nmeus<n>fãs vão dormir à noite se a gente\nnão<n>avisar que tá todo mundo focado?",
             "choice_data_list": [
                 "Bom, vamos começar a\nreformular seu treino, então?"
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "Pode crer! Já tenho até um slogan<n>\npronto! Vai ser: \"Segurança em<n>\nprimeiro lugar! Um treino seguro\nque é<n>mais seguro que o seguro!\""
+            "text": "Pode crer! Já tenho até um slogan<n>pronto!\nVai ser: \"Segurança em primeiro<n>lugar! Um\ntreino seguro que é mais<n>seguro que o seguro!\""
         },
         {
             "name": "Gold Ship",
-            "text": "Hã, isso ficou meio brega.\nTem que<n>ter algo melhor..."
+            "text": "Hã, isso ficou meio brega.\nTem que ter<n>algo melhor..."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de algumas tentativas e\nerros,<n>conseguimos montar um novo\nregime<n>de treino para a Gold Ship."
+            "text": "Depois de algumas tentativas e\nerros,<n>conseguimos montar um novo\nregime de<n>treino para a Gold Ship."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Narrador",
-            "text": "Nós estamos aqui mais uma\nvez este<n>ano na Kikuka Sho!"
+            "text": "Nós estamos aqui mais uma\nvez este ano<n>na Kikuka Sho!"
         },
         {
             "name": "Narrador",
-            "text": "Quem sairá por cima na turnê\nda<n>Tríplice Coroa deste ano?"
+            "text": "Quem sairá por cima na turnê\nda Tríplice<n>Coroa deste ano?"
         },
         {
             "name": "Espectador Animado",
@@ -26,15 +27,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Estão todos apostando naquelas<n>\nduas, embora eu seja a estrela aqui."
+            "text": "Estão todos apostando naquelas\nduas,<n>embora eu seja a estrela aqui."
         },
         {
             "name": "King Halo",
-            "text": "Eu não vou abrir mão\ndesta vitória,<n>Treinador."
+            "text": "Eu não vou abrir mão desta vitória,<n>Treinador."
         },
         {
             "name": "King Halo",
-            "text": "Como uma Umamusume de\nprimeira<n>classe, eu certamente serei\nvitoriosa<n>nas Clássicas deste ano.",
+            "text": "Como uma Umamusume de\nprimeira<n>classe, eu certamente serei\nvitoriosa nas<n>Clássicas deste ano.",
             "choice_data_list": [
                 "Você consegue!",
                 "Você consegue!"
@@ -42,11 +43,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu sei. Mas não vou baixar a\nguarda<n>até ter deixado todas\ncomendo poeira<n>e a corrida acabar."
+            "text": "Eu sei. Mas não vou baixar a\nguarda até<n>ter deixado todas\ncomendo poeira e a<n>corrida acabar."
         },
         {
             "name": "King Halo",
-            "text": "...Bem, está na hora. Vejo você<n>depois."
+            "text": "...Bem, está na hora. Vejo você depois."
         },
         {
             "name": "King Halo",

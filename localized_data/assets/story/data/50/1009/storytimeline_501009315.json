@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Multidão",
@@ -21,18 +22,18 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu deveria ter trazido o\nprimeiro lugar<n>pra casa!",
+            "text": "Eu deveria ter trazido o primeiro lugar<n>pra casa!",
             "choice_data_list": [
                 "Scarlet..."
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu não queria que fosse verdade,<n>\nmas é exatamente como ela disse!"
+            "text": "Eu não queria que fosse verdade,\nmas é<n>exatamente como ela disse!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O meu \"número um\" não significa<n>\nnada! Não passo de palavras vazias!"
+            "text": "O meu \"número um\" não significa\nnada!<n>Não passo de palavras vazias!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -44,11 +45,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela precisa refletir sobre sua corrida<n>\ne descobrir o que está faltando."
+            "text": "Ela precisa refletir sobre sua corrida\ne<n>descobrir o que está faltando."
         },
         {
             "name": "Monólogo",
-            "text": "Talvez esteja na hora de ela<n>\nfinalmente confrontar sua rival."
+            "text": "Talvez esteja na hora de ela\nfinalmente<n>confrontar sua rival."
         }
     ]
 }

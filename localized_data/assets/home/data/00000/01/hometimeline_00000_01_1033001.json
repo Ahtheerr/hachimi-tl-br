@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu não dormiria em um lugar como<n>\neste. Estava apenas descansando."
+            "text": "Eu não dormiria em um lugar como\neste.<n>Estava apenas descansando."
         },
         {
             "name": "Admire Vega",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "De qualquer forma, não se\npreocupe<n>comigo. Eu me conheço\nmelhor do<n>que ninguém, então..."
+            "text": "De qualquer forma, não se preocupe<n>comigo.\nEu me conheço melhor do que<n>ninguém, então..."
         }
     ]
 }

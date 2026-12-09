@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Vodka",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Nada mal, hein? Claro, se<n>\ndependesse mesmo de mim..."
+            "text": "Nada mal, hein? Claro, se\ndependesse<n>mesmo de mim..."
         },
         {
             "name": "Vodka",
-            "text": "Eu teria sido a mais irada e\npegado o<n>primeiro lugar numa boa.",
+            "text": "Eu teria sido a mais irada e pegado\no<n>primeiro lugar numa boa.",
             "choice_data_list": [
                 "Você ainda foi muito irada!",
                 "Você ainda foi muito irada!",
@@ -19,7 +20,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu teria sido a mais irada e\npegado o<n>primeiro lugar numa boa.",
+            "text": "Eu teria sido a mais irada e pegado\no<n>primeiro lugar numa boa.",
             "choice_data_list": [
                 "Você ainda foi muito irada!",
                 "Você ainda foi muito irada!",
@@ -32,14 +33,14 @@
         },
         {
             "name": "Vodka",
-            "text": "Bom... se você tá falando sério, acho<n>\nque posso me orgulhar um pouco<n>mais.",
+            "text": "Bom... se você tá falando sério, acho<n>\nque posso me orgulhar um pouco mais.",
             "choice_data_list": [
                 "Esse é o espírito!"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Haha, beleza. Entendi.\nVamos tentar<n>de novo..."
+            "text": "Haha, beleza. Entendi. Vamos tentar de<n>novo..."
         },
         {
             "name": "Vodka",
@@ -47,22 +48,22 @@
         },
         {
             "name": "Vodka",
-            "text": "Hmph... Você nem precisa me\ndizer<n>isso. Esse é o plano, óbvio!"
+            "text": "Hmph... Você nem precisa me\ndizer isso.<n>Esse é o plano, óbvio!"
         },
         {
             "name": "Vodka",
-            "text": "Essa corrida me mostrou exatamente<n>\no que tá faltando em mim!",
+            "text": "Essa corrida me mostrou exatamente\no<n>que tá faltando em mim!",
             "choice_data_list": [
                 "Isso parece promissor!"
             ]
         },
         {
             "name": "Vodka",
-            "text": "É, eu sei, né?! Você já\npode sentar e<n>relaxar!"
+            "text": "É, eu sei, né?! Você já pode sentar e<n>relaxar!"
         },
         {
             "name": "Vodka",
-            "text": "A próxima corrida com certeza é<n>minha!\nVou te mostrar o quanto<n>consigo ser irada!"
+            "text": "A próxima corrida com certeza é minha!<n>\nVou te mostrar o quanto consigo ser<n>irada!"
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu sugiro uma viagem para participar<n>\nde uma corrida local, a Kokura Kinen,<n>\npara dar a ela mais confiança.",
+            "text": "Eu sugiro uma viagem para participar\nde<n>uma corrida local, a Kokura\nKinen, para<n>dar a ela mais confiança.",
             "color_text_info_list": [
                 "Kokura Kinen"
             ]

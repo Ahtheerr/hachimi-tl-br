@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Grass Wonder got injured during<n>training, so\nI take her to the infirmary<n>for treatment."
+            "text": "Grass Wonder got injured during<n>training,\nso I take her to the infirmary<n>for treatment."
         },
         {
             "name": "Grass Wonder",
-            "text": "<i>Sigh...</i> I apologize for the<n>inconvenience.",
+            "text": "<i>Sigh...</i> I apologize for the inconvenience.",
             "choice_data_list": [
-                "It's my fault for not\npaying closer attention.",
-                "Get some rest for now—there's\nalways tomorrow."
+                "It's my fault for not paying closer attention.",
+                "Get some rest for now—there's always tomorrow."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "<i>Sigh...</i> I apologize for the<n>inconvenience.",
+            "text": "<i>Sigh...</i> I apologize for the inconvenience.",
             "choice_data_list": [
-                "It's my fault for not\npaying closer attention.",
-                "Get some rest for now—there's\nalways tomorrow."
+                "It's my fault for not paying closer attention.",
+                "Get some rest for now—there's always tomorrow."
             ]
         },
         {
@@ -26,7 +27,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "The blame lies with me. I was\ntoo<n>caught up in the moment and\nlost<n>track of my surroundings.",
+            "text": "The blame lies with me. I was too caught<n>up in\nthe moment and lost track of my<n>surroundings.",
             "choice_data_list": [
                 "Then we can both be more careful next time."
             ]
@@ -37,7 +38,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I am an Umamusume, and you are\nmy<n>trainer. We must compensate\nfor one<n>another's weaknesses."
+            "text": "I am an Umamusume, and you are my<n>trainer. We\nmust compensate for one<n>another's weaknesses."
         },
         {
             "name": "Monólogo",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Very well. The fault is\nmine in the first<n>place."
+            "text": "Very well. The fault is mine in the first<n>place."
         },
         {
             "name": "Grass Wonder",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder returns to her room<n>\nonce the treatment is complete."
+            "text": "Grass Wonder returns to her room\nonce<n>the treatment is complete."
         },
         {
             "name": "Grass Wonder",
@@ -61,19 +62,19 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "But I can endure today so long as\nI<n>know it's for a better tomorrow."
+            "text": "But I can endure today so long as\nI know<n>it's for a better tomorrow."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll restore my energy for now so I<n>won't\nmiss a step once treatment is<n>over."
+            "text": "I'll restore my energy for now so I won't<n>\nmiss a step once treatment is over."
         },
         {
             "name": "Grass Wonder",
-            "text": "But in return... I ask that you\ncome up<n>with lots of new\ntraining ideas in the<n>meantime. ♪"
+            "text": "But in return... I ask that you come up<n>with\nlots of new training ideas in the<n>meantime. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder's recovery takes a<n>while,\nbut once she gets back on the<n>track, she\nshows more motivation to<n>train than before."
+            "text": "Grass Wonder's recovery takes a while,<n>\nbut once she gets back on the track, she<n>\nshows more motivation to train than<n>before."
         }
     ]
 }

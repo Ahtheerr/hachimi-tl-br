@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Oguri Cap, Tamamo Cross, and...<n>Super Creek.",
+            "text": "Oguri Cap, Tamamo Cross, and... Super<n>Creek.",
             "color_text_info_list": [
                 "Oguri Cap"
             ]
@@ -13,7 +14,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "After overcoming a year filled with<n>\ntroubles, Super Creek reaches the<n>\ngrand event and takes her stand."
+            "text": "After overcoming a year filled with<n>\ntroubles, Super Creek reaches the\ngrand<n>event and takes her stand."
         }
     ]
 }

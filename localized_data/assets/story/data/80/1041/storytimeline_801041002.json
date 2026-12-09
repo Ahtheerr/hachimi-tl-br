@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "E que livro excelente! Só de lê-lo\nsinto<n>vontade de sair em uma\ndisparada<n>em velocidade máxima!",
+            "text": "E que livro excelente! Só de lê-lo\nsinto<n>vontade de sair em uma\ndisparada em<n>velocidade máxima!",
             "choice_data_list": [
                 "Pode me emprestar quando terminar?",
                 "Pode me emprestar quando terminar?",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "E que livro excelente! Só de lê-lo\nsinto<n>vontade de sair em uma\ndisparada<n>em velocidade máxima!",
+            "text": "E que livro excelente! Só de lê-lo\nsinto<n>vontade de sair em uma\ndisparada em<n>velocidade máxima!",
             "choice_data_list": [
                 "Pode me emprestar quando terminar?",
                 "Pode me emprestar quando terminar?",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Já absorvi todos os seus\nsegredos,<n>apenas lendo o sumário!"
+            "text": "Já absorvi todos os seus segredos,<n>\napenas lendo o sumário!"
         },
         {
             "name": "Monólogo",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Consigo obter algumas dicas<n>\nobservando Sakura Bakushin O<n>correr."
+            "text": "Consigo obter algumas dicas<n>\nobservando Sakura Bakushin O correr."
         }
     ]
 }

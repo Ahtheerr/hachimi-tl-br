@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "<i>Suspiro...</i> O que eu faço? Esse<n>passeio\ninteiro vai ser em vão se eu<n>não..."
+            "text": "<i>Suspiro...</i> O que eu faço? Esse passeio<n>\ninteiro vai ser em vão se eu não..."
         },
         {
             "name": "Taiki Shuttle",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "Ah, não é nada demais. Só não<n>\nconsigo decidir que roupas comprar."
+            "text": "Ah, não é nada demais. Só não\nconsigo<n>decidir que roupas comprar."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ora! Se é só isso, eu posso ajudar!<n>\nModa é muito mais divertida quando<n>uma\namiga dá uma agitada no seu<n>estilo! ☆"
+            "text": "Ora! Se é só isso, eu posso ajudar! Moda<n>\né muito mais divertida quando uma<n>\namiga dá uma agitada no seu estilo! ☆"
         },
         {
             "name": "Nishino Flower",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Uau! Estes sapatos de diamante são<n>\nsimplesmente maravilhosos! Olha só<n>\ncomo brilham! Você <i>precisa</i><n>experimentar!"
+            "text": "Uau! Estes sapatos de diamante são<n>\nsimplesmente maravilhosos! Olha só<n>como\nbrilham! Você <i>precisa</i><n>experimentar!"
         },
         {
             "name": "Nishino Flower",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Tcharãã! ☆ Me diga que este não é o<n>\ntraje de banho mais incrível que você<n>já\nviu! Seria perfeito para um dia<n>chuvoso! ☆"
+            "text": "Tcharãã! ☆ Me diga que este não é o<n>traje\nde banho mais incrível que você já<n>viu!\nSeria perfeito para um dia chuvoso!<n>☆"
         },
         {
             "name": "Nishino Flower",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "<i>Ofegante...</i> Você tem energia de<n>sobra...",
+            "text": "<i>Ofegante...</i> Você tem energia de sobra...",
             "choice_data_list": [
                 "Você está ficando cansada?",
                 "Você está ficando cansada?"
@@ -65,19 +66,19 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "O motivo de eu querer fazer compras<n>hoje\né... Bem, é que queria encontrar<n>roupas\nque me fizessem parecer<n>mais adulta."
+            "text": "O motivo de eu querer fazer compras<n>hoje\né... Bem, é que queria encontrar<n>roupas\nque me fizessem parecer mais<n>adulta."
         },
         {
             "name": "Nishino Flower",
-            "text": "Mas, quando comecei a olhar as<n>\nroupas, parecia que nada combinava<n>\ncomigo, e fiquei tímida demais\npara<n>experimentar qualquer coisa..."
+            "text": "Mas, quando comecei a olhar as roupas,<n>parecia\nque nada combinava comigo, e<n>fiquei tímida\ndemais para experimentar<n>qualquer coisa..."
         },
         {
             "name": "Nishino Flower",
-            "text": "É por isso que a Taiki é\ntão incrível!<n>Parece que ela\nconsegue usar<n>qualquer estilo."
+            "text": "É por isso que a Taiki é tão incrível!<n>Parece\nque ela consegue usar qualquer<n>estilo."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah, querida, você entendeu tudo<n>\nerrado! Não é preciso ter talento\npara<n>arrasar com uma roupa..."
+            "text": "Ah, querida, você entendeu tudo<n>errado! Não é\npreciso ter talento para<n>arrasar com uma roupa..."
         },
         {
             "name": "Taiki Shuttle",
@@ -88,11 +89,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "É isso mesmo! Veja só esta\nroupa,<n>por exemplo: ela transmite\npura<n>energia e alegria! O segredo\né<n>combinar com a ocasião! ♪"
+            "text": "É isso mesmo! Veja só esta roupa, por<n>\nexemplo: ela transmite pura energia e<n>alegria!\nO segredo é combinar com a<n>ocasião! ♪"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "O que seu coração está dizendo,<n>\nFlower? Que tipo de roupa e\nde clima<n>você quer transmitir?"
+            "text": "O que seu coração está dizendo,<n>Flower? Que\ntipo de roupa e de clima<n>você quer transmitir?"
         },
         {
             "name": "Nishino Flower",
@@ -104,15 +105,15 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Aí sim! Agora estamos falando a<n>mesma\nlíngua! Guarde esse<n>sentimento no coração!"
+            "text": "Aí sim! Agora estamos falando a mesma<n>\nlíngua! Guarde esse sentimento no<n>coração!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Se é esse tipo de roupa que você<n>\nquer, então é essa que deve comprar!<n>\nTenho certeza de que vai parecer que<n>\nfoi feita especialmente para você! ♪"
+            "text": "Se é esse tipo de roupa que você\nquer,<n>então é essa que deve comprar!\nTenho<n>certeza de que vai parecer que\nfoi feita<n>especialmente para você! ♪"
         },
         {
             "name": "Nishino Flower",
-            "text": "Ah! Tudo bem! Então... Vou dar\nmais<n>uma olhada nas lojas!"
+            "text": "Ah! Tudo bem! Então... Vou\ndar mais<n>uma olhada nas lojas!"
         },
         {
             "name": "Monólogo",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Isso me lembra... Tem uma certa<n>pessoa que\nainda não escolheu<n>absolutamente nada!",
+            "text": "Isso me lembra... Tem uma certa pessoa<n>que\nainda não escolheu absolutamente<n>nada!",
             "choice_data_list": [
                 "Acho que posso comprar alguma coisa!",
                 "Não sei... Este mês está meio apertado..."
@@ -136,7 +137,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Uhuu! Estava torcendo para\nvocê<n>aceitar! ☆ Agora, vamos lá,\nconte o<n>que está no <i>seu</i> coração!"
+            "text": "Uhuu! Estava torcendo para\nvocê<n>aceitar! ☆ Agora, vamos lá,\nconte o que<n>está no <i>seu</i> coração!"
         },
         {
             "name": "Taiki Shuttle",
@@ -148,7 +149,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Assim como eu?! Quer dizer que<n>nossos\ncorações estão... Em outras<n>palavras..."
+            "text": "Assim como eu?! Quer dizer que nossos<n>\ncorações estão... Em outras palavras..."
         },
         {
             "name": "Taiki Shuttle",
@@ -159,15 +160,15 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Já sei! Vamos comprar uma blusa<n>\ncom mangas superfrufru! E lembra<n>\ndaquela calça cheia de corações?!"
+            "text": "Já sei! Vamos comprar uma blusa\ncom<n>mangas superfrufru! E lembra\ndaquela<n>calça cheia de corações?!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Precisamos ir ao provador agora<n>mesmo!"
+            "text": "Precisamos ir ao provador agora mesmo!"
         },
         {
             "name": "Monólogo",
-            "text": "Tendo entendido minhas intenções<n>errado,\nela sai correndo para comprar<n>uma roupa.\nIsso me deixa em pânico,<n>e vou atrás dela!"
+            "text": "Tendo entendido minhas intenções<n>errado,\nela sai correndo para comprar<n>uma roupa.\nIsso me deixa em pânico, e<n>vou atrás dela!"
         },
         {
             "name": "Taiki Shuttle",
@@ -175,7 +176,7 @@
         },
         {
             "name": "Funcionária da Loja",
-            "text": "Sinto muito. Parece que\nseu cartão<n>atingiu o limite..."
+            "text": "Sinto muito. Parece que seu\ncartão<n>atingiu o limite..."
         },
         {
             "name": "Taiki Shuttle",
@@ -183,7 +184,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Pelo visto, nós <i>dois</i> estamos\nmais<n>duros que um coco, Trainer!",
+            "text": "Pelo visto, nós <i>dois</i> estamos\nmais duros<n>que um coco, Trainer!",
             "choice_data_list": [
                 "Desculpa...",
                 "Desculpa..."
@@ -199,7 +200,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, voltamos à academia<n>\nconversando alegremente sobre\no dia<n>que passamos juntos."
+            "text": "Depois disso, voltamos à academia<n>conversando\nalegremente sobre o dia<n>que passamos juntos."
         }
     ]
 }

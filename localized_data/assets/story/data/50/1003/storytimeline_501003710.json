@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tokai Teio",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Isso não pode ser real. Como\neu<n>deixei isso acontecer?!"
+            "text": "Isso não pode ser real. Como\neu deixei<n>isso acontecer?!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu disse a mim mesma que<n>\nalcançaria a Presi! Eu devia... devia..."
+            "text": "Eu disse a mim mesma que\nalcançaria a<n>Presi! Eu devia... devia..."
         },
         {
             "name": "Tokai Teio",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Sim, você tem razão. Minha\nhistória<n>não acabou..."
+            "text": "Sim, você tem razão. Minha\nhistória não<n>acabou..."
         },
         {
             "name": "Tokai Teio",
@@ -45,13 +46,13 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Então preciso que você continue me<n>\ntreinando! Me treine tanto que eu<n>nunca\nmais perca para ninguém...<n>nunca mais!"
+            "text": "Então preciso que você continue me<n>\ntreinando! Me treine tanto que eu nunca<n>\nmais perca para ninguém... nunca mais!"
         },
         {
             "name": "Tokai Teio",
             "text": "Hã? Provar meu valor?",
             "choice_data_list": [
-                "Prove que a grande Teio\nnunca mais vai perder."
+                "Prove que a grande Teio nunca mais vai perder."
             ]
         },
         {
@@ -60,11 +61,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu... não vou perder de novo. Nunca<n>mais\nvou deixar ninguém passar por<n>mim."
+            "text": "Eu... não vou perder de novo. Nunca<n>\nmais vou deixar ninguém passar por<n>mim."
         },
         {
             "name": "Tokai Teio",
-            "text": "Vou provar que sou mesmo<n>invencível!"
+            "text": "Vou provar que sou mesmo invencível!"
         }
     ]
 }

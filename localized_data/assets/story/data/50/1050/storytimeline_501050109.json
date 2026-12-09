@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Claro que está frio! As festas\nde<n>Natal estão chegando!"
+            "text": "Claro que está frio! As festas\nde Natal<n>estão chegando!"
         },
         {
             "name": "Winning Ticket",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "É que... Não sou muito chegada<n>\nnessas coisas de natal."
+            "text": "É que... Não sou muito\nchegada nessas<n>coisas de natal."
         },
         {
             "name": "Biwa Hayahide",
@@ -30,14 +31,14 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Se não fossem ocasiões como\nessa,<n>você nem saberia quando\ndemonstrar<n>sua gratidão, não é?"
+            "text": "Se não fossem ocasiões como essa, você<n>nem\nsaberia quando demonstrar sua<n>gratidão, não é?"
         },
         {
             "name": "Narita Taishin",
             "text": "...Ugh."
         },
         {
-            "text": "Finalmente chegou de natal, mas,<n>como\nNarita Taishin não é muito<n>chegada a elas,\nachei que não<n>haveria a menor chance\nde ela querer<n>comemorar. Por isso...",
+            "text": "Finalmente chegou de natal, mas, como<n>\nNarita Taishin não é muito chegada a<n>elas,\nachei que não haveria a menor<n>chance\nde ela querer comemorar. Por<n>isso...",
             "choice_data_list": [
                 "(Não acredito que ela me chamou para sair!)",
                 "(Não acredito que ela me chamou para sair!)"
@@ -59,7 +60,7 @@
             ]
         },
         {
-            "text": "Estou quase explodindo de alegria<n>\nquando ela me entrega um presente,<n>\nmas me controlo e abro a caixa<n>devagar."
+            "text": "Estou quase explodindo de alegria<n>\nquando ela me entrega um presente,<n>\nmas me controlo e abro a caixa devagar."
         },
         {
             "text": "Dentro estão pelúcias da BNW.",
@@ -73,24 +74,24 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Então pensei em dar para você. Só<n>isso.",
+            "text": "Então pensei em dar para você. Só isso.",
             "choice_data_list": [
                 "(A pelúcia da Taishin é a única grandona!)"
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "O quê?! Por que você tá\nsorrindo<n>desse jeito?"
+            "text": "O quê?! Por que você tá sorrindo desse<n>jeito?"
         },
         {
             "name": "Narita Taishin",
-            "text": "Eu <i>juro</i> que vou te dar um chute\npra<n>te mandar pra outra dimensão!"
+            "text": "Eu <i>juro</i> que vou te dar um chute\npra te<n>mandar pra outra dimensão!"
         },
         {
-            "text": "Guardo cuidadosamente as pelúcias<n>de\nvolta na caixa enquanto ela me dá<n>uma\nbronca. É então que percebo<n>outra coisa."
+            "text": "Guardo cuidadosamente as pelúcias de<n>\nvolta na caixa enquanto ela me dá uma<n>\nbronca. É então que percebo outra<n>coisa."
         },
         {
-            "text": "Também tem um frasco com\num<n>cheiro muito bom aí dentro.",
+            "text": "Também tem um frasco com\num cheiro<n>muito bom aí dentro.",
             "choice_data_list": [
                 "O que é isto?"
             ]
@@ -101,15 +102,15 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não tive muito tempo para escolher<n>um\npresente, então não sabia o que<n>comprar."
+            "text": "Não tive muito tempo para escolher um<n>\npresente, então não sabia o que<n>comprar."
         },
         {
             "name": "Narita Taishin",
-            "text": "Conversei com uma pessoa na loja<n>e, pelo\nvisto, esse é um presente<n>muito popular."
+            "text": "Conversei com uma pessoa na loja e,<n>pelo\nvisto, esse é um presente muito<n>popular."
         },
         {
             "name": "Narita Taishin",
-            "text": "Já vi minhas colegas dando isso<n>umas\nàs outras de aniversário, e não<n>tem\nproblema nenhum se você já<n>tiver um."
+            "text": "Já vi minhas colegas dando isso umas\nàs<n>outras de aniversário, e não tem<n>\nproblema nenhum se você já tiver um."
         },
         {
             "name": "Narita Taishin",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Me devolve isso AGORA e\nesquece<n>que isso aconteceu!",
+            "text": "Me devolve isso AGORA e\nesquece que<n>isso aconteceu!",
             "choice_data_list": [
                 "N-não, eu gostei!",
                 "N-não, eu gostei!"
@@ -132,7 +133,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Quê? Mas você nem <i>tem</i> uma\ncauda<n>pra passar condicionador!",
+            "text": "Quê? Mas você nem <i>tem</i> uma\ncauda pra<n>passar condicionador!",
             "choice_data_list": [
                 "Vou guardar como decoração.",
                 "Vou guardar como decoração."
@@ -147,7 +148,7 @@
             "text": "Você é muito idiota."
         },
         {
-            "text": "Depois disso, passeamos pela<n>\ncidade, até que Taishin para de<n>\nrepente ao ver um painel digital."
+            "text": "Depois disso, passeamos pela cidade,<n>até que\nTaishin para de repente ao ver<n>um painel digital."
         },
         {
             "name": "Narita Taishin",
@@ -170,7 +171,7 @@
         },
         {
             "name": "Garota Ruiva",
-            "text": "Sim, a Umamusume para quem estou<n>\ntorcendo acabou de conquistar o<n>\nprimeiro lugar no Tenno Sho de<n>Outono!"
+            "text": "Sim, a Umamusume para quem estou<n>\ntorcendo acabou de conquistar o<n>\nprimeiro lugar no Tenno Sho de Outono!"
         },
         {
             "name": "Garota Ruiva",
@@ -196,7 +197,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não estou tentando ser um exemplo<n>pra\nninguém. Nem quero inspirar as<n>pessoas."
+            "text": "Não estou tentando ser um exemplo pra<n>\nninguém. Nem quero inspirar as pessoas."
         },
         {
             "name": "Narita Taishin",
@@ -208,7 +209,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "As pessoas zombam de mim, ficam<n>\ngrudadas em mim, insistem em não<n>\nme largar mesmo quando não quero."
+            "text": "As pessoas zombam de mim, ficam<n>\ngrudadas em mim, insistem em não\nme<n>largar mesmo quando não quero."
         },
         {
             "name": "Narita Taishin",

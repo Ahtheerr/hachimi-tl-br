@@ -1,14 +1,15 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
             "text": "<i>Ufa...</i> Beleza!"
         },
         {
-            "text": "Vamos nos apressar e voltar,<n>Treinador!",
+            "text": "Vamos nos apressar e voltar, Treinador!",
             "choice_data_list": [
-                "Você não está feliz por\nter ficado em primeiro?",
-                "Você não está feliz por\nter ficado em primeiro?"
+                "Você não está feliz por ter ficado em primeiro?",
+                "Você não está feliz por ter ficado em primeiro?"
             ]
         },
         {
@@ -21,22 +22,22 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu ainda tenho um longo caminho<n>pela frente,\nné? Eu tenho que ganhar<n>ainda mais corridas!"
+            "text": "Eu ainda tenho um longo caminho pela<n>frente,\nné? Eu tenho que ganhar ainda<n>mais corridas!"
         },
         {
             "name": "Haru Urara",
-            "text": "Então eu tenho que me\napressar e<n>ficar mais forte!"
+            "text": "Então eu tenho que me\napressar e ficar<n>mais forte!"
         },
         {
             "name": "Haru Urara",
-            "text": "Eu preciso ficar em primeiro de\nnovo<n>e de novo e de novo! Aí as\npessoas<n>vão ter que me levar a sério!"
+            "text": "Eu preciso ficar em primeiro de\nnovo e<n>de novo e de novo! Aí as\npessoas vão<n>ter que me levar a sério!"
         },
         {
             "text": "E assim que todo mundo me levar\na<n>sério, eu tenho certeza que os\nmeus<n>amigos vão ficar emocionados!"
         },
         {
             "name": "Monólogo",
-            "text": "A Haru Urara realmente mudou desde<n>os\nseus dias de fazer tudo só por<n>diversão."
+            "text": "A Haru Urara realmente mudou desde os<n>\nseus dias de fazer tudo só por diversão."
         },
         {
             "text": "Ela finalmente tem uma fome real de<n>vitória.",
@@ -59,11 +60,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "As corridas G1 são algo muito<n>importante,\nné? Então eu quero<n>ganhar uma!"
+            "text": "As corridas G1 são algo muito<n>importante,\nné? Então eu quero ganhar<n>uma!"
         },
         {
             "name": "Monólogo",
-            "text": "Esta é a primeira vez que a Haru<n>Urara\npede por um tipo específico de<n>corrida!\nPor um momento, fico<n>surpreso com\no crescimento dela. No<n>entanto, após\num momento, eu faço<n>uma sugestão.",
+            "text": "Esta é a primeira vez que a Haru Urara<n>\npede por um tipo específico de corrida!<n>\nPor um momento, fico surpreso com\no<n>crescimento dela. No entanto, após\num<n>momento, eu faço uma sugestão.",
             "choice_data_list": [
                 "Então que tal a JBC Sprint?",
                 "Então que tal a JBC Sprint?"
@@ -71,14 +72,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "É uma corrida curta numa pista de<n>areia,\nque é onde ela se destaca.<n>Acho que ela\ntem uma ótima chance<n>de ficar em primeiro!"
+            "text": "É uma corrida curta numa pista de areia,<n>\nque é onde ela se destaca. Acho que ela<n>\ntem uma ótima chance de ficar em<n>primeiro!"
         },
         {
             "text": "Beleza! Eu vou dar tudo de mim!"
         },
         {
             "name": "Monólogo",
-            "text": "Fixamos nossos olhos no\nprimeiro<n>lugar na JBC Sprint!",
+            "text": "Fixamos nossos olhos no\nprimeiro lugar<n>na JBC Sprint!",
             "color_text_info_list": [
                 "JBC Sprint"
             ]

@@ -1,7 +1,8 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Para comemorar o Ano Novo, Fuji<n>\nKiseki e eu fazemos nossa primeira<n>\nvisita ao santuário do ano juntos."
+            "text": "Para comemorar o Ano Novo, Fuji\nKiseki<n>e eu fazemos nossa primeira\nvisita ao<n>santuário do ano juntos."
         },
         {
             "name": "Fuji Kiseki",
@@ -16,7 +17,7 @@
             "text": "Hehe, que coincidência! Eu\nvou rezar<n>pela mesma coisa!"
         },
         {
-            "text": "Entramos na fila para esperar\na<n>nossa vez no santuário..."
+            "text": "Entramos na fila para esperar\na nossa<n>vez no santuário..."
         },
         {
             "name": "Transeunte A",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Transeunte A",
-            "text": "A-ah, uau! O-olá! Eu sempre assisto<n>\nàs suas corridas! Estou ansiosa\npara<n>assistir este ano também!"
+            "text": "A-ah, uau! O-olá! Eu sempre assisto\nàs<n>suas corridas! Estou ansiosa\npara assistir<n>este ano também!"
         },
         {
             "name": "Fuji Kiseki",
@@ -36,7 +37,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Darei o meu melhor, então espero<n>\nque continuem torcendo por mim!"
+            "text": "Darei o meu melhor, então espero\nque<n>continuem torcendo por mim!"
         },
         {
             "name": "Transeunte A",
@@ -48,22 +49,22 @@
         },
         {
             "name": "Transeunte C",
-            "text": "Mentira, é sério isso?! O-o que\na<n>gente faz? Vamos lá dar oi?!"
+            "text": "Mentira, é sério isso?! O-o que\na gente<n>faz? Vamos lá dar oi?!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Nossa, nossa, pelo visto\no dia vai ser<n>agitado."
+            "text": "Nossa, nossa, pelo visto o dia vai ser<n>agitado."
         },
         {
-            "text": "Mais e mais pessoas reparam\nnela, e<n>a Fuji Kiseki recebe um\nfluxo<n>interminável de felicitações."
-        },
-        {
-            "name": "Fuji Kiseki",
-            "text": "Ahaha. É meio estranho ter tanta<n>gente\nme chamando no dia de Ano<n>Novo."
+            "text": "Mais e mais pessoas reparam nela, e a<n>Fuji Kiseki\nrecebe um fluxo interminável<n>de felicitações."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Suponho que seja a prova de que<n>estou\nno radar de todo mundo agora.<n>Vamos\ndar duro este ano também,<n>Treinador.",
+            "text": "Ahaha. É meio estranho ter tanta gente<n>\nme chamando no dia de Ano Novo."
+        },
+        {
+            "name": "Fuji Kiseki",
+            "text": "Suponho que seja a prova de que estou<n>\nno radar de todo mundo agora. Vamos<n>\ndar duro este ano também, Treinador.",
             "choice_data_list": [
                 "Vamos.",
                 "Vamos."
@@ -71,7 +72,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Agora que terminamos nossa visita<n>\nao santuário, posso falar com\nvocê<n>sobre os planos de hoje?",
+            "text": "Agora que terminamos nossa visita ao<n>santuário,\nposso falar com você sobre os<n>planos de hoje?",
             "choice_data_list": [
                 "Claro, o que foi?",
                 "Claro, o que foi?"
@@ -79,15 +80,15 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sei que você me deu o dia de folga<n>hoje\npor causa do Ano Novo e tudo<n>mais..."
+            "text": "Sei que você me deu o dia de folga hoje<n>\npor causa do Ano Novo e tudo mais..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas, depois de receber tanto apoio<n>de\ntodos, me deu muita vontade de<n>correr!"
+            "text": "Mas, depois de receber tanto apoio de<n>\ntodos, me deu muita vontade de correr!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "O que você acha? Eu gostaria de<n>\ntreinar, mas só se você não se<n>importar."
+            "text": "O que você acha? Eu gostaria de<n>\ntreinar, mas só se você não se importar."
         },
         {
             "text": "Por mais que eu queira respeitar a<n>\nvontade dela de praticar, também<n>\nqueria que ela descansasse...",
@@ -103,11 +104,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tudo bem, então. Meu objetivo de<n>\nhoje é descansar até não poder<n>mais!"
+            "text": "Tudo bem, então. Meu objetivo de\nhoje<n>é descansar até não poder mais!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ei, já que estamos na rua, por que<n>\nnão vemos que tipo de promoções de<n>\nAno Novo tem no centro comercial?"
+            "text": "Ei, já que estamos na rua, por que\nnão<n>vemos que tipo de promoções de\nAno<n>Novo tem no centro comercial?"
         },
         {
             "name": "Lojista A",
@@ -119,7 +120,7 @@
         },
         {
             "name": "Lojista A",
-            "text": "Mas é claro! Todo mundo\nconhece!<n>Você tem dado duro!"
+            "text": "Mas é claro! Todo mundo\nconhece! Você<n>tem dado duro!"
         },
         {
             "name": "Lojista A",
@@ -130,25 +131,25 @@
             "text": "Nossa, muito obrigada! Vou dar o meu<n>melhor!"
         },
         {
-            "text": "Não importa aonde vamos, parece<n>\nque muitas pessoas têm grandes<n>\nexpectativas para a Fuji Kiseki."
+            "text": "Não importa aonde vamos, parece\nque<n>muitas pessoas têm grandes<n>\nexpectativas para a Fuji Kiseki."
         },
         {
-            "text": "Os desafios que enfrentaremos\neste<n>ano serão difíceis, mas graças\nao<n>apoio de todos, ela está a todo\nvapor<n>e pronta para qualquer coisa!"
-        },
-        {
-            "name": "Fuji Kiseki",
-            "text": "Uma maratona de Ano Novo, é? Que<n>\nótima ideia. Vai ser como se eu<n>estivesse\ntreinando, mesmo ainda<n>estando de folga!"
+            "text": "Os desafios que enfrentaremos este ano<n>serão\ndifíceis, mas graças ao apoio de<n>todos, ela está\na todo vapor e pronta<n>para qualquer coisa!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Falando nisso, me lembro dos meus<n>\ndoces pôneis conversando<n>animadamente\nsobre uma maratona<n>no centro comercial."
+            "text": "Uma maratona de Ano Novo, é? Que<n>\nótima ideia. Vai ser como se eu estivesse<n>\ntreinando, mesmo ainda estando de<n>folga!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Vamos ver se ainda dá para se<n>inscrever!"
+            "text": "Falando nisso, me lembro dos meus<n>\ndoces pôneis conversando<n>animadamente\nsobre uma maratona no<n>centro comercial."
         },
         {
-            "text": "Felizmente, a Fuji Kiseki consegue<n>\nse inscrever e correr na maratona\ndo<n>centro comercial sem problemas."
+            "name": "Fuji Kiseki",
+            "text": "Vamos ver se ainda dá para se inscrever!"
+        },
+        {
+            "text": "Felizmente, a Fuji Kiseki consegue\nse<n>inscrever e correr na maratona\ndo centro<n>comercial sem problemas."
         },
         {
             "name": "Fuji Kiseki",
@@ -171,10 +172,10 @@
             "text": "Fujiii! A gente te amaaa!"
         },
         {
-            "text": "Não importa aonde vamos, parece<n>\nque muitas pessoas têm grandes<n>\nexpectativas para a Fuji Kiseki."
+            "text": "Não importa aonde vamos, parece\nque<n>muitas pessoas têm grandes<n>\nexpectativas para a Fuji Kiseki."
         },
         {
-            "text": "Os desafios que enfrentaremos\neste<n>ano serão difíceis, mas graças\nao<n>apoio de todos, ela está a todo\nvapor<n>e pronta para qualquer coisa!"
+            "text": "Os desafios que enfrentaremos este ano<n>serão\ndifíceis, mas graças ao apoio de<n>todos, ela está\na todo vapor e pronta<n>para qualquer coisa!"
         },
         {
             "name": "Fuji Kiseki",
@@ -182,7 +183,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A ladeira íngreme no final da reta final<n>vai\nser matadora. Terei que tomar<n>cuidado\npara guardar energia<n>suficiente para ela."
+            "text": "A ladeira íngreme no final da reta final<n>vai\nser matadora. Terei que tomar<n>cuidado\npara guardar energia suficiente<n>para ela."
         },
         {
             "name": "Fuji Kiseki",
@@ -193,10 +194,10 @@
             "text": "Ugh, minha visão tá embaçada.\nAcho<n>que exagerei na pesquisa..."
         },
         {
-            "text": "Não importa aonde vamos, parece<n>\nque muitas pessoas têm grandes<n>\nexpectativas para a Fuji Kiseki."
+            "text": "Não importa aonde vamos, parece\nque<n>muitas pessoas têm grandes<n>\nexpectativas para a Fuji Kiseki."
         },
         {
-            "text": "Os desafios que enfrentaremos\neste<n>ano serão difíceis, mas graças\nao<n>apoio de todos, ela está a todo\nvapor<n>e pronta para qualquer coisa!"
+            "text": "Os desafios que enfrentaremos este ano<n>serão\ndifíceis, mas graças ao apoio de<n>todos, ela está\na todo vapor e pronta<n>para qualquer coisa!"
         }
     ]
 }

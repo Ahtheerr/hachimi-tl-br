@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Temos nos preparado com cuidado<n>\npara a Arima Kinen, e o esforço da<n>\nSeiun Sky tem dado frutos. Um dia..."
+            "text": "Temos nos preparado com cuidado\npara<n>a Arima Kinen, e o esforço da\nSeiun Sky<n>tem dado frutos. Um dia..."
         },
         {
             "name": "Seiun Sky",
-            "text": "Ei, tem problema se eu chegar\ntarde<n>pro treino de hoje?",
+            "text": "Ei, tem problema se eu chegar\ntarde pro<n>treino de hoje?",
             "choice_data_list": [
                 "Você vai pedir permissão pra matar o treino?"
             ]
@@ -24,7 +25,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Ele tava falando o quanto queria<n>\nmuito vir visitar, mesmo que\nfosse só<n>um pouquinho, então..."
+            "text": "Ele tava falando o quanto queria\nmuito<n>vir visitar, mesmo que\nfosse só um<n>pouquinho, então..."
         },
         {
             "name": "???",
@@ -36,15 +37,15 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Pera aí, vovô?! Por que\nvocê chegou<n>tão cedo?!"
+            "text": "Pera aí, vovô?! Por que você chegou tão<n>cedo?!"
         },
         {
             "name": "Monólogo",
-            "text": "O avô da Sky entra de supetão na<n>\nminha sala com uma risada gostosa\ne<n>um monte de cestas nos braços."
+            "text": "O avô da Sky entra de supetão na\nminha<n>sala com uma risada gostosa\ne um monte<n>de cestas nos braços."
         },
         {
             "name": "Avô da Sky",
-            "text": "Hah-hahaa! Eu sabia que você\nnunca<n>ia me apresentar ao seu\ntreinador se<n>não fosse assim!"
+            "text": "Hah-hahaa! Eu sabia que você nunca ia<n>me\napresentar ao seu treinador se não<n>fosse assim!"
         },
         {
             "name": "Seiun Sky",
@@ -55,11 +56,11 @@
         },
         {
             "name": "Avô da Sky",
-            "text": "Prazer em te conhecer! Eu sou o avô<n>\nda Sky. Obrigado por cuidar bem dela!"
+            "text": "Prazer em te conhecer! Eu sou o avô\nda<n>Sky. Obrigado por cuidar bem dela!"
         },
         {
             "name": "Avô da Sky",
-            "text": "Hahaah! Gostei do seu olhar! A Sky<n>\ndeve tá mais feliz que pinto no lixo de<n>\nter você cuidando dela. Vem cá, você!"
+            "text": "Hahaah! Gostei do seu olhar! A Sky\ndeve<n>tá mais feliz que pinto no lixo de\nter<n>você cuidando dela. Vem cá, você!"
         },
         {
             "name": "Seiun Sky",
@@ -67,7 +68,7 @@
         },
         {
             "name": "Avô da Sky",
-            "text": "Minha Skyzinha preciosa! A melhor<n>\nneta do mundo todinho, isso sim!"
+            "text": "Minha Skyzinha preciosa! A melhor\nneta<n>do mundo todinho, isso sim!"
         },
         {
             "name": "Monólogo",
@@ -75,7 +76,7 @@
         },
         {
             "name": "Avô da Sky",
-            "text": "A propósito, trouxe presentes!<n>Escolhi\ntodos eu mesmo lá na<n>fazenda.\nTrouxe tudo o que cê mais<n>gosta, Sky."
+            "text": "A propósito, trouxe presentes! Escolhi<n>\ntodos eu mesmo lá na fazenda.\nTrouxe<n>tudo o que cê mais gosta, Sky."
         },
         {
             "name": "Avô da Sky",
@@ -91,11 +92,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Exatamente! Ele é uma nuvem de<n>\ntempestade ambulante! É agitado, não<n>\nconsegue ficar parado, e — pra<n>colocar\na cereja no bolo — ele é<n><i>barulhento</i>."
+            "text": "Exatamente! Ele é uma nuvem de<n>\ntempestade ambulante! É agitado, não<n>\nconsegue ficar parado, e — pra colocar<n>\na cereja no bolo — ele é <i>barulhento</i>."
         },
         {
             "name": "Seiun Sky",
-            "text": "E não tem um pingo de compostura.<n>\nPor isso eu não queria que\nvocês<n>dois se conhecessem...",
+            "text": "E não tem um pingo de compostura. Por<n>isso\neu não queria que vocês dois se<n>conhecessem...",
             "choice_data_list": [
                 "Mas você ainda o ama.",
                 "Mas você ainda o ama."
@@ -134,7 +135,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Mas cês não tão ocupadas? Eu<n>\nachava que vocês estariam atoladas<n>\nde coisas com a Arima Kinen<n>chegando."
+            "text": "Mas cês não tão ocupadas? Eu achava<n>\nque vocês estariam atoladas de\ncoisas<n>com a Arima Kinen chegando."
         },
         {
             "name": "Special Week",
@@ -142,7 +143,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Spe, não caia nas armadilhas de<n>sempre dela."
+            "text": "Spe, não caia nas armadilhas de sempre<n>dela."
         },
         {
             "name": "Special Week",
@@ -150,7 +151,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Tsc, então cês não vão<n>\ndesembuchar? Tanto faz, então."
+            "text": "Tsc, então cês não vão\ndesembuchar?<n>Tanto faz, então."
         },
         {
             "name": "Grass Wonder",
@@ -158,11 +159,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Se eu dissesse que não tô, cês<n>dariam\numa colher de chá pra mim?<n>Hihi!"
+            "text": "Se eu dissesse que não tô, cês dariam<n>\numa colher de chá pra mim? Hihi!"
         },
         {
             "name": "Grass Wonder",
-            "text": "De jeito nenhum. Se fosse o caso,\neu<n>ficaria feliz em triunfar sobre você."
+            "text": "De jeito nenhum. Se fosse o caso, eu<n>\nficaria feliz em triunfar sobre você."
         },
         {
             "name": "Seiun Sky",
@@ -170,11 +171,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Mas eu acredito totalmente que você<n>\ntá fazendo um bom trabalho, Sei!"
+            "text": "Mas eu acredito totalmente que você\ntá<n>fazendo um bom trabalho, Sei!"
         },
         {
             "name": "Special Week",
-            "text": "Tenho certeza que cê vai dar tudo de<n>si\nna última grande corrida do ano.<n>Por isso\neu também tô dando um duro<n>danado!"
+            "text": "Tenho certeza que cê vai dar tudo de si<n>\nna última grande corrida do ano. Por<n>isso\neu também tô dando um duro<n>danado!"
         },
         {
             "name": "Grass Wonder",
@@ -182,7 +183,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Aquelas duas acham que eu sou<n>muita coisa.",
+            "text": "Aquelas duas acham que eu sou muita<n>coisa.",
             "choice_data_list": [
                 "Bom, você é bem interessante.",
                 "Bom, você é bem interessante."
@@ -194,11 +195,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Mas e aí, vamos voltar a treinar\nou...<n>a gente podia acabar mais\ncedo e ir<n>comer alguma coisa?"
+            "text": "Mas e aí, vamos voltar a treinar\nou... a<n>gente podia acabar mais\ncedo e ir comer<n>alguma coisa?"
         },
         {
             "name": "Monólogo",
-            "text": "Com o incentivo tanto de suas rivais<n>\nquanto do seu avô, o dia de hoje é<n>\ncomo lenha na fogueira em nossa<n>\npreparação para a Arima Kinen."
+            "text": "Com o incentivo tanto de suas rivais<n>quanto do\nseu avô, o dia de hoje é<n>como lenha na fogueira\nem nossa<n>preparação para a Arima Kinen."
         }
     ]
 }

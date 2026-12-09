@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Cochilando, vejo uma memória<n>antiga dançar pelos meus sonhos."
+            "text": "Cochilando, vejo uma memória antiga<n>dançar pelos meus sonhos."
         },
         {
             "name": "Monólogo",
-            "text": "No caminho de volta do parque de<n>diversões, encontro uma menina<n>chorando porque se separou da mãe.",
+            "text": "No caminho de volta do parque de<n>diversões, encontro\numa menina<n>chorando porque se separou da mãe.",
             "choice_data_list": [
                 "Quer que eu te ajude a procurar por ela?"
             ]
@@ -21,14 +22,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Suas lágrimas secam enquanto<n>procuramos, e então... ao passarmos<n>pelo castelo de princesa do parque,<n>ela para e olha para cima.",
+            "text": "Suas lágrimas secam enquanto<n>procuramos, e então... ao passarmos<n>\npelo castelo de princesa do parque, ela<n>para e olha para cima.",
             "choice_data_list": [
-                "...Você quer ser uma\nprincesa quando crescer?"
+                "...Você quer ser uma princesa quando crescer?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto sigo o olhar da menina para<n>o castelo, a pergunta escapa da<n>minha boca. Em resposta, ela se vira<n>e me lança um sorriso caloroso e<n>doce."
+            "text": "Enquanto sigo o olhar da menina para o<n>castelo,\na pergunta escapa da minha<n>boca. Em resposta,\nela se vira e me<n>lança um sorriso caloroso e doce."
         },
         {
             "name": "Jovem Umamusume",
@@ -36,37 +37,37 @@
         },
         {
             "name": "Monólogo",
-            "text": "É de manhã e chego aos portões da<n>Academia Tracen para encontrar uma<n>multidão enorme do lado de fora<n>esperando por algo."
+            "text": "É de manhã e chego aos portões da<n>Academia Tracen para\nencontrar uma<n>multidão enorme do lado de fora<n>esperando por algo."
         },
         {
             "name": "Umamusume Antenada",
-            "text": "Não acredito — acho que conseguimos<n>o melhor lugar aqui! Estamos tipo,<n>superperto!"
+            "text": "Não acredito — acho que conseguimos o<n>\nmelhor lugar aqui! Estamos tipo,<n>superperto!"
         },
         {
             "name": "Fangirl Umamusume",
-            "text": "Acordar cedo para garantir um lugar<n>valeu muito a pena! E se eu der sorte,<n>talvez consiga uma selfie...",
+            "text": "Acordar cedo para garantir um lugar<n>valeu muito a\npena! E se eu der sorte,<n>talvez consiga uma selfie...",
             "choice_data_list": [
                 "Com licença, mas o que está acontecendo?"
             ]
         },
         {
             "name": "Umamusume Antenada",
-            "text": "O quêêê?! Treinador, você está<n>brincando, né? Hoje é o dia em que a<n>famosa Umastagrammer conhecida<n>apenas como \"Curren\" vai se<n>transferir para a <i>nossa</i> escola!",
+            "text": "O quêêê?! Treinador, você está<n>brincando, né? Hoje é o\ndia em que a<n>famosa Umastagrammer conhecida<n>apenas\ncomo \"Curren\" vai se transferir<n>para a <i>nossa</i> escola!",
             "choice_data_list": [
                 "...Curren?"
             ]
         },
         {
             "name": "Fangirl Umamusume",
-            "text": "Espera, você não sabe mesmo?!<n>Estamos falando da deusa das<n>selfies com mais de 3 milhões de<n>seguidores no Umastagram — aquela<n>Curren!"
+            "text": "Espera, você não sabe mesmo?! Estamos<n>falando da deusa das selfies\ncom mais<n>de 3 milhões de seguidores no<n>Umastagram — aquela Curren!"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que essa nova aluna já é<n>muito amada pelo corpo estudantil.<n>Com a curiosidade aguçada, decido<n>esperar com a multidão por sua<n>chegada."
+            "text": "Parece que essa nova aluna já é muito<n>amada pelo\ncorpo estudantil. Com a<n>curiosidade aguçada,\ndecido esperar<n>com a multidão por sua chegada."
         },
         {
             "name": "Monólogo",
-            "text": "Logo em seguida, uma limusine<n>estaciona em frente ao portão da<n>escola, e uma única garota sai."
+            "text": "Logo em seguida, uma limusine<n>estaciona em\nfrente ao portão da<n>escola, e uma única garota sai."
         },
         {
             "name": "Fãs",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Curren?",
-            "text": "Uau! ♪ Que recepção! Não me digam<n>que estavam todos me esperando?"
+            "text": "Uau! ♪ Que recepção! Não me digam<n>\nque estavam todos me esperando?"
         },
         {
             "name": "Curren?",
@@ -82,35 +83,35 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Vocês acabaram de me deixar a<n>Curren Chan mais feliz do mundo! ♪<n>Hehe! ♪"
+            "text": "Vocês acabaram de me deixar a Curren<n>\nChan mais feliz do mundo! ♪ Hehe! ♪"
         },
         {
             "name": "Umamusume Antenada",
-            "text": "Não pode ser! É como se a Curren<n>estivesse com filtros — mas na vida<n>real!"
+            "text": "Não pode ser! É como se a Curren<n>\nestivesse com filtros — mas na vida real!"
         },
         {
             "name": "Umamusume Antenada",
-            "text": "Meu Deus — ela está brilhando de<n>verdade! <i>A</i> estrela do Umastagram,<n>Curren, está bem na minha frente<n>agora!"
+            "text": "Meu Deus — ela está brilhando de<n>verdade! <i>A</i> estrela do\nUmastagram,<n>Curren, está bem na minha frente agora!"
         },
         {
             "name": "Fangirl Umamusume",
-            "text": "Er, você se importa se eu tirar uma<n>foto com você? Sou sua m-m-maior<n>fã!"
+            "text": "Er, você se importa se eu tirar uma\nfoto<n>com você? Sou sua m-m-maior fã!"
         },
         {
             "name": "Curren Chan",
-            "text": "Nem um pouco! Deixe-me ver... Certo,<n>essa pose vai te deixar <i>super</i> fofa!"
+            "text": "Nem um pouco! Deixe-me ver... Certo,<n>\nessa pose vai te deixar <i>super</i> fofa!"
         },
         {
             "name": "Fangirl Umamusume",
-            "text": "Caramba, eu realmente... tirei uma<n>foto com ela. Uau! Muito obrigada!<n>Vou guardar isso para sempre!"
+            "text": "Caramba, eu realmente... tirei uma foto<n>com ela.\nUau! Muito obrigada! Vou<n>guardar isso para sempre!"
         },
         {
             "name": "Curren Chan",
-            "text": "A Curren fica feliz quando todo<n>mundo está feliz! ♪ Quando postar a<n>foto, não esqueça de espalhar o amor<n>com a #CurrenChan!"
+            "text": "A Curren fica feliz quando todo mundo<n>está feliz! ♪ Quando postar\na foto, não<n>esqueça de espalhar o amor com a<n>#CurrenChan!"
         },
         {
             "name": "Curren Chan",
-            "text": "Pessoal, ainda tem muita foto para<n>tirar! ☆ Só não esqueçam de<n>compartilhar as fotos com todos os<n>seus amigos, ok? ♪"
+            "text": "Pessoal, ainda tem muita foto para tirar!<n>☆ Só não esqueçam\nde compartilhar as<n>fotos com todos os seus amigos, ok? ♪"
         },
         {
             "name": "Fãs",
@@ -118,7 +119,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Que presença... Eu me pego<n>encarando a sessão de fotos<n>improvisada, sem palavras, quando<n>de repente... meus olhos encontram<n>os da Curren."
+            "text": "Que presença... Eu me pego encarando<n>a sessão de fotos improvisada,\nsem<n>palavras, quando de repente... meus<n>olhos encontram os da Curren."
         },
         {
             "name": "Curren Chan",
@@ -134,32 +135,32 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Afinal de contas... fomos feitos um<n>para o outro!",
+            "text": "Afinal de contas... fomos feitos um para<n>o outro!",
             "choice_data_list": [
                 "Hein?!"
             ]
         },
         {
             "name": "Curren Chan",
-            "text": "Você é um treinador desta academia,<n>não é? Acho que... eu estava<n>destinada a te encontrar aqui!",
+            "text": "Você é um treinador desta academia,<n>não é? Acho\nque... eu estava destinada<n>a te encontrar aqui!",
             "choice_data_list": [
                 "Hein... O quê?!"
             ]
         },
         {
             "name": "Curren Chan",
-            "text": "Está decidido — eu já me resolvi! A<n>partir de hoje... você será o <i>meu</i><n>treinador! ♪",
+            "text": "Está decidido — eu já me resolvi! A<n>partir\nde hoje... você será o <i>meu</i><n>treinador! ♪",
             "choice_data_list": [
                 "O quêêêê?!"
             ]
         },
         {
             "name": "Curren Chan",
-            "text": "Isso... é um não? Sabe, eu estive<n>esperando tanto tempo para te ver...<n>Snif, snif..."
+            "text": "Isso... é um não? Sabe, eu estive<n>esperando\ntanto tempo para te ver...<n>Snif, snif..."
         },
         {
             "name": "Monólogo",
-            "text": "Sua súbita enxurrada de fofura quase<n>me convence, mas volto a si. Um<n>contrato entre treinador e<n>Umamusume não é algo que se<n>possa levar de ânimo leve.",
+            "text": "Sua súbita enxurrada de fofura quase<n>me convence, mas\nvolto a si. Um<n>contrato entre treinador e Umamusume<n>\nnão é algo que se possa levar de ânimo<n>leve.",
             "choice_data_list": [
                 "V-venha aqui um instante!"
             ]
@@ -170,7 +171,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Deixando o portão da escola para<n>trás, tiro um tempo para explicar à<n>Curren Chan sobre os treinadores e<n>como ela não deve escolher o seu<n>baseada em uma primeira impressão.",
+            "text": "Deixando o portão da escola para trás,<n>tiro um tempo para\nexplicar à Curren<n>Chan sobre os treinadores e como ela<n>não\ndeve escolher o seu baseada em<n>uma primeira impressão.",
             "choice_data_list": [
                 "Você veio para cá porque\ntinha um sonho, certo?",
                 "Você veio para cá porque\ntinha um sonho, certo?"
@@ -182,19 +183,19 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Bem, é claro que eu tenho! ♪ Afinal,<n>eu vim para esta escola..."
+            "text": "Bem, é claro que eu tenho! ♪ Afinal, eu<n>vim para esta escola..."
         },
         {
             "name": "Curren Chan",
-            "text": "...para poder ouvir todo mundo me<n>dizer o quanto eu sou fofa! ♪ Aposto<n>que <i>na</i> Academia Tracen, vou<n>conseguir muuuito mais seguidores!"
+            "text": "...para poder ouvir todo mundo me dizer<n>o\nquanto eu sou fofa! ♪ Aposto que <i>na</i><n>Academia\nTracen, vou conseguir<n>muuuito mais seguidores!"
         },
         {
             "name": "Monólogo",
-            "text": "Sinto como se alguém tivesse<n>acabado de me dar uma marretada<n>na cabeça. É <i>por isso</i> que ela se<n>matriculou aqui?!"
+            "text": "Sinto como se alguém tivesse acabado<n>de me dar uma\nmarretada na cabeça. É<n><i>por isso</i> que ela se matriculou aqui?!"
         },
         {
             "name": "Curren Chan",
-            "text": "Me escuta, tá? Eu quero que ainda<n>mais pessoas me amem e, para isso<n>— eu preciso de você!"
+            "text": "Me escuta, tá? Eu quero que ainda mais<n>pessoas\nme amem e, para isso — eu<n>preciso de você!"
         },
         {
             "name": "Curren Chan",
@@ -214,15 +215,15 @@
         },
         {
             "name": "Umamusume Antenada",
-            "text": "...Aquele treinador está mesmo<n>tentando recusar a Curren? E logo<n>quando ela está pedindo com tanta<n>sinceridade..."
+            "text": "...Aquele treinador está mesmo<n>tentando recusar a Curren?\nE logo<n>quando ela está pedindo com tanta<n>sinceridade..."
         },
         {
             "name": "Fangirl Umamusume",
-            "text": "Se eu fosse um treinador, eu<n>agarraria essa oportunidade na hora!"
+            "text": "Se eu fosse um treinador, eu agarraria<n>essa oportunidade na hora!"
         },
         {
             "name": "Monólogo",
-            "text": "Consigo sentir os fãs dela me<n>encarando com sangue nos olhos<n>agora... Tento inventar um bom motivo<n>para recusá-la, mas, de alguma<n>forma..."
+            "text": "Consigo sentir os fãs dela me encarando<n>com sangue nos olhos agora...\nTento<n>inventar um bom motivo para recusá-la,<n>mas, de alguma forma..."
         },
         {
             "name": "Curren Chan",
@@ -230,7 +231,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Espera, com o que eu acabei de<n>concordar?! Ela me tinha na palma da<n>mão! É melhor eu ficar alerta com ela<n>no futuro..."
+            "text": "Espera, com o que eu acabei de<n>concordar?! Ela me tinha na\npalma da<n>mão! É melhor eu ficar alerta com ela no<n>futuro..."
         },
         {
             "name": "Curren Chan",
@@ -246,7 +247,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Há uma salva de palmas dos<n>espectadores próximos... mas nem<n>todos parecem tão dispostos a dar as<n>boas-vindas à recém-chegada."
+            "text": "Há uma salva de palmas dos<n>espectadores próximos... mas nem\ntodos<n>parecem tão dispostos a dar as<n>boas-vindas à recém-chegada."
         },
         {
             "name": "Umamusume Séria",
@@ -254,11 +255,11 @@
         },
         {
             "name": "Umamusume Fã de Corridas",
-            "text": "Uma Umastagrammer... Espero que<n>ela saiba que o resto de nós está<n>aqui para <i>correr.</i>"
+            "text": "Uma Umastagrammer... Espero que ela<n>saiba\nque o resto de nós está aqui para<n><i>correr.</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Acho que a popularidade é uma faca<n>de dois gumes. Mas nesta academia,<n>a única maneira de provar que os<n>céticos estão errados é com seus<n>resultados nas corridas."
+            "text": "Acho que a popularidade é uma faca de<n>dois gumes.\nMas nesta academia, a<n>única maneira de provar que os\ncéticos<n>estão errados é com seus resultados nas<n>corridas."
         },
         {
             "name": "Curren Chan",
@@ -274,7 +275,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, uma avaliação física<n>é realizada para a Curren Chan.<n>Cercada por multidões de<n>espectadores curiosos, ela exibe uma<n>variedade de habilidades."
+            "text": "No dia seguinte, uma avaliação física é<n>realizada para\na Curren Chan. Cercada<n>por multidões de espectadores\ncuriosos,<n>ela exibe uma variedade de habilidades."
         },
         {
             "name": "Instrutor",
@@ -282,7 +283,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os arredores entram em polvorosa.<n>Para uma novata, o tempo dela foi<n>excepcional! Ela pode ter um talento<n>natural para a velocidade."
+            "text": "Os arredores entram em polvorosa. Para<n>uma novata, o tempo dela\nfoi<n>excepcional! Ela pode ter um talento<n>natural para a velocidade."
         },
         {
             "name": "Curren Chan",
@@ -294,7 +295,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Curren Chan... Por que ela se<n>transferiu para cá e o que ela quer<n>com as corridas? Por enquanto, eu<n>clico no botão de seguir no perfil dela<n>no Umastagram."
+            "text": "Curren Chan... Por que ela se transferiu<n>para cá e o\nque ela quer com as<n>corridas? Por enquanto, eu clico\nno<n>botão de seguir no perfil dela no<n>Umastagram."
         }
     ]
 }

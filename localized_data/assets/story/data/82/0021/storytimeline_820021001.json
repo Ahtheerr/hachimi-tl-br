@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,26 +11,26 @@
         },
         {
             "name": "New Trainer A",
-            "text": "Não está bom! Coloque mais<n>\nentusiasmo nisso e se esforce mais!"
+            "text": "Não está bom! Coloque mais\nentusiasmo<n>nisso e se esforce mais!"
         },
         {
             "name": "Umamusume A",
-            "text": "<i>Huff, huff, huff...</i> S-im...\nVou tentar<n>outra vez!"
+            "text": "<i>Huff, huff, huff...</i> S-im... Vou tentar<n>outra vez!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ela está se esforçando bastante...<n>\nmas, no que diz respeito\naos<n>conselhos do treinador...",
+            "text": "Ela está se esforçando bastante... mas,<n>no\nque diz respeito aos conselhos do<n>treinador...",
             "choice_data_list": [
                 "Isto não é só sobre espirito e garra, certo?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "É isso mesmo. Como diz o Manual\ndo<n>Treinador: “A motivação e a\nforça de<n>vontade só fazem sentido\nquando<n>aliadas à técnica correta.”"
+            "text": "É isso mesmo. Como diz o Manual do<n>Treinador:\n“A motivação e a força de<n>vontade só fazem\nsentido quando<n>aliadas à técnica correta.”"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ainda assim, não posso interferir\nem<n>seu método de treina—"
+            "text": "Ainda assim, não posso interferir\nem seu<n>método de treina—"
         },
         {
             "name": "New Trainer A",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Você se importaria de me explicar\no<n>que acabou de dizer? O que você<n>\nquer dizer com “última chance”?"
+            "text": "Você se importaria de me explicar\no que<n>acabou de dizer? O que você\nquer dizer<n>com “última chance”?"
         },
         {
             "name": "New Trainer A",
-            "text": "B-bem, não que seja da sua conta,<n>mas...\nminhas notas de avaliação<n>estão caindo por\ncausa dos<n>resultados dela nas corridas!"
+            "text": "B-bem, não que seja da sua conta, mas...<n>\nminhas notas de avaliação estão caindo<n>\npor causa dos resultados dela nas<n>corridas!"
         },
         {
             "name": "New Trainer A",
@@ -64,7 +65,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Você é um treinador que deveria estar<n>\norientando as Umamusume em<n>direção\naos sonhos delas, e não<n>jogando\nseus próprios fardos sobre<n>elas!"
+            "text": "Você é um treinador que deveria\nestar<n>orientando as Umamusume\nem direção<n>aos sonhos delas, e não\njogando seus<n>próprios fardos sobre elas!"
         },
         {
             "name": "New Trainer A",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Você diz que essa é sua\núltima<n>chance? Dá um tempo!"
+            "text": "Você diz que essa é sua\núltima chance?<n>Dá um tempo!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -80,15 +81,15 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "As corridas são uma oportunidade<n>única\nna vida que influencia<n>profundamente\no resto da vida<n>dessas Umas."
+            "text": "As corridas são uma oportunidade única<n>\nna vida que influencia profundamente\no<n>resto da vida dessas Umas."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "É por isso que estamos\naqui — para<n>orientá-las."
+            "text": "É por isso que estamos aqui — para<n>orientá-las."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "<i>We</i> are the ones who take<n>responsibility\nfor <i>them,</i> not the other<n>way around!"
+            "text": "<i>We</i> are the ones who take responsibility<n>\nfor <i>them,</i> not the other way around!"
         },
         {
             "name": "New Trainer A",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "As long as you continue to chase<n>\nthose dreams together, there\nshould<n>be no \"last chances.\""
+            "text": "As long as you continue to chase those<n>dreams\ntogether, there should be no<n>\"last chances.\""
         },
         {
             "name": "Treinadora Kiryuin",
@@ -108,11 +109,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "I'm sorry you had to\nwitness that. I<n>acted rashly."
+            "text": "I'm sorry you had to witness that. I acted<n>rashly."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "But... I couldn't just stand\nby and<n>remain silent.",
+            "text": "But... I couldn't just stand by and remain<n>silent.",
             "choice_data_list": [
                 "Não é preciso desculpar. Me\nensinastes uma lição importante."
             ]
@@ -127,46 +128,46 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "I can tell just by looking at you. You<n>put\nyour Umamusume's needs above<n>all else."
+            "text": "I can tell just by looking at you. You put<n>\nyour Umamusume's needs above all else."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "...That being said, it's an\nhonor to<n>hear you say that."
+            "text": "...That being said, it's an\nhonor to hear<n>you say that."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Being recognized by someone I<n>\nbelieve in warms my heart greatly.",
+            "text": "Being recognized by someone I\nbelieve<n>in warms my heart greatly.",
             "choice_data_list": [
                 "You... believe in me?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Huh... Oh! Y-yes! Uh... I didn't mean<n>\nfor it to sound weird or anything."
+            "text": "Huh... Oh! Y-yes! Uh... I didn't mean\nfor<n>it to sound weird or anything."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "What I mean is, I believe in you as a<n>\npeer, as a fellow trainer, and as a<n>friend!"
+            "text": "What I mean is, I believe in you as a<n>\npeer, as a fellow trainer, and as a friend!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Of course, it doesn't have to be\nonly<n>that. For instance, being\nable to talk<n>like this is a si—"
+            "text": "Of course, it doesn't have to be only<n>that. For\ninstance, being able to talk<n>like this is a si—"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ah... E-excuse me. Please\nforget I<n>said anything..."
+            "text": "Ah... E-excuse me. Please\nforget I said<n>anything..."
         },
         {
             "name": "Monólogo",
-            "text": "It seems that Trainer Kiryuin\nhas a lot<n>of faith in me."
+            "text": "It seems that Trainer Kiryuin\nhas a lot of<n>faith in me."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "It's no big deal, really. Yelling\nlike that<n>is proof that I'm\nstill immature<n>emotionally."
+            "text": "It's no big deal, really. Yelling like that<n>is\nproof that I'm still immature<n>emotionally."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "I can't keep doing that. For Meek's<n>\nsake as well, I need to keep<n>growing..."
+            "text": "I can't keep doing that. For Meek's\nsake<n>as well, I need to keep growing..."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -174,7 +175,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I'm sure Trainer Kiryuin's sincerity<n>\nwill reach whoever she's speaking<n>\nto, even the trainer before."
+            "text": "I'm sure Trainer Kiryuin's sincerity\nwill<n>reach whoever she's speaking\nto, even<n>the trainer before."
         }
     ]
 }

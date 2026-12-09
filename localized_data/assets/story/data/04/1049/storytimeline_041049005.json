@@ -1,38 +1,39 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, Nakayama Festa's<n>homeroom teacher visits my office<n>out of the blue."
+            "text": "One day, Nakayama Festa's homeroom<n>\nteacher visits my office out of the blue."
         },
         {
             "name": "Tracen Teacher",
-            "text": "I see... So she's not here either. I'm<n>sorry to have bothered you while<n>you're working."
+            "text": "I see... So she's not here either. I'm sorry<n>to\nhave bothered you while you're<n>working."
         },
         {
             "name": "Tracen Teacher",
-            "text": "<i>Sigh,</i> now what? If she doesn't get<n>that assignment in this week, I'll<n>have to give her a zero for it...",
+            "text": "<i>Sigh,</i> now what? If she doesn't get that<n>assignment\nin this week, I'll have to give<n>her a zero for it...",
             "choice_data_list": [
                 "I-I'll help look for her!"
             ]
         },
         {
             "name": "Nakayama's Classmate A",
-            "text": "Where to find Nakayama? Uh... I<n>dunno, I never really talk to her."
+            "text": "Where to find Nakayama? Uh... I dunno,<n>I never really talk to her."
         },
         {
             "name": "Nakayama's Classmate B",
-            "text": "She's kinda got a bad vibe, like you<n>shouldn't go near her. Like, I heard<n>she literally got questioned by the<n>police the other day...",
+            "text": "She's kinda got a bad vibe, like you<n>shouldn't go near her. Like,\nI heard she<n>literally got questioned by the police<n>the other day...",
             "choice_data_list": [
                 "She <i>what?</i>"
             ]
         },
         {
             "name": "Nakayama's Classmate B",
-            "text": "Oh, um... One of my friends was out<n>on a jog, and she saw Nakayama<n>and a policeman arguing by the<n>riverbank."
+            "text": "Oh, um... One of my friends was out on a<n>jog, and she\nsaw Nakayama and a<n>policeman arguing by the riverbank."
         },
         {
             "name": "Delinquent Umamusume",
-            "text": "Huh? How the hell should I know? I<n>don't care where she is, but I <i>swear,</i><n>if one more person comes whining<n>about Nakayama this, Nakayama<n>that...",
+            "text": "Huh? How the hell should I know? I<n>don't care\nwhere she is, but I <i>swear,</i> if<n>one more person comes\nwhining about<n>Nakayama this, Nakayama that...",
             "choice_data_list": [
                 "Wait, was someone else looking for her too?",
                 "Wait, was someone else looking for her too?"
@@ -40,7 +41,7 @@
         },
         {
             "name": "Delinquent Boy",
-            "text": "Yeah, there was some guy asking<n>around for her. But that's nothing<n>new. I'm guessing she ripped you off<n>too, huh?",
+            "text": "Yeah, there was some guy asking around<n>for her. But that's\nnothing new. I'm<n>guessing she ripped you off too, huh?",
             "choice_data_list": [
                 "She ripped someone off? What do you mean?",
                 "She ripped someone off? What do you mean?"
@@ -48,60 +49,60 @@
         },
         {
             "name": "Delinquent Umamusume",
-            "text": "Hm? What, so this isn't about some<n>bet? See, the thing about Nakayama<n>is..."
+            "text": "Hm? What, so this isn't about some bet?<n>\nSee, the thing about Nakayama is..."
         },
         {
             "name": "Delinquent Umamusume",
-            "text": "I hear she's a damn good cheat at<n>poker. She whooped a whole pack of<n>idiots, and now they're after her."
+            "text": "I hear she's a damn good cheat at poker.<n>She whooped\na whole pack of idiots,<n>and now they're after her."
         },
         {
             "name": "Delinquent Umamusume",
-            "text": "I dunno what they put on the table,<n>but they're lookin' for her like their<n>life depends on it. Yeesh. Who knows<n>what'll happen if they find her?",
+            "text": "I dunno what they put on the table, but<n>they're lookin' for her like their\nlife<n>depends on it. Yeesh. Who knows what'll<n>happen if they find her?",
             "choice_data_list": [
                 "(No. That doesn't sound right.\nNakayama wouldn't cheat...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Regardless, if there's rumors,<n>they've got to lead somewhere.<n>Eventually. Hopefully... But I've been<n>chasing leads without much luck."
+            "text": "Regardless, if there's rumors, they've got<n>to lead somewhere.\nEventually.<n>Hopefully... But I've been chasing leads<n>without much luck."
         },
         {
             "name": "Monólogo",
-            "text": "I've been looking around for ages<n>now, but all I've gotten out of it is<n>more rumors badmouthing Nakayama.<n>It's just, I find them hard to believe,<n>knowing how—",
+            "text": "I've been looking around for ages now,<n>but all I've\ngotten out of it is more<n>rumors badmouthing Nakayama.\nIt's<n>just, I find them hard to believe,<n>knowing how—",
             "choice_data_list": [
                 "Wait... Nakayama?!"
             ]
         },
         {
             "name": "Nakayama Festa",
-            "text": "Hm? Oh, Trainer. You look like a<n>mess. What's wrong?",
+            "text": "Hm? Oh, Trainer. You look like a mess.<n>What's wrong?",
             "choice_data_list": [
                 "Well..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "I explain the chain of events—hearing<n>about the assignment from her<n>teacher, asking her classmates<n>where she might be..."
+            "text": "I explain the chain of events—hearing<n>about the assignment\nfrom her teacher,<n>asking her classmates where she might<n>be..."
         },
         {
             "name": "Monólogo",
-            "text": "Her argument with the police, the<n>rumors of her cheating in poker, and<n>all the other bad things I heard about<n>her on and off campus."
+            "text": "Her argument with the police, the<n>rumors of her cheating in poker,\nand all<n>the other bad things I heard about her<n>on and off campus."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Hahaha. I leave the scene for a little<n>while, and suddenly everyone's<n>makin' up fun stories."
+            "text": "Hahaha. I leave the scene for a little<n>while,\nand suddenly everyone's makin'<n>up fun stories."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Goes without saying, but none of it's<n>true. They really believed that I'd<n>cheat? What a bunch of idiots...<n>Where's the thrill in a rigged game?"
+            "text": "Goes without saying, but none of it's<n>true. They really believed that I'd\ncheat?<n>What a bunch of idiots... Where's the<n>thrill in a rigged game?"
         },
         {
             "name": "Nakayama Festa",
-            "text": "I guess whoever's making up<n>rumors must really be trying to cover<n>their ass. They lost, and now they're<n>comin' up with excuses to call me the<n>bad guy."
+            "text": "I guess whoever's making up rumors must<n>really be\ntrying to cover their ass. They<n>lost, and now they're\ncomin' up with<n>excuses to call me the bad guy."
         },
         {
             "name": "Monólogo",
-            "text": "Hearing that, it makes sense. With all<n>the risky contests she takes on,<n>there's bound to be a few sore<n>losers out there. I can't let them<n>scare me off. I'm her trainer, so...",
+            "text": "Hearing that, it makes sense. With all<n>the risky contests\nshe takes on, there's<n>bound to be a few sore losers out\nthere.<n>I can't let them scare me off. I'm her<n>trainer, so...",
             "choice_data_list": [
                 "If things ever look rough,\nI'm here to protect you.",
                 "If things ever look rough,\nI'm here to protect you."
@@ -109,7 +110,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Oh yeah? You're awful cheery about<n>it. There's every chance that the<n>people after me might go after you.",
+            "text": "Oh yeah? You're awful cheery about it.<n>There's every\nchance that the people<n>after me might go after you.",
             "choice_data_list": [
                 "Then I'll grit my teeth. I'm in\nthis with you, no matter what.",
                 "Then I'll grit my teeth. I'm in\nthis with you, no matter what."
@@ -117,7 +118,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Hmm? No matter what? Heh. Guess<n>you can run your mouth all you want."
+            "text": "Hmm? No matter what? Heh. Guess\nyou<n>can run your mouth all you want."
         },
         {
             "name": "Nakayama Festa",
@@ -125,7 +126,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Far as I'm concerned, races are the<n>real contests. I'm not gonna take on<n>cheap thrills that could jeopardize<n>them."
+            "text": "Far as I'm concerned, races are the real<n>contests. I'm not\ngonna take on cheap<n>thrills that could jeopardize them."
         },
         {
             "name": "Nakayama Festa",
@@ -137,7 +138,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I believe in her, just like I have this<n>whole time. But... this whole situation<n>has driven home that I still don't<n>know her as well as I should."
+            "text": "I believe in her, just like I have this<n>whole time. But... this whole\nsituation<n>has driven home that I still don't know<n>her as well as I should."
         }
     ]
 }

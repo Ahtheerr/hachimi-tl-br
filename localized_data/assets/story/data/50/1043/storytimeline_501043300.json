@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "The final day of summer camp is<n>here."
+            "text": "The final day of summer camp is here."
         },
         {
             "name": "Shinko Windy",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Biko Pegasus",
-            "text": "Windy! Can I sit next to\nyou on the<n>ride back?"
+            "text": "Windy! Can I sit next to you on the ride<n>back?"
         },
         {
             "name": "Shinko Windy",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Biko Pegasus",
-            "text": "Why not?! I shouldn't even have to<n>ask!"
+            "text": "Why not?! I shouldn't even have to ask!"
         },
         {
             "name": "Biko Pegasus",
@@ -29,15 +30,15 @@
         },
         {
             "name": "Biko Pegasus",
-            "text": "Your honesty really gave me courage.<n>\nI wanted to talk more about that night!"
+            "text": "Your honesty really gave me courage.\nI<n>wanted to talk more about that night!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Hmph! I don't know what the\nheck<n>you're talking about!"
+            "text": "Hmph! I don't know what the\nheck you're<n>talking about!"
         },
         {
             "name": "Biko Pegasus",
-            "text": "You're kidding, right? You gave me a<n>whole\npep talk and even wiped my<n>tears for me!"
+            "text": "You're kidding, right? You gave me a<n>whole\npep talk and even wiped my tears<n>for me!"
         },
         {
             "name": "Shinko Windy",
@@ -45,18 +46,18 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "You're confusing me for someone<n>\nelse, 'cause there's no way I did<n>\nsome goody-two-shoes stuff like<n>that!",
+            "text": "You're confusing me for someone\nelse,<n>'cause there's no way I did some<n>\ngoody-two-shoes stuff like that!",
             "choice_data_list": [
                 "(Now I get it...)"
             ]
         },
         {
             "name": "Monologue",
-            "text": "She's probably embarrassed\nsince<n>she hardly ever opens up\nabout her<n>true feelings to anyone!"
+            "text": "She's probably embarrassed since she<n>hardly\never opens up about her true<n>feelings to anyone!"
         },
         {
             "name": "Biko Pegasus",
-            "text": "...I discovered a kind of strength\nin<n>you that I don't have, Windy."
+            "text": "...I discovered a kind of strength\nin you<n>that I don't have, Windy."
         },
         {
             "name": "Biko Pegasus",
@@ -68,15 +69,15 @@
         },
         {
             "name": "Biko Pegasus",
-            "text": "Hahaha! It's fine if you don't get it.<n>\nThat's part of what makes you<n>strong."
+            "text": "Hahaha! It's fine if you don't get it.<n>\nThat's part of what makes you strong."
         },
         {
             "name": "Biko Pegasus",
-            "text": "I want to get stronger too. Just like<n>how\nyou're aiming to fulfill your<n>ambitions..."
+            "text": "I want to get stronger too. Just like how<n>\nyou're aiming to fulfill your ambitions..."
         },
         {
             "name": "Biko Pegasus",
-            "text": "I have a dream that I want to realize<n>\ntoo! I want to become a hero!"
+            "text": "I have a dream that I want to realize\ntoo!<n>I want to become a hero!"
         },
         {
             "name": "Shinko Windy",
@@ -84,15 +85,15 @@
         },
         {
             "name": "Monologue",
-            "text": "Shinko Windy puts up a big fuss, but<n>in the\nend, Biko Pegasus takes a seat<n>next to her."
+            "text": "Shinko Windy puts up a big fuss, but in<n>the\nend, Biko Pegasus takes a seat next<n>to her."
         },
         {
             "name": "Shinko Windy",
-            "text": "Maaan, that Biko doesn't\nknow<n>when to get lost."
+            "text": "Maaan, that Biko doesn't know when to<n>get lost."
         },
         {
             "name": "Shinko Windy",
-            "text": "As if I've got time to be humoring<n>her! I'm\nsuper busy studying up on<n>old race footage!",
+            "text": "As if I've got time to be humoring her!<n>I'm\nsuper busy studying up on old race<n>footage!",
             "choice_data_list": [
                 "You're really serious about racing!",
                 "You're really serious about racing!"
@@ -111,16 +112,16 @@
         },
         {
             "name": "Monologue",
-            "text": "Rushing things won't help. I think we<n>\nshould stick to the plan we've<n>already set.",
+            "text": "Rushing things won't help. I think we<n>\nshould stick to the plan we've already<n>set.",
             "choice_data_list": [
                 "Windy, about your next race..."
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "The Tokai Stakes, yeah? I'm\nlooking<n>forward to the little field trip.",
+            "text": "The Tokai Stakes, yeah? I'm looking<n>\nforward to the little field trip.",
             "choice_data_list": [
-                "All right, we're sticking\nwith the plan then."
+                "All right, we're sticking with the plan then."
             ],
             "color_text_info_list": [
                 "Tokai Stakes"
@@ -128,11 +129,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Heh heh heh! The folks out there will<n>soon\nlearn to fear the name of<n>Wicked Windy!"
+            "text": "Heh heh heh! The folks out there will<n>soon\nlearn to fear the name of Wicked<n>Windy!"
         },
         {
             "name": "Monologue",
-            "text": "Our next goal race is the Tokai<n>Stakes!\nReputations don't change<n>overnight.\nWe just have to push<n>forward\nand steadily earn more<n>victories."
+            "text": "Our next goal race is the Tokai\nStakes!<n>Reputations don't change\novernight. We<n>just have to push forward\nand steadily<n>earn more victories."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Today, Grass Wonder will\nfinally run<n>in her debut race!"
+            "text": "Today, Grass Wonder will\nfinally run in<n>her debut race!"
         },
         {
             "name": "Grass Wonder",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "But I can't help but wonder if she'll<n>be\nable to hold it all together. Is she<n>warmed\nup enough? Should I tighten<n>her shoelaces?"
+            "text": "But I can't help but wonder if she'll be<n>able\nto hold it all together. Is she<n>warmed up\nenough? Should I tighten her<n>shoelaces?"
         },
         {
             "name": "Grass Wonder",
-            "text": "...Excuse me, Trainer? You seem to<n>be\nrather anxious. Are you feeling<n>okay?",
+            "text": "...Excuse me, Trainer? You seem to be<n>\nrather anxious. Are you feeling okay?",
             "choice_data_list": [
                 "I-I'm good! How about you?!",
                 "I-I'm good! How about you?!"
@@ -30,11 +31,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "A journey of a thousand miles\nbegins<n>with a single step. Today\nis no<n>different than any other."
+            "text": "A journey of a thousand miles begins<n>with a\nsingle step. Today is no different<n>than any other."
         },
         {
             "name": "Grass Wonder",
-            "text": "We've waited a long time for this<n>debut...\nI'll show you a performance<n>that will\nbe sure to clear away those<n>nerves.",
+            "text": "We've waited a long time for this<n>debut...\nI'll show you a performance that<n>will\nbe sure to clear away those nerves.",
             "choice_data_list": [
                 "I can't wait!",
                 "I can't wait!"

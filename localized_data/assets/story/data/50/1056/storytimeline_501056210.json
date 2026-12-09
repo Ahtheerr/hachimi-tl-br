@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Matikanefukukitaru",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Hm? Tem uma árvore\ndecorativa ali<n>no canto...",
+            "text": "Hm? Tem uma árvore decorativa ali no<n>canto...",
             "choice_data_list": [
                 "É um lilás.",
                 "É um lilás."
@@ -14,7 +15,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "O nome é bonito e tudo mais, mas\no<n>que ela está fazendo aqui?"
+            "text": "O nome é bonito e tudo mais,\nmas o que<n>ela está fazendo aqui?"
         },
         {
             "name": "Matikanefukukitaru",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ooh! Isso é um presságio<n>\nextremamente auspicioso!"
+            "text": "Ooh! Isso é um presságio\nextremamente<n>auspicioso!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Quais eram as chances de um lilás<n>estar\nflorescendo justamente<n>agora?! \"Lilás\" e\n\"sorte\" têm o<n>mesmo número de letras, e\nambos<n>começam com <i>L</i> no inglês, lucky!\nIsso<n>só pode significar alguma coisa!",
+            "text": "Quais eram as chances de um lilás estar<n>\nflorescendo justamente agora?! \"Lilás\" e<n>\n\"sorte\" têm o mesmo número de letras, e<n>\nambos começam com <i>L</i> no inglês, lucky!<n>\nIsso só pode significar alguma coisa!",
             "choice_data_list": [
                 "Hum... Claro..."
             ]
@@ -37,7 +38,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Concedam-nos boa sorte. E, se<n>possível,\num pouco daquele famoso<n>churrasco\nde cordeiro de Sapporo<n>também."
+            "text": "Concedam-nos boa sorte. E, se possível,<n>\num pouco daquele famoso churrasco\nde<n>cordeiro de Sapporo também."
         }
     ]
 }

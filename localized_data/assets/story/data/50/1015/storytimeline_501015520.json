@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Oh! Mil perdões. Violar o código de<n>\nconduta da biblioteca seria uma<n>traição\nà própria beleza. Sendo<n>assim... Ahem..."
+            "text": "Oh! Mil perdões. Violar o código de<n>\nconduta da biblioteca seria uma traição<n>\nà própria beleza. Sendo assim... Ahem..."
         },
         {
             "name": "T.M. Opera O",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Hmm, sua voz está mais\nbaixa desta<n>vez, mas...",
+            "text": "Hmm, sua voz está mais baixa desta vez,<n>mas...",
             "choice_data_list": [
                 "O que está acontecendo aqui?",
                 "O que está acontecendo aqui?"
@@ -30,18 +31,18 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ah, queridíssimo Treinador. Poderia<n>\nme auxiliar em meu intento?"
+            "text": "Ah, queridíssimo Treinador. Poderia\nme<n>auxiliar em meu intento?"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Pois ela é a erudita das canções que<n>detém\no conhecimento da<n>composição que procuro.",
+            "text": "Pois ela é a erudita das canções que<n>detém o\nconhecimento da composição<n>que procuro.",
             "choice_data_list": [
                 "Uma erudita das canções?"
             ]
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "E-essa forma de dizer é\num tanto<n>quanto confusa..."
+            "text": "E-essa forma de dizer é\num tanto quanto<n>confusa..."
         },
         {
             "name": "Monólogo",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Acontece que T.M. Opera O veio\naqui<n>para pedir recomendações\nde óperas<n>a Zenno Rob Roy."
+            "text": "Acontece que T.M. Opera O veio\naqui<n>para pedir recomendações\nde óperas a<n>Zenno Rob Roy."
         },
         {
             "name": "T.M. Opera O",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "E-eu simplesmente gosto de ler<n>livros.\nNão tenho nem de longe<n>qualificação\npara atender a um pedido<n>tão grandioso."
+            "text": "E-eu simplesmente gosto de ler livros.<n>\nNão tenho nem de longe qualificação<n>\npara atender a um pedido tão<n>grandioso."
         },
         {
             "name": "T.M. Opera O",
@@ -96,11 +97,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Não há nenhuma. Quando uma<n>\navaliação é feita, ela deve ser\nfeita<n>corretamente. Estou errada?"
+            "text": "Não há nenhuma. Quando uma<n>avaliação é feita,\nela deve ser feita<n>corretamente. Estou errada?"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Rob Roy, seu conhecimento íntimo<n>\ndos livros é profundo. Você deve ser<n>\nelogiada por isso e se orgulhar dele."
+            "text": "Rob Roy, seu conhecimento íntimo\ndos<n>livros é profundo. Você deve ser<n>\nelogiada por isso e se orgulhar dele."
         },
         {
             "name": "T.M. Opera O",
@@ -120,7 +121,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Então, imploro mais uma vez —<n>poderia me\nrecomendar uma peça<n>digna de alguém como eu?"
+            "text": "Então, imploro mais uma vez\n— poderia<n>me recomendar uma\npeça digna de<n>alguém como eu?"
         },
         {
             "name": "Zenno Rob Roy",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Muito bem. Escolherei aquela que<n>\nconsidero a mais grandiosa das<n>obras!"
+            "text": "Muito bem. Escolherei aquela que<n>\nconsidero a mais grandiosa das obras!"
         },
         {
             "name": "Monólogo",
@@ -138,7 +139,7 @@
             "name": "Monólogo",
             "text": "A primeira que decidimos ler é...",
             "choice_data_list": [
-                "Uma epopeia sobre uma\ndivindade das corridas.",
+                "Uma epopeia sobre uma divindade das corridas.",
                 "O conto de uma heroica salvadora do povo."
             ]
         },
@@ -148,7 +149,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Opera O e eu mergulhamos na<n>história."
+            "text": "Opera O e eu mergulhamos na história."
         },
         {
             "name": "T.M. Opera O",
@@ -160,7 +161,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não tenho certeza do que deu em<n>\nT.M. Opera O, mas isso está tendo\num<n>efeito positivo em sua corrida."
+            "text": "Não tenho certeza do que deu em\nT.M.<n>Opera O, mas isso está tendo\num efeito<n>positivo em sua corrida."
         },
         {
             "name": "T.M. Opera O",
@@ -172,7 +173,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ah! Obrigada... Hehe, mal\nposso<n>esperar para lê-lo.",
+            "text": "Ah! Obrigada... Hehe, mal\nposso esperar<n>para lê-lo.",
             "choice_data_list": [
                 "Ela lhe deu outra recomendação?",
                 "Ela lhe deu outra recomendação?"
@@ -180,15 +181,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Sim, sinto o desejo de ler mais<n>contos\nheroicos. As pessoas<n>anseiam por\nheróis de todas as<n>formas e tamanhos."
+            "text": "Sim, sinto o desejo de ler mais contos<n>\nheroicos. As pessoas anseiam por\nheróis<n>de todas as formas e tamanhos."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Heh... Parece que o herói dos sonhos<n>dela e\neu, a Soberana, somos um<n>tanto diferentes."
+            "text": "Heh... Parece que o herói dos sonhos<n>dela e\neu, a Soberana, somos um tanto<n>diferentes."
         },
         {
             "name": "Monólogo",
-            "text": "Ler livros parece ter levado\nT.M.<n>Opera O a uma descoberta."
+            "text": "Ler livros parece ter levado T.M.\nOpera<n>O a uma descoberta."
         }
     ]
 }

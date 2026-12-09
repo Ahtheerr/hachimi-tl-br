@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka sofreu uma lesão,<n>\nentão eu a trouxe para a enfermaria."
+            "text": "Silence Suzuka sofreu uma lesão,\nentão<n>eu a trouxe para a enfermaria."
         },
         {
             "name": "Silence Suzuka",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim. A pior parte da dor já passou.<n>Acho que\nvou ficar bem com um<n>pouco de descanso."
+            "text": "Sim. A pior parte da dor já passou. Acho<n>que\nvou ficar bem com um pouco de<n>descanso."
         },
         {
             "name": "Silence Suzuka",
@@ -25,7 +26,7 @@
             "choice_data_list": [
                 "Por enquanto, foque só em descansar.",
                 "Por enquanto, foque só em descansar.",
-                "Melhore logo para\npodermos voltar aos treinos!"
+                "Melhore logo para podermos voltar aos treinos!"
             ]
         },
         {
@@ -34,16 +35,16 @@
             "choice_data_list": [
                 "Por enquanto, foque só em descansar.",
                 "Por enquanto, foque só em descansar.",
-                "Melhore logo para\npodermos voltar aos treinos!"
+                "Melhore logo para podermos voltar aos treinos!"
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim... Mas minhas pobres\npernas vão<n>ficar tão entediadas..."
+            "text": "Sim... Mas minhas pobres pernas\nvão<n>ficar tão entediadas..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "<i>Suspiro...</i> Já sinto falta da sensação<n>\nda grama sob os meus pés."
+            "text": "<i>Suspiro...</i> Já sinto falta da sensação\nda<n>grama sob os meus pés."
         },
         {
             "name": "Silence Suzuka",
@@ -51,11 +52,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hm, eu tenho uma proposta. Ouvi<n>dizer que\nexercícios leves ajudam na<n>recuperação."
+            "text": "Hm, eu tenho uma proposta. Ouvi dizer<n>que\nexercícios leves ajudam na<n>recuperação."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você acha que eu poderia fazer\num<n>pouco de trote leve para\najudar na<n>minha reabilitação?",
+            "text": "Você acha que eu poderia fazer um<n>pouco de\ntrote leve para ajudar na<n>minha reabilitação?",
             "choice_data_list": [
                 "Desde que não exagere!"
             ]
@@ -78,7 +79,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao tentar trotar durante a reabilitação,<n>\nSilence Suzuka atrapalhou o processo<n>\nde recuperação, prolongando o<n>\nperíodo necessário de tratamento."
+            "text": "Ao tentar trotar durante a reabilitação,<n>\nSilence Suzuka atrapalhou o processo<n>\nde recuperação, prolongando o\nperíodo<n>necessário de tratamento."
         },
         {
             "name": "Silence Suzuka",
@@ -90,11 +91,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Talvez eu consiga voltar\naos treinos<n>em breve!"
+            "text": "Talvez eu consiga voltar aos treinos em<n>breve!"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que o trote ajudou a acelerar<n>\na recuperação de Silence Suzuka."
+            "text": "Parece que o trote ajudou a acelerar\na<n>recuperação de Silence Suzuka."
         }
     ]
 }

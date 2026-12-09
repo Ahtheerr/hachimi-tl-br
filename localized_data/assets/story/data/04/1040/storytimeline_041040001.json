@@ -1,14 +1,15 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Vou ao hipódromo para as seletivas,<n>imaginando qual diamante bruto verei<n>estrear hoje."
+            "text": "Vou ao hipódromo para as seletivas,<n>imaginando\nqual diamante bruto verei<n>estrear hoje."
         },
         {
             "name": "Gold City",
-            "text": "Eu consigo. Eu treinei. Eu posso<n>vencer. Eu <i>vou</i> vencer, com a força<n>das minhas próprias pernas."
+            "text": "Eu consigo. Eu treinei. Eu posso vencer.<n>Eu <i>vou</i>\nvencer, com a força das minhas<n>próprias pernas."
         },
         {
-            "text": "Vejo a Gold City se preparando para<n>correr. Parece que o nervosismo está<n>tomando conta dela.",
+            "text": "Vejo a Gold City se preparando para<n>correr.\nParece que o nervosismo está<n>tomando conta dela.",
             "choice_data_list": [
                 "Tudo bem?",
                 "Tudo bem?"
@@ -16,23 +17,23 @@
         },
         {
             "name": "Gold City",
-            "text": "Hã? De onde você veio? E quem é<n>você? Espera, esse visual... Você é<n>um treinador da academia?"
+            "text": "Hã? De onde você veio? E quem é<n>você? Espera,\nesse visual... Você é um<n>treinador da academia?"
         },
         {
             "name": "Gold City",
-            "text": "Olha, se você tem algo a dizer para<n>mim, guarde para depois da corrida.<n>Caso contrário, eu passo."
+            "text": "Olha, se você tem algo a dizer para<n>mim, guarde\npara depois da corrida.<n>Caso contrário, eu passo."
         },
         {
             "name": "Monólogo",
-            "text": "As palavras dela machucam um<n>pouco enquanto ela me dá as costas<n>e se afasta."
+            "text": "As palavras dela machucam um pouco<n>\nenquanto ela me dá as costas e se<n>afasta."
         },
         {
             "name": "Monólogo",
-            "text": "Foco nas corridas e, logo, já estamos<n>na metade do dia. Analisando o<n>campo da próxima corrida, vejo um<n>rosto familiar."
+            "text": "Foco nas corridas e, logo, já estamos na<n>metade do dia.\nAnalisando o campo da<n>próxima corrida, vejo um rosto familiar."
         },
         {
             "name": "Treinadores",
-            "text": "Nossa, ela é tão linda! Olha só para<n>ela! Então ela é aquela de quem<n>todos estão falando!"
+            "text": "Nossa, ela é tão linda! Olha só para ela!<n>Então\nela é aquela de quem todos estão<n>falando!"
         },
         {
             "name": "Novo Treinador A",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Novo Treinador A",
-            "text": "Eu sabia! Você é a modelo, City, não<n>é? Eu te vi em uma revista. Você é<n><i>muito</i> deslumbrante!"
+            "text": "Eu sabia! Você é a modelo, City, não é?<n>Eu te\nvi em uma revista. Você é <i>muito</i><n>deslumbrante!"
         },
         {
             "name": "Gold City",
@@ -52,19 +53,19 @@
         },
         {
             "name": "Treinador Veterano A",
-            "text": "Uau, com um visual desses, não tem<n>como não se empolgar para vê-la<n>correr. Vai com tudo, City!"
+            "text": "Uau, com um visual desses, não tem<n>como não se\nempolgar para vê-la correr.<n>Vai com tudo, City!"
         },
         {
             "name": "Gold City",
-            "text": "...Certo. Vou garantir uma<n>performance cativante."
+            "text": "...Certo. Vou garantir uma performance<n>cativante."
         },
         {
             "name": "Monólogo",
-            "text": "Mas, apesar de toda a atenção,<n>durante a corrida em si..."
+            "text": "Mas, apesar de toda a atenção, durante<n>a corrida em si..."
         },
         {
             "name": "Narradora",
-            "text": "Gold City ainda está atrás do pelotão<n>com 400 metros restando! Não está<n>nada bom para ela!"
+            "text": "Gold City ainda está atrás do pelotão<n>com 400\nmetros restando! Não está<n>nada bom para ela!"
         },
         {
             "name": "Gold City",
@@ -84,11 +85,11 @@
         },
         {
             "name": "Treinador Veterano A",
-            "text": "Hmm. Essa arrancada final mostrou<n>um brilho de potencial, mas no geral<n>foi uma performance mediana... ou<n>medíocre. Bom, nada mal para uma<n>modelo correndo como bico."
+            "text": "Hmm. Essa arrancada final mostrou um<n>brilho de potencial,\nmas no geral foi<n>uma performance mediana... ou<n>medíocre.\nBom, nada mal para uma<n>modelo correndo como bico."
         },
         {
             "name": "Novo Treinador A",
-            "text": "Mas você <i>viu</i> ela correndo? Aquele<n>cabelo dourado balançando ao vento<n>— simplesmente encantador. Nossa,<n>que bom que eu pude ver isso!"
+            "text": "Mas você <i>viu</i> ela correndo? Aquele<n>cabelo\ndourado balançando ao vento —<n>simplesmente\nencantador. Nossa, que<n>bom que eu pude ver isso!"
         },
         {
             "name": "Gold City",
@@ -96,11 +97,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Gold City sai sem dizer uma palavra,<n>mas o olhar de pura frustração no<n>rosto dela deixa uma impressão<n>duradoura em mim."
+            "text": "Gold City sai sem dizer uma palavra,<n>mas o olhar de pura\nfrustração no rosto<n>dela deixa uma impressão duradoura em<n>mim."
         },
         {
             "name": "Monólogo",
-            "text": "Ainda estou pensando na corrida dela<n>enquanto faço uma caminhada<n>noturna pela beira do rio."
+            "text": "Ainda estou pensando na corrida dela<n>enquanto\nfaço uma caminhada noturna<n>pela beira do rio."
         },
         {
             "name": "Tosen Jordan",
@@ -112,7 +113,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Tipo, <i>é claro</i> que eu cansei. Mas City,<n>você também tá sentindo as pernas,<n>né? É logo depois de uma corrida<n>grande — você precisa real<n>descansar."
+            "text": "Tipo, <i>é claro</i> que eu cansei. Mas City,<n>você também\ntá sentindo as pernas, né?<n>É logo depois de uma\ncorrida grande —<n>você precisa real descansar."
         },
         {
             "name": "Admirador da Gold City",
@@ -124,47 +125,47 @@
         },
         {
             "name": "Gold City",
-            "text": "Empresário... Hunf. O que está<n>fazendo aqui?"
+            "text": "Empresário... Hunf. O que está fazendo<n>aqui?"
         },
         {
             "name": "Admirador da Gold City",
-            "text": "Mais do que isso e vai afetar seu<n>trabalho de amanhã. Olhe só para<n>essas pernas bambas — e se você<n>cair e se machucar?"
+            "text": "Mais do que isso e vai afetar seu<n>trabalho de amanhã. Olhe\nsó para essas<n>pernas bambas — e se você cair e se<n>machucar?"
         },
         {
             "name": "Gold City",
-            "text": "Sim, sim. Não queremos um arranhão<n>no seu precioso manequim de<n>dinheiro."
+            "text": "Sim, sim. Não queremos um arranhão\nno<n>seu precioso manequim de dinheiro."
         },
         {
             "name": "Admirador da Gold City",
-            "text": "City... Me escuta. Eu me <i>importo</i> com<n>você, e estou dizendo isso pelo seu<n>bem."
+            "text": "City... Me escuta. Eu me <i>importo</i> com<n>\nvocê, e estou dizendo isso pelo seu<n>bem."
         },
         {
             "name": "Admirador da Gold City",
-            "text": "Eu preparei o próximo ensaio para<n>combinar <i>perfeitamente</i> com sua<n>imagem — descolada, feroz,<n>deslumbrante e—"
+            "text": "Eu preparei o próximo ensaio para<n>combinar <i>perfeitamente</i>\ncom sua<n>imagem — descolada, feroz,<n>deslumbrante e—"
         },
         {
             "name": "Gold City",
-            "text": "Eu <i>entendi!</i> Eu vou fazer meu<n>trabalho, tá bom?!"
+            "text": "Eu <i>entendi!</i> Eu vou fazer meu trabalho,<n>tá bom?!"
         },
         {
             "name": "Gold City",
-            "text": "Você fez muito por mim — eu sou<n>grata. E te devo muito, então não<n>estou tentando parar de modelar nem<n>nada."
+            "text": "Você fez muito por mim — eu sou grata.<n>E te devo muito,\nentão não estou<n>tentando parar de modelar nem nada."
         },
         {
             "name": "Gold City",
-            "text": "Mas eu <i>também</i> vou continuar<n>correndo e treinando! E eu já te<n>disse repetidas vezes para não se<n>meter nisso!"
+            "text": "Mas eu <i>também</i> vou continuar correndo<n>e treinando! E\neu já te disse repetidas<n>vezes para não se meter nisso!"
         },
         {
             "name": "Admirador da Gold City",
-            "text": "...E eu sempre disse que sou contra<n>isso. City, você não conhece seu<n>verdadeiro valor!"
+            "text": "...E eu sempre disse que sou contra isso.<n>\nCity, você não conhece seu verdadeiro<n>valor!"
         },
         {
             "name": "Gold City",
-            "text": "Hã? Meu valor?! Escolha suas<n>palavras com mais cuidado se estiver<n>tentando me adular! Eu sei que valho<n>mais do que ser sua<n>garota-propaganda—"
+            "text": "Hã? Meu valor?! Escolha suas palavras<n>com mais\ncuidado se estiver tentando<n>me adular! Eu sei que\nvalho mais do que<n>ser sua garota-propaganda—"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Nossa! Eu tô <i>total</i> querendo comer<n>um pote de curry agora!"
+            "text": "Nossa! Eu tô <i>total</i> querendo comer um<n>pote de curry agora!"
         },
         {
             "name": "Gold City",
@@ -176,11 +177,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Então, tipo, eh, Empresário? Se<n>importa se a gente sair para comer?"
+            "text": "Então, tipo, eh, Empresário? Se importa<n>se a gente sair para comer?"
         },
         {
             "name": "Admirador da Gold City",
-            "text": "...Tudo bem. Eu tenho uma reunião<n>sobre amanhã, de qualquer forma.<n>Não se machuque, ok?"
+            "text": "...Tudo bem. Eu tenho uma reunião<n>sobre amanhã,\nde qualquer forma. Não<n>se machuque, ok?"
         },
         {
             "name": "Tosen Jordan",
@@ -192,15 +193,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ahaha! A City mandando um<n>\"obrigada\" sincero? Quem é você e o<n>que fez com ela? ★"
+            "text": "Ahaha! A City mandando um \"obrigada\"<n>\nsincero? Quem é você e o que fez com<n>ela? ★"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Ah, eu não tava brincando sobre<n>estar com fome, viu. Podemos ir<n>comer, tipo, agora?"
+            "text": "Ah, eu não tava brincando sobre estar<n>com\nfome, viu. Podemos ir comer, tipo,<n>agora?"
         },
         {
             "name": "Gold City",
-            "text": "...Não, vou correr mais um pouco.<n>Pode ir na frente."
+            "text": "...Não, vou correr mais um pouco. Pode<n>ir na frente."
         },
         {
             "name": "Tosen Jordan",
@@ -212,7 +213,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Eu não sou só aparência. Não sou<n>uma boneca de vestir qualquer."
+            "text": "Eu não sou só aparência. Não sou uma<n>boneca de vestir qualquer."
         },
         {
             "name": "Gold City",
@@ -220,7 +221,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Brilhando de suor e banhada pela<n>glória do pôr do sol enquanto corre,<n>sou atingido por uma beleza<n>profunda."
+            "text": "Brilhando de suor e banhada pela glória<n>do pôr do sol\nenquanto corre, sou<n>atingido por uma beleza profunda."
         }
     ]
 }

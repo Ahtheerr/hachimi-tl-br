@@ -1,20 +1,21 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Âncora",
-            "text": "A seguir, temos um grande anúncio<n>\npara a próxima URA Finale!"
+            "text": "A seguir, temos um grande anúncio\npara<n>a próxima URA Finale!"
         },
         {
             "name": "Âncora",
-            "text": "As estrelas mais brilhantes da<n>\nTwinkle Series competirão pela coroa<n>\nsuprema na pista dos seus sonhos!"
+            "text": "As estrelas mais brilhantes da\nTwinkle<n>Series competirão pela coroa\nsuprema<n>na pista dos seus sonhos!"
         },
         {
             "name": "Âncora",
-            "text": "E hoje revelaremos a magnífica<n>seleção\nde corredoras deste ano! A<n>primeira é..."
+            "text": "E hoje revelaremos a magnífica seleção<n>\nde corredoras deste ano! A primeira é..."
         },
         {
             "name": "Fã de Umamusume A",
-            "text": "Ei, você viu o que está nos\ntrending<n>topics?! Praticamente\nsó as<n>corredoras da URA Finale!"
+            "text": "Ei, você viu o que está nos trending<n>topics?!\nPraticamente só as corredoras<n>da URA Finale!"
         },
         {
             "name": "Fã de Umamusume B",
@@ -30,15 +31,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> foi reconhecida<n>pelo público\npor todos os seus<n>esforços e conquistas..."
+            "text": "<chrname> foi reconhecida pelo<n>público\npor todos os seus esforços e<n>conquistas..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela foi convidada para competir na<n>\ngrandiosa URA Finale com todas\nas<n>outras corredoras estrelas!"
+            "text": "Ela foi convidada para competir\nna<n>grandiosa URA Finale com\ntodas as<n>outras corredoras estrelas!"
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> e eu vamos<n>passar\npelas eliminatórias e mirar o<n>topo!"
+            "text": "<chrname> e eu vamos passar<n>\npelas eliminatórias e mirar o topo!"
         }
     ]
 }

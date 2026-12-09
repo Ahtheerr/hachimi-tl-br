@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Uai, s'aí é novidade. Geralmente\nsô<n>eu quem pede a <i>sua</i> ajuda."
+            "text": "Uai, s'aí é novidade. Geralmente\nsô eu<n>quem pede a <i>sua</i> ajuda."
         },
         {
             "name": "Super Creek",
-            "text": "Mas o seu okonomiyaki é tããão<n><i>bom...</i>"
+            "text": "Mas o seu okonomiyaki é tããão <i>bom...</i>"
         },
         {
             "name": "Super Creek",
-            "text": "Não importa quantas vezes eu tente,<n>\neu pareço não conseguir fazer direito."
+            "text": "Não importa quantas vezes eu tente,\neu<n>pareço não conseguir fazer direito."
         },
         {
             "name": "Tamamo Cross",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Mas te aviso, eu sô uma\nprofessora<n>linha dura!"
+            "text": "Mas te aviso, eu sô uma professora linha<n>dura!"
         },
         {
             "name": "Super Creek",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hehe, fico imaginando que tipo de<n>\ncarinha você vai fazer quando provar.<n>♪"
+            "text": "Hehe, fico imaginando que tipo de<n>\ncarinha você vai fazer quando provar. ♪"
         },
         {
             "name": "Tamamo Cross",
-            "text": "...Intão era essa a sua intenção<n>mermo."
+            "text": "...Intão era essa a sua intenção mermo."
         }
     ]
 }

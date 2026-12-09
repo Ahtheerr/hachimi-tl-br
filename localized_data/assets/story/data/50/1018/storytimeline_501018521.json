@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Air Groove continua cochilando<n>\ndurante o treinamento hoje..."
+            "text": "Air Groove continua cochilando\ndurante<n>o treinamento hoje..."
         },
         {
             "name": "Air Groove",
-            "text": "Minhas desculpas. Poderia repetir<n>\nessa explicação mais uma vez?",
+            "text": "Minhas desculpas. Poderia repetir\nessa<n>explicação mais uma vez?",
             "choice_data_list": [
                 "Você está bem? Você\nparece um pouco... estranha.",
                 "Você está bem? Você\nparece um pouco... estranha."
@@ -18,7 +19,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Decidi fazer um pouco antes de<n>dormir, mas\nquando percebi, o sol já<n>estava nascendo."
+            "text": "Decidi fazer um pouco antes de dormir,<n>mas\nquando percebi, o sol já estava<n>nascendo."
         },
         {
             "name": "Air Groove",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove dispensa isso<n>\ncasualmente, mas ela claramente<n>está\nexausta. Devo ter isso em<n>mente."
+            "text": "Air Groove dispensa isso\ncasualmente,<n>mas ela claramente está\nexausta. Devo<n>ter isso em mente."
         }
     ]
 }

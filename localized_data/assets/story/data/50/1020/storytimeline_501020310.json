@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "Tão limpa quanto os céus azuis sobre<n>\no Hipódromo de Kyoto, a pista abaixo<n>\nestá banhada por um sol brilhante!"
+            "text": "Tão limpa quanto os céus azuis sobre\no<n>Hipódromo de Kyoto, a pista abaixo<n>\nestá banhada por um sol brilhante!"
         },
         {
             "name": "Seiun Sky",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os aplausos, a ovação, a surpresa...<n>\nTodos na plateia perceberam que a<n>\nmaior estrela o tempo todo não era<n>\nninguém menos que a Seiun Sky."
+            "text": "Os aplausos, a ovação, a surpresa...<n>Todos na\nplateia perceberam que a<n>maior estrela o tempo\ntodo não era<n>ninguém menos que a Seiun Sky."
         },
         {
             "name": "Seiun Sky",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu tô tão feliz por ter corrido na<n>\nTríplice Coroa das Clássicas com<n>\nvocê! É sério, meus parabéns!"
+            "text": "Eu tô tão feliz por ter corrido na Tríplice<n>Coroa\ndas Clássicas com você! É sério,<n>meus parabéns!"
         },
         {
             "name": "Seiun Sky",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Heh. É verdade, cê\ndeclarou guerra<n>contra mim."
+            "text": "Heh. É verdade, cê declarou guerra<n>contra mim."
         },
         {
             "name": "Seiun Sky",
@@ -82,7 +83,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "As duas rivais mostram o respeito<n>\nmútuo por terem chegado até o fim<n>das\nClássicas. E à medida que as<n>cortinas se\nfecham na Kikuka Sho, a<n>multidão explode\nem aplausos ao ver<n>essa bela cena."
+            "text": "As duas rivais mostram o respeito mútuo<n>\npor terem chegado até o fim das<n>Clássicas.\nE à medida que as cortinas se<n>fecham\nna Kikuka Sho, a multidão<n>explode\nem aplausos ao ver essa bela<n>cena."
         },
         {
             "name": "King Halo",
@@ -97,11 +98,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Obrigada, obrigada. Afinal de contas,<n>eu\nsou a maior Umamusume de<n>todas. ☆"
+            "text": "Obrigada, obrigada. Afinal de contas,<n>\neu sou a maior Umamusume de todas. ☆"
         },
         {
             "name": "Seiun Sky",
-            "text": "Mas, pra falar a verdade, foi bem<n>brutal\nlá fora, e eu venci de algum<n>jeito!",
+            "text": "Mas, pra falar a verdade, foi bem\nbrutal<n>lá fora, e eu venci de algum jeito!",
             "choice_data_list": [
                 "Você venceu por causa da sua habilidade.",
                 "Você venceu por causa da sua habilidade."
@@ -113,7 +114,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "De qualquer forma, cê viu\na cara da<n>Spe lá atrás?"
+            "text": "De qualquer forma, cê viu\na cara da Spe<n>lá atrás?"
         },
         {
             "name": "Seiun Sky",
@@ -121,41 +122,41 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sky sorri amargamente ao dizer isso,<n>mas\nao mesmo tempo parece estar<n>se divertindo."
+            "text": "Sky sorri amargamente ao dizer isso,<n>mas ao\nmesmo tempo parece estar se<n>divertindo."
         },
         {
             "name": "Monólogo",
-            "text": "No nosso caminho de volta pra casa<n>\ndepois da corrida, a Sky é cercada<n>\npor um grande número de fãs."
+            "text": "No nosso caminho de volta pra casa<n>\ndepois da corrida, a Sky é cercada\npor<n>um grande número de fãs."
         },
         {
             "name": "Transeunte A",
-            "text": "Ah, é a Seiun Sky! A\ncorrida de hoje<n>foi incrível!"
+            "text": "Ah, é a Seiun Sky! A corrida de hoje foi<n>incrível!"
         },
         {
             "name": "Transeunte B",
-            "text": "Mal posso esperar pra ver\nvocê na<n>Arima Kinen! Boa sorte!",
+            "text": "Mal posso esperar pra ver você\nna Arima<n>Kinen! Boa sorte!",
             "color_text_info_list": [
                 "Arima Kinen"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "A Arima Kinen? Eu vou correr nisso<n>aí?"
+            "text": "A Arima Kinen? Eu vou correr nisso aí?"
         },
         {
             "name": "Monólogo",
-            "text": "O Grand Prix de fim de ano — a\nArima<n>Kinen... Muitas têm essa\ncorrida como<n>objetivo, mas a\nSeiun Sky ainda não<n>pensou nisso.",
+            "text": "O Grand Prix de fim de ano — a Arima<n>Kinen...\nMuitas têm essa corrida como<n>objetivo,\nmas a Seiun Sky ainda não<n>pensou nisso.",
             "color_text_info_list": [
                 "Grand Prix"
             ]
         },
         {
             "name": "Transeunte B",
-            "text": "Ah... Eu imaginei que já que\nvocê<n>venceu a Kikuka Sho, bom,\nque a<n>próxima seria certa..."
+            "text": "Ah... Eu imaginei que já que você<n>venceu a\nKikuka Sho, bom, que a<n>próxima seria certa..."
         },
         {
             "name": "Transeunte A",
-            "text": "Com esse embalo, você pode\nvencer<n>a Grass Wonder e provar\nque é a<n>melhor da sua geração!"
+            "text": "Com esse embalo, você pode vencer a<n>Grass\nWonder e provar que é a melhor<n>da sua geração!"
         },
         {
             "name": "Seiun Sky",
@@ -167,21 +168,21 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Isso é um motivo bom o suficiente<n>pra mim.\nAcho que vou correr na<n>Arima Kinen então.",
+            "text": "Isso é um motivo bom o suficiente pra<n>mim.\nAcho que vou correr na Arima<n>Kinen então.",
             "choice_data_list": [
                 "O quê?! Assim, do nada?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Não é como se eu tivesse outra coisa<n>\nem mente. Isso vai ser bem bacana.",
+            "text": "Não é como se eu tivesse outra coisa\nem<n>mente. Isso vai ser bem bacana.",
             "choice_data_list": [
-                "As outras corredoras são a\nnata da nata. Você tem certeza\nque consegue lidar com isso?"
+                "As outras corredoras são a nata da nata. Você\ntem certeza que consegue lidar com isso?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Caramba, como cê pode dizer isso?<n>\nLogo depois que nós corremos<n>juntos\nna Tríplice Coroa, ainda por<n>cima! ♪"
+            "text": "Caramba, como cê pode dizer isso?<n>\nLogo depois que nós corremos juntos\nna<n>Tríplice Coroa, ainda por cima! ♪"
         },
         {
             "name": "Seiun Sky",
@@ -189,11 +190,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "E eu tenho um pressentimento de<n>\nque algo muito legal vai acontecer. ♪"
+            "text": "E eu tenho um pressentimento de que<n>\nalgo muito legal vai acontecer. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Assim, de forma simples, os fãs\nda<n>Sky a convenceram do seu\npróximo<n>objetivo... a Arima Kinen!"
+            "text": "Assim, de forma simples, os fãs\nda Sky a<n>convenceram do seu\npróximo objetivo...<n>a Arima Kinen!"
         }
     ]
 }

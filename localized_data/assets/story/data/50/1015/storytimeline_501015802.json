@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "E-eu! P-por favor, ajude! É a Opera<n>O...\nHá algo terrivelmente errado com<n>ela!",
+            "text": "E-eu! P-por favor, ajude! É a Opera O...<n>\nHá algo terrivelmente errado com ela!",
             "choice_data_list": [
                 "T-terrivelmente errado?!"
             ]
@@ -21,14 +22,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tem razão. Mesmo à distância,<n>está\nclaro que T.M. Opera O está<n>muito diferente\ndo seu jeito habitual.<n>Não pode ser...",
+            "text": "Ela tem razão. Mesmo à distância, está<n>claro\nque T.M. Opera O está muito<n>diferente\ndo seu jeito habitual. Não<n>pode ser...",
             "choice_data_list": [
                 "Será que ela está <i>deprimida?</i>"
             ]
         },
         {
             "name": "T.M. Opera O",
-            "text": "Sob o céu invernal e sereno, avisto<n>estrelas\nque reluzem sobre a<n>valorosa Soberana",
+            "text": "Sob o céu invernal e sereno, avisto<n>estrelas\nque reluzem sobre a valorosa<n>Soberana",
             "choice_data_list": [
                 "(Ela está recitando algum tipo de poema?)"
             ]
@@ -39,7 +40,7 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "O-o que ela está dizendo? Agora<n>\nestou ainda mais confusa..."
+            "text": "O-o que ela está dizendo? Agora\nestou<n>ainda mais confusa..."
         },
         {
             "name": "T.M. Opera O",
@@ -47,7 +48,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ai de mim! Não adianta... Desejo<n>exalar\nserenidade, mas minha bela<n>figura — envolta\nem azul-ultramarino —<n>só me traz alegria!"
+            "text": "Ai de mim! Não adianta... Desejo exalar<n>\nserenidade, mas minha bela figura —<n>envolta\nem azul-ultramarino — só me<n>traz alegria!"
         },
         {
             "name": "Meisho Doto",
@@ -62,15 +63,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Hm? Oh, é você, Doto. Pensei\nter<n>ouvido sua voz. E você veio<n>\nacompanhada do meu nobre<n>Treinador!"
+            "text": "Hm? Oh, é você, Doto. Pensei\nter<n>ouvido sua voz. E você veio<n>\nacompanhada do meu nobre Treinador!"
         },
         {
             "name": "Meisho Doto",
-            "text": "Eeeek! M-me desculpe!\nEu não<n>queria bisbilhotar!"
+            "text": "Eeeek! M-me desculpe!\nEu não queria<n>bisbilhotar!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ha ha ha! O que há para se<n>desculpar?\nÉ natural que você se<n>sinta atraída\npor este meu novo<n>encanto!",
+            "text": "Ha ha ha! O que há para se desculpar?\nÉ<n>natural que você se sinta atraída\npor<n>este meu novo encanto!",
             "choice_data_list": [
                 "Novo encanto?"
             ]
@@ -81,15 +82,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "É verdade que sou radiante como o<n>sol. Mas\nnão sou também bela e,<n>assim, transbordante\nde uma graça<n>serena e valorosa?"
+            "text": "É verdade que sou radiante como o\nsol.<n>Mas não sou também bela e, assim,<n>\ntransbordante de uma graça serena e<n>valorosa?"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Exatamente! Vocês contemplam o<n>\nazul-aquamarine profundo do<n>amanhecer\nque desponta sobre o céu<n>do Ano-Novo!"
+            "text": "Exatamente! Vocês contemplam o<n>\nazul-aquamarine profundo do<n>amanhecer\nque desponta sobre o céu do<n>Ano-Novo!"
         },
         {
             "name": "Meisho Doto",
-            "text": "O céu de inverno do dia de Ano-Novo?<n>\nI-isso é tão profundo! É a cara da<n>Opera O!",
+            "text": "O céu de inverno do dia de Ano-Novo?<n>\nI-isso é tão profundo! É a cara da Opera<n>O!",
             "choice_data_list": [
                 "Então é isso que está acontecendo...",
                 "Então é isso que está acontecendo..."
@@ -97,19 +98,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pergunto se ela está tentando<n>descobrir\num novo lado de si mesma<n>que combine\ncom sua nova roupa, e<n>ela assente."
+            "text": "Pergunto se ela está tentando descobrir<n>\num novo lado de si mesma que combine<n>\ncom sua nova roupa, e ela assente."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Rápido em compreender, como<n>sempre! De fato,\nera precisamente<n>isso que eu buscava..."
+            "text": "Rápido em compreender, como sempre!<n>De\nfato, era precisamente isso que eu<n>buscava..."
         },
         {
             "name": "T.M. Opera O",
-            "text": "E, em meio à minha busca, quem<n>deveria\nsurgir senão você, Doto!<n>Tenho certeza\nde que isso não foi<n>mera coincidência!"
+            "text": "E, em meio à minha busca, quem deveria<n>\nsurgir senão você, Doto! Tenho certeza<n>\nde que isso não foi mera coincidência!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Você está sempre envolta em uma<n>\naura azul... e acredito que aproveitarei<n>\nesta oportunidade para aprender com<n>\nsua postura corajosa e melancólica!"
+            "text": "Você está sempre envolta em uma\naura<n>azul... e acredito que aproveitarei\nesta<n>oportunidade para aprender com\nsua<n>postura corajosa e melancólica!"
         },
         {
             "name": "Meisho Doto",
@@ -125,7 +126,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Imitação? Entendo! Posso incorporar<n>\nseu espírito começando por imitar<n>seus\nmovimentos! Com meus<n>talentos de\natriz, isso não levará<n>tempo algum!"
+            "text": "Imitação? Entendo! Posso incorporar\nseu<n>espírito começando por imitar\nseus<n>movimentos! Com meus talentos\nde<n>atriz, isso não levará tempo algum!"
         },
         {
             "name": "T.M. Opera O",
@@ -137,7 +138,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Acredito que sua expressão<n>melancólica\nseja mais ou menos<n>assim... Ngh! Preciso\ntorná-la mais<n>dolorosa, mais bela..."
+            "text": "Acredito que sua expressão melancólica<n>\nseja mais ou menos assim... Ngh! Preciso<n>\ntorná-la mais dolorosa, mais bela..."
         },
         {
             "name": "T.M. Opera O",
@@ -145,27 +146,27 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após algumas tentativas e erros, T.M.<n>\nOpera O parece ter aprendido algo<n>com a\nmaneira como Meisho Doto se<n>comporta."
+            "text": "Após algumas tentativas e erros, T.M.<n>\nOpera O parece ter aprendido algo com<n>a\nmaneira como Meisho Doto se<n>comporta."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Hm... Nesse caso, gostaria de ver<n>\nDoto — transbordando de bravura e<n>\nmelancolia — em um estado mais<n>natural."
+            "text": "Hm... Nesse caso, gostaria de ver\nDoto<n>— transbordando de bravura e<n>\nmelancolia — em um estado mais<n>natural."
         },
         {
             "name": "Meisho Doto",
-            "text": "Um estado mais natural... Então\nsó<n>preciso agir normalmente?\nT-tá bom,<n>consigo fazer isso!"
+            "text": "Um estado mais natural... Então só<n>preciso agir\nnormalmente? T-tá bom,<n>consigo fazer isso!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Exatamente! Agradeço sua<n>cooperação.\nNão se preocupe com<n>minha presença\n— observarei você<n>das sombras,\ncomo um fantasma, por<n>enquanto!"
+            "text": "Exatamente! Agradeço sua cooperação.<n>\nNão se preocupe com minha presença\n—<n>observarei você das sombras,\ncomo um<n>fantasma, por enquanto!"
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, encontro T.M.\nOpera<n>O observando Meisho\nDoto em um<n>segredo afetado."
+            "text": "No dia seguinte, encontro T.M.\nOpera O<n>observando Meisho\nDoto em um<n>segredo afetado."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ah... Eu sou o fantasma da Soberana!<n>\nAqui estou, um anjo das sombras,<n>\npara contemplá-la às escondidas!"
+            "text": "Ah... Eu sou o fantasma da Soberana!<n>\nAqui estou, um anjo das sombras,\npara<n>contemplá-la às escondidas!"
         },
         {
             "name": "Meisho Doto",
@@ -177,11 +178,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Doto! Você está bem?! Ufa,\nparece<n>que não se machucou."
+            "text": "Doto! Você está bem?! Ufa,\nparece que<n>não se machucou."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Mas que espetáculo inspirador...\nA<n>maneira como você caiu e\ngritou... Foi<n>verdadeiramente\nmagnífica! Você me<n>ensinou muito!"
+            "text": "Mas que espetáculo inspirador... A<n>maneira\ncomo você caiu e gritou... Foi<n>verdadeiramente\nmagnífica! Você me<n>ensinou muito!"
         },
         {
             "name": "Meisho Doto",
@@ -189,11 +190,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Hehe, um esforço inútil! Ninguém<n>\npode fugir de um espectro!"
+            "text": "Hehe, um esforço inútil! Ninguém\npode<n>fugir de um espectro!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Meisho Doto se vê<n>\nassombrada por vários dias..."
+            "text": "E assim, Meisho Doto se vê\nassombrada<n>por vários dias..."
         }
     ]
 }

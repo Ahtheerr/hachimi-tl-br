@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Finalmente achei uma corredora<n>incrível pra recrutar nas últimas<n>corridas seletivas, mas antes de eu<n>sequer ter a chance de chamá-la, ela<n>já tinha fechado com outro treinador.",
+            "text": "Finalmente achei uma corredora incrível<n>pra recrutar nas\núltimas corridas<n>seletivas, mas antes de eu sequer ter a<n>chance\nde chamá-la, ela já tinha<n>fechado com outro treinador.",
             "choice_data_list": [
                 "<i>Suspiro...</i> Já era..."
             ]
@@ -20,55 +21,55 @@
         },
         {
             "name": "Umamusume Alegre",
-            "text": "Haha! Foi mal, foi mal! Te assustei?<n>Eu tava só tirando um cochilo ali na<n>sombra, aí não deu pra não ouvir."
+            "text": "Haha! Foi mal, foi mal! Te assustei? Eu<n>tava só tirando\num cochilo ali na<n>sombra, aí não deu pra não ouvir."
         },
         {
             "name": "Umamusume Alegre",
-            "text": "Já era, cê disse? Quer dar o papo<n>sobre essa tragédia aí? Aposto que<n>só de desabafar já tira um peso das<n>costas.",
+            "text": "Já era, cê disse? Quer dar o papo sobre<n>essa tragédia aí?\nAposto que só de<n>desabafar já tira um peso das costas.",
             "choice_data_list": [
-                "Não, eu não poderia jogar um\npeso desses numa aluna..."
+                "Não, eu não poderia jogar\num peso desses numa aluna..."
             ]
         },
         {
             "name": "Umamusume Alegre",
-            "text": "Ah, entendi, saquei! Pelo jeito tá<n>rolando um B.O. no trampo, né. Ou vai<n>ver você descobriu um segredo mega<n>sombrio que a academia tá tentando<n>abafar?!",
+            "text": "Ah, entendi, saquei! Pelo jeito tá<n>rolando um B.O. no\ntrampo, né. Ou vai<n>ver você descobriu um segredo\nmega<n>sombrio que a academia tá tentando<n>abafar?!",
             "choice_data_list": [
                 "Ahn... É o lance do B.O. no trabalho mesmo."
             ]
         },
         {
             "name": "Umamusume Alegre",
-            "text": "Hahaha! Beleza, faz sentido. Ser<n>treinador parece puxado mesmo. Tem<n>alguma aprendiz na sua mira no<n>momento?",
+            "text": "Hahaha! Beleza, faz sentido. Ser<n>treinador parece puxado\nmesmo. Tem<n>alguma aprendiz na sua mira no<n>momento?",
             "choice_data_list": [
                 "B-bom, tinha uma garota que me interessou..."
             ]
         },
         {
             "name": "Umamusume Alegre",
-            "text": "Ih? Então você perdeu a chance com<n>a sua pupila. E o que mais tá<n>pegando?"
+            "text": "Ih? Então você perdeu a chance com a<n>\nsua pupila. E o que mais tá pegando?"
         },
         {
             "name": "Monólogo",
-            "text": "Pouco a pouco, ela vai chegando no<n>cerne do meu problema. Tenho que<n>admitir que sinto o peso saindo dos<n>meus ombros a cada pergunta."
+            "text": "Pouco a pouco, ela vai chegando no<n>cerne do meu problema. Tenho\nque<n>admitir que sinto o peso saindo dos<n>meus ombros a cada pergunta."
         },
         {
             "name": "Umamusume Alegre",
-            "text": "Então, agora que você tá mais de<n>boas, por que não dá uma colada na<n>próxima rodada de seletivas?",
+            "text": "Então, agora que você tá mais de boas,<n>por que\nnão dá uma colada na próxima<n>rodada de seletivas?",
             "choice_data_list": [
                 "Obrigado. Eu vou fazer isso mesmo."
             ]
         },
         {
             "name": "Umamusume Alegre",
-            "text": "Hehe, vou ficar de olho em você,<n>então! Porque, se liga—eu vou correr<n>lá!"
+            "text": "Hehe, vou ficar de olho em você,\nentão!<n>Porque, se liga—eu vou correr lá!"
         },
         {
             "name": "Umamusume Alegre",
-            "text": "E não é só isso—vai ser a minha<n>primeiríssima vez! Deixei você<n>hypado, né? Ou não! Olha eu aqui<n>tentando me vender! Mas aparece lá<n>se tiver a fim."
+            "text": "E não é só isso—vai ser a minha<n>primeiríssima vez!\nDeixei você hypado,<n>né? Ou não! Olha eu aqui\ntentando me<n>vender! Mas aparece lá se tiver a fim."
         },
         {
             "name": "Monólogo",
-            "text": "Ela me diz tudo isso com um sorriso<n>brincalhão. Não consigo deixar de<n>ficar intrigado.",
+            "text": "Ela me diz tudo isso com um sorriso<n>brincalhão.\nNão consigo deixar de ficar<n>intrigado.",
             "choice_data_list": [
                 "Desculpa, não peguei o seu nome.",
                 "Desculpa, não peguei o seu nome."
@@ -80,38 +81,38 @@
         },
         {
             "name": "Treinadora Habilidosa A",
-            "text": "Aposto que tá todo mundo de olho na<n>Mejiro Ryan hoje! Ela parece estar<n>em ótima forma, também. Tô<n>esperando grandes coisas!"
+            "text": "Aposto que tá todo mundo de olho na<n>Mejiro Ryan hoje! Ela parece\nestar em<n>ótima forma, também. Tô esperando<n>grandes coisas!"
         },
         {
             "name": "Treinador Habilidoso B",
-            "text": "É, e aquela garota do lado dela<n>também é uma Mejiro, né? Mejiro...<n>alguma coisa... Ela parece meio<n>relaxada em comparação.",
+            "text": "É, e aquela garota do lado dela também<n>é uma Mejiro, né?\nMejiro... alguma<n>coisa... Ela parece meio relaxada em<n>comparação.",
             "choice_data_list": [
                 "(O nome dela é Mejiro Palmer.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "A Umamusume que conheci no<n>terraço aquele dia é membro da<n>prestigiada família Mejiro."
+            "text": "A Umamusume que conheci no terraço<n>aquele\ndia é membro da prestigiada<n>família Mejiro."
         },
         {
             "name": "Monólogo",
-            "text": "A família Mejiro é bastante<n>renomada por cultivar Umamusumes<n>de reputação excepcional."
+            "text": "A família Mejiro é bastante renomada<n>por\ncultivar Umamusumes de reputação<n>excepcional."
         },
         {
             "name": "Monólogo",
-            "text": "Na geração atual estão corredoras<n>talentosas como a Mejiro Ryan e a<n>Mejiro McQueen. Elas vêm<n>causando um baita alvoroço desde<n>que entraram na academia."
+            "text": "Na geração atual estão corredoras<n>talentosas como a\nMejiro Ryan e a<n>Mejiro McQueen. Elas vêm causando\num<n>baita alvoroço desde que entraram na<n>academia."
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Ah, ei, você veio! Tô esperando ouvir<n>uns gritos de torcida, ainda mais<n>porque vou dar o sangue na corrida!"
+            "text": "Ah, ei, você veio! Tô esperando ouvir<n>uns gritos de\ntorcida, ainda mais porque<n>vou dar o sangue na corrida!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Mas não acho que vou ter nem de<n>longe a mesma atenção que a Ryan.<n>Haha, não consigo nem chegar aos<n>pés dela, real."
+            "text": "Mas não acho que vou ter nem de longe<n>a mesma atenção\nque a Ryan. Haha, não<n>consigo nem chegar aos pés dela, real."
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Mas é, fica só olhando. Eu também<n>sou uma Mejiro, afinal. Vou mostrar<n>pra todo mundo hoje que sou digna<n>de carregar esse nome.",
+            "text": "Mas é, fica só olhando. Eu também sou<n>uma Mejiro, afinal. Vou\nmostrar pra<n>todo mundo hoje que sou digna de<n>carregar esse nome.",
             "choice_data_list": [
                 "C-claro. Vou torcer por você!",
                 "C-claro. Vou torcer por você!"
@@ -119,18 +120,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela continua animada como antes,<n>mas consigo notar uma pontinha de<n>tensão em sua expressão. Com isso,<n>ela se posiciona no portão de largada."
+            "text": "Ela continua animada como antes, mas<n>consigo\nnotar uma pontinha de tensão<n>em sua expressão.\nCom isso, ela se<n>posiciona no portão de largada."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Palmer corre na liderança. À<n>primeira vista, parece mesmo que ela<n>adotou uma estratégia de vitória<n>perfeita.",
+            "text": "Mejiro Palmer corre na liderança. À<n>primeira vista, parece\nmesmo que ela<n>adotou uma estratégia de vitória<n>perfeita.",
             "choice_data_list": [
                 "(Então essa é a postura de\numa dama Mejiro, hein?)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Mas conforme a corrida chega ao<n>fim..."
+            "text": "Mas conforme a corrida chega ao fim..."
         },
         {
             "name": "Mejiro Ryan",
@@ -145,11 +146,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela é ultrapassada de forma<n>constante por várias corredoras<n>dando o seu pique final para a linha<n>de chegada. Consigo ver o esforço<n>na expressão dela enquanto aquela<n>postura impecável começa a<n>desmoronar."
+            "text": "Ela é ultrapassada de forma constante<n>por várias\ncorredoras dando o seu pique<n>final para a linha de\nchegada. Consigo<n>ver o esforço na expressão dela<n>\nenquanto aquela postura impecável<n>começa a desmoronar."
         },
         {
             "name": "Monólogo",
-            "text": "É quase como se ela estivesse<n>correndo <i>demais</i> pelas regras,<n>jogando muito na retranca.",
+            "text": "É quase como se ela estivesse correndo<n><i>demais</i>\npelas regras, jogando muito na<n>retranca.",
             "choice_data_list": [
                 "(Ela tá travando...)",
                 "(Ela tá travando...)"
@@ -161,27 +162,27 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "O que vão pensar de mim? Isso não<n>foi nada digno de uma Mejiro!"
+            "text": "O que vão pensar de mim? Isso não foi<n>nada digno de uma Mejiro!"
         },
         {
             "name": "Treinadora Habilidosa A",
-            "text": "Eu sabia que você ia levar o primeiro<n>lugar fácil! O nome Mejiro tem<n>mesmo peso, hein? Se importa se a<n>gente trocar uma ideia?"
+            "text": "Eu sabia que você ia levar o primeiro<n>lugar fácil! O nome Mejiro\ntem mesmo<n>peso, hein? Se importa se a gente trocar<n>uma ideia?"
         },
         {
             "name": "Treinador Habilidoso B",
-            "text": "Sim, você é uma Mejiro de corpo e<n>alma! Nossa equipe adoraria ter<n>alguém forte como você!"
+            "text": "Sim, você é uma Mejiro de corpo e alma!<n>Nossa\nequipe adoraria ter alguém forte<n>como você!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Opa, eita... Eu já falo com todo<n>mundo, mas a gente pode ir ali pro<n>lado? Senão vamos travar as<n>arquibancadas."
+            "text": "Opa, eita... Eu já falo com todo mundo,<n>mas a gente pode\nir ali pro lado? Senão<n>vamos travar as arquibancadas."
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Heh... Haha! Por que eu tava tão<n>noiada em honrar o nome Mejiro?<n>Ninguém tava nem chamando o <i>meu</i><n>nome, pra começar!"
+            "text": "Heh... Haha! Por que eu tava tão noiada<n>em honrar o nome\nMejiro? Ninguém<n>tava nem chamando o <i>meu</i> nome, pra<n>começar!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Sério, eu fiquei hypada à toa com isso<n>tudo. Como eu vou decepcionar<n>alguém se nem sabem que eu existo,<n>pra início de conversa?"
+            "text": "Sério, eu fiquei hypada à toa com isso<n>tudo. Como eu vou decepcionar\nalguém<n>se nem sabem que eu existo, pra início<n>de conversa?"
         },
         {
             "name": "Mejiro Palmer",
@@ -192,22 +193,22 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Ah, eita... Haha! E aí, e aí! Curtiu a<n>corrida? Acabou de olho em alguém?<n>Aposto que a Ryan tá no topo da sua<n>lista, né?",
+            "text": "Ah, eita... Haha! E aí, e aí! Curtiu a<n>corrida? Acabou de olho\nem alguém?<n>Aposto que a Ryan tá no topo da sua<n>lista, né?",
             "choice_data_list": [
                 "Não é is—"
             ]
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Relaxa, eu tô ligada. A família Mejiro<n>tá tão lotada de gente talentosa, é<n>super natural que alguém tipo eu não<n>fique no radar da galera."
+            "text": "Relaxa, eu tô ligada. A família Mejiro tá<n>tão lotada de gente talentosa,\né super<n>natural que alguém tipo eu não fique no<n>radar da galera."
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Mas não é como se eu fosse dropar<n>ou algo do tipo, sabe? Se eu não<n>tenho o que precisa pra me destacar<n>agora, não tenho escolha a não ser<n>dar um gás ainda maior. Sem tempo<n>pra ficar na bad e tals!"
+            "text": "Mas não é como se eu fosse dropar ou<n>algo do tipo, sabe? Se eu\nnão tenho o<n>que precisa pra me destacar agora, não<n>tenho escolha\na não ser dar um gás<n>ainda maior. Sem tempo pra ficar na bad<n>e tals!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Vou voltar a treinar loguinho, na real.<n>Vou recomeçar do básico e construir<n>mais vigor, e—",
+            "text": "Vou voltar a treinar loguinho, na real.<n>Vou\nrecomeçar do básico e construir<n>mais vigor, e—",
             "choice_data_list": [
                 "É isso mesmo que você devia estar fazendo?"
             ]
@@ -218,11 +219,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O que eu presenciei durante aquela<n>corrida foi com certeza uma sensação<n>de pressão. Pressão para correr<n>\"como uma Mejiro\"."
+            "text": "O que eu presenciei durante aquela<n>corrida foi com certeza uma\nsensação de<n>pressão. Pressão para correr \"como uma<n>Mejiro\"."
         },
         {
             "name": "Monólogo",
-            "text": "Como resultado, a corrida dela<n>pareceu engessada. Tudo bem correr<n>seguindo o básico à risca, mas... A<n>verdade é que isso não funciona pra<n>todo mundo.",
+            "text": "Como resultado, a corrida dela pareceu<n>engessada.\nTudo bem correr seguindo o<n>básico à risca, mas... A\nverdade é que<n>isso não funciona pra todo mundo.",
             "choice_data_list": [
                 "Aposto que existe um estilo de\ncorrida que combina mais com você.",
                 "Aposto que existe um estilo de\ncorrida que combina mais com você."

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Esse foi o grito de um pombo<n>possuído por\num demônio? Não, foi<n>Matikanefukukitaru!\nCorro até a sala<n>de aula e encontro..."
+            "text": "Esse foi o grito de um pombo possuído<n>por\num demônio? Não, foi<n>Matikanefukukitaru!\nCorro até a sala de<n>aula e encontro..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ah, Treinador! E-e-e-eu vi! E-está<n>bem ali!",
+            "text": "Ah, Treinador! E-e-e-eu vi! E-está bem<n>ali!",
             "choice_data_list": [
                 "Um fantasma?!"
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Pior! Olhe, se tiver coragem! Bem ali<n>na\nparede, na lista de participantes da<n>Derby!"
+            "text": "Pior! Olhe, se tiver coragem! Bem ali na<n>\nparede, na lista de participantes da<n>Derby!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -32,29 +33,29 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Aaaahhh! O nome dela brilha tanto<n>que\nmeus olhos mal conseguem<n>suportar!",
+            "text": "Aaaahhh! O nome dela brilha tanto que<n>\nmeus olhos mal conseguem suportar!",
             "choice_data_list": [
                 "Ei, se acalma!"
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "T-tem razão... Desculpe. É\nque eu<n>fiquei muito surpresa."
+            "text": "T-tem razão... Desculpe. É\nque eu fiquei<n>muito surpresa."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Treinador, vamos rezar juntos! Do<n>jeito\nque estou, não tenho confiança<n>para\ncorrer contra alguém como a<n>Suzuka!",
+            "text": "Treinador, vamos rezar juntos! Do jeito<n>\nque estou, não tenho confiança para<n>\ncorrer contra alguém como a Suzuka!",
             "color_text_info_list": [
                 "Suzuka"
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ó deuses, escutem minha súplica!<n>\nConcedam-me um escudo divino<n>\ncontra o brilho avassalador da<n>Suzuka!"
+            "text": "Ó deuses, escutem minha súplica!<n>\nConcedam-me um escudo divino\ncontra<n>o brilho avassalador da Suzuka!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Um poder tão extraordinário\npode<n>trazer maldições terríveis.\nEntão, eu<n>lhes imploro..."
+            "text": "Um poder tão extraordinário pode<n>trazer\nmaldições terríveis. Então, eu lhes<n>imploro..."
         },
         {
             "name": "Silence Suzuka",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Não é óbvio? Estou rezando para não<n>\nser consumida pelo seu poder<n>absolu..."
+            "text": "Não é óbvio? Estou rezando para não<n>\nser consumida pelo seu poder absolu..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hum... Eu só vim rezar, assim como<n>você."
+            "text": "Hum... Eu só vim rezar, assim como você."
         },
         {
             "name": "Silence Suzuka",
@@ -81,15 +82,15 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Dar o seu melhor...? Mas por que<n>alguém como\nvocê precisaria rezar<n>por uma coisa dessas?"
+            "text": "Dar o seu melhor...? Mas por que<n>alguém como\nvocê precisaria rezar por<n>uma coisa dessas?"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Acho que todas nós sentimos a<n>mesma\ncoisa quando a Derby se<n>aproxima."
+            "text": "Acho que todas nós sentimos a mesma<n>\ncoisa quando a Derby se aproxima."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Não queremos ser derrotadas por<n>essa corrida\nmonstruosa... Ela<n>intimida qualquer uma."
+            "text": "Não queremos ser derrotadas por essa<n>corrida\nmonstruosa... Ela intimida<n>qualquer uma."
         },
         {
             "name": "Silence Suzuka",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Então faz sentido eu estar<n>apavorada.\nPor algum motivo, ouvir<n>isso\nme faz sentir um pouco melhor."
+            "text": "Então faz sentido eu estar apavorada.<n>\nPor algum motivo, ouvir isso\nme faz<n>sentir um pouco melhor."
         },
         {
             "name": "Matikanefukukitaru",
@@ -132,15 +133,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de terminarem suas\norações,<n>Silence Suzuka vai embora."
+            "text": "Depois de terminarem suas orações,<n>\nSilence Suzuka vai embora."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ufa! Ainda bem que tudo terminou<n>bem.\nQue alívio tira um peso das<n>minhas cos—"
+            "text": "Ufa! Ainda bem que tudo terminou bem.<n>\nQue alívio tira um peso das minhas cos—"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Espera! Ah, não! Já que rezamos<n>juntas,\nisso não significa que a<n>Suzuka recebeu\na mesma quantidade<n>de sorte que eu?"
+            "text": "Espera! Ah, não! Já que rezamos juntas,<n>\nisso não significa que a Suzuka recebeu<n>\na mesma quantidade de sorte que eu?"
         },
         {
             "name": "Matikanefukukitaru",
@@ -151,11 +152,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Não temos escolha a não ser\npedir<n>outra intervenção divina!"
+            "text": "Não temos escolha a não ser\npedir outra<n>intervenção divina!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ó deuses, escutem-me!<n>Concedam-me a maior,\nmelhor, mais<n>suprema e sublime bênção que<n>\nqualquer Umamusume já recebeu ou<n>receberá!"
+            "text": "Ó deuses, escutem-me! Concedam-me a<n>maior,\nmelhor, mais suprema e sublime<n>bênção que\nqualquer Umamusume já<n>recebeu ou receberá!"
         }
     ]
 }

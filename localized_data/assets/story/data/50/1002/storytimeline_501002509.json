@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Encontro Silence Suzuka parada<n>\nsozinha na pista de treino."
+            "text": "Encontro Silence Suzuka parada\nsozinha<n>na pista de treino."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Por quê? Minhas pernas<n>\nsimplesmente não me acompanham...",
+            "text": "Por quê? Minhas pernas\nsimplesmente<n>não me acompanham...",
             "choice_data_list": [
                 "Não está se sentindo 100%?"
             ]
@@ -36,15 +37,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Não entendo por que está<n>\nacontecendo isso. Não é como se eu<n>\nestivesse doente ou machucada..."
+            "text": "Não entendo por que está\nacontecendo<n>isso. Não é como se eu\nestivesse doente<n>ou machucada..."
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka solta um suspiro\ne<n>fica encarando a pista à\nsua frente<n>com o olhar vazio."
+            "text": "Silence Suzuka solta um suspiro e fica<n>encarando\na pista à sua frente com o<n>olhar vazio."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que eu a forcei demais.<n>Provavelmente\ndevo ajustar o<n>cronograma para que\ncorrer volte a<n>ser prazeroso para ela."
+            "text": "Parece que eu a forcei demais.<n>Provavelmente\ndevo ajustar o<n>cronograma para que\ncorrer volte a ser<n>prazeroso para ela."
         }
     ]
 }

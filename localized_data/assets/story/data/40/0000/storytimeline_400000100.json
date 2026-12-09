@@ -1,30 +1,31 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, durante o treino, sinto alguém<n>\nme encarando. Eu me viro para<n>\nverificar, apenas para encontrar..."
+            "text": "Um dia, durante o treino, sinto\nalguém<n>me encarando. Eu me viro para\nverificar,<n>apenas para encontrar..."
         },
         {
             "name": "Monólogo",
-            "text": "Uma mulher desconhecida está<n>\nassistindo atentamente nossa<n>sessão.\nEu suponho que ela seja<n>apenas uma\nfã ou espectadora e<n>tento ignorar."
+            "text": "Uma mulher desconhecida está<n>\nassistindo atentamente nossa sessão.\nEu<n>suponho que ela seja apenas uma\nfã ou<n>espectadora e tento ignorar."
         },
         {
             "name": "Monólogo",
-            "text": "Mas... ela fica ali parada, mesmo<n>\ndepois que o treino termina. Ela<n>\nestava esperando por mim?",
+            "text": "Mas... ela fica ali parada, mesmo depois<n>que o\ntreino termina. Ela estava<n>esperando por mim?",
             "choice_data_list": [
                 "Com licença, posso ajudá-lo em algo?"
             ]
         },
         {
             "name": "???",
-            "text": "Oh, desculpe. Atrapalhei\nsua sessão<n>de treino?",
+            "text": "Oh, desculpe. Atrapalhei sua sessão de<n>treino?",
             "choice_data_list": [
                 "Não, estávamos apenas terminando."
             ]
         },
         {
             "name": "???",
-            "text": "Que alívio! Na verdade, eu esperava<n>\nte pedir emprestado por umas<n>\nperguntas, se você tiver um minuto."
+            "text": "Que alívio! Na verdade, eu esperava\nte<n>pedir emprestado por umas\nperguntas,<n>se você tiver um minuto."
         },
         {
             "name": "Repórter Otonashi",
@@ -32,27 +33,27 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Fiquei maravilhada assistindo você\ne<n>sua aprendiz praticando. Adoraria<n>\nescrever uma matéria sobre vocês<n>dois\ne suas atividades para mostrar<n>meu\napoio. Se tudo bem para você, é<n>claro."
+            "text": "Fiquei maravilhada assistindo você\ne sua<n>aprendiz praticando. Adoraria\nescrever<n>uma matéria sobre vocês dois\ne suas<n>atividades para mostrar meu\napoio. Se<n>tudo bem para você, é claro."
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece uma pessoa educada e<n>soa sincera.\nSem mencionar que um<n>artigo bem escrito\ntraria mais fãs para<n><chrname>.",
+            "text": "Ela parece uma pessoa educada e soa<n>sincera.\nSem mencionar que um artigo<n>bem escrito\ntraria mais fãs para<n><chrname>.",
             "choice_data_list": [
                 "Nós adoraríamos."
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Muito obrigada. Então, vamos direto<n>ao\nassunto... Que critérios você<n>considera\nao desenvolver seu regime<n>de treino?",
+            "text": "Muito obrigada. Então, vamos direto ao<n>\nassunto... Que critérios você considera<n>\nao desenvolver seu regime de treino?",
             "choice_data_list": [
-                "Penso muito nos objetivos\nda minha aprendiz e\nem como posso ajudá-la a alcançá-los."
+                "Penso muito nos objetivos da minha aprendiz e\nem como posso ajudá-la a alcançá-los."
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Entendo. Então, em resumo,\nseu<n>papel como treinador é...",
+            "text": "Entendo. Então, em resumo,\nseu papel<n>como treinador é...",
             "choice_data_list": [
-                "Ajudar minha aprendiz\na alcançar seus sonhos!"
+                "Ajudar minha aprendiz a alcançar seus sonhos!"
             ]
         },
         {
@@ -68,11 +69,11 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Parece que você está pronto para<n>\nfazer qualquer coisa para ajudar sua<n>\naprendiz a alcançar seus sonhos!"
+            "text": "Parece que você está pronto para\nfazer<n>qualquer coisa para ajudar sua\naprendiz<n>a alcançar seus sonhos!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Treinando onde e quando ela pedir!<n>Levando-a\npara passeios em fontes<n>termais para se\nrecuperar de<n>corridas! Aventurando-se em<n>\ncórregos remotos de montanha<n>apenas\npara buscar um copo d'água<n>para ela!",
+            "text": "Treinando onde e quando ela pedir!<n>Levando-a\npara passeios em fontes<n>termais para se\nrecuperar de corridas!<n>Aventurando-se em\ncórregos remotos<n>de montanha apenas\npara buscar um<n>copo d'água para ela!",
             "choice_data_list": [
                 "(Não me lembro de ter dito isso!)"
             ]
@@ -83,7 +84,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, acho que conquistei a<n>simpatia\nde uma aliada *muito*<n>inspirada."
+            "text": "E assim, acho que conquistei a simpatia<n>\nde uma aliada *muito* inspirada."
         }
     ]
 }

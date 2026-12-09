@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ei, que bom que você está aqui,<n>\nYaeno! Esta garota está me dizendo<n>\nque quer se tornar a sua aluna!"
+            "text": "Ei, que bom que você está aqui,\nYaeno!<n>Esta garota está me dizendo\nque quer se<n>tornar a sua aluna!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -26,19 +27,19 @@
         },
         {
             "name": "Jovem Umamusume",
-            "text": "Palavras de sabedoria! Mestre, eu<n>desejo\nas suas palavras de<n>sabedoria! Por favor!"
+            "text": "Palavras de sabedoria! Mestre, eu<n>desejo\nas suas palavras de sabedoria!<n>Por favor!"
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto fala, a jovem pega um<n>\npedaço de papel. Aparentemente,\nela<n>quer que Yaeno Muteki escreva<n>\nalgumas \"palavras de sabedoria\"."
+            "text": "Enquanto fala, a jovem pega um pedaço<n>de\npapel. Aparentemente, ela quer que<n>Yaeno\nMuteki escreva algumas<n>\"palavras de sabedoria\"."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Ah... De fato, uma única verdade\npode<n>funcionar como uma bússola\npara<n>guiar o seu treinamento."
+            "text": "Ah... De fato, uma única verdade pode<n>funcionar\ncomo uma bússola para guiar<n>o seu treinamento."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hmm. Eu tenho algum conhecimento<n>\nda literatura clássica, e o estilo Kongo<n>\nYaegaki é rico em ensinamentos...<n>\nmas esse pedido não é fácil.",
+            "text": "Hmm. Eu tenho algum conhecimento\nda<n>literatura clássica, e o estilo Kongo<n>\nYaegaki é rico em ensinamentos...\nmas<n>esse pedido não é fácil.",
             "choice_data_list": [
                 "Por que isso?",
                 "Por que isso?"
@@ -46,7 +47,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Esta jovem está pedindo<n>sinceramente\na minha orientação. Eu<n>não posso\nsimplesmente confiar em<n>ensinamentos\nemprestados. As<n>minhas palavras devem\nconter<n>sabedoria em que eu realmente<n>\nacredite, falada do fundo do meu<n>coração."
+            "text": "Esta jovem está pedindo sinceramente\na<n>minha orientação. Eu não posso<n>\nsimplesmente confiar em ensinamentos<n>\nemprestados. As minhas palavras devem<n>\nconter sabedoria em que eu realmente<n>\nacredite, falada do fundo do meu<n>coração."
         },
         {
             "name": "Jovem Umamusume",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ué, não sei se o meu caderno poderia<n>ser\nde alguma ajuda. Eu tenho<n>mandado ver\nnos meus provérbios<n>ultimamente. Se você\nquiser, eu<n>posso te dar um para você usar!"
+            "text": "Ué, não sei se o meu caderno poderia<n>ser\nde alguma ajuda. Eu tenho mandado<n>ver\nnos meus provérbios ultimamente.<n>Se você\nquiser, eu posso te dar um para<n>você usar!"
         },
         {
             "name": "Yaeno Muteki",
@@ -66,11 +67,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela pode ter que inventar apenas\num<n>único conselho, mas Yaeno\nMuteki se<n>esforça bastante. Ela\ncontinua a<n>ponderar, até que..."
+            "text": "Ela pode ter que inventar apenas um<n>único\nconselho, mas Yaeno Muteki se<n>esforça\nbastante. Ela continua a<n>ponderar, até que..."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hmm. Encontrar as palavras certas<n>\npara transmitir a essência da ideia é<n>\ndifícil... Talvez a minha inexperiência<n>\nseja o problema mais uma vez.",
+            "text": "Hmm. Encontrar as palavras certas\npara<n>transmitir a essência da ideia é\ndifícil...<n>Talvez a minha inexperiência\nseja o<n>problema mais uma vez.",
             "choice_data_list": [
                 "Tem certeza de que são as\npalavras em si que importam?",
                 "Tem certeza de que são as\npalavras em si que importam?"
@@ -78,7 +79,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hm? O que poderia ser mais<n>\nimportante do que as palavras?",
+            "text": "Hm? O que poderia ser mais\nimportante<n>do que as palavras?",
             "choice_data_list": [
                 "Transmitir na prática uma lição útil."
             ]
@@ -89,15 +90,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Não é o palavreado floreado que<n>importa, mas\nfornecer uma <i>lição</i><n>valiosa! Nesse caso..."
+            "text": "Não é o palavreado floreado que<n>importa,\nmas fornecer uma <i>lição</i> valiosa!<n>Nesse caso..."
         },
         {
             "name": "Monólogo",
-            "text": "Yaeno Muteki devolve o papel à<n>jovem\nsem escrever uma única<n>palavra nele."
+            "text": "Yaeno Muteki devolve o papel à jovem<n>\nsem escrever uma única palavra nele."
         },
         {
             "name": "Jovem Umamusume",
-            "text": "Isso significa que você... não vai<n>\ncompartilhar a sua sabedoria comigo?<n>\nVocê está dizendo que eu não posso<n>\nser a sua aluna, Mestre Yaeno?"
+            "text": "Isso significa que você... não vai<n>compartilhar a\nsua sabedoria comigo?<n>Você está dizendo que\neu não posso ser<n>a sua aluna, Mestre Yaeno?"
         },
         {
             "name": "Yaeno Muteki",
@@ -109,23 +110,23 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Escreva sobre os esforços que você<n>\nfaz a cada dia nessa folha de papel<n>em\nbranco. Se você realmente<n>deseja ter\nsucesso como corredora,<n>não deve perder\num único dia em<n>nenhuma circunstância."
+            "text": "Escreva sobre os esforços que você faz a<n>\ncada dia nessa folha de papel em<n>branco.\nSe você realmente deseja ter<n>sucesso\ncomo corredora, não deve<n>perder um\núnico dia em nenhuma<n>circunstância."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Como eu disse antes, há muitos<n>\nensinamentos e provérbios<n>maravilhosos\ndentro do estilo Kongo<n>Yaegaki. No entanto,\nem última<n>análise, eles são apenas guias."
+            "text": "Como eu disse antes, há muitos<n>ensinamentos\ne provérbios maravilhosos<n>dentro do\nestilo Kongo Yaegaki. No<n>entanto, em\núltima análise, eles são<n>apenas guias."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "As pessoas capazes de transformar<n>esses\nensinamentos em <i>verdades</i><n>são aquelas\nque trilham o caminho<n>por sua própria força."
+            "text": "As pessoas capazes de transformar esses<n>\nensinamentos em <i>verdades</i> são aquelas<n>que\ntrilham o caminho por sua própria<n>força."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Houve um tempo em que eu também<n>\nconfiava apenas na força bruta. Mas<n>através\ndo treinamento diário,<n>comecei a sentir\nas técnicas se<n>esculpindo no meu corpo."
+            "text": "Houve um tempo em que eu também<n>\nconfiava apenas na força bruta. Mas<n>através\ndo treinamento diário, comecei<n>a sentir\nas técnicas se esculpindo no<n>meu corpo."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Mesmo que seja um pequeno passo<n>de cada\nvez, apenas aqueles que<n>continuam a caminhar\npara a frente<n>podem alcançar a verdadeira<n>\nmaestria. Eu descobri isso no dojo e,<n>mesmo\nagora, eu continuo a seguir<n>em frente."
+            "text": "Mesmo que seja um pequeno passo de<n>cada\nvez, apenas aqueles que<n>continuam a caminhar\npara a frente<n>podem alcançar a verdadeira\nmaestria.<n>Eu descobri isso no dojo e, mesmo<n>\nagora, eu continuo a seguir em frente."
         },
         {
             "name": "Yaeno Muteki",
@@ -153,51 +154,51 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "A ideia de eu ser uma mentora...\nPara<n>dizer a verdade, eu temia que a\nideia<n>fosse um absurdo. Mas agora\neu me<n>sinto um pouco diferente."
+            "text": "A ideia de eu ser uma mentora... Para<n>dizer a\nverdade, eu temia que a ideia<n>fosse um absurdo.\nMas agora eu me<n>sinto um pouco diferente."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Passar a sabedoria que adquiri para\na<n>próxima geração — isso por si só\njá é<n>motivo suficiente para passar\numa<n>vida inteira continuando no\ncaminho.<n>Foi isso que eu percebi.",
+            "text": "Passar a sabedoria que adquiri para a<n>próxima\ngeração — isso por si só já é<n>motivo suficiente\npara passar uma vida<n>inteira continuando\nno caminho. Foi isso<n>que eu percebi.",
             "choice_data_list": [
                 "Talvez um dia, a aluna possa\nenfrentar a professora.",
                 "Talvez um dia, a aluna possa\nenfrentar a professora.",
-                "...Você já não alcançou\na <i>verdadeira maestria?</i>",
-                "...Você já não alcançou\na <i>verdadeira maestria?</i>"
+                "...Você já não alcançou a <i>verdadeira maestria?</i>",
+                "...Você já não alcançou a <i>verdadeira maestria?</i>"
             ]
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Passar a sabedoria que adquiri para\na<n>próxima geração — isso por si só\njá é<n>motivo suficiente para passar\numa<n>vida inteira continuando no\ncaminho.<n>Foi isso que eu percebi.",
+            "text": "Passar a sabedoria que adquiri para a<n>próxima\ngeração — isso por si só já é<n>motivo suficiente\npara passar uma vida<n>inteira continuando\nno caminho. Foi isso<n>que eu percebi.",
             "choice_data_list": [
                 "Talvez um dia, a aluna possa\nenfrentar a professora.",
                 "Talvez um dia, a aluna possa\nenfrentar a professora.",
-                "...Você já não alcançou\na <i>verdadeira maestria?</i>",
-                "...Você já não alcançou\na <i>verdadeira maestria?</i>"
+                "...Você já não alcançou a <i>verdadeira maestria?</i>",
+                "...Você já não alcançou a <i>verdadeira maestria?</i>"
             ]
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hmm, sim. Se eu continuar a trilhar<n>este\ncaminho e me tornar<n>infinitamente mais\nforte, isso se<n>tornará uma possibilidade."
+            "text": "Hmm, sim. Se eu continuar a trilhar este<n>\ncaminho e me tornar infinitamente mais<n>\nforte, isso se tornará uma possibilidade."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "É verdade que os meus avós ficam<n>\nmais fortes a cada ano que passa.<n>\nCom o treinamento dedicado, nada é<n>\nimpossível. O mesmo vale para as<n>corridas."
+            "text": "É verdade que os meus avós ficam\nmais<n>fortes a cada ano que passa.\nCom o<n>treinamento dedicado, nada é<n>\nimpossível. O mesmo vale para as<n>corridas."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "...Eu estou numa longa, longa<n>jornada.\nE devo continuar a seguir<n>em frente."
+            "text": "...Eu estou numa longa, longa jornada.\nE<n>devo continuar a seguir em frente."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "De jeito nenhum. Pelo contrário, eu<n>\nacredito que, se eu me considerar<n>uma\npor um instante que seja, não<n>poderei\nser considerada uma<n>verdadeira mestre."
+            "text": "De jeito nenhum. Pelo contrário, eu<n>\nacredito que, se eu me considerar uma<n>\npor um instante que seja, não poderei<n>\nser considerada uma verdadeira mestre."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "É exatamente <i>porque</i> sou<n>inexperiente que\nsou capaz de<n>continuar avançando... Esta\ntambém é<n>uma peça vital de sabedoria."
+            "text": "É exatamente <i>porque</i> sou inexperiente<n>que\nsou capaz de continuar<n>avançando... Esta\ntambém é uma peça<n>vital de sabedoria."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Resumindo... eu mesma ainda\npreciso<n>de um mentor sábio."
+            "text": "Resumindo... eu mesma ainda\npreciso de<n>um mentor sábio."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,14 +7,14 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ei, eu tenho uma ideia. Vamos\npara<n>uma fonte termal.",
+            "text": "Ei, eu tenho uma ideia.\nVamos para uma<n>fonte termal.",
             "choice_data_list": [
                 "...Uma fonte termal?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "É, uma fonte termal. Vamos, se<n>prepare.",
+            "text": "É, uma fonte termal. Vamos, se prepare.",
             "choice_data_list": [
                 "Calma aí, pelo menos me explica primeiro.",
                 "Calma aí, pelo menos me explica primeiro."
@@ -21,15 +22,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Eu só acho que este é o momento<n>\nperfeito para irmos tomar um\nbanho<n>relaxante e gostoso.",
+            "text": "Eu só acho que este é o momento<n>perfeito para\nirmos tomar um banho<n>relaxante e gostoso.",
             "choice_data_list": [
-                "Não foi o que eu quis dizer. Por que\nvocê quer que <i>eu</i> vá com você?",
-                "Não foi o que eu quis dizer. Por que\nvocê quer que <i>eu</i> vá com você?"
+                "Não foi o que eu quis dizer. Por\nque você quer que <i>eu</i> vá com você?",
+                "Não foi o que eu quis dizer. Por\nque você quer que <i>eu</i> vá com você?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Isso é fácil. Eu quero ir junto com<n>você."
+            "text": "Isso é fácil. Eu quero ir junto com você."
         },
         {
             "name": "Oguri Cap",
@@ -37,15 +38,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas agora que as coisas se<n>acalmaram um\npouco, eu quero te<n>levar a uma fonte termal."
+            "text": "Mas agora que as coisas se acalmaram<n>um\npouco, eu quero te levar a uma fonte<n>termal."
         },
         {
             "name": "Oguri Cap",
-            "text": "Fontes termais são as melhores.\nElas<n>acalmam o corpo e a alma. E o\nmais<n>importante, a sensação é ótima."
+            "text": "Fontes termais são as melhores. Elas<n>\nacalmam o corpo e a alma. E o mais<n>\nimportante, a sensação é ótima."
         },
         {
             "name": "Oguri Cap",
-            "text": "Eu quero experimentar\nesse conforto<n>com você..."
+            "text": "Eu quero experimentar esse conforto<n>com você..."
         },
         {
             "name": "Oguri Cap",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Fico feliz em ouvir isso.\nEntão está<n>decidido!",
+            "text": "Fico feliz em ouvir isso. Então está<n>decidido!",
             "choice_data_list": [
                 "Vamos usar aquele cupom então?",
                 "Vamos usar aquele cupom então?"
@@ -75,7 +76,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Um amigo, hein? Eu me pergunto<n>quem\ngostaria de me acompanhar em<n>uma fonte\ntermal. Quem convidar,<n>quem convidar?"
+            "text": "Um amigo, hein? Eu me pergunto quem<n>\ngostaria de me acompanhar em uma<n>fonte\ntermal. Quem convidar, quem<n>convidar?"
         },
         {
             "name": "Oguri Cap",
@@ -83,15 +84,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ah, é mesmo. Eu esqueci totalmente<n>\ndisso! Acho que deixar você<n>\nguardando foi a escolha certa."
+            "text": "Ah, é mesmo. Eu esqueci totalmente<n>disso! Acho\nque deixar você guardando<n>foi a escolha certa."
         },
         {
             "name": "Oguri Cap",
-            "text": "Afinal, você é a pessoa com\nquem eu<n>realmente queria ir\ncom, para começo<n>de conversa."
+            "text": "Afinal, você é a pessoa com quem eu<n>realmente\nqueria ir com, para começo<n>de conversa."
         },
         {
             "name": "Oguri Cap",
-            "text": "Tudo bem então! Vamos\npara um<n>banho relaxante!"
+            "text": "Tudo bem então! Vamos\npara um banho<n>relaxante!"
         },
         {
             "name": "Monólogo",
@@ -103,7 +104,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "A sensação da água quente na\nminha<n>pele estava perfeita. Esta\nfonte<n>termal foi tão relaxante..."
+            "text": "A sensação da água quente na\nminha<n>pele estava perfeita. Esta\nfonte termal<n>foi tão relaxante..."
         },
         {
             "name": "Oguri Cap",
@@ -138,7 +139,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "T-talvez eu estivesse... Mas, na<n>verdade,\ntem outra coisa pela qual eu<n>estava ansiosa."
+            "text": "T-talvez eu estivesse... Mas, na verdade,<n>\ntem outra coisa pela qual eu estava<n>ansiosa."
         },
         {
             "name": "Oguri Cap",
@@ -146,23 +147,23 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Uau! As estrelas estão realmente<n>lindas.\nElas são tão... incrivelmente<n>belas..."
+            "text": "Uau! As estrelas estão realmente lindas.<n>\nElas são tão... incrivelmente belas..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Veja só. Ah, acho que eu\nnem<n>precisava te falar, hehe."
+            "text": "Veja só. Ah, acho que eu\nnem precisava<n>te falar, hehe."
         },
         {
             "name": "Oguri Cap",
-            "text": "Ouvi dizer que as estrelas eram\nlindas<n>por aqui, então eu estava\nansiosa<n>para caminhar com você."
+            "text": "Ouvi dizer que as estrelas eram\nlindas<n>por aqui, então eu estava\nansiosa para<n>caminhar com você."
         },
         {
             "name": "Oguri Cap",
-            "text": "Estivemos tão focados em nossos<n>\nobjetivos que nem tivemos a\nchance<n>de olhar para o céu juntos."
+            "text": "Estivemos tão focados em nossos<n>\nobjetivos que nem tivemos a\nchance de<n>olhar para o céu juntos."
         },
         {
             "name": "Oguri Cap",
-            "text": "Ainda assim... É estranho. Mesmo<n>agora,\nestamos olhando na mesma<n>direção."
+            "text": "Ainda assim... É estranho. Mesmo agora,<n>\nestamos olhando na mesma direção."
         },
         {
             "name": "Oguri Cap",
@@ -182,7 +183,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Eu sou sempre um pouco lenta para<n>\nexpressar o que quero dizer, então<n>\nvocê se importa se levarmos o tempo<n>\nque for preciso nesta caminhada?",
+            "text": "Eu sou sempre um pouco lenta para<n>\nexpressar o que quero dizer, então\nvocê<n>se importa se levarmos o tempo\nque for<n>preciso nesta caminhada?",
             "choice_data_list": [
                 "Sem problema!",
                 "Sem problema!"
@@ -194,7 +195,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, Oguri Cap e eu<n>continuamos\nnosso passeio sob as<n>estrelas e conversamos\npor tanto<n>tempo quanto a noite permitiu."
+            "text": "Depois disso, Oguri Cap e eu<n>continuamos\nnosso passeio sob as<n>estrelas e conversamos\npor tanto tempo<n>quanto a noite permitiu."
         },
         {
             "name": "Monólogo",

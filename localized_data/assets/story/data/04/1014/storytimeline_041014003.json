@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -22,11 +23,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ugh, ¡no-no-no, assim não! Eu tenho<n>que me recuperar e voltar a treinar!"
+            "text": "Ugh, ¡no-no-no, assim não! Eu tenho<n>\nque me recuperar e voltar a treinar!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Com a minha máscara, eu sou<n>invencível! A mais forte, invicta,<n>corajosa e mais perfeita<n>Umamusume!"
+            "text": "Com a minha máscara, eu sou invencível!<n>A mais\nforte, invicta, corajosa e mais<n>perfeita Umamusume!"
         },
         {
             "name": "El Condor Pasa",
@@ -46,7 +47,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡¿T-T-T-T-T-T-Treinador?! Feche!<n>Seus olhos! Agora mesmo! Neste<n>exato instante! ¡Ya!"
+            "text": "¡¿T-T-T-T-T-T-Treinador?! Feche! Seus<n>olhos!\nAgora mesmo! Neste exato<n>instante! ¡Ya!"
         },
         {
             "name": "Monólogo",
@@ -58,11 +59,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Certo. Você já pode abri-los,<n>Treinador!"
+            "text": "Certo. Você já pode abri-los, Treinador!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ufa... Você não viu nada, certo? Afinal,<n>não havia nada para ver! ¿Certo?",
+            "text": "Ufa... Você não viu nada, certo? Afinal,<n>\nnão havia nada para ver! ¿Certo?",
             "choice_data_list": [
                 "Hã? Bem..."
             ]
@@ -81,11 +82,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Qué bueno! Fico feliz em ouvir isso!<n>A propósito, o que o traz aqui,<n>Treinador?"
+            "text": "¡Qué bueno! Fico feliz em ouvir isso! A<n>\npropósito, o que o traz aqui, Treinador?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Oh, será que você ouviu a minha voz<n>mais cedo? E agora veio aqui para<n>ver como eu estou?",
+            "text": "Oh, será que você ouviu a minha voz<n>mais cedo?\nE agora veio aqui para ver<n>como eu estou?",
             "choice_data_list": [
                 "Suas pernas estão bem? Deixe-me ver.",
                 "Suas pernas estão bem? Deixe-me ver."
@@ -93,51 +94,51 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ah — não, sério, elas estão bem! Tudo<n>¡bueno! ¡Gracias pela preocupação,<n>mas estou firme e forte!"
+            "text": "Ah — não, sério, elas estão bem! Tudo<n>¡bueno!\n¡Gracias pela preocupação,<n>mas estou firme e forte!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Mais importante, você veio correndo<n>para cá só porque ouviu meus gritos<n>de dor?"
+            "text": "Mais importante, você veio correndo<n>para\ncá só porque ouviu meus gritos de<n>dor?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Quanta paixão! Você está<n>transbordando uma paixão ardente!<n>Eu posso até derreter!"
+            "text": "Quanta paixão! Você está<n>transbordando\numa paixão ardente! Eu<n>posso até derreter!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ver você todo empolgado assim já<n>me faz sentir melhor!"
+            "text": "Ver você todo empolgado assim já me<n>faz sentir melhor!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Parece que a corredora mais forte do<n>mundo realmente precisa de um<n>parceiro fiel para suas aventuras!",
+            "text": "Parece que a corredora mais forte do<n>mundo realmente\nprecisa de um<n>parceiro fiel para suas aventuras!",
             "choice_data_list": [
-                "Então você realmente\npretende ser a mais forte\ndo mundo?",
-                "Então você realmente\npretende ser a mais forte\ndo mundo?"
+                "Então você realmente pretende ser a mais forte\ndo mundo?",
+                "Então você realmente pretende ser a mais forte\ndo mundo?"
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "Tch, tch, tch. Treinador, eu não estou<n><i>pretendendo...</i> Eu estou <i>provando</i> que<n>sou a mais forte do mundo!"
+            "text": "Tch, tch, tch. Treinador, eu não estou<n><i>pretendendo...</i>\nEu estou <i>provando</i> que<n>sou a mais forte do mundo!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Essa é a minha promessa para a<n>máscara do meu pai. Ele a passou<n>para mim, sabe."
+            "text": "Essa é a minha promessa para a máscara<n>\ndo meu pai. Ele a passou para mim,<n>sabe."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ele me disse: \"Esta é a máscara do<n>seu papai — a máscara do lutador<n>mascarado mais forte do mundo!<n>Quando você a colocar, será a mais<n>forte do mundo também, El!\""
+            "text": "Ele me disse: \"Esta é a máscara do seu<n>papai — a máscara\ndo lutador<n>mascarado mais forte do mundo!<n>Quando\nvocê a colocar, será a mais<n>forte do mundo também, El!\""
         },
         {
             "name": "El Condor Pasa",
-            "text": "Quando coloco a máscara, a El fraca<n>e covarde chorona desaparece."
+            "text": "Quando coloco a máscara, a El fraca e<n>covarde chorona desaparece."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Em seu lugar, El Condor Pasa — a<n>corredora mais corajosa, veloz e<n>forte do mundo — nasceu!"
+            "text": "Em seu lugar, El Condor Pasa — a<n>corredora\nmais corajosa, veloz e forte<n>do mundo — nasceu!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Eu jurei por esta máscara que um<n>dia eu me tornaria conhecida como a<n>corredora mais forte do mundo!"
+            "text": "Eu jurei por esta máscara que um dia eu<n>me tornaria\nconhecida como a corredora<n>mais forte do mundo!"
         },
         {
             "name": "El Condor Pasa",
@@ -153,19 +154,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao contrário de suas palavras, ela<n>parece estar com dor. Aqueles<n>programas de treinamento<n>consecutivos devem ter acabado com<n>o corpo dela..."
+            "text": "Ao contrário de suas palavras, ela<n>parece estar\ncom dor. Aqueles<n>programas de treinamento\nconsecutivos<n>devem ter acabado com o corpo dela..."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ah, é verdade! Hoje... pode não ser o<n>melhor dia, mas eu quero tentar o seu<n>programa de treinamento a seguir!"
+            "text": "Ah, é verdade! Hoje... pode não ser o<n>melhor dia, mas\neu quero tentar o seu<n>programa de treinamento a seguir!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Heheh, eu sei o que você está<n>pensando. Afinal, você é quem veio<n>me recrutar logo de cara."
+            "text": "Heheh, eu sei o que você está<n>pensando. Afinal,\nvocê é quem veio me<n>recrutar logo de cara."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Aposto que está começando a ficar<n>muuuito impaciente esperando sua<n>vez de me treinar, certo?",
+            "text": "Aposto que está começando a ficar<n>muuuito\nimpaciente esperando sua vez<n>de me treinar, certo?",
             "choice_data_list": [
                 "Bem, eu não diria isso...",
                 "Bem, eu não diria isso..."
@@ -173,7 +174,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Eu vou realizar esse seu desejo! Na<n>próxima vez, vamos nos encontrar na<n>pista! ¡Chao!"
+            "text": "Eu vou realizar esse seu desejo! Na<n>próxima\nvez, vamos nos encontrar na<n>pista! ¡Chao!"
         },
         {
             "name": "El Condor Pasa",
@@ -181,11 +182,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "...Eu ainda não consigo me igualar à<n>energia dela, mas por enquanto,<n>parece que sou o próximo na fila de<n>treinamento da El Condor Pasa."
+            "text": "...Eu ainda não consigo me igualar à<n>energia dela, mas por enquanto,\nparece<n>que sou o próximo na fila de<n>treinamento da El Condor Pasa."
         },
         {
             "name": "Monólogo",
-            "text": "Agora, que tipo de programa de<n>treinamento alguém que visa ser a<n>mais forte do mundo precisa? Vou<n>precisar de tempo para pensar bem<n>nisso..."
+            "text": "Agora, que tipo de programa de<n>treinamento alguém que visa ser a mais<n>\nforte do mundo precisa? Vou precisar<n>de tempo para pensar bem nisso..."
         }
     ]
 }

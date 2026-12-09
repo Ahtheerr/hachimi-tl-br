@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,14 +19,14 @@
         },
         {
             "name": "Air Groove",
-            "text": "Afinal, hoje dou mais um passo\npara<n>me tornar um modelo para as<n>\nUmamusume em todos os lugares.",
+            "text": "Afinal, hoje dou mais um passo\npara me<n>tornar um modelo para as\nUmamusume<n>em todos os lugares.",
             "choice_data_list": [
                 "Vamos vencer essa!"
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Isso nem precisa ser dito.\nMantenha<n>seus olhos na Imperatriz\ne<n>testemunhe minha vitória!"
+            "text": "Isso nem precisa ser dito. Mantenha seus<n>olhos\nna Imperatriz e testemunhe minha<n>vitória!"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Vodka parece estar sofrendo<n>\nbastante com o treino de hoje..."
+            "text": "Vodka parece estar sofrendo\nbastante<n>com o treino de hoje..."
         },
         {
             "name": "Vodka",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu tô falando sério que fiquei<n>esgotada\ncom <i>isso?</i> Como posso ser<n>tão patética?!",
+            "text": "Eu tô falando sério que fiquei esgotada<n>\ncom <i>isso?</i> Como posso ser tão patética?!",
             "choice_data_list": [
                 "Que tal uma pausa?",
                 "Que tal uma pausa?"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Vodka",
-            "text": "O quê?! Por que eu faria uma coisa<n>patética\ndessas?! Ainda tenho mais<n>em mim..."
+            "text": "O quê?! Por que eu faria uma coisa<n>patética\ndessas?! Ainda tenho mais em<n>mim..."
         },
         {
             "name": "Monólogo",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "...Ela parece <i>muito</i> cansada.<n>\nProvavelmente deveríamos pegar<n>mais\nleve com a quantidade de<n>corridas."
+            "text": "...Ela parece <i>muito</i> cansada.<n>\nProvavelmente deveríamos pegar mais<n>\nleve com a quantidade de corridas."
         }
     ]
 }

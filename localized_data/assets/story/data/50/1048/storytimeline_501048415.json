@@ -1,10 +1,11 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "O grande prêmio da primavera, a<n>Takarazuka\nKinen, atrai as melhores<n>corredoras,\ncada uma buscando algo<n>diferente."
         },
         {
-            "text": "Algumas querem provar que estão no<n>\ntopo de sua geração. Outras querem<n>\ndar o primeiro passo rumo ao<n>exterior."
+            "text": "Algumas querem provar que estão no<n>\ntopo de sua geração. Outras querem\ndar<n>o primeiro passo rumo ao exterior."
         },
         {
             "name": "Monólogo",
@@ -12,7 +13,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Essa determinação tão simplória<n>arranca\numa risada surpresa de<n>Nakayama Festa...\ne também acende<n>uma chama dentro dela."
+            "text": "Essa determinação tão simplória arranca<n>\numa risada surpresa de Nakayama<n>Festa...\ne também acende uma chama<n>dentro dela."
         }
     ]
 }

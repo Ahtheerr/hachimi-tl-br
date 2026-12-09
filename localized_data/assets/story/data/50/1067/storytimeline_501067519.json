@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Hm... O próximo trem é o expresso!<n>\nEsse deve me levar lá mais rápido!"
+            "text": "Hm... O próximo trem é o expresso!\nEsse<n>deve me levar lá mais rápido!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Nossa, estamos indo tão rápido...<n>\nEspere! Ahhh! Acabamos de\npassar<n>pela estação de novo!"
+            "text": "Nossa, estamos indo tão rápido...<n>Espere! Ahhh!\nAcabamos de passar pela<n>estação de novo!"
         },
         {
             "name": "Monólogo",
-            "text": "Satono Diamond volta de seu<n>compromisso\num tanto tarde e<n>encontra a líder do\ndormitório<n>bastante preocupada com ela."
+            "text": "Satono Diamond volta de seu<n>compromisso\num tanto tarde e encontra<n>a líder do\ndormitório bastante<n>preocupada com ela."
         }
     ]
 }

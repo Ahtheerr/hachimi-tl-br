@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Shinko Windy",
-            "text": "Oh, it's you! Heh, yesterday was<n>pretty fun!",
+            "text": "Oh, it's you! Heh, yesterday was pretty<n>fun!",
             "choice_data_list": [
                 "It seems you enjoyed your day off.",
                 "It seems you enjoyed your day off."
@@ -10,19 +11,19 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "You bet! I watched a movie where\nthe<n>bad guy was the star! He ran\nwild<n>and did whatever he wanted!"
+            "text": "You bet! I watched a movie where\nthe<n>bad guy was the star! He ran\nwild and<n>did whatever he wanted!"
         },
         {
             "name": "Shinko Windy",
-            "text": "He was swingin' around weapons,<n>kickin'\nthe butts of goody-good<n>heroes, and knockin'\nout anyone that<n>looked at him funny!"
+            "text": "He was swingin' around weapons, kickin'<n>the\nbutts of goody-good heroes, and<n>knockin'\nout anyone that looked at him<n>funny!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Watchin' it's given me all this<n>\nenergy! I'm ready to go wild!"
+            "text": "Watchin' it's given me all this\nenergy! I'm<n>ready to go wild!"
         },
         {
             "name": "Monologue",
-            "text": "It appears Shinko Windy made the<n>\nmost of her break and feels<n>revitalized!"
+            "text": "It appears Shinko Windy made the\nmost<n>of her break and feels revitalized!"
         }
     ]
 }

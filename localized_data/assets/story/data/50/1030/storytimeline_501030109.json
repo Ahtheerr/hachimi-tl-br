@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Com a Arima Kinen se aproximando,<n>\nRice Shower é convidada a\nparticipar<n>de uma entrevista coletiva."
+            "text": "Com a Arima Kinen se aproximando,<n>\nRice Shower é convidada a participar\nde<n>uma entrevista coletiva."
         },
         {
             "name": "Rice Shower",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Rice. Por favor, responda de forma<n>breve\ne objetiva. Também teremos<n>outra\nentrevista depois da sessão de<n>fotos."
+            "text": "Rice. Por favor, responda de forma<n>\nbreve e objetiva. Também teremos outra<n>\nentrevista depois da sessão de fotos."
         },
         {
             "name": "Mejiro McQueen",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Hehe... Mal posso esperar para ver<n>isso."
+            "text": "Hehe... Mal posso esperar para ver isso."
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, não... Todo mundo\nparece tão<n>assustador...",
+            "text": "Ah, não... Todo mundo parece tão<n>assustador...",
             "choice_data_list": [
                 "Ser a estrela dá trabalho, hein?",
                 "Ser a estrela dá trabalho, hein?"
@@ -54,7 +55,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com isso, a entrevista chega ao fim.<n>Para\nrecompensar Rice Shower e<n>ajudá-la a\nrelaxar, saímos para<n>passear pela cidade."
+            "text": "Com isso, a entrevista chega ao fim.<n>Para\nrecompensar Rice Shower e<n>ajudá-la a\nrelaxar, saímos para passear<n>pela cidade."
         },
         {
             "name": "Rice Shower",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Obrigada... Não acredito que me<n>\ncolocaram bem no meio daquelas<n>duas."
+            "text": "Obrigada... Não acredito que me<n>\ncolocaram bem no meio daquelas duas."
         },
         {
             "name": "Rice Shower",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Quer dizer, eu mesma mal consigo<n>acreditar.\nÉ como um milagre mágico<n>de Natal...",
+            "text": "Quer dizer, eu mesma mal consigo<n>acreditar.\nÉ como um milagre mágico de<n>Natal...",
             "choice_data_list": [
                 "Talvez seja o seu presente\ndo Papai Noel deste ano."
             ]
@@ -92,23 +93,23 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Foi graças a você que cheguei até<n>\naqui. Eu não teria conseguido<n>progredir\ntanto, como num milagre...<n>sem você."
+            "text": "Foi graças a você que cheguei até aqui.<n>\nEu não teria conseguido progredir<n>\ntanto, como num milagre... sem você."
         },
         {
             "name": "Rice Shower",
-            "text": "Ei, Maninho, que tipo de presente<n>você quer?"
+            "text": "Ei, Maninho, que tipo de presente você<n>quer?"
         },
         {
             "name": "Rice Shower",
-            "text": "Ei, Maninha, que tipo de presente<n>você quer?"
+            "text": "Ei, Maninha, que tipo de presente você<n>quer?"
         },
         {
             "name": "Rice Shower",
-            "text": "Você está sempre me\ndando<n>presentes, então..."
+            "text": "Você está sempre me dando presentes,<n>então..."
         },
         {
             "name": "Rice Shower",
-            "text": "Quero retribuir, mesmo que seja\ncom<n>uma coisinha simples.",
+            "text": "Quero retribuir, mesmo que\nseja com<n>uma coisinha simples.",
             "choice_data_list": [
                 "Quero ver você dando tudo de si.",
                 "Quero ver você dando tudo de si."
@@ -132,15 +133,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "...Está bem. Vou me esforçar ao<n>máximo."
+            "text": "...Está bem. Vou me esforçar ao máximo."
         },
         {
             "name": "Rice Shower",
-            "text": "Vou fazer você sorrir, e não só<n>\ndurante as festas! Vou deixar você<n>\nfeliz para todo o sempre, Maninho!"
+            "text": "Vou fazer você sorrir, e não só\ndurante<n>as festas! Vou deixar você\nfeliz para<n>todo o sempre, Maninho!"
         },
         {
             "name": "Rice Shower",
-            "text": "Vou fazer você sorrir, e não só<n>\ndurante as festas! Vou deixar você<n>\nfeliz para todo o sempre, Maninha!"
+            "text": "Vou fazer você sorrir, e não só\ndurante<n>as festas! Vou deixar você\nfeliz para<n>todo o sempre, Maninha!"
         },
         {
             "name": "Rice Shower",
@@ -159,26 +160,26 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Eu já ia me esforçar muito, mesmo<n>que\nvocê não tivesse me pedido!<n>Então..."
+            "text": "Eu já ia me esforçar muito, mesmo que<n>\nvocê não tivesse me pedido! Então..."
         },
         {
             "name": "Rice Shower",
-            "text": "Vou me esforçar mais do que nunca<n>\npara lhe dar o melhor presente de<n>\ntodos... O primeiro lugar na Arima<n>Kinen!"
+            "text": "Vou me esforçar mais do que nunca\npara<n>lhe dar o melhor presente de\ntodos... O<n>primeiro lugar na Arima Kinen!"
         },
         {
             "name": "Rice Shower",
-            "text": "Esse é um presente que só eu posso<n>lhe dar!",
+            "text": "Esse é um presente que só eu posso lhe<n>dar!",
             "choice_data_list": [
                 "...Obrigado."
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "De nada! Agora você tem mais um<n>\nmotivo para ficar na expectativa\npela<n>Arima Kinen deste ano!"
+            "text": "De nada! Agora você tem mais um<n>motivo para\nficar na expectativa pela<n>Arima Kinen deste ano!"
         },
         {
             "name": "Monólogo",
-            "text": "O que deveria ser uma oportunidade<n>\npara descansar acabou se tornando<n>\num passeio de fim de ano<n>revigorante."
+            "text": "O que deveria ser uma oportunidade<n>\npara descansar acabou se tornando\num<n>passeio de fim de ano revigorante."
         },
         {
             "name": "Rice Shower",
@@ -190,19 +191,19 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Quando chegar a Arima Kinen, vou<n>fazer\nvocê feliz, assim como todo<n>mundo!"
+            "text": "Quando chegar a Arima Kinen, vou fazer<n>\nvocê feliz, assim como todo mundo!"
         },
         {
             "name": "Rice Shower",
-            "text": "Quando chegar a Arima Kinen, vou<n>fazer\nvocê feliz, assim como todo<n>mundo!"
+            "text": "Quando chegar a Arima Kinen, vou fazer<n>\nvocê feliz, assim como todo mundo!"
         },
         {
             "name": "Monólogo",
-            "text": "Depois de declarar isso, Rice Shower<n>\nsai saltitando, cheia de energia."
+            "text": "Depois de declarar isso, Rice Shower\nsai<n>saltitando, cheia de energia."
         },
         {
             "name": "Monólogo",
-            "text": "Ela está muito mais determinada<n>agora\ndo que quando nos<n>conhecemos.\nParece que, desta vez,<n>sou eu\nquem vai precisar correr atrás<n>dela."
+            "text": "Ela está muito mais determinada agora<n>do que\nquando nos conhecemos. Parece<n>que, desta\nvez, sou eu quem vai precisar<n>correr atrás dela."
         }
     ]
 }

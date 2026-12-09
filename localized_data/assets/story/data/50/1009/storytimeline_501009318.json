@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Multidão",
@@ -26,14 +27,14 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "A seguir é meu show. Mesmo\neu<n>ainda estando acabada...",
+            "text": "A seguir é meu show. Mesmo\neu ainda<n>estando acabada...",
             "choice_data_list": [
                 "Mas todo mundo está esperando você."
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hehe, acho que é verdade.\nEu roubei<n>os holofotes hoje."
+            "text": "Hehe, acho que é verdade.\nEu roubei os<n>holofotes hoje."
         },
         {
             "name": "Daiwa Scarlet",
@@ -41,18 +42,18 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Quando digo que vou ser a número<n>um,\nestou mirando muito mais alto<n>que isso."
+            "text": "Quando digo que vou ser a número um,<n>\nestou mirando muito mais alto que isso."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mesmo quando o outono acabar, o<n>inverno\npassar e eu sair das<n>Clássicas para o meu\nano<n>sênior—meus sentimentos nunca vão<n>mudar.",
+            "text": "Mesmo quando o outono acabar, o<n>inverno\npassar e eu sair das Clássicas<n>para o meu ano\nsênior—meus<n>sentimentos nunca vão mudar.",
             "color_text_info_list": [
                 "ano sênior"
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "No Osaka Hai da próxima primavera,<n>\na primeira corrida G1 sênior de média<n>\ndistância... eu vou brilhar mais que<n>todas.",
+            "text": "No Osaka Hai da próxima primavera,\na<n>primeira corrida G1 sênior de média<n>\ndistância... eu vou brilhar mais que<n>todas.",
             "choice_data_list": [
                 "Acho que esse é um objetivo maravilhoso.",
                 "Acho que esse é um objetivo maravilhoso."
@@ -63,11 +64,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hehe. Bem, falar é mais fácil que<n>fazer. Mas\neu <i>vou</i> transformar meus<n>sonhos em realidade!"
+            "text": "Hehe. Bem, falar é mais fácil que fazer.<n>Mas\neu <i>vou</i> transformar meus sonhos em<n>realidade!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Falando nisso, você gravou minha<n>\nperformance de hoje? Quero<n>\nanalisá-la assim que voltarmos."
+            "text": "Falando nisso, você gravou minha<n>performance\nde hoje? Quero analisá-la<n>assim que voltarmos."
         },
         {
             "name": "Vodka",
@@ -79,7 +80,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu não posso correr, beleza, mas<n>posso sair."
+            "text": "Eu não posso correr, beleza, mas posso<n>sair."
         },
         {
             "name": "Vodka",
@@ -91,15 +92,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Cara, foi uma zona! Você tava toda<n>tipo\n<i>\"Huff, puff...</i> Não aguento<n>maaaais!\""
+            "text": "Cara, foi uma zona! Você tava toda tipo<n>\n<i>\"Huff, puff...</i> Não aguento maaaais!\""
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Com li-<i>cen</i>ça?! Eu não estava!\nVocê<n>está imaginando coisas!"
+            "text": "Com li-<i>cen</i>ça?! Eu não estava!\nVocê está<n>imaginando coisas!"
         },
         {
             "name": "Equipe",
-            "text": "Daiwa Scarlet? Com licença, mas o<n>show\njá está quase pronto para<n>começar..."
+            "text": "Daiwa Scarlet? Com licença, mas o show<n>\njá está quase pronto para começar..."
         },
         {
             "name": "Daiwa Scarlet",
@@ -107,7 +108,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hmph. Anda logo e dá o fora!\nEste é<n>o <i>meu</i> camarim, sabia!"
+            "text": "Hmph. Anda logo e dá o fora!\nEste é o<n><i>meu</i> camarim, sabia!"
         },
         {
             "name": "Vodka",
@@ -119,7 +120,7 @@
         },
         {
             "name": "Vodka",
-            "text": "O que eu tô fazendo? Vim até aqui e<n>\nnem consegui dizer. Cara, que<n>ridícula..."
+            "text": "O que eu tô fazendo? Vim até aqui e<n>\nnem consegui dizer. Cara, que ridícula..."
         },
         {
             "name": "Vodka",
@@ -130,11 +131,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Augh! Droga, você tava\naqui esse<n>tempo todo?!"
+            "text": "Augh! Droga, você tava aqui esse tempo<n>todo?!"
         },
         {
             "name": "Vodka",
-            "text": "Aaaah! Droga! Tô fora daqui! E é<n>melhor\nnão contar pra ela o que eu<n>disse!"
+            "text": "Aaaah! Droga! Tô fora daqui! E é melhor<n>\nnão contar pra ela o que eu disse!"
         },
         {
             "name": "Monólogo",
@@ -142,7 +143,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Decido guardar segredo\nsobre o que<n>ela disse."
+            "text": "Decido guardar segredo sobre o que ela<n>disse."
         }
     ]
 }

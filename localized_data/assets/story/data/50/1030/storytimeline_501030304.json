@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mas ainda cometi muitos erros.\nA<n>Rice precisa se esforçar mais!"
+            "text": "Mas ainda cometi muitos erros.\nA Rice<n>precisa se esforçar mais!"
         },
         {
             "name": "Repórter A",
-            "text": "Senhorita Bourbon! Senhorita<n>Bourbon!"
+            "text": "Senhorita Bourbon! Senhorita Bourbon!"
         },
         {
             "name": "Mihono Bourbon",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Repórter A",
-            "text": "Conseguimos ver um pouco do<n>Foguete\nAuburn em ação agora há<n>pouco!",
+            "text": "Conseguimos ver um pouco do Foguete<n>\nAuburn em ação agora há pouco!",
             "color_text_info_list": [
                 "Auburn Rocket"
             ]
@@ -44,7 +45,7 @@
         },
         {
             "name": "Repórter A",
-            "text": "Ah, e-espera! Só mais uma pergunta!<n>Por\nfavor, me deixe fazer só uma<n>pergunta!"
+            "text": "Ah, e-espera! Só mais uma pergunta! Por<n>\nfavor, me deixe fazer só uma pergunta!"
         },
         {
             "name": "Repórter A",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Meus dados determinam que\ntais<n>coisas são desnecessárias."
+            "text": "Meus dados determinam que\ntais coisas<n>são desnecessárias."
         },
         {
             "name": "Mihono Bourbon",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ela é forte <i>e</i> confiante. Dá para<n>\nperceber que segue o próprio<n>caminho...",
+            "text": "Ela é forte <i>e</i> confiante. Dá para<n>\nperceber que segue o próprio caminho...",
             "choice_data_list": [
                 "Parece que você vai ter\nmuito trabalho pela frente.",
                 "Parece que você vai ter\nmuito trabalho pela frente."
@@ -88,7 +89,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Tríplice Coroa é composta por três<n>\ncorridas clássicas: a Satsuki Sho,\na<n>Derby Japonesa e a Kikuka Sho.",
+            "text": "A Tríplice Coroa é composta por\ntrês<n>corridas clássicas: a Satsuki Sho,\na<n>Derby Japonesa e a Kikuka Sho.",
             "color_text_info_list": [
                 "Satsuki Sho",
                 "Derby Japonesa",
@@ -97,11 +98,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A próxima Satsuki Sho é uma corrida<n>\nde 2.000 metros na grama. Como<n>\nfundista, Rice Shower precisa de uma<n>\ndistância um pouco maior para<n>vencer."
+            "text": "A próxima Satsuki Sho é uma corrida\nde<n>2.000 metros na grama. Como\nfundista,<n>Rice Shower precisa de uma\ndistância<n>um pouco maior para vencer."
         },
         {
             "name": "Monólogo",
-            "text": "Para termos nossa primeira chance<n>\nreal de derrotar Mihono Bourbon...",
+            "text": "Para termos nossa primeira chance\nreal<n>de derrotar Mihono Bourbon...",
             "choice_data_list": [
                 "Devemos participar da Derby Japonesa."
             ]
@@ -120,7 +121,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Rice Shower e eu decidimos<n>começar\nos preparativos para a<n>Derby Japonesa."
+            "text": "E assim, Rice Shower e eu decidimos<n>começar\nos preparativos para a Derby<n>Japonesa."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
-            "text": "<i>Suspiro...</i> Estou me\nsentindo meio...<n>estranha...",
+            "text": "<i>Suspiro...</i> Estou me sentindo meio...<n>estranha...",
             "choice_data_list": [
                 "Creek, você não parece estar muito bem..."
             ]
@@ -17,11 +18,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Ah, mas não é culpa sua!<n>Provavelmente andei\nme esforçando<n>um pouquinho além da conta."
+            "text": "Ah, mas não é culpa sua! Provavelmente<n>andei\nme esforçando um pouquinho<n>além da conta."
         },
         {
             "name": "Monólogo",
-            "text": "Embora Super Creek esteja\nsorrindo,<n>está muito claro que há algo\nerrado.<n>Devo fazer alguns ajustes\nno<n>calendário de corridas dela."
+            "text": "Embora Super Creek esteja sorrindo,<n>está\nmuito claro que há algo errado.<n>Devo fazer\nalguns ajustes no calendário<n>de corridas dela."
         }
     ]
 }

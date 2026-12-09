@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sua corrida reflete a ansiedade em<n>seu\ncoração. Ao ver a condição dela,<n>decido...",
+            "text": "Sua corrida reflete a ansiedade em seu<n>\ncoração. Ao ver a condição dela,<n>decido...",
             "choice_data_list": [
                 "Inscrevê-la no Japanese Oaks.",
                 "Inscrevê-la no Derby Japonês."
@@ -14,11 +15,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Decido me manter no caminho\nque<n>Daiwa Scarlet escolheu e me<n>\npreparar para o Japanese Oaks,<n>\nmirando a conquista da turnê da<n>Tiara."
+            "text": "Decido me manter no caminho que<n>Daiwa\nScarlet escolheu e me preparar<n>para o Japanese\nOaks, mirando a<n>conquista da turnê da Tiara."
         },
         {
             "name": "Monólogo",
-            "text": "Preparo-me para inscrevê-la no<n>Derby\nJaponês, onde ela enfrentará<n>Vodka.",
+            "text": "Preparo-me para inscrevê-la no Derby<n>\nJaponês, onde ela enfrentará Vodka.",
             "color_text_info_list": [
                 "Japanese Derby"
             ]

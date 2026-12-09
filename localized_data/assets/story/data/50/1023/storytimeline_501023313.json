@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Locutor",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas a próxima quem leva sou eu.<n>Até mais."
+            "text": "Mas a próxima quem leva sou eu. Até<n>mais."
         },
         {
             "name": "Narita Taishin",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "É ridículo falarem que você é \"tão<n>poderosa\nquanto\" a Brian. É óbvio<n>que você é.\nEsse povo esqueceu<n>quem você é?"
+            "text": "É ridículo falarem que você é \"tão<n>\npoderosa quanto\" a Brian. É óbvio que<n>\nvocê é. Esse povo esqueceu quem você<n>é?"
         },
         {
             "name": "Biwa Hayahide",
@@ -44,20 +45,20 @@
             "text": "Obrigada. Eu também acho. Consegui<n>\ndar o meu máximo na pista hoje."
         },
         {
-            "text": "Ao ver a Biwa Hayahide sorrindo<n>com orgulho,\numa ponta de frustração<n>toma conta de mim.",
+            "text": "Ao ver a Biwa Hayahide sorrindo com<n>orgulho,\numa ponta de frustração toma<n>conta de mim.",
             "choice_data_list": [
                 "(Se ao menos soubéssemos desde o\ncomeço que a corrida seria em Hanshin...)"
             ]
         },
         {
-            "text": "Talvez ela tivesse conseguido<n>\napresentar um desempenho\nainda<n>melhor. Quem sabe ela até..."
+            "text": "Talvez ela tivesse conseguido<n>apresentar um\ndesempenho ainda<n>melhor. Quem sabe ela até..."
         },
         {
             "name": "Locutor",
-            "text": "Isso é inacreditável, senhoras e<n>senhores!\nNarita Brian não só venceu<n>a prova, como\ntambém estabeleceu<n>um novo recorde!"
+            "text": "Isso é inacreditável, senhoras e<n>senhores!\nNarita Brian não só venceu a<n>prova, como\ntambém estabeleceu um<n>novo recorde!"
         },
         {
-            "text": "Quem sabe ela até\ntivesse batido o<n>recorde..."
+            "text": "Quem sabe ela até tivesse batido o<n>recorde..."
         },
         {
             "name": "Biwa Hayahide",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Hehe. Certamente é importante nunca<n>\nse acomodar. E eu concordo:<n>também\nnão estou plenamente<n>satisfeita\ncom o meu desempenho de<n>hoje."
+            "text": "Hehe. Certamente é importante nunca<n>\nse acomodar. E eu concordo: também<n>\nnão estou plenamente satisfeita\ncom o<n>meu desempenho de hoje."
         },
         {
             "name": "Biwa Hayahide",
@@ -81,13 +82,13 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "É por isso que quero me colocar à<n>\nprova no Takarazuka Kinen a seguir.",
+            "text": "É por isso que quero me colocar à\nprova<n>no Takarazuka Kinen a seguir.",
             "color_text_info_list": [
                 "Takarazuka Kinen"
             ]
         },
         {
-            "text": "O Takarazuka Kinen... Apenas as<n>melhores\ne mais populares<n>Umamusume são\nconvidadas para<n>disputá-lo. Além disso...",
+            "text": "O Takarazuka Kinen... Apenas as<n>melhores\ne mais populares Umamusume<n>são\nconvidadas para disputá-lo. Além<n>disso...",
             "choice_data_list": [
                 "O Takarazuka Kinen também é em Hanshin, né?",
                 "O Takarazuka Kinen também é em Hanshin, né?"
@@ -99,7 +100,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Você ainda está remoendo a<n>mudança de local?",
+            "text": "Você ainda está remoendo a mudança<n>de local?",
             "choice_data_list": [
                 "Um pouco..."
             ]
@@ -110,13 +111,13 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Vamos apenas focar na próxima<n>\ncorrida. Primeiro, devemos levantar<n>\nquem são as minhas prováveis<n>\nadversárias no Takarazuka Kinen..."
+            "text": "Vamos apenas focar na próxima corrida.<n>\nPrimeiro, devemos levantar quem são as<n>minhas\nprováveis adversárias no<n>Takarazuka Kinen..."
         },
         {
             "text": "Faço o possível para deixar minhas<n>\npreocupações de lado e viro a chave<n>para\ncomeçar os preparativos para o<n>Takarazuka\nKinen junto com a Biwa<n>Hayahide."
         },
         {
-            "text": "Desta vez, vou garantir que ela<n>consiga\ncorrer com todo o seu<n>potencial!"
+            "text": "Desta vez, vou garantir que ela consiga<n>\ncorrer com todo o seu potencial!"
         }
     ]
 }

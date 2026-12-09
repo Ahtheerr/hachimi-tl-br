@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, Matikanefukukitaru<n>\naparece com um pedido bem difícil."
+            "text": "Certo dia, Matikanefukukitaru\naparece<n>com um pedido bem difícil."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Hmmm... Você aprovaria se eu<n>simplesmente\ndesistisse de estudar<n>para esta prova?",
+            "text": "Hmmm... Você aprovaria se eu<n>simplesmente\ndesistisse de estudar para<n>esta prova?",
             "choice_data_list": [
                 "De jeito nenhum."
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eu imaginava. Tudo bem. Eu só<n>queria tentar."
+            "text": "Eu imaginava. Tudo bem. Eu só queria<n>tentar."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "<i>Suspiro...</i> Então não tem outro\njeito,<n>né? Acho que chegou a hora\nde<n>liberar meu verdadeiro poder.\nOu<n>melhor... meu <i>poder espiritual</i>!"
+            "text": "<i>Suspiro...</i> Então não tem outro jeito, né?<n>Acho\nque chegou a hora de liberar meu<n>verdadeiro\npoder. Ou melhor... meu<n><i>poder espiritual</i>!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -25,15 +26,15 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "E então, Treinador?! O que achou?<n>\nMeu poder é tão grande que as<n>\ncerejeiras já estão todas floridas..."
+            "text": "E então, Treinador?! O que achou?\nMeu<n>poder é tão grande que as\ncerejeiras já<n>estão todas floridas..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Espera, o quê?! Cerejeiras?!\nCadê o<n>Treinador?!"
+            "text": "Espera, o quê?! Cerejeiras?! Cadê o<n>Treinador?!"
         },
         {
             "name": "???",
-            "text": "Fico feliz que tenha\nconseguido<n>chegar, Fukukitaru."
+            "text": "Fico feliz que tenha\nconseguido chegar,<n>Fukukitaru."
         },
         {
             "name": "Matikanefukukitaru",
@@ -45,11 +46,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Shiraoki?! Hã... O que\nestá<n>acontecendo aqui?"
+            "text": "Shiraoki?! Hã... O que está acontecendo<n>aqui?"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Espera! Aonde você vai?! P-por<n>\nfavor, espere um instante!"
+            "text": "Espera! Aonde você vai?! P-por\nfavor,<n>espere um instante!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Uuugh... Era de se esperar que a<n>\ngrande Shiraoki fosse tão rápida!<n>\nMas tem algo diferente em mim..."
+            "text": "Uuugh... Era de se esperar que a\ngrande<n>Shiraoki fosse tão rápida!\nMas tem algo<n>diferente em mim..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ufa... Correr ao lado da\nShiraoki... É<n>um sonho realizado!"
+            "text": "Ufa... Correr ao lado da\nShiraoki... É um<n>sonho realizado!"
         },
         {
             "name": "Shiraoki (?)",
-            "text": "Hehe. Guarde essa sensação.<n>Mesmo\ndepois de acordar, nunca a<n>esqueça..."
+            "text": "Hehe. Guarde essa sensação. Mesmo<n>\ndepois de acordar, nunca a esqueça..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "...Treinador... Acho que\nfinalmente<n>despertei.",
+            "text": "...Treinador... Acho que finalmente<n>despertei.",
             "choice_data_list": [
                 "Bom dia, Flor do dia."
             ]
@@ -84,7 +85,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não tenho certeza do que ela quis<n>\ndizer, mas sua corrida realmente<n>\nparece estar melhorando!"
+            "text": "Não tenho certeza do que ela quis dizer,<n>mas\nsua corrida realmente parece estar<n>melhorando!"
         }
     ]
 }

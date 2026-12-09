@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -31,7 +32,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Claro! Aposto que a Rice vai\nse<n>divertir ainda mais assim!"
+            "text": "Claro! Aposto que a Rice vai\nse divertir<n>ainda mais assim!"
         },
         {
             "name": "Rice Shower",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Uau! Olha só quantas sobremesas<n>\ndeliciosas! Tem tantos tipos<n>diferentes!\nÉ incrível! Tipo, incrível<n>demaaaais!"
+            "text": "Uau! Olha só quantas sobremesas<n>\ndeliciosas! Tem tantos tipos diferentes!<n>\nÉ incrível! Tipo, incrível demaaaais!"
         },
         {
             "name": "Rice Shower",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Vamos, Rice, partiuuu! Não\naguento<n>mais esperar!"
+            "text": "Vamos, Rice, partiuuu!\nNão aguento<n>mais esperar!"
         },
         {
             "name": "Rice Shower",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower volta com mais que o<n>dobro\nda quantidade que Haru Urara<n>pegou!"
+            "text": "Rice Shower volta com mais que o dobro<n>\nda quantidade que Haru Urara pegou!"
         },
         {
             "name": "Haru Urara",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Você acha? É-é demais? É demais,<n>\nnão é? Isso não faz bem à saúde.",
+            "text": "Você acha? É-é demais? É demais,\nnão<n>é? Isso não faz bem à saúde.",
             "choice_data_list": [
                 "Depois a gente queima tudo\ncorrendo! É só combustível pro corpo!",
                 "Acho que também vou me servir!",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Você acha? É-é demais? É demais,<n>\nnão é? Isso não faz bem à saúde.",
+            "text": "Você acha? É-é demais? É demais,\nnão<n>é? Isso não faz bem à saúde.",
             "choice_data_list": [
                 "Depois a gente queima tudo\ncorrendo! É só combustível pro corpo!",
                 "Acho que também vou me servir!",
@@ -119,7 +120,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "É esse o espírito! Hora de <i>destruir</i><n>\nesses bolos de cenoura! Vamos<n>comer!"
+            "text": "É esse o espírito! Hora de <i>destruir</i>\nesses<n>bolos de cenoura! Vamos comer!"
         },
         {
             "name": "Rice Shower",
@@ -139,11 +140,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sem querer ficar para trás, encho<n>\nmeu prato com quase a mesma<n>\nquantidade que Rice Shower."
+            "text": "Sem querer ficar para trás, encho meu<n>prato com\nquase a mesma quantidade<n>que Rice Shower."
         },
         {
             "name": "Haru Urara",
-            "text": "Uau, seu treinador está em outro<n>nível!"
+            "text": "Uau, seu treinador está em outro nível!"
         },
         {
             "name": "Haru Urara",
@@ -155,7 +156,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe. Já nem dá mais pra ver a<n>mesa."
+            "text": "Hehe. Já nem dá mais pra ver a mesa."
         },
         {
             "name": "Haru Urara",
@@ -186,7 +187,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "E agora... estou de\nbarriga cheia... e<n>acabada.",
+            "text": "E agora... estou de barriga cheia... e<n>acabada.",
             "choice_data_list": [
                 "Também estou...",
                 "Também estou..."
@@ -194,7 +195,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto Haru Urara está tão<n>\nempanturrada que mal consegue se<n>mexer,\nRice Shower apenas sorri,<n>toda feliz."
+            "text": "Enquanto Haru Urara está tão<n>\nempanturrada que mal consegue se<n>mexer,\nRice Shower apenas sorri, toda<n>feliz."
         }
     ]
 }

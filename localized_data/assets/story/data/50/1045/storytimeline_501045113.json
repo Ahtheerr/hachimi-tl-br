@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Criança",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Vou te dar uma coisa muito\nespecial!<n>♪ Aqui, estenda as mãos."
+            "text": "Vou te dar uma coisa muito\nespecial! ♪<n>Aqui, estenda as mãos."
         },
         {
             "name": "Super Creek",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Treinador, vamos acelerar\no ritmo...<n><i>Pant, huff...</i>",
+            "text": "Treinador, vamos acelerar o ritmo...<n><i>Pant, huff...</i>",
             "choice_data_list": [
                 "Você está bem?"
             ]
@@ -40,7 +41,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Estou me sentindo ótima agora.<n>Espero\ncontinuar assim e passar pela<n>Sumire\nStakes a caminho das<n>Clássicas.",
+            "text": "Estou me sentindo ótima agora.\nEspero<n>continuar assim e passar pela\nSumire<n>Stakes a caminho das Clássicas.",
             "choice_data_list": [
                 "Posso te perguntar uma coisa?"
             ]
@@ -81,7 +82,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Minha família administra uma creche,<n>\ne eu cuidava das crianças com<n>\nfrequência junto da minha mãe."
+            "text": "Minha família administra uma\ncreche, e<n>eu cuidava das crianças\ncom frequência<n>junto da minha mãe."
         },
         {
             "name": "Super Creek",
@@ -89,18 +90,18 @@
         },
         {
             "name": "Super Creek",
-            "text": "As crianças tímidas pediam apenas<n>\num. As gulosas pediam vários."
+            "text": "As crianças tímidas pediam apenas\num.<n>As gulosas pediam vários."
         },
         {
             "name": "Super Creek",
-            "text": "Cada uma dava uma resposta<n>diferente, mas\nhavia uma coisa que<n>todas tinham em comum.",
+            "text": "Cada uma dava uma resposta diferente,<n>mas\nhavia uma coisa que todas tinham<n>em comum.",
             "choice_data_list": [
                 "O que era?"
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Bem... todas sorriam quando<n>recebiam doces."
+            "text": "Bem... todas sorriam quando recebiam<n>doces."
         },
         {
             "name": "Super Creek",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Às vezes, penso comigo mesma que<n>\nos sorrisos são o que mais importa."
+            "text": "Às vezes, penso comigo mesma que\nos<n>sorrisos são o que mais importa."
         },
         {
             "name": "Super Creek",
@@ -116,30 +117,30 @@
         },
         {
             "name": "Super Creek",
-            "text": "Mas, enquanto estiverem sorrindo,<n>nada\ndisso importa! Desde que eu<n>consiga\nfazê-las sorrir, qualquer<n>pessoa pode\nser feliz, pelo menos<n>naquele momento."
+            "text": "Mas, enquanto estiverem sorrindo, nada<n>\ndisso importa! Desde que eu consiga<n>\nfazê-las sorrir, qualquer pessoa pode\nser<n>feliz, pelo menos naquele momento."
         },
         {
             "name": "Super Creek",
-            "text": "Não posso ser a mãe de todo mundo,<n>nem posso\ntirar a tristeza do coração<n>delas. Mas..."
+            "text": "Não posso ser a mãe de todo mundo,<n>nem\nposso tirar a tristeza do coração<n>delas. Mas..."
         },
         {
             "name": "Super Creek",
-            "text": "Se eu puder criar sequer um<n>momento\nfeliz na vida delas, mesmo<n>que seja só\npor um instante, farei o<n>que for preciso."
+            "text": "Se eu puder criar sequer um momento<n>\nfeliz na vida delas, mesmo que seja só<n>\npor um instante, farei o que for preciso."
         },
         {
             "name": "Super Creek",
-            "text": "É por isso que consigo dar o meu<n>\nmáximo, por mais difícil que seja\n—<n>para ver as pessoas sorrirem.",
+            "text": "É por isso que consigo dar o meu<n>\nmáximo, por mais difícil que seja\n— para<n>ver as pessoas sorrirem.",
             "choice_data_list": [
                 "Eu não fazia ideia."
             ]
         },
         {
             "name": "Super Creek",
-            "text": "É, por isso quero que você\nseja<n>sincero comigo."
+            "text": "É, por isso quero que você seja sincero<n>comigo."
         },
         {
             "name": "Super Creek",
-            "text": "Se uma criança não recebe a<n>quantidade\nde doces que quer, ela<n>não vai sorrir."
+            "text": "Se uma criança não recebe a quantidade<n>\nde doces que quer, ela não vai sorrir."
         },
         {
             "name": "Super Creek",
@@ -147,21 +148,21 @@
         },
         {
             "name": "Super Creek",
-            "text": "Diga sinceramente quantos seriam<n>\nnecessários para fazer você sorrir. ♪<n>\nTenho certeza de que você quer<n>alguns!",
+            "text": "Diga sinceramente quantos seriam<n>\nnecessários para fazer você sorrir. ♪<n>\nTenho certeza de que você quer alguns!",
             "choice_data_list": [
                 "...Um?"
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Hmm, só um? Gosto de crianças<n>atenciosas,\nmas sinto que você está<n>se contendo...",
+            "text": "Hmm, só um? Gosto de crianças<n>atenciosas,\nmas sinto que você está se<n>contendo...",
             "choice_data_list": [
                 "...Então acho que dois?"
             ]
         },
         {
             "name": "Super Creek",
-            "text": "É essa a quantidade que você\nquer?<n>Um por mês, em abril e\nmaio, seria<n>mesmo suficiente?"
+            "text": "É essa a quantidade que você quer? Um<n>por\nmês, em abril e maio, seria mesmo<n>suficiente?"
         },
         {
             "name": "Monólogo",
@@ -169,11 +170,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma ideia me ocorre. Será que ela<n>está\nfalando não de doces, mas de<n>corridas?"
+            "text": "Uma ideia me ocorre. Será que ela está<n>\nfalando não de doces, mas de corridas?"
         },
         {
             "name": "Super Creek",
-            "text": "Diga quantos você realmente,<n>\n<i>realmente</i> quer. Vamos.",
+            "text": "Diga quantos você realmente,\n<i>realmente</i><n>quer. Vamos.",
             "choice_data_list": [
                 "Três!"
             ]
@@ -184,15 +185,15 @@
         },
         {
             "name": "Super Creek",
-            "text": "Eu sinto o mesmo. A Tia Creek<n>\ntambém quer te dar três."
+            "text": "Eu sinto o mesmo. A Tia Creek\ntambém<n>quer te dar três."
         },
         {
             "name": "Super Creek",
-            "text": "Ah, é mesmo. Eu não sou a “Tia<n>\nCreek” aqui! Por um instante, achei<n>\nque estivesse de volta à creche."
+            "text": "Ah, é mesmo. Eu não sou a “Tia\nCreek”<n>aqui! Por um instante, achei\nque<n>estivesse de volta à creche."
         },
         {
             "name": "Super Creek",
-            "text": "Desculpa! Você é meu Treinador,\nnão<n>uma das crianças."
+            "text": "Desculpa! Você é meu\nTreinador, não<n>uma das crianças."
         },
         {
             "name": "Monólogo",
@@ -200,7 +201,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Muito bem, então. Prometi três doces<n>a você."
+            "text": "Muito bem, então. Prometi três doces a<n>você."
         },
         {
             "name": "Super Creek",
@@ -216,7 +217,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek vai embora e volta\nem<n>direção à academia. O que\nserá que<n>ela está aprontando?"
+            "text": "Super Creek vai embora e volta em<n>direção à\nacademia. O que será que ela<n>está aprontando?"
         },
         {
             "name": "Super Creek",
@@ -224,7 +225,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Preciso ficar mais forte para dar os<n>\ntrês doces ao Treinador. A Satsuki<n>\nSho, o Derby e a Kikuka Sho..."
+            "text": "Preciso ficar mais forte para dar os\ntrês<n>doces ao Treinador. A Satsuki\nSho, o<n>Derby e a Kikuka Sho..."
         },
         {
             "name": "Super Creek",
@@ -232,7 +233,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Eu quero ver... não, eu <i>preciso</i>\nver<n>isso neste outono. Eu\n<i>vou</i> fazer o<n>Treinador sorrir!"
+            "text": "Eu quero ver... não, eu <i>preciso</i> ver isso<n>neste\noutono. Eu <i>vou</i> fazer o Treinador<n>sorrir!"
         },
         {
             "name": "Super Creek",

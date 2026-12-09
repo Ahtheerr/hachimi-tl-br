@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, while I'm taking\na walk<n>along the river..."
+            "text": "One day, while I'm taking\na walk along<n>the river..."
         },
         {
             "name": "???",
@@ -14,11 +15,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Who flies across the turf at light<n>\nspeed?! El Condor Pasaaaa!"
+            "text": "Who flies across the turf at light\nspeed?!<n>El Condor Pasaaaa!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "I chase the wind and then\nleave it in<n>the dust! This is the\nspectacular<n>velocity of a champion!",
+            "text": "I chase the wind and then leave it in the<n>dust!\nThis is the spectacular velocity of a<n>champion!",
             "choice_data_list": [
                 "Are you training?"
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "I'm always fortifying myself so\nthat I<n>can take on any challenger!",
+            "text": "I'm always fortifying myself so\nthat I can<n>take on any challenger!",
             "choice_data_list": [
                 "You're a hard worker.",
                 "You're a hard worker."
@@ -60,18 +61,18 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "I don't seem to have twisted<n>anything,\nbut my shoes are now<n>ruined."
+            "text": "I don't seem to have twisted anything,<n>\nbut my shoes are now ruined."
         },
         {
             "name": "El Condor Pasa",
-            "text": "<i>Gasp!</i> Could this be Grass's\nwrath?!<n>I'm innocent, I swear!",
+            "text": "<i>Gasp!</i> Could this be Grass's\nwrath?! I'm<n>innocent, I swear!",
             "choice_data_list": [
                 "I doubt that would be the reason..."
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "I know. It's just a joke I like\nto<n>make, since I trip quite often."
+            "text": "I know. It's just a joke I like to\nmake,<n>since I trip quite often."
         },
         {
             "name": "El Condor Pasa",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "El Condor Pasa leads me to an<n>inconspicuous\nspot behind the<n>academy building."
+            "text": "El Condor Pasa leads me to an<n>inconspicuous\nspot behind the academy<n>building."
         },
         {
             "name": "El Condor Pasa",
@@ -97,15 +98,15 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "This is where I lay to rest all the<n>\nshoes that have accompanied me<n>\nthrough my historic training routines."
+            "text": "This is where I lay to rest all the\nshoes<n>that have accompanied me\nthrough my<n>historic training routines."
         },
         {
             "name": "El Condor Pasa",
-            "text": "That's right! This shrine<n>commemorates\nall the brave<n>luchadores of times past!"
+            "text": "That's right! This shrine commemorates<n>\nall the brave luchadores of times past!"
         },
         {
             "name": "Monólogo",
-            "text": "Tucked away in this hidden corner\nof<n>the academy grounds is her\nbox filled<n>to the brim with shoes.",
+            "text": "Tucked away in this hidden corner\nof the<n>academy grounds is her\nbox filled to the<n>brim with shoes.",
             "choice_data_list": [
                 "They're all worn out and torn..."
             ]
@@ -120,19 +121,19 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Thank you very much. I will never<n>\nforget the way you supported my<n>feet."
+            "text": "Thank you very much. I will never\nforget<n>the way you supported my feet."
         },
         {
             "name": "El Condor Pasa",
-            "text": "During days of sunshine and\ndays of<n>rain. On turf, dirt... and\nthrough all the<n>four seasons."
+            "text": "During days of sunshine and days of<n>rain. On\nturf, dirt... and through all the<n>four seasons."
         },
         {
             "name": "El Condor Pasa",
-            "text": "We went through so much together.<n>\nAnd you taught me many new<n>lessons."
+            "text": "We went through so much together.\nAnd<n>you taught me many new lessons."
         },
         {
             "name": "El Condor Pasa",
-            "text": "And although your time here has<n>\nended, my journey continues\non. So<n>please, watch over me.",
+            "text": "And although your time here has ended,<n>my\njourney continues on. So please,<n>watch over me.",
             "choice_data_list": [
                 "I want to say a prayer too.",
                 "I want to say a prayer too."
@@ -144,15 +145,15 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "My history is filled with countless<n>\nshoes—heroes that have\ntread this<n>path alongside me."
+            "text": "My history is filled with countless<n>shoes—heroes\nthat have tread this path<n>alongside me."
         },
         {
             "name": "El Condor Pasa",
-            "text": "I'm going to spread my wings and<n>show the\nworld that I'm the strongest<n>Umamusume ever!"
+            "text": "I'm going to spread my wings and show<n>the\nworld that I'm the strongest<n>Umamusume ever!"
         },
         {
             "name": "Monólogo",
-            "text": "Every time El Condor Pasa is about<n>to\ntwist an ankle, her shoes are there<n>to\nprotect her. But more than that,<n>they\nform an integral part of her<n>running."
+            "text": "Every time El Condor Pasa is about to<n>\ntwist an ankle, her shoes are there to<n>\nprotect her. But more than that, they<n>\nform an integral part of her running."
         }
     ]
 }

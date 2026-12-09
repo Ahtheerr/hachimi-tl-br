@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Todos os anos, esta corrida tem dez<n>ou\nmais corredoras! O que está<n>acontecendo?!"
+            "text": "Todos os anos, esta corrida tem dez ou<n>\nmais corredoras! O que está<n>acontecendo?!"
         },
         {
             "name": "Maruzensky",
-            "text": "Antes de hoje, se você me dissesse<n>que\nsó haveria cinco pessoas nesta<n>corrida,\neu teria achado que estava<n>maluco..."
+            "text": "Antes de hoje, se você me dissesse que<n>\nsó haveria cinco pessoas nesta corrida,<n>\neu teria achado que estava maluco..."
         },
         {
             "name": "Maruzensky",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O motivo de tantas Umamusume<n>\nestarem evitando esta corrida<n>\nprovavelmente é porque ela está<n>aqui...",
+            "text": "O motivo de tantas Umamusume<n>\nestarem evitando esta corrida<n>\nprovavelmente é porque ela está aqui...",
             "choice_data_list": [
                 "Vamos focar apenas em você dar o seu melhor."
             ]

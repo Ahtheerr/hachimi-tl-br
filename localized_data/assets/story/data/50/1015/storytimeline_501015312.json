@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Caster",
-            "text": "Que reviravolta! Meisho\nDoto<n>derrotou T.M. Opera O!"
+            "text": "Que reviravolta! Meisho\nDoto derrotou<n>T.M. Opera O!"
         },
         {
             "name": "Caster",
-            "text": "A Umamusume que floresceu<n>\ntardiamente despertou seu potencial<n>\ne se consagrou vencedora!"
+            "text": "A Umamusume que floresceu<n>\ntardiamente despertou seu\npotencial e<n>se consagrou vencedora!"
         },
         {
             "name": "T.M. Opera O",
@@ -14,7 +15,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Cinderela cravou sua lâmina\nnas<n>costas deste príncipe."
+            "text": "Cinderela cravou sua lâmina\nnas costas<n>deste príncipe."
         },
         {
             "text": "<i>Estocada!</i>"
@@ -33,7 +34,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Haaah ha ha! Não se preocupe,\nDoto.<n>O príncipe pode ter sido\nabatido, mas<n><i>eu</i> sou a Soberana."
+            "text": "Haaah ha ha! Não se preocupe, Doto. O<n>príncipe\npode ter sido abatido, mas <i>eu</i><n>sou a Soberana."
         },
         {
             "name": "T.M. Opera O",
@@ -41,21 +42,21 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "A causa do fracasso de hoje está<n>clara\ncomo o dia. Não é mesmo,<n>Treinador?",
+            "text": "A causa do fracasso de hoje está clara<n>\ncomo o dia. Não é mesmo, Treinador?",
             "choice_data_list": [
                 "É...",
                 "É..."
             ]
         },
         {
-            "text": "Elas olham ao redor e veem as<n>\noutras corredoras encarando\nOpera O<n>com malícia nos olhos."
+            "text": "Elas olham ao redor e veem as outras<n>corredoras\nencarando Opera O com<n>malícia nos olhos."
         },
         {
-            "text": "O número de corredoras que foram<n>atrás\ndela está longe de ser normal.<n>Ser o\nalvo de todas é uma provação e<n>tanto."
+            "text": "O número de corredoras que foram atrás<n>\ndela está longe de ser normal. Ser o\nalvo<n>de todas é uma provação e tanto."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Você consegue ver o fardo que<n>carrego?\nNão tem nada a ver com<n>você, Doto."
+            "text": "Você consegue ver o fardo que carrego?<n>\nNão tem nada a ver com você, Doto."
         },
         {
             "name": "T.M. Opera O",
@@ -67,11 +68,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Para mostrar suas verdadeiras\ncores.<n>Até agora, nós duas\nmantivemos uma<n>relação amigável."
+            "text": "Para mostrar suas verdadeiras cores. Até<n>agora,\nnós duas mantivemos uma<n>relação amigável."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Mas depois desta vitória, não é sua<n>intenção\ndeclarar-se minha<n>adversária eterna?"
+            "text": "Mas depois desta vitória, não é sua<n>intenção\ndeclarar-se minha adversária<n>eterna?"
         },
         {
             "name": "T.M. Opera O",
@@ -79,7 +80,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Mas esse respeito também traz<n>consigo\ncerta distância. Não serei<n>mais tão\ncordial com você. Seria<n>indelicado tratar\nalguém do seu<n>calibre dessa maneira."
+            "text": "Mas esse respeito também traz consigo<n>\ncerta distância. Não serei mais tão<n>\ncordial com você. Seria indelicado tratar<n>\nalguém do seu calibre dessa maneira."
         },
         {
             "name": "T.M. Opera O",
@@ -91,11 +92,11 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "Eu sempre quis correr em\nigualdade<n>com você, mas..."
+            "text": "Eu sempre quis correr em\nigualdade com<n>você, mas..."
         },
         {
             "name": "Meisho Doto",
-            "text": "Isso significa que... não\npodemos ser<n>amigas?"
+            "text": "Isso significa que... não podemos ser<n>amigas?"
         },
         {
             "name": "Meisho Doto",
@@ -103,15 +104,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Hmm, parece que seu coração\nainda<n>não está decidido. Muito bem."
+            "text": "Hmm, parece que seu coração ainda\nnão<n>está decidido. Muito bem."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ouça bem, Doto. Já declarei que<n>\nestou movendo minhas peças\nno<n>tabuleiro rumo à Japan Cup."
+            "text": "Ouça bem, Doto. Já declarei que\nestou<n>movendo minhas peças\nno tabuleiro<n>rumo à Japan Cup."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Você tem até lá para decidir se<n>deseja ou\nnão se tornar minha<n>adversária eterna."
+            "text": "Você tem até lá para decidir se deseja<n>ou\nnão se tornar minha adversária<n>eterna."
         },
         {
             "name": "T.M. Opera O",
@@ -126,7 +127,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Não consigo correr como a Soberana<n>\nenquanto sou tão intensamente<n>atacada pelas\noutras. Mas como<n>resolver esse problema..."
+            "text": "Não consigo correr como a Soberana<n>\nenquanto sou tão intensamente atacada<n>pelas\noutras. Mas como resolver esse<n>problema..."
         },
         {
             "name": "T.M. Opera O",
@@ -134,7 +135,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Repetidas vezes, serei forçada a<n>\nromper o exército de revolucionárias<n>\nque entoa A Marselhesa.",
+            "text": "Repetidas vezes, serei forçada a\nromper<n>o exército de revolucionárias\nque entoa<n>A Marselhesa.",
             "choice_data_list": [
                 "Mas isso não vai impedi-la.",
                 "Mas isso não vai impedi-la."
@@ -146,21 +147,21 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Como Soberana, preciso\nsuperar<n>essas barreiras."
+            "text": "Como Soberana, preciso superar essas<n>barreiras."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Temos até o outono para refletir<n>sobre essas\ndificuldades. Juntando<n>nossas cabeças,\nencontraremos uma<n>solução, Treinador."
+            "text": "Temos até o outono para refletir sobre<n>essas\ndificuldades. Juntando nossas<n>cabeças,\nencontraremos uma solução,<n>Treinador."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Chegarei à Japan Cup com toda a<n>majestade\ndigna de uma soberana<n>desta nação!"
+            "text": "Chegarei à Japan Cup com toda a<n>majestade\ndigna de uma soberana desta<n>nação!"
         },
         {
-            "text": "Parece que o ataque contra a<n>\nSoberana que Grass Wonder\npreviu<n>se tornou uma ameaça real."
+            "text": "Parece que o ataque contra a\nSoberana<n>que Grass Wonder\npreviu se tornou uma<n>ameaça real."
         },
         {
-            "text": "Preciso encontrar uma maneira de<n>\najudá-la a superar isso e estabelecer<n>\nos alicerces de sua dinastia."
+            "text": "Preciso encontrar uma maneira de<n>\najudá-la a superar isso e estabelecer\nos<n>alicerces de sua dinastia."
         }
     ]
 }

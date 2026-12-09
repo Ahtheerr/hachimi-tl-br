@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -17,13 +18,13 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu me divirto correndo, e fico super<n>\nfeliz quando venço e me elogiam..."
+            "text": "Eu me divirto correndo, e fico super\nfeliz<n>quando venço e me elogiam..."
         },
         {
-            "text": "Mas eu simplesmente não consigo<n>parar\nde suspirar. O que tem de<n>errado comigo?"
+            "text": "Mas eu simplesmente não consigo parar<n>\nde suspirar. O que tem de errado<n>comigo?"
         },
         {
-            "text": "Provavelmente é por causa de muitas<n>\ncorridas seguidas. Devo reconsiderar<n>\no calendário de corridas dela."
+            "text": "Provavelmente é por causa de muitas<n>\ncorridas seguidas. Devo reconsiderar\no<n>calendário de corridas dela."
         }
     ]
 }

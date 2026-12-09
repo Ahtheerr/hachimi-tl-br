@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -17,20 +18,20 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Então eu realmente me esforcei pra<n>correr\no mais rápido que eu<n>conseguia até o fim!",
+            "text": "Então eu realmente me esforcei pra<n>correr\no mais rápido que eu conseguia<n>até o fim!",
             "choice_data_list": [
                 "Esse é o espírito!",
-                "Seria bom responder a esses\naplausos com uma vitória, no entanto.",
-                "Seria bom responder a esses\naplausos com uma vitória, no entanto."
+                "Seria bom responder a esses aplausos\ncom uma vitória, no entanto.",
+                "Seria bom responder a esses aplausos\ncom uma vitória, no entanto."
             ]
         },
         {
             "name": "Haru Urara",
-            "text": "Então eu realmente me esforcei pra<n>correr\no mais rápido que eu<n>conseguia até o fim!",
+            "text": "Então eu realmente me esforcei pra<n>correr\no mais rápido que eu conseguia<n>até o fim!",
             "choice_data_list": [
                 "Esse é o espírito!",
-                "Seria bom responder a esses\naplausos com uma vitória, no entanto.",
-                "Seria bom responder a esses\naplausos com uma vitória, no entanto."
+                "Seria bom responder a esses aplausos\ncom uma vitória, no entanto.",
+                "Seria bom responder a esses aplausos\ncom uma vitória, no entanto."
             ]
         },
         {
@@ -38,7 +39,7 @@
             "text": "Hihi... você tá me deixando coradinha."
         },
         {
-            "text": "Só espera pra ver! Da próxima vez eu<n>\nvou passar voando por todas elas!"
+            "text": "Só espera pra ver! Da próxima vez\neu<n>vou passar voando por todas elas!"
         },
         {
             "name": "Haru Urara",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Vamos nos esforçar mais, Treinador!<n>\nNós nunca vamos desistir!"
+            "text": "Vamos nos esforçar mais, Treinador!\nNós<n>nunca vamos desistir!"
         }
     ]
 }

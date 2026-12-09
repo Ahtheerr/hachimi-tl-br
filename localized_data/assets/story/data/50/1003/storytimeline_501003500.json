@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
             "text": "Certo dia, depois da aula..."
         },
         {
-            "text": "Hehehe! ♪ Ei, Treinador,\nvem aqui<n>rapidinho. ♪",
+            "text": "Hehehe! ♪ Ei, Treinador, vem aqui<n>rapidinho. ♪",
             "choice_data_list": [
                 "O que foi isso, assim do nada?",
                 "O que foi isso, assim do nada?"
@@ -16,7 +17,7 @@
             "text": "Oh? Interessado no que eu tenho\npra<n>dizer? Hehe, claro que tá! ♪"
         },
         {
-            "text": "Entããão, bem quando eu tava<n>passando\npela sala do conselho<n>estudantil..."
+            "text": "Entããão, bem quando eu tava passando<n>\npela sala do conselho estudantil..."
         },
         {
             "name": "Air Groove",
@@ -24,7 +25,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Consigo perceber que ela identificou<n>\nseus pontos fortes, estudou-os e<n>usou\nisso para refinar sua forma de<n>correr."
+            "text": "Consigo perceber que ela identificou<n>\nseus pontos fortes, estudou-os e usou<n>\nisso para refinar sua forma de correr."
         },
         {
             "name": "Symboli Rudolf",
@@ -36,7 +37,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "...E foi isso que eu ouvi\nelas dizendo!<n>Hehehe!",
+            "text": "...E foi isso que eu ouvi elas dizendo!<n>Hehehe!",
             "choice_data_list": [
                 "Que ótimo!",
                 "Que ótimo!"
@@ -51,11 +52,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu te encarrego de aumentar ainda<n>\nmais meus muitos pontos fortes! ♪"
+            "text": "Eu te encarrego de aumentar ainda\nmais<n>meus muitos pontos fortes! ♪"
         },
         {
             "name": "Tokai Teio",
-            "text": "Hehe. Se alguém consegue dar\nconta<n>do recado, é você! Tô errada?"
+            "text": "Hehe. Se alguém consegue dar\nconta do<n>recado, é você! Tô errada?"
         }
     ]
 }

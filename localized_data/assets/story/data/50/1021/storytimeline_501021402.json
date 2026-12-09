@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Do nada, Tamamo Cross recebe<n>\nnotícias devastadoras da família...\nSua<n>mãe passou mal e desmaiou."
+            "text": "Do nada, Tamamo Cross recebe\nnotícias<n>devastadoras da família...\nSua mãe<n>passou mal e desmaiou."
         },
         {
             "name": "Monólogo",
-            "text": "Apesar de não ser nada fatal, a<n>notícia\nabala sua concentração,<n>fazendo com\nque ela se envolva num<n>acidente\ndurante a próxima corrida de<n>treino."
+            "text": "Apesar de não ser nada fatal, a notícia<n>\nabala sua concentração, fazendo\ncom<n>que ela se envolva num acidente<n>\ndurante a próxima corrida de treino."
         },
         {
             "name": "Monólogo",
-            "text": "Embora saia da colisão apenas com<n>\nhematomas, ela desenvolve um medo<n>\nde correr em pelotões de alta<n>velocidade.",
+            "text": "Embora saia da colisão apenas com<n>\nhematomas, ela desenvolve um medo de<n>\ncorrer em pelotões de alta velocidade.",
             "color_text_info_list": [
                 "fear"
             ]

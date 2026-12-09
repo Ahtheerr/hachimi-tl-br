@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Fan A",
-            "text": "Air Groove is totally going to win\nthe<n>Osaka Hai! She's on a whole<n>\ndifferent level from the other racers!"
+            "text": "Air Groove is totally going to win\nthe<n>Osaka Hai! She's on a whole\ndifferent<n>level from the other racers!"
         },
         {
             "name": "Fan B",
@@ -18,19 +19,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Have you had a good look at the<n>stands?\nThey're filled with Air<n>Groove's fans.\nHer popularity is<n>nothing to sneeze at."
+            "text": "Have you had a good look at the<n>stands?\nThey're filled with Air Groove's<n>fans.\nHer popularity is nothing to sneeze<n>at."
         },
         {
             "name": "Mejiro Dober",
-            "text": "But well, that's just reality. I'm still a<n>\nlong way from the legacy I'm aiming<n>for."
+            "text": "But well, that's just reality. I'm still a<n>\nlong way from the legacy I'm aiming for."
         },
         {
             "name": "Mejiro Dober",
-            "text": "And that's exactly why I'm\ngoing to<n>chase after Air Groove\nwith all I have<n>in this race!"
+            "text": "And that's exactly why I'm going to<n>chase\nafter Air Groove with all I have in<n>this race!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "I have to do everything I can, even if<n>it's\nonly to get a little closer to my<n>ideal!",
+            "text": "I have to do everything I can, even if it's<n>\nonly to get a little closer to my ideal!",
             "choice_data_list": [
                 "Save some of that energy for the race.",
                 "Save some of that energy for the race."
@@ -38,15 +39,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "...I know. It's not like I can keep pace<n>\nwith Air Groove with enthusiasm<n>alone."
+            "text": "...I know. It's not like I can keep pace<n>\nwith Air Groove with enthusiasm alone."
         },
         {
             "name": "Mejiro Dober",
-            "text": "You're right. It's not like I can keep<n>pace\nwith Air Groove with<n>enthusiasm alone."
-        },
-        {
-            "name": "Mejiro Dober",
-            "text": "Anyway, I'm off."
+            "text": "You're right. It's not like I can keep pace<n>\nwith Air Groove with enthusiasm alone."
         },
         {
             "name": "Mejiro Dober",
@@ -54,11 +51,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Air Groove... I look forward\nto racing<n>you today!"
+            "text": "Anyway, I'm off."
+        },
+        {
+            "name": "Mejiro Dober",
+            "text": "Air Groove... I look forward to racing<n>you today!"
         },
         {
             "name": "Air Groove",
-            "text": "I'm expecting nothing but\nyour best<n>performance, Dober."
+            "text": "I'm expecting nothing but your\nbest<n>performance, Dober."
         },
         {
             "name": "Mejiro Dober",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(I have to keep up with her. I\ncan't let<n>Air Groove down!)"
+            "text": "(I have to keep up with her.\nI can't let<n>Air Groove down!)"
         }
     ]
 }

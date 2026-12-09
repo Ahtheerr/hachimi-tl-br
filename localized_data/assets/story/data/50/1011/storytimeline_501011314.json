@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "The Arima Kinen is over. Everyone<n>\ngave it their all in what turned\nout to<n>be a turbulent race."
+            "text": "The Arima Kinen is over. Everyone gave<n>it their\nall in what turned out to be a<n>turbulent race."
         },
         {
             "name": "Monólogo",
-            "text": "But only one could rise above the<n>rest.\nOne incomparable racer who no<n>longer\nstood in the shadow of any<n>other..."
+            "text": "But only one could rise above the rest.<n>\nOne incomparable racer who no longer<n>\nstood in the shadow of any other..."
         },
         {
             "name": "Grass Wonder",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I did it. I've returned as\nthe first place<n>finisher.",
+            "text": "I did it. I've returned as the first place<n>finisher.",
             "choice_data_list": [
                 "Yes, you have!"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Please, Trainer. You're\nfar too easy to<n>impress."
+            "text": "Please, Trainer. You're far too easy to<n>impress."
         },
         {
             "name": "Grass Wonder",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "There's much more climbing yet to<n>do!"
+            "text": "There's much more climbing yet to do!"
         },
         {
             "name": "Special Week",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Special Week",
-            "text": "I-I... really, really—I wanted\nto win...<n>you know? <i>Sniffle...</i>"
+            "text": "I-I... really, really—I wanted\nto win... you<n>know? <i>Sniffle...</i>"
         },
         {
             "name": "Grass Wonder",
@@ -57,15 +58,15 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Thank you for not holding\nback<n>against me, Spe."
+            "text": "Thank you for not holding back against<n>me, Spe."
         },
         {
             "name": "Grass Wonder",
-            "text": "Because I faced you today, I\ncan<n>keep pressing forward."
+            "text": "Because I faced you today,\nI can keep<n>pressing forward."
         },
         {
             "name": "Grass Wonder",
-            "text": "So... when our paths cross again,<n>\nlet's compete one more time."
+            "text": "So... when our paths cross again,\nlet's<n>compete one more time."
         },
         {
             "name": "Special Week",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "But it's no use... I don't think I can<n>\nwait that long to race these two!"
+            "text": "But it's no use... I don't think I can\nwait<n>that long to race these two!"
         },
         {
             "name": "Maruzensky",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Cause seriously, this is what I've<n>\nbeen waiting for so, sooo long."
+            "text": "Cause seriously, this is what I've\nbeen<n>waiting for so, sooo long."
         },
         {
             "name": "Maruzensky",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I'm still too clumsy and weak\nto say<n>I've reached the top."
+            "text": "I'm still too clumsy and weak\nto say I've<n>reached the top."
         },
         {
             "name": "Grass Wonder",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I think I'll give myself a pat on the<n>back.",
+            "text": "I think I'll give myself a pat on the back.",
             "choice_data_list": [
                 "I've got tons of praise to give you!",
                 "I've got tons of praise to give you!"
@@ -124,7 +125,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Just for today, let me\nbask in the<n>compliments. ♪"
+            "text": "Just for today, let me bask\nin the<n>compliments. ♪"
         }
     ]
 }

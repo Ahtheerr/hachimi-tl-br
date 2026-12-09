@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "No caminho de volta, ela se abre um<n>pouco\nsobre seus sentimentos e<n>seus objetivos."
+            "text": "No caminho de volta, ela se abre um<n>pouco\nsobre seus sentimentos e seus<n>objetivos."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que o fardo que ela vinha<n>\ncarregando ficou um pouco mais leve.<n>A\npartir deste ponto, ela evita se<n>esgotar."
+            "text": "Parece que o fardo que ela vinha<n>\ncarregando ficou um pouco mais leve. A<n>\npartir deste ponto, ela evita se esgotar."
         }
     ]
 }

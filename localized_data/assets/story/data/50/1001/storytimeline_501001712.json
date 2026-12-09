@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Special Week falta ao treino. Já é<n>noite\nquando finalmente consigo falar<n>com ela."
+            "text": "Special Week falta ao treino. Já é noite<n>\nquando finalmente consigo falar com<n>ela."
         },
         {
             "name": "Special Week",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Special Week",
-            "text": "É que a Suzuka tinha uma corrida<n>hoje,\ne eu queria muito ver ela correr,<n>então...",
+            "text": "É que a Suzuka tinha uma corrida hoje,\ne<n>eu queria muito ver ela correr, então...",
             "choice_data_list": [
                 "Bom, suponho que assistir uma\ncorrida também ajuda a aprender."
             ]
@@ -25,11 +26,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Percebi que o método Fugitiva dela é<n>\nalgo que ninguém mais consegue<n>imitar."
+            "text": "Percebi que o método Fugitiva dela é<n>\nalgo que ninguém mais consegue imitar."
         },
         {
             "name": "Monólogo",
-            "text": "Não consigo deixar de me perguntar<n>se\nela realmente aprendeu alguma<n>coisa\nse o método não pode ser<n>imitado."
+            "text": "Não consigo deixar de me perguntar se<n>\nela realmente aprendeu alguma coisa\nse<n>o método não pode ser imitado."
         }
     ]
 }

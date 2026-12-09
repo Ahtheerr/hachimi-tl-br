@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "<chrname> não consegue<n>superar\nas melhores das melhores<n>na SWBC."
+            "text": "<chrname> não consegue<n>superar\nas melhores das melhores na<n>SWBC."
         },
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas nossa jornada ainda não<n>\nacabou. Falta um último desafio."
+            "text": "Mas nossa jornada ainda não\nacabou.<n>Falta um último desafio."
         },
         {
             "name": "Monólogo",
-            "text": "No Grandmasters, <chrname><n>\nvai encarar as Três Deusas e<n>descobrir\nse de fato chegou ao topo<n>das corridas."
+            "text": "No Grandmasters, <chrname><n>\nvai encarar as Três Deusas e descobrir\nse<n>de fato chegou ao topo das corridas."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Matikanefukukitaru",
@@ -10,22 +11,22 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Isso não pode estar certo. Deve<n>\nhaver algum engano. Quer dizer,\nisso<n>não pode estar acontecendo\nde<n>verdade. Eu tenho um destino..."
+            "text": "Isso não pode estar certo. Deve haver<n>algum\nengano. Quer dizer, isso não<n>pode estar\nacontecendo de verdade. Eu<n>tenho um destino..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "O que está acontecendo, Treinador?<n>\nEu ainda devo estar sonhando. Isso<n>\ntudo é só um pesadelo horrível, <i>não<n>é?!</i>",
+            "text": "O que está acontecendo, Treinador?\nEu<n>ainda devo estar sonhando. Isso\ntudo é<n>só um pesadelo horrível, <i>não é?!</i>",
             "choice_data_list": [
                 "É real."
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Não pode ser real! Eu achei que\ntinha<n>renascido... Isso significa\nque eu não<n>mudei nem um pouco..."
+            "text": "Não pode ser real! Eu achei que\ntinha<n>renascido... Isso significa que\neu não<n>mudei nem um pouco..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Para onde foi a minha sorte?! Ela<n>entrou\nem hibernação ou coisa<n>parecida?!"
+            "text": "Para onde foi a minha sorte?! Ela entrou<n>\nem hibernação ou coisa parecida?!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -41,11 +42,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma preocupada Suzuka tenta<n>confortá-la,\nmas eu a impeço<n>gentilmente, sentindo\nque aquele não<n>é o momento certo.<n>\nMatikanefukukitaru continua<n>chorando."
+            "text": "Uma preocupada Suzuka tenta<n>confortá-la,\nmas eu a impeço<n>gentilmente, sentindo\nque aquele não é<n>o momento certo.\nMatikanefukukitaru<n>continua chorando."
         },
         {
             "name": "Monólogo",
-            "text": "Eu digo a ela que nosso próximo<n>objetivo\né o Takarazuka Kinen. Ela<n>não responde.",
+            "text": "Eu digo a ela que nosso próximo<n>objetivo\né o Takarazuka Kinen. Ela não<n>responde.",
             "color_text_info_list": [
                 "Takarazuka Kinen"
             ]

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Dou uma caminhada com Oguri Cap<n>\ndurante o intervalo do almoço, mas<n>ela\nnão parece estar com muita<n>disposição."
+            "text": "Dou uma caminhada com Oguri Cap<n>\ndurante o intervalo do almoço, mas ela<n>\nnão parece estar com muita disposição."
         },
         {
             "name": "Oguri Cap",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Desculpa... Ultimamente, não importa<n>\no quanto eu durma ou coma, parece<n>\nque tô sempre sem energia..."
+            "text": "Desculpa... Ultimamente, não\nimporta o<n>quanto eu durma ou coma,\nparece que<n>tô sempre sem energia..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Talvez eu precise comer mais...<n><i>Suspiro...</i>"
+            "text": "Talvez eu precise comer mais... <i>Suspiro...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Todas aquelas corridas seguidas<n>devem ter\ncobrado seu preço. Acho<n>melhor ajustar o\ncalendário dela pra<n>evitar mais problemas."
+            "text": "Todas aquelas corridas seguidas devem<n>ter\ncobrado seu preço. Acho melhor<n>ajustar o\ncalendário dela pra evitar mais<n>problemas."
         }
     ]
 }

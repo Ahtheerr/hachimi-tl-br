@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Air Groove",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Como Imperatriz, meu desejo\né<n>sempre buscar esse padrão.",
+            "text": "Como Imperatriz, meu desejo\né sempre<n>buscar esse padrão.",
             "choice_data_list": [
                 "Você foi incrível!",
                 "Você foi incrível!",
@@ -16,7 +17,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Como Imperatriz, meu desejo\né<n>sempre buscar esse padrão.",
+            "text": "Como Imperatriz, meu desejo\né sempre<n>buscar esse padrão.",
             "choice_data_list": [
                 "Você foi incrível!",
                 "Você foi incrível!",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Grah! Pare de sorrir assim! Pare<n>agora!"
+            "text": "Grah! Pare de sorrir assim! Pare agora!"
         },
         {
             "name": "Air Groove",
@@ -64,11 +65,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Muito bem — vou colocá-lo de volta<n>em forma!"
+            "text": "Muito bem — vou colocá-lo de volta em<n>forma!"
         },
         {
             "name": "Monólogo",
-            "text": "Eu aguento mais um dos sermões\nde<n>Air Groove, mas ela parece alegre<n>\nmesmo enquanto me repreende."
+            "text": "Eu aguento mais um dos sermões de\nAir<n>Groove, mas ela parece alegre\nmesmo<n>enquanto me repreende."
         }
     ]
 }

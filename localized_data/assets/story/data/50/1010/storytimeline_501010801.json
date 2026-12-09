@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, quando estamos\nde folga<n>dos treinos..."
+            "text": "Certo dia, quando estamos\nde folga dos<n>treinos..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "E aí, Trainer! Dá pra pedir um dia<n><i>melhor</i>\npra fazer uma trilha? Nem uma<n>nuvem no céu!",
+            "text": "E aí, Trainer! Dá pra pedir um dia <i>melhor</i><n>pra\nfazer uma trilha? Nem uma nuvem<n>no céu!",
             "choice_data_list": [
                 "Mal posso esperar!",
                 "Mal posso esperar!"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Eu também! ♪ Planejei o percurso<n>\ncom base nas trilhas que costumava<n>\nfazer com a minha família! Vai ser<n>\ncomo uma viagem pelas lembranças!"
+            "text": "Eu também! ♪ Planejei o percurso com<n>base nas\ntrilhas que costumava fazer<n>com a minha família!\nVai ser como uma<n>viagem pelas lembranças!"
         },
         {
             "name": "Taiki Shuttle",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ufa! Acredita que já chegamos à<n>metade\ndo caminho?! As montanhas<n>do Japão\nsão tão fofinhas e<n>pequenininhas\ncomparadas às lá de<n>casa. ♪"
+            "text": "Ufa! Acredita que já chegamos à metade<n>\ndo caminho?! As montanhas do Japão<n>\nsão tão fofinhas e pequenininhas<n>\ncomparadas às lá de casa. ♪"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Tudo bem, Trainer?! Você tá<n>\nrespirando com muita dificuldade!",
+            "text": "Tudo bem, Trainer?! Você tá\nrespirando<n>com muita dificuldade!",
             "choice_data_list": [
                 "Eu... estou... bem..."
             ]
@@ -41,14 +42,14 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ufa... Consegui te segurar bem a<n>\ntempo! Imagina se você saísse<n>\nrolando montanha abaixo.",
+            "text": "Ufa... Consegui te segurar bem a tempo!<n>Imagina\nse você saísse rolando<n>montanha abaixo.",
             "choice_data_list": [
                 "Você salvou minha vida."
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hehe! Parece que hoje os papéis\nse<n>inverteram! Que bom que tive\na<n>chance de te ajudar dessa vez!"
+            "text": "Hehe! Parece que hoje os papéis\nse<n>inverteram! Que bom que tive\na chance<n>de te ajudar dessa vez!"
         },
         {
             "name": "Taiki Shuttle",
@@ -56,18 +57,18 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hora do almoço! E o prato<n>indispensável\nde qualquer piquenique<n>na trilha..."
+            "text": "Hora do almoço! E o prato indispensável<n>\nde qualquer piquenique na trilha..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Isso mesmo! Um sanduíche de\ntrês<n>andares maior que a sua cara!\nVamos<n>ver quem termina primeiro!",
+            "text": "Isso mesmo! Um sanduíche de três<n>\nandares maior que a sua cara!\nVamos ver<n>quem termina primeiro!",
             "choice_data_list": [
                 "Tem certeza de que isso é indispensável?!"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Pode apostar! É o que minha\nfamília<n>sempre leva! Um sanduíche\ndesses<n>já te sustenta o dia inteiro!"
+            "text": "Pode apostar! É o que minha\nfamília<n>sempre leva! Um sanduíche\ndesses já te<n>sustenta o dia inteiro!"
         },
         {
             "name": "Taiki Shuttle",
@@ -75,14 +76,14 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "O que mais você poderia querer?! ♪<n>\nAqui! Dá uma mordida bem<n>caprichada!",
+            "text": "O que mais você poderia querer?! ♪<n>\nAqui! Dá uma mordida bem caprichada!",
             "choice_data_list": [
                 "É tão grande... Por onde eu começo?"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Quer que eu te dê na boca?\nQuando<n>eu era pequena, minha\nmãe também<n>me ajudava assim. ♪",
+            "text": "Quer que eu te dê na boca?\nQuando eu<n>era pequena, minha\nmãe também me<n>ajudava assim. ♪",
             "choice_data_list": [
                 "E-eu consigo comer sozinho!"
             ]
@@ -97,15 +98,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela continua me provocando durante<n>\ntoda a refeição e, depois, me leva<n>até..."
+            "text": "Ela continua me provocando durante<n>\ntoda a refeição e, depois, me leva até..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "E, pra fechar com chave de ouro,<n>vamos\nvoar pelos ares num balão de<n>ar quente!"
+            "text": "E, pra fechar com chave de ouro, vamos<n>\nvoar pelos ares num balão de ar quente!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Olha só quantos balões flutuando\nlá<n>em cima! Sério, olha só! Todos<n>\naqueles balões, lááá no alto do cé—"
+            "text": "Olha só quantos balões flutuando\nlá em<n>cima! Sério, olha só! Todos\naqueles<n>balões, lááá no alto do cé—"
         },
         {
             "name": "Taiki Shuttle",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah! Isso me lembra! Meu pai sempre<n>me\npegava no colo e me carregava<n>pra dentro..."
+            "text": "Ah! Isso me lembra! Meu pai sempre me<n>\npegava no colo e me carregava pra<n>dentro..."
         },
         {
             "name": "Taiki Shuttle",
@@ -155,27 +156,27 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Não seja modesto! A única razão de<n>\neu não ter pulado da cesta foi porque<n>\nvocê estava ali pra eu me agarrar!"
+            "text": "Não seja modesto! A única razão de\neu<n>não ter pulado da cesta foi porque\nvocê<n>estava ali pra eu me agarrar!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "E não é só isso... Também estou\nfeliz<n>porque percebi o quanto nossos<n>\ncorações estão próximos agora!"
+            "text": "E não é só isso... Também estou feliz<n>\nporque percebi o quanto nossos<n>\ncorações estão próximos agora!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "<i>Gasp!</i> ...Isso quer dizer que, se<n>\nformos de novo, nossos corações<n>\nvão ficar ainda mais próximos?!"
+            "text": "<i>Gasp!</i> ...Isso quer dizer que, se formos<n>de novo,\nnossos corações vão ficar<n>ainda mais próximos?!"
         },
         {
             "name": "Monólogo",
-            "text": "Não sei se meu coração aguentaria<n>outro\npasseio desses. Rapidamente,<n>tiro essa ideia\nda cabeça dela e<n>encerramos nossa trilha."
+            "text": "Não sei se meu coração aguentaria<n>outro\npasseio desses. Rapidamente, tiro<n>essa ideia\nda cabeça dela e encerramos<n>nossa trilha."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah! Bom, tudo bem! Na verdade, fico<n>\naté feliz em ouvir isso! Vamos<n>procurar\nalgo menos assustador pra<n>fazer!"
+            "text": "Ah! Bom, tudo bem! Na verdade, fico<n>\naté feliz em ouvir isso! Vamos procurar<n>\nalgo menos assustador pra fazer!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah! Um barco! Vamos dar um passeio<n>de barco!\n♪ Podemos sincronizar<n>nossos corações e\nnossos braços<n>enquanto remamos rio abaixo!"
+            "text": "Ah! Um barco! Vamos dar um passeio de<n>barco!\n♪ Podemos sincronizar nossos<n>corações e\nnossos braços enquanto<n>remamos rio abaixo!"
         },
         {
             "name": "Taiki Shuttle",
@@ -190,7 +191,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hahaha! Minhas pernas estão<n>encharcadas! Não\nimaginei que a<n>gente fosse acabar se molh—"
+            "text": "Hahaha! Minhas pernas estão<n>encharcadas! Não\nimaginei que a gente<n>fosse acabar se molh—"
         },
         {
             "name": "Taiki Shuttle",
@@ -201,11 +202,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Você é a própria definição de<n>cavalheirismo!\n♪ Estou<n>impressionadíssima!"
+            "text": "Você é a própria definição de<n>\ncavalheirismo! ♪ Estou<n>impressionadíssima!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Na verdade, eu estava tentando\nte<n>impressionar, mas parece que\no tiro<n>saiu pela culatra... Hehe. ♪"
+            "text": "Na verdade, eu estava tentando\nte<n>impressionar, mas parece que\no tiro saiu<n>pela culatra... Hehe. ♪"
         },
         {
             "name": "Monólogo",

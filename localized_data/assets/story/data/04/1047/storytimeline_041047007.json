@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Durante nossos últimos dias no<n>acampamento de verão, Zenno Rob<n>Roy treina diligentemente sob o sol<n>escaldante."
+            "text": "Durante nossos últimos dias no<n>acampamento de verão,\nZenno Rob Roy<n>treina diligentemente sob o sol<n>escaldante."
         },
         {
             "name": "Zenno Rob Roy",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao soltar um suspiro profundo, me<n>pergunto se o cansaço dos últimos<n>dias está começando a afetá-la. Se<n>for esse o caso...",
+            "text": "Ao soltar um suspiro profundo, me<n>pergunto se o cansaço dos\núltimos dias<n>está começando a afetá-la. Se for esse o<n>caso...",
             "choice_data_list": [
                 "Vamos tirar a tarde de folga."
             ]
@@ -24,15 +25,15 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Ah... Meus tempos... Pioraram mais<n>do que eu imaginava."
+            "text": "Ah... Meus tempos... Pioraram mais do<n>que eu imaginava."
         },
         {
             "name": "Monólogo",
-            "text": "O equilíbrio dela começou a vacilar ao<n>impulsionar o corpo do chão,<n>resultando em tempos irregulares até<n>mesmo nos exercícios básicos de<n>corrida."
+            "text": "O equilíbrio dela começou a vacilar ao<n>impulsionar\no corpo do chão, resultando<n>em tempos irregulares\naté mesmo nos<n>exercícios básicos de corrida."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Ah, mas, de verdade, não estou<n>cansada. Ainda tenho bastante<n>energia, então—",
+            "text": "Ah, mas, de verdade, não estou<n>cansada.\nAinda tenho bastante energia,<n>então—",
             "choice_data_list": [
                 "Até mesmo os heróis precisam\ndescansar às vezes, não é?"
             ]
@@ -47,38 +48,38 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tem razão, porém... Essa<n>quantidade de treinamento não<n>deveria ser excessiva. Talvez seu<n>cansaço seja mais psicológico."
+            "text": "Ela tem razão, porém... Essa quantidade<n>de treinamento não\ndeveria ser<n>excessiva. Talvez seu cansaço seja mais<n>psicológico."
         },
         {
             "name": "Monólogo",
-            "text": "Isso me lembra de algo que ouvi dos<n>moradores daqui. Parece que há um<n>lugar deslumbrante nas proximidades<n>de onde podemos assistir aos fogos<n>de artifício.",
+            "text": "Isso me lembra de algo que ouvi dos<n>moradores daqui.\nParece que há um<n>lugar deslumbrante nas proximidades\nde<n>onde podemos assistir aos fogos de<n>artifício.",
             "choice_data_list": [
                 "Será que isso ajudaria...?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Os fogos de artifício serão hoje à<n>noite. Devo dar uma olhada no lugar<n>antes."
+            "text": "Os fogos de artifício serão hoje à noite.<n>\nDevo dar uma olhada no lugar antes."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Onde será que o Treinador foi? Não<n>tive sorte procurando pelos quartos..."
+            "text": "Onde será que o Treinador foi? Não\ntive<n>sorte procurando pelos quartos..."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(Eu queria explicar que amanhã me<n>esforçaria mais... Hoje não consegui<n>me concentrar tão bem quanto<n>deveria.)"
+            "text": "(Eu queria explicar que amanhã me<n>esforçaria mais... Hoje\nnão consegui me<n>concentrar tão bem quanto deveria.)"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(Minha mente ficou ocupada o tempo<n>todo... pensando em como talvez<n>estivesse obrigando o Treinador a<n>corresponder à minha visão<n>idealizada.)"
+            "text": "(Minha mente ficou ocupada o tempo<n>todo...\npensando em como talvez<n>estivesse obrigando o\nTreinador a<n>corresponder à minha visão idealizada.)"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(O Treinador é atencioso e se esforça<n>bastante. Isso é definitivamente<n>verdade, e deveria ser suficiente... O<n>Treinador já é uma pessoa<n>maravilhosa, mas eu...)"
+            "text": "(O Treinador é atencioso e se esforça<n>bastante. Isso\né definitivamente<n>verdade, e deveria ser suficiente...\nO<n>Treinador já é uma pessoa maravilhosa,<n>mas eu...)"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(Fiz suposições... e disse coisas que<n>não deveria. E se o Treinador estiver<n>tentando se tornar outra pessoa por<n>causa disso?)"
+            "text": "(Fiz suposições... e disse coisas que não<n>deveria. E se o Treinador\nestiver<n>tentando se tornar outra pessoa por<n>causa disso?)"
         },
         {
             "name": "Zenno Rob Roy",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Colega Treinador",
-            "text": "Ah, você é a aprendiz do meu amigo,<n>não é? É a coisa mais estranha, mas<n>ele esqueceu o celular no refeitório,<n>então ninguém consegue entrar em<n>contato com ele."
+            "text": "Ah, você é a aprendiz do meu amigo,<n>não é? É a coisa\nmais estranha, mas ele<n>esqueceu o celular no refeitório,\nentão<n>ninguém consegue entrar em contato<n>com ele."
         },
         {
             "name": "Zenno Rob Roy",
@@ -94,15 +95,15 @@
         },
         {
             "name": "Colega Treinador",
-            "text": "Alguém disse que o viu indo para as<n>montanhas, mas isso não pode ser<n>verdade, né? Não há motivo para<n>simplesmente ir até lá sem mais nem<n>menos."
+            "text": "Alguém disse que o viu indo para as<n>montanhas,\nmas isso não pode ser<n>verdade, né? Não há motivo\npara<n>simplesmente ir até lá sem mais nem<n>menos."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "P-para as montanhas, você disse?<n>Mas já está escurecendo. Ah, não...<n>Se isso for verdade, então talvez<n>neste exato momento..."
+            "text": "P-para as montanhas, você disse? Mas já<n>está escurecendo. Ah,\nnão... Se isso for<n>verdade, então talvez neste exato<n>momento..."
         },
         {
             "name": "Treinador",
-            "text": "<i>Ofegante... Ofegante...</i> Se eu conseguir<n>atravessar esta ponte suspensa...<n>devo conseguir voltar para perto de<n>Zenno Rob Roy!"
+            "text": "<i>Ofegante... Ofegante...</i> Se eu conseguir<n>atravessar esta ponte\nsuspensa... devo<n>conseguir voltar para perto de Zenno<n>Rob Roy!"
         },
         {
             "name": "Treinador",
@@ -114,19 +115,19 @@
         },
         {
             "name": "Colega Treinador",
-            "text": "Ah, espere, desculpe. Sabe de uma<n>coisa? Talvez ele só tenha<n>adormecido em algum lugar. Você<n>conhece seu Treinador, está sempre<n>ficando acordado até tarde<n>analisando suas corridas."
+            "text": "Ah, espere, desculpe. Sabe de uma<n>coisa? Talvez ele só tenha\nadormecido<n>em algum lugar. Você conhece seu<n>Treinador, está\nsempre ficando<n>acordado até tarde analisando suas<n>corridas."
         },
         {
             "name": "Colega Treinador",
-            "text": "Talvez tenha se inspirado naquele<n>mangá que emprestei a ele. É uma<n>leitura muito boa."
+            "text": "Talvez tenha se inspirado naquele<n>mangá\nque emprestei a ele. É uma<n>leitura muito boa."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Hum, você disse mangá? Por acaso<n>está se referindo... àqueles volumes<n>enormes, tão grossos quanto livros<n>didáticos?"
+            "text": "Hum, você disse mangá? Por acaso está<n>se referindo... àqueles\nvolumes enormes,<n>tão grossos quanto livros didáticos?"
         },
         {
             "name": "Colega Treinador",
-            "text": "São esses mesmos! É uma série<n>educativa, sobre treinamento,<n>cuidados médicos e coisas do tipo.<n>Mas apresentada em formato de<n>mangá para facilitar a leitura, sabe?"
+            "text": "São esses mesmos! É uma série<n>educativa, sobre treinamento,\ncuidados<n>médicos e coisas do tipo. Mas<n>apresentada\nem formato de mangá para<n>facilitar a leitura, sabe?"
         },
         {
             "name": "Zenno Rob Roy",
@@ -134,11 +135,11 @@
         },
         {
             "name": "Colega Treinador",
-            "text": "Ah, é verdade, seu Treinador também<n>estava falando sobre entrar numa<n>academia. Algo sobre experimentar<n>novos métodos de treinamento por lá<n>antes de aplicá-los às suas rotinas?"
+            "text": "Ah, é verdade, seu Treinador também<n>estava falando sobre\nentrar numa<n>academia. Algo sobre experimentar<n>novos métodos\nde treinamento por lá<n>antes de aplicá-los às suas rotinas?"
         },
         {
             "name": "Colega Treinador",
-            "text": "Seu Treinador se dedica<n>completamente a você. É<n>impressionante."
+            "text": "Seu Treinador se dedica completamente<n>a você. É impressionante."
         },
         {
             "name": "Zenno Rob Roy",
@@ -150,15 +151,15 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "...Não, tudo bem. Está tudo bem. O<n>Treinador é um adulto capaz de lidar<n>com praticamente qualquer coisa."
+            "text": "...Não, tudo bem. Está tudo bem. O<n>Treinador é um\nadulto capaz de lidar<n>com praticamente qualquer coisa."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(E nós fizemos uma promessa.<n>Temos que terminar minha crônica<n>heroica juntos. Então... então tenho<n>certeza de que...)"
+            "text": "(E nós fizemos uma promessa. Temos<n>que terminar minha\ncrônica heroica<n>juntos. Então... então tenho certeza de<n>que...)"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(É isso mesmo. Desta vez, não estou<n>me baseando em suposições. Tenho<n>certeza... porque...)"
+            "text": "(É isso mesmo. Desta vez, não estou me<n>baseando\nem suposições. Tenho<n>certeza... porque...)"
         },
         {
             "name": "Zenno Rob Roy",
@@ -177,18 +178,18 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Ainda bem! Finalmente encontrei<n>você!"
+            "text": "Ainda bem! Finalmente encontrei você!"
         },
         {
             "name": "Monólogo",
-            "text": "Zenno Rob Roy está de pé sobre mim,<n>com uma expressão preocupada...<n>Parece que me cansei caminhando<n>até aqui e acabei adormecendo.",
+            "text": "Zenno Rob Roy está de pé sobre mim,<n>com uma expressão preocupada...<n>\nParece que me cansei caminhando até<n>aqui e acabei adormecendo.",
             "choice_data_list": [
                 "Me desculpe por ter preocupado você."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Vim até aqui na esperança de deixá-la<n>feliz, mas acabei apenas causando<n>preocupação.",
+            "text": "Vim até aqui na esperança de deixá-la<n>feliz,\nmas acabei apenas causando<n>preocupação.",
             "choice_data_list": [
                 "Acho que ainda estou muito\nlonge de ser seu ideal.",
                 "Acho que ainda estou muito\nlonge de ser seu ideal."
@@ -196,7 +197,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "...Isso não é verdade! Treinador, você<n>é perfeito exatamente como é! Eu<n>não deveria ter dito aquilo...",
+            "text": "...Isso não é verdade! Treinador, você é<n>perfeito\nexatamente como é! Eu não<n>deveria ter dito aquilo...",
             "choice_data_list": [
                 "Agora, de certa forma, meu sonho é me\ntornar aquilo que você espera de mim.",
                 "Agora, de certa forma, meu sonho é me\ntornar aquilo que você espera de mim."
@@ -208,15 +209,15 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "(O que eu... o que eu espero... Não<n>pode ser! Mas isso... E-espera...<n>Preciso me acalmar!)"
+            "text": "(O que eu... o que eu espero... Não<n>pode ser!\nMas isso... E-espera... Preciso<n>me acalmar!)"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "<i>Inspira, expira...</i> Então, ah... Hum,<n>Treinador... O que estava fazendo<n>aqui?"
+            "text": "<i>Inspira, expira...</i> Então, ah... Hum,<n>\nTreinador... O que estava fazendo aqui?"
         },
         {
             "name": "Monólogo",
-            "text": "Depois de deixá-la tão preocupada, é<n>melhor simplesmente contar a<n>verdade. Explico sobre os fogos de<n>artifício e como queria mostrar a ela<n>uma bela paisagem para animá-la.",
+            "text": "Depois de deixá-la tão preocupada, é<n>melhor simplesmente\ncontar a verdade.<n>Explico sobre os fogos de artifício e<n>como\nqueria mostrar a ela uma bela<n>paisagem para animá-la.",
             "choice_data_list": [
                 "Eu só queria deixar você feliz. Só isso..."
             ]
@@ -227,27 +228,27 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma explosão de fogos de artifício<n>interrompe suas palavras de repente.<n>Em meio ao som envolvente, ela abre<n>a boca para falar novamente."
+            "text": "Uma explosão de fogos de artifício<n>interrompe\nsuas palavras de repente. Em<n>meio ao som\nenvolvente, ela abre a<n>boca para falar novamente."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Não. Você... fez isso para me ajudar.<n>Não foi? Isso... é quem você é,<n>Treinador."
+            "text": "Não. Você... fez isso para me ajudar.<n>Não\nfoi? Isso... é quem você é,<n>Treinador."
         },
         {
             "name": "Monólogo",
-            "text": "Por um breve momento, o céu fica em<n>silêncio, e o suave som das ondas<n>chega aos nossos ouvidos. Zenno<n>Rob Roy começa a sorrir<n>delicadamente."
+            "text": "Por um breve momento, o céu fica em<n>silêncio, e\no suave som das ondas chega<n>aos nossos ouvidos.\nZenno Rob Roy<n>começa a sorrir delicadamente."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Treinador, você já é a pessoa ideal<n>para mim. Você é gentil, esforçado e..."
+            "text": "Treinador, você já é a pessoa ideal\npara<n>mim. Você é gentil, esforçado e..."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Você é um parceiro insubstituível para<n>uma heroína... Uma pessoa generosa,<n>que sempre quero valorizar."
+            "text": "Você é um parceiro insubstituível para<n>uma heroína...\nUma pessoa generosa,<n>que sempre quero valorizar."
         },
         {
             "name": "Monólogo",
-            "text": "O último fogo de artifício sobe aos<n>céus e ilumina a noite, pintando o<n>rosto de Rob Roy com cores<n>deslumbrantes."
+            "text": "O último fogo de artifício sobe aos céus<n>e ilumina a noite,\npintando o rosto de<n>Rob Roy com cores deslumbrantes."
         }
     ]
 }

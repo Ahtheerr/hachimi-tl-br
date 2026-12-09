@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A King Halo, membro da \"Geração de<n>\nOuro\" e filha de uma corredora<n>lendária,\né uma Umamusume que<n>chama atenção.",
+            "text": "A King Halo, membro da \"Geração de<n>\nOuro\" e filha de uma corredora lendária,<n>\né uma Umamusume que chama atenção.",
             "choice_data_list": [
                 "Geração de Ouro",
                 "King Halo"
@@ -10,11 +11,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tem uma determinação inabalável<n>\npara vencer, mas parece bem<n>\narrogante ao lidar com os outros."
+            "text": "Ela tem uma determinação inabalável<n>\npara vencer, mas parece bem\narrogante<n>ao lidar com os outros."
         },
         {
             "name": "Monólogo",
-            "text": "Por mais vaidosa que ela possa\nser,<n>eu escolhi me juntar a ela para<n>\nenfrentar a Twinkle Series. A nossa<n>\njornada nas corridas começou.",
+            "text": "Por mais vaidosa que ela possa ser, eu<n>escolhi\nme juntar a ela para enfrentar a<n>Twinkle\nSeries. A nossa jornada nas<n>corridas começou.",
             "choice_data_list": [
                 "Twinkle Series"
             ]

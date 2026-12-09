@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje marca o início do acampamento<n>de\nverão e, com ele, o nosso<n>treinamento\npara o Tenno Sho de<n>outono!"
+            "text": "Hoje marca o início do acampamento de<n>\nverão e, com ele, o nosso treinamento<n>\npara o Tenno Sho de outono!"
         },
         {
             "name": "Monólogo",
-            "text": "Minhas verificações preliminares<n>estão\nfeitas, e os preparativos<n>especiais que\norganizei para o dia<n>estão todos prontos."
+            "text": "Minhas verificações preliminares estão<n>\nfeitas, e os preparativos especiais que<n>\norganizei para o dia estão todos<n>prontos."
         },
         {
             "name": "Monólogo",
-            "text": "Farei tudo o que puder para ajudar a<n>Admire\nVega a melhorar enquanto ela<n>avança\npara alcançar os desejos do<n>seu coração!",
+            "text": "Farei tudo o que puder para ajudar a<n>Admire\nVega a melhorar enquanto ela<n>avança\npara alcançar os desejos do seu<n>coração!",
             "choice_data_list": [
                 "Vamos começar, então?"
             ]
@@ -43,7 +44,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Você não pode me acompanhar se<n>ficar doente."
+            "text": "Você não pode me acompanhar se ficar<n>doente."
         },
         {
             "name": "Admire Vega",
@@ -54,11 +55,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Agindo como uma irmã mais\nvelha,<n>ela parece ter uma aptidão\nnatural<n>para cuidar dos outros."
+            "text": "Agindo como uma irmã mais velha, ela<n>parece\nter uma aptidão natural para<n>cuidar dos outros."
         },
         {
             "name": "Monólogo",
-            "text": "Com isso em mente, eu me apresso<n>em\ndireção à sombra, conforme<n>instruído."
+            "text": "Com isso em mente, eu me apresso em<n>\ndireção à sombra, conforme instruído."
         }
     ]
 }

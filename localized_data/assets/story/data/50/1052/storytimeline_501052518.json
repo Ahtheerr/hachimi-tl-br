@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Bom... Ouvi dizer que quando<n>escurece,\nessa escada ganha mais<n>um degrau..."
+            "text": "Bom... Ouvi dizer que quando escurece,<n>\nessa escada ganha mais um degrau..."
         },
         {
             "name": "Haru Urara",
-            "text": "Parecia até mágica, então eu queria<n>\nconferir. Mas eu tô contando\neles<n>faz... uma hora já... <i>Arf...</i>",
+            "text": "Parecia até mágica, então eu\nqueria<n>conferir. Mas eu tô contando\neles faz...<n>uma hora já... <i>Arf...</i>",
             "choice_data_list": [
                 "Uma hora?!"
             ]
@@ -29,11 +30,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Tá bom... Eu vou contar\neles... só<n>mais uma vez!"
+            "text": "Tá bom... Eu vou contar eles... só mais<n>uma vez!"
         },
         {
             "name": "Monólogo",
-            "text": "Essa tenacidade geralmente\na<n>beneficia, mas neste caso,\nparece<n>apenas levá-la à sua ruína."
+            "text": "Essa tenacidade geralmente a beneficia,<n>mas\nneste caso, parece apenas levá-la à<n>sua ruína."
         }
     ]
 }

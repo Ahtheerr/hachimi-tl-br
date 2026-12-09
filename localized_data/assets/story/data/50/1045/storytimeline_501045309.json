@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
-            "text": "Eu... Eu simplesmente\nnão consigo<n>acreditar..."
+            "text": "Eu... Eu simplesmente não consigo<n>acreditar..."
         },
         {
             "name": "Super Creek",
-            "text": "Treinador, eu venci a Tamtam e a<n>Oguri!",
+            "text": "Treinador, eu venci a Tamtam e a Oguri!",
             "choice_data_list": [
                 "Agora elas conhecem sua verdadeira força."
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Nossa! Você está me elogiando<n>demais!"
+            "text": "Nossa! Você está me elogiando demais!"
         },
         {
             "name": "Super Creek",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hum... Muito obrigada por terem<n>\nvindo à nossa corrida hoje."
+            "text": "Hum... Muito obrigada por terem\nvindo<n>à nossa corrida hoje."
         },
         {
             "name": "Super Creek",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hum, vou ter que conversar\nsobre<n>isso com meu Treinador,\nmas<n>adoraria tentar a Osaka Hai.",
+            "text": "Hum, vou ter que conversar sobre isso<n>com meu\nTreinador, mas adoraria tentar<n>a Osaka Hai.",
             "color_text_info_list": [
                 "Osaka Hai"
             ]
@@ -52,7 +53,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Que palhaçada é essa cerimonia<n>toda?!"
+            "text": "Que palhaçada é essa cerimonia toda?!"
         },
         {
             "name": "Tamamo Cross",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Mas acho que podemos deixar essa<n>\npassar dessa vez. A verdadeira<n>\nbatalha tá apenas começando."
+            "text": "Mas acho que podemos deixar essa<n>passar dessa\nvez. A verdadeira batalha<n>tá apenas começando."
         },
         {
             "name": "Oguri Cap",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "...Ocê nem pense. Não quero ouvir um<n>\npio de ocê estar com fome, ouviu?"
+            "text": "...Ocê nem pense. Não quero ouvir\num<n>pio de ocê estar com fome, ouviu?"
         },
         {
             "name": "Oguri Cap",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo em meio à confusão do\nfim<n>de ano, Super Creek está\ntendo o<n>melhor dia de sua vida."
+            "text": "Mesmo em meio à confusão do\nfim de<n>ano, Super Creek está\ntendo o melhor<n>dia de sua vida."
         }
     ]
 }

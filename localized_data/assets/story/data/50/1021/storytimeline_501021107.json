@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Qual é! Me poupa desse papo de<n>\"feito\ncom amor\" — é feito com cacau!<n>Grãos!..."
+            "text": "Qual é! Me poupa desse papo de \"feito<n>\ncom amor\" — é feito com cacau!<n>Grãos!..."
         },
         {
             "name": "Monólogo",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Não é feito à mão, mas eu pelo<n>menos comprei\nuns chocolate<n>\"Relâmpago Branco\" na lojinha\nde<n>um real. Quer dizer, eles <i>são</i> bons."
+            "text": "Não é feito à mão, mas eu pelo menos<n>\ncomprei uns chocolate \"Relâmpago<n>Branco\" na\nlojinha de um real. Quer<n>dizer, eles <i>são</i> bons."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Mas como diabos cê deveria<n>compartilhar\nseus sentimentos com<n>chocolate, afinal? Eu\nsou grata por<n>tudo que ele me fez, só que...",
+            "text": "Mas como diabos cê deveria<n>compartilhar\nseus sentimentos com<n>chocolate, afinal? Eu\nsou grata por tudo<n>que ele me fez, só que...",
             "choice_data_list": [
                 "...Você não vai dar eles pra mim?",
                 "...Você não vai dar eles pra mim?"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Aaaagh, quer saber? Eu não sei o<n>que\neu sinto, mas isso é problema<n><i>seu</i> agora!"
+            "text": "Aaaagh, quer saber? Eu não sei o que\neu<n>sinto, mas isso é problema <i>seu</i> agora!"
         },
         {
             "name": "Tamamo Cross",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu aceito os chocolates dela. E<n>então..."
+            "text": "Eu aceito os chocolates dela. E então..."
         },
         {
             "name": "Tamamo Cross",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ocê está feliz por causa do<n>chocolate?",
+            "text": "Ocê está feliz por causa do chocolate?",
             "choice_data_list": [
                 "É claro que estou.",
                 "É claro que estou."
@@ -77,11 +78,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Pra falar a verdade, eu esperava\nque<n>o Dia de São Valentim\nfosse mais...<n>estranho, sabe?"
+            "text": "Pra falar a verdade, eu esperava que o<n>Dia\nde São Valentim fosse mais...<n>estranho, sabe?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eu não percebi que ia\nser tão legal...<n>Guh..."
+            "text": "Eu não percebi que ia ser tão legal...<n>Guh..."
         },
         {
             "name": "Monólogo",
@@ -100,11 +101,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Não, não, não. Ocê não\nprecisa fazer<n>isso, sério!"
+            "text": "Não, não, não. Ocê não precisa fazer<n>isso, sério!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "E-enfim, aproveita o chocolate!<n>Tchau!"
+            "text": "E-enfim, aproveita o chocolate! Tchau!"
         },
         {
             "name": "Monólogo",
@@ -112,7 +113,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "<i>Huff... Huff...</i> Por-por que eu\nsaí<n>voando desse jeito..."
+            "text": "<i>Huff... Huff...</i> Por-por que\neu saí voando<n>desse jeito..."
         },
         {
             "name": "Tamamo Cross",
@@ -120,15 +121,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "As pessoas vão começar a me<n>chamar\nde \"Relâmpago Vermelho<n>Vivo\"! Não quero\nnem mais ver<n>chocolate na minha frente..."
+            "text": "As pessoas vão começar a me chamar de<n>\n\"Relâmpago Vermelho Vivo\"! Não quero<n>\nnem mais ver chocolate na minha<n>frente..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Não. Não, não, não! Eu veto isso! Não<n>posso\nguardar esse sentimento só<n>pra mim."
+            "text": "Não. Não, não, não! Eu veto isso! Não<n>\nposso guardar esse sentimento só pra<n>mim."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Felicidade é algo que cê\ntem que<n>compartilhar."
+            "text": "Felicidade é algo que cê tem que<n>compartilhar."
         },
         {
             "name": "Monólogo",
@@ -136,11 +137,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ei, Treinador. Se ocê quiser mesmo<n>\nfazer algo para o White Day..."
+            "text": "Ei, Treinador. Se ocê quiser mesmo\nfazer<n>algo para o White Day..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Poderia retribuir o favor para os<n>\npivetes lá em casa, em vez disso?",
+            "text": "Poderia retribuir o favor para os\npivetes<n>lá em casa, em vez disso?",
             "choice_data_list": [
                 "Quer dizer seu irmão e irmã?"
             ]
@@ -151,29 +152,29 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eles ficariam nas nuvens de\nouvir<n>ocê. Vai ser como se você\nfosse o<n>novo irmãozão deles.",
+            "text": "Eles ficariam nas nuvens de ouvir ocê.<n>Vai ser\ncomo se você fosse o novo<n>irmãozão deles.",
             "choice_data_list": [
                 "Beleza, vou fazer isso."
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eles ficariam nas nuvens de\nouvir<n>ocê. Vai ser como se você\nfosse a<n>nova irmãozona deles.",
+            "text": "Eles ficariam nas nuvens de ouvir ocê.<n>Vai ser\ncomo se você fosse a nova<n>irmãozona deles.",
             "choice_data_list": [
                 "Beleza, vou fazer isso."
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hehe. Vou cobrar, então. Um<n>pouquinho\nde felicidade pra todo<n>mundo..."
+            "text": "Hehe. Vou cobrar, então. Um pouquinho<n>\nde felicidade pra todo mundo..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Tenho certeza de que meus<n>pestinhas\nvão gostar de ocê<n>rapidinho."
+            "text": "Tenho certeza de que meus pestinhas<n>\nvão gostar de ocê rapidinho."
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto fazemos nossa pequena<n>\npromessa, sinto a confiança\nentre<n>nós crescendo ainda mais."
+            "text": "Enquanto fazemos nossa pequena<n>\npromessa, sinto a confiança\nentre nós<n>crescendo ainda mais."
         }
     ]
 }

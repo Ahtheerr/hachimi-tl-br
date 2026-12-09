@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Gold Ship",
-            "text": "Treinador... Nossa jornada foi boa,<n>\nmas receio que chegou minha hora...",
+            "text": "Treinador... Nossa jornada foi boa,\nmas<n>receio que chegou minha hora...",
             "choice_data_list": [
                 "O que raios você quer dizer com isso?",
                 "O que raios você quer dizer com isso?"
@@ -10,7 +11,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Agradeço a preocupação, mas isso é<n>\nalgo que eu mesma tenho que<n>resolver.\nPor favor, esqueça o que eu<n>disse!",
+            "text": "Agradeço a preocupação, mas isso é<n>\nalgo que eu mesma tenho que resolver.<n>\nPor favor, esqueça o que eu disse!",
             "choice_data_list": [
                 "Não diga isso. Eu quero ajudar.",
                 "Não diga isso. Eu quero ajudar."
@@ -18,15 +19,15 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Você é bonzinho demais pro seu<n>\npróprio bem. Mas já que você<n>insiste,\neu te conto. O negócio é o<n>seguinte..."
+            "text": "Você é bonzinho demais pro seu\npróprio<n>bem. Mas já que você insiste,\neu te<n>conto. O negócio é o seguinte..."
         },
         {
             "name": "Gold Ship",
-            "text": "Apareceu uma espinha gigantesca na<n>\nminha testa, e dói que é uma<n>desgraça!"
+            "text": "Apareceu uma espinha gigantesca na<n>\nminha testa, e dói que é uma desgraça!"
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Aiai...</i> Será que minha vida\nalgum dia<n>vai voltar ao normal?"
+            "text": "<i>Aiai...</i> Será que minha vida\nalgum dia vai<n>voltar ao normal?"
         },
         {
             "name": "Monólogo",

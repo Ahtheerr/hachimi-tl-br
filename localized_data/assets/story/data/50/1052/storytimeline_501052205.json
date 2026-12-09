@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
-            "text": "Treinador! Tem alguma\ncoisa de<n>errado comigo!",
+            "text": "Treinador! Tem alguma coisa de errado<n>comigo!",
             "choice_data_list": [
                 "O que é?!",
                 "O que é?!"
@@ -10,7 +11,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Meu peito tá apertado! E parece<n>\nquente, como se tivesse pegando<n>fogo!"
+            "text": "Meu peito tá apertado! E parece<n>\nquente, como se tivesse pegando fogo!"
         },
         {
             "name": "Haru Urara",
@@ -25,11 +26,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Ah, então é isso que significa levar<n>\nalgo a sério... Acho que entendi agora!"
+            "text": "Ah, então é isso que significa levar\nalgo<n>a sério... Acho que entendi agora!"
         },
         {
             "name": "Haru Urara",
-            "text": "Então tá tudo bem eu me sentir<n>assim? Então\neu vou dar o meu<n>melhor, suor e tudo mais!"
+            "text": "Então tá tudo bem eu me sentir assim?<n>Então\neu vou dar o meu melhor, suor e<n>tudo mais!"
         },
         {
             "name": "Haru Urara",
@@ -37,11 +38,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Essa vai ser uma corrida difícil.\nTenho<n>certeza de que a Haru Urara\nsabe<n>disso. Só o fato de conseguir\nentrar<n>já é uma proeza e tanto."
+            "text": "Essa vai ser uma corrida difícil. Tenho<n>certeza\nde que a Haru Urara sabe disso.<n>Só o fato\nde conseguir entrar já é uma<n>proeza e tanto."
         },
         {
             "name": "Monólogo",
-            "text": "Mas ela não vai desistir. Ela não\né<n>desse tipo de pessoa. Então...",
+            "text": "Mas ela não vai desistir. Ela não\né desse<n>tipo de pessoa. Então...",
             "choice_data_list": [
                 "Vou estar assistindo!",
                 "Vou estar assistindo!"
@@ -53,7 +54,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os aplausos do público ficam mais<n>altos.\nTenho certeza de que há muitos<n>fãs da Haru\nUrara entre eles. Fãs que<n>acreditam nela."
+            "text": "Os aplausos do público ficam mais altos.<n>\nTenho certeza de que há muitos fãs da<n>Haru\nUrara entre eles. Fãs que<n>acreditam nela."
         },
         {
             "name": "Monólogo",

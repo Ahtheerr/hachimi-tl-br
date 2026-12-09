@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day while searching for Air<n>Shakur, I find her taking a rare nap,<n>her laptop still open."
+            "text": "One day while searching for Air Shakur, I<n>find\nher taking a rare nap, her laptop<n>still open."
         },
         {
             "name": "Air Shakur",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "As I go to close her laptop, the screen<n>catches my eye. It looks like she had<n>her social media open. The account<n>on-screen says \"!monad.\""
+            "text": "As I go to close her laptop, the screen<n>catches my eye. It looks like\nshe had her<n>social media open. The account<n>on-screen says \"!monad.\""
         },
         {
             "name": "Monólogo",
-            "text": "From the looks of it, this is an account<n>she uses to post music she makes.<n>I'm a little surprised by her choice of<n>hobby, but decide to leave before she<n>wakes up."
+            "text": "From the looks of it, this is an account<n>she uses to post\nmusic she makes. I'm a<n>little surprised by her choice\nof hobby,<n>but decide to leave before she wakes<n>up."
         },
         {
             "name": "Monólogo",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I fully expected her to say no, but it<n>seems she already had plans to<n>come here. She's allowed me to tag<n>along—but nothing more."
+            "text": "I fully expected her to say no, but it<n>seems she already had plans\nto come<n>here. She's allowed me to tag along—but<n>nothing more."
         },
         {
             "name": "Air Shakur",
@@ -30,18 +31,18 @@
         },
         {
             "name": "Air Shakur",
-            "text": "Once we're at the shop, don't you<n>dare talk to me.",
+            "text": "Once we're at the shop, don't you dare<n>talk to me.",
             "choice_data_list": [
                 "Got it."
             ]
         },
         {
             "name": "Air Shakur",
-            "text": "This artist's not even that big, so why<n>a physical CD? If they'd just posted<n>it online, I could've bought it with a<n>single click."
+            "text": "This artist's not even that big, so why a<n>physical CD? If they'd\njust posted it<n>online, I could've bought it with a single<n>click."
         },
         {
             "name": "Monólogo",
-            "text": "It seems she's come here today to<n>buy the CD of a small-time artist.",
+            "text": "It seems she's come here today to buy<n>the CD of a small-time artist.",
             "choice_data_list": [
                 "You must really like music.",
                 "You must really like music."
@@ -61,7 +62,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Air Shakur stops in her tracks. I follow<n>her line of sight to find a young<n>woman performing on her DJ deck.",
+            "text": "Air Shakur stops in her tracks. I follow<n>her line of sight\nto find a young woman<n>performing on her DJ deck.",
             "choice_data_list": [
                 "Do you know her?"
             ]
@@ -72,15 +73,15 @@
         },
         {
             "name": "Air Shakur",
-            "text": "Didn't think I'd get to listen to her<n>live today."
+            "text": "Didn't think I'd get to listen to her live<n>today."
         },
         {
             "name": "Monólogo",
-            "text": "With that, Air Shakur finds a spot a bit<n>separated from the artist and begins<n>to listen to her performance."
+            "text": "With that, Air Shakur finds a spot a bit<n>separated from\nthe artist and begins to<n>listen to her performance."
         },
         {
             "name": "Monólogo",
-            "text": "The song's rhythm seems to draw<n>you in, and the scat vocals add a<n>sense of playfulness to the<n>experience. Before I know it, I'm<n>tapping my foot to the beat.",
+            "text": "The song's rhythm seems to draw you in,<n>and the scat\nvocals add a sense of<n>playfulness to the experience.\nBefore I<n>know it, I'm tapping my foot to the beat.",
             "choice_data_list": [
                 "This is a good song.",
                 "This is a good song."
@@ -92,11 +93,11 @@
         },
         {
             "name": "Air Shakur",
-            "text": "Most of her stuff online is really light<n>and old school... Looks like she<n>switched genres to house music."
+            "text": "Most of her stuff online is really light<n>and old school...\nLooks like she switched<n>genres to house music."
         },
         {
             "name": "Air Shakur",
-            "text": "Well, change is inevitable after all.<n>Let's get going."
+            "text": "Well, change is inevitable after all. Let's<n>get going."
         },
         {
             "name": "Young Artist",
@@ -108,22 +109,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "The young musician hands a single<n>flyer to Air Shakur."
+            "text": "The young musician hands a single flyer<n>to Air Shakur."
         },
         {
             "name": "Young Artist",
-            "text": "I'm still pretty new to the game, but<n>I'll be performing at this event! Feel<n>free to drop by if you can!"
+            "text": "I'm still pretty new to the game, but I'll<n>be performing\nat this event! Feel free to<n>drop by if you can!"
         },
         {
             "name": "Air Shakur",
-            "text": "...Got it. Huh, so it's this<n>weekend—ah!",
+            "text": "...Got it. Huh, so it's this weekend—ah!",
             "choice_data_list": [
                 "...?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Taking a peek at the flyer, my eyes<n>settle on the artist's profile, which<n>explains she was inspired to perform<n>after hearing a certain artist... !monad.",
+            "text": "Taking a peek at the flyer, my eyes<n>settle on the\nartist's profile, which<n>explains she was inspired to\nperform<n>after hearing a certain artist... !monad.",
             "choice_data_list": [
                 "(Wait, isn't that Air Shakur's...)"
             ]
@@ -138,7 +139,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "Yeah, it's fine. Good luck this<n>weekend.",
+            "text": "Yeah, it's fine. Good luck this weekend.",
             "choice_data_list": [
                 "Who's this DJ listed in your profile?",
                 "Who's this DJ listed in your profile?"
@@ -150,15 +151,15 @@
         },
         {
             "name": "Young Artist",
-            "text": "Oh, them! I love, love, LOVE !monad's<n>stuff! I have to be extra careful to not<n>copy their style completely."
+            "text": "Oh, them! I love, love, LOVE !monad's<n>stuff! I have to\nbe extra careful to not<n>copy their style completely."
         },
         {
             "name": "Young Artist",
-            "text": "I ended up using scat vocals hoping<n>to make the song feel mine... But well,<n>I'm definitely still working out the<n>kinks in my style!"
+            "text": "I ended up using scat vocals hoping to<n>make the song feel mine...\nBut well, I'm<n>definitely still working out the kinks in<n>my style!"
         },
         {
             "name": "Air Shakur",
-            "text": "...!monad's music sounds like<n>they're just messing around to me. I<n>doubt it's got any use as inspiration<n>or whatever."
+            "text": "...!monad's music sounds like they're just<n>messing around\nto me. I doubt it's got<n>any use as inspiration or whatever."
         },
         {
             "name": "Young Artist",
@@ -174,11 +175,11 @@
         },
         {
             "name": "Young Artist",
-            "text": "I'm just... different from other people,<n>and my life's been pretty hard<n>'cause of it. But even when I tried to<n>fit in, it's like something was still <i>off,</i><n>ya know?"
+            "text": "I'm just... different from other people,<n>and my life's\nbeen pretty hard 'cause of<n>it. But even when I tried\nto fit in, it's like<n>something was still <i>off,</i> ya know?"
         },
         {
             "name": "Young Artist",
-            "text": "But that's when I heard !monad's<n>music, and it felt like someone was<n>sticking the middle finger to the world!<n>It gave me the push I needed to do<n>things my way!"
+            "text": "But that's when I heard !monad's music,<n>and it felt like\nsomeone was sticking the<n>middle finger to the world!\nIt gave me<n>the push I needed to do things my way!"
         },
         {
             "name": "Air Shakur",
@@ -186,7 +187,7 @@
         },
         {
             "name": "Young Artist",
-            "text": "But all that aside, their musical sense<n>alone is on another level! They're like<n>a bat out of hell, screaming bloody<n>murder! They're truly living in the<n>moment!"
+            "text": "But all that aside, their musical sense<n>alone is on\nanother level! They're like a<n>bat out of hell, screaming\nbloody<n>murder! They're truly living in the<n>moment!"
         },
         {
             "name": "Air Shakur",
@@ -194,7 +195,7 @@
         },
         {
             "name": "Young Artist",
-            "text": "I'd love to meet them myself one<n>day. I just know that deep down,<n>they've got a heart burning with<n><i>passion!</i>"
+            "text": "I'd love to meet them myself one day. I<n>just know that\ndeep down, they've got a<n>heart burning with <i>passion!</i>"
         },
         {
             "name": "Air Shakur",
@@ -213,15 +214,15 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Hey, look at this! Someone put a<n>super flashy flyer on the bulletin<n>board! You think a student did it?"
+            "text": "Hey, look at this! Someone put a super<n>flashy flyer\non the bulletin board! You<n>think a student did it?"
         },
         {
             "name": "Umamusume B",
-            "text": "Probably. But wait, isn't this for a club<n>in town? Huh... Maybe I'll check it<n>out."
+            "text": "Probably. But wait, isn't this for a club\nin<n>town? Huh... Maybe I'll check it out."
         },
         {
             "name": "Monólogo",
-            "text": "A mysterious flyer posted on the<n>school bulletin board quickly becomes<n>the talk of the academy."
+            "text": "A mysterious flyer posted on the school<n>bulletin\nboard quickly becomes the talk<n>of the academy."
         }
     ]
 }

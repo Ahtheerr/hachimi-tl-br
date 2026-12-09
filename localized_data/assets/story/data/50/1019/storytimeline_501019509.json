@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Agnes Digital and I are on a walk<n>discussing\nour race schedule when<n>we pass a pair\nof Umamusume who<n>look really close."
+            "text": "Agnes Digital and I are on a walk<n>discussing\nour race schedule when we<n>pass a pair\nof Umamusume who look<n>really close."
         },
         {
             "name": "Umamusume A",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "I think I just felt... my moe\nsenses<n>tingling... Or maybe\nI'm just imagining<n>things...",
+            "text": "I think I just felt... my moe senses<n>tingling...\nOr maybe I'm just imagining<n>things...",
             "choice_data_list": [
                 "...You okay?"
             ]

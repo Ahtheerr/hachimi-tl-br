@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "No meu dia de folga, decido dar um<n>passeio pela cidade."
@@ -8,14 +9,14 @@
             "text": "Ohhh... Urrrgh..."
         },
         {
-            "text": "E, pelo caminho, encontro uma figura<n>muito familiar, tremendo de um jeito<n>igualmente familiar. Será que ela está<n>chorando?",
+            "text": "E, pelo caminho, encontro uma figura<n>muito familiar, tremendo\nde um jeito<n>igualmente familiar. Será que ela está<n>chorando?",
             "choice_data_list": [
                 "Doto..."
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "Wah! S-sinto muito por estar<n>vadiando! Já vou sair da frent—"
+            "text": "Wah! S-sinto muito por estar vadiando!<n>Já vou sair da frent—"
         },
         {
             "name": "Meisho Doto",
@@ -27,11 +28,11 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "E-eu, er... saí para comprar algumas<n>roupas, mas... Todas estas lojas são<n>tão estilosas... Eu tenho permissão<n>para simplesmente entrar?"
+            "text": "E-eu, er... saí para comprar algumas<n>roupas, mas... Todas estas lojas\nsão tão<n>estilosas... Eu tenho permissão para<n>simplesmente entrar?"
         },
         {
             "name": "Meisho Doto",
-            "text": "N-não, claro que não! Alguém como<n>eu jamais poderia usar coisas tão<n>bonitas! A-a única coisa que combina<n>comigo é aquele saco plástico ali! Vou<n>usar só aquilo!",
+            "text": "N-não, claro que não! Alguém como eu<n>jamais poderia\nusar coisas tão bonitas!<n>A-a única coisa que combina\ncomigo é<n>aquele saco plástico ali! Vou usar só<n>aquilo!",
             "choice_data_list": [
                 "Por favor, não faça isso!",
                 "Por favor, não faça isso!"
@@ -39,28 +40,28 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "H-hã?! M-mas eu preciso de roupas<n>novas... Todas as minhas outras<n>foram destruídas...",
+            "text": "H-hã?! M-mas eu preciso de roupas<n>novas...\nTodas as minhas outras foram<n>destruídas...",
             "choice_data_list": [
                 "Mas como diabos..."
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "E-eu estava mexendo nas minhas<n>roupas para ver o que eu não usava<n>mais... e, quando vi, todas as minhas<n>roupas estavam rasgadas em<n>pedaços...",
+            "text": "E-eu estava mexendo nas minhas roupas<n>para ver\no que eu não usava mais... e,<n>quando vi, todas as\nminhas roupas<n>estavam rasgadas em pedaços...",
             "choice_data_list": [
                 "Mas como diabos?!"
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "A-a culpa é minha, sério... eu não<n>devia ter deixado a janela aberta..."
+            "text": "A-a culpa é minha, sério... eu não devia<n>ter deixado a janela aberta..."
         },
         {
             "name": "Meisho Doto",
-            "text": "E-eu só estava tentando deixar um<n>pouco de ar fresco entrar no quarto!<n>Eu nunca esperava que minhas<n>blusas e saias fossem... fossem...<n>Ooohhh..."
+            "text": "E-eu só estava tentando deixar um<n>pouco de ar\nfresco entrar no quarto! Eu<n>nunca esperava que\nminhas blusas e<n>saias fossem... fossem... Ooohhh..."
         },
         {
-            "text": "Eu... acho que não preciso saber de<n>mais nada. Em resumo, parece que a<n>Doto precisa de roupas novas, mas<n>ela está com muito medo de entrar<n>nas lojas sozinha.",
+            "text": "Eu... acho que não preciso saber de mais<n>nada. Em\nresumo, parece que a Doto<n>precisa de roupas novas, mas\nela está<n>com muito medo de entrar nas lojas<n>sozinha.",
             "choice_data_list": [
                 "Nesse caso, por que eu não te acompanho?",
                 "Nesse caso, por que eu não te acompanho?"
@@ -71,25 +72,25 @@
             "text": "Hã?! De jeito nenhum!"
         },
         {
-            "text": "Um pouco rude, mas pelo menos ela<n>foi direta comigo..."
+            "text": "Um pouco rude, mas pelo menos ela foi<n>direta comigo..."
         },
         {
             "name": "Meisho Doto",
-            "text": "Ah, espere! N-n-não é que eu não<n>queira ir fazer compras com você!"
+            "text": "Ah, espere! N-n-não é que eu não queira<n>ir fazer compras com você!"
         },
         {
             "name": "Meisho Doto",
-            "text": "É que... D-deixa para lá! Eu estou<n>bem! Eu... eu..."
+            "text": "É que... D-deixa para lá! Eu estou bem!<n>Eu... eu..."
         },
         {
             "name": "Meisho Doto",
-            "text": "Vou usar sacos plásticos pelo resto<n>da minha viiiida!",
+            "text": "Vou usar sacos plásticos pelo resto da<n>minha viiiida!",
             "choice_data_list": [
                 "Doto?!"
             ]
         },
         {
-            "text": "Ela sai em disparada, mas graças à<n>sua saia longa, não consegue correr<n>tão rápido quanto o normal. Talvez eu<n>consiga alcançá-la!"
+            "text": "Ela sai em disparada, mas graças à sua<n>saia longa, não consegue\ncorrer tão<n>rápido quanto o normal. Talvez eu<n>consiga alcançá-la!"
         },
         {
             "name": "Meisho Doto",
@@ -100,7 +101,7 @@
             "text": "Por que você está me seguindo?!"
         },
         {
-            "text": "Finalmente, chegamos ao fim da<n>nossa perseguição...",
+            "text": "Finalmente, chegamos ao fim da nossa<n>perseguição...",
             "choice_data_list": [
                 "Doto!"
             ]
@@ -119,29 +120,29 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "M-mas eu não quero incomodar<n>você! Digo, hoje deveria ser seu dia<n>de folga!"
+            "text": "M-mas eu não quero incomodar você!<n>\nDigo, hoje deveria ser seu dia de folga!"
         },
         {
             "name": "Meisho Doto",
-            "text": "E se eu tomar seu tempo até no seu<n>dia de folga... Isso me tornaria a pior<n>das piores!",
+            "text": "E se eu tomar seu tempo até no seu dia<n>de\nfolga... Isso me tornaria a pior das<n>piores!",
             "choice_data_list": [
                 "O quê? Como assim?"
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "Você já tem que lidar comigo e<n>minhas mancadas quase<n>diariamente..."
+            "text": "Você já tem que lidar comigo e minhas<n>mancadas quase diariamente..."
         },
         {
             "name": "Meisho Doto",
-            "text": "Eu não quero cansar você mais do<n>que já canso... Você precisa de um<n>descanso... longe de mim..."
+            "text": "Eu não quero cansar você mais do que já<n>canso...\nVocê precisa de um descanso...<n>longe de mim..."
         },
         {
-            "text": "Deixando de lado a forma<n>autodepreciativa como ela se<n>expressa, Meisho Doto está<n>claramente tentando ser atenciosa."
+            "text": "Deixando de lado a forma<n>autodepreciativa como ela se\nexpressa,<n>Meisho Doto está claramente tentando<n>ser atenciosa."
         },
         {
             "name": "Meisho Doto",
-            "text": "É por isso que eu estava fugindo...<n>Mas aí você teve que vir e correr<n>atrás de mim! Eu estou te falando,<n>vou te causar problemas!",
+            "text": "É por isso que eu estava fugindo... Mas<n>aí você teve que vir e\ncorrer atrás de<n>mim! Eu estou te falando, vou te causar<n>problemas!",
             "choice_data_list": [
                 "Mas é exatamente isso que eu quero!"
             ]
@@ -158,15 +159,15 @@
             ]
         },
         {
-            "text": "Explico que, como treinador dela, é<n>natural que ela tome muito do meu<n>tempo. Na verdade, quero que ela<n>confie em mim — que se apoie mais<n>em mim."
+            "text": "Explico que, como treinador dela, é<n>natural que ela\ntome muito do meu<n>tempo. Na verdade, quero que\nela<n>confie em mim — que se apoie mais em<n>mim."
         },
         {
             "name": "Meisho Doto",
-            "text": "Er... Se eu fosse me a-a-apoiar em<n>você... eu provavelmente te<n>esmagaria..."
+            "text": "Er... Se eu fosse me a-a-apoiar em<n>\nvocê... eu provavelmente te esmagaria..."
         },
         {
             "name": "Meisho Doto",
-            "text": "No minuto em que déssemos o braço,<n>eu provavelmente tropeçaria e te<n>arrastaria comigo... Oooh, haveria<n>pedaços para todos os lados...",
+            "text": "No minuto em que déssemos o braço, eu<n>provavelmente tropeçaria e\nte arrastaria<n>comigo... Oooh, haveria pedaços para<n>todos os lados...",
             "choice_data_list": [
                 "Mas contanto que eu me\nlevante, está tudo bem,\nnão é?"
             ]
@@ -183,9 +184,9 @@
             "text": "E-eu... Er... Obrigada?"
         },
         {
-            "text": "Ela parece um pouco confusa, mas<n>pelo menos agora ela sabe que <i>pode</i><n>me pedir ajuda quando necessário.<n>Cabe a ela aceitar ou não.",
+            "text": "Ela parece um pouco confusa, mas pelo<n>menos agora ela sabe que\n<i>pode</i> me<n>pedir ajuda quando necessário. Cabe a<n>ela aceitar ou não.",
             "choice_data_list": [
-                "Agora... Vamos comprar\numas roupas para você!"
+                "Agora... Vamos comprar umas roupas para você!"
             ]
         },
         {
@@ -197,7 +198,7 @@
             "text": "Er... Então, uh... vamos?"
         },
         {
-            "text": "A perpetuamente perplexa Meisho<n>Doto e eu fazemos nosso caminho de<n>volta às ruas, prontos para as<n>compras..."
+            "text": "A perpetuamente perplexa Meisho Doto<n>e eu fazemos\nnosso caminho de volta às<n>ruas, prontos para as compras..."
         },
         {
             "name": "Staff",
@@ -205,14 +206,14 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "Já?! T-teríamos chegado a tempo se<n>eu não tivesse fugido... Sinto muito..."
+            "text": "Já?! T-teríamos chegado a tempo se\neu<n>não tivesse fugido... Sinto muito..."
         },
         {
             "name": "Meisho Doto",
-            "text": "T-talvez eu esteja mesmo...<n>destinada a usar sacos plásticos..."
+            "text": "T-talvez eu esteja mesmo... destinada a<n>usar sacos plásticos..."
         },
         {
-            "text": "Consolo a desolada Meisho Doto.<n>Talvez algum dia ela me peça ajuda<n>por vontade própria, mas até lá, terei<n>que continuar oferecendo..."
+            "text": "Consolo a desolada Meisho Doto.<n>Talvez algum dia ela me peça ajuda\npor<n>vontade própria, mas até lá, terei que<n>continuar oferecendo..."
         }
     ]
 }

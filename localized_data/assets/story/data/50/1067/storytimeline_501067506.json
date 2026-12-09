@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "...Não, algo não está certo. Isso não<n>\nchega aos pés dos melhores<n>dançarinos."
+            "text": "...Não, algo não está certo. Isso não<n>\nchega aos pés dos melhores dançarinos."
         },
         {
             "name": "Satono Diamond",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Satono Diamond parece estar um<n>pouco\nfora de sintonia por algum<n>motivo.",
+            "text": "Satono Diamond parece estar um pouco<n>\nfora de sintonia por algum motivo.",
             "choice_data_list": [
                 "Tem algo em sua mente?"
             ]
@@ -44,23 +45,23 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Estou dando o meu melhor para<n>melhorar\ntambém, mas não tem como<n>eu chegar\nao nível dela em tão pouco<n>tempo."
+            "text": "Estou dando o meu melhor para<n>melhorar\ntambém, mas não tem como eu<n>chegar\nao nível dela em tão pouco<n>tempo."
         },
         {
             "name": "Satono Diamond",
-            "text": "Então eu gostaria que, pelo\nmenos,<n>minha dança fosse algo\nde que eu<n>pudesse me orgulhar.",
+            "text": "Então eu gostaria que, pelo menos,<n>minha dança\nfosse algo de que eu<n>pudesse me orgulhar.",
             "choice_data_list": [
                 "Vamos revisar o básico.",
-                "Tente dançar uma das\nmúsicas da Kitasan Black."
+                "Tente dançar uma das músicas da Kitasan Black."
             ]
         },
         {
             "name": "Satono Diamond",
-            "text": "Ótima ideia. Tenho certeza de que\na<n>Kita canta tão bem porque ela\ndomina<n>o básico perfeitamente."
+            "text": "Ótima ideia. Tenho certeza de que\na<n>Kita canta tão bem porque ela\ndomina o<n>básico perfeitamente."
         },
         {
             "name": "Satono Diamond",
-            "text": "Vou revisar os passos básicos de<n>dança\ne começar a progredir a partir<n>daí..."
+            "text": "Vou revisar os passos básicos de dança<n>\ne começar a progredir a partir daí..."
         },
         {
             "name": "???",
@@ -72,27 +73,27 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Simp. Algo sobre revisar\npassos<n>básicos ou coisa assim."
+            "text": "Simp. Algo sobre revisar\npassos básicos<n>ou coisa assim."
         },
         {
             "name": "Tokai Teio",
-            "text": "Eeee eu sou a pessoa perfeita para<n>procurar\nquando você precisa de<n>mais animação\nnos seus passos!<n>Quer que eu te ensine?"
+            "text": "Eeee eu sou a pessoa perfeita para<n>procurar\nquando você precisa de mais<n>animação\nnos seus passos! Quer que eu<n>te ensine?"
         },
         {
             "name": "Satono Diamond",
-            "text": "(A Teio certamente fez seu\nnome com<n>seus passos. Mas eu\nsei o quanto a<n>Kita a admira...)"
+            "text": "(A Teio certamente fez seu nome com<n>seus\npassos. Mas eu sei o quanto a Kita<n>a admira...)"
         },
         {
             "name": "Satono Diamond",
-            "text": "(Eu me sentiria mal se aproveitasse<n>essa\nchance de aprender diretamente<n>com a\nTeio enquanto ela perdia a<n>oportunidade...)"
+            "text": "(Eu me sentiria mal se aproveitasse essa<n>\nchance de aprender diretamente com a<n>\nTeio enquanto ela perdia a<n>oportunidade...)"
         },
         {
             "name": "Satono Diamond",
-            "text": "(Não. Não é hora de hesitar. Eu fiz<n>uma\npromessa a mim mesma de que<n>iria melhorar!)"
+            "text": "(Não. Não é hora de hesitar. Eu fiz uma<n>\npromessa a mim mesma de que iria<n>melhorar!)"
         },
         {
             "name": "Satono Diamond",
-            "text": "Eu adoraria que você me\nensinasse,<n>Teio! Mas..."
+            "text": "Eu adoraria que você me ensinasse,<n>Teio! Mas..."
         },
         {
             "name": "Tokai Teio",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Podemos manter isso em segredo da<n>Kita?\nMe sinto culpada por ter você<n>só para mim."
+            "text": "Podemos manter isso em segredo da<n>Kita?\nMe sinto culpada por ter você só<n>para mim."
         },
         {
             "name": "Tokai Teio",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de aprender com a mestra<n>dos\npassos, a própria Tokai Teio,<n>Satono Diamond\nse move com mais<n>agilidade do que antes."
+            "text": "Depois de aprender com a mestra dos<n>passos,\na própria Tokai Teio, Satono<n>Diamond se\nmove com mais agilidade<n>do que antes."
         },
         {
             "name": "Satono Diamond",
@@ -116,7 +117,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Isso pode ser perfeito. Acho que<n>ouvir\na voz dela me motivaria a<n>superá-la!"
+            "text": "Isso pode ser perfeito. Acho que ouvir\na<n>voz dela me motivaria a superá-la!"
         },
         {
             "name": "Satono Diamond",
@@ -132,7 +133,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "(Talvez esse seja o poder que me<n>falta!)"
+            "text": "(Talvez esse seja o poder que me falta!)"
         },
         {
             "name": "Satono Diamond",
@@ -148,7 +149,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "É um pouco preocupante, mas\nos<n>movimentos dela parecem\nmuito mais<n>afiados do que antes!"
+            "text": "É um pouco preocupante, mas os<n>movimentos\ndela parecem muito mais<n>afiados do que antes!"
         }
     ]
 }

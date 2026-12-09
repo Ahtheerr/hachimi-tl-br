@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Ei, aquela ali não é a City? Será que<n>ela\ntá no meio de um trabalho como<n>modelo?"
+            "text": "Ei, aquela ali não é a City? Será que ela<n>\ntá no meio de um trabalho como<n>modelo?"
         },
         {
             "name": "Nice Nature",
-            "text": "Uau... Só o jeito que ela fica em pé já<n>\nemana uma aura de outro mundo..."
+            "text": "Uau... Só o jeito que ela fica em pé\njá<n>emana uma aura de outro mundo..."
         },
         {
             "name": "Fotógrafo",
-            "text": "Hmmm, eu quero ver um pouco mais<n>de sol no\nseu rosto... Vamos fazer<n>uma pausa rápida!"
+            "text": "Hmmm, eu quero ver um pouco mais de<n>sol\nno seu rosto... Vamos fazer uma<n>pausa rápida!"
         },
         {
             "name": "Gold City",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Ah, Nature. O que tá fazendo por aqui?<n>\nCom o seu treinador também, tô<n>vendo.",
+            "text": "Ah, Nature. O que tá fazendo por aqui?<n>\nCom o seu treinador também, tô vendo.",
             "choice_data_list": [
                 "A gente só estava voltando para ca—"
             ]
@@ -37,11 +38,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Meus sentimentos vão além da<n>admiração—é\nadoração! Eu me sinto<n>tão abençoada!"
+            "text": "Meus sentimentos vão além da<n>admiração—é\nadoração! Eu me sinto tão<n>abençoada!"
         },
         {
             "name": "Gold City",
-            "text": "Pfft... Haha! Essa eu\nnunca tinha<n>ouvido antes."
+            "text": "Pfft... Haha! Essa eu nunca tinha ouvido<n>antes."
         },
         {
             "name": "Fotógrafo",
@@ -55,12 +56,12 @@
             "name": "Gold City",
             "text": "Ahn... Calma aí. Não quero incomodar<n>eles.",
             "choice_data_list": [
-                "Você quer tentar? Você estava\nagorinha falando do quanto\nadmira ela, afinal de contas."
+                "Você quer tentar? Você estava agorinha\nfalando do quanto admira ela, afinal de contas."
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Espera aí! Eu só tava falando! Não<n>tem\ncomo eu fazer isso! Eu não sou<n>modelo!",
+            "text": "Espera aí! Eu só tava falando! Não tem<n>\ncomo eu fazer isso! Eu não sou modelo!",
             "choice_data_list": [
                 "Você nunca vai saber se não tentar.",
                 "Você nunca vai saber se não tentar.",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Espera aí! Eu só tava falando! Não<n>tem\ncomo eu fazer isso! Eu não sou<n>modelo!",
+            "text": "Espera aí! Eu só tava falando! Não tem<n>\ncomo eu fazer isso! Eu não sou modelo!",
             "choice_data_list": [
                 "Você nunca vai saber se não tentar.",
                 "Você nunca vai saber se não tentar.",
@@ -80,11 +81,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "I-isso pode até ser verdade, mas o<n>fato\nde que é impossível pra mim é o<n>próprio\nmotivo de eu <i>admirar</i> as<n>modelos!"
+            "text": "I-isso pode até ser verdade, mas o fato<n>\nde que é impossível pra mim é o próprio<n>\nmotivo de eu <i>admirar</i> as modelos!"
         },
         {
             "name": "Gold City",
-            "text": "...Eu entendo totalmente o que\nvocê tá<n>dizendo. Dizem que o\nprimeiro passo<n>é o mais difícil."
+            "text": "...Eu entendo totalmente o que você tá<n>dizendo.\nDizem que o primeiro passo é o<n>mais difícil."
         },
         {
             "name": "Gold City",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Sério? Você tá falando sério mesmo?!<n>\nEu não sei se consigo fazer isso!"
+            "text": "Sério? Você tá falando sério mesmo?!\nEu<n>não sei se consigo fazer isso!"
         },
         {
             "text": "E assim, a sessão de fotos começa."
@@ -117,11 +118,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Hahaha! Como é que você\nconsegue<n>fazer isso?!"
+            "text": "Hahaha! Como é que você consegue<n>fazer isso?!"
         },
         {
             "name": "Fotógrafo",
-            "text": "Incrível! Esse é o sorriso\nque eu<n>queria ver!"
+            "text": "Incrível! Esse é o sorriso que eu queria<n>ver!"
         },
         {
             "name": "Nice Nature",
@@ -136,11 +137,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Aham, valeu. E você é boa\nde<n>bajulação, como sempre."
+            "text": "Aham, valeu. E você é boa\nde bajulação,<n>como sempre."
         },
         {
             "name": "Gold City",
-            "text": "Heh... Bom, eu te mando uma cópia<n>quando\na revista sair. Aí você pode<n>ver como ficou."
+            "text": "Heh... Bom, eu te mando uma cópia<n>quando\na revista sair. Aí você pode ver<n>como ficou."
         },
         {
             "name": "Nice Nature",
@@ -148,7 +149,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Pera, por que a nossa foto tá tão<n>grande?!\nEu não mereço um espaço<n>tão enorme!",
+            "text": "Pera, por que a nossa foto tá tão<n>grande?!\nEu não mereço um espaço tão<n>enorme!",
             "choice_data_list": [
                 "Parece que você também tá nos assuntos\ndo momento na internet. Olha só.",
                 "Parece que você também tá nos assuntos\ndo momento na internet. Olha só."
@@ -156,10 +157,10 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Não, não me mostra! Eu não quero<n>\nver o que todos os haters tão—"
+            "text": "Não, não me mostra! Eu não quero\nver o<n>que todos os haters tão—"
         },
         {
-            "text": "A tela está cheia de comentários<n>elogiando\nos belos sorrisos da Gold<n>City e da Nice\nNature... e desejando<n>sucesso para elas."
+            "text": "A tela está cheia de comentários<n>elogiando\nos belos sorrisos da Gold City<n>e da Nice\nNature... e desejando sucesso<n>para elas."
         },
         {
             "name": "Nice Nature",
@@ -178,7 +179,7 @@
             "text": "...É, tá bom."
         },
         {
-            "text": "A Nice Nature parece mais<n>entusiasmada\ndo que o normal no<n>treino depois disso."
+            "text": "A Nice Nature parece mais<n>entusiasmada\ndo que o normal no treino<n>depois disso."
         },
         {
             "name": "Nice Nature",
@@ -189,7 +190,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Então é por isso que você é o<n>treinador\nda Nature, né? Você tem<n>habilidade.",
+            "text": "Então é por isso que você é o treinador<n>\nda Nature, né? Você tem habilidade.",
             "choice_data_list": [
                 "Poxa, obrigado!"
             ]
@@ -200,7 +201,7 @@
         },
         {
             "name": "Fotógrafo",
-            "text": "Incrível! Esse é o sorriso\nque eu<n>queria ver!"
+            "text": "Incrível! Esse é o sorriso que eu queria<n>ver!"
         },
         {
             "name": "Nice Nature",
@@ -208,18 +209,18 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Bom trabalho, Treinador. Como foi<n>sua\nprimeira experiência como<n>modelo?",
+            "text": "Bom trabalho, Treinador. Como foi sua<n>\nprimeira experiência como modelo?",
             "choice_data_list": [
                 "Muito tensa."
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Ah, sério? Eu achei que você foi<n>muito bem."
+            "text": "Ah, sério? Eu achei que você foi muito<n>bem."
         },
         {
             "name": "Nice Nature",
-            "text": "E City, você arrasou, como o<n>esperado.\nÉ como se tivesse<n>transformado o\nespaço todo com a<n>sua presença."
+            "text": "E City, você arrasou, como o esperado.<n>\nÉ como se tivesse transformado o<n>\nespaço todo com a sua presença."
         },
         {
             "name": "Nice Nature",
@@ -227,7 +228,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Era exatamente isso que eu ia te<n>dizer."
+            "text": "Era exatamente isso que eu ia te dizer."
         },
         {
             "name": "Nice Nature",
@@ -235,7 +236,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Sobre o que você acha que a gente<n>\ntava conversando durante a sessão<n>de\nfotos? Era de você, Nature. O<n>tempo todo."
+            "text": "Sobre o que você acha que a gente tava<n>\nconversando durante a sessão de fotos?<n>\nEra de você, Nature. O tempo todo."
         },
         {
             "name": "Nice Nature",
@@ -246,7 +247,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "O quê?! Aqueles sorrisos todos<n>vieram\nporque estavam falando de<n>mim?!"
+            "text": "O quê?! Aqueles sorrisos todos vieram<n>\nporque estavam falando de mim?!"
         },
         {
             "name": "Nice Nature",
@@ -264,20 +265,20 @@
             "name": "Nice Nature",
             "text": "...Aaarg! Nããão!",
             "choice_data_list": [
-                "Parece que temos mais\numa corrida para vencer!",
-                "Parece que temos mais\numa corrida para vencer!"
+                "Parece que temos mais uma corrida para vencer!",
+                "Parece que temos mais uma corrida para vencer!"
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "<i>Suspiro...</i> Você não faz ideia\nde como<n>eu tô me sentindo..."
+            "text": "<i>Suspiro...</i> Você não faz ideia\nde como eu<n>tô me sentindo..."
         },
         {
             "name": "Nice Nature",
-            "text": "Mas tudo bem, entendi. Vou dar<n>\naquele bom e velho \"meu melhor\" e<n>\ntentar brilhar do meu próprio jeito."
+            "text": "Mas tudo bem, entendi. Vou dar\naquele<n>bom e velho \"meu melhor\" e\ntentar<n>brilhar do meu próprio jeito."
         },
         {
-            "text": "A Nice Nature parece mais<n>entusiasmada\ndo que o normal no<n>treino depois disso."
+            "text": "A Nice Nature parece mais<n>entusiasmada\ndo que o normal no treino<n>depois disso."
         }
     ]
 }

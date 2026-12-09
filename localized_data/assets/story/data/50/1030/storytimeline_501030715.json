@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Termino os preparativos para o treino<n>de\namanhã e começo a ir para casa. É<n>quando\nvejo Rice Shower correndo<n>na pista."
+            "text": "Termino os preparativos para o treino<n>de\namanhã e começo a ir para casa. É<n>quando\nvejo Rice Shower correndo na<n>pista."
         },
         {
             "name": "Rice Shower",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Já que você está se esforçando\ntanto<n>pela Rice, eu também\npreciso me<n>esforçar bastante.",
+            "text": "Já que você está se esforçando tanto<n>pela\nRice, eu também preciso me<n>esforçar bastante.",
             "choice_data_list": [
                 "Então vamos treinar juntos por um tempinho.",
                 "Só saber que você se preocupa\ncomigo já é suficiente."
@@ -69,7 +70,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Já que você está se esforçando\ntanto<n>pela Rice, eu também\npreciso me<n>esforçar bastante.",
+            "text": "Já que você está se esforçando tanto<n>pela\nRice, eu também preciso me<n>esforçar bastante.",
             "choice_data_list": [
                 "Então vamos treinar juntos por um tempinho.",
                 "Só saber que você se preocupa\ncomigo já é suficiente."
@@ -85,7 +86,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fico de olho em Rice Shower<n>\nenquanto ela faz seu treino extra."
+            "text": "Fico de olho em Rice Shower\nenquanto<n>ela faz seu treino extra."
         },
         {
             "name": "Rice Shower",
@@ -107,7 +108,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Preciso me trocar primeiro, mas, se<n>\nvocê esperar bem aqui, volto<n>rapidinho!"
+            "text": "Preciso me trocar primeiro, mas, se\nvocê<n>esperar bem aqui, volto rapidinho!"
         },
         {
             "name": "Monólogo",

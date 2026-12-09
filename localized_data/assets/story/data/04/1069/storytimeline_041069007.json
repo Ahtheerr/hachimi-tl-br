@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje marca o início do acampamento<n>de verão. Mostro a Sakura Chiyono O<n>minhas notas sobre nossa agenda e<n>no que quero que ela foque."
+            "text": "Hoje marca o início do acampamento de<n>verão.\nMostro a Sakura Chiyono O<n>minhas notas sobre\nnossa agenda e no<n>que quero que ela foque."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Certo, certo... Acho que isso é típico<n>de um acampamento de verão —<n>temos muita coisa para fazer!",
+            "text": "Certo, certo... Acho que isso é típico de<n>um\nacampamento de verão — temos<n>muita coisa para fazer!",
             "choice_data_list": [
                 "É uma carga de trabalho maior. Acha que\naguenta?",
                 "É uma carga de trabalho maior. Acha que\naguenta?"
@@ -21,19 +22,19 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Sim! Problemas que preciso trabalhar,<n>técnicas que posso usar para<n>melhorar — estão todos escritos aqui<n>neste caderno."
+            "text": "Sim! Problemas que preciso trabalhar,<n>técnicas que posso usar\npara melhorar —<n>estão todos escritos aqui neste caderno."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Imagino que você tenha lido aqueles<n>livros que comprou e pensado muito<n>para criar este regime."
+            "text": "Imagino que você tenha lido aqueles<n>livros que\ncomprou e pensado muito<n>para criar este regime."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "O que significa que todo o seu carinho<n>e trabalho duro como treinador estão<n>reunidos aqui — é o seu Treina-tário!"
+            "text": "O que significa que todo o seu carinho e<n>trabalho duro\ncomo treinador estão<n>reunidos aqui — é o seu Treina-tário!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Apenas observe — vou usar nosso<n>tempo no acampamento para<n>melhorar o máximo que puder!"
+            "text": "Apenas observe — vou usar nosso tempo<n>no\nacampamento para melhorar o<n>máximo que puder!"
         },
         {
             "name": "Monólogo",
@@ -45,15 +46,15 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Não posso parar ainda! Mais dez<n>séries! \"A Chiyo que caminha por aí<n>encontra o portão de largada\"!"
+            "text": "Não posso parar ainda! Mais dez séries!<n>\"A Chiyo\nque caminha por aí encontra o<n>portão de largada\"!"
         },
         {
             "name": "Estudante no Acampamento A",
-            "text": "Ei, você não acha que a Chiyo parece<n>quase uma pessoa diferente desde<n>que veio para cá?"
+            "text": "Ei, você não acha que a Chiyo parece<n>quase\numa pessoa diferente desde que<n>veio para cá?"
         },
         {
             "name": "Estudante no Acampamento B",
-            "text": "É, ela está super dedicada. Temos<n>que treinar mais pesado também!"
+            "text": "É, ela está super dedicada. Temos que<n>treinar mais pesado também!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -61,24 +62,24 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Senti que todo mundo estava me<n>encarando no caminho para cá... Eu<n>estava fazendo algo estranho?",
+            "text": "Senti que todo mundo estava me<n>encarando no\ncaminho para cá... Eu<n>estava fazendo algo estranho?",
             "choice_data_list": [
                 "Não, você estava apenas sendo você mesma."
             ]
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Oh? Acho que não há nada com que<n>se preocupar então..."
+            "text": "Oh? Acho que não há nada com que se<n>preocupar então..."
         },
         {
             "name": "Monólogo",
-            "text": "Nossos dias de treino interminável<n>continuam e, antes que percebamos,<n>o acampamento chega ao fim."
+            "text": "Nossos dias de treino interminável<n>continuam e, antes\nque percebamos, o<n>acampamento chega ao fim."
         },
         {
             "name": "Sakura Chiyono O",
             "text": "R-sério?!",
             "choice_data_list": [
-                "Sim, seu tempo definitivamente\nmelhorou desde\no início do acampamento."
+                "Sim, seu tempo definitivamente melhorou desde\no início do acampamento."
             ]
         },
         {
@@ -87,7 +88,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Não é muito... quase nada na verdade,<n>mas ainda assim! Estou muito mais<n>perto da Maruzen agora, não estou?",
+            "text": "Não é muito... quase nada na verdade,<n>mas ainda assim!\nEstou muito mais perto<n>da Maruzen agora, não estou?",
             "choice_data_list": [
                 "Com certeza está. Você sente isso?",
                 "Com certeza está. Você sente isso?"
@@ -99,26 +100,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nosso acampamento de verão chega<n>ao fim. E agora..."
+            "text": "Nosso acampamento de verão chega ao<n>fim. E agora..."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Eu não sabia que estava<n>acontecendo um festival tão perto.<n>Obrigada por me trazer aqui!",
+            "text": "Eu não sabia que estava acontecendo<n>um\nfestival tão perto. Obrigada por me<n>trazer aqui!",
             "choice_data_list": [
                 "Um pequeno agrado por\ntodo o seu trabalho duro."
             ]
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Hehe. Então vou me certificar de<n>aproveitar ao máximo! Algodão doce,<n>pescaria de yo-yo, pescar peixinhos<n>dourados e... Oh!"
+            "text": "Hehe. Então vou me certificar de<n>aproveitar ao máximo! Algodão\ndoce,<n>pescaria de yo-yo, pescar peixinhos<n>dourados e... Oh!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Este cachorrinho de pelúcia, não te<n>lembra um pouco a Maruzen? Tipo<n>como ele é fofinho e tem esses olhos<n>gentis!"
+            "text": "Este cachorrinho de pelúcia, não te<n>lembra um pouco a\nMaruzen? Tipo como<n>ele é fofinho e tem esses olhos gentis!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ele é tão fofo! Ei, amiguinho, você<n>quer vir para casa comigo?",
+            "text": "Ele é tão fofo! Ei, amiguinho, você quer<n>vir para casa comigo?",
             "choice_data_list": [
                 "Me lembra você, na verdade.",
                 "Me lembra você, na verdade."
@@ -130,11 +131,11 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Espera, n-n-não! Esquece! Ahaha. Oh,<n>Treinador, você é engraçado, sabia?"
+            "text": "Espera, n-n-não! Esquece! Ahaha. Oh,<n>\nTreinador, você é engraçado, sabia?"
         },
         {
             "name": "Dono da Barraca",
-            "text": "Vocês dois gostaram daquele bicho<n>de pelúcia? Então por que não tentam<n>o nosso desafio de katanuki?"
+            "text": "Vocês dois gostaram daquele bicho de<n>pelúcia? Então\npor que não tentam o<n>nosso desafio de katanuki?"
         },
         {
             "name": "Sakura Chiyono O",
@@ -142,15 +143,15 @@
         },
         {
             "name": "Dono da Barraca",
-            "text": "Funciona assim: você pega esta<n>folha de doce aqui e, usando uma<n>agulha e seus dedos, recorta a forma<n>no meio!"
+            "text": "Funciona assim: você pega esta folha de<n>doce aqui e,\nusando uma agulha e seus<n>dedos, recorta a forma no meio!"
         },
         {
             "name": "Dono da Barraca",
-            "text": "Faça um corte limpo e eu te dou o<n>cãozinho como prêmio! Que tal?<n>Querem tentar?"
+            "text": "Faça um corte limpo e eu te dou o<n>cãozinho\ncomo prêmio! Que tal?<n>Querem tentar?"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ooh, eu gosto muito do cãozinho,<n>mas... isso parece meio difícil.",
+            "text": "Ooh, eu gosto muito do cãozinho, mas...<n>isso parece meio difícil.",
             "choice_data_list": [
                 "Eu vou tentar!",
                 "Eu vou tentar!"
@@ -162,29 +163,29 @@
         },
         {
             "name": "Monólogo",
-            "text": "Todo empolgado para ganhar o<n>prêmio da Chiyono O, tento o desafio<n>de katanuki, apenas para descobrir<n>que é mais difícil do que eu pensava..."
+            "text": "Todo empolgado para ganhar o prêmio<n>da Chiyono\nO, tento o desafio de<n>katanuki, apenas para\ndescobrir que é<n>mais difícil do que eu pensava..."
         },
         {
             "name": "Dono da Barraca",
-            "text": "Opa, quase, mas não foi dessa vez.<n>Que tal tentar de novo?",
+            "text": "Opa, quase, mas não foi dessa vez. Que<n>tal tentar de novo?",
             "choice_data_list": [
                 "Certo! Vou conseguir desta vez!"
             ]
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Espera, hum, Treinador? Talvez você<n>devesse começar longe das<n>reentrâncias!"
+            "text": "Espera, hum, Treinador? Talvez você<n>\ndevesse começar longe das reentrâncias!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Olhando suas tentativas anteriores,<n>descascar lentamente o perímetro<n>pareceu a opção mais segura, então...",
+            "text": "Olhando suas tentativas anteriores,<n>descascar lentamente\no perímetro<n>pareceu a opção mais segura, então...",
             "choice_data_list": [
-                "Entendi! Sempre posso\ncontar com você, Chiyo!"
+                "Entendi! Sempre posso contar com você, Chiyo!"
             ]
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "O-quê? Não, eu só estava fazendo<n>anotações enquanto observava... De<n>qualquer forma, você consegue!"
+            "text": "O-quê? Não, eu só estava fazendo<n>anotações enquanto\nobservava... De<n>qualquer forma, você consegue!"
         },
         {
             "name": "Dono da Barraca",
@@ -204,7 +205,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ehehe! Vou te chamar de Sakura<n>Dog-O. Au, au!",
+            "text": "Ehehe! Vou te chamar de Sakura Dog-O.<n>Au, au!",
             "choice_data_list": [
                 "Ele realmente se parece com você.",
                 "Ele realmente se parece com você."
@@ -216,35 +217,35 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ahem! Se ele se parece comigo ou<n>não à parte, hum... obrigada mais uma<n>vez."
+            "text": "Ahem! Se ele se parece comigo ou não\nà<n>parte, hum... obrigada mais uma vez."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Não apenas por este amiguinho, mas<n>por todo o acampamento de verão e<n>por tudo o que veio antes também..."
+            "text": "Não apenas por este amiguinho, mas<n>por todo o\nacampamento de verão e por<n>tudo o que veio antes também..."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Lembra do que você me disse uma<n>vez? Que me observar te dá forças e<n>me ver trabalhar duro te dá coragem."
+            "text": "Lembra do que você me disse uma vez?<n>Que me observar\nte dá forças e me ver<n>trabalhar duro te dá coragem."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Eu sinto o mesmo. Quando vejo você<n>trabalhando duro, isso me faz querer<n>dar o meu melhor também."
+            "text": "Eu sinto o mesmo. Quando vejo você<n>trabalhando\nduro, isso me faz querer dar<n>o meu melhor também."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Encontrei mais força do que jamais<n>encontrei sozinha. Cheguei muito<n>mais longe do que jamais<n>conseguiria sozinha."
+            "text": "Encontrei mais força do que jamais<n>encontrei sozinha.\nCheguei muito mais<n>longe do que jamais conseguiria<n>sozinha."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Então eu sei que, enquanto<n>continuarmos trabalhando duro<n>juntos, eu posso ficar ainda mais<n>forte!"
+            "text": "Então eu sei que, enquanto<n>continuarmos trabalhando\nduro juntos,<n>eu posso ficar ainda mais forte!"
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Eu serei sua fonte de força e você<n>será a minha."
+            "text": "Eu serei sua fonte de força e você será a<n>minha."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "E então, até vencer o Derby não será<n>apenas um sonho distante — seremos<n>fortes o suficiente para fazer isso de<n>verdade!"
+            "text": "E então, até vencer o Derby não será<n>apenas um sonho distante\n— seremos<n>fortes o suficiente para fazer isso de<n>verdade!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -256,7 +257,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Eu... eu vou realizar meus sonhos!<n>Mesmo que eu não consiga crescer<n>tão rápido quanto as outras, não<n>importa quanto tempo leve, eu juro<n>que vou!"
+            "text": "Eu... eu vou realizar meus sonhos!<n>Mesmo que eu\nnão consiga crescer tão<n>rápido quanto as outras,\nnão importa<n>quanto tempo leve, eu juro que vou!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -264,7 +265,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como se concordassem, fogos de<n>artifício florescem brilhantes no céu<n>noturno."
+            "text": "Como se concordassem, fogos de<n>artifício\nflorescem brilhantes no céu<n>noturno."
         }
     ]
 }

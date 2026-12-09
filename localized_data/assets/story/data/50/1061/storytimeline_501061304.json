@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "King Halo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Assistente Ocupado",
-            "text": "Se eu me lembro bem, a corredora<n>que deve\nser a Umamusume do ano<n>tá num outro local..."
+            "text": "Se eu me lembro bem, a corredora que<n>deve\nser a Umamusume do ano tá num<n>outro local..."
         },
         {
             "name": "Repórter Ocupado",
-            "text": "Aquela sênior?! Então vamos\nnos<n>apressar e dar o fora daqui!\nPeguem<n>todo o equipamento, rápido!",
+            "text": "Aquela sênior?! Então vamos nos<n>\napressar e dar o fora daqui! Peguem<n>\ntodo o equipamento, rápido!",
             "color_text_info_list": [
                 "sênior"
             ]
@@ -25,19 +26,19 @@
         },
         {
             "name": "King Halo",
-            "text": "O que importa é como nós agiremos<n>\nde agora em diante, e como nos<n>\ndestacaremos em corridas futuras."
+            "text": "O que importa é como nós agiremos\nde<n>agora em diante, e como nos<n>\ndestacaremos em corridas futuras."
         },
         {
             "name": "King Halo",
-            "text": "Estamos indo na direção certa,<n>Treinador.\nComo uma Umamusume<n>de primeira classe,\nnão vou me<n>desviar do caminho a seguir."
+            "text": "Estamos indo na direção certa,<n>Treinador.\nComo uma Umamusume de<n>primeira classe,\nnão vou me desviar do<n>caminho a seguir."
         },
         {
             "name": "King Halo",
-            "text": "Vamos manter a nossa mira\nna turnê<n>da Tríplice Coroa."
+            "text": "Vamos manter a nossa mira\nna turnê da<n>Tríplice Coroa."
         },
         {
             "name": "Monólogo",
-            "text": "As corredoras têm apenas uma<n>chance\nde participar da turnê da<n>Tríplice Coroa,\numa série composta<n>pela Satsuki Sho,\no Japanese Derby e<n>a Kikuka Sho.",
+            "text": "As corredoras têm apenas uma chance<n>\nde participar da turnê da Tríplice Coroa,<n>\numa série composta pela Satsuki Sho,\no<n>Japanese Derby e a Kikuka Sho.",
             "color_text_info_list": [
                 "Satsuki Sho",
                 "Kikuka Sho"
@@ -45,7 +46,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não é preciso dizer, mas muitas<n>Umamusumes\nsonham em conquistar<n>a vitória lá, então a\nconcorrência com<n>certeza vai ser acirrada.",
+            "text": "Não é preciso dizer, mas muitas<n>Umamusumes\nsonham em conquistar a<n>vitória lá, então a\nconcorrência com<n>certeza vai ser acirrada.",
             "choice_data_list": [
                 "Se você está preparada, então vamos lá.",
                 "Se você está preparada, então vamos lá."
@@ -61,7 +62,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E com isso, está decidido. O nosso<n>\npróximo objetivo será a primeira<n>corrida\nda turnê da Tríplice Coroa: a<n>Satsuki Sho."
+            "text": "E com isso, está decidido. O nosso<n>\npróximo objetivo será a primeira corrida<n>\nda turnê da Tríplice Coroa: a Satsuki<n>Sho."
         }
     ]
 }

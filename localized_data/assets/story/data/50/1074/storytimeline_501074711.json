@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro Bright",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Uma Mejiro que não aprende\nnada<n>com a derrota? Inconcebível...",
+            "text": "Uma Mejiro que não aprende nada\ncom<n>a derrota? Inconcebível...",
             "choice_data_list": [
                 "Estamos apenas começando!",
                 "Estamos apenas começando!",
@@ -20,7 +21,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Uma Mejiro que não aprende\nnada<n>com a derrota? Inconcebível...",
+            "text": "Uma Mejiro que não aprende nada\ncom<n>a derrota? Inconcebível...",
             "choice_data_list": [
                 "Estamos apenas começando!",
                 "Estamos apenas começando!",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "...Hehe. Como é a sua\ncara dizer isso,<n>Treinador."
+            "text": "...Hehe. Como é a sua cara dizer isso,<n>Treinador."
         },
         {
             "name": "Mejiro Bright",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Isso me ofende. Não importa\no meu<n>adversário, não\nprovarei a derrota<n>novamente.",
+            "text": "Isso me ofende. Não importa o meu<n>\nadversário, não provarei a derrota<n>novamente.",
             "choice_data_list": [
                 "O que você vai fazer, então?"
             ]

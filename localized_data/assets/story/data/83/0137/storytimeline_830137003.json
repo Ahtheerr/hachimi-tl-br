@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Darley Arabian",
-            "text": "Que tal, pequeno cordeirinho,<n>misturarmos um\npouco de diversão<n>aos nossos treinamentos?"
+            "text": "Que tal, pequeno cordeirinho,<n>misturarmos um\npouco de diversão aos<n>nossos treinamentos?"
         },
         {
             "name": "Darley Arabian",
-            "text": "Será um tipo especial de treinamento,<n>\npossível apenas em um mundo<n>virtual!",
+            "text": "Será um tipo especial de treinamento,<n>\npossível apenas em um mundo virtual!",
             "choice_data_list": [
                 "Claro, estou dentro!"
             ]
@@ -17,15 +18,15 @@
         },
         {
             "name": "Darley Arabian",
-            "text": "Vamos ao Reino da Magia! É um<n>mundo\ntotalmente desconhecido, com<n>regras\nque ninguém conhece! Com<n>certeza será\numa ótima experiência<n>de aprendizado!"
+            "text": "Vamos ao Reino da Magia! É um mundo<n>\ntotalmente desconhecido, com regras<n>\nque ninguém conhece! Com certeza será<n>\numa ótima experiência de aprendizado!"
         },
         {
             "name": "Godolphin Barb",
-            "text": "Que tal a Savana Selvagem? Observar<n>e\ninteragir com os animais pode nos<n>permitir\ndescobrir o segredo de sua<n>velocidade."
+            "text": "Que tal a Savana Selvagem? Observar e<n>\ninteragir com os animais pode nos<n>permitir\ndescobrir o segredo de sua<n>velocidade."
         },
         {
             "name": "Byerley Turk",
-            "text": "Proponho explorar uma masmorra,<n>\nonde você precisará atravessar<n>ruínas\nantigas. Isso desenvolve o<n>vigor."
+            "text": "Proponho explorar uma masmorra,\nonde<n>você precisará atravessar ruínas\nantigas.<n>Isso desenvolve o vigor."
         },
         {
             "name": "Monólogo",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Darley Arabian",
-            "text": "Olha, um carro voador! E tem\num<n>dragão bem ao lado dele!"
+            "text": "Olha, um carro voador! E tem\num dragão<n>bem ao lado dele!"
         },
         {
             "name": "Darley Arabian",
@@ -82,11 +83,11 @@
         },
         {
             "name": "Byerley Turk",
-            "text": "É bom poder acompanhar seu<n>\nprogresso com tanta clareza, não é?"
+            "text": "É bom poder acompanhar seu\nprogresso<n>com tanta clareza, não é?"
         },
         {
             "name": "Byerley Turk",
-            "text": "Cada dia de prática se torna\nparte de<n>você. Nunca desista de\nseus<n>esforços. Agora, em frente!"
+            "text": "Cada dia de prática se torna\nparte de<n>você. Nunca desista de\nseus esforços.<n>Agora, em frente!"
         }
     ]
 }

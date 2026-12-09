@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nishino Flower",
@@ -13,15 +14,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não dá pra fazer nenhum treino<n>pesado enquanto Nishino Flower está<n>em reabilitação, mas ainda tem muita<n>coisa que dá pra fazer. Se brincar,<n>nossos dias ficam é mais corridos."
+            "text": "Não dá pra fazer nenhum treino pesado<n>enquanto Nishino\nFlower está em<n>reabilitação, mas ainda tem muita coisa<n>que\ndá pra fazer. Se brincar, nossos dias<n>ficam é mais corridos."
         },
         {
             "name": "Treinadora Sênior A",
-            "text": "Ei, <username>! Você tá bem<n>mais animado do que da última vez<n>que eu te vi! Que bom! A gente tava<n>preocupado com você, sabia."
+            "text": "Ei, <username>! Você tá bem mais<n>animado do que da última vez\nque eu te<n>vi! Que bom! A gente tava preocupado<n>com você, sabia."
         },
         {
             "name": "Treinadora Sênior B",
-            "text": "Você parecia bem pra baixo, então a<n>gente tava pensando em te levar pra<n>comer alguma coisa qualquer dia—",
+            "text": "Você parecia bem pra baixo, então a<n>gente tava pensando\nem te levar pra<n>comer alguma coisa qualquer dia—",
             "choice_data_list": [
                 "Vocês!"
             ]
@@ -35,11 +36,11 @@
         },
         {
             "name": "Treinadora Sênior A",
-            "text": "Você quer a nossa ajuda pra<n>preencher o que estiver faltando pra<n>você como Treinador? Nem precisa<n>pedir! Experiência é a melhor<n>professora, mas também tem coisa<n>que só dá pra aprender com colegas!"
+            "text": "Você quer a nossa ajuda pra preencher<n>o que estiver faltando pra\nvocê como<n>Treinador? Nem precisa pedir!<n>Experiência é a melhor\nprofessora, mas<n>também tem coisa que só dá pra<n>aprender com colegas!"
         },
         {
             "name": "Treinadora Sênior B",
-            "text": "Eu treinei alguém que se machucou<n>do mesmo jeito. Ainda tenho minhas<n>anotações antigas, então vou tirar<n>cópias pra você.",
+            "text": "Eu treinei alguém que se machucou do<n>mesmo jeito. Ainda tenho\nminhas<n>anotações antigas, então vou tirar<n>cópias pra você.",
             "choice_data_list": [
                 "Obrigada! Vocês salvaram minha vida!"
             ]
@@ -50,11 +51,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Usando os conselhos das minhas<n>treinadoras sêniores, livros que<n>peguei na biblioteca e anotações<n>antigas, eu começo a montar um<n>programa de reabilitação."
+            "text": "Usando os conselhos das minhas<n>treinadoras sêniores,\nlivros que peguei<n>na biblioteca e anotações antigas,\neu<n>começo a montar um programa de<n>reabilitação."
         },
         {
             "name": "Monólogo",
-            "text": "E, por mais que a reabilitação seja<n>importante, eu também preciso<n>pensar no que vem depois. Eu tô<n>quebrando a cabeça quando ouço<n>uma batida na porta."
+            "text": "E, por mais que a reabilitação seja<n>importante, eu\ntambém preciso pensar<n>no que vem depois. Eu tô\nquebrando a<n>cabeça quando ouço uma batida na<n>porta."
         },
         {
             "name": "Nishino Flower",
@@ -65,26 +66,26 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "Sim! Na verdade, o almoço começou<n>há alguns minutinhos. Então, um... eu<n>fiz isso pra você."
+            "text": "Sim! Na verdade, o almoço começou há<n>alguns\nminutinhos. Então, um... eu fiz<n>isso pra você."
         },
         {
             "name": "Nishino Flower",
-            "text": "Eu estava esperando que a gente<n>comesse junto, então eu fiz almoço<n>pros dois. Eu sou muito boa fazendo<n>almôndegas ao molho agridoce de<n>vinagre. Ehehe.",
+            "text": "Eu estava esperando que a gente<n>comesse junto, então\neu fiz almoço pros<n>dois. Eu sou muito boa fazendo<n>\nalmôndegas ao molho agridoce de<n>vinagre. Ehehe.",
             "choice_data_list": [
                 "Obrigado. Mal posso esperar pra provar."
             ]
         },
         {
             "name": "Nishino Flower",
-            "text": "Hehe, que bom que você gostou. Se<n>tiver mais alguma coisa que você<n>queira comer, pode me dizer. Eu faço<n>no nosso próximo almoço juntos. ♪"
+            "text": "Hehe, que bom que você gostou. Se<n>tiver mais\nalguma coisa que você queira<n>comer, pode me\ndizer. Eu faço no nosso<n>próximo almoço juntos. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "O período de reabilitação da Nishino<n>Flower termina num piscar de olhos.<n>Agora, estamos prontos pra treinar<n>pra valer!"
+            "text": "O período de reabilitação da Nishino<n>Flower termina num\npiscar de olhos.<n>Agora, estamos prontos pra treinar pra<n>valer!"
         },
         {
             "name": "Nishino Flower",
-            "text": "Finalmente podemos começar a<n>treinar! Eu tô pronta quando você<n>estiver—"
+            "text": "Finalmente podemos começar a treinar!<n>\nEu tô pronta quando você estiver—"
         },
         {
             "name": "???",
@@ -100,11 +101,11 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Hmm! O próximo é tiro em subida, é?<n>Moleza! Como representante de<n>classe, eu vou superar qualquer<n>parede ou ladeira que aparecer no<n>meu caminho!"
+            "text": "Hmm! O próximo é tiro em subida, é?<n>Moleza! Como\nrepresentante de classe,<n>eu vou superar qualquer\nparede ou<n>ladeira que aparecer no meu caminho!"
         },
         {
             "name": "Nishino Flower",
-            "text": "(Todo mundo tá se esforçando tanto!<n>E a partir de hoje, eu vou me juntar<n>a elas!)",
+            "text": "(Todo mundo tá se esforçando tanto! E<n>a\npartir de hoje, eu vou me juntar a<n>elas!)",
             "choice_data_list": [
                 "Que tal começar de leve com\numa corrida na pista de areia?"
             ]
@@ -122,7 +123,7 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "...De jeito nenhum! Você montou<n>esse programa só pra mim, e eu<n>confio em você. Então eu não vou me<n>precipitar me comparando com todo<n>mundo."
+            "text": "...De jeito nenhum! Você montou esse<n>programa só\npra mim, e eu confio em<n>você. Então eu não vou\nme precipitar<n>me comparando com todo mundo."
         },
         {
             "name": "Nishino Flower",
@@ -130,11 +131,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Nishino Flower começa o<n>treinamento. Aos poucos, ela<n>consegue voltar a correr no ritmo de<n>antes do machucado."
+            "text": "E assim, Nishino Flower começa o<n>treinamento. Aos poucos,\nela consegue<n>voltar a correr no ritmo de antes do<n>machucado."
         },
         {
             "name": "Monólogo",
-            "text": "Eu também continuo meus estudos,<n>pra ser o Treinador que ela merece.<n>Até que, um dia, a academia anuncia<n>que vai fazer treinos-teste."
+            "text": "Eu também continuo meus estudos, pra<n>ser o Treinador que ela merece.\nAté<n>que, um dia, a academia anuncia que vai<n>fazer treinos-teste."
         },
         {
             "name": "Nishino Flower",
@@ -142,11 +143,11 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "(A última vez que eu corri, eu não<n>consegui acompanhar, por mais que<n>eu tentasse. A lembrança daquele dia<n>ainda dói.)"
+            "text": "(A última vez que eu corri, eu não<n>consegui acompanhar, por\nmais que eu<n>tentasse. A lembrança daquele dia ainda<n>dói.)"
         },
         {
             "name": "Nishino Flower",
-            "text": "(Mas... mas eu venho me esforçando<n>muito com o Treinador. Dessa vez eu<n>vou me sair melhor—)",
+            "text": "(Mas... mas eu venho me esforçando<n>muito com\no Treinador. Dessa vez eu<n>vou me sair melhor—)",
             "choice_data_list": [
                 "V-você vai se sair muito bem lá!"
             ]
@@ -160,7 +161,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Meu tom de voz tremido deve estar<n>longe de ser tranquilizador. Mas, por<n>mais nervosa que a situação seja, a<n>minha confiança na Nishino Flower<n>não vacila.",
+            "text": "Meu tom de voz tremido deve estar<n>longe de ser\ntranquilizador. Mas, por<n>mais nervosa que a situação\nseja, a<n>minha confiança na Nishino Flower não<n>vacila.",
             "choice_data_list": [
                 "Eu sei que você consegue ganhar!"
             ]
@@ -186,19 +187,19 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "(A voz do Treinador estava tremendo,<n>mas eu ouvi aquelas palavras alto e<n>claro. Eu consigo ganhar. Meu treino<n><i>vai</i> valer a pena.)"
+            "text": "(A voz do Treinador estava tremendo,<n>mas eu ouvi aquelas palavras\nalto e<n>claro. Eu consigo ganhar. Meu treino <i>vai</i><n>valer a pena.)"
         },
         {
             "name": "Nishino Flower",
-            "text": "(O Treinador acredita em mim, então<n>eu vou fazer tudo o que eu puder pra<n>compartilhar a minha coragem com<n>ele.)"
+            "text": "(O Treinador acredita em mim, então eu<n>vou fazer tudo o\nque eu puder pra<n>compartilhar a minha coragem com ele.)"
         },
         {
             "name": "Nishino Flower",
-            "text": "(\"Tá tudo bem. Vai dar tudo certo.\" É<n>isso que eu quero transmitir<n>correndo.)"
+            "text": "(\"Tá tudo bem. Vai dar tudo certo.\" É<n>\nisso que eu quero transmitir correndo.)"
         },
         {
             "name": "Nishino Flower",
-            "text": "(Eu quero ver o Treinador feliz. Igual<n>aquele dia em que a mamãe e o papai<n>sorriram tão radiantes!)"
+            "text": "(Eu quero ver o Treinador feliz. Igual<n>aquele dia\nem que a mamãe e o papai<n>sorriram tão radiantes!)"
         },
         {
             "name": "Nishino Flower",
@@ -210,7 +211,7 @@
         },
         {
             "name": "Narradora Umamusume",
-            "text": "Eee acabou a corrida! É Nishino<n>Flower! Nishino Flower fica em<n>primeiro lugar!"
+            "text": "Eee acabou a corrida! É Nishino Flower!<n>\nNishino Flower fica em primeiro lugar!"
         },
         {
             "name": "Nishino Flower",
@@ -221,7 +222,7 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "Consegui, né? Obrigada! Eu... eu vou<n>fazer ainda melhor da próxima vez,<n>então—",
+            "text": "Consegui, né? Obrigada! Eu... eu vou<n>fazer\nainda melhor da próxima vez,<n>então—",
             "choice_data_list": [
                 "E eu vou me esforçar ainda mais pra\nser o Treinador que você merece!",
                 "E eu vou me esforçar ainda mais pra\nser o Treinador que você merece!"
@@ -233,15 +234,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "No meio dos aplausos, Nishino Flower<n>abre um grande sorriso. A expressão<n>dela me lembra aquele campo de<n>flores que vimos juntos."
+            "text": "No meio dos aplausos, Nishino Flower<n>abre um grande sorriso. A\nexpressão<n>dela me lembra aquele campo de flores<n>que vimos juntos."
         },
         {
             "name": "Nishino Flower",
-            "text": "(Treinador, você sempre dá tudo de<n>si. Você se esforça muito — às vezes<n>até demais.)"
+            "text": "(Treinador, você sempre dá tudo de si.<n>Você\nse esforça muito — às vezes até<n>demais.)"
         },
         {
             "name": "Nishino Flower",
-            "text": "(Por isso, um dia eu quero ganhar o<n>primeiro lugar numa corrida G1. Eu<n>quero te dar de presente uma vitória.)"
+            "text": "(Por isso, um dia eu quero ganhar o<n>primeiro lugar numa\ncorrida G1. Eu<n>quero te dar de presente uma vitória.)"
         },
         {
             "name": "Nishino Flower",
@@ -249,7 +250,7 @@
         },
         {
             "name": "Nishino Flower",
-            "text": "(Obrigada por aceitar a coragem que<n>eu compartilhei com você.)"
+            "text": "(Obrigada por aceitar a coragem que eu<n>compartilhei com você.)"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Na volta para casa após um\npasseio<n>com Silence Suzuka..."
+            "text": "Na volta para casa após um\npasseio com<n>Silence Suzuka..."
         },
         {
             "name": "Silence Suzuka",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Falando em água... Você está com<n>sede?",
+            "text": "Falando em água... Você está com sede?",
             "choice_data_list": [
                 "Não, nem tanto."
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Claramente tem algo de\ndiferente<n>com Silence Suzuka.",
+            "text": "Claramente tem algo de\ndiferente com<n>Silence Suzuka.",
             "choice_data_list": [
                 "P-pensando bem, acho que\nestou um pouquinho com sede."
             ]
@@ -44,7 +45,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu tenho água mineral comigo.<n>\nGostaria de um pouco?"
+            "text": "Eu tenho água mineral comigo.\nGostaria<n>de um pouco?"
         },
         {
             "name": "Silence Suzuka",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela se vira, pronta para sair<n>disparada,\nmas eu corro para<n>impedi-la."
+            "text": "Ela se vira, pronta para sair disparada,<n>\nmas eu corro para impedi-la."
         },
         {
             "name": "Silence Suzuka",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hum... Eu queria fazer\nalgo... para te<n>deixar feliz.",
+            "text": "Hum... Eu queria fazer algo... para te<n>deixar feliz.",
             "choice_data_list": [
                 "Me deixar feliz?",
                 "Me deixar feliz?"
@@ -79,7 +80,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu queria demonstrar minha gratidão<n>\npor tudo que você sempre faz por<n>mim..."
+            "text": "Eu queria demonstrar minha gratidão<n>\npor tudo que você sempre faz por mim..."
         },
         {
             "name": "Monólogo",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Certo, entendi. Se isso\nte faria feliz,<n>então..."
+            "text": "Certo, entendi. Se isso te faria feliz,<n>então..."
         },
         {
             "name": "Silence Suzuka",
@@ -103,11 +104,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dessa vez, não consigo detê-la. Ela<n>\nsai correndo adiante e some de vista."
+            "text": "Dessa vez, não consigo detê-la. Ela\nsai<n>correndo adiante e some de vista."
         },
         {
             "name": "Monólogo",
-            "text": "Continuo caminhando sozinho até<n>vê-la\ncorrendo de volta na minha<n>direção."
+            "text": "Continuo caminhando sozinho até vê-la<n>\ncorrendo de volta na minha direção."
         },
         {
             "name": "Silence Suzuka",
@@ -123,14 +124,14 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Espere... Isso não é diferente\ndos<n>nossos treinos de sempre...",
+            "text": "Espere... Isso não é diferente\ndos nossos<n>treinos de sempre...",
             "choice_data_list": [
                 "Eu não quis dizer \"saia correndo agora\"..."
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Não?! Mas eu tinha certeza\nde que—<n>Me desculpe!"
+            "text": "Não?! Mas eu tinha certeza\nde que— Me<n>desculpe!"
         },
         {
             "name": "Silence Suzuka",
@@ -138,7 +139,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas, hum... A paisagem que<n>\nmencionei realmente estava bonita."
+            "text": "Mas, hum... A paisagem que\nmencionei<n>realmente estava bonita."
         },
         {
             "name": "Silence Suzuka",
@@ -146,7 +147,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka se vira mais uma vez<n>e sai\ncorrendo ao longe, sem<n>nenhuma preocupação."
+            "text": "Silence Suzuka se vira mais uma vez e sai<n>\ncorrendo ao longe, sem nenhuma<n>preocupação."
         },
         {
             "name": "Silence Suzuka",
@@ -158,7 +159,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "...Não correr demais. Não correr<n>demais."
+            "text": "...Não correr demais. Não correr demais."
         },
         {
             "name": "Silence Suzuka",
@@ -166,18 +167,18 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Espere um instante... O que é<n>\n\"demais\"? Quantas horas,<n>exatamente?",
+            "text": "Espere um instante... O que é\n\"demais\"?<n>Quantas horas, exatamente?",
             "choice_data_list": [
                 "Só não se force além do limite!"
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Ah, que alívio. Não tinha certeza\ndo<n>que você queria dizer..."
+            "text": "Ah, que alívio. Não tinha certeza\ndo que<n>você queria dizer..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Vou correr o quanto puder sem me<n>\nforçar além do limite. Obrigada,<n>Treinador."
+            "text": "Vou correr o quanto puder sem me<n>forçar\nalém do limite. Obrigada,<n>Treinador."
         },
         {
             "name": "Silence Suzuka",

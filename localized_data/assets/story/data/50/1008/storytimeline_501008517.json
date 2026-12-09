@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "<i>Suspiro...</i> Eu pisei na bola feio..."
         },
         {
             "name": "Monólogo",
-            "text": "No instante em que encontro\nVodka,<n>ela solta um grande suspiro.",
+            "text": "No instante em que encontro\nVodka, ela<n>solta um grande suspiro.",
             "choice_data_list": [
                 "O que aconteceu?",
                 "O que aconteceu?"
@@ -15,22 +16,22 @@
             "text": "Acabei de encontrar a Opera\nO. Ela<n>falou comigo, mas..."
         },
         {
-            "text": "Ela tava tão irada que eu não<n>\nconsegui parar de encarar..."
+            "text": "Ela tava tão irada que eu não\nconsegui<n>parar de encarar..."
         },
         {
             "name": "Vodka",
-            "text": "Quando percebi, ela já tinha ido<n>\nembora. Ela provavelmente acha\nque<n>eu ignorei ela completamente!",
+            "text": "Quando percebi, ela já tinha ido<n>\nembora. Ela provavelmente acha\nque eu<n>ignorei ela completamente!",
             "choice_data_list": [
                 "Não precisa se preocupar\ntanto com isso, precisa?"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Eu sei que a gente deixa as posições<n>pras\ncorridas. Não é como se eu<n>precisasse ser\nsupereducada com<n>uma veterana, mas..."
+            "text": "Eu sei que a gente deixa as posições<n>pras\ncorridas. Não é como se eu<n>precisasse ser\nsupereducada com uma<n>veterana, mas..."
         },
         {
             "name": "Vodka",
-            "text": "Mas se ela começar a achar que eu<n>sou\numa pirralha que nem responde<n>um oi—"
+            "text": "Mas se ela começar a achar que eu sou<n>\numa pirralha que nem responde um oi—"
         },
         {
             "name": "Vodka",
@@ -41,7 +42,7 @@
             "text": "O que é que eu tô fazendo?\nTô sendo<n>tão patética..."
         },
         {
-            "text": "Incapaz de se perdoar, Vodka<n>continua pra\nbaixo por um bom tempo<n>depois disso."
+            "text": "Incapaz de se perdoar, Vodka continua<n>\npra baixo por um bom tempo depois<n>disso."
         }
     ]
 }

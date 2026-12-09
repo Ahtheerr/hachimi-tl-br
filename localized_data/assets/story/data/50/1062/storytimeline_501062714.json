@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "...Sabe, eu aguento um pouquinho de<n>\ndor, então você acha que teria<n>problema\nse eu treinasse mesmo<n>assim?",
+            "text": "...Sabe, eu aguento um pouquinho\nde<n>dor, então você acha que teria<n>\nproblema se eu treinasse mesmo assim?",
             "choice_data_list": [
                 "Vamos parar agora para garantir que\nvocê ainda possa correr no futuro.",
                 "Por que não vemos o quanto você aguenta?"
@@ -26,11 +27,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Tudo o que eu posso fazer agora é<n>\ncurar rápido... Vou pegar leve hoje..."
+            "text": "Tudo o que eu posso fazer agora é\ncurar<n>rápido... Vou pegar leve hoje..."
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser parece<n>\ndecepcionada, mas volta para o<n>dormitório."
+            "text": "Matikanetannhauser parece<n>decepcionada,\nmas volta para o<n>dormitório."
         },
         {
             "name": "Matikanetannhauser",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Certo! Vamos voltar pra pista agora<n>\nmesmo e ver se não tem algum<n>\nexercício que eu ainda possa fazer!"
+            "text": "Certo! Vamos voltar pra pista agora<n>\nmesmo e ver se não tem algum\nexercício<n>que eu ainda possa fazer!"
         },
         {
             "name": "Matikanetannhauser",
@@ -46,19 +47,19 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Gyah... não adianta... Começa a doer<n>no\nmomento em que eu coloco<n>pressão."
+            "text": "Gyah... não adianta... Começa a doer\nno<n>momento em que eu coloco pressão."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Acho que tudo o que posso fazer<n>\nagora é descansar... <i><i>Suspiro</i>...</i>"
+            "text": "Acho que tudo o que posso fazer\nagora<n>é descansar... <i><i>Suspiro</i>...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser volta lentamente<n>para\no dormitório parecendo estar<n>com dor."
+            "text": "Matikanetannhauser volta lentamente<n>para\no dormitório parecendo estar com<n>dor."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ufa! Acho que vou ficar bem, contanto<n>\nque eu não dispare em um sprint<n>total!"
+            "text": "Ufa! Acho que vou ficar bem, contanto<n>\nque eu não dispare em um sprint total!"
         },
         {
             "name": "Matikanetannhauser",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser continua\natenta<n>ao seu machucado e treina<n>\nconfortavelmente dentro dos seus<n>limites."
+            "text": "Matikanetannhauser continua\natenta ao<n>seu machucado e treina<n>\nconfortavelmente dentro dos seus<n>limites."
         }
     ]
 }

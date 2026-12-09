@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Desculpa de novo... Jurei que\ndessa<n>vez seria diferente, mas..."
+            "text": "Desculpa de novo... Jurei que\ndessa vez<n>seria diferente, mas..."
         },
         {
             "name": "Monólogo",
-            "text": "Oguri Cap está visivelmente abalada.<n>\nEssa sequência de derrotas\ndeve<n>estar pesando bastante."
+            "text": "Oguri Cap está visivelmente\nabalada.<n>Essa sequência de derrotas\ndeve estar<n>pesando bastante."
         },
         {
             "name": "Oguri Cap",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Do jeito que as coisas estão,\nmal<n>consigo comer três tigelas de\narroz...<n>Não estou sendo eu mesma.",
+            "text": "Do jeito que as coisas estão, mal<n>\nconsigo comer três tigelas de\narroz...<n>Não estou sendo eu mesma.",
             "choice_data_list": [
                 "Devagar e sempre... Não vamos nos apressar.",
                 "Vamos voltar ao ritmo de antes!"
@@ -30,15 +31,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Você tem razão. Talvez essa<n>sequência\nde derrotas tenha me<n>deixado abalada."
+            "text": "Você tem razão. Talvez essa sequência<n>\nde derrotas tenha me deixado abalada."
         },
         {
             "name": "Oguri Cap",
-            "text": "O segredo pra fazer um bom produto<n>\né continuar tentando até acertar."
+            "text": "O segredo pra fazer um bom produto\né<n>continuar tentando até acertar."
         },
         {
             "name": "Oguri Cap",
-            "text": "...Era isso que a Tome sempre dizia.<n>\nQuero continuar experimentando<n>\nabordagens diferentes, assim\ncomo<n>todo mundo lá de casa fazia.",
+            "text": "...Era isso que a Tome sempre dizia.<n>\nQuero continuar experimentando<n>\nabordagens diferentes, assim\ncomo todo<n>mundo lá de casa fazia.",
             "choice_data_list": [
                 "Vamos dar tudo de nós!"
             ]
@@ -49,7 +50,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com Oguri Cap de volta ao seu<n>estado\nnormal, estou cheio de<n>expectativas\npara a próxima corrida<n>dela."
+            "text": "Com Oguri Cap de volta ao seu estado<n>\nnormal, estou cheio de expectativas<n>\npara a próxima corrida dela."
         },
         {
             "name": "Oguri Cap",
@@ -57,15 +58,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Você tem razão. Lá em casa,\nmesmo<n>quando a colheita não era\nboa,<n>ninguém se deixava abalar."
+            "text": "Você tem razão. Lá em casa,\nmesmo<n>quando a colheita não era\nboa, ninguém<n>se deixava abalar."
         },
         {
             "name": "Oguri Cap",
-            "text": "Todo mundo só dava risada e dizia:<n>\n\"É continuar seguindo em frente!\""
+            "text": "Todo mundo só dava risada e dizia:\n\"É<n>continuar seguindo em frente!\""
         },
         {
             "name": "Oguri Cap",
-            "text": "Não posso deixar isso me abalar\n—<n>assim como um pouquinho de\nazar<n>nunca abalava o pessoal de lá.",
+            "text": "Não posso deixar isso me abalar\n— assim<n>como um pouquinho de\nazar nunca<n>abalava o pessoal de lá.",
             "choice_data_list": [
                 "Vamos continuar seguindo em frente, Oguri!",
                 "Vamos continuar seguindo em frente, Oguri!"
@@ -77,7 +78,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com os olhos brilhando, Oguri Cap e<n>eu\nlevamos nossos treinos a um<n>novo patamar."
+            "text": "Com os olhos brilhando, Oguri Cap e eu<n>\nlevamos nossos treinos a um novo<n>patamar."
         }
     ]
 }

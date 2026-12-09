@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Maruzensky",
@@ -10,21 +11,21 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, olá, Treinador. Que\ndia supimpa,<n>não é? ♪",
+            "text": "Ah, olá, Treinador. Que dia supimpa,<n>não é? ♪",
             "choice_data_list": [
                 "Está fazendo manutenção na Tata?"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, olá, Treinador. Que\ndia supimpa,<n>não é? ♪",
+            "text": "Ah, olá, Treinador. Que dia supimpa,<n>não é? ♪",
             "choice_data_list": [
                 "Está fazendo manutenção na Tata?"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Sim, eu estava com um tempinho<n>\nlivre. Mas, na real, acabei agorinha. ♪",
+            "text": "Sim, eu estava com um tempinho\nlivre.<n>Mas, na real, acabei agorinha. ♪",
             "choice_data_list": [
                 "Você parece de bom humor.",
                 "Você parece de bom humor."
@@ -32,11 +33,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Tô absolu-totalmente! É sempre\nda<n>hora passar um tempinho de<n>\nqualidade com minha parceira<n>preciosa."
+            "text": "Tô absolu-totalmente! É sempre\nda hora<n>passar um tempinho de\nqualidade com<n>minha parceira preciosa."
         },
         {
             "name": "Maruzensky",
-            "text": "Se eu cuido bem dela, ela me<n>agradece\ncorrendo redondinha. Não é<n>uma belezura?"
+            "text": "Se eu cuido bem dela, ela me agradece<n>\ncorrendo redondinha. Não é uma<n>belezura?"
         },
         {
             "name": "Maruzensky",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Preciso do seu apoio caprichado\npra<n>eu fazer minha melhor corrida!",
+            "text": "Preciso do seu apoio caprichado\npra eu<n>fazer minha melhor corrida!",
             "choice_data_list": [
                 "Deixa comigo!",
                 "Deixa comigo!"
@@ -88,7 +89,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Maruzensky vai treinar com\nainda<n>mais gás do que o normal."
+            "text": "Maruzensky vai treinar com\nainda mais<n>gás do que o normal."
         }
     ]
 }

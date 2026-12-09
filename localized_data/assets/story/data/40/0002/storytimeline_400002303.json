@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Durante uma pausa no treino\nda<n>equipe, percebo que Rice\nShower<n>parece um pouco abatida.",
+            "text": "Durante uma pausa no treino\nda equipe,<n>percebo que Rice\nShower parece um<n>pouco abatida.",
             "choice_data_list": [
                 "Aconteceu alguma coisa?",
                 "Aconteceu alguma coisa?"
@@ -14,19 +15,19 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Todo mundo estava falando de<n>\ncoisas tristes, e ouvir elas me\ndeixou<n>triste também... <i>Snif...</i>"
+            "text": "Todo mundo estava falando de coisas<n>tristes,\ne ouvir elas me deixou triste<n>também... <i>Snif...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Pelo visto, a equipe estava<n>conversando\ndurante o intervalo e<n>acabou\ndesabafando sobre coisas<n>ruins que\naconteceram com elas<n>recentemente."
+            "text": "Pelo visto, a equipe estava conversando<n>durante\no intervalo e acabou<n>desabafando sobre coisas\nruins que<n>aconteceram com elas recentemente."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que as outras se divertiram<n>\ncompartilhando suas histórias, mas<n>ouvir\nsobre as desventuras delas<n>deixou\nRice Shower realmente<n>deprimida."
+            "text": "Parece que as outras se divertiram<n>\ncompartilhando suas histórias, mas\nouvir<n>sobre as desventuras delas deixou\nRice<n>Shower realmente deprimida."
         },
         {
             "name": "Rice Shower",
-            "text": "Uma delas pisou em uma vala\nsem<n>querer enquanto caminhava..."
+            "text": "Uma delas pisou em uma vala sem<n>\nquerer enquanto caminhava..."
         },
         {
             "name": "Rice Shower",
@@ -34,18 +35,18 @@
         },
         {
             "name": "Rice Shower",
-            "text": "E outra pessoa usou açúcar em vez<n>de\nsal por acidente enquanto<n>cozinhava!"
+            "text": "E outra pessoa usou açúcar em vez de<n>\nsal por acidente enquanto cozinhava!"
         },
         {
             "name": "Rice Shower",
-            "text": "Quanto mais eu ouvia as histórias<n>\ndelas, mais triste eu ficava!",
+            "text": "Quanto mais eu ouvia as histórias\ndelas,<n>mais triste eu ficava!",
             "choice_data_list": [
                 "(Por coisas pequenas assim?!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ainda assim, não posso culpá-la.<n>\nTodos sentimos as emoções de<n>forma\ndiferente, e a Rice Shower é<n>apenas\nmais sensível a esse tipo de<n>coisa."
+            "text": "Ainda assim, não posso culpá-la. Todos<n>sentimos\nas emoções de forma<n>diferente, e a Rice Shower\né apenas mais<n>sensível a esse tipo de coisa."
         },
         {
             "name": "Monólogo",
@@ -58,7 +59,7 @@
             "name": "Rice Shower",
             "text": "Como assim?",
             "choice_data_list": [
-                "Por exemplo, depois que\na pessoa caiu na vala..."
+                "Por exemplo, depois que a pessoa caiu na vala..."
             ]
         },
         {
@@ -74,7 +75,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe, entendi... Então nós<n>\ncontinuamos as histórias, né?"
+            "text": "Hehe, entendi... Então nós\ncontinuamos<n>as histórias, né?"
         },
         {
             "name": "Monólogo",
@@ -82,7 +83,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E a Umamusume que colocou açúcar<n>na comida\npercebeu que ficou mais<n>gostosa assim!"
+            "text": "E a Umamusume que colocou açúcar na<n>\ncomida percebeu que ficou mais gostosa<n>assim!"
         },
         {
             "name": "Monólogo",
@@ -98,11 +99,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O humor de Rice Shower melhora, e<n>ela\nvolta ao treino com um grande<n>sorriso."
+            "text": "O humor de Rice Shower melhora, e ela<n>\nvolta ao treino com um grande sorriso."
         },
         {
             "name": "Monólogo",
-            "text": "Vê-la tão feliz parece animar<n><chrname>\ntambém, que<n>parece mais relaxada."
+            "text": "Vê-la tão feliz parece animar<n><chrname>\ntambém, que parece<n>mais relaxada."
         }
     ]
 }

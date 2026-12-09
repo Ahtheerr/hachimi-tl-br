@@ -1,34 +1,35 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Durante o treinamento, noto Air<n>\nGroove tropeçando por um momento.",
+            "text": "Durante o treinamento, noto Air\nGroove<n>tropeçando por um momento.",
             "choice_data_list": [
                 "Não dormiu bem a noite passada?"
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Pode-se dizer isso — fui dormir\nmais<n>tarde do que pretendia. A\nlua estava<n>tão bonita que eu..."
+            "text": "Pode-se dizer isso — fui dormir mais<n>tarde do\nque pretendia. A lua estava tão<n>bonita que eu..."
         },
         {
             "name": "Air Groove",
-            "text": "Não, não preciso falar disso. Esqueça<n>\nque eu disse qualquer coisa.",
+            "text": "Não, não preciso falar disso.\nEsqueça<n>que eu disse qualquer coisa.",
             "choice_data_list": [
                 "Bem, agora eu estou curioso!"
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Tudo bem... Eu tentei ler sob a\nluz da<n>lua e... acabei perdendo<n>\ncompletamente a noção do tempo."
+            "text": "Tudo bem... Eu tentei ler sob a\nluz da<n>lua e... acabei perdendo\ncompletamente<n>a noção do tempo."
         },
         {
             "name": "Air Groove",
-            "text": "Mas esse é um problema causado<n>por mim\nmesma! Agora, vamos voltar<n>ao treinamento!"
+            "text": "Mas esse é um problema causado por<n>mim\nmesma! Agora, vamos voltar ao<n>treinamento!"
         },
         {
             "name": "Monólogo",
-            "text": "Voltamos ao treinamento, mas Air<n>Groove\ncontinua um pouco fora de<n>forma."
+            "text": "Voltamos ao treinamento, mas Air<n>\nGroove continua um pouco fora de<n>forma."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Good evening. Are you... thinking<n>\nabout work... at this hour?"
+            "text": "Good evening. Are you... thinking\nabout<n>work... at this hour?"
         },
         {
             "name": "Manhattan Cafe",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "In the middle of my reply, I\nnotice the<n>sound of someone\nrunning. When I<n>turn to look..."
+            "text": "In the middle of my reply, I notice the<n>sound\nof someone running. When I turn<n>to look..."
         },
         {
             "name": "Bright-Haired Umamusume",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "I think you're amazing the way\nyou<n>train diligently all by yourself!"
+            "text": "I think you're amazing the way\nyou train<n>diligently all by yourself!"
         },
         {
             "name": "Manhattan Cafe",
@@ -41,11 +42,11 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "C'mon... Run faster! I can't stop<n>\nhere... not until I catch up to her!"
+            "text": "C'mon... Run faster! I can't stop\nhere...<n>not until I catch up to her!"
         },
         {
             "name": "Monólogo",
-            "text": "With a fire in her eyes, she\nruns as if<n>in pursuit of someone\ninvisible. It's<n>almost like...",
+            "text": "With a fire in her eyes, she runs as if in<n>\npursuit of someone invisible. It's almost<n>like...",
             "choice_data_list": [
                 "She's just like you.",
                 "She's just like you."
@@ -61,7 +62,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Do you mean... she's also...\nchasing<n>after someone?"
+            "text": "Do you mean... she's also...\nchasing after<n>someone?"
         },
         {
             "name": "Manhattan Cafe",
@@ -69,7 +70,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "Phew... Okay, one more time! C'mon!<n>\nI got this! I'm not finished yet."
+            "text": "Phew... Okay, one more time! C'mon!\nI<n>got this! I'm not finished yet."
         },
         {
             "name": "Bright-Haired Umamusume",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "Good evening! Um, do you\nwant to<n>run together aga—"
+            "text": "Good evening! Um, do you\nwant to run<n>together aga—"
         },
         {
             "name": "Manhattan Cafe",
@@ -93,11 +94,11 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "We can't see... who you're chasing.<n>Do you\nalso... have a Friend... only<n>you can see?"
+            "text": "We can't see... who you're chasing. Do<n>you\nalso... have a Friend... only you can<n>see?"
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "W-well, rather than\na \"Friend,\" it's...<n>uh..."
+            "text": "W-well, rather than a \"Friend,\" it's... uh..."
         },
         {
             "name": "Bright-Haired Umamusume",
@@ -117,7 +118,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "How should I describe this?\nI feel<n>incredibly inspired\njust from seeing<n>you run."
+            "text": "How should I describe this? I feel<n>incredibly\ninspired just from seeing you<n>run."
         },
         {
             "name": "Bright-Haired Umamusume",
@@ -129,7 +130,7 @@
         },
         {
             "name": "Bright-Haired Umamusume",
-            "text": "Yeah! Mark my words! I won't give<n>\nup... not until I catch up to you as\nyou<n>continue challenging yourself!"
+            "text": "Yeah! Mark my words! I won't give\nup...<n>not until I catch up to you as\nyou<n>continue challenging yourself!"
         },
         {
             "name": "Manhattan Cafe",
@@ -156,7 +157,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "The me who's chasing... after<n>\nsomeone... as well as the me...\nwho<n>someone wishes... to chase..."
+            "text": "The me who's chasing... after someone...<n>as well\nas the me... who someone<n>wishes... to chase..."
         },
         {
             "name": "Manhattan Cafe",
@@ -172,7 +173,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "I want to visit... the hospital<n>tomorrow...",
+            "text": "I want to visit... the hospital tomorrow...",
             "choice_data_list": [
                 "Huh? The hospital?"
             ]

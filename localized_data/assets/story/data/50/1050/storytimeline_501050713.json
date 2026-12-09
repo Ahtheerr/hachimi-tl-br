@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Levo Narita Taishin à enfermaria<n>depois que\nela sofre uma lesão<n>durante o treinamento."
+            "text": "Levo Narita Taishin à enfermaria depois<n>que\nela sofre uma lesão durante o<n>treinamento."
         },
         {
             "name": "Narita Taishin",
@@ -28,11 +29,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Você realmente acha que sou\nalguma<n>fracote indefesa?"
+            "text": "Você realmente acha que\nsou alguma<n>fracote indefesa?"
         },
         {
             "name": "Narita Taishin",
-            "text": "É porque sou mais baixa que as<n>outras?\nPorque sou pequena e fraca?<n>É isso?!",
+            "text": "É porque sou mais baixa que as outras?<n>\nPorque sou pequena e fraca? É isso?!",
             "choice_data_list": [
                 "Só estou preocupado com você.",
                 "Só estou preocupado com você."
@@ -44,7 +45,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Por que não para de se preocupar\ne<n>usa seu tempo para pensar\nem um<n>plano de treinamento?",
+            "text": "Por que não para de se preocupar\ne usa<n>seu tempo para pensar\nem um plano de<n>treinamento?",
             "choice_data_list": [
                 "Vai descansar enquanto isso?",
                 "Vai descansar enquanto isso?"
@@ -52,18 +53,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se ela concordar em descansar,<n>ficarei\nfeliz em pensar em quantos<n>planos\nde treinamento ela quiser,<n>mas..."
+            "text": "Se ela concordar em descansar, ficarei<n>\nfeliz em pensar em quantos planos\nde<n>treinamento ela quiser, mas..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Não, não é isso que tô querendo<n>dizer! Você\ntá prestando atenção no<n>que eu tô falando?",
+            "text": "Não, não é isso que tô querendo dizer!<n>Você\ntá prestando atenção no que eu tô<n>falando?",
             "choice_data_list": [
                 "Claro!"
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "<i>Suspiro...</i> Nem sei por que ainda me<n>\ndou ao trabalho de discutir com você..."
+            "text": "<i>Suspiro...</i> Nem sei por que ainda me\ndou<n>ao trabalho de discutir com você..."
         },
         {
             "name": "Monólogo",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Decido confiar nela, já que<n>provavelmente é\na pessoa que<n>melhor conhece o próprio corpo."
+            "text": "Decido confiar nela, já que<n>provavelmente é a\npessoa que melhor<n>conhece o próprio corpo."
         },
         {
             "name": "Narita Taishin",
@@ -98,7 +99,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Entendo a impaciência dela, mas<n>\nseria perigoso deixá-la continuar."
+            "text": "Entendo a impaciência dela, mas\nseria<n>perigoso deixá-la continuar."
         },
         {
             "name": "Monólogo",
@@ -129,15 +130,15 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Tanto faz. Para de ficar no meu\npé e<n>me deixa treinar logo!"
+            "text": "Tanto faz. Para de ficar no meu\npé e me<n>deixa treinar logo!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Não vou mais ter que aguentar\nvocê<n>me vigiando o tempo\ntodo quando<n>ficar mais forte."
+            "text": "Não vou mais ter que aguentar você me<n>\nvigiando o tempo todo quando ficar<n>mais forte."
         },
         {
             "name": "Monólogo",
-            "text": "Apesar das reclamações, Narita<n>Taishin\nconclui toda a sessão de<n>treinamento."
+            "text": "Apesar das reclamações, Narita Taishin<n>\nconclui toda a sessão de treinamento."
         }
     ]
 }

@@ -1,7 +1,8 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Tokai Teio solta um longo\ngemido.<n>Isso é incomum."
+            "text": "Tokai Teio solta um longo\ngemido. Isso<n>é incomum."
         },
         {
             "name": "Tokai Teio",
@@ -12,11 +13,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu preciso de elogios! Senão\nperco<n>toda a motivação!"
+            "text": "Eu preciso de elogios! Senão\nperco toda<n>a motivação!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "E eu aqui me perguntando o motivo<n>\nde tanto alarde. Que criança você é."
+            "text": "E eu aqui me perguntando o motivo\nde<n>tanto alarde. Que criança você é."
         },
         {
             "text": "No entanto..."
@@ -35,14 +36,14 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não contei nenhuma mentira. Que<n>forma\nmelhor de receber<n>reconhecimento do\nque se dedicar a<n>obras de caridade?",
+            "text": "Não contei nenhuma mentira. Que forma<n>\nmelhor de receber reconhecimento do<n>\nque se dedicar a obras de caridade?",
             "choice_data_list": [
                 "Ela não está errada..."
             ]
         },
         {
             "name": "Tokai Teio",
-            "text": "É, mas isso é só\nvoluntariado em um<n>parque..."
+            "text": "É, mas isso é só voluntariado em um<n>parque..."
         },
         {
             "name": "Mejiro McQueen",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "(Se eu nem vou ganhar\nelogios,<n>prefiro voltar e treinar.)"
+            "text": "(Se eu nem vou ganhar elogios,\nprefiro<n>voltar e treinar.)"
         },
         {
             "name": "Senhora Idosa",
@@ -70,15 +71,15 @@
         },
         {
             "name": "Senhora Idosa",
-            "text": "Nossa, mas que coisa mais\nadorável.<n>Tem havido menos lixo\ne pichações<n>por aqui ultimamente\ngraças a<n>jovens gentis como você."
+            "text": "Nossa, mas que coisa mais adorável.<n>Tem\nhavido menos lixo e pichações por<n>aqui\nultimamente graças a jovens gentis<n>como você."
         },
         {
             "name": "Senhora Idosa",
-            "text": "Oh, está igualzinho a como era<n>\nantigamente. Aquele ali é o lago de<n>\nque meu marido gostava tanto..."
+            "text": "Oh, está igualzinho a como era<n>\nantigamente. Aquele ali é o lago\nde que<n>meu marido gostava tanto..."
         },
         {
             "name": "Senhora Idosa",
-            "text": "E ali está o banco onde<n>costumávamos\nsentar e conversar.<n>Eu realmente não\ntenho como<n>agradecer o suficiente."
+            "text": "E ali está o banco onde costumávamos<n>\nsentar e conversar. Eu realmente não<n>\ntenho como agradecer o suficiente."
         },
         {
             "name": "Tokai Teio",
@@ -86,11 +87,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Hm, bom, minha pausa está\nquase<n>acabando, então tenho\nque voltar ao<n>trabalho. Até mais!"
+            "text": "Hm, bom, minha pausa está quase<n>acabando,\nentão tenho que voltar ao<n>trabalho. Até mais!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Ei! Me dá uma tarefa pra\nfazer! Eu<n>faço qualquer coisa!"
+            "text": "Ei! Me dá uma tarefa pra\nfazer! Eu faço<n>qualquer coisa!"
         },
         {
             "name": "Mejiro McQueen",
@@ -106,15 +107,15 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu também tenho uma lembrança<n>\nmuito importante. De quando vi a<n>Presi\ncorrer logo depois de me<n>matricular!"
+            "text": "Eu também tenho uma lembrança\nmuito<n>importante. De quando vi a Presi\ncorrer<n>logo depois de me matricular!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Lá na Grama, ela parecia o sol pra<n>mim.\nMesmo agora, consigo vê-la<n>com toda clareza."
+            "text": "Lá na Grama, ela parecia o sol pra mim.<n>\nMesmo agora, consigo vê-la com toda<n>clareza."
         },
         {
             "name": "Tokai Teio",
-            "text": "Então, se este parque tem<n>\nlembranças importantes para aquela<n>\nsenhora, eu quero protegê-lo!",
+            "text": "Então, se este parque tem\nlembranças<n>importantes para aquela\nsenhora, eu<n>quero protegê-lo!",
             "choice_data_list": [
                 "Então você fica na coleta de lixo!",
                 "Então você fica na coleta de lixo!",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Então, se este parque tem<n>\nlembranças importantes para aquela<n>\nsenhora, eu quero protegê-lo!",
+            "text": "Então, se este parque tem\nlembranças<n>importantes para aquela\nsenhora, eu<n>quero protegê-lo!",
             "choice_data_list": [
                 "Então você fica na coleta de lixo!",
                 "Então você fica na coleta de lixo!",
@@ -138,7 +139,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Graças aos esforços delas, todo\no<n>lixo do parque é reunido em um\nsó<n>lugar em um piscar de olhos."
+            "text": "Graças aos esforços delas, todo\no lixo<n>do parque é reunido em um\nsó lugar em<n>um piscar de olhos."
         },
         {
             "name": "Mejiro McQueen",
@@ -158,7 +159,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "E igualzinho às suas lembranças,<n>espero. ♪"
+            "text": "E igualzinho às suas lembranças, espero.<n>♪"
         },
         {
             "name": "Senhora Idosa",
@@ -166,7 +167,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto observa seu trabalho ao<n>\nlado da senhora idosa, Teio parece<n>\num pouco mais madura do que antes."
+            "text": "Enquanto observa seu trabalho ao\nlado<n>da senhora idosa, Teio parece\num pouco<n>mais madura do que antes."
         },
         {
             "name": "Tokai Teio",
@@ -174,7 +175,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Que audácia a de certas pessoas!<n>Fazer\npichações em propriedade<n>pública... Um\nato verdadeiramente<n>infantil e egoísta."
+            "text": "Que audácia a de certas pessoas! Fazer<n>\npichações em propriedade pública... Um<n>\nato verdadeiramente infantil e egoísta."
         },
         {
             "name": "Tokai Teio",
@@ -182,11 +183,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Tá! Vamos deixar esta parede<n>\nbrilhando num instantinho!"
+            "text": "Tá! Vamos deixar esta parede\nbrilhando<n>num instantinho!"
         },
         {
             "name": "Monólogo",
-            "text": "Graças aos esforços delas,\ntodas as<n>pichações pelo parque\ndesaparecem<n>em um piscar de olhos."
+            "text": "Graças aos esforços delas,\ntodas as<n>pichações pelo parque\ndesaparecem em<n>um piscar de olhos."
         },
         {
             "name": "Mejiro McQueen",
@@ -202,7 +203,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto vejo Tokai Teio sair<n>correndo,\nsinto que ela cresceu<n>bastante."
+            "text": "Enquanto vejo Tokai Teio sair correndo,<n>\nsinto que ela cresceu bastante."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tamamo Cross",
-            "text": "Arghhh. Que droga? Essa\ndor<n>latejante tá me matando.",
+            "text": "Arghhh. Que droga? Essa dor\nlatejante<n>tá me matando.",
             "choice_data_list": [
                 "What's wrong?",
                 "What's wrong?"
@@ -10,7 +11,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Minha cabeça tá pulsando desde<n>\nhoje cedo. Será que tem alguém<n>\nfalando de mim pelas costas..."
+            "text": "Minha cabeça tá pulsando desde\nhoje<n>cedo. Será que tem alguém\nfalando de<n>mim pelas costas..."
         },
         {
             "name": "Tamamo Cross",

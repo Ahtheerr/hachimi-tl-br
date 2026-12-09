@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ouvi dizer que o Hipódromo de<n>Nakayama\ntem uma ótima variedade<n>de comidas. Mal\nposso esperar pra<n>conferir pessoalmente.",
+            "text": "Ouvi dizer que o Hipódromo de<n>Nakayama\ntem uma ótima variedade de<n>comidas. Mal\nposso esperar pra conferir<n>pessoalmente.",
             "choice_data_list": [
                 "Vamos dar uma olhada nas\nbarraquinhas até a corrida começar."
             ]
@@ -24,13 +25,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos de Oguri Cap brilham de<n>empolgação\nenquanto caminhamos<n>pela área das barracas."
+            "text": "Os olhos de Oguri Cap brilham de<n>empolgação\nenquanto caminhamos pela<n>área das barracas."
         },
         {
             "name": "Oguri Cap",
             "text": "A corrida vai começar daqui a pouco.<n>Será\nque temos tempo pra olhar mais<n>algumas?",
             "choice_data_list": [
-                "É melhor irmos agora pra\ngarantir um bom lugar.",
+                "É melhor irmos agora pra garantir um bom lugar.",
                 "Vamos aproveitar tanto a\ncorrida <i>quanto</i> a comida!"
             ]
         },
@@ -60,14 +61,14 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Frango... Batata...\nFrito... Bem<n>quentinho...",
+            "text": "Frango... Batata... Frito... Bem<n>quentinho...",
             "choice_data_list": [
                 "Oguri? Oguri?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Mmmgh... Não se preocupe, não é<n>\nnada. Vamos só assistir à corrida."
+            "text": "Mmmgh... Não se preocupe, não é\nnada.<n>Vamos só assistir à corrida."
         },
         {
             "name": "Oguri Cap",
@@ -75,15 +76,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Embora Oguri Cap esteja claramente<n>\nenfrentando uma provação, faço o<n>\nque ela pede e fico quieto ao seu<n>lado."
+            "text": "Embora Oguri Cap esteja claramente<n>\nenfrentando uma provação, faço o\nque<n>ela pede e fico quieto ao seu lado."
         },
         {
             "name": "Oguri Cap",
-            "text": "A corrida tá quase acabando. Quem<n>\nserá a vencedora? Frango... ou<n>Batata?"
+            "text": "A corrida tá quase acabando. Quem\nserá<n>a vencedora? Frango... ou Batata?"
         },
         {
             "name": "Caster",
-            "text": "Akemichi King conquista a\nvitória!<n>Elba Tatááááááá!"
+            "text": "Akemichi King conquista a\nvitória! Elba<n>Tatááááááá!"
         },
         {
             "name": "Oguri Cap",
@@ -91,11 +92,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Oguri Cap conseguiu<n>\nresistir à tentação gastronômica\ne se<n>concentrar na corrida."
+            "text": "Parece que Oguri Cap conseguiu\nresistir<n>à tentação gastronômica\ne se concentrar<n>na corrida."
         },
         {
             "name": "Oguri Cap",
-            "text": "A Frango também correu muito bem.<n>\nPosso aprender algumas coisas<n>com—"
+            "text": "A Frango também correu muito bem.<n>\nPosso aprender algumas coisas com—"
         },
         {
             "name": "Monólogo",
@@ -119,7 +120,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dou uma volta pelas barracas\ncom<n>Oguri Cap. Ela tá tão animada\nque<n>parece até outra pessoa."
+            "text": "Dou uma volta pelas barracas com Oguri<n>Cap.\nEla tá tão animada que parece até<n>outra pessoa."
         },
         {
             "name": "Oguri Cap",
@@ -135,18 +136,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Agora consigo prever o que a<n>segunda\ncolocada vai fazer ou quem<n>vai\ndisparar lá de trás... Essas coisas.",
+            "text": "Agora consigo prever o que a segunda<n>\ncolocada vai fazer ou quem vai\ndisparar<n>lá de trás... Essas coisas.",
             "choice_data_list": [
                 "Quem você acha que vai ganhar?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Boa pergunta. Considerando\na<n>situação atual..."
+            "text": "Boa pergunta. Considerando a situação<n>atual..."
         },
         {
             "name": "Monólogo",
-            "text": "Nós conversamos sobre nossas<n>\nprevisões para os resultados das<n>corridas."
+            "text": "Nós conversamos sobre nossas previsões<n>\npara os resultados das corridas."
         },
         {
             "name": "Monólogo",
@@ -154,11 +155,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Acertei de novo... Viu só? Ela\nficou<n>correndo pelo lado de\nfora da pista o<n>tempo todo."
+            "text": "Acertei de novo... Viu só? Ela ficou<n>correndo\npelo lado de fora da pista o<n>tempo todo."
         },
         {
             "name": "Oguri Cap",
-            "text": "Parece mais fácil correr pelo lado\nde<n>fora nesse percurso, então\nimaginei<n>que ela teria vantagem.",
+            "text": "Parece mais fácil correr pelo lado\nde<n>fora nesse percurso, então\nimaginei que<n>ela teria vantagem.",
             "choice_data_list": [
                 "Essa foi uma ótima análise.",
                 "Essa foi uma ótima análise."
@@ -170,7 +171,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Vou deixar você, o pessoal lá da<n>minha\ncidade natal e todos os meus<n>fãs orgulhosos."
+            "text": "Vou deixar você, o pessoal lá da minha<n>\ncidade natal e todos os meus fãs<n>orgulhosos."
         },
         {
             "name": "Oguri Cap",
@@ -182,11 +183,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela pode ter gastado energia demais<n>\nanalisando tudo depois de comer.<n>Parece\nestar prestes a entrar em<n>coma alimentar."
+            "text": "Ela pode ter gastado energia demais<n>\nanalisando tudo depois de comer.<n>Parece\nestar prestes a entrar em coma<n>alimentar."
         },
         {
             "name": "Monólogo",
-            "text": "Saímos da arquibancada, sonhando<n>\ncom o dia em que toda a torcida<n>\nestará gritando o nome de Oguri Cap."
+            "text": "Saímos da arquibancada, sonhando\ncom<n>o dia em que toda a torcida\nestará<n>gritando o nome de Oguri Cap."
         }
     ]
 }

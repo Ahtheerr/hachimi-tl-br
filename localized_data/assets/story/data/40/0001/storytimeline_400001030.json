@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,18 +7,18 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "MAJESTOSO! INCRÍVEL! PARABÉNS!<n>\nPensar que a sua Umamusume\nseria<n>a única a conquistar a coroa!",
+            "text": "MAJESTOSO! INCRÍVEL! PARABÉNS!<n>\nPensar que a sua Umamusume\nseria a<n>única a conquistar a coroa!",
             "choice_data_list": [
                 "Muito obrigado!"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "DE FATO! Valeu todo o esforço\nde<n>realizar o evento só para\nver a<n>satisfação em seu rosto!"
+            "text": "DE FATO! Valeu todo o esforço de<n>realizar o\nevento só para ver a<n>satisfação em seu rosto!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Mas você está longe de ser\no único<n>parecendo satisfeito."
+            "text": "Mas você está longe de ser o\núnico<n>parecendo satisfeito."
         },
         {
             "name": "Diretora Akikawa",
@@ -29,11 +30,11 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Há mais empolgação do que eu<n>jamais\npoderia ter imaginado! As<n>pessoas já\nestão ansiosas pelo<n>próximo evento!"
+            "text": "Há mais empolgação do que eu jamais<n>\npoderia ter imaginado! As pessoas já<n>\nestão ansiosas pelo próximo evento!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "E é tudo graças a você e à<n>\nUmamusume estrela que você criou!"
+            "text": "E é tudo graças a você e à\nUmamusume<n>estrela que você criou!"
         },
         {
             "name": "Diretora Akikawa",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Por favor, continue dando o seu<n>\nmelhor para ajudar as Umamusume<n>\na brilhar, no futuro e além!",
+            "text": "Por favor, continue dando o seu\nmelhor<n>para ajudar as Umamusume\na brilhar, no<n>futuro e além!",
             "choice_data_list": [
                 "Deixe comigo!"
             ]
@@ -52,19 +53,19 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Não duvido que ela esteja\nesperando<n>por você!"
+            "text": "Não duvido que ela esteja esperando<n>por você!"
         },
         {
             "name": "Monólogo",
-            "text": "Encontro-me com a<n><chrname>\ne saio do<n>hipódromo."
+            "text": "Encontro-me com a <chrname>\ne<n>saio do hipódromo."
         },
         {
             "name": "Monólogo",
-            "text": "No caminho para casa, nossa<n>conversa\ntorna-se cada vez mais<n>jovial enquanto\nrelembramos nossa<n>jornada até o topo."
+            "text": "No caminho para casa, nossa conversa<n>\ntorna-se cada vez mais jovial enquanto<n>\nrelembramos nossa jornada até o topo."
         },
         {
             "name": "Monólogo",
-            "text": "Prometemos um ao outro que, não<n>importa\nquais novos palcos ou rivais<n>estejam à\nfrente, daremos nosso<n>melhor juntos."
+            "text": "Prometemos um ao outro que, não<n>importa\nquais novos palcos ou rivais<n>estejam à\nfrente, daremos nosso melhor<n>juntos."
         },
         {
             "name": "Monólogo",
@@ -83,7 +84,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "SURPRESO, NÃO ESTAVA? Esplêndido!<n>\nExatamente a resposta que eu<n>esperava!"
+            "text": "SURPRESO, NÃO ESTAVA? Esplêndido!<n>\nExatamente a resposta que eu esperava!"
         },
         {
             "name": "Diretora Akikawa",
@@ -94,7 +95,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "HAHAHAHA! Essa é a\nsurpresa!<n>Agora, venha, venha..."
+            "text": "HAHAHAHA! Essa é a surpresa!\nAgora,<n>venha, venha..."
         },
         {
             "name": "Diretora Akikawa",
@@ -105,7 +106,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Diretora Akikawa subitamente<n>\ncoloca um saco sobre a minha<n>\ncabeça! Não consigo ver nada!"
+            "text": "A Diretora Akikawa subitamente coloca<n>um saco\nsobre a minha cabeça! Não<n>consigo ver nada!"
         },
         {
             "name": "Diretora Akikawa",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Diretora Akikawa me pega pela<n>mão\ne me conduz enquanto pondero<n>que\ndestino está prestes a cair sobre<n>mim..."
+            "text": "A Diretora Akikawa me pega pela mão\ne<n>me conduz enquanto pondero que<n>\ndestino está prestes a cair sobre mim..."
         },
         {
             "name": "Diretora Akikawa",
@@ -137,7 +138,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "CONTEMPLEM! Minha especialidade,<n>a qual eu\nbatizei de... Bife de<n>Hambúrguer de Cenoura\nDX! Coma o<n>quanto seu coração desejar!"
+            "text": "CONTEMPLEM! Minha especialidade, a<n>qual eu\nbatizei de... Bife de Hambúrguer<n>de Cenoura\nDX! Coma o quanto seu<n>coração desejar!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -153,11 +154,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Parabéns, Treinador <username>!<n>\nSua aprendiz fez uma corrida incrível!"
+            "text": "Parabéns, Treinador <username>!\nSua<n>aprendiz fez uma corrida incrível!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Mas essa é a última vez que você vai<n>levar\na melhor sobre nós. Não é<n>mesmo, Meek?"
+            "text": "Mas essa é a última vez que você vai<n>levar\na melhor sobre nós. Não é mesmo,<n>Meek?"
         },
         {
             "name": "Happy Meek",
@@ -165,11 +166,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto a celebração continua,<n>\nrelembramos nossa experiência<n>\ncompartilhada e parabenizamos uns<n>aos\noutros por uma corrida bem<n>executada."
+            "text": "Enquanto a celebração continua,<n>\nrelembramos nossa experiência<n>\ncompartilhada e parabenizamos uns aos<n>\noutros por uma corrida bem executada."
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto a celebração continua,<n>\nrelembramos nossa experiência<n>\ncompartilhada e parabenizamos uns<n>aos\noutros por uma corrida bem<n>executada."
+            "text": "Enquanto a celebração continua,<n>\nrelembramos nossa experiência<n>\ncompartilhada e parabenizamos uns aos<n>\noutros por uma corrida bem executada."
         },
         {
             "name": "Diretora Akikawa",
@@ -184,7 +185,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Mas, por outro lado, uma<n>Umamusume em\ncrescimento precisa<n>comer! HAHAHAHA!"
+            "text": "Mas, por outro lado, uma Umamusume<n>em\ncrescimento precisa comer!<n>HAHAHAHA!"
         },
         {
             "name": "Diretora Akikawa",
@@ -203,25 +204,25 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "ENTRETANTO! A partir de hoje, eu o<n>\nconfio a você, junto com o futuro das<n>\nUmamusume em todos os lugares!",
+            "text": "ENTRETANTO! A partir de hoje, eu\no<n>confio a você, junto com o futuro\ndas<n>Umamusume em todos os lugares!",
             "choice_data_list": [
                 "Tem certeza de que mereço uma honra como\nesta?"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "INDUBITAVELMENTE! De fato, não<n>consigo\npensar em ninguém mais<n>adequado!",
+            "text": "INDUBITAVELMENTE! De fato, não<n>\nconsigo pensar em ninguém mais<n>adequado!",
             "choice_data_list": [
                 "Muito obrigado!"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "VINDICAÇÃO! O brilho nos seus\nolhos,<n>a firmeza do seu queixo! Eu\nsabia<n>que escolhi a pessoa certa!"
+            "text": "VINDICAÇÃO! O brilho nos seus\nolhos,<n>a firmeza do seu queixo! Eu\nsabia que<n>escolhi a pessoa certa!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "TREINADOR <username>, eu<n>\nimploro: por favor, continue apoiando<n>\nas Umamusume desta academia!"
+            "text": "TREINADOR <username>, eu\nimploro:<n>por favor, continue apoiando\nas<n>Umamusume desta academia!"
         },
         {
             "name": "Monólogo",
@@ -232,7 +233,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Coloco o leque cuidadosamente no<n>meu bolso\ne prometo ao lado da<n><chrname> que\nnão irei trair<n>a paixão da Diretora Akikawa!"
+            "text": "Coloco o leque cuidadosamente no meu<n>bolso\ne prometo ao lado da<n><chrname> que\nnão irei trair a<n>paixão da Diretora Akikawa!"
         }
     ]
 }

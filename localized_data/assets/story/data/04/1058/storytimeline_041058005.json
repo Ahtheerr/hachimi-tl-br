@@ -1,14 +1,15 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Hoje tenho uma sessão de treino com<n>Meisho Doto, mas...",
             "text": "(Ela não está em lugar nenhum...)"
         },
         {
-            "text": "Ela não é do tipo que falta aos<n>treinos, então é provável que ela<n>tenha sofrido mais um de seus<n>acidentes. Decido ir procurá-la."
+            "text": "Ela não é do tipo que falta aos treinos,<n>então é provável que ela\ntenha sofrido<n>mais um de seus acidentes. Decido ir<n>procurá-la."
         },
         {
-            "text": "Eu procuro por quase uma hora antes<n>de finalmente avistar a figura trêmula<n>e enlameada em frente aos canteiros<n>de flores."
+            "text": "Eu procuro por quase uma hora antes de<n>finalmente avistar a\nfigura trêmula e<n>enlameada em frente aos canteiros de<n>flores."
         },
         {
             "name": "Meisho Doto",
@@ -27,7 +28,7 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "Ah! B-bem, er... suponho que isso<n>tenha sido inevitável... dado o que<n>aconteceu. É uma história meio<n>longa...",
+            "text": "Ah! B-bem, er... suponho que isso tenha<n>sido inevitável...\ndado o que aconteceu.<n>É uma história meio longa...",
             "choice_data_list": [
                 "Me conte depois de se trocar!"
             ]
@@ -37,26 +38,26 @@
             "text": "O-ok!"
         },
         {
-            "text": "Juntos, lavamos o agasalho<n>enlameado dela e o penduramos para<n>secar. Enquanto esperamos, peço<n>que ela explique o que aconteceu."
+            "text": "Juntos, lavamos o agasalho enlameado<n>dela e o penduramos para\nsecar.<n>Enquanto esperamos, peço que ela<n>explique o que aconteceu."
         },
         {
             "name": "Meisho Doto",
-            "text": "Bem, e-eu achei que faria um treino<n>solo antes da nossa sessão de hoje,<n>então... fui dar uma corridinha."
+            "text": "Bem, e-eu achei que faria um treino solo<n>antes da\nnossa sessão de hoje, então...<n>fui dar uma corridinha."
         },
         {
             "name": "Meisho Doto",
-            "text": "M-mas eu escorreguei e caí e,<n>enquanto tentava me recuperar,<n>acabei caindo direto no canteiro de<n>flores...",
+            "text": "M-mas eu escorreguei e caí e, enquanto<n>tentava me\nrecuperar, acabei caindo<n>direto no canteiro de flores...",
             "choice_data_list": [
-                "Então foi por isso que\nvocê estava coberta de\nlama..."
+                "Então foi por isso que você estava coberta de\nlama..."
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "Sim... Ah, m-mas pelo menos eu caí<n>em um lugar onde não havia flores ou<n>outras plantas!"
+            "text": "Sim... Ah, m-mas pelo menos eu caí em<n>um\nlugar onde não havia flores ou<n>outras plantas!"
         },
         {
             "name": "Meisho Doto",
-            "text": "Contudo, minha queda deixou a<n>marca do meu corpo no solo, então<n>eu estava dando uns tapinhas para<n>nivelar... quando você me encontrou...",
+            "text": "Contudo, minha queda deixou a marca<n>do meu corpo no solo, então eu\nestava<n>dando uns tapinhas para nivelar...<n>quando você me encontrou...",
             "choice_data_list": [
                 "Bem, isso explica o porquê de você estar\natrasada."
             ]
@@ -66,36 +67,36 @@
             "text": "Iiik! S-sinto muito... Você deve estar<n>furioso..."
         },
         {
-            "text": "Ela tem um motivo para o atraso,<n>então não estou tão bravo assim. No<n>entanto...",
+            "text": "Ela tem um motivo para o atraso, então<n>\nnão estou tão bravo assim. No entanto...",
             "choice_data_list": [
-                "Eu gostaria que você\ntivesse me dito que faria\num treino solo."
+                "Eu gostaria que você tivesse me dito que faria\num treino solo."
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "Hã? M-mas se você se juntasse a<n>mim... então não seria um treino solo.",
+            "text": "Hã? M-mas se você se juntasse a mim...<n>então não seria um treino solo.",
             "choice_data_list": [
                 "Eu ainda gostaria de te dar conselhos."
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "T-tudo bem. É só algo que eu faço de<n>vez em quando... Eu não quero<n>incomodar você mais do que já<n>incomodo...",
+            "text": "T-tudo bem. É só algo que eu faço de<n>vez em quando...\nEu não quero<n>incomodar você mais do que já<n>incomodo...",
             "choice_data_list": [
                 "Me incomodar?"
             ]
         },
         {
             "name": "Meisho Doto",
-            "text": "E-er... Meu jeito estabanado me fez<n>atrasar hoje, e isso já interrompeu<n>nosso treino antes, não foi?"
+            "text": "E-er... Meu jeito estabanado me fez<n>atrasar hoje,\ne isso já interrompeu nosso<n>treino antes, não foi?"
         },
         {
             "name": "Meisho Doto",
-            "text": "Como na vez em que tentei organizar<n>seus arquivos e apaguei todos os<n>nossos registros de treino, ou quando<n>tentei ajudar a preparar o percurso e<n>fui atropelada pelo rolo de grama..."
+            "text": "Como na vez em que tentei organizar<n>seus arquivos e apaguei\ntodos os nossos<n>registros de treino, ou quando tentei<n>ajudar\na preparar o percurso e fui<n>atropelada pelo rolo de grama..."
         },
         {
             "name": "Meisho Doto",
-            "text": "Ou na vez em que te cobri de areia, ou<n>quando derramei água em você... E o<n>incidente com a toalha, o zíper, a<n>explosão e o—",
+            "text": "Ou na vez em que te cobri de areia, ou<n>quando derramei água\nem você... E o<n>incidente com a toalha, o zíper, a<n>explosão e o—",
             "choice_data_list": [
                 "O-ok, eu já entendi..."
             ]
@@ -106,13 +107,13 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "Eu causei tanto, mas tanto problema<n>para você... Não quero tomar mais do<n>seu tempo do que já tomo!"
+            "text": "Eu causei tanto, mas tanto problema<n>para você...\nNão quero tomar mais do<n>seu tempo do que já tomo!"
         },
         {
-            "text": "É verdade que o nível de desajeite<n>dela é de outro mundo, mas ela<n>sempre assume a responsabilidade<n>por qualquer atraso ou outros<n>problemas que cause. Além disso..."
+            "text": "É verdade que o nível de desajeite dela<n>é de outro mundo,\nmas ela sempre<n>assume a responsabilidade por qualquer<n>\natraso ou outros problemas que cause.<n>Além disso..."
         },
         {
-            "text": "Eu sou o treinador dela. Ela <i>deve</i><n>tomar o meu tempo. Na verdade,<n>desde que seja para o crescimento<n>dela, eu ficaria mais do que feliz em<n>ajudar.",
+            "text": "Eu sou o treinador dela. Ela <i>deve</i> tomar<n>o meu tempo.\nNa verdade, desde que<n>seja para o crescimento\ndela, eu ficaria<n>mais do que feliz em ajudar.",
             "choice_data_list": [
                 "Diga, Doto...",
                 "Diga, Doto..."
@@ -127,21 +128,21 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "M-m-meu agasalho! Está voando<n>para longe!"
+            "text": "M-m-meu agasalho! Está voando para<n>longe!"
         },
         {
             "name": "Meisho Doto",
-            "text": "Ah! Quando pendurei meu agasalho,<n>eu o coloquei em um ângulo para o<n>vento bater mais! E-eu achei que<n>ajudaria a secar mais rápido, não<n>que faria ele voar! E-eu preciso<n>pegá-lo!"
+            "text": "Ah! Quando pendurei meu agasalho, eu<n>o coloquei em um\nângulo para o vento<n>bater mais! E-eu achei que ajudaria a<n>\nsecar mais rápido, não que faria ele<n>voar! E-eu preciso pegá-lo!"
         },
         {
             "name": "Meisho Doto",
-            "text": "Ah! C-com licença, sinto—Ugyah?!<n>Desculpe, desculpe, desculpe! V-volte<n>aqui, agasalho!"
+            "text": "Ah! C-com licença, sinto—Ugyah?!<n>Desculpe,\ndesculpe, desculpe! V-volte<n>aqui, agasalho!"
         },
         {
-            "text": "Antes que eu possa impedi-la, Doto<n>sai correndo da sala, tropeçando em<n>cadeiras e mesas pelo caminho."
+            "text": "Antes que eu possa impedi-la, Doto sai<n>correndo da\nsala, tropeçando em<n>cadeiras e mesas pelo caminho."
         },
         {
-            "text": "Como faço para ela entender que não<n>tem problema me \"incomodar\"? Eu<n>reflito sobre essa questão enquanto<n>corro atrás da desesperada Meisho<n>Doto."
+            "text": "Como faço para ela entender que não<n>tem problema\nme \"incomodar\"? Eu<n>reflito sobre essa questão\nenquanto<n>corro atrás da desesperada Meisho<n>Doto."
         },
         {
             "name": "Meisho Doto",

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Estou voltando para o campus com a<n>\nFuji Kiseki quando percebo algo<n>terrível."
@@ -8,12 +9,12 @@
             "text": "Você perdeu o seu celular?!"
         },
         {
-            "text": "Esvazio a minha bolsa e os meus<n>bolsos,\nmas meu celular não está em<n>lugar nenhum."
+            "text": "Esvazio a minha bolsa e os meus bolsos,<n>\nmas meu celular não está em lugar<n>nenhum."
         },
         {
-            "text": "Meu sangue gela quando eu\nlembro<n>de todas as informações<n>\nconfidenciais da Tracen guardadas<n>nele.",
+            "text": "Meu sangue gela quando eu lembro\nde<n>todas as informações confidenciais\nda<n>Tracen guardadas nele.",
             "choice_data_list": [
-                "Vou me meter numa baita encrenca\nse essa informação vazar!"
+                "Vou me meter numa baita\nencrenca se essa informação vazar!"
             ]
         },
         {
@@ -22,14 +23,14 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Espera aí, você não tem um\ntablet<n>sincronizado com o celular?"
+            "text": "Espera aí, você não tem um tablet<n>\nsincronizado com o celular?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tem um aplicativo que dá pra usar<n>pra\nrastrear o celular se você estiver<n>logado\nna mesma conta nos dois<n>aparelhos!"
+            "text": "Tem um aplicativo que dá pra usar pra<n>\nrastrear o celular se você estiver logado<n>\nna mesma conta nos dois aparelhos!"
         },
         {
-            "text": "Como eu estou com o meu tablet,<n>\npego ele da bolsa, baixo o tal<n>\naplicativo e insiro minhas<n>informações."
+            "text": "Como eu estou com o meu tablet,\npego<n>ele da bolsa, baixo o tal\naplicativo e<n>insiro minhas informações."
         },
         {
             "name": "Fuji Kiseki",
@@ -37,32 +38,32 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Parece que o seu celular tá num<n>parque...\neu acho? Ele parece estar<n>se mexendo...",
+            "text": "Parece que o seu celular tá num<n>parque...\neu acho? Ele parece estar se<n>mexendo...",
             "choice_data_list": [
                 "Hã?"
             ]
         },
         {
-            "text": "Aperto os olhos para a tela e, de fato,<n>\no pontinho indicando a localização\ndo<n>meu celular está se movendo."
+            "text": "Aperto os olhos para a tela e, de fato,\no<n>pontinho indicando a localização\ndo<n>meu celular está se movendo."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Talvez alguém tenha pegado. Mas<n>não\nparece que estão levando para<n>uma\ndelegacia ou setor de achados e<n>perdidos..."
+            "text": "Talvez alguém tenha pegado. Mas não<n>\nparece que estão levando para uma<n>\ndelegacia ou setor de achados e<n>perdidos..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Talvez a gente tenha que ir atrás do<n>\nmeliante se for alguém tentando<n>roubar\no seu celular. Espera aí, vou<n>me trocar!",
+            "text": "Talvez a gente tenha que ir atrás do<n>\nmeliante se for alguém tentando roubar<n>\no seu celular. Espera aí, vou me trocar!",
             "choice_data_list": [
                 "Não precisa disso."
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Pelo contrário! O seguro morreu de<n>\nvelho! Vamos lá assim que eu me<n>trocar!"
+            "text": "Pelo contrário! O seguro morreu de<n>\nvelho! Vamos lá assim que eu me trocar!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Certo, chegamos! Mas... eu não tô<n>vendo\nninguém com cara de ladrão<n>por aqui."
+            "text": "Certo, chegamos! Mas... eu não tô<n>vendo\nninguém com cara de ladrão por<n>aqui."
         },
         {
             "name": "Fuji Kiseki",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ora, olá! Que gatinho mais fofo!\nMe<n>diz aí, por acaso você viu um\ncelular<n>jogado por aí em alg—"
+            "text": "Ora, olá! Que gatinho mais fofo! Me diz<n>aí, por\nacaso você viu um celular jogado<n>por aí em alg—"
         },
         {
             "name": "Fuji Kiseki",
@@ -85,10 +86,10 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Nada, só... olha o que\nele tá<n>arrastando por aí."
+            "text": "Nada, só... olha o que ele tá arrastando<n>por aí."
         },
         {
-            "text": "E lá estava, um celular muito familiar<n>\nnum cordão muito familiar na boca<n>dele.",
+            "text": "E lá estava, um celular muito familiar<n>\nnum cordão muito familiar na boca dele.",
             "choice_data_list": [
                 "Meu celular!",
                 "Meu celular!"
@@ -96,28 +97,28 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Então <i>é</i> o seu mesmo! Eu sabia\nque<n>já tinha visto ele antes."
+            "text": "Então <i>é</i> o seu mesmo! Eu sabia\nque já<n>tinha visto ele antes."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ahaha! Eu não acredito, o nosso<n>\nladrão de celulares é um gato! Eu<n>\nnunca vi um larápio tão adorável!"
+            "text": "Ahaha! Eu não acredito, o nosso\nladrão<n>de celulares é um gato! Eu\nnunca vi um<n>larápio tão adorável!"
         },
         {
             "name": "Fuji Kiseki",
             "text": "Mas não temos tempo pra\nficar de<n>risadinha. Eu já volto!"
         },
         {
-            "text": "Ela dispara atrás do gato e some de<n>\nvista antes que eu consiga<n>responder."
+            "text": "Ela dispara atrás do gato e some de<n>\nvista antes que eu consiga responder."
         },
         {
-            "text": "Um tempo considerável depois, vejo<n>ela\nvoltando a toda velocidade na<n>minha direção."
+            "text": "Um tempo considerável depois, vejo ela<n>\nvoltando a toda velocidade na minha<n>direção."
         },
         {
             "name": "Fuji Kiseki",
             "text": "<i>Arf! Arf!</i> Desculpe a demora,\nmas<n>recuperei seu celular!"
         },
         {
-            "text": "A Fuji Kiseki está encharcada, com<n>uma poça\nd'água se formando em<n>volta dos pés dela.",
+            "text": "A Fuji Kiseki está encharcada, com uma<n>poça\nd'água se formando em volta dos<n>pés dela.",
             "choice_data_list": [
                 "O que aconteceu?!",
                 "O que aconteceu?!"
@@ -125,7 +126,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ahaha. Desculpe por te assustar.\nÉ<n>uma história meio longa, mas..."
+            "text": "Ahaha. Desculpe por te assustar.\nÉ uma<n>história meio longa, mas..."
         },
         {
             "name": "Fuji Kiseki",
@@ -133,14 +134,14 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Cuidado, bichano! Tem um lago logo<n>ali!"
+            "text": "Cuidado, bichano! Tem um lago logo ali!"
         },
         {
             "text": "<i>Tibum!</i>"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você... Você acabou de deixar o<n>celular\ncair aí dentro?! Você pode até<n>ser\nfofo, mas arranja cada problema!"
+            "text": "Você... Você acabou de deixar o\ncelular<n>cair aí dentro?! Você pode até\nser fofo,<n>mas arranja cada problema!"
         },
         {
             "name": "Fuji Kiseki",
@@ -148,10 +149,10 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E esse é o resumo da ópera.\nMas<n>não esquenta! Eu não tô tão<n>\nencharcada quanto pareço. A minha<n>\nblusa de baixo ainda tá sequinha!"
+            "text": "E esse é o resumo da ópera. Mas não<n>esquenta!\nEu não tô tão encharcada<n>quanto pareço.\nA minha blusa de baixo<n>ainda tá sequinha!"
         },
         {
-            "text": "Ela solta um sorriso encantador,\nmas<n>o suor na testa entrega\nque a<n>perseguição foi tensa.",
+            "text": "Ela solta um sorriso encantador, mas o<n>suor\nna testa entrega que a perseguição<n>foi tensa.",
             "choice_data_list": [
                 "Oferecer algo para ela beber.",
                 "Dar uma toalha para ela.",
@@ -167,7 +168,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Bom ponto... Haha. Não tinha<n>reparado\naté agora, mas eu tô<n>morrendo de sede!"
+            "text": "Bom ponto... Haha. Não tinha reparado<n>\naté agora, mas eu tô morrendo de sede!"
         },
         {
             "name": "Fuji Kiseki",
@@ -189,21 +190,21 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu fiquei tão concentrada em<n>\nrecuperar seu celular que tive\numa<n>verdadeira visão de túnel."
+            "text": "Eu fiquei tão concentrada em recuperar<n>seu\ncelular que tive uma verdadeira<n>visão de túnel."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu devo estar com um ar\nbem<n>patético agora, né?",
+            "text": "Eu devo estar com um ar\nbem patético<n>agora, né?",
             "choice_data_list": [
-                "De jeito nenhum. Sou\nmuito grato por me ajudar."
+                "De jeito nenhum. Sou muito grato por me ajudar."
             ]
         },
         {
-            "text": "Pensar que a Fuji Kiseki, que está<n>sempre\ntão impecável, rastejaria<n>literalmente pela\nlama por mim...<n>Chega a ser comovente."
+            "text": "Pensar que a Fuji Kiseki, que está<n>sempre\ntão impecável, rastejaria<n>literalmente pela\nlama por mim... Chega<n>a ser comovente."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sério? Ouvir você dizendo\nisso me<n>deixa até sem jeito."
+            "text": "Sério? Ouvir você dizendo\nisso me deixa<n>até sem jeito."
         },
         {
             "name": "Fuji Kiseki",
@@ -211,33 +212,33 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "É meio estranho, mas eu sempre<n>quero\nestar o meu melhor na sua<n>frente."
+            "text": "É meio estranho, mas eu sempre quero<n>\nestar o meu melhor na sua frente."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas já que isso trouxe de volta o<n>\nseu lindo sorriso, eu visto esse meu<n>\nvisual enlameado com muito orgulho."
+            "text": "Mas já que isso trouxe de volta o\nseu<n>lindo sorriso, eu visto esse meu\nvisual<n>enlameado com muito orgulho."
         },
         {
             "name": "Fuji Kiseki",
             "text": "Afinal, o seu sorriso é o meu tesouro."
         },
         {
-            "text": "Ela abre um sorriso suave e caloroso<n>\npra mim, e ficamos admirando o\npôr<n>do sol em um silêncio amigável."
+            "text": "Ela abre um sorriso suave e caloroso\npra<n>mim, e ficamos admirando o\npôr do sol<n>em um silêncio amigável."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tem certeza de que eu posso usar<n>isso?\nVocê sabe que eu tô coberta de<n>lama, né.",
+            "text": "Tem certeza de que eu posso usar isso?<n>\nVocê sabe que eu tô coberta de lama,<n>né.",
             "choice_data_list": [
                 "É claro que eu tenho! É pra isso que serve!"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Tá bom... Sendo assim, obrigada! Eu<n>\nte devolvo amanhã depois de lavar."
+            "text": "Tá bom... Sendo assim, obrigada! Eu\nte<n>devolvo amanhã depois de lavar."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ufa! Isso já é um baita alívio. Eu<n>\nadorei o quão felpuda é a sua toalha."
+            "text": "Ufa! Isso já é um baita alívio. Eu\nadorei<n>o quão felpuda é a sua toalha."
         },
         {
             "name": "Fuji Kiseki",
@@ -252,7 +253,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Falando nisso, ouvi dizer que nós<n>somos\ngeneticamente mais<n>compatíveis com\nas pessoas cujo<n>cheiro nos agrada."
+            "text": "Falando nisso, ouvi dizer que nós somos<n>\ngeneticamente mais compatíveis com\nas<n>pessoas cujo cheiro nos agrada."
         },
         {
             "name": "Fuji Kiseki",
@@ -260,11 +261,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu não hesitei em pular de cabeça<n>num\nlago sujo por você, afinal de<n>contas."
+            "text": "Eu não hesitei em pular de cabeça num<n>\nlago sujo por você, afinal de contas."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Pensando por esse lado... você deve<n>ser até\nmais importante pra mim do<n>que eu imaginava.",
+            "text": "Pensando por esse lado... você deve ser<n>até\nmais importante pra mim do que eu<n>imaginava.",
             "choice_data_list": [
                 "...!"
             ]
@@ -275,31 +276,31 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Me diz uma coisa, Treinador...\nO que<n>eu sou pra você?"
+            "text": "Me diz uma coisa, Treinador...\nO que eu<n>sou pra você?"
         },
         {
             "name": "Fuji Kiseki",
             "text": "O meu cheiro também te agrada?"
         },
         {
-            "text": "No dia seguinte, encontro a minha<n>\ntoalha me esperando no meu<n>\nescritório, muito bem dobradinha."
+            "text": "No dia seguinte, encontro a minha<n>\ntoalha me esperando no meu\nescritório,<n>muito bem dobradinha."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você vai lá <i>comprar</i> roupas pra\nmim?!<n>Não tem problema! Você não\nprecisa<n>se dar a esse trabalho!"
+            "text": "Você vai lá <i>comprar</i> roupas pra\nmim?!<n>Não tem problema! Você\nnão precisa se<n>dar a esse trabalho!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sério, eu tô de boa. Vou ficar\nseca de<n>novo rapidinho."
+            "text": "Sério, eu tô de boa. Vou\nficar seca de<n>novo rapidinho."
         },
         {
-            "text": "Apesar de ela insistir, eu odiaria\nque<n>ela pegasse um resfriado.",
+            "text": "Apesar de ela insistir, eu odiaria\nque ela<n>pegasse um resfriado.",
             "choice_data_list": [
                 "Eu volto já, então espere aqui!"
             ]
         },
         {
-            "text": "Corro até a loja de conveniência<n>\nmais próxima e volto depressa,\nsó<n>para me deparar com..."
+            "text": "Corro até a loja de conveniência mais<n>próxima\ne volto depressa, só para me<n>deparar com..."
         },
         {
             "name": "Fuji Kiseki",
@@ -309,10 +310,10 @@
             ]
         },
         {
-            "text": "Obviamente eu não posso trocar a<n>\nroupa dela por conta própria, mas<n>\ntambém não posso deixá-la aí. E\neu<n>também não quero acordá-la."
+            "text": "Obviamente eu não posso trocar a<n>roupa dela\npor conta própria, mas<n>também não posso\ndeixá-la aí. E eu<n>também não quero acordá-la."
         },
         {
-            "text": "Decido carregá-la nas\nminhas costas<n>até em casa."
+            "text": "Decido carregá-la nas\nminhas costas até<n>em casa."
         },
         {
             "name": "Fuji Kiseki",
@@ -327,14 +328,14 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu senti alguém me pegando, mas eu<n>tava\nmeio dormindo e achei que<n>fosse a minha mãe.",
+            "text": "Eu senti alguém me pegando, mas eu<n>tava\nmeio dormindo e achei que fosse a<n>minha mãe.",
             "choice_data_list": [
                 "Sua mãe?"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "É. Suas costas me pareceram tão<n>firmes e\nquentinhas... Me lembrou de<n>quando a minha\nmãe me carregava,<n>há muito tempo atrás."
+            "text": "É. Suas costas me pareceram tão firmes<n>e\nquentinhas... Me lembrou de quando a<n>minha\nmãe me carregava, há muito<n>tempo atrás."
         },
         {
             "name": "Fuji Kiseki",
@@ -342,11 +343,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Desculpa. Isso foi meio estranho,\nné.<n>Eu devo estar com a cabeça<n>\nenevoada de sono ainda."
+            "text": "Desculpa. Isso foi meio estranho, né. Eu<n>devo\nestar com a cabeça enevoada de<n>sono ainda."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Enfim, é melhor a gente ir logo\npra<n>casa. Acorda pra vida, Fuji!",
+            "text": "Enfim, é melhor a gente ir logo\npra casa.<n>Acorda pra vida, Fuji!",
             "choice_data_list": [
                 "Você tá indo pro lado errado."
             ]
@@ -356,7 +357,7 @@
             "text": "...Por favor, finge que isso não<n>aconteceu."
         },
         {
-            "text": "A Fuji Kiseki ainda está<n>cambaleando,\nentão vou amparando<n>ela por todo\no caminho de volta à<n>academia."
+            "text": "A Fuji Kiseki ainda está cambaleando,<n>\nentão vou amparando ela por todo\no<n>caminho de volta à academia."
         }
     ]
 }

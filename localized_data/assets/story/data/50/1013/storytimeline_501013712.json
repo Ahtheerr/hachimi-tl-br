@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen não apareceu para<n>o treino\nhoje, então decido sair à sua<n>procura."
+            "text": "Mejiro McQueen não apareceu para o<n>\ntreino hoje, então decido sair à sua<n>procura."
         },
         {
             "name": "Mejiro McQueen",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "N-n-não pode ser... Justo eu!\nTenho<n>pensado tanto no recorde\nde<n>rebatidas consecutivas que...",
+            "text": "N-n-não pode ser... Justo eu!\nTenho<n>pensado tanto no recorde\nde rebatidas<n>consecutivas que...",
             "choice_data_list": [
                 "Recorde de rebatidas consecutivas?"
             ]

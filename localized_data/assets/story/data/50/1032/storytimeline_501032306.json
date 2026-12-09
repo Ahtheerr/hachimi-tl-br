@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Caster",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela pode ser a própria personificação<n>\nde um enigma, mas suas corridas<n>\nnunca deixam de me impressionar.",
+            "text": "Ela pode ser a própria personificação\nde<n>um enigma, mas suas corridas\nnunca<n>deixam de me impressionar.",
             "choice_data_list": [
                 "(Nunca vou me cansar de ver você correr!)",
                 "(Nunca vou me cansar de ver você correr!)"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hmm, entendi... Isso é...\nrealmente<n>fascinante.",
+            "text": "Hmm, entendi... Isso é... realmente<n>fascinante.",
             "choice_data_list": [
                 "Muito bem! Você correu como o vento!"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Desde sua estreia até o fim das<n>\nclássicas, ela dominou as pistas.<n>\nEstamos com tudo sob controle!",
+            "text": "Desde sua estreia até o fim das<n>\nclássicas, ela dominou as pistas.\nEstamos<n>com tudo sob controle!",
             "choice_data_list": [
                 "A próxima é a Kikuka Sho!",
                 "A próxima é a Kikuka Sho!"
@@ -37,7 +38,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "A corrida G1 Kikuka Sho é a\npróxima<n>da sua agenda, afinal."
+            "text": "A corrida G1 Kikuka Sho é a\npróxima da<n>sua agenda, afinal."
         },
         {
             "name": "Agnes Tachyon",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "De agora em diante, gostaria que<n>você\nnão depositasse tanta confiança<n>em mim!",
+            "text": "De agora em diante, gostaria que você<n>\nnão depositasse tanta confiança em<n>mim!",
             "choice_data_list": [
                 "C-como assim?"
             ]
@@ -56,11 +57,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O que será que ela quis dizer com<n>isso? De\nqualquer forma, parece que<n>nosso objetivo\nnão mudou... pelo<n>menos por enquanto."
+            "text": "O que será que ela quis dizer com isso?<n>De\nqualquer forma, parece que nosso<n>objetivo\nnão mudou... pelo menos por<n>enquanto."
         },
         {
             "name": "Monólogo",
-            "text": "Apesar dessa incerteza ainda\nficar<n>martelando na minha cabeça,<n>\ncomeçamos pra valer os dias de<n>\ntreinamento para a Kikuka Sho!"
+            "text": "Apesar dessa incerteza ainda ficar<n>martelando\nna minha cabeça,<n>começamos pra valer os\ndias de<n>treinamento para a Kikuka Sho!"
         }
     ]
 }

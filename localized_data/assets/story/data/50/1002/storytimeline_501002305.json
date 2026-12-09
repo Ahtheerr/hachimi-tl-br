@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Locutor",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Argh! Eu estive <i>assim</i> de ultrapassar<n>ela!"
+            "text": "Argh! Eu estive <i>assim</i> de ultrapassar ela!"
         },
         {
             "name": "Silence Suzuka",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Agradeço a preocupação.\nMas vou<n>ficar bem sozinha.",
+            "text": "Agradeço a preocupação.\nMas vou ficar<n>bem sozinha.",
             "choice_data_list": [
                 "Tudo bem. Entendo.",
                 "Tudo bem. Entendo."
@@ -65,7 +66,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Se eu correr nela agora, sinto que<n>\ntalvez não consiga dar tudo de mim."
+            "text": "Se eu correr nela agora, sinto que\ntalvez<n>não consiga dar tudo de mim."
         },
         {
             "name": "Silence Suzuka",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Então... Posso pensar um pouco<n>antes de\ndecidir se quero me<n>inscrever ou não?",
+            "text": "Então... Posso pensar um pouco antes de<n>\ndecidir se quero me inscrever ou não?",
             "choice_data_list": [
                 "Tome o tempo que precisar.",
                 "Tome o tempo que precisar."
@@ -85,11 +86,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mas não dá para ficar sem um<n>objetivo."
+            "text": "Mas não dá para ficar sem um objetivo."
         },
         {
             "name": "Monólogo",
-            "text": "Entre as provas Clássicas, ela\nainda<n>pode correr a Kikuka Sho no\noutono<n>se usarmos a Kobe Shimbun\nHai de<n>setembro como preparação.",
+            "text": "Entre as provas Clássicas, ela ainda<n>pode correr\na Kikuka Sho no outono se<n>usarmos a Kobe\nShimbun Hai de<n>setembro como preparação.",
             "choice_data_list": [
                 "Que tal correr na Kobe Shimbun Hai?",
                 "Que tal correr na Kobe Shimbun Hai?"
@@ -116,7 +117,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Passo os dias seguintes pensando<n>\nno que posso fazer por ela."
+            "text": "Passo os dias seguintes pensando\nno<n>que posso fazer por ela."
         }
     ]
 }

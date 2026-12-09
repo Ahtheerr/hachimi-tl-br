@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Air Groove",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Com resultados assim, não tenho<n>\ndireito de ser chamada de Imperatriz.",
+            "text": "Com resultados assim, não tenho\ndireito<n>de ser chamada de Imperatriz.",
             "choice_data_list": [
                 "Não deixe isso te abalar tanto.",
                 "Você se tornará digna."
@@ -18,7 +19,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Ganhando ou perdendo, a próxima<n>\ncorrida nos espera. Não posso deixar<n>\no fracasso obscurecer meu futuro."
+            "text": "Ganhando ou perdendo, a próxima<n>\ncorrida nos espera. Não posso deixar\no<n>fracasso obscurecer meu futuro."
         },
         {
             "name": "Air Groove",
@@ -26,23 +27,23 @@
         },
         {
             "name": "Air Groove",
-            "text": "Essa frustração e essa raiva... Vou<n>\nlevar tudo isso para a próxima<n>corrida!"
+            "text": "Essa frustração e essa raiva... Vou\nlevar<n>tudo isso para a próxima corrida!"
         },
         {
             "name": "Air Groove",
-            "text": "Heh... Você está dizendo que eu<n>preciso\nconquistar o título de<n>Imperatriz?"
+            "text": "Heh... Você está dizendo que eu preciso<n>\nconquistar o título de Imperatriz?"
         },
         {
             "name": "Air Groove",
-            "text": "Uma conclusão bem simplista. Bem a<n>sua cara."
+            "text": "Uma conclusão bem simplista. Bem a sua<n>cara."
         },
         {
             "name": "Air Groove",
-            "text": "Mas suponho que um problema<n>\nsimples exige uma solução simples\n—<n>se não sou digna, então só preciso<n>\ncontinuar trabalhando até me tornar!"
+            "text": "Mas suponho que um problema simples<n>exige\numa solução simples — se não sou<n>digna, então\nsó preciso continuar<n>trabalhando até me tornar!"
         },
         {
             "name": "Air Groove",
-            "text": "Preciso me responsabilizar\npelas<n>minhas falhas."
+            "text": "Preciso me responsabilizar pelas minhas<n>falhas."
         }
     ]
 }

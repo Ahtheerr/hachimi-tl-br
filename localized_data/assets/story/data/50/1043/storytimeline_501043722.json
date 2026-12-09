@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "For some reason, Shinko Windy<n>\nseems different from her usual self..."
+            "text": "For some reason, Shinko Windy\nseems<n>different from her usual self..."
         },
         {
             "name": "Shinko Windy",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Shinko Windy appears troubled\nby<n>her nagging headache."
+            "text": "Shinko Windy appears troubled\nby her<n>nagging headache."
         }
     ]
 }

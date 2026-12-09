@@ -1,7 +1,8 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Bem quando as aulas da manhã<n>\nestão prestes a começar..."
+            "text": "Bem quando as aulas da manhã\nestão<n>prestes a começar..."
         },
         {
             "name": "Biwa Hayahide",
@@ -9,7 +10,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "<i>Arf, arf...</i> Eu consegui?\nUfa! Cheguei a<n>tempo!",
+            "text": "<i>Arf, arf...</i> Eu consegui? Ufa! Cheguei a<n>tempo!",
             "choice_data_list": [
                 "Você está bem?"
             ]
@@ -20,11 +21,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Eu tenho dois despertadores que<n>programo\ntodas as noites e, de<n>alguma forma, a\npilha dos dois<n>acabou ao mesmo tempo!"
+            "text": "Eu tenho dois despertadores que<n>programo\ntodas as noites e, de alguma<n>forma, a\npilha dos dois acabou ao<n>mesmo tempo!"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Dizem para ter sempre um reserva,<n>mas\nacho que o meu reserva precisa<n>de um\nreserva! E vou precisar<n>conferir se os três\nestão funcionando<n>antes de dormir toda—",
+            "text": "Dizem para ter sempre um reserva, mas<n>\nacho que o meu reserva precisa de um<n>\nreserva! E vou precisar conferir se os três<n>\nestão funcionando antes de dormir<n>toda—",
             "choice_data_list": [
                 "Hã, você não tem aula agora?"
             ]
@@ -38,7 +39,7 @@
             "text": "É mesmo, obrigada! Argh! Talvez\neu<n>ainda consiga chegar a tempo!"
         },
         {
-            "text": "Deixando toda a sua graça e<n>sabedoria\nhabituais de lado, Biwa<n>Hayahide dispara\nrumo ao prédio da<n>escola com a cabeleira\nesvoaçando<n>como a cauda de um cometa."
+            "text": "Deixando toda a sua graça e sabedoria<n>\nhabituais de lado, Biwa Hayahide<n>dispara\nrumo ao prédio da escola com a<n>cabeleira\nesvoaçando como a cauda de<n>um cometa."
         }
     ]
 }

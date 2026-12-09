@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Um dia no Hipódromo de Tóquio..."
@@ -9,15 +10,15 @@
         },
         {
             "name": "???",
-            "text": "O Hipódromo de Tóquio está animado<n>\ncomo sempre! Tome cuidado para<n>\nnão se separar da gente por acidente."
+            "text": "O Hipódromo de Tóquio está animado<n>\ncomo sempre! Tome cuidado para\nnão<n>se separar da gente por acidente."
         },
         {
             "name": "???",
-            "text": "Bem, agora permita-me me<n>apresentar."
+            "text": "Bem, agora permita-me me apresentar."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Eu sou Tazuna Hayakawa, secretária<n>da\ndiretora, e serei sua guia turística<n>hoje!",
+            "text": "Eu sou Tazuna Hayakawa, secretária da<n>\ndiretora, e serei sua guia turística hoje!",
             "choice_data_list": [
                 "Obrigado por me trazer a bordo."
             ],
@@ -33,7 +34,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "De qualquer forma, devemos<n>prosseguir com\no tour pela academia.<n>Mas, antes disso..."
+            "text": "De qualquer forma, devemos prosseguir<n>com\no tour pela academia. Mas, antes<n>disso..."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Consegue ouvir os gritos<n>\nestrondosos da multidão?"
+            "text": "Consegue ouvir os gritos\nestrondosos da<n>multidão?"
         },
         {
             "text": "Wooooo!"
@@ -52,7 +53,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "E com a fanfarra, as cortinas se<n>abrem\nneste palco onde você e sua<n>aprendiz\nbuscarão realizar seus<n>sonhos!"
+            "text": "E com a fanfarra, as cortinas se\nabrem<n>neste palco onde você e sua\naprendiz<n>buscarão realizar seus sonhos!"
         }
     ]
 }

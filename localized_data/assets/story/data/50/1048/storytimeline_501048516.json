@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "Weeei! Olha só se não é o\nTreinador<n>da Jordan! ☆ E aêêê!"
+            "text": "Weeei! Olha só se não é o\nTreinador da<n>Jordan! ☆ E aêêê!"
         },
         {
             "name": "Tosen Jordan",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "Vai se juntar à gente? Tipo, pra<n>comemorar\nque vocês dois estão<n>trabalhando\njuntos? Quanto mais<n>gente, melhor! ☆"
+            "text": "Vai se juntar à gente? Tipo, pra<n>comemorar\nque vocês dois estão<n>trabalhando\njuntos? Quanto mais gente,<n>melhor! ☆"
         },
         {
             "name": "Tosen Jordan",
@@ -30,18 +31,18 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "Ei! Não fica com vergonha! Você é o<n>\nTreinador dela! Bora começar essa<n>festa!",
+            "text": "Ei! Não fica com vergonha! Você é o<n>\nTreinador dela! Bora começar essa festa!",
             "choice_data_list": [
                 "M-mas..."
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "É melhor desistir. Quando a\nHelios<n>fica assim, não escuta\numa palavra<n>do que ninguém fala."
+            "text": "É melhor desistir. Quando a Helios fica<n>assim,\nnão escuta uma palavra do que<n>ninguém fala."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Que tal pegarmos uma mesa e<n>\nfazermos o pedido? Tô meio sem<n>\ngrana, então vou pedir algo<n>baratinho..."
+            "text": "Que tal pegarmos uma mesa e fazermos<n>\no pedido? Tô meio sem grana,\nentão<n>vou pedir algo baratinho..."
         },
         {
             "name": "Anúncio da Loja",
@@ -49,13 +50,13 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Sério?! Isso é bom demais! Temos<n>\nque pedir tudo no tamanho gigante!"
+            "text": "Sério?! Isso é bom demais! Temos\nque<n>pedir tudo no tamanho gigante!"
         },
         {
             "name": "Daitaku Helios",
             "text": "Fechou! Vou querer uma batata frita e<n>\numa bebida no tamanho mega, por<n>favor!",
             "choice_data_list": [
-                "Vamos pegar leve. Que tal\num tamanho pequeno?",
+                "Vamos pegar leve. Que\ntal um tamanho pequeno?",
                 "Isso aí! Gigante ou nada!",
                 "Isso aí! Gigante ou nada!"
             ]
@@ -64,29 +65,29 @@
             "name": "Daitaku Helios",
             "text": "Fechou! Vou querer uma batata frita e<n>\numa bebida no tamanho mega, por<n>favor!",
             "choice_data_list": [
-                "Vamos pegar leve. Que tal\num tamanho pequeno?",
+                "Vamos pegar leve. Que\ntal um tamanho pequeno?",
                 "Isso aí! Gigante ou nada!",
                 "Isso aí! Gigante ou nada!"
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "Qual é o problema com o tamanho<n>gigante? Uma\noportunidade dessas<n>não aparece todo dia.",
+            "text": "Qual é o problema com o tamanho<n>gigante?\nUma oportunidade dessas não<n>aparece todo dia.",
             "choice_data_list": [
                 "Comer em excesso afetará\nseu desempenho em corrida."
             ]
         },
         {
             "name": "Daitaku Helios",
-            "text": "Aaaah! Acho que entendi. Seria\npaia<n>se isso acontecesse mesmo."
+            "text": "Aaaah! Acho que entendi. Seria\npaia se<n>isso acontecesse mesmo."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aff... Nesse caso, eu\ntambém vou<n>ficar de fora!"
+            "text": "Aff... Nesse caso, eu também vou ficar<n>de fora!"
         },
         {
             "name": "Daitaku Helios",
-            "text": "Pera aí! Pessoas altas precisam<n>comer\nmais, né? Alguém aí falou<n>cálcio? Bora\npedir milk-shakes de<n>iogurte gigantes!"
+            "text": "Pera aí! Pessoas altas precisam comer<n>\nmais, né? Alguém aí falou cálcio? Bora<n>\npedir milk-shakes de iogurte gigantes!"
         },
         {
             "name": "Tosen Jordan",
@@ -94,19 +95,19 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Isso é, tipo, a coisa mais engraçada<n>\nque ouvi o dia inteiro. Não consigo<n>\nficar brava com você por perto."
+            "text": "Isso é, tipo, a coisa mais engraçada\nque<n>ouvi o dia inteiro. Não consigo\nficar<n>brava com você por perto."
         },
         {
             "name": "Monólogo",
-            "text": "E assim, todas nós aproveitamos<n>\numa refeição de tamanho moderado."
+            "text": "E assim, todas nós aproveitamos\numa<n>refeição de tamanho moderado."
         },
         {
             "name": "Tosen Jordan",
-            "text": "Aí siim! Às vezes você\naté que é bem<n>divertida!"
+            "text": "Aí siim! Às vezes você até que é bem<n>divertida!"
         },
         {
             "name": "Daitaku Helios",
-            "text": "Ahahaha! Olha o tamanho disso! Tô<n>\nmorrendo! Essa vai direto pro<n>Umasta!"
+            "text": "Ahahaha! Olha o tamanho disso! Tô<n>\nmorrendo! Essa vai direto pro Umasta!"
         },
         {
             "name": "Tosen Jordan",
@@ -114,11 +115,11 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Beleza, bora comer logo! ♪ Todo<n>mundo\nsabe que comida quente é<n>muito melhor."
+            "text": "Beleza, bora comer logo! ♪ Todo<n>mundo\nsabe que comida quente é muito<n>melhor."
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Tosen Jordan se<n>empanturra\ncompletamente com<n>todas\naquelas besteiras que ela<n>adora."
+            "text": "E assim, Tosen Jordan se empanturra<n>\ncompletamente com todas\naquelas<n>besteiras que ela adora."
         }
     ]
 }

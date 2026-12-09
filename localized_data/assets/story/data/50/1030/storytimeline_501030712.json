@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou esperando Rice Shower há<n>algum\ntempo. Enquanto o sol começa<n>a se pôr..."
+            "text": "Estou esperando Rice Shower há algum<n>\ntempo. Enquanto o sol começa a se<n>pôr..."
         },
         {
             "name": "Rice Shower",
-            "text": "D-desculpa! Eu estava\nprocurando<n>uma coisa no parque.",
+            "text": "D-desculpa! Eu estava\nprocurando uma<n>coisa no parque.",
             "choice_data_list": [
                 "Você perdeu alguma coisa?"
             ]
@@ -32,19 +33,19 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Sim... Encontramos bem rápido,\nmas<n>aí o vento levou o chapéu, e<n>\ndemoramos um pouco para<n>recuperá-lo."
+            "text": "Sim... Encontramos bem rápido,\nmas aí o<n>vento levou o chapéu, e\ndemoramos um<n>pouco para recuperá-lo."
         },
         {
             "name": "Rice Shower",
-            "text": "Mas... ela ficou tão feliz quando<n>devolvi o\nchapéu... Isso também me<n>deixou muito feliz."
+            "text": "Mas... ela ficou tão feliz quando devolvi<n>o\nchapéu... Isso também me deixou<n>muito feliz."
         },
         {
             "name": "Rice Shower",
-            "text": "Mesmo assim, sei que isso não é<n>\ndesculpa para faltar ao treino...<n>Desculpa."
+            "text": "Mesmo assim, sei que isso não é<n>desculpa\npara faltar ao treino...<n>Desculpa."
         },
         {
             "name": "Monólogo",
-            "text": "Digo a ela que fez a coisa certa,\nmas<n>também que, da próxima vez\nque algo<n>assim acontecer, ela\ndeve entrar em<n>contato comigo."
+            "text": "Digo a ela que fez a coisa certa, mas<n>\ntambém que, da próxima vez que algo<n>assim\nacontecer, ela deve entrar em<n>contato comigo."
         }
     ]
 }

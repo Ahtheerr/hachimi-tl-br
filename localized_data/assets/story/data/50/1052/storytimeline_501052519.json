@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou a caminho da minha sala<n>\nquando ouço alguns murmúrios."
+            "text": "Estou a caminho da minha sala\nquando<n>ouço alguns murmúrios."
         },
         {
             "name": "Haru Urara",
-            "text": "Cenouras grandes mais sorvete...\né<n>igual ao presente contínuo...",
+            "text": "Cenouras grandes mais sorvete...\né igual<n>ao presente contínuo...",
             "choice_data_list": [
                 "V-você tá bem?!"
             ]
@@ -17,18 +18,18 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu tenho dificuldade em lembrar<n>\nregras de gramática, então tô\nusando<n>comida como exemplos!"
+            "text": "Eu tenho dificuldade em lembrar\nregras<n>de gramática, então tô\nusando comida<n>como exemplos!"
         },
         {
-            "text": "Se eu conjugar cenouras\ngrandes,<n>então sorvete deve ser..."
+            "text": "Se eu conjugar cenouras grandes,\nentão<n>sorvete deve ser..."
         },
         {
             "name": "Haru Urara",
-            "text": "Hum... Eu vou só escrever: \"Eu<n>\ngosto de sorvete de cenoura.\""
+            "text": "Hum... Eu vou só escrever: \"Eu\ngosto de<n>sorvete de cenoura.\""
         },
         {
             "name": "Monólogo",
-            "text": "A técnica estranha da Haru Urara não<n>a\najuda a lembrar de nenhuma regra<n>de\ngramática, então ela tem que fazer<n>ainda\nmais aulas extras... levando à<n>exaustão."
+            "text": "A técnica estranha da Haru Urara não\na<n>ajuda a lembrar de nenhuma regra de<n>\ngramática, então ela tem que fazer<n>ainda\nmais aulas extras... levando à<n>exaustão."
         }
     ]
 }

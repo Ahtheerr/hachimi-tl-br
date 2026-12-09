@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Special Week",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Eu alcancei meu objetivo...\nmas a Sei<n>foi boa demais!",
+            "text": "Eu alcancei meu objetivo...\nmas a Sei foi<n>boa demais!",
             "choice_data_list": [
                 "Vamos pegá-la na próxima!"
             ]
@@ -17,7 +18,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Você tem razão. Não há tempo pra<n>\nficar sentindo pena de mim mesma!"
+            "text": "Você tem razão. Não há tempo pra\nficar<n>sentindo pena de mim mesma!"
         },
         {
             "name": "Special Week",

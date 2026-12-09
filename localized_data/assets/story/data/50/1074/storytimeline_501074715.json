@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A sessão de treino de hoje com a<n>Mejiro\nBright termina sem<n>problemas, mas em vez\nde guardar<n>suas coisas, ela está parada\ne<n>olhando fixamente para o horizonte.",
+            "text": "A sessão de treino de hoje com a Mejiro<n>\nBright termina sem problemas, mas em<n>vez\nde guardar suas coisas, ela está<n>parada\ne olhando fixamente para o<n>horizonte.",
             "choice_data_list": [
                 "(O que ela está olhando?)"
             ]
@@ -13,11 +14,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela está observando o<n>\ntreino da Mejiro Dober de longe. Ela<n>\ncom certeza está dando tudo de si."
+            "text": "Parece que ela está observando o\ntreino<n>da Mejiro Dober de longe. Ela\ncom<n>certeza está dando tudo de si."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Se eu pudesse fazer um pedido...<n>Poderia eu\ncontinuar treinando por<n>mais um pouquinho?"
+            "text": "Se eu pudesse fazer um pedido...<n>Poderia eu\ncontinuar treinando por mais<n>um pouquinho?"
         },
         {
             "name": "Mejiro Bright",
@@ -51,7 +52,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, treinamos juntos\naté que<n>ela esteja satisfeita."
+            "text": "E assim, treinamos juntos\naté que ela<n>esteja satisfeita."
         },
         {
             "name": "Mejiro Bright",
@@ -59,11 +60,11 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Então, procederei no meu próprio<n>\nritmo, como você recomenda."
+            "text": "Então, procederei no meu próprio\nritmo,<n>como você recomenda."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Este é o nosso caminho, e não<n>\ndevemos nos desviar dele."
+            "text": "Este é o nosso caminho, e não\ndevemos<n>nos desviar dele."
         }
     ]
 }

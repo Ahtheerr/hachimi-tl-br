@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Symboli Rudolf",
-            "text": "<i>Suspiro...</i> Por que isso sempre<n>acontece?",
+            "text": "<i>Suspiro...</i> Por que isso sempre acontece?",
             "choice_data_list": [
                 "O que houve?",
                 "O que houve?"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Mas, quando percebi, já estava<n>\ndando um sermão sobre diligência\ne<n>disciplina, como uma professora<n>\ndiante de uma turma indisciplinada."
+            "text": "Mas, quando percebi, já estava dando<n>um\nsermão sobre diligência e disciplina,<n>como uma\nprofessora diante de uma<n>turma indisciplinada."
         },
         {
             "name": "Symboli Rudolf",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Symboli Rudolf suspira desanimada.<n>\nEla parece um pouco abatida."
+            "text": "Symboli Rudolf suspira desanimada.\nEla<n>parece um pouco abatida."
         }
     ]
 }

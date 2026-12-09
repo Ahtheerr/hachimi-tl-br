@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Desculpa, Trainer. Hoje estou\ncom<n>um soninho danado.",
+            "text": "Desculpa, Trainer. Hoje estou\ncom um<n>soninho danado.",
             "choice_data_list": [
                 "O que você fez no seu dia de folga ontem?",
                 "O que você fez no seu dia de folga ontem?"
@@ -18,14 +19,14 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "A Hishiama foi dormir cedinho, então<n>tiramos\nas botas e fizemos uma<n>festança daquelas!",
+            "text": "A Hishiama foi dormir cedinho, então<n>tiramos\nas botas e fizemos uma festança<n>daquelas!",
             "choice_data_list": [
-                "Então, basicamente...\nvocê se divertiu bastante?"
+                "Então, basicamente... você se divertiu bastante?"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Pode apostar! Mas a Hishiama deu<n>uma bronca\ndaquelas na gente<n>quando acordou. Haha!"
+            "text": "Pode apostar! Mas a Hishiama deu uma<n>bronca\ndaquelas na gente quando<n>acordou. Haha!"
         },
         {
             "name": "Monólogo",

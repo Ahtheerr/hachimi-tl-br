@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Uma passada tão fraca\nnão é digna<n>de um rei...",
+            "text": "Uma passada tão fraca não é digna de<n>um rei...",
             "choice_data_list": [
                 "Você está bem?"
             ]
@@ -29,15 +30,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Da próxima vez, eu lhes mostrarei<n>como é\numa passada<n>verdadeiramente poderosa!"
+            "text": "Da próxima vez, eu lhes mostrarei como<n>é\numa passada verdadeiramente<n>poderosa!"
         },
         {
             "name": "Monólogo",
-            "text": "No entanto, mesmo após dizer isso,\na<n>King Halo ainda não consegue<n>\nencontrar o seu vigor habitual."
+            "text": "No entanto, mesmo após dizer isso,\na<n>King Halo ainda não consegue\nencontrar<n>o seu vigor habitual."
         },
         {
             "name": "Monólogo",
-            "text": "As repetidas corridas podem estar<n>lhe\ncobrando o preço. Eu acho que<n>precisamos\nfazer algumas mudanças<n>no seu cronograma..."
+            "text": "As repetidas corridas podem estar lhe<n>\ncobrando o preço. Eu acho que<n>precisamos\nfazer algumas mudanças no<n>seu cronograma..."
         }
     ]
 }

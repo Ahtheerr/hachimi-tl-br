@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou trabalhando sozinho no meu<n>\nescritório certa noite, depois de um<n>dia\nde treinamento com Mejiro<n>McQueen."
+            "text": "Estou trabalhando sozinho no meu<n>\nescritório certa noite, depois de um dia<n>\nde treinamento com Mejiro McQueen."
         },
         {
             "name": "Mejiro Palmer",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Desculpe por aparecer assim tão<n>tarde.",
+            "text": "Desculpe por aparecer assim tão tarde.",
             "choice_data_list": [
                 "...O que está acontecendo?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "O fato de estar confuso é<n>compreensível.\nPermita-me explicar<n>os detalhes."
+            "text": "O fato de estar confuso é<n>compreensível.\nPermita-me explicar os<n>detalhes."
         },
         {
             "name": "Monólogo",
-            "text": "As três explicam sua chegada<n>repentina.\nPelo visto, elas estavam<n>prestes a\nassistir a um filme, mas a<n>televisão\ndo dormitório estava<n>quebrada."
+            "text": "As três explicam sua chegada repentina.<n>Pelo\nvisto, elas estavam prestes a<n>assistir a um filme,\nmas a televisão do<n>dormitório estava quebrada."
         },
         {
             "name": "Monólogo",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Peço desculpas por aparecer assim<n>de\nrepente. Gostaria de assistir<n>conosco?",
+            "text": "Peço desculpas por aparecer assim de<n>\nrepente. Gostaria de assistir conosco?",
             "choice_data_list": [
                 "Claro, não me importo."
             ]
@@ -40,7 +41,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pouco depois, nós quatro\ncomeçamos<n>a assistir ao filme."
+            "text": "Pouco depois, nós quatro\ncomeçamos a<n>assistir ao filme."
         },
         {
             "name": "As três",
@@ -48,11 +49,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Minha nossa! Quando achei que<n>\ntinham escapado do monstro,\nagora<n>estão presas nesta sala!"
+            "text": "Minha nossa! Quando achei que\ntinham<n>escapado do monstro,\nagora estão<n>presas nesta sala!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Caramba, estão cercadas por todos<n>\nos lados! Não têm escapatória!"
+            "text": "Caramba, estão cercadas por todos\nos<n>lados! Não têm escapatória!"
         },
         {
             "name": "Mejiro Palmer",
@@ -72,19 +73,19 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Pense bem. A sala está isolada. O<n>herói e\na heroína estão<n>completamente sozinhos."
+            "text": "Pense bem. A sala está isolada. O herói<n>e\na heroína estão completamente<n>sozinhos."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Isso só pode significar uma\ncoisa...<n>Este é o momento deles!"
+            "text": "Isso só pode significar uma\ncoisa... Este<n>é o momento deles!"
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Eles deveriam aproveitar a<n>\noportunidade e ficar juntos ali até o<n>fim!"
+            "text": "Eles deveriam aproveitar a<n>\noportunidade e ficar juntos ali até o fim!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Ah, não vai dar certo! Isso é\nperigoso<n>demais! Eles precisam\nsair daí. Não é,<n>McQueen?"
+            "text": "Ah, não vai dar certo! Isso é perigoso<n>demais!\nEles precisam sair daí. Não é,<n>McQueen?"
         },
         {
             "name": "Mejiro McQueen",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Palmer, concordo com você. Também<n>\nacho que eles deveriam tentar<n>escapar."
+            "text": "Palmer, concordo com você. Também<n>\nacho que eles deveriam tentar escapar."
         },
         {
             "name": "Mejiro Palmer",
@@ -116,23 +117,23 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Ah, já sei! Eles precisam assumir<n>\numa postura aberta! Ou talvez devam<n>\nadotar uma postura fechada e<n>preparar\num bom movimento de<n>recuo?"
+            "text": "Ah, já sei! Eles precisam assumir uma<n>\npostura aberta! Ou talvez devam\nadotar<n>uma postura fechada e preparar\num bom<n>movimento de recuo?"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "O que você está... Ninguém aqui<n>entende\nesse seu jargão de golfe,<n>sabia?!"
+            "text": "O que você está... Ninguém aqui<n>\nentende esse seu jargão de golfe,<n>sabia?!"
         },
         {
             "name": "Monólogo",
-            "text": "A situação parece ter ultrapassado a<n>\ncompreensão de Mejiro McQueen."
+            "text": "A situação parece ter ultrapassado\na<n>compreensão de Mejiro McQueen."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Se é assim que você pensa,<n>Treinador...\nentão terei que concordar<n>com Ryan."
+            "text": "Se é assim que você pensa, Treinador...<n>\nentão terei que concordar com Ryan."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Ah, é mesmo? Fico feliz em ouvir<n>isso!"
+            "text": "Ah, é mesmo? Fico feliz em ouvir isso!"
         },
         {
             "name": "Mejiro Ryan",
@@ -144,7 +145,7 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "É óbvio que a tensão entre os dois<n>\nvai fazer com que se apaixonem! Ou<n>\ntalvez comecem a se lembrar do<n>quanto\nsão importantes um para o<n>outro?"
+            "text": "É óbvio que a tensão entre os dois\nvai<n>fazer com que se apaixonem! Ou\ntalvez<n>comecem a se lembrar do quanto\nsão<n>importantes um para o outro?"
         },
         {
             "name": "Mejiro Ryan",
@@ -152,11 +153,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não consigo... Não consigo pensar<n>\ncom você me encarando desse jeito!"
+            "text": "Não consigo... Não consigo pensar\ncom<n>você me encarando desse jeito!"
         },
         {
             "name": "Monólogo",
-            "text": "A situação parece ter ultrapassado a<n>\ncompreensão de Mejiro McQueen."
+            "text": "A situação parece ter ultrapassado\na<n>compreensão de Mejiro McQueen."
         },
         {
             "name": "Monólogo",
@@ -168,11 +169,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "O monstro está ficando maior!\nAaah,<n>ele está olhando para cá!"
+            "text": "O monstro está ficando maior!\nAaah, ele<n>está olhando para cá!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não aguento mais! Precisamos de<n>reforços,\nreforços! Mobilizem a<n>Equipe de Defesa\nMejiro! Eliminem<n>essa fera imediatamente!"
+            "text": "Não aguento mais! Precisamos de<n>reforços,\nreforços! Mobilizem a Equipe<n>de Defesa\nMejiro! Eliminem essa fera<n>imediatamente!"
         },
         {
             "name": "Mejiro Palmer",
@@ -180,7 +181,7 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "É... Pena que a família Mejiro não<n>\ntenha realmente uma equipe de<n>defesa."
+            "text": "É... Pena que a família Mejiro não\ntenha<n>realmente uma equipe de defesa."
         }
     ]
 }

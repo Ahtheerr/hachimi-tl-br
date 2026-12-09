@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "Elas passaram pela quarta curva\ne<n>estão entrando na reta final!"
+            "text": "Elas passaram pela quarta curva\ne estão<n>entrando na reta final!"
         },
         {
             "name": "Satono Diamond",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Narrador",
-            "text": "E acabou! Satono Diamond leva o<n>ouro!\nA tempestade passou, e o sol<n>revelou\num diamante brilhando<n>intensamente!"
+            "text": "E acabou! Satono Diamond leva o ouro!<n>\nA tempestade passou, e o sol revelou<n>\num diamante brilhando intensamente!"
         },
         {
             "name": "Monólogo",
@@ -34,30 +35,30 @@
         },
         {
             "name": "Fã A",
-            "text": "Bom trabalho, Satono Diamond! Está<n>óbvio\nque ela está apenas<n>começando! Mal posso\nesperar para<n>ver como ela vai crescer!"
+            "text": "Bom trabalho, Satono Diamond! Está<n>óbvio\nque ela está apenas começando!<n>Mal posso\nesperar para ver como ela vai<n>crescer!"
         },
         {
             "name": "Fã B",
-            "text": "Sim, ela pareceu um pouco instável<n>\nperto do fim, mas foi uma ótima<n>\nperformance, apesar disso!",
+            "text": "Sim, ela pareceu um pouco\ninstável<n>perto do fim, mas foi uma\nótima<n>performance, apesar disso!",
             "choice_data_list": [
                 "(Na verdade...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Algo pareceu estranho na<n>performance dela\ndurante a corrida.<n>Satono Diamond estava\nclaramente<n>sentindo-se cansada perto do fim."
+            "text": "Algo pareceu estranho na performance<n>dela\ndurante a corrida. Satono Diamond<n>estava\nclaramente sentindo-se cansada<n>perto do fim."
         },
         {
             "name": "Monólogo",
-            "text": "Ela pode ter gastado energia demais<n>\ncorrendo para o hipódromo mais<n>cedo."
+            "text": "Ela pode ter gastado energia demais<n>\ncorrendo para o hipódromo mais cedo."
         },
         {
             "name": "Monólogo",
-            "text": "Mas se ela não tivesse feito isso,<n>não teria\nchegado a tempo para a<n>corrida. Nossas\nmãos estavam<n>atadas, mas ainda assim..."
+            "text": "Mas se ela não tivesse feito isso, não<n>teria\nchegado a tempo para a corrida.<n>Nossas\nmãos estavam atadas, mas ainda<n>assim..."
         },
         {
             "name": "Satono Diamond",
-            "text": "(Foi preciso tudo de mim apenas\npara<n>correr todos os 2.000 metros\ndaquela<n>corrida... Tenho certeza de\nque todos<n>conseguiram ver isso...)"
+            "text": "(Foi preciso tudo de mim apenas para<n>correr\ntodos os 2.000 metros daquela<n>corrida... Tenho\ncerteza de que todos<n>conseguiram ver isso...)"
         },
         {
             "name": "Satono Diamond",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "(Isso passou longe de\ncomo eu<n>queria ter corrido...)"
+            "text": "(Isso passou longe de como\neu queria<n>ter corrido...)"
         },
         {
             "name": "Satono Diamond",
-            "text": "(A Satsuki Sho é uma corrida onde<n>\napenas as mais rápidas prevalecem,<n>\ne aquela performance dificilmente\nfoi<n>digna de sua vencedora!)"
+            "text": "(A Satsuki Sho é uma corrida onde<n>apenas as\nmais rápidas prevalecem, e<n>aquela performance\ndificilmente foi<n>digna de sua vencedora!)"
         },
         {
             "name": "Satono Diamond",
-            "text": "(Dificilmente posso me chamar\nde<n>ilustre depois disso!)"
+            "text": "(Dificilmente posso me chamar\nde ilustre<n>depois disso!)"
         },
         {
             "name": "Satono Diamond",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Hein?! Não há necessidade\nde você<n>se desculpar!"
+            "text": "Hein?! Não há necessidade de você se<n>desculpar!"
         },
         {
             "name": "Satono Diamond",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Só estou chateada que o tempo<n>horrível\nme impediu de correr o meu<n>melhor..."
+            "text": "Só estou chateada que o tempo horrível<n>\nme impediu de correr o meu melhor..."
         },
         {
             "name": "Satono Diamond",
@@ -116,11 +117,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "O próximo é o Japanese Derby!\nEu<n>vou destruir a maldição lá, farei\numa<n>performance perfeita e com\ncerteza<n>ficarei em primeiro lugar!"
+            "text": "O próximo é o Japanese Derby! Eu vou<n>destruir\na maldição lá, farei uma<n>performance perfeita\ne com certeza<n>ficarei em primeiro lugar!"
         },
         {
             "name": "Monólogo",
-            "text": "A declaração de Satono Diamond<n>\nressoa com determinação. Esta onda<n>\nde má sorte parece ter fortalecido sua<n>\ndeterminação em quebrar a maldição."
+            "text": "A declaração de Satono Diamond\nressoa<n>com determinação. Esta onda\nde má<n>sorte parece ter fortalecido sua<n>\ndeterminação em quebrar a maldição."
         }
     ]
 }

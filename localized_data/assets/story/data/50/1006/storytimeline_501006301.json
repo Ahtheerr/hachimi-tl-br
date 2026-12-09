@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "...Sinto uma brisa fresquinha.\nAcho<n>que o outono tá chegando."
+            "text": "...Sinto uma brisa fresquinha.\nAcho que<n>o outono tá chegando."
         },
         {
             "name": "Oguri Cap",
-            "text": "O tempo voa mesmo, né? Neste<n>outono...\nvou correr a Tenno Sho com<n>a Tama.",
+            "text": "O tempo voa mesmo, né? Neste<n>outono...\nvou correr a Tenno Sho com a<n>Tama.",
             "color_text_info_list": [
                 "Tenno Sho"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "...E depois vem a Arima Kinen, no<n>inverno.\nEssa vai ser a competição<n>que vai decidir\nquem é a melhor<n>corredora do ano.",
+            "text": "...E depois vem a Arima Kinen, no<n>inverno.\nEssa vai ser a competição que<n>vai decidir\nquem é a melhor corredora<n>do ano.",
             "choice_data_list": [
                 "Vamos mostrar tudo o que você\naprendeu no acampamento de verão!"
             ]
@@ -32,7 +33,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Agora só falta correr o\nmais rápido<n>que eu puder!"
+            "text": "Agora só falta correr o\nmais rápido que<n>eu puder!"
         },
         {
             "name": "Monólogo",

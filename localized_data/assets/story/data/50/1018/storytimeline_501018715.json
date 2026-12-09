@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Air Groove termina seu treinamento<n>do dia."
+            "text": "Air Groove termina seu treinamento do<n>dia."
         },
         {
             "name": "Air Groove",
-            "text": "Ufa... Vá para casa primeiro. Eu<n>\ngostaria de passar um tempo<n>sozinha.",
+            "text": "Ufa... Vá para casa primeiro. Eu\ngostaria<n>de passar um tempo sozinha.",
             "choice_data_list": [
                 "Você vai fazer um treino solo?",
                 "Você vai fazer um treino solo?"
@@ -14,11 +15,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Sim. Preciso resolver alguns pontos<n>\nque estavam me incomodando."
+            "text": "Sim. Preciso resolver alguns pontos\nque<n>estavam me incomodando."
         },
         {
             "name": "Air Groove",
-            "text": "Você vai implicar com a forma\ncomo<n>eu uso meu tempo livre?",
+            "text": "Você vai implicar com a forma\ncomo eu<n>uso meu tempo livre?",
             "choice_data_list": [
                 "Vou usar meu tempo livre para te acompanhar.",
                 "Eu gostaria que você\ndescansasse adequadamente."
@@ -30,7 +31,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Mas faça como quiser. O tempo é<n>seu."
+            "text": "Mas faça como quiser. O tempo é seu."
         },
         {
             "name": "Monólogo",
@@ -38,18 +39,18 @@
         },
         {
             "name": "Air Groove",
-            "text": "Entendo o que você está dizendo,<n>\nmas eu conheço meus próprios<n>\nlimites melhor do que ninguém."
+            "text": "Entendo o que você está dizendo,\nmas<n>eu conheço meus próprios\nlimites melhor<n>do que ninguém."
         },
         {
             "name": "Air Groove",
-            "text": "Eu me considerei capaz de fazer um<n>pouco\nmais de treino, então prefiro<n>que guarde\nesses comentários<n>desnecessários para si.",
+            "text": "Eu me considerei capaz de fazer um<n>pouco\nmais de treino, então prefiro que<n>guarde\nesses comentários<n>desnecessários para si.",
             "choice_data_list": [
                 "Vou revisar seu regime de treinamento."
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Então você vai elaborar um regime<n>\nque não me deixe com energia<n>\nnenhuma para treino solo, é?"
+            "text": "Então você vai elaborar um regime que<n>não me\ndeixe com energia nenhuma<n>para treino solo, é?"
         },
         {
             "name": "Air Groove",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Muito bem! Se é isso que você\ntem<n>reservado para mim, vou\npegar leve<n>no treino extra de hoje."
+            "text": "Muito bem! Se é isso que você\ntem<n>reservado para mim, vou\npegar leve no<n>treino extra de hoje."
         },
         {
             "name": "Air Groove",
@@ -65,11 +66,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "É melhor você ter um novo regime<n>\npara mim até nossa próxima sessão<n>\nde treinamento. Estamos entendidos?"
+            "text": "É melhor você ter um novo regime\npara<n>mim até nossa próxima sessão\nde<n>treinamento. Estamos entendidos?"
         },
         {
             "name": "Monólogo",
-            "text": "Tendo concordado em criar um<n>regime\nde treinamento mais<n>adequado aos\ndesejos de Air<n>Groove, encerramos o dia."
+            "text": "Tendo concordado em criar um regime<n>\nde treinamento mais adequado aos<n>\ndesejos de Air Groove, encerramos o<n>dia."
         }
     ]
 }

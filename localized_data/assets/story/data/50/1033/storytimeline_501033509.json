@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -21,11 +22,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega costuma correr até\nas<n>estrelas aparecerem, então é<n>\nestranho ela interromper o treino."
+            "text": "Admire Vega costuma correr até\nas<n>estrelas aparecerem, então é\nestranho<n>ela interromper o treino."
         },
         {
             "name": "Monólogo",
-            "text": "Ela deve estar se sentindo esgotada.<n>\nEu provavelmente deveria ajustar\no<n>cronograma de corridas dela."
+            "text": "Ela deve estar se sentindo esgotada.\nEu<n>provavelmente deveria ajustar\no<n>cronograma de corridas dela."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "After training, as Mejiro Dober\nand I<n>are recapping the day..."
+            "text": "After training, as Mejiro Dober\nand I are<n>recapping the day..."
         },
         {
             "name": "Mejiro Dober",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober's concentration\nseems<n>to be suffering. I should\nrethink her<n>race schedule."
+            "text": "Mejiro Dober's concentration seems to<n>be\nsuffering. I should rethink her race<n>schedule."
         }
     ]
 }

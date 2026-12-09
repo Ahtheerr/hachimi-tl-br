@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka recebeu uma carta de<n>um fã."
+            "text": "Silence Suzuka recebeu uma carta de um<n>fã."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Uma carta? Ah, é de uma<n>Umamusume novinha.",
+            "text": "Uma carta? Ah, é de uma Umamusume<n>novinha.",
             "choice_data_list": [
                 "Que legal!",
                 "Que legal!"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas não entendo como as pessoas<n>\nconseguem ficar só assistindo sem<n>\nsentir vontade de correr também.",
+            "text": "Mas não entendo como as pessoas<n>\nconseguem ficar só assistindo sem\nsentir<n>vontade de correr também.",
             "choice_data_list": [
                 "É porque ver você correr já\né satisfatório o bastante.",
                 "É porque ver você correr já\né satisfatório o bastante."
@@ -34,11 +35,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Interessante... Então é\nassim que<n>elas se sentem."
+            "text": "Interessante... Então é assim que elas se<n>sentem."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Nesse caso... acho que preciso<n>\ncontinuar correndo do meu jeito."
+            "text": "Nesse caso... acho que preciso\ncontinuar<n>correndo do meu jeito."
         },
         {
             "name": "Monólogo",

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,22 +7,22 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ei, Treinador. Você ainda\nestá com<n>ele, não está?",
+            "text": "Ei, Treinador. Você ainda\nestá com ele,<n>não está?",
             "choice_data_list": [
                 "Estou com o que?"
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você sabe, aquela coisa que<n>ganhamos\npor acaso no distrito de<n>compras."
+            "text": "Você sabe, aquela coisa que ganhamos<n>\npor acaso no distrito de compras."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Como você não saiu da academia<n>desde então,\nimagino que ainda o<n>esteja carregando."
+            "text": "Como você não saiu da academia desde<n>\nentão, imagino que ainda o esteja<n>carregando."
         },
         {
             "name": "Monólogo",
-            "text": "Distrito de compras... ganho por<n>\nacaso... Hmmm, será que ela está<n>\nfalando do bilhete de férias em águas<n>\ntermais que conseguimos naquela<n>rifa?",
+            "text": "Distrito de compras... ganho por acaso...<n>Hmmm,\nserá que ela está falando do<n>bilhete de férias\nem águas termais que<n>conseguimos naquela rifa?",
             "choice_data_list": [
                 "Eu ainda tenho este bilhete, se é sobre\nisso que você está perguntando..."
             ]
@@ -35,7 +36,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Como assim \"hein?\" Não te<n>incomodaria se\nvocê simplesmente o<n>guardasse até expirar?"
+            "text": "Como assim \"hein?\" Não te incomodaria<n>se\nvocê simplesmente o guardasse até<n>expirar?"
         },
         {
             "name": "Agnes Tachyon",
@@ -43,11 +44,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu tinha certeza de que ela havia<n>reclamado\nque viajar não passava<n>de um incômodo."
+            "text": "Eu tinha certeza de que ela havia<n>reclamado\nque viajar não passava de um<n>incômodo."
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo assim, sucumbo à pressão<n>\ndela e acabamos indo juntos\nnaquela<n>viagem para a fonte termal."
+            "text": "Mesmo assim, sucumbo à pressão\ndela e<n>acabamos indo juntos\nnaquela viagem<n>para a fonte termal."
         },
         {
             "name": "Agnes Tachyon",
@@ -55,7 +56,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Fazer baldeação entre trens<n>carregando\ntoda essa bagagem<n>pesada foi\nmais incômodo do que eu<n>pensava...",
+            "text": "Fazer baldeação entre trens carregando<n>\ntoda essa bagagem pesada foi mais<n>\nincômodo do que eu pensava...",
             "choice_data_list": [
                 "Bem, viajar é isso."
             ]
@@ -66,7 +67,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após uma longa jornada e múltiplas<n>\ntransferências, finalmente chegamos<n>\nà pousada de águas termais."
+            "text": "Após uma longa jornada e múltiplas<n>\ntransferências, finalmente chegamos\nà<n>pousada de águas termais."
         },
         {
             "name": "Monólogo",
@@ -74,18 +75,18 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ufa... Não as chamam\nde fontes<n>termais à toa."
+            "text": "Ufa... Não as chamam de fontes termais<n>à toa."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Como você está se sentindo?<n>\nConseguiu se recuperar?",
+            "text": "Como você está se sentindo?\nConseguiu<n>se recuperar?",
             "choice_data_list": [
                 "Acho que você poderia dizer que sim."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Depois de uma viagem longa e árdua,<n>\nmergulhar em uma fonte termal é<n>\nmais confortável do que eu imaginei."
+            "text": "Depois de uma viagem longa e árdua,<n>\nmergulhar em uma fonte termal é\nmais<n>confortável do que eu imaginei."
         },
         {
             "name": "Agnes Tachyon",
@@ -93,15 +94,15 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Seria a forma como os músculos<n>\nrelaxam devido ao calor, ou\nseriam os<n>efeitos curativos da\nágua rica em<n>minerais? Ou talvez..."
+            "text": "Seria a forma como os músculos relaxam<n>\ndevido ao calor, ou seriam os efeitos<n>curativos\nda água rica em minerais? Ou<n>talvez..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Não, esqueça. Em todo caso,\nvocê<n>está aproveitando os\nbenefícios. Isso<n>é o que importa."
+            "text": "Não, esqueça. Em todo caso,\nvocê está<n>aproveitando os\nbenefícios. Isso é o que<n>importa."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Depois disso, vamos jantar juntos.<n>\nJá combinei para que a refeição\nseja<n>entregue no seu quarto."
+            "text": "Depois disso, vamos jantar juntos. Já<n>combinei\npara que a refeição seja<n>entregue no seu quarto."
         },
         {
             "name": "Agnes Tachyon",
@@ -113,15 +114,15 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Dizem que a farta quantidade de<n>\ntaurina encontrada na lagosta é<n>\nbenéfica para aliviar a fadiga..."
+            "text": "Dizem que a farta quantidade de\ntaurina<n>encontrada na lagosta é\nbenéfica para<n>aliviar a fadiga..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Mas levando em conta o esforço<n>\nnecessário para descascar o<n>exoesqueleto,\nparece meio sem<n>sentido, não?"
+            "text": "Mas levando em conta o esforço<n>\nnecessário para descascar o<n>exoesqueleto,\nparece meio sem sentido,<n>não?"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Enfim, vamos começar? Você<n>\ndescasca a lagosta para mim."
+            "text": "Enfim, vamos começar? Você\ndescasca a<n>lagosta para mim."
         },
         {
             "name": "Agnes Tachyon",
@@ -136,11 +137,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ter uma refeição sofisticada como<n>esta,\nem um lugar agradável e<n>tranquilo, bem\nlonge das<n>preocupações do trabalho.<n>\nVerdadeiramente, é muito relaxante."
+            "text": "Ter uma refeição sofisticada como esta,<n>\nem um lugar agradável e tranquilo, bem<n>\nlonge das preocupações do trabalho.<n>\nVerdadeiramente, é muito relaxante."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah, o triptofano que você ingeriu<n>\nanteriormente está sendo convertido<n>\nem serotonina, causando assim essa<n>\nsensação elevada de felicidade."
+            "text": "Ah, o triptofano que você ingeriu<n>anteriormente\nestá sendo convertido em<n>serotonina, causando\nassim essa<n>sensação elevada de felicidade."
         },
         {
             "name": "Agnes Tachyon",
@@ -156,18 +157,18 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Por que você se sente,\ncomo diz,<n>\"satisfeito\"?",
+            "text": "Por que você se sente, como diz,<n>\"satisfeito\"?",
             "choice_data_list": [
                 "Huh?"
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Você parece estar lutando por\numa<n>resposta. Nesse caso, por\nque não<n>tento adivinhar o motivo?"
+            "text": "Você parece estar lutando por\numa<n>resposta. Nesse caso, por que\nnão tento<n>adivinhar o motivo?"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Hoje, passamos por todo o trabalho<n>de\narrumar as malas e fazer<n>baldeações entre\ntrens, entre outras<n>coisas para chegar aqui."
+            "text": "Hoje, passamos por todo o trabalho de<n>\narrumar as malas e fazer baldeações<n>entre\ntrens, entre outras coisas para<n>chegar aqui."
         },
         {
             "name": "Agnes Tachyon",
@@ -179,23 +180,23 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "E é isso que, pelo contrário, está<n>\nservindo para aumentar <i>esse</i><n>\nsentimento de felicidade. Parece<n>correto?"
+            "text": "E é isso que, pelo contrário, está<n>\nservindo para aumentar <i>esse</i> sentimento<n>\nde felicidade. Parece correto?"
         },
         {
             "name": "Monólogo",
-            "text": "Não consigo acreditar no que\nestou<n>ouvindo. Fico ali sentado\npor um<n>momento, sem palavras."
+            "text": "Não consigo acreditar no que estou<n>ouvindo.\nFico ali sentado por um<n>momento, sem palavras."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ahaha, você deveria ver a cara que<n>você fez."
+            "text": "Ahaha, você deveria ver a cara que você<n>fez."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "É verdade que, até agora, eu nunca<n>\nconsiderei que frustrações tão<n>\ntediosas pudessem se transformar<n>\nem experiências valiosas."
+            "text": "É verdade que, até agora, eu nunca<n>considerei\nque frustrações tão tediosas<n>pudessem\nse transformar em<n>experiências valiosas."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Mas o que aprendi nestes últimos<n>\ntrês anos abriu meus olhos para\numa<n>hipótese totalmente nova."
+            "text": "Mas o que aprendi nestes últimos três<n>anos abriu\nmeus olhos para uma<n>hipótese totalmente nova."
         },
         {
             "name": "Agnes Tachyon",
@@ -203,7 +204,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "É fácil descartá-los como riscos,<n>ignorando\nas possibilidades ocultas<n>que eles contêm."
+            "text": "É fácil descartá-los como riscos,<n>ignorando\nas possibilidades ocultas que<n>eles contêm."
         },
         {
             "name": "Agnes Tachyon",
@@ -211,7 +212,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Estas férias foram mais um<n>\nexperimento. E sua conclusão está<n>\naqui diante de nossos próprios olhos."
+            "text": "Estas férias foram mais um\nexperimento.<n>E sua conclusão está\naqui diante de<n>nossos próprios olhos."
         },
         {
             "name": "Agnes Tachyon",

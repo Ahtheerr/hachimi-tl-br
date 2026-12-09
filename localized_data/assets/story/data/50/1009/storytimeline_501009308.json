@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Disse tudo. Ainda assim, reclamar<n>\nnão vai me levar a lugar nenhum."
+            "text": "Disse tudo. Ainda assim, reclamar\nnão<n>vai me levar a lugar nenhum."
         },
         {
             "name": "Daiwa Scarlet",
@@ -18,18 +19,18 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mas eu, do jeito que estou agora,<n>\nnão dou conta. Sem falar que <i>ela</i><n>\ntambém está ficando mais forte.",
+            "text": "Mas eu, do jeito que estou agora,\nnão<n>dou conta. Sem falar que <i>ela</i>\ntambém<n>está ficando mais forte.",
             "choice_data_list": [
                 "Quer dizer a Vodka?"
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Só para deixar claro, eu não\nestou<n>com medo dela nem nada.\nEstou<n>apenas falando a verdade."
+            "text": "Só para deixar claro, eu não estou com<n>medo\ndela nem nada. Estou apenas<n>falando a verdade."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ainda estou longe de ser a número<n>\num. Tenho que ficar mais forte."
+            "text": "Ainda estou longe de ser a número\num.<n>Tenho que ficar mais forte."
         },
         {
             "name": "Daiwa Scarlet",
@@ -37,7 +38,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Não vou deixar ninguém tirar de\nmim<n>o título de Rainha do Oaks!\nAquele<n>primeiro lugar é meu!"
+            "text": "Não vou deixar ninguém tirar de mim o<n>título de\nRainha do Oaks! Aquele<n>primeiro lugar é meu!"
         }
     ]
 }

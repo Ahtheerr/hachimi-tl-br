@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Treinador! Eu consegui! Eu\ncheguei<n>em primeiro lugar!",
+            "text": "Treinador! Eu consegui! Eu\ncheguei em<n>primeiro lugar!",
             "choice_data_list": [
                 "Parabéns!"
             ]
@@ -25,20 +26,20 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Mas caaara, falando em milagres.\nOs<n>deuses das corridas realmente<n>\nsorriram pra mim dessa vez.",
+            "text": "Mas caaara, falando em milagres. Os<n>deuses das\ncorridas realmente sorriram<n>pra mim dessa vez.",
             "choice_data_list": [
                 "Você ganhou porque é uma corredora forte.",
                 "Você ganhou porque é uma corredora forte.",
-                "Da próxima vez, eu gostaria\nque você dissesse que venceu\npor seus próprios méritos."
+                "Da próxima vez, eu gostaria que você dissesse\nque venceu por seus próprios méritos."
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Mas caaara, falando em milagres.\nOs<n>deuses das corridas realmente<n>\nsorriram pra mim dessa vez.",
+            "text": "Mas caaara, falando em milagres. Os<n>deuses das\ncorridas realmente sorriram<n>pra mim dessa vez.",
             "choice_data_list": [
                 "Você ganhou porque é uma corredora forte.",
                 "Você ganhou porque é uma corredora forte.",
-                "Da próxima vez, eu gostaria\nque você dissesse que venceu\npor seus próprios méritos."
+                "Da próxima vez, eu gostaria que você dissesse\nque venceu por seus próprios méritos."
             ]
         },
         {
@@ -47,7 +48,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Ah, não, acho que não! Eu\nrealmente<n>só dei sorte dessa vez."
+            "text": "Ah, não, acho que não! Eu\nrealmente só<n>dei sorte dessa vez."
         },
         {
             "name": "Nice Nature",
@@ -55,7 +56,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Talvez eu entre na sua\ncomemoração<n>dessa vez."
+            "text": "Talvez eu entre na sua comemoração<n>dessa vez."
         },
         {
             "name": "Nice Nature",
@@ -63,11 +64,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Hmmm... Mas isso é tipo dizer pra<n>\ntodo mundo que eu me acho rápida."
+            "text": "Hmmm... Mas isso é tipo dizer pra\ntodo<n>mundo que eu me acho rápida."
         },
         {
             "name": "Nice Nature",
-            "text": "Ia ser muita vergonha se\neu<n>perdesse depois disso.",
+            "text": "Ia ser muita vergonha se\neu perdesse<n>depois disso.",
             "choice_data_list": [
                 "Então você só tem que ganhar."
             ]
@@ -78,7 +79,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Foi mal, não consigo ser tão\nconfiante<n>assim logo de cara. Mas\nse eu<n>conseguir manter esse ritmo..."
+            "text": "Foi mal, não consigo ser tão\nconfiante<n>assim logo de cara. Mas\nse eu conseguir<n>manter esse ritmo..."
         },
         {
             "name": "Nice Nature",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "NÃO! Deixa pra lá! Esquece\nque eu<n>falei qualquer coisa!"
+            "text": "NÃO! Deixa pra lá! Esquece\nque eu falei<n>qualquer coisa!"
         }
     ]
 }

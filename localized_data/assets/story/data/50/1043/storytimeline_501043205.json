@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "The Teio Sho is about to begin. I\nhear<n>a number of people in the\nstands<n>discussing Shinko Windy."
+            "text": "The Teio Sho is about to begin. I hear a<n>number\nof people in the stands<n>discussing Shinko Windy."
         },
         {
             "name": "Spectator A",
@@ -10,22 +11,22 @@
         },
         {
             "name": "Spectator B",
-            "text": "That's 'cause the top contender<n>\npulled out. Sure, Shinko Windy's<n>good,\nbut it's hard to root for her<n>knowing\nshe could get <i>bitey</i> at any<n>minute."
+            "text": "That's 'cause the top contender pulled<n>out. Sure,\nShinko Windy's good, but it's<n>hard to root for\nher knowing she could<n>get <i>bitey</i> at any minute."
         },
         {
             "name": "Spectator A",
-            "text": "Hmm, I wonder... From what I've<n>\nseen, it seems like she's put\nthat<n>biting incident behind her!"
+            "text": "Hmm, I wonder... From what I've seen, it<n>seems\nlike she's put that biting incident<n>behind her!"
         },
         {
             "name": "Spectator B",
-            "text": "Old habits die hard, though.\nShe's a<n>sore loser, so I bet she\nhas trouble<n>keeping her cool.",
+            "text": "Old habits die hard, though. She's a sore<n>loser,\nso I bet she has trouble keeping<n>her cool.",
             "choice_data_list": [
                 "(...Hm.)"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Hey, welcome back, Trainer.\nWhat's<n>it like out there?",
+            "text": "Hey, welcome back, Trainer.\nWhat's it<n>like out there?",
             "choice_data_list": [
                 "There's a lot of excitement in the stands."
             ]
@@ -36,22 +37,22 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Which means some of those chumps<n>\nstill think I'm a menace, huh?",
+            "text": "Which means some of those chumps\nstill<n>think I'm a menace, huh?",
             "choice_data_list": [
                 "Uh... Well..."
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Give me a break already. How do\nI<n>get it through their thick heads?"
+            "text": "Give me a break already. How do\nI get it<n>through their thick heads?"
         },
         {
             "name": "Shinko Windy",
-            "text": "I'm a super strong supervillain! But<n>\nthat doesn't make me a cheater!"
+            "text": "I'm a super strong supervillain! But\nthat<n>doesn't make me a cheater!"
         },
         {
             "name": "Shinko Windy",
-            "text": "I've got real talent! And I'm<n>awesome!"
+            "text": "I've got real talent! And I'm awesome!"
         },
         {
             "name": "Monologue",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Biko Pegasus",
-            "text": "Hey, Windy! I've come to cheer\nyou<n>on! How are you feeling?"
+            "text": "Hey, Windy! I've come to cheer\nyou on!<n>How are you feeling?"
         },
         {
             "name": "Shinko Windy",
@@ -67,11 +68,11 @@
         },
         {
             "name": "Biko Pegasus",
-            "text": "That's right—and I saw some of the<n>other\ndirt racers in the stands, too.<n>Looks like\neveryone's eager to see<n>what you can do."
+            "text": "That's right—and I saw some of the other<n>\ndirt racers in the stands, too. Looks like<n>\neveryone's eager to see what you can<n>do."
         },
         {
             "name": "Biko Pegasus",
-            "text": "But enough about that. Did you\nsee<n>today's Sports News?!"
+            "text": "But enough about that. Did\nyou see<n>today's Sports News?!"
         },
         {
             "name": "Monologue",
@@ -79,38 +80,38 @@
         },
         {
             "name": "Monologue",
-            "text": "\"A Surprising Redemption?! Could the<n>\nBiting Umamusume Secretly Be<n>Racing's\nNext Prodigy?! A Review of<n>the G1\nDirt Scene in the Year's First<n>Half.\"",
+            "text": "\"A Surprising Redemption?! Could the<n>\nBiting Umamusume Secretly Be Racing's<n>\nNext Prodigy?! A Review of the G1\nDirt<n>Scene in the Year's First Half.\"",
             "choice_data_list": [
                 "Oooh..."
             ]
         },
         {
             "name": "Biko Pegasus",
-            "text": "Headline aside, the article\nitself is<n>pretty positive. I bet\nyou'd really<n>enjoy reading it!"
+            "text": "Headline aside, the article itself is pretty<n>\npositive. I bet you'd really enjoy reading<n>it!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Hm? Well, might give\nit a look if I'm<n>bored. ♪"
+            "text": "Hm? Well, might give it a look if I'm<n>bored. ♪"
         },
         {
             "name": "Biko Pegasus",
-            "text": "Hehe. The world's starting to\nsee<n>you in a different light. The\nwinds of<n>change are blowing!"
+            "text": "Hehe. The world's starting to see you in<n>a\ndifferent light. The winds of change<n>are blowing!"
         },
         {
             "name": "Biko Pegasus",
-            "text": "And that means this is your chance!<n>Make\nthem regret having ever<n>doubted you!"
+            "text": "And that means this is your chance!<n>Make\nthem regret having ever doubted<n>you!"
         },
         {
             "name": "Biko Pegasus",
-            "text": "I'm fully carotene charged\nand ready<n>to cheer you on!"
+            "text": "I'm fully carotene charged\nand ready to<n>cheer you on!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Already one step ahead of ya! I'm<n>\ngonna show 'em all what I can really<n>do."
+            "text": "Already one step ahead of ya! I'm\ngonna<n>show 'em all what I can really do."
         },
         {
             "name": "Shinko Windy",
-            "text": "I'mma strike fear into their very<n>\nsouls! Their knees will tremble\nand<n>their teeth will chatter!"
+            "text": "I'mma strike fear into their very souls!<n>Their\nknees will tremble and their teeth<n>will chatter!"
         },
         {
             "name": "Monologue",

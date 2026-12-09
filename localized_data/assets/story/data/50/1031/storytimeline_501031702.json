@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Ines Fujin",
-            "text": "Oh, can I drop by my workplace for a<n>\nsecond? It's just around the corner.",
+            "text": "Oh, can I drop by my workplace for\na<n>second? It's just around the corner.",
             "choice_data_list": [
                 "Sure!"
             ]
@@ -13,7 +14,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "We arrive to find Daitaku Helios\nand<n>Mejiro Palmer with Ines\nFujin's<n>managers for some reason.",
+            "text": "We arrive to find Daitaku Helios\nand<n>Mejiro Palmer with Ines\nFujin's managers<n>for some reason.",
             "choice_data_list": [
                 "Um, has something happened?"
             ]
@@ -28,15 +29,15 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "Uh... W-we so are?! It's vibes right<n>now\n'cause the manager hooked us<n>up?!"
+            "text": "Uh... W-we so are?! It's vibes right now<n>\n'cause the manager hooked us up?!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh, gotcha. So... You're having\nsome<n>kind of work fair?"
+            "text": "Oh, gotcha. So... You're\nhaving some<n>kind of work fair?"
         },
         {
             "name": "Ines Fujin",
-            "text": "Hey, I can help out with this! I\nmean, I<n>literally work part-time\nat these places<n>myself."
+            "text": "Hey, I can help out with this! I mean, I<n>literally\nwork part-time at these places<n>myself."
         },
         {
             "name": "Ines Fujin",
@@ -44,47 +45,47 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "At a ramen shop, your main tasks<n>would be\ntaking orders, serving<n>bowls, and cleaning!"
+            "text": "At a ramen shop, your main tasks would<n>be\ntaking orders, serving bowls, and<n>cleaning!"
         },
         {
             "name": "Ines Fujin",
-            "text": "And the trick to a good greeting is to<n>\nkeep it curt and clear! Just copy how<n>the\ndirector speaks and you'll sound<n>fine. ♪"
+            "text": "And the trick to a good greeting is to<n>\nkeep it curt and clear! Just copy how the<n>\ndirector speaks and you'll sound fine. ♪"
         },
         {
             "name": "Ramen Shop Owner",
-            "text": "The voice Fu uses when she speaks<n>\nto customers is amazing! Some of our<n>\ncustomers order extra just to hear it<n>again!",
+            "text": "The voice Fu uses when she speaks\nto<n>customers is amazing! Some of our<n>\ncustomers order extra just to hear it<n>again!",
             "choice_data_list": [
-                "What's it like working\nat a convenience store?",
-                "What's it like working\nat a convenience store?"
+                "What's it like working at a convenience store?",
+                "What's it like working at a convenience store?"
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "You'll mostly be stacking\nshelves<n>and working the register.\nNothing too<n>hard as long as your\ncustomer<n>service skills are decent!"
+            "text": "You'll mostly be stacking shelves and<n>working\nthe register. Nothing too hard<n>as long as\nyour customer service skills<n>are decent!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh, and you get to speak to a whole<n>host\nof customers! It's really a great<n>way\nto connect with the local<n>community!"
+            "text": "Oh, and you get to speak to a whole<n>\nhost of customers! It's really a great way<n>\nto connect with the local community!"
         },
         {
             "name": "Convenience Store Manager",
-            "text": "And we also get huge lines of people<n>all\nhoping to connect with you, Fu!<n>That's\nreally something you should<n>be proud of."
+            "text": "And we also get huge lines of people all<n>\nhoping to connect with you, Fu! That's<n>\nreally something you should be proud<n>of."
         },
         {
             "name": "Ines Fujin",
-            "text": "Whoa! Whoa, you guys! I feel like<n>you're\ntalking more about me than<n>the job!"
+            "text": "Whoa! Whoa, you guys! I feel like you're<n>\ntalking more about me than the job!"
         },
         {
             "name": "Monólogo",
-            "text": "I do get the sense that the topic\nof<n>conversation has shifted\nfrom the<n>nature of the job to\npraising Ines<n>Fujin's work ethic..."
+            "text": "I do get the sense that the topic of<n>\nconversation has shifted from the nature<n>of\nthe job to praising Ines Fujin's work<n>ethic..."
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh! There should be one more<n>opening too...\nIt's for an<n>early-morning job, so maybe\nthat's<n>why nobody's here to advertise it?"
+            "text": "Oh! There should be one more opening<n>\ntoo... It's for an early-morning job, so<n>maybe\nthat's why nobody's here to<n>advertise it?"
         },
         {
             "name": "Ines Fujin",
-            "text": "Anyway, the job's flyer distribution!<n>\nThe company I've been working\nfor<n>has been really good to me\never<n>since I started way back!"
+            "text": "Anyway, the job's flyer distribution! The<n>\ncompany I've been working for has been<n>really\ngood to me ever since I started<n>way back!"
         },
         {
             "name": "Helios & Palmer",
@@ -96,7 +97,7 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "I knew you'd been working, like, a <i>lot</i><n>\nof part-time jobs, but I didn't know<n>\nyou were such a total pro! Man, we<n>\nare <i>so</i> not worthy of your presence!"
+            "text": "I knew you'd been working, like, a <i>lot</i>\nof<n>part-time jobs, but I didn't know\nyou<n>were such a total pro! Man, we\nare <i>so</i><n>not worthy of your presence!"
         },
         {
             "name": "Ines Fujin",
@@ -104,22 +105,22 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Or maybe not?! Actually, I totally<n>agree!"
+            "text": "Or maybe not?! Actually, I totally agree!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Maybe you should call me the<n>\nPart-Time Pro! In fact... I want<n>\neveryone here to revere me!"
+            "text": "Maybe you should call me the Part-Time<n>Pro!\nIn fact... I want everyone here to<n>revere me!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Hmm, let's start by having you<n>\naddress me as \"Boss Ines.\"",
+            "text": "Hmm, let's start by having\nyou address<n>me as \"Boss Ines.\"",
             "choice_data_list": [
                 "Hey now."
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Ahaha! I'm kidding,\nI'm kidding! But<n>still..."
+            "text": "Ahaha! I'm kidding, I'm kidding! But<n>still..."
         },
         {
             "name": "Ines Fujin",
@@ -131,7 +132,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "With me around, you'll be\npro<n>workers in no time!",
+            "text": "With me around, you'll be\npro workers in<n>no time!",
             "choice_data_list": [
                 "Spoken like a true Part-Time Pro.",
                 "Spoken like a true Part-Time Pro.",
@@ -141,7 +142,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "With me around, you'll be\npro<n>workers in no time!",
+            "text": "With me around, you'll be\npro workers in<n>no time!",
             "choice_data_list": [
                 "Spoken like a true Part-Time Pro.",
                 "Spoken like a true Part-Time Pro.",
@@ -151,35 +152,35 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Ahaha, you know it! None of that stuff<n>\non my resume is there for show."
+            "text": "Ahaha, you know it! None of that\nstuff<n>on my resume is there for show."
         },
         {
             "name": "Ines Fujin",
-            "text": "I mean, how many top employees\ndo<n>you think I've already trained\nfrom<n>the ground up? Heheh."
+            "text": "I mean, how many top employees do<n>you think\nI've already trained from the<n>ground up? Heheh."
         },
         {
             "name": "Ines Fujin",
-            "text": "...Wait, it's this late already?!\nI need<n>to get to my next shift!"
+            "text": "...Wait, it's this late already?!\nI need to<n>get to my next shift!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Oho? Thinking about getting a<n>part-time\njob, Trainer? Knowing how<n>skilled\nyou are, I think I could use<n>your help."
+            "text": "Oho? Thinking about getting a<n>part-time\njob, Trainer? Knowing how<n>skilled\nyou are, I think I could use your<n>help."
         },
         {
             "name": "Ines Fujin",
-            "text": "No, wait—you can't! You'd end up<n>way\ntoo busy if you started juggling<n>jobs!"
+            "text": "No, wait—you can't! You'd end up way<n>\ntoo busy if you started juggling jobs!"
         },
         {
             "name": "Ines Fujin",
-            "text": "No matter what you're doing, you<n>\nshould never push yourself too hard.<n>♪"
+            "text": "No matter what you're doing, you<n>\nshould never push yourself too hard. ♪"
         },
         {
             "name": "Ines Fujin",
-            "text": "...Wait, it's this late already?!\nI need<n>to get to my next shift!"
+            "text": "...Wait, it's this late already?!\nI need to<n>get to my next shift!"
         },
         {
             "name": "Ines Fujin",
-            "text": "All right, you guys have got this!\nAnd<n>I'll see you around, Trainer!",
+            "text": "All right, you guys have got this!\nAnd I'll<n>see you around, Trainer!",
             "choice_data_list": [
                 "I'll be leaving too...",
                 "I'll be leaving too..."
@@ -194,7 +195,7 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Like, sorry for the secrecy, but the<n>\ntruth is we really really wanted to<n>\ndiscuss something with you, Trainer..."
+            "text": "Like, sorry for the secrecy, but the\ntruth<n>is we really really wanted to\ndiscuss<n>something with you, Trainer..."
         }
     ]
 }

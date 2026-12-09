@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Together, we've successfully<n>navigated\nthe crucial first three years<n>of her career."
+            "text": "Together, we've successfully navigated<n>\nthe crucial first three years of her career."
         },
         {
             "name": "Grass Wonder",
-            "text": "We've passed a significant<n>\nmilestone, haven't we?",
+            "text": "We've passed a significant\nmilestone,<n>haven't we?",
             "choice_data_list": [
                 "I'm glad we made it through!"
             ]
@@ -21,17 +22,17 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "You've been a leaky faucet ever<n>\nsince the Arima Kinen. There, there. ♪"
+            "text": "You've been a leaky faucet ever since<n>\nthe Arima Kinen. There, there. ♪"
         },
         {
-            "text": "By the way, there's something\nI<n>would like you to see once\nyou've<n>finished wiping your eyes.",
+            "text": "By the way, there's something I would<n>like you\nto see once you've finished<n>wiping your eyes.",
             "choice_data_list": [
                 "What is it?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Well, do you remember the promise I<n>wrote\nout for you when we were<n>getting started?"
+            "text": "Well, do you remember the promise I<n>wrote\nout for you when we were getting<n>started?"
         },
         {
             "name": "Grass Wonder",
@@ -39,19 +40,19 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Allow me to present you\nwith a<n>favorite poem of mine."
+            "text": "Allow me to present you with\na favorite<n>poem of mine."
         },
         {
             "name": "Monólogo",
-            "text": "Just like before, Grass Wonder<n>\nhands me a sheet of paper."
+            "text": "Just like before, Grass Wonder\nhands<n>me a sheet of paper."
         },
         {
             "name": "Monólogo",
-            "text": "I open it up to see the warmest,<n>\ngentlest brush strokes of calligraphy\nI<n>have ever seen. The poem reads..."
+            "text": "I open it up to see the warmest,\ngentlest<n>brush strokes of calligraphy\nI have ever<n>seen. The poem reads..."
         },
         {
             "name": "Grass Wonder",
-            "text": "When spring comes again, and the<n>\nyears bring us back here, may this<n>\nday return. Let us share a joyous<n>\ndrink—with plum petals in our hair."
+            "text": "When spring comes again, and the years<n>bring\nus back here, may this day return.<n>Let us share\na joyous drink—with plum<n>petals in our hair."
         },
         {
             "name": "Grass Wonder",
@@ -59,11 +60,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "And please, continue to\nwalk this path<n>with me."
+            "text": "And please, continue to walk this path<n>with me."
         },
         {
             "name": "Grass Wonder",
-            "text": "We've still got a long,\nlong way to go<n>together!"
+            "text": "We've still got a long, long way to go<n>together!"
         }
     ]
 }

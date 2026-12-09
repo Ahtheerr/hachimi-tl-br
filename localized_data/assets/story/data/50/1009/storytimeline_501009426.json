@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sua próxima corrida será o Osaka<n>Hai,\numa G1 sênior de média<n>distância,\nonde ela afirma com<n>confiança\nque vai brilhar mais que<n>todas.",
+            "text": "Sua próxima corrida será o Osaka Hai,<n>uma\nG1 sênior de média distância, onde<n>ela afirma\ncom confiança que vai brilhar<n>mais que todas.",
             "color_text_info_list": [
                 "ano sênior",
                 "G1",
@@ -15,7 +16,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vodka, que estava assistindo à<n>\ncorrida, reconhece em silêncio a<n>\nperformance impressionante de sua<n>rival."
+            "text": "Vodka, que estava assistindo à\ncorrida,<n>reconhece em silêncio a\nperformance<n>impressionante de sua rival."
         }
     ]
 }

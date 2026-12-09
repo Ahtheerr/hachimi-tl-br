@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Special Week",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Meu desempenho da última vez foi<n>\nmeio decepcionante, mas dessa vez<n>\nvou deixar todo mundo de queixo<n>caído!",
+            "text": "Meu desempenho da última vez foi\nmeio<n>decepcionante, mas dessa vez vou<n>\ndeixar todo mundo de queixo caído!",
             "choice_data_list": [
                 "Mal posso esperar!",
                 "Mal posso esperar!"

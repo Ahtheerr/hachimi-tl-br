@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Claro, eu sei o que é irado quando<n>\nvejo, mas acho que não é só isso..."
+            "text": "Claro, eu sei o que é irado quando\nvejo,<n>mas acho que não é só isso..."
         },
         {
             "name": "Vodka",
-            "text": "Argh! Ainda não consigo descobrir<n>\ncomo descrever! Isso tá me matando!"
+            "text": "Argh! Ainda não consigo descobrir\ncomo<n>descrever! Isso tá me matando!"
         },
         {
             "name": "Monólogo",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Homem A",
-            "text": "V-você tem a língua bem\nafiada pra<n>uma pivetezinha!"
+            "text": "V-você tem a língua bem\nafiada pra uma<n>pivetezinha!"
         },
         {
             "name": "Monólogo",
@@ -111,7 +112,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não posso deixar Vodka se<n>machucar.\nQuero resolver isso com<n>calma, mas\nassim que dou um passo<n>à frente..."
+            "text": "Não posso deixar Vodka se machucar.<n>\nQuero resolver isso com calma, mas<n>\nassim que dou um passo à frente..."
         },
         {
             "name": "Monólogo",
@@ -130,7 +131,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A voz em pânico da Vodka vai<n>\nsumindo aos poucos, e então..."
+            "text": "A voz em pânico da Vodka vai\nsumindo<n>aos poucos, e então..."
         },
         {
             "name": "Vodka",
@@ -138,29 +139,29 @@
         },
         {
             "name": "Vodka",
-            "text": "Caramba... Por que você fez\numa<n>coisa tão fora do seu jeito?",
+            "text": "Caramba... Por que você fez\numa coisa<n>tão fora do seu jeito?",
             "choice_data_list": [
                 "Onde estamos?"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Não dá pra perceber? Na\nenfermaria<n>da academia.",
+            "text": "Não dá pra perceber? Na\nenfermaria da<n>academia.",
             "choice_data_list": [
                 "O que estamos fazendo aqui?"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Não foi nada demais. É\nsó, bom, sabe<n>como é..."
+            "text": "Não foi nada demais. É só, bom, sabe<n>como é..."
         },
         {
             "name": "Vodka",
-            "text": "Eu carreguei você de volta pra<n>\nacademia depois que você apagou."
+            "text": "Eu carreguei você de volta pra\nacademia<n>depois que você apagou."
         },
         {
             "name": "Vodka",
-            "text": "Caramba. Tentando ser irado e\ntomar<n>a frente, mas aí tropeçando\ndaquele<n>jeito. Você é um bobão."
+            "text": "Caramba. Tentando ser irado e\ntomar a<n>frente, mas aí tropeçando\ndaquele jeito.<n>Você é um bobão."
         },
         {
             "name": "Vodka",
@@ -168,7 +169,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu meio que queria fazer\nisso por<n>conta própria, sabe?"
+            "text": "Eu meio que queria fazer\nisso por conta<n>própria, sabe?"
         },
         {
             "name": "Monólogo",
@@ -184,7 +185,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Mas eu sei que ser irado não é só<n>\nsobre a aparência de alguma coisa."
+            "text": "Mas eu sei que ser irado não é só\nsobre<n>a aparência de alguma coisa."
         },
         {
             "name": "Vodka",
@@ -200,11 +201,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Argh! Nunca mais me faça dizer isso<n>de novo!"
+            "text": "Argh! Nunca mais me faça dizer isso de<n>novo!"
         },
         {
             "name": "Monólogo",
-            "text": "Depois de dizer isso, Vodka\nvira o<n>rosto para o outro lado..."
+            "text": "Depois de dizer isso, Vodka\nvira o rosto<n>para o outro lado..."
         },
         {
             "name": "Vodka",
@@ -227,7 +228,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Vodka, você realmente não entende<n>\nos sentimentos dos outros, não é?"
+            "text": "Vodka, você realmente não entende\nos<n>sentimentos dos outros, não é?"
         },
         {
             "name": "Vodka",
@@ -247,7 +248,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O motivo de seu treinador ter fugido<n>\nfoi para proteger você, obviamente."
+            "text": "O motivo de seu treinador ter fugido\nfoi<n>para proteger você, obviamente."
         },
         {
             "name": "Daiwa Scarlet",
@@ -267,7 +268,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Acho que você nem sempre pode<n>bancar\na durona. Também precisa<n>pensar nos\noutros e saber quando é<n>hora de fugir."
+            "text": "Acho que você nem sempre pode bancar<n>\na durona. Também precisa pensar nos<n>\noutros e saber quando é hora de fugir."
         },
         {
             "name": "Vodka",
@@ -279,7 +280,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Mas quando isso acontecer, você vai<n>\nme parar de novo como fez hoje?",
+            "text": "Mas quando isso acontecer, você vai\nme<n>parar de novo como fez hoje?",
             "choice_data_list": [
                 "Claro. Esse é o plano.",
                 "Claro. Esse é o plano."
@@ -287,11 +288,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "<i>Suspiro...</i> Não faça seu treinador ter<n>que\ncuidar de você feito criança,<n>Vodka. Você\ntambém devia<n>amadurecer pelo menos um pouco."
+            "text": "<i>Suspiro...</i> Não faça seu treinador ter que<n>cuidar\nde você feito criança, Vodka.<n>Você também\ndevia amadurecer pelo<n>menos um pouco."
         },
         {
             "name": "Vodka",
-            "text": "N-não é nada disso! Não fala\nessas<n>coisas estranhas!"
+            "text": "N-não é nada disso! Não\nfala essas<n>coisas estranhas!"
         },
         {
             "name": "Vodka",
@@ -299,7 +300,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Só consigo dar uma risadinha<n>\nnervosa em resposta."
+            "text": "Só consigo dar uma risadinha\nnervosa<n>em resposta."
         },
         {
             "name": "Vodka",
@@ -331,7 +332,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vodka ameniza a situação<n>\nameaçando chamar a polícia."
+            "text": "Vodka ameniza a situação\nameaçando<n>chamar a polícia."
         },
         {
             "name": "Vodka",
@@ -350,23 +351,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu acreditava que Vodka conseguiria<n>\nse controlar, e digo isso a ela."
+            "text": "Eu acreditava que Vodka conseguiria\nse<n>controlar, e digo isso a ela."
         },
         {
             "name": "Vodka",
-            "text": "...Hah. Provavelmente... é por sua<n>causa."
+            "text": "...Hah. Provavelmente... é por sua causa."
         },
         {
             "name": "Vodka",
-            "text": "A antiga eu provavelmente teria<n>pulado\nem cima sem pensar nas<n>consequências."
+            "text": "A antiga eu provavelmente teria pulado<n>\nem cima sem pensar nas consequências."
         },
         {
             "name": "Vodka",
-            "text": "Mas eu lembrei que a primeira coisa<n>\nque você fez foi pedir desculpas."
+            "text": "Mas eu lembrei que a primeira coisa\nque<n>você fez foi pedir desculpas."
         },
         {
             "name": "Vodka",
-            "text": "Isso me fez não querer brigar por<n>algum\nmotivo... Caramba, eu mudei<n>mesmo.",
+            "text": "Isso me fez não querer brigar por algum<n>\nmotivo... Caramba, eu mudei mesmo.",
             "choice_data_list": [
                 "Acho isso irado."
             ]
@@ -384,11 +385,11 @@
         },
         {
             "name": "Vodka",
-            "text": "...Entendi. Não é só sobre\nse jogar de<n>cabeça."
+            "text": "...Entendi. Não é só sobre se jogar de<n>cabeça."
         },
         {
             "name": "Vodka",
-            "text": "Segurar a onda também\npode ser<n>irado, hein..."
+            "text": "Segurar a onda também pode ser irado,<n>hein..."
         },
         {
             "name": "Vodka",
@@ -399,15 +400,15 @@
         },
         {
             "name": "Vodka",
-            "text": "Graças a você, eu finalmente\nentendi<n>o que significa ser irada."
+            "text": "Graças a você, eu finalmente\nentendi o<n>que significa ser irada."
         },
         {
             "name": "Vodka",
-            "text": "...Ou pelo menos mais uma parte<n>disso.\nEntão... achei que devia te<n>agradecer."
+            "text": "...Ou pelo menos mais uma parte disso.<n>\nEntão... achei que devia te agradecer."
         },
         {
             "name": "Monólogo",
-            "text": "Assim que as palavras saem, Vodka<n>\ncoça a cabeça como se quisesse<n>\nesconder o constrangimento."
+            "text": "Assim que as palavras saem, Vodka\ncoça<n>a cabeça como se quisesse\nesconder o<n>constrangimento."
         }
     ]
 }

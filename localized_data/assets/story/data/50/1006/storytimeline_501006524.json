@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Está rolando um concurso de quem<n>\ncome mais na academia. Vejo\nOguri<n>Cap entre os participantes",
+            "text": "Está rolando um concurso de quem<n>\ncome mais na academia. Vejo\nOguri Cap<n>entre os participantes",
             "choice_data_list": [
                 "Calma aí, Oguri! Você vai engordar de novo!",
                 "Calma aí, Oguri! Você vai engordar de novo!"
@@ -10,15 +11,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Não fique no meu caminho! Agora não<n>é hora\npra isso! Eu <i>preciso</i> vencer<n>esse concurso."
+            "text": "Não fique no meu caminho! Agora não é<n>hora\npra isso! Eu <i>preciso</i> vencer esse<n>concurso."
         },
         {
             "name": "Oguri Cap",
-            "text": "O prêmio pro vencedor é um cupom<n>\npra uma tigela gigante de ramen!"
+            "text": "O prêmio pro vencedor é um cupom\npra<n>uma tigela gigante de ramen!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela tá decidida. Só me\nresta dizer uma<n>coisa...",
+            "text": "Ela tá decidida. Só me resta dizer uma<n>coisa...",
             "choice_data_list": [
                 "Dá tudo de si!",
                 "Dá tudo de si!",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tá decidida. Só me\nresta dizer uma<n>coisa...",
+            "text": "Ela tá decidida. Só me resta dizer uma<n>coisa...",
             "choice_data_list": [
                 "Dá tudo de si!",
                 "Dá tudo de si!",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Vou fazer o que for preciso pra<n>ganhar\naquele cupom de ramen<n>gigante!"
+            "text": "Vou fazer o que for preciso pra ganhar<n>\naquele cupom de ramen gigante!"
         },
         {
             "name": "Monólogo",
@@ -58,11 +59,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O sorriso de Oguri Cap está ainda<n>\nmais radiante que o normal."
+            "text": "O sorriso de Oguri Cap está\nainda mais<n>radiante que o normal."
         },
         {
             "name": "Host",
-            "text": "Acreditem se quiserem, mas temos<n>duas\nvencedoras: Oguri Cap e<n>Special Week!"
+            "text": "Acreditem se quiserem, mas temos duas<n>\nvencedoras: Oguri Cap e Special Week!"
         },
         {
             "name": "Oguri Cap",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Oguri Cap parece um pouco frustrada,<n>\nmas, antes que eu possa consolá-la,<n>\npreciso pensar em algumas opções<n>de\nrefeições saudáveis pra<n>compensar essa\ngrande escapada da<n>dieta habitual dela."
+            "text": "Oguri Cap parece um pouco frustrada,<n>\nmas, antes que eu possa consolá-la,<n>\npreciso pensar em algumas opções de<n>\nrefeições saudáveis pra compensar essa<n>\ngrande escapada da dieta habitual dela."
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas isso é um concurso de quem<n>\ncome mais. Você <i>tem</i> que exagerar<n>se\nquiser ter alguma chance de<n>vencer.",
+            "text": "Mas isso é um concurso de quem\ncome<n>mais. Você <i>tem</i> que exagerar se\nquiser<n>ter alguma chance de vencer.",
             "choice_data_list": [
                 "Se você quer tanto assim,\nposso comprar ramen pra você.",
                 "Se você quer tanto assim,\nposso comprar ramen pra você."
@@ -98,15 +99,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmm... Quer dizer que não devo<n>deixar\nnem uma gotinha de molho no<n>prato?"
+            "text": "Hmm... Quer dizer que não devo deixar<n>\nnem uma gotinha de molho no prato?"
         },
         {
             "name": "Oguri Cap",
-            "text": "Agora que você falou, tenho certeza<n>de\nque isso também deixaria quem<n>preparou\na comida feliz. Vou dar o<n>meu melhor."
+            "text": "Agora que você falou, tenho certeza de<n>\nque isso também deixaria quem<n>preparou\na comida feliz. Vou dar o meu<n>melhor."
         },
         {
             "name": "Host",
-            "text": "Na próxima rodada, os participantes<n>terão\nque devorar uma pilha de<n>frango frito do\ntamanho do Monte<n>Fuji! Aposto que até\nos mais<n>confiantes vão acabar desistindo!"
+            "text": "Na próxima rodada, os participantes<n>terão\nque devorar uma pilha de frango<n>frito do\ntamanho do Monte Fuji! Aposto<n>que até\nos mais confiantes vão acabar<n>desistindo!"
         },
         {
             "name": "Umamusume A",
@@ -114,7 +115,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Não se preocupe. Eu termino pra<n>você."
+            "text": "Não se preocupe. Eu termino pra você."
         },
         {
             "name": "Umamusume A",
@@ -126,11 +127,11 @@
         },
         {
             "name": "Host",
-            "text": "Temos uma vencedora! Oguri Cap,<n>\nque, por algum motivo, até se<n>\nofereceu pra comer a comida de outro<n>\nparticipante! Ela está em outro nível!"
+            "text": "Temos uma vencedora! Oguri Cap,\nque,<n>por algum motivo, até se\nofereceu pra<n>comer a comida de outro\nparticipante!<n>Ela está em outro nível!"
         },
         {
             "name": "Monólogo",
-            "text": "Sem rivais à altura, Oguri Cap<n>redefiniu\no significado de vencer um<n>concurso\nde quem come mais... ao<n>custo de\numa quantidade absurda de<n>calorias."
+            "text": "Sem rivais à altura, Oguri Cap redefiniu<n>\no significado de vencer um concurso\nde<n>quem come mais... ao custo de\numa<n>quantidade absurda de calorias."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Ora, se não é o Treinador! Eu não o<n>\nvejo com frequência a essa hora do<n>dia.",
+            "text": "Ora, se não é o Treinador! Eu não o\nvejo<n>com frequência a essa hora do dia.",
             "choice_data_list": [
                 "Você estava fazendo um treino matinal?",
                 "Você estava fazendo um treino matinal?"
@@ -18,19 +19,19 @@
         },
         {
             "name": "King Halo",
-            "text": "Isso mesmo. O clima está tão<n>\nagradável que achei que seria um<n>\ndesperdício não dar uma corrida."
+            "text": "Isso mesmo. O clima está tão\nagradável<n>que achei que seria um\ndesperdício não<n>dar uma corrida."
         },
         {
             "name": "King Halo",
-            "text": "Parece que o clima vai estar bom<n>assim\no dia todo. Um dia perfeito para<n>treinar!"
+            "text": "Parece que o clima vai estar bom assim<n>\no dia todo. Um dia perfeito para treinar!"
         },
         {
             "name": "King Halo",
-            "text": "Ah, mas eu tenho que me arrumar<n>para a\naula agora. Te vejo mais tarde<n>no treino!"
+            "text": "Ah, mas eu tenho que me arrumar para a<n>\naula agora. Te vejo mais tarde no treino!"
         },
         {
             "name": "King Halo",
-            "text": "Planejo correr o quanto o meu<n>\ncoração desejar hoje, então é<n>melhor\npreparar um treino adequado<n>para mim!"
+            "text": "Planejo correr o quanto o meu coração<n>\ndesejar hoje, então é melhor preparar<n>\num treino adequado para mim!"
         },
         {
             "name": "Monólogo",
@@ -45,7 +46,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Ah, não é nada. Enfim, você acha que<n>\nnós poderíamos treinar na piscina<n>hoje?"
+            "text": "Ah, não é nada. Enfim, você acha que<n>\nnós poderíamos treinar na piscina hoje?"
         },
         {
             "name": "King Halo",
@@ -53,7 +54,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Como alternativa, até mesmo uma<n>aula teórica\nbastaria. O conhecimento<n>também é essencial\nquando se trata<n>de corrida, não acha?",
+            "text": "Como alternativa, até mesmo uma aula<n>\nteórica bastaria. O conhecimento<n>também é\nessencial quando se trata de<n>corrida, não acha?",
             "choice_data_list": [
                 "Você não disse que o clima de\nhoje está perfeito para correr?"
             ]
@@ -64,11 +65,11 @@
         },
         {
             "name": "King Halo",
-            "text": "É claro que correr é importante. Eu sei<n>que\neu fico mais forte a cada volta<n>que corro."
+            "text": "É claro que correr é importante. Eu sei<n>que\neu fico mais forte a cada volta que<n>corro."
         },
         {
             "name": "King Halo",
-            "text": "Mas, sabe, ter uma perspectiva<n>ampla\npode realmente expandir o seu<n>potencial!"
+            "text": "Mas, sabe, ter uma perspectiva ampla<n>\npode realmente expandir o seu<n>potencial!"
         },
         {
             "name": "King Halo",
@@ -76,7 +77,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Uma verdadeira corredora de primeira<n>classe\nnunca está satisfeita! Elas<n>sempre devem\nse esforçar para se<n>tornarem melhores!",
+            "text": "Uma verdadeira corredora de primeira<n>classe\nnunca está satisfeita! Elas sempre<n>devem\nse esforçar para se tornarem<n>melhores!",
             "choice_data_list": [
                 "Bem, você tem um bom argumento."
             ]
@@ -99,19 +100,19 @@
         },
         {
             "name": "King Halo",
-            "text": "Me desculpe, mas não vou poder<n>\ncorrer junto com você. Nós<n>acabamos\nde decidir que não vamos<n>correr hoje."
+            "text": "Me desculpe, mas não vou poder\ncorrer<n>junto com você. Nós acabamos\nde<n>decidir que não vamos correr hoje."
         },
         {
             "name": "Special Week",
-            "text": "Ah, na verdade, eu estava pensando<n>\nnisso. Achei que talvez você fosse<n>correr\nde uniforme escolar ou algo do<n>tipo."
+            "text": "Ah, na verdade, eu estava pensando<n>\nnisso. Achei que talvez você fosse correr<n>\nde uniforme escolar ou algo do tipo."
         },
         {
             "name": "Special Week",
-            "text": "Quer dizer, você me disse esta manhã<n>que sem\nquerer colocou todos os<n>seus agasalhos de\ntreino na máquina<n>de lavar de uma vez só e—"
+            "text": "Quer dizer, você me disse esta manhã<n>que sem\nquerer colocou todos os seus<n>agasalhos de\ntreino na máquina de lavar<n>de uma vez só e—"
         },
         {
             "name": "King Halo",
-            "text": "Ei! Não há necessidade\nde entrar em<n>detalhes!",
+            "text": "Ei! Não há necessidade de entrar em<n>detalhes!",
             "choice_data_list": [
                 "..."
             ]
@@ -130,7 +131,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu sabia que não era o meu treinador<n>à\ntoa! Correr é algo que você pode<n>fazer a\nqualquer momento... Só que<n>não agora!"
+            "text": "Eu sabia que não era o meu treinador à<n>\ntoa! Correr é algo que você pode fazer a<n>\nqualquer momento... Só que não agora!"
         },
         {
             "name": "Special Week",
@@ -138,7 +139,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Não é como se eu estivesse fazendo<n>isso\nporque não tenho um agasalho<n>de treino! O\ntreino cruzado também é<n>importante, sabia!"
+            "text": "Não é como se eu estivesse fazendo isso<n>\nporque não tenho um agasalho de<n>treino! O\ntreino cruzado também é<n>importante, sabia!"
         },
         {
             "name": "Monólogo",
@@ -146,7 +147,7 @@
         },
         {
             "name": "King Halo",
-            "text": "D-de jeito nenhum! Não é como se<n>eu\ntivesse colocado todos os meus<n>agasalhos\nde treino na máquina de<n>lavar por engano!"
+            "text": "D-de jeito nenhum! Não é como se eu<n>\ntivesse colocado todos os meus<n>agasalhos\nde treino na máquina de lavar<n>por engano!"
         },
         {
             "name": "King Halo",
@@ -154,14 +155,14 @@
         },
         {
             "name": "King Halo",
-            "text": "Pronto! Agora eu posso\ncorrer o<n>quanto você quiser!",
+            "text": "Pronto! Agora eu posso\ncorrer o quanto<n>você quiser!",
             "choice_data_list": [
                 "No seu traje de corrida exclusivo?"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Eu simplesmente me sinto mais<n>\nmotivada assim! Venha, Special<n>Week.\nChegou a hora de corrermos<n>juntas!"
+            "text": "Eu simplesmente me sinto mais\nmotivada<n>assim! Venha, Special Week.\nChegou a<n>hora de corrermos juntas!"
         },
         {
             "name": "Special Week",
@@ -169,7 +170,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seja pelo clima ensolarado ou por<n>\nalgum outro motivo, a King Halo<n>\narranca em velocidade máxima."
+            "text": "Seja pelo clima ensolarado ou por\nalgum<n>outro motivo, a King Halo\narranca em<n>velocidade máxima."
         }
     ]
 }

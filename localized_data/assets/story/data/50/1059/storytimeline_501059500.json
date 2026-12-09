@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro Ryan",
-            "text": "You've been doing great lately,<n>Dober!"
+            "text": "You've been doing great lately, Dober!"
         },
         {
             "name": "Mejiro Dober",
@@ -13,7 +14,7 @@
             "text": "Yes. It seems as though you and your<n>trainer\nhave gotten really in sync with<n>each other."
         },
         {
-            "text": "I-I wouldn't go so far as to\nsay that!<n>Though I guess\ntraining has been<n>going well..."
+            "text": "I-I wouldn't go so far as to say that!<n>Though\nI guess training has been going<n>well..."
         },
         {
             "name": "Mejiro Dober",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Maybe I should put my\ngratitude into<n>words..."
+            "text": "Maybe I should put my gratitude into<n>words..."
         },
         {
             "name": "Mejiro Dober",
@@ -47,7 +48,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "It... it feels like my training is starting<n>\nto pay off, maybe. And I, um, think\nmy<n>regimen has been... good for me.",
+            "text": "It... it feels like my training is starting\nto<n>pay off, maybe. And I, um, think\nmy<n>regimen has been... good for me.",
             "choice_data_list": [
                 "It's because you're working so hard.",
                 "Right back at you!"
@@ -55,7 +56,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I know you have a lot to do with all<n>that,\nso... I just wanted to say thank<n>you.",
+            "text": "I know you have a lot to do with all that,<n>\nso... I just wanted to say thank you.",
             "choice_data_list": [
                 "It's because you're working so hard.",
                 "Right back at you!"
@@ -63,7 +64,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Of course I'm working\nhard! Anyway,<n>um... Bye!"
+            "text": "Of course I'm working hard! Anyway,<n>um... Bye!"
         },
         {
             "name": "Mejiro Dober",
@@ -71,11 +72,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober turns bright red and<n>runs away."
+            "text": "Mejiro Dober turns bright red and runs<n>away."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober turns bright red and<n>runs away."
+            "text": "Mejiro Dober turns bright red and runs<n>away."
         }
     ]
 }

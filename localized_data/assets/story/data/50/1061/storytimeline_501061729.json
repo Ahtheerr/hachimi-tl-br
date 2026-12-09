@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "King Halo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Ugh, seu pateta! Pedir desculpas\nnão<n>vai consertar nada!"
+            "text": "Ugh, seu pateta! Pedir desculpas\nnão vai<n>consertar nada!"
         },
         {
             "name": "King Halo",
-            "text": "Tire desta experiência uma lição para<n>\nque possa fazer melhor na próxima<n>\nvez para o seu rei. Entendido?",
+            "text": "Tire desta experiência uma lição para<n>\nque possa fazer melhor na próxima\nvez<n>para o seu rei. Entendido?",
             "choice_data_list": [
                 "Sim...",
                 "Sim..."
@@ -22,7 +23,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Hmph. Mas não se preocupe. Um<n>\nfracasso minúsculo como este não<n>vai\nme abater. Uma Umamusume de<n>primeira\nclasse sabe como dar a volta<n>por cima!"
+            "text": "Hmph. Mas não se preocupe. Um<n>\nfracasso minúsculo como este não vai<n>me\nabater. Uma Umamusume de<n>primeira\nclasse sabe como dar a volta<n>por cima!"
         },
         {
             "name": "Monólogo",

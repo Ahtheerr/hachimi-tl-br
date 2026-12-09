@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
-            "text": "Perdi de novo?! Como? Eu tinha<n>\ncerteza que eu ia vencer dessa vez!",
+            "text": "Perdi de novo?! Como? Eu tinha\ncerteza<n>que eu ia vencer dessa vez!",
             "choice_data_list": [
                 "Não precisa entrar em\npânico. Vamos com calma.",
                 "Não é hora de ficar triste!",
@@ -11,7 +12,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Perdi de novo?! Como? Eu tinha<n>\ncerteza que eu ia vencer dessa vez!",
+            "text": "Perdi de novo?! Como? Eu tinha\ncerteza<n>que eu ia vencer dessa vez!",
             "choice_data_list": [
                 "Não precisa entrar em\npânico. Vamos com calma.",
                 "Não é hora de ficar triste!",
@@ -24,7 +25,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Se eu ficar parada, vou acabar<n>\nficando pra trás comendo poeira!",
+            "text": "Se eu ficar parada, vou acabar\nficando<n>pra trás comendo poeira!",
             "choice_data_list": [
                 "Há coisas que você só consegue\nperceber quando está calma.",
                 "Há coisas que você só consegue\nperceber quando está calma."
@@ -40,11 +41,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Minha tentativa de animar Narita<n>Taishin\nparece ter tido o efeito<n>contrário, e ela me\npõe para fora sem<n>pensar duas vezes."
+            "text": "Minha tentativa de animar Narita<n>Taishin\nparece ter tido o efeito<n>contrário, e ela\nme põe para fora sem<n>pensar duas vezes."
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que pedir para ela se<n>acalmar sem\nlevar seus sentimentos<n>em consideração\npode ter sido<n>insensível, então espero\npor ela, com<n>a intenção de me desculpar."
+            "text": "Percebo que pedir para ela se acalmar<n>sem\nlevar seus sentimentos em<n>consideração\npode ter sido insensível,<n>então espero\npor ela, com a intenção de<n>me desculpar."
         },
         {
             "name": "Narita Taishin",
@@ -55,7 +56,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Você ficou aqui esse tempo\ntodo só<n>por causa disso?"
+            "text": "Você ficou aqui esse tempo\ntodo só por<n>causa disso?"
         },
         {
             "name": "Narita Taishin",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "É, tá bom. Então por que ainda<n>\nestamos aqui parados conversando?"
+            "text": "É, tá bom. Então por que ainda\nestamos<n>aqui parados conversando?"
         },
         {
             "name": "Narita Taishin",
@@ -82,7 +83,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela abre um sorriso feroz, com os<n>\nolhos brilhando, e reconheço neles as<n>\nchamas de sua determinação de<n>vencer."
+            "text": "Ela abre um sorriso feroz, com os\nolhos<n>brilhando, e reconheço neles as\nchamas<n>de sua determinação de vencer."
         },
         {
             "name": "Narita Taishin",
@@ -90,7 +91,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Só tô com raiva de mim\nmesma por<n>ser tão patética!",
+            "text": "Só tô com raiva de mim\nmesma por ser<n>tão patética!",
             "choice_data_list": [
                 "Transforme essa raiva em motivação!",
                 "Transforme essa raiva em motivação!"
@@ -100,7 +101,7 @@
             "name": "Narita Taishin",
             "text": "Do que você tá falando?",
             "choice_data_list": [
-                "Podemos começar o treinamento pesado amanhã!"
+                "Podemos começar o\ntreinamento pesado amanhã!"
             ]
         },
         {
@@ -109,15 +110,15 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Vai deixar isso para amanhã?\nTemos<n>que começar agora mesmo!"
+            "text": "Vai deixar isso para amanhã?\nTemos que<n>começar agora mesmo!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Quer que eu treine pesado? Pode<n>\ndeixar. Vou ficar superforte e<n>conquistar\no primeiro lugar na<n>próxima corrida!"
+            "text": "Quer que eu treine pesado? Pode<n>\ndeixar. Vou ficar superforte e conquistar<n>\no primeiro lugar na próxima corrida!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela promete dar a volta por\ncima, e<n>começamos nossos\ndias de<n>treinamento intenso."
+            "text": "Ela promete dar a volta por cima, e<n>começamos\nnossos dias de treinamento<n>intenso."
         }
     ]
 }

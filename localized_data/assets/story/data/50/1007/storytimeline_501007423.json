@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Te venci, você não me venceu!\nTe<n>venci, você não me venceu!"
+            "text": "Te venci, você não me venceu!\nTe venci,<n>você não me venceu!"
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship supera Tosen Jordan com<n>\no triunfo arrogante de uma criança\nno<n>parquinho! Ela também consegue<n>\numa nova pista, então que bom."
+            "text": "Gold Ship supera Tosen Jordan com\no<n>triunfo arrogante de uma criança\nno<n>parquinho! Ela também consegue\numa<n>nova pista, então que bom."
         },
         {
             "name": "Monólogo",
-            "text": "Elas prometem ter uma revanche em<n>um\ngrande palco na próxima vez.<n>Enquanto\nisso, o organizador da<n>busca pelo Eden\ne pelas pistas<n>permanece desconhecido."
+            "text": "Elas prometem ter uma revanche em um<n>\ngrande palco na próxima vez. Enquanto<n>\nisso, o organizador da busca pelo Eden<n>\ne pelas pistas permanece desconhecido."
         }
     ]
 }

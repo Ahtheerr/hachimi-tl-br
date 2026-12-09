@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Yaeno Muteki",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Apenas agora percebo o que deveria<n>\nter feito de diferente. Isso, também,<n>\nse deve à minha inexperiência.",
+            "text": "Apenas agora percebo o que deveria\nter<n>feito de diferente. Isso, também,\nse<n>deve à minha inexperiência.",
             "choice_data_list": [
                 "A experiência é fundamental, mas você fez o\nmelhor que podia com o que tem no momento.",
                 "Aprenda o que puder com hoje\ne vença na sua próxima corrida!"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Osu! Só há uma coisa a ser feita<n>\nagora, que é alcançar a vitória."
+            "text": "Osu! Só há uma coisa a ser feita\nagora,<n>que é alcançar a vitória."
         },
         {
             "name": "Yaeno Muteki",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Gostaria que a sessão de revisão de<n>\nhoje começasse o mais breve<n>possível."
+            "text": "Gostaria que a sessão de revisão de<n>\nhoje começasse o mais breve possível."
         }
     ]
 }

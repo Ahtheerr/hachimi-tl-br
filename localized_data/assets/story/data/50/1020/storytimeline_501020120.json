@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Tenno Sho de outono chegou.<n>Faltam\napenas cinco minutos para<n>entrar na pista,\nmas a Seiun Sky<n>ainda não apareceu."
+            "text": "A Tenno Sho de outono chegou. Faltam<n>\napenas cinco minutos para entrar na<n>pista,\nmas a Seiun Sky ainda não<n>apareceu."
         },
         {
             "name": "Monólogo",
-            "text": "Tomei a decisão de não trazê-la\naqui<n>eu mesmo pra ela não\nse sentir<n>forçada a competir...",
+            "text": "Tomei a decisão de não trazê-la aqui eu<n>mesmo\npra ela não se sentir forçada a<n>competir...",
             "choice_data_list": [
                 "(Vai ficar tudo bem. Ela vai vir.)"
             ]
@@ -24,7 +25,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu tive uma ideia muito boa,\ne eu não<n>suportava a ideia de\nnão tentar isso<n>numa corrida."
+            "text": "Eu tive uma ideia muito boa, e eu não<n>suportava\na ideia de não tentar isso<n>numa corrida."
         },
         {
             "name": "Seiun Sky",
@@ -32,11 +33,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Cê tá ouvindo? Eu tenho um plano<n>\npra botar aquele muro abaixo."
+            "text": "Cê tá ouvindo? Eu tenho um plano\npra<n>botar aquele muro abaixo."
         },
         {
             "name": "Seiun Sky",
-            "text": "Vou te dar uma dica — o que é algo<n>que\neu tenho feito todos os dias com<n>você?",
+            "text": "Vou te dar uma dica — o que é algo que<n>\neu tenho feito todos os dias com você?",
             "choice_data_list": [
                 "Comigo?",
                 "Comigo?"
@@ -48,22 +49,22 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu tenho que superar os meus\nlimites<n>e fugir! É simples assim!",
+            "text": "Eu tenho que superar os meus\nlimites e<n>fugir! É simples assim!",
             "choice_data_list": [
                 "O-o quê?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "A reta final no Hipódromo de Tóquio\né<n>longa, o que quer dizer que é\nperfeita<n>pra uma corredora como\na Spe, que<n>dispara mais pro final."
+            "text": "A reta final no Hipódromo de Tóquio é<n>longa, o\nque quer dizer que é perfeita<n>pra uma corredora\ncomo a Spe, que<n>dispara mais pro final."
         },
         {
             "name": "Seiun Sky",
-            "text": "Então eu tava pensando, e se eu<n>\nultrapassasse meus próprios limites<n>e\ntentasse manter minha Rapidez<n>máxima?"
+            "text": "Então eu tava pensando, e se eu<n>\nultrapassasse meus próprios limites e<n>\ntentasse manter minha Rapidez máxima?"
         },
         {
             "name": "Seiun Sky",
-            "text": "Limpa bem os ouvidos, porque eu<n>\nvou te contar um baita segredo..."
+            "text": "Limpa bem os ouvidos, porque eu\nvou te<n>contar um baita segredo..."
         },
         {
             "name": "Seiun Sky",
@@ -74,19 +75,19 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Heh, claro que sabia. Mas eu\nacho<n>que mais ninguém sabe."
+            "text": "Heh, claro que sabia. Mas eu\nacho que<n>mais ninguém sabe."
         },
         {
             "name": "Seiun Sky",
-            "text": "Eles não conhecem o fogo\nardente e<n>escaldante escondido\natrás da minha<n>adorável fachada."
+            "text": "Eles não conhecem o fogo ardente e<n>escaldante\nescondido atrás da minha<n>adorável fachada."
         },
         {
             "name": "Seiun Sky",
-            "text": "É por isso que eu tenho a melhor<n>chance de\nvencer, mesmo comparada<n>à Spe e às outras!"
+            "text": "É por isso que eu tenho a melhor chance<n>de\nvencer, mesmo comparada à Spe e às<n>outras!"
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu vou ficar gritando pra mim mesma<n>\npra correr, correr e correr, até o<n>finzinho!",
+            "text": "Eu vou ficar gritando pra mim mesma<n>pra\ncorrer, correr e correr, até o<n>finzinho!",
             "choice_data_list": [
                 "Parece que isso vai ser um baita espetáculo!",
                 "Parece que isso vai ser um baita espetáculo!"
@@ -110,7 +111,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu vou disparar na frente no último<n>segundo\npossível! Essa é minha<n>única opção!",
+            "text": "Eu vou disparar na frente no último<n>\nsegundo possível! Essa é minha única<n>opção!",
             "choice_data_list": [
                 "O-o quê?"
             ]
@@ -121,7 +122,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Então se eu der o gás pela\nsegunda<n>vez lá, eu venço!",
+            "text": "Então se eu der o gás pela\nsegunda vez<n>lá, eu venço!",
             "choice_data_list": [
                 "Isso não é um pouco surreal?",
                 "Isso não é um pouco surreal?"
@@ -129,7 +130,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Não posso dizer que não é.\nMas é o<n>que eu vou tentar."
+            "text": "Não posso dizer que não é.\nMas é o que<n>eu vou tentar."
         },
         {
             "name": "Seiun Sky",
@@ -141,15 +142,15 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu não ligo pra como eu vou parecer<n>\nlá fora, eu vou com tudo. Sem táticas<n>\ncalculadas, sem nada — só a<n>verdadeira eu."
+            "text": "Eu não ligo pra como eu vou parecer\nlá<n>fora, eu vou com tudo. Sem táticas<n>\ncalculadas, sem nada — só a verdadeira<n>eu."
         },
         {
             "name": "Seiun Sky",
-            "text": "Nenhuma outra corredora\nmanteve<n>suas habilidades tão\nescondidas<n>quanto eu. Sabe..."
+            "text": "Nenhuma outra corredora manteve suas<n>\nhabilidades tão escondidas quanto eu.<n>Sabe..."
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu tô apostando que ainda tem\num<n>poder oculto sobrando pra\neu<n>espremer bem no finalzinho!",
+            "text": "Eu tô apostando que ainda tem um<n>poder oculto\nsobrando pra eu espremer<n>bem no finalzinho!",
             "choice_data_list": [
                 "Parece que isso vai ser um baita espetáculo!",
                 "Parece que isso vai ser um baita espetáculo!"
@@ -173,18 +174,18 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu vou rasgar a ladeira! Essa\né a<n>minha única escolha!",
+            "text": "Eu vou rasgar a ladeira! Essa\né a minha<n>única escolha!",
             "choice_data_list": [
                 "O-o quê?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Pode não ser a mais íngreme,\nmas a<n>inclinação do Hipódromo de\nTóquio<n>ainda é de botar respeito."
+            "text": "Pode não ser a mais íngreme, mas\na<n>inclinação do Hipódromo de\nTóquio<n>ainda é de botar respeito."
         },
         {
             "name": "Seiun Sky",
-            "text": "É um problema pra todo mundo, o que<n>\nsignifica que é o lugar perfeito pra<n>botar\numa distância entre mim e as<n>outras!"
+            "text": "É um problema pra todo mundo, o que<n>\nsignifica que é o lugar perfeito pra botar<n>\numa distância entre mim e as outras!"
         },
         {
             "name": "Seiun Sky",
@@ -199,11 +200,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "É. Pistas que parecem totalmente<n>\nplanas pras outras são pra mim tão<n>\ndifíceis de subir quanto montanhas."
+            "text": "É. Pistas que parecem totalmente\nplanas<n>pras outras são pra mim tão\ndifíceis de<n>subir quanto montanhas."
         },
         {
             "name": "Seiun Sky",
-            "text": "Sabe... eu vou transformar meu senso<n>de\ninferioridade na minha força e<n>continuar\nescalando. É assim que eu<n>vou vencer."
+            "text": "Sabe... eu vou transformar meu senso de<n>\ninferioridade na minha força e continuar<n>\nescalando. É assim que eu vou vencer."
         },
         {
             "name": "Seiun Sky",
@@ -235,18 +236,18 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Assim que elas me passarem, eu<n>passo\nelas de volta! É tudo que eu<n>posso fazer!",
+            "text": "Assim que elas me passarem, eu passo<n>\nelas de volta! É tudo que eu posso fazer!",
             "choice_data_list": [
                 "O-o quê?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Bem quando eu estiver super focada<n>\navançando, vai ser a hora que a\nSpe<n>e as outras vão chegar por trás."
+            "text": "Bem quando eu estiver super focada<n>\navançando, vai ser a hora que a\nSpe e as<n>outras vão chegar por trás."
         },
         {
             "name": "Seiun Sky",
-            "text": "Mas nesse exato momento, se eu<n>der\num impulso pra frente, elas vão<n>ficar\npraticamente congeladas em<n>choque!",
+            "text": "Mas nesse exato momento, se eu der\num<n>impulso pra frente, elas vão ficar<n>\npraticamente congeladas em choque!",
             "choice_data_list": [
                 "Isso é ao menos possível?",
                 "Isso é ao menos possível?"
@@ -262,15 +263,15 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Ninguém foi tão ultrapassada quanto<n>eu,\nespecialmente porque eu não<n>tenho nenhuma\nhabilidade ou ponto<n>forte em especial."
+            "text": "Ninguém foi tão ultrapassada quanto<n>eu,\nespecialmente porque eu não tenho<n>nenhuma\nhabilidade ou ponto forte em<n>especial."
         },
         {
             "name": "Seiun Sky",
-            "text": "É por isso que eu tive que usar a<n>\ncabeça e bolar ideias pra ultrapassar<n>\nqualquer uma que tenha disparado\nna<n>frente. E eu nunca desisti quando<n>\nelas assumiam a liderança de volta."
+            "text": "É por isso que eu tive que usar a cabeça<n>e\nbolar ideias pra ultrapassar qualquer<n>uma que\ntenha disparado na frente. E eu<n>nunca desisti\nquando elas assumiam a<n>liderança de volta."
         },
         {
             "name": "Seiun Sky",
-            "text": "Esse sempre foi meu único caminho<n>\npra vencer. Toda vez eu tinha\nque<n>pensar nas coisas até o fim."
+            "text": "Esse sempre foi meu único caminho\npra<n>vencer. Toda vez eu tinha\nque pensar<n>nas coisas até o fim."
         },
         {
             "name": "Seiun Sky",
@@ -298,26 +299,26 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu tenho que focar na melhor<n>\ncorredora! É o único jeito!",
+            "text": "Eu tenho que focar na melhor\ncorredora!<n>É o único jeito!",
             "choice_data_list": [
                 "O-o quê?"
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "E eu já sei em quem eu\ntenho que<n>colar meus olhos."
+            "text": "E eu já sei em quem eu\ntenho que colar<n>meus olhos."
         },
         {
             "name": "Seiun Sky",
-            "text": "Vou manter ela sob controle pra não<n>\nconseguir fazer nenhuma gracinha,\ne<n>então <i>eu</i> vou ser a pessoa\nque vai<n>roubar o primeiro lugar. ☆"
+            "text": "Vou manter ela sob controle pra não<n>conseguir\nfazer nenhuma gracinha, e<n>então <i>eu</i> vou ser\na pessoa que vai<n>roubar o primeiro lugar. ☆"
         },
         {
             "name": "Seiun Sky",
-            "text": "O que as vencedoras precisam?<n>Força bruta?\nTalento? Sorte? Não, não<n>no meu dicionário."
+            "text": "O que as vencedoras precisam? Força<n>bruta?\nTalento? Sorte? Não, não no<n>meu dicionário."
         },
         {
             "name": "Seiun Sky",
-            "text": "Elas precisam ser as primeiras a<n>\ncruzar a linha de chegada — isso é<n>tudo.",
+            "text": "Elas precisam ser as primeiras a cruzar\na<n>linha de chegada — isso é tudo.",
             "choice_data_list": [
                 "Você realmente vai mostrar\na elas do que é capaz.",
                 "Você realmente vai mostrar\na elas do que é capaz."
@@ -329,11 +330,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Quando elas estiverem prestes a<n>vencer,\neu vou tirar elas do ritmo com<n>um\nblefe... e usar essa brecha pra<n>avançar."
+            "text": "Quando elas estiverem prestes a vencer,<n>\neu vou tirar elas do ritmo com um<n>\nblefe... e usar essa brecha pra avançar."
         },
         {
             "name": "Seiun Sky",
-            "text": "Isso aí, eu tenho que usar a cabeça!<n>\nEssa é a coisa única que eu venho<n>\naprimorando esse tempo todo."
+            "text": "Isso aí, eu tenho que usar a cabeça!\nEssa<n>é a coisa única que eu venho<n>\naprimorando esse tempo todo."
         },
         {
             "name": "Seiun Sky",

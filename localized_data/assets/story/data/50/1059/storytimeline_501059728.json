@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro Dober",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Cute plushies and such aren't really<n>\nmy style... Maybe I'll get a bag.",
+            "text": "Cute plushies and such aren't really\nmy<n>style... Maybe I'll get a bag.",
             "choice_data_list": [
                 "I think you look great together!",
                 "I think you look great together!"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I look so out of place holding cute<n>\nplushies and what have you. Do\nyou<n>think I should get a bag?",
+            "text": "I look so out of place holding cute<n>plushies and\nwhat have you. Do you<n>think I should get a bag?",
             "choice_data_list": [
                 "I think you look great together!",
                 "I think you look great together!"
@@ -34,11 +35,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Sure, just say whatever to make\nme<n>feel better... Well, I guess it\nwould be<n>a waste of a bag anyway."
+            "text": "Sure, just say whatever to make\nme feel<n>better... Well, I guess it\nwould be a<n>waste of a bag anyway."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Y-you think so? Then I'll hug\nthis one<n>the whole way home... ♪"
+            "text": "Y-you think so? Then I'll hug this\none<n>the whole way home... ♪"
         },
         {
             "name": "Monólogo",

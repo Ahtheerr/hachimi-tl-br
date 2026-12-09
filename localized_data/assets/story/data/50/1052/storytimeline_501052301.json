@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
-            "text": "Ufa... Tô acabada! Corri\nmuito, muito,<n>muito.",
+            "text": "Ufa... Tô acabada! Corri muito, muito,<n>muito.",
             "choice_data_list": [
                 "Bom trabalho, você foi muito bem.",
                 "Bom trabalho, você foi muito bem."
@@ -18,7 +19,7 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Eu acho que sim. Eu\ntenho tentado<n>tanto, afinal.",
+            "text": "Eu acho que sim. Eu tenho tentado<n>tanto, afinal.",
             "choice_data_list": [
                 "Nós vamos saber com certeza\ndepois da sua próxima corrida!"
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Haru Urara tem um acampamento<n>\nde verão muito gratificante."
+            "text": "A Haru Urara tem um acampamento\nde<n>verão muito gratificante."
         }
     ]
 }

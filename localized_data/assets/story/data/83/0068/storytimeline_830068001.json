@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "I've finished work for the day and<n>\nam thinking of taking a stroll, when..."
+            "text": "I've finished work for the day and am<n>\nthinking of taking a stroll, when..."
         },
         {
             "name": "Curren Chan",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Curren Chan",
-            "text": "#CuteCurrenChan #SelfieBreak<n>\n#Date #With #Friend"
+            "text": "#CuteCurrenChan #SelfieBreak\n#Date<n>#With #Friend"
         },
         {
             "name": "Curren Chan",
-            "text": "Hey, Trainer. Do you\nthink I'm... cute<n>today?",
+            "text": "Hey, Trainer. Do you think I'm... cute<n>today?",
             "choice_data_list": [
                 "Y-yeah."
             ]
@@ -45,15 +46,15 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Thanks for hanging out with me<n>today! ♪"
+            "text": "Thanks for hanging out with me today!<n>♪"
         },
         {
             "name": "Curren Chan",
-            "text": "Ehehe! We got sooo many cute\npics!<n>And having someone take the\npics for<n>you is just as fun as I th—"
+            "text": "Ehehe! We got sooo many cute\npics! And<n>having someone take the\npics for you is<n>just as fun as I th—"
         },
         {
             "name": "College Girl",
-            "text": "I finally found you! Yes, you\nthere!<n>The Umamusume!"
+            "text": "I finally found you! Yes, you\nthere! The<n>Umamusume!"
         },
         {
             "name": "Curren Chan",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Wow, so you follow me?! Thanks\nso<n>much! ☆ Since we're here,\ndo you<n>wanna take a selfie?"
+            "text": "Wow, so you follow me?! Thanks so<n>much! ☆\nSince we're here, do you wanna<n>take a selfie?"
         },
         {
             "name": "College Girl",
@@ -73,11 +74,11 @@
         },
         {
             "name": "College Girl",
-            "text": "Listen up. I'm here to challenge you.\nI<n>might not be anywhere near as<n>\npopular as you right now, but I swear<n>\nI'll get more likes than you one day!"
+            "text": "Listen up. I'm here to challenge you. I<n>might not\nbe anywhere near as popular<n>as you right now,\nbut I swear I'll get<n>more likes than you one day!"
         },
         {
             "name": "College Girl",
-            "text": "Just you wait. I'll beat you using the<n>one\nthing I have that you<n>don't—womanly charm."
+            "text": "Just you wait. I'll beat you using the one<n>\nthing I have that you don't—womanly<n>charm."
         },
         {
             "name": "Monólogo",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Hey, Trainer... Am I lacking\nin<n>womanly charm?",
+            "text": "Hey, Trainer... Am I lacking in womanly<n>charm?",
             "choice_data_list": [
                 "Not at all.",
                 "Nooo..."
@@ -101,33 +102,33 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Really? So what about me is<n>womanly?",
+            "text": "Really? So what about me is womanly?",
             "choice_data_list": [
                 "Uhhh..."
             ]
         },
         {
             "name": "Curren Chan",
-            "text": "Can you look at me, please? I want<n>you\nto answer without averting your<n>eyes. ☆"
+            "text": "Can you look at me, please? I want you<n>\nto answer without averting your eyes. ☆"
         },
         {
             "name": "Monólogo",
-            "text": "It's no lie that Curren Chan is<n>dripping\nwith charm, but as for being<n>womanly, I find\nmyself hard-pressed<n>to find a response..."
+            "text": "It's no lie that Curren Chan is dripping<n>with\ncharm, but as for being womanly, I<n>find\nmyself hard-pressed to find a<n>response..."
         },
         {
             "name": "Curren Chan",
-            "text": "Oh, I know. You can't decide, right?<n>Like\nI'm sooo charming you can't<n>settle\non an answer? Hehe, in that<n>case..."
+            "text": "Oh, I know. You can't decide, right?<n>\nLike I'm sooo charming you can't settle<n>\non an answer? Hehe, in that case..."
         },
         {
             "name": "Curren Chan",
-            "text": "I want you to help me discover my<n>\nmost defining womanly charm! ♪",
+            "text": "I want you to help me discover my\nmost<n>defining womanly charm! ♪",
             "choice_data_list": [
                 "What?!"
             ]
         },
         {
             "name": "Curren Chan",
-            "text": "I feel comfortable asking since\nit's<n>you... So, pretty please?",
+            "text": "I feel comfortable asking since\nit's you...<n>So, pretty please?",
             "choice_data_list": [
                 "...All right."
             ]
@@ -138,42 +139,42 @@
         },
         {
             "name": "Monólogo",
-            "text": "Unable to turn Curren Chan down,\nI<n>find myself recruited to the\nsearch for<n>her womanly charm..."
+            "text": "Unable to turn Curren Chan down, I find<n>myself\nrecruited to the search for her<n>womanly charm..."
         },
         {
             "name": "Curren Chan",
-            "text": "Hmm... Sooomehooow, I get the<n>feeling\nyou're just paying me lip<n>service.\nDid you really mean what<n>you said?",
+            "text": "Hmm... Sooomehooow, I get the feeling<n>\nyou're just paying me lip service.\nDid<n>you really mean what you said?",
             "choice_data_list": [
                 "Well, you see..."
             ]
         },
         {
             "name": "Curren Chan",
-            "text": "See, I knew it! Geez! In that case, I'll<n>\njust have to discover my womanly<n>\ncharm on my own and show you! ♪"
+            "text": "See, I knew it! Geez! In that case, I'll\njust<n>have to discover my womanly\ncharm on<n>my own and show you! ♪"
         },
         {
             "name": "Curren Chan",
-            "text": "And when I do and your heart\nskips a<n>beat... you'd better have\nsome kind<n>of present for me! ♪"
+            "text": "And when I do and your heart\nskips a<n>beat... you'd better have\nsome kind of<n>present for me! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Having said that, Curren Chan leans<n>in to\nlook at me close with a<n>mischievous smile."
+            "text": "Having said that, Curren Chan leans in<n>to\nlook at me close with a mischievous<n>smile."
         },
         {
             "name": "Curren Chan",
-            "text": "Hmmm... Is that so? But you\nknow<n>what? I'm not giving up!"
+            "text": "Hmmm... Is that so? But you\nknow what?<n>I'm not giving up!"
         },
         {
             "name": "Curren Chan",
-            "text": "You might not get it right now, but\nboy<n>will you be surprised when\nyou see<n>how grown up I become! ♪"
+            "text": "You might not get it right now,\nbut boy<n>will you be surprised when\nyou see how<n>grown up I become! ♪"
         },
         {
             "name": "Curren Chan",
-            "text": "And when that time comes, you have<n>to\ntell me if I made your heart flutter,<n>okay?!"
+            "text": "And when that time comes, you have to<n>\ntell me if I made your heart flutter,<n>okay?!"
         },
         {
             "name": "Monólogo",
-            "text": "Having said that, Curren Chan\ngives<n>me an impish wink."
+            "text": "Having said that, Curren\nChan gives me<n>an impish wink."
         }
     ]
 }

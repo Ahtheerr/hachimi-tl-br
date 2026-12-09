@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Com todas as corridas de Symboli<n>\nRudolf concluídas, este parece\nser o<n>momento ideal para refletir\nsobre tudo<n>o que ela conquistou.",
+            "text": "Com todas as corridas de Symboli<n>Rudolf\nconcluídas, este parece ser o<n>momento ideal\npara refletir sobre tudo<n>o que ela conquistou.",
             "choice_data_list": [
                 "Parabéns pelas sete coroas!"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "De fato. Foi exatamente\npor isso que<n>as busquei.",
+            "text": "De fato. Foi exatamente por isso que as<n>busquei.",
             "choice_data_list": [
                 "Tenho orgulho de ser seu treinador."
             ]

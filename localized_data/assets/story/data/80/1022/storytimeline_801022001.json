@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Com licença, eu gostaria de uma<n>\najuda, por favor. Poderia me ver<n>\nestes, estes e aqueles também?"
+            "text": "Com licença, eu gostaria de uma\najuda,<n>por favor. Poderia me ver\nestes, estes e<n>aqueles também?"
         },
         {
             "name": "Shop Assistant",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Sim, claro. São todos sapatos<n>maravilhosos\nque exalam a própria<n>alma de seus criadores."
+            "text": "Sim, claro. São todos sapatos<n>maravilhosos\nque exalam a própria alma<n>de seus criadores."
         },
         {
             "name": "Fine Motion",
@@ -25,14 +26,14 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Sim, estou, de fato, me referindo a<n>\nvocê! Agora me diga, você não sente<n>\nvontade de ter cada par dessas<n>belezas?",
+            "text": "Sim, estou, de fato, me referindo a<n>\nvocê! Agora me diga, você não sente<n>\nvontade de ter cada par dessas belezas?",
             "choice_data_list": [
-                "Eu não acho que todos\nvão caber no armário de\nsapatos do seu dormitório..."
+                "Eu não acho que todos vão caber no armário de\nsapatos do seu dormitório..."
             ]
         },
         {
             "name": "Fine Motion",
-            "text": "Nossa, você tem toda a razão! A<n>\nGroove me deu uma bronca outro\ndia<n>pelo mesmíssimo motivo."
+            "text": "Nossa, você tem toda a razão! A Groove<n>me deu\numa bronca outro dia pelo<n>mesmíssimo motivo."
         },
         {
             "name": "Fine Motion",
@@ -40,7 +41,7 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Já que ainda o tenho aqui, que tipo de<n>\nsapatos você acha que seria o<n>melhor?",
+            "text": "Já que ainda o tenho aqui, que tipo de<n>\nsapatos você acha que seria o melhor?",
             "choice_data_list": [
                 "Uns que sejam leves para que você possa\ncorrer rápido.",
                 "Uns que sejam pesados, mas que serão ótimos\npara o treino."
@@ -48,7 +49,7 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Sim, eu concordo. Não é todo dia que<n>\ncompro sapatos novos, e conseguir<n>\nuns que me permitam correr mais<n>\nrápido seria uma verdadeira alegria."
+            "text": "Sim, eu concordo. Não é todo dia que<n>compro\nsapatos novos, e conseguir uns<n>que me permitam\ncorrer mais rápido<n>seria uma verdadeira alegria."
         },
         {
             "name": "Fine Motion",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Fine Motion",
-            "text": "E assim que eu os tiver comprado, eu<n>o\ndesafio para uma corrida! Hehe,<n>acredito\nque isso será uma bela<n>recordação. ♪",
+            "text": "E assim que eu os tiver comprado, eu o<n>\ndesafio para uma corrida! Hehe,<n>acredito\nque isso será uma bela<n>recordação. ♪",
             "choice_data_list": [
                 "Não sei se devia correr contra uma\nUmamusume..."
             ]
@@ -67,7 +68,7 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Ah! Estes sapatos parecem de fato<n>bem leves!"
+            "text": "Ah! Estes sapatos parecem de fato bem<n>leves!"
         },
         {
             "name": "Monólogo",
@@ -75,13 +76,13 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Que intrigante. Embora sapatos<n>pesados\npossam ser difíceis para<n>correr, suponho\nque seriam ótimas<n>ajudas no treino."
+            "text": "Que intrigante. Embora sapatos pesados<n>\npossam ser difíceis para correr, suponho<n>\nque seriam ótimas ajudas no treino."
         },
         {
             "name": "Fine Motion",
-            "text": "Aqueles sapatos ali podem servir<n>bem.\nVeja, são tão grandes e<n>pesados que só de\ncaminhar com<n>eles já seria muito divertido!",
+            "text": "Aqueles sapatos ali podem servir bem.<n>\nVeja, são tão grandes e pesados que só<n>de\ncaminhar com eles já seria muito<n>divertido!",
             "choice_data_list": [
-                "Não sei se usá-los seria\n\"divertido\", mas tudo\nbem..."
+                "Não sei se usá-los seria \"divertido\", mas tudo\nbem..."
             ]
         },
         {
@@ -90,11 +91,11 @@
         },
         {
             "name": "Fine Motion",
-            "text": "Está decidido. Com licença! Eu<n>\ngostaria daqueles sapatos, por favor!"
+            "text": "Está decidido. Com licença! Eu\ngostaria<n>daqueles sapatos, por favor!"
         },
         {
             "name": "Monólogo",
-            "text": "Após comprar seus sapatos novos,<n>Fine Motion\nos calça e sai andando.<n>Seu andar pode estar\nestranho, mas<n>seu sorriso brilha muito mais."
+            "text": "Após comprar seus sapatos novos, Fine<n>Motion\nos calça e sai andando. Seu<n>andar pode estar\nestranho, mas seu<n>sorriso brilha muito mais."
         }
     ]
 }

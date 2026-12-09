@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, as I'm taking a\nstroll<n>through the streets..."
+            "text": "One day, as I'm taking a\nstroll through<n>the streets..."
         },
         {
             "name": "Figure in Black A",
@@ -13,24 +14,24 @@
         },
         {
             "name": "Woman in Tuxedo",
-            "text": "Ladies and gentlemen! I cordially<n>\nwelcome you to our casino<n>tournament!\nThe stakes—nothing but<n>your dignity as\na high roller! Compete<n>to your heart's\ncontent, for today and<n>today only! ♪",
+            "text": "Ladies and gentlemen! I cordially<n>\nwelcome you to our casino tournament!<n>\nThe stakes—nothing but your dignity as<n>\na high roller! Compete to your heart's<n>\ncontent, for today and today only! ♪",
             "choice_data_list": [
                 "Wh-what is this place?"
             ]
         },
         {
             "name": "Nakayama Festa",
-            "text": "Oh, for cryin' out loud. I thought I saw<n>a\nfish outta water, and here you are<n>again."
+            "text": "Oh, for cryin' out loud. I thought I saw a<n>\nfish outta water, and here you are again."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Before you get any funny ideas,\nthis<n>tournament is completely legit,\nall<n>right? Despite the unregistered<n>\nbusybodies stickin' their noses in."
+            "text": "Before you get any funny ideas, this<n>tournament\nis completely legit, all right?<n>Despite the\nunregistered busybodies<n>stickin' their noses in."
         },
         {
             "name": "Crowd",
-            "text": "Pssst! Look, it's her... The legendary<n>\ndealer—the Angel of the Night! Oh, I<n>\ncan't believe I get to see her in<n>person!",
+            "text": "Pssst! Look, it's her... The legendary<n>\ndealer—the Angel of the Night! Oh, I<n>\ncan't believe I get to see her in person!",
             "choice_data_list": [
-                "Isn't that the woman\nwe ran into by the river?"
+                "Isn't that the woman we ran into by the river?"
             ]
         },
         {
@@ -47,31 +48,31 @@
         },
         {
             "name": "Crowd",
-            "text": "No way! An opponent handpicked\nby<n>the Angel herself? Who is that?<n>\n<i>Snicker.</i> Nobody beats the Angel..."
+            "text": "No way! An opponent handpicked\nby<n>the Angel herself? Who is that?\n<i>Snicker.</i><n>Nobody beats the Angel..."
         },
         {
             "name": "Angel of the Night",
-            "text": "The name of the game is five-card<n>draw.\nYou can pick your chips up at<n>reception.\nThe rules are standard, for<n>the most part."
+            "text": "The name of the game is five-card draw.<n>\nYou can pick your chips up at reception.<n>\nThe rules are standard, for the most<n>part."
         },
         {
             "name": "Angel of the Night",
-            "text": "There is one twist, however. The<n>\nloser has to provide a... <i>tip</i>, shall\nwe<n>say, for flushes and higher."
+            "text": "There is one twist, however. The\nloser<n>has to provide a... <i>tip</i>, shall\nwe say, for<n>flushes and higher."
         },
         {
             "name": "Nakayama Festa",
-            "text": "So you're sayin' if someone plays\na<n>full house or a four of a kind,\nthe<n>other player has to cough up\nmore<n>dough outside of the pot?"
+            "text": "So you're sayin' if someone plays a full<n>house\nor a four of a kind, the other<n>player has to\ncough up more dough<n>outside of the pot?"
         },
         {
             "name": "Nakayama Festa",
-            "text": "...Hey, Trainer. Watch my back,\nwould<n>ya? I don't need any\nlookie-loos<n>peekin' at my cards."
+            "text": "...Hey, Trainer. Watch my back, would<n>ya? I\ndon't need any lookie-loos peekin'<n>at my cards."
         },
         {
             "name": "Monólogo",
-            "text": "Thus begins the poker match. The<n>\nfirst round goes to Nakayama Festa<n>\nwith a pair of kings. The second\nends<n>in a draw, followed by another\nround<n>for Nakayama in the third bout."
+            "text": "Thus begins the poker match. The first<n>round\ngoes to Nakayama Festa with a<n>pair of kings.\nThe second ends in a draw,<n>followed by\nanother round for<n>Nakayama in the third bout."
         },
         {
             "name": "Monólogo",
-            "text": "Without a doubt, Nakayama Festa has<n>luck on\nher side. The fourth round<n>commences with\nher opponent's<n>chips greatly diminished.\nThen, an<n>even better opportunity arises...",
+            "text": "Without a doubt, Nakayama Festa has<n>luck\non her side. The fourth round<n>commences\nwith her opponent's chips<n>greatly diminished.\nThen, an even better<n>opportunity arises...",
             "choice_data_list": [
                 "(She's got three aces!)"
             ]
@@ -90,7 +91,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "We just finished the deck, right?<n>Make\nsure ya shuffle it while I'm<n>gone."
+            "text": "We just finished the deck, right?\nMake<n>sure ya shuffle it while I'm gone."
         },
         {
             "name": "Nakayama Festa",
@@ -101,11 +102,11 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Show one, show all. Even if\nthe<n>hand's finished, don't go\naround<n>revealing the cards."
+            "text": "Show one, show all. Even if the hand's<n>\nfinished, don't go around revealing the<n>cards."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Besides, she had at least a flush.\nI'd<n>have been forced into payin'\nthat<n>so-called \"tip\" if I'd stayed in.",
+            "text": "Besides, she had at least a flush.\nI'd have<n>been forced into payin'\nthat so-called<n>\"tip\" if I'd stayed in.",
             "choice_data_list": [
                 "Really?!"
             ]
@@ -116,30 +117,30 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "We discarded our hands every round<n>and\nwere dealt cards from the same<n>deck. In\nother words, we could count<n>the cards.",
+            "text": "We discarded our hands every round<n>and\nwere dealt cards from the same<n>deck. In\nother words, we could count the<n>cards.",
             "choice_data_list": [
                 "What do you mean?"
             ]
         },
         {
             "name": "Nakayama Festa",
-            "text": "It's a way of figurin' out what\ncards<n>are left in the deck. She made\nme<n>reveal my cards after every\nround,<n>remember? However..."
+            "text": "It's a way of figurin' out what cards are<n>left\nin the deck. She made me reveal my<n>cards\nafter every round, remember?<n>However..."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Now that I've made her shuffle the<n>entire\ndeck, all the knowledge of past<n>cards she\nsaved up has gone down<n>the drain. Maybe it's\ntime <i>I</i> took that<n>\"insane luck\" for a spin."
+            "text": "Now that I've made her shuffle the entire<n>\ndeck, all the knowledge of past cards<n>she\nsaved up has gone down the drain.<n>Maybe\nit's time <i>I</i> took that \"insane luck\"<n>for a spin."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Hey, whaddya say we go for\nbroke?<n>Don't even worry about the<n>\ndifference in chips. All or nothin'."
+            "text": "Hey, whaddya say we go for\nbroke?<n>Don't even worry about the\ndifference in<n>chips. All or nothin'."
         },
         {
             "name": "Angel of the Night",
-            "text": "What?! You're willing to throw away<n>your\nlead? If that's how you want to<n>play... I\nmay just have to take you up<n>on that!"
+            "text": "What?! You're willing to throw away<n>your\nlead? If that's how you want to<n>play...\nI may just have to take you up on<n>that!"
         },
         {
             "name": "Nakayama Festa",
-            "text": "Be my guest. My shoulders are<n>crampin'\nup in anticipation... I don't<n>wanna settle\nfor anything safe—I'm<n><i>hungry</i> for the win."
+            "text": "Be my guest. My shoulders are crampin'<n>\nup in anticipation... I don't wanna settle<n>\nfor anything safe—I'm <i>hungry</i> for the<n>win."
         },
         {
             "name": "Nakayama Festa",
@@ -151,15 +152,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "She's the spitting image of\nSpecial<n>Week during the Tracen<n>\nConcentration Card Game Tourney."
+            "text": "She's the spitting image of Special Week<n>during\nthe Tracen Concentration Card<n>Game Tourney."
         },
         {
             "name": "Monólogo",
-            "text": "Shortly afterward, the venue is abuzz<n>with\ntalk of how an unnamed<n>Umamusume defeated\nthe legendary<n>dealer with a straight flush."
+            "text": "Shortly afterward, the venue is abuzz<n>with talk\nof how an unnamed<n>Umamusume defeated\nthe legendary<n>dealer with a straight flush."
         },
         {
             "name": "Monólogo",
-            "text": "After which, fresh off of her victory,<n>\nshe promptly disappeared from the<n>\npremises without playing anyone<n>else."
+            "text": "After which, fresh off of her victory,\nshe<n>promptly disappeared from the\npremises<n>without playing anyone else."
         },
         {
             "name": "Monólogo",
@@ -171,7 +172,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Oh, it's you. Sorry to leave you in\nthe<n>thick of it the other day, but ya\ncan't<n>blame anyone for wantin' to\nget<n>away from all that commotion."
+            "text": "Oh, it's you. Sorry to leave you in the<n>thick of\nit the other day, but ya can't<n>blame anyone for\nwantin' to get away<n>from all that commotion."
         },
         {
             "name": "Nakayama Festa",
@@ -179,7 +180,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I notice there's a bus parked up<n>ahead\nof her. Come to think of it, the<n>morning\nnews said that she's racing<n>today.",
+            "text": "I notice there's a bus parked up ahead<n>\nof her. Come to think of it, the morning<n>\nnews said that she's racing today.",
             "choice_data_list": [
                 "On your way to the next challenge?",
                 "On your way to the next challenge?"
@@ -187,11 +188,11 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Yeah. Looks like it's\ngonna be a bit of<n>a pain..."
+            "text": "Yeah. Looks like it's gonna be a bit of a<n>pain..."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Heheh. Still, you'd better\nwatch.<n>You're in for a show."
+            "text": "Heheh. Still, you'd better\nwatch. You're<n>in for a show."
         }
     ]
 }

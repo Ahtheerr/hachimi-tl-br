@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Hã? Sério? Mas aposto que tem<n>outras\npessoas que gostariam mais<n>desse presente...",
+            "text": "Hã? Sério? Mas aposto que tem outras<n>\npessoas que gostariam mais desse<n>presente...",
             "choice_data_list": [
                 "Eu só queria ver o seu sorriso.",
                 "Eu só queria ver o seu sorriso."
@@ -18,7 +19,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Hum... Como eu disse, pelúcias não<n>são muito\na minha praia. Dito isso...<n>Eu agradeço."
+            "text": "Hum... Como eu disse, pelúcias não são<n>\nmuito a minha praia. Dito isso... Eu<n>agradeço."
         },
         {
             "name": "Nice Nature",

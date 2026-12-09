@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Students",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The crowd's really pumped up! It<n>\nlooks like Satono Diamond and<n>Kitasan\nBlack are facing off in a<n>pick-up race."
+            "text": "The crowd's really pumped up! It looks<n>\nlike Satono Diamond and Kitasan\nBlack<n>are facing off in a pick-up race."
         },
         {
             "name": "Kitasan Black and Satono Diamond",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "All right! Looks like victory\nwas mine<n>this time, Dia!"
+            "text": "All right! Looks like victory\nwas mine this<n>time, Dia!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Ugh... I lost two out of our three\nraces.<n>You've been getting\nfaster and faster<n>lately, Kita."
+            "text": "Ugh... I lost two out of our three races.<n>You've\nbeen getting faster and faster<n>lately, Kita."
         },
         {
             "name": "Kitasan Black",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Yeah, I need to improve my focus!<n>\nI'm gonna go to the library and look<n>\nup some mental training methods!"
+            "text": "Yeah, I need to improve my focus!\nI'm<n>gonna go to the library and look\nup<n>some mental training methods!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Thanks for racing with me\ntoday, Dia!<n>I'll catch you later!"
+            "text": "Thanks for racing with me\ntoday, Dia! I'll<n>catch you later!"
         },
         {
             "name": "Satono Diamond",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Later that night, noticing that the\nlights<n>are still on at the gym, I\ndrop by to<n>see what's happening."
+            "text": "Later that night, noticing that\nthe lights<n>are still on at the gym, I\ndrop by to see<n>what's happening."
         },
         {
             "name": "???",
@@ -66,23 +67,23 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "My apologies. Is it time\nfor lights out<n>already?"
+            "text": "My apologies. Is it time for lights out<n>already?"
         },
         {
             "name": "Monólogo",
-            "text": "There's still a little time left.\nBut it's<n>already very late, and\nshe's the only<n>one here...",
+            "text": "There's still a little time left. But it's<n>already\nvery late, and she's the only one<n>here...",
             "choice_data_list": [
-                "You have time. But aren't\nyou pushing yourself\ntoo hard?",
-                "You have time. But aren't\nyou pushing yourself\ntoo hard?"
+                "You have time. But aren't you pushing yourself\ntoo hard?",
+                "You have time. But aren't you pushing yourself\ntoo hard?"
             ]
         },
         {
             "name": "Satono Diamond",
-            "text": "Goodness, you're such a\nkind soul.<n>I'm fine, really!"
+            "text": "Goodness, you're such a\nkind soul. I'm<n>fine, really!"
         },
         {
             "name": "Satono Diamond",
-            "text": "But I'm in no position to best\nmy<n>rival... Not at this level.",
+            "text": "But I'm in no position to best\nmy rival...<n>Not at this level.",
             "choice_data_list": [
                 "Do you mean Kitasan Black?",
                 "Do you mean Kitasan Black?"
@@ -94,7 +95,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "...Kita was the first Umamusume to<n>make\nme feel like I was actually<n>outmatched."
+            "text": "...Kita was the first Umamusume to make<n>\nme feel like I was actually outmatched."
         },
         {
             "name": "Satono Diamond",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "That if I simply kept looking ahead,\nI<n>could fulfill my birthright and\nmeet<n>everyone's expectations."
+            "text": "That if I simply kept looking ahead, I<n>could fulfill\nmy birthright and meet<n>everyone's expectations."
         },
         {
             "name": "Satono Diamond",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The sheer strength of Satono<n>Diamond's\nresolve is clear. I<n>consider my options...",
+            "text": "The sheer strength of Satono Diamond's<n>\nresolve is clear. I consider my options...",
             "choice_data_list": [
                 "Stay with her until lights out.",
                 "Make a quiet exit."
@@ -134,7 +135,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I encourage her to focus on\ntraining<n>hard and promise to\ntell her when it's<n>lights out."
+            "text": "I encourage her to focus on training<n>hard\nand promise to tell her when it's<n>lights out."
         },
         {
             "name": "Satono Diamond",
@@ -142,11 +143,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "...Okay, I need to keep pushing<n>myself!"
+            "text": "...Okay, I need to keep pushing myself!"
         },
         {
             "name": "Monólogo",
-            "text": "And then, after Satono Diamond<n>\nreturns to her training..."
+            "text": "And then, after Satono Diamond\nreturns<n>to her training..."
         },
         {
             "name": "Mejiro McQueen",
@@ -158,11 +159,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...It appears as though\nI should call it a<n>day."
+            "text": "...It appears as though I should call it a<n>day."
         },
         {
             "name": "Monólogo",
-            "text": "Without losing any focus whatsoever,<n>Satono\nDiamond continues training for<n>a while."
+            "text": "Without losing any focus whatsoever,<n>Satono\nDiamond continues training for a<n>while."
         },
         {
             "name": "Monólogo",
@@ -170,11 +171,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Yes, I'll make sure to be mindful\nof<n>the time. Thank you very much\nfor<n>your kind consideration!"
+            "text": "Yes, I'll make sure to be mindful\nof the<n>time. Thank you very much\nfor your kind<n>consideration!"
         },
         {
             "name": "Monólogo",
-            "text": "As I'm about to leave, I hear a\nvoice<n>coming from the racetrack.\nAnd when<n>I take a look..."
+            "text": "As I'm about to leave, I hear a voice<n>coming\nfrom the racetrack. And when I<n>take a look..."
         },
         {
             "name": "Kitasan Black",
@@ -182,7 +183,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Find a target to focus on... Yeah,\nI<n>think I'm starting to get it!"
+            "text": "Find a target to focus on... Yeah,\nI think<n>I'm starting to get it!"
         },
         {
             "name": "Kitasan Black",
@@ -190,7 +191,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I can't wait to see what the future<n>\nholds for these two Umamusume<n>\nracing toward their dreams."
+            "text": "I can't wait to see what the future holds<n>for these\ntwo Umamusume racing toward<n>their dreams."
         }
     ]
 }

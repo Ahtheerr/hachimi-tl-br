@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,18 +7,18 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Oh, se não é o Treinador<n><username>!\nVocês também<n>estão comprando calçados?",
+            "text": "Oh, se não é o Treinador <username>!<n>\nVocês também estão comprando<n>calçados?",
             "choice_data_list": [
                 "Vocês também?"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Com certeza! Afinal, uma<n>Umamusume\nde primeira classe<n>precisa de\nequipamentos de primeira<n>classe!"
+            "text": "Com certeza! Afinal, uma Umamusume<n>\nde primeira classe precisa de<n>\nequipamentos de primeira classe!"
         },
         {
             "name": "Monólogo",
-            "text": "Começo a olhar as prateleiras ao lado<n>\nde uma empolgada Treinadora<n>Kiryuin."
+            "text": "Começo a olhar as prateleiras ao lado<n>\nde uma empolgada Treinadora Kiryuin."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Mas, de uma perspectiva de\nconforto,<n>os calçados ao lado\ndeles são o<n>caminho a seguir."
+            "text": "Mas, de uma perspectiva de conforto,<n>os\ncalçados ao lado deles são o caminho<n>a seguir."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -49,11 +50,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Happy Meek acena positivamente.<n>Ela\nabre a boca como se fosse falar,<n>mas\na fecha novamente sem dizer<n>nada."
+            "text": "Happy Meek acena positivamente. Ela<n>\nabre a boca como se fosse falar, mas\na<n>fecha novamente sem dizer nada."
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que ela está encarando algo<n>e\nsigo seu olhar até outro par de<n>calçados.\nSe o meu palpite estiver<n>correto..."
+            "text": "Percebo que ela está encarando algo e<n>\nsigo seu olhar até outro par de calçados.<n>\nSe o meu palpite estiver correto..."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -61,38 +62,38 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Pode esperar aqui, Meek? Vou<n>apenas pagar."
+            "text": "Pode esperar aqui, Meek? Vou apenas<n>pagar."
         },
         {
             "name": "Happy Meek",
             "text": "Tudo bem...",
             "choice_data_list": [
-                "Você não deveria dizer\na ela que quer aqueles\ncalçados?",
-                "Você não deveria dizer\na ela que quer aqueles\ncalçados?"
+                "Você não deveria dizer a ela que quer aqueles\ncalçados?",
+                "Você não deveria dizer a ela que quer aqueles\ncalçados?"
             ]
         },
         {
             "name": "Happy Meek",
-            "text": "Não... Está tudo bem. Estou feliz\ncom<n>os calçados que minha\ntreinadora<n>escolheu para mim."
+            "text": "Não... Está tudo bem. Estou\nfeliz com os<n>calçados que minha\ntreinadora escolheu<n>para mim."
         },
         {
             "name": "Happy Meek",
-            "text": "Eu sei que ela só está pensando\nno<n>que é melhor para mim...\nEla trabalha<n>muito duro, sabe."
+            "text": "Eu sei que ela só está pensando no que<n>é melhor\npara mim... Ela trabalha muito<n>duro, sabe."
         },
         {
             "name": "Happy Meek",
-            "text": "Então está tudo bem... Só achei que<n>aqueles\ncalçados pareciam baguetes,<n>só isso.",
+            "text": "Então está tudo bem... Só achei que<n>aqueles\ncalçados pareciam baguetes, só<n>isso.",
             "choice_data_list": [
-                "Ela ficará mais feliz se\nvocê for honesta com ela.",
-                "Ela ficará mais feliz se\nvocê for honesta com ela."
+                "Ela ficará mais feliz se você for honesta com ela.",
+                "Ela ficará mais feliz se você for honesta com ela."
             ]
         },
         {
             "name": "Happy Meek",
             "text": "Você... realmente acha?",
             "choice_data_list": [
-                "Eu também sou treinador.\nEu sei dessas coisas.",
-                "Eu também sou treinador.\nEu sei dessas coisas."
+                "Eu também sou treinador. Eu sei dessas coisas.",
+                "Eu também sou treinador. Eu sei dessas coisas."
             ]
         },
         {
@@ -105,11 +106,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Eu me envolvi tanto em fazer o que<n>eu achava\nmelhor, que não pensei em<n>considerar você."
+            "text": "Eu me envolvi tanto em fazer o que eu<n>achava\nmelhor, que não pensei em<n>considerar você."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "O mais importante é que os calçados<n>\natendam aos <i>seus</i> desejos.<n>Perguntar\ncomo você se sentia<n>deveria ter\nsido a primeira coisa que<n>eu fiz."
+            "text": "O mais importante é que os calçados<n>atendam\naos <i>seus</i> desejos. Perguntar<n>como você se sentia\ndeveria ter sido a<n>primeira coisa que eu fiz."
         },
         {
             "name": "Happy Meek",
@@ -129,11 +130,11 @@
         },
         {
             "name": "Happy Meek",
-            "text": "De agora em diante... vou dizer à<n>minha\ntreinadora o que eu quero<n>quando\nestivermos escolhendo<n>calçados."
+            "text": "De agora em diante... vou dizer à minha<n>\ntreinadora o que eu quero quando<n>\nestivermos escolhendo calçados."
         },
         {
             "name": "Monólogo",
-            "text": "Após nos despedirmos da Treinadora<n>\nKiryuin, <chrname> e eu<n>\nescolhemos um par de calçados que<n>\ncombina com as preferências dela."
+            "text": "Após nos despedirmos da Treinadora<n>Kiryuin,\n<chrname> e eu<n>escolhemos um par de\ncalçados que<n>combina com as preferências dela."
         }
     ]
 }

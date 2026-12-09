@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A notícia se espalha feito\npólvora, e<n>sua entrevista no dia\nseguinte fica<n>lotada de repórteres."
+            "text": "A notícia se espalha feito pólvora,\ne sua<n>entrevista no dia seguinte\nfica lotada de<n>repórteres."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hm... Obrigada a todos\npor terem<n>vindo hoje..."
+            "text": "Hm... Obrigada a todos por terem vindo<n>hoje..."
         },
         {
             "name": "Monólogo",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Repórter A",
-            "text": "Com essa importante vitória agora<n>para\ntrás, o que você está<n>planejando para o\nfuturo? Pretende<n>entrar nas corridas G1?"
+            "text": "Com essa importante vitória agora para<n>\ntrás, o que você está planejando para o<n>\nfuturo? Pretende entrar nas corridas<n>G1?"
         },
         {
             "name": "Repórter B",
-            "text": "Muita gente se refere a você\ncomo a<n>\"Fugitiva de Outro Mundo\".\nO que<n>acha desse apelido?",
+            "text": "Muita gente se refere a você como a<n>\"Fugitiva\nde Outro Mundo\". O que acha<n>desse apelido?",
             "color_text_info_list": [
                 "Fugitiva de Outro Mundo"
             ]
@@ -45,7 +46,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Aquela coletiva foi agitada demais<n>para\nmim. Aqui na pista, me sinto<n>muito melhor.",
+            "text": "Aquela coletiva foi agitada demais para<n>\nmim. Aqui na pista, me sinto muito<n>melhor.",
             "choice_data_list": [
                 "As entrevistas te deixam tensa?"
             ]
@@ -56,7 +57,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Se dependesse de mim, eu passaria<n>\ntodo o meu tempo correndo... Imagino<n>\nque não seja fácil ser uma<n>corredora..."
+            "text": "Se dependesse de mim, eu passaria\ntodo<n>o meu tempo correndo... Imagino\nque<n>não seja fácil ser uma corredora..."
         },
         {
             "name": "Air Groove",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Você correu muito bem ontem no<n>Kinko Sho."
+            "text": "Você correu muito bem ontem no Kinko<n>Sho."
         },
         {
             "name": "Air Groove",
@@ -96,7 +97,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Seu ímpeto e sua determinação para<n>\nvencer são inspiradores — sem falar<n>\nna sua velocidade avassaladora."
+            "text": "Seu ímpeto e sua determinação para<n>\nvencer são inspiradores — sem falar\nna<n>sua velocidade avassaladora."
         },
         {
             "name": "Air Groove",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Acho seguro dizer que você se tornou<n>\no novo ideal de muitas Umamusume."
+            "text": "Acho seguro dizer que você se tornou\no<n>novo ideal de muitas Umamusume."
         },
         {
             "name": "Silence Suzuka",
@@ -112,11 +113,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka tenta minimizar os<n>\nelogios, mas Air Groove segura\nseus<n>ombros com gentileza."
+            "text": "Silence Suzuka tenta minimizar os<n>elogios, mas\nAir Groove segura seus<n>ombros com gentileza."
         },
         {
             "name": "Air Groove",
-            "text": "Suzuka, eu juro que um\ndia vou<n>derrotar você."
+            "text": "Suzuka, eu juro que um dia vou derrotar<n>você."
         },
         {
             "name": "Air Groove",
@@ -132,11 +133,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Heh. Também sou grata a você por<n>\ndespertar essa determinação em<n>mim."
+            "text": "Heh. Também sou grata a você por<n>\ndespertar essa determinação em mim."
         },
         {
             "name": "Air Groove",
-            "text": "Eu vou correr no próximo\nGrand Prix,<n>o Takarazuka Kinen.",
+            "text": "Eu vou correr no próximo Grand\nPrix, o<n>Takarazuka Kinen.",
             "color_text_info_list": [
                 "Takarazuka Kinen"
             ]
@@ -151,7 +152,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove estende a mão direita, e<n>as\nduas trocam um firme aperto de<n>mão."
+            "text": "Air Groove estende a mão direita, e as<n>\nduas trocam um firme aperto de mão."
         }
     ]
 }

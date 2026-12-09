@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "After our joint training session,\nwe<n>are issued a challenge from\nHappy<n>Meek and Trainer Kiryuin."
+            "text": "After our joint training session, we are<n>issued a\nchallenge from Happy Meek<n>and Trainer Kiryuin."
         },
         {
             "name": "Monólogo",
@@ -42,15 +43,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "A splendid victory by<n><chrname>!\nHappy Meek<n>leaves the bout\neven more fired up<n>than before."
+            "text": "A splendid victory by<n><chrname>!\nHappy Meek leaves<n>the bout\neven more fired up than<n>before."
         },
         {
             "name": "Monólogo",
-            "text": "Another splendid victory by<n>\n<chrname>! Our rivals assure<n>\nus that they will be back for more<n>later."
+            "text": "Another splendid victory by<n>\n<chrname>! Our rivals assure us<n>\nthat they will be back for more later."
         },
         {
             "name": "Monólogo",
-            "text": "Happy Meek proves to be very<n>strong.\nThough she is disappointed<n>with the\nresult, <chrname><n>resolves\nto emerge victorious next<n>time!"
+            "text": "Happy Meek proves to be very strong.<n>\nThough she is disappointed with the<n>\nresult, <chrname> resolves\nto<n>emerge victorious next time!"
         }
     ]
 }

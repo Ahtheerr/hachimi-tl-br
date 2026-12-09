@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Pessoa B",
-            "text": "Eu votei em você na pesquisa\nde<n>popularidade! Tenho certeza\nde que<n>você vai vencer!"
+            "text": "Eu votei em você na pesquisa de<n>popularidade!\nTenho certeza de que<n>você vai vencer!"
         },
         {
             "name": "Rice Shower",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Moça do Distrito de Compras",
-            "text": "Uau! Meus filhos são grandes fãs<n>seus! Por\nfavor, aceite uma das<n>minhas croquetes!"
+            "text": "Uau! Meus filhos são grandes fãs seus!<n>Por\nfavor, aceite uma das minhas<n>croquetes!"
         },
         {
             "name": "Rice Shower",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Aí estão! Estava procurando por<n>vocês!",
+            "text": "Aí estão! Estava procurando por vocês!",
             "choice_data_list": [
                 "Tem alguma coisa errada?"
             ]
@@ -64,7 +65,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Rice, parece que você é praticamente<n>certa\npara ficar em primeiro lugar na<n>pesquisa\nde popularidade do público!<n>E eles querem\nque você participe da<n>cerimônia de abertura!"
+            "text": "Rice, parece que você é praticamente<n>certa\npara ficar em primeiro lugar na<n>pesquisa de\npopularidade do público! E<n>eles querem que\nvocê participe da<n>cerimônia de abertura!"
         },
         {
             "name": "Rice Shower",
@@ -79,15 +80,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Eu... estou em primeiro lugar em<n>\npopularidade? A <i>Rice?</i> E-e eles<n>querem\nque eu participe da cerimônia<n>de abertura?"
+            "text": "Eu... estou em primeiro lugar em<n>\npopularidade? A <i>Rice?</i> E-e eles querem<n>\nque eu participe da cerimônia de<n>abertura?"
         },
         {
             "name": "Rice Shower",
-            "text": "M-Maninho... Belisca\nminha<n>bochecha, por favor."
+            "text": "M-Maninho... Belisca\nminha bochecha,<n>por favor."
         },
         {
             "name": "Rice Shower",
-            "text": "M-Maninha... Belisca\nminha<n>bochecha, por favor."
+            "text": "M-Maninha... Belisca\nminha bochecha,<n>por favor."
         },
         {
             "name": "Rice Shower",
@@ -103,7 +104,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Todos os detalhes estão anotados<n>\nneste papel. Dê uma olhada\nquando<n>tiver um tempinho."
+            "text": "Todos os detalhes estão anotados neste<n>papel.\nDê uma olhada quando tiver um<n>tempinho."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -111,7 +112,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Uau... Todas essas\npessoas...<n>votaram na Rice?",
+            "text": "Uau... Todas essas pessoas... votaram na<n>Rice?",
             "choice_data_list": [
                 "Você quer ir à cerimônia?"
             ]
@@ -122,11 +123,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, Rice Shower e eu<n>\nseguimos para o Hipódromo de<n>Hanshin."
+            "text": "No dia seguinte, Rice Shower e eu<n>\nseguimos para o Hipódromo de Hanshin."
         },
         {
             "name": "Funcionário A",
-            "text": "Senhorita Rice Shower! É aqui que<n>você\nficará quando formos entregar<n>as flores."
+            "text": "Senhorita Rice Shower! É aqui que você<n>\nficará quando formos entregar as flores."
         },
         {
             "name": "Rice Shower",
@@ -134,7 +135,7 @@
         },
         {
             "name": "Funcionário B",
-            "text": "Ah, assim que terminar ali, poderia<n>nos\ndar um minutinho da sua<n>atenção?"
+            "text": "Ah, assim que terminar ali, poderia\nnos<n>dar um minutinho da sua atenção?"
         },
         {
             "name": "Rice Shower",
@@ -161,15 +162,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "...Quero dar o meu melhor até o\nfim,<n>se isso for o que preciso fazer\npara<n>fazer todo mundo sorrir."
+            "text": "...Quero dar o meu melhor até o fim, se<n>isso for o\nque preciso fazer para fazer<n>todo mundo sorrir."
         },
         {
             "name": "Rice Shower",
-            "text": "...Então, por favor, continuem<n>\ntorcendo por mim!"
+            "text": "...Então, por favor,\ncontinuem torcendo<n>por mim!"
         },
         {
             "name": "Funcionário A",
-            "text": "Muito bem, pessoal! Bom trabalho!\nÉ<n>só isso para o ensaio de hoje!"
+            "text": "Muito bem, pessoal! Bom trabalho!\nÉ só<n>isso para o ensaio de hoje!"
         },
         {
             "name": "Rice Shower",
@@ -180,19 +181,19 @@
         },
         {
             "name": "Rice Shower",
-            "text": "S-sim... Estou perfeitamente\nbem. É<n>que... hoje aconteceram\ntantas<n>coisas pela primeira vez..."
+            "text": "S-sim... Estou perfeitamente bem. É<n>que... hoje\naconteceram tantas coisas<n>pela primeira vez..."
         },
         {
             "name": "Rice Shower",
-            "text": "Mas, quando penso nesta cerimônia<n>e\nem todas as pessoas que estarão<n>aqui...\npercebo que ainda há coisas<n>que posso fazer."
+            "text": "Mas, quando penso nesta cerimônia e<n>\nem todas as pessoas que estarão aqui...<n>\npercebo que ainda há coisas que posso<n>fazer."
         },
         {
             "name": "Rice Shower",
-            "text": "Por isso, não estou nem um\npouco<n>cansada. Tudo o que quero\nfazer é...<n>me esforçar ainda mais."
+            "text": "Por isso, não estou nem um pouco<n>\ncansada. Tudo o que quero\nfazer é... me<n>esforçar ainda mais."
         },
         {
             "name": "Funcionário B",
-            "text": "Com licença, senhorita Rice? Acho<n>que\nvocê esqueceu alguma coisa lá<n>atrás."
+            "text": "Com licença, senhorita Rice? Acho que<n>\nvocê esqueceu alguma coisa lá atrás."
         },
         {
             "name": "Rice Shower",
@@ -204,7 +205,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "<i>Creck... creck, creck, creck...<n>creeeeck!</i>"
+            "text": "<i>Creck... creck, creck, creck... creeeeck!</i>"
         },
         {
             "name": "Funcionário C",
@@ -240,11 +241,11 @@
             ]
         },
         {
-            "text": "M-Maninho! Maninho! Você está<n>\nbem? Está sentindo alguma dor?"
+            "text": "M-Maninho! Maninho! Você está\nbem?<n>Está sentindo alguma dor?"
         },
         {
             "name": "Rice Shower",
-            "text": "M-Maninha! Maninha! Você está<n>\nbem? Está sentindo alguma dor?"
+            "text": "M-Maninha! Maninha! Você está\nbem?<n>Está sentindo alguma dor?"
         },
         {
             "name": "Monólogo",
@@ -255,7 +256,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "N-não, não está! Temos\nque levar<n>você ao hospital!"
+            "text": "N-não, não está! Temos\nque levar você<n>ao hospital!"
         },
         {
             "name": "Funcionário A",
@@ -266,11 +267,11 @@
         },
         {
             "name": "Funcionário A",
-            "text": "Não precisa agradecer! Na verdade,<n>\nsomos nós que devemos pedir<n>\ndesculpas. Não acredito que o portão<n>\nsimplesmente tenha caído desse<n>jeito..."
+            "text": "Não precisa agradecer! Na verdade,<n>somos nós\nque devemos pedir<n>desculpas. Não acredito que\no portão<n>simplesmente tenha caído desse jeito..."
         },
         {
             "name": "Funcionário A",
-            "text": "Mais uma vez, pedimos as nossas<n>\nmais sinceras desculpas. Vou<n>\nacompanhar você ao hospital."
+            "text": "Mais uma vez, pedimos as nossas mais<n>sinceras\ndesculpas. Vou acompanhar<n>você ao hospital."
         },
         {
             "name": "Monólogo",
@@ -278,7 +279,7 @@
         },
         {
             "name": "Funcionário A",
-            "text": "...Entendo. Fico muito feliz em saber<n>que\nvocê não sofreu nenhum<n>ferimento grave.",
+            "text": "...Entendo. Fico muito feliz em saber que<n>\nvocê não sofreu nenhum ferimento<n>grave.",
             "choice_data_list": [
                 "Desculpe por todo esse transtorno."
             ]
@@ -297,7 +298,7 @@
         },
         {
             "name": "Funcionário A",
-            "text": "Acabamos de receber a notícia de<n>\nque o Hipódromo de Hanshin não<n>\npoderá mais realizar a cerimônia\n—<n>nem a Takarazuka Kinen, aliás."
+            "text": "Acabamos de receber a notícia de que o<n>\nHipódromo de Hanshin não poderá mais<n>realizar\na cerimônia — nem a<n>Takarazuka Kinen, aliás."
         },
         {
             "name": "Rice Shower",
@@ -312,11 +313,11 @@
         },
         {
             "name": "Funcionário A",
-            "text": "Além disso, você se feriu. Precisamos<n>\nrealizar uma inspeção completa no<n>hipódromo."
+            "text": "Além disso, você se feriu. Precisamos<n>realizar\numa inspeção completa no<n>hipódromo."
         },
         {
             "name": "Funcionário A",
-            "text": "E, contando os reparos, estima-se<n>que\nisso leve pelo menos três<n>semanas."
+            "text": "E, contando os reparos, estima-se que<n>\nisso leve pelo menos três semanas."
         },
         {
             "name": "Rice Shower",
@@ -328,11 +329,11 @@
         },
         {
             "name": "Funcionário A",
-            "text": "Sei o quanto vocês estavam<n>esperando\npor isso. Peço sinceras<n>desculpas."
+            "text": "Sei o quanto vocês estavam esperando<n>\npor isso. Peço sinceras desculpas."
         },
         {
             "name": "Rice Shower",
-            "text": "Então, assim que eu apareci, algo que<n>nunca\ntinha acontecido antes<n>aconteceu de repente?"
+            "text": "Então, assim que eu apareci, algo que<n>nunca\ntinha acontecido antes aconteceu<n>de repente?"
         },
         {
             "name": "Rice Shower",

@@ -1,29 +1,30 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Chegou a hora do almoço, e a\nFuji<n>Kiseki e eu estamos na\nlanchonete<n>olhando o cardápio do dia."
+            "text": "Chegou a hora do almoço, e a Fuji<n>\nKiseki e eu estamos na lanchonete<n>\nolhando o cardápio do dia."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Acho que vou pegar uma fatia\nde<n>maçã e... meia laranja. Sim,\nisso deve<n>ser o suficiente.",
+            "text": "Acho que vou pegar uma fatia de maçã<n>e...\nmeia laranja. Sim, isso deve ser o<n>suficiente.",
             "choice_data_list": [
                 "Isso é tão pouca comida!"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ahaha... Bem, eu comi demais no<n>jantar de\nontem e não quero<n>exagerar de novo hoje."
+            "text": "Ahaha... Bem, eu comi demais no jantar<n>de\nontem e não quero exagerar de novo<n>hoje."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A verdade é que os meus\nqueridos<n>pôneis têm preparado um\nbanquete<n>para mim todas as noites."
+            "text": "A verdade é que os meus queridos<n>\npôneis têm preparado um\nbanquete<n>para mim todas as noites."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Depois que aceitei a refeição de\numa<n>delas, o dormitório inteiro ficou<n>\nsabendo, e agora me deparo com\num<n>bufê de comida todas as noites.",
+            "text": "Depois que aceitei a refeição de uma<n>delas, o\ndormitório inteiro ficou<n>sabendo, e agora me\ndeparo com um<n>bufê de comida todas as noites.",
             "choice_data_list": [
-                "Se você tá com dificuldade pra comer tudo,\nvocê deveria recusar as ofertas delas."
+                "Se você tá com dificuldade pra comer\ntudo, você deveria recusar as ofertas delas."
             ]
         },
         {
@@ -32,21 +33,21 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu entendo o lado dela, mas ainda\né<n>um problema se ela estiver\ncomendo<n>demais todos os dias..."
+            "text": "Eu entendo o lado dela, mas\nainda é um<n>problema se ela estiver\ncomendo demais<n>todos os dias..."
         },
         {
             "name": "Jovem Umamusume A",
-            "text": "Ah, Fuji! Que bom que eu te<n>encontrei!"
+            "text": "Ah, Fuji! Que bom que eu te encontrei!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ah, é você. Foi você quem fez\naquele<n>delicioso arroz com\nomelete ontem à<n>noite, né?"
+            "text": "Ah, é você. Foi você quem fez aquele<n>delicioso\narroz com omelete ontem à<n>noite, né?"
         },
         {
             "name": "Jovem Umamusume A",
             "text": "Isso mesmo! Eu fiz de novo\nhoje, e<n>bem... Eu queria te dar!",
             "choice_data_list": [
-                "Na verdade, não tenho\ntanta certeza se isso é..."
+                "Na verdade, não tenho tanta certeza se isso é..."
             ]
         },
         {
@@ -55,7 +56,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Obrigada! Nem acredito que vou poder<n>\nsaborear o seu arroz com omelete\nde<n>novo. Eu devo ser a pessoa\nmais<n>sortuda de toda a Tracen! ♪"
+            "text": "Obrigada! Nem acredito que vou poder<n>saborear\no seu arroz com omelete de<n>novo. Eu devo ser\na pessoa mais sortuda<n>de toda a Tracen! ♪"
         },
         {
             "name": "Jovem Umamusume A",
@@ -63,11 +64,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto observo a interação delas,<n>tenho\na sensação de que a graça<n>encantadora\nda Fuji Kiseki foi o que<n>fez tantas\nalunas começarem a<n>cozinhar para ela."
+            "text": "Enquanto observo a interação delas,<n>tenho\na sensação de que a graça<n>encantadora\nda Fuji Kiseki foi o que fez<n>tantas\nalunas começarem a cozinhar<n>para ela."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Viu? Olha como ela tá feliz! Seria<n>errado\nrecusar uma oferta tão<n>generosa.",
+            "text": "Viu? Olha como ela tá feliz! Seria\nerrado<n>recusar uma oferta tão generosa.",
             "choice_data_list": [
                 "Tudo bem, mas coma só uma mordida!",
                 "Tudo bem, mas coma só uma mordida!",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Viu? Olha como ela tá feliz! Seria<n>errado\nrecusar uma oferta tão<n>generosa.",
+            "text": "Viu? Olha como ela tá feliz! Seria\nerrado<n>recusar uma oferta tão generosa.",
             "choice_data_list": [
                 "Tudo bem, mas coma só uma mordida!",
                 "Tudo bem, mas coma só uma mordida!",
@@ -97,11 +98,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Infelizmente, sim. Mas não se<n>preocupe!\nVou me certificar de<n>saborear a sua\ncomida e guardá-la na<n>memória. ♪"
+            "text": "Infelizmente, sim. Mas não se preocupe!<n>\nVou me certificar de saborear a sua<n>\ncomida e guardá-la na memória. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Fiel à sua palavra, a Fuji Kiseki pega<n>\numa colherada do arroz com omelete<n>e o\nsaboreia como se fosse pura<n>ambrosia."
+            "text": "Fiel à sua palavra, a Fuji Kiseki pega<n>\numa colherada do arroz com omelete e<n>\no saboreia como se fosse pura ambrosia."
         },
         {
             "name": "Fuji Kiseki",
@@ -109,19 +110,19 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Nossa, mal posso esperar pra<n>\nprovar—hm? Esse parece maior do<n>\nque o que você fez ontem à noite."
+            "text": "Nossa, mal posso esperar pra<n>\nprovar—hm? Esse parece maior do\nque o<n>que você fez ontem à noite."
         },
         {
             "name": "Jovem Umamusume A",
-            "text": "E é mesmo! Eu recheei com todo o<n>\nmeu amor. Espero que você goste!"
+            "text": "E é mesmo! Eu recheei com todo o\nmeu<n>amor. Espero que você goste!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Aha. Não me admira que a sua<n>\ncomida seja sempre tão deliciosa. ♪"
+            "text": "Aha. Não me admira que a sua\ncomida<n>seja sempre tão deliciosa. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "A Fuji Kiseki ataca o arroz com<n>\nomelete e limpa o prato, para a<n>\ngrande alegria de sua fã adoradora."
+            "text": "A Fuji Kiseki ataca o arroz com\nomelete<n>e limpa o prato, para a\ngrande alegria<n>de sua fã adoradora."
         }
     ]
 }

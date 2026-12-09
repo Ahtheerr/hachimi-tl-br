@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Mas eu consegui! Finalmente\ncheguei<n>à Kikuka Sho!"
+            "text": "Mas eu consegui! Finalmente\ncheguei à<n>Kikuka Sho!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Hehe... Parece que todos os nossos<n>\nesforços valeram a pena, né,<n>Treinador?"
+            "text": "Hehe... Parece que todos os nossos<n>\nesforços valeram a pena, né, Treinador?"
         },
         {
             "name": "Tokai Teio",
-            "text": "Certo, preciso me animar! Vim\naqui<n>pra mostrar do que sou feita!",
+            "text": "Certo, preciso me animar! Vim\naqui pra<n>mostrar do que sou feita!",
             "choice_data_list": [
                 "Vai lá e domina tudo!",
                 "Vai lá e domina tudo!"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Sim, eu vou! A terceira dessas coroas<n>vai\nser minha com certeza, pode<n>esperar pra ver!"
+            "text": "Sim, eu vou! A terceira dessas coroas vai<n>ser\nminha com certeza, pode esperar pra<n>ver!"
         }
     ]
 }

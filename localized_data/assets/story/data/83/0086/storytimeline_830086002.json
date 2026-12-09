@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Four Umamusume will be performing.<n>\nThe concert won't be for a while, but<n>\nthe promo posters have already<n>arrived.",
+            "text": "Four Umamusume will be performing.<n>\nThe concert won't be for a while, but\nthe<n>promo posters have already arrived.",
             "choice_data_list": [
                 "Time to put these all up!"
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Remembering back, she was<n>practicing\nher dancing before her<n>classmate called\nus away. And now<n>that I think of it...",
+            "text": "Remembering back, she was practicing<n>\nher dancing before her classmate called<n>\nus away. And now that I think of it...",
             "choice_data_list": [
                 "I'm guessing you're going\nto be in the concert, huh?",
                 "I'm guessing you're going\nto be in the concert, huh?"
@@ -45,11 +46,11 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Doesn't Opera O look fantastic on<n>that\nposter? And so do Doto and<n>Ayabe!"
+            "text": "Doesn't Opera O look fantastic on that<n>\nposter? And so do Doto and Ayabe!"
         },
         {
             "name": "Narita Top Road",
-            "text": "That reminds me—I heard a trainer's<n>been\nassigned to the event as<n>support staff.",
+            "text": "That reminds me—I heard a trainer's<n>been\nassigned to the event as support<n>staff.",
             "choice_data_list": [
                 "Yep. That would be me.",
                 "Yep. That would be me."
@@ -83,7 +84,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "There have been some changes to<n>\nthe participants listed for the next<n>\nscrimmage. Here's the new list."
+            "text": "There have been some changes to\nthe<n>participants listed for the next<n>\nscrimmage. Here's the new list."
         },
         {
             "name": "Monólogo",
@@ -94,18 +95,18 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Yes. We were worried that we<n>\nwouldn't find a sub in time, but she<n>\nvolunteered to fill the vacant slot."
+            "text": "Yes. We were worried that we\nwouldn't<n>find a sub in time, but she\nvolunteered<n>to fill the vacant slot."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "It's got her whole class excited.<n>She's\nquite the popular class rep, you<n>know.",
+            "text": "It's got her whole class excited. She's<n>\nquite the popular class rep, you know.",
             "choice_data_list": [
                 "..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "She's doing this on top of the<n>upcoming\nconcert? I'm worried she<n>might be\noverstretching herself, so I<n>go to\ncheck in the training center,<n>and..."
+            "text": "She's doing this on top of the upcoming<n>\nconcert? I'm worried she might be<n>\noverstretching herself, so I go to\ncheck<n>in the training center, and..."
         },
         {
             "name": "Narita Top Road",
@@ -120,25 +121,25 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Thanks for coming to check on me!\nI<n>guess I must've worried you..."
+            "text": "Thanks for coming to check on\nme! I<n>guess I must've worried you..."
         },
         {
             "name": "Narita Top Road",
-            "text": "But if you're scared I'm overworking<n>\nmyself, I'm not. I'm keeping a close<n>eye\non how much I'm training just to<n>be sure.",
+            "text": "But if you're scared I'm overworking<n>\nmyself, I'm not. I'm keeping a close eye<n>\non how much I'm training just to be sure.",
             "choice_data_list": [
                 "Still..."
             ]
         },
         {
             "name": "Narita Top Road",
-            "text": "Trainer... Can I show you my\ndance<n>for the concert, please?",
+            "text": "Trainer... Can I show you my\ndance for<n>the concert, please?",
             "choice_data_list": [
                 "Huh?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Before I can answer, she starts<n>dancing.\nCompared to the last time I<n>saw her...",
+            "text": "Before I can answer, she starts dancing.<n>\nCompared to the last time I saw her...",
             "choice_data_list": [
                 "Incredible! Your dance is perfect!",
                 "Incredible! Your dance is perfect!"
@@ -146,15 +147,15 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Thank you. Well? Does that\nease<n>your worries a little?"
+            "text": "Thank you. Well? Does that\nease your<n>worries a little?"
         },
         {
             "name": "Narita Top Road",
-            "text": "I started practicing my dance ages<n>\nago and polished it up little by little.<n>\nI've already nailed it down<n>completely."
+            "text": "I started practicing my dance ages ago<n>\nand polished it up little by little. I've<n>\nalready nailed it down completely."
         },
         {
             "name": "Narita Top Road",
-            "text": "That's why I've been devoting more<n>\ntime to my running than dancing<n>lately!",
+            "text": "That's why I've been devoting more\ntime<n>to my running than dancing lately!",
             "choice_data_list": [
                 "Honestly, you're incredible!",
                 "Honestly, you're incredible!"
@@ -162,7 +163,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "She's brushing it off like it's nothing,<n>but\nit's clear how much effort she's<n>putting\nin daily to meet everyone's<n>expectations.",
+            "text": "She's brushing it off like it's nothing, but<n>\nit's clear how much effort she's putting in<n>\ndaily to meet everyone's expectations.",
             "choice_data_list": [
                 "I can't wait to see you in the scrimmage!",
                 "Still, be careful not to overtax yourself.",
@@ -171,7 +172,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "She's brushing it off like it's nothing,<n>but\nit's clear how much effort she's<n>putting\nin daily to meet everyone's<n>expectations.",
+            "text": "She's brushing it off like it's nothing, but<n>\nit's clear how much effort she's putting in<n>\ndaily to meet everyone's expectations.",
             "choice_data_list": [
                 "I can't wait to see you in the scrimmage!",
                 "Still, be careful not to overtax yourself.",
@@ -184,7 +185,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "She gives me one last bright\nsmile<n>before returning to the field."
+            "text": "She gives me one last bright smile<n>\nbefore returning to the field."
         },
         {
             "name": "Monólogo",
@@ -192,11 +193,11 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Thanks, I will. I was just\nthinking of<n>calling it a day soon."
+            "text": "Thanks, I will. I was just thinking\nof<n>calling it a day soon."
         },
         {
             "name": "Narita Top Road",
-            "text": "I have an idea! Why don't you join<n>me\nfor some cool-down stretches?<n>You must\nbe feeling stiff from all your<n>desk work!"
+            "text": "I have an idea! Why don't you join me<n>\nfor some cool-down stretches? You must<n>\nbe feeling stiff from all your desk work!"
         },
         {
             "name": "Monólogo",

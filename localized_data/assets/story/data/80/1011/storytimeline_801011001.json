@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto estou indo à<n>\nbiblioteca procurar alguns livros<n>úteis..."
+            "text": "Um dia, enquanto estou indo à<n>\nbiblioteca procurar alguns livros úteis..."
         },
         {
             "name": "Grass Wonder",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Eu estava procurando alguns livros<n>\npara me ajudar a me preparar\npara<n>as minhas corridas, sabe."
+            "text": "Eu estava procurando alguns livros\npara<n>me ajudar a me preparar\npara as minhas<n>corridas, sabe."
         },
         {
             "name": "Grass Wonder",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder continua a recitar uma<n>longa\nlista de outros livros que<n>procura. Será uma\ntarefa árdua tentar<n>encontrar todos eles.",
+            "text": "Grass Wonder continua a recitar uma<n>longa\nlista de outros livros que procura.<n>Será uma\ntarefa árdua tentar encontrar<n>todos eles.",
             "choice_data_list": [
                 "Por ora, por que não foca no livro que você\nconseguiu encontrar?",
                 "Por que não os procuramos juntos?"
@@ -42,27 +43,27 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "É um bom ponto. Vou começar a lê-lo<n>\nagora. Desperdiçar meu tempo<n>limitado\npensando demais nisso não<n>me trará\nnada de bom de qualquer<n>forma."
+            "text": "É um bom ponto. Vou começar a lê-lo<n>\nagora. Desperdiçar meu tempo limitado<n>\npensando demais nisso não me trará<n>\nnada de bom de qualquer forma."
         },
         {
             "name": "Grass Wonder",
-            "text": "Hmm, entendo. Sim, isto é bastante<n>útil! ♪"
+            "text": "Hmm, entendo. Sim, isto é bastante útil!<n>♪"
         },
         {
             "name": "Grass Wonder",
-            "text": "Você estaria disposto a ajudar?<n>Então\naceitarei alegremente sua<n>oferta."
+            "text": "Você estaria disposto a ajudar? Então<n>\naceitarei alegremente sua oferta."
         },
         {
             "name": "Monólogo",
-            "text": "Leva bastante tempo, mas<n>conseguimos\nencontrar todos os<n>livros que\nGrass Wonder está<n>procurando."
+            "text": "Leva bastante tempo, mas conseguimos<n>\nencontrar todos os livros que\nGrass<n>Wonder está procurando."
         },
         {
             "name": "Grass Wonder",
-            "text": "Muito obrigada. Você foi de grande<n>ajuda!\nAgora acredito que meus<n>estudos vão\nprogredir<n>maravilhosamente bem! ♪"
+            "text": "Muito obrigada. Você foi de grande<n>\najuda! Agora acredito que meus estudos<n>\nvão progredir maravilhosamente bem! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Ajudar Grass Wonder em sua busca<n>por\nconhecimento me deixou um<n>pouco mais\nfamiliarizado com o<n>acervo da biblioteca."
+            "text": "Ajudar Grass Wonder em sua busca por<n>\nconhecimento me deixou um pouco mais<n>\nfamiliarizado com o acervo da<n>biblioteca."
         }
     ]
 }

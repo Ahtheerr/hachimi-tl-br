@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Quanta gente... Eu me pergunto se<n>\nestá acontecendo algum evento."
+            "text": "Quanta gente... Eu me pergunto se\nestá<n>acontecendo algum evento."
         },
         {
             "name": "Satono Diamond",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "O \"Torneio Mundial de Máquina\nde<n>Garra\"? Todas essas pessoas\nestão<n>aqui para assistir?"
+            "text": "O \"Torneio Mundial de Máquina de<n>Garra\"?\nTodas essas pessoas estão aqui<n>para assistir?"
         },
         {
             "name": "Homem A",
-            "text": "Olá! Você veio para\nparticipar ou para<n>assistir?"
+            "text": "Olá! Você veio para participar ou para<n>assistir?"
         },
         {
             "name": "Satono Diamond",

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Step right up and try your luck with<n>our\nNew Year's raffle! This year's<n>grand\nprize is a hot spring vacation<n>for two!",
+            "text": "Step right up and try your luck with\nour<n>New Year's raffle! This year's grand\nprize<n>is a hot spring vacation for two!",
             "color_text_info_list": [
                 "hot spring vacation for two"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "First-prize winners get a deluxe carrot<n>\nhamburger steak! Second-prize<n>winners\nget a bushel of carrots! And<n>third-prize\nwinners can take home a<n>single carrot!"
+            "text": "First-prize winners get a deluxe carrot<n>\nhamburger steak! Second-prize winners<n>\nget a bushel of carrots! And third-prize<n>\nwinners can take home a single carrot!"
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Don't let this opportunity pass\nyou<n>by! Get a ticket now and\nspin for your<n>chance to win!"
+            "text": "Don't let this opportunity pass you by!<n>Get a\nticket now and spin for your<n>chance to win!"
         },
         {
             "name": "Mejiro Dober",
@@ -41,22 +42,22 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "So what if I am? I didn't draw a<n>\nfortune on New Year's, after all."
+            "text": "So what if I am? I didn't draw a\nfortune<n>on New Year's, after all."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I suppose I am. I didn't draw a<n>\nfortune on New Year's, after all."
+            "text": "I suppose I am. I didn't draw a\nfortune<n>on New Year's, after all."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I thought this would be a good chance<n>\nto test our luck. So? What do you<n>think?",
+            "text": "I thought this would be a good chance<n>\nto test our luck. So? What do you think?",
             "choice_data_list": [
                 "All right, let's give it a shot!"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "I thought this would be a good chance<n>\nto test our luck. So? What do you<n>think?",
+            "text": "I thought this would be a good chance<n>\nto test our luck. So? What do you think?",
             "choice_data_list": [
                 "All right, let's give it a shot!"
             ]
@@ -71,7 +72,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober and I go off to buy<n>some things\nin order to get a ticket.<n>Once we do, we\nreturn to the location<n>of the raffle, and..."
+            "text": "Mejiro Dober and I go off to buy some<n>things\nin order to get a ticket. Once we<n>do, we\nreturn to the location of the<n>raffle, and..."
         },
         {
             "name": "Monólogo",
@@ -83,7 +84,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Holy mackerel! We've got ourselves<n>\na grand-prize winner! Come\nand get<n>the coupon for your hot\nspring<n>vacation! Congratulations!"
+            "text": "Holy mackerel! We've got ourselves a<n>\ngrand-prize winner! Come and get the<n>coupon\nfor your hot spring vacation!<n>Congratulations!"
         },
         {
             "name": "Monólogo",
@@ -102,11 +103,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Why, that's the same as drawing a<n>\n<i>super-duper</i> great fortune at the<n>temple!"
+            "text": "Why, that's the same as drawing a<n>\n<i>super-duper</i> great fortune at the temple!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Yeah, you're right! This is so much<n>\nbetter than a regular great fort—"
+            "text": "Yeah, you're right! This is so much\nbetter<n>than a regular great fort—"
         },
         {
             "name": "Mejiro Dober",
@@ -118,11 +119,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Indeed! The name's<n>\nMatikanefukukitaru! Happy New<n>Year!"
+            "text": "Indeed! The name's\nMatikanefukukitaru!<n>Happy New Year!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "I was just in that nearby bookstore<n>\nwhen I heard mention of the word<n>\n\"luck\" and realized I was being<n>\nsummoned by the universe!"
+            "text": "I was just in that nearby bookstore when<n>I\nheard mention of the word \"luck\" and<n>realized\nI was being summoned by the<n>universe!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -134,14 +135,14 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "While we're at it, would you like\nme<n>to read your fortune, Dober? I\ncan<n>determine when you should go\nto the<n>hot spring—and with whom!"
+            "text": "While we're at it, would you like me to<n>read\nyour fortune, Dober? I can<n>determine when you\nshould go to the<n>hot spring—and with whom!"
         },
         {
             "name": "Mejiro Dober",
             "text": "Huh?!",
             "choice_data_list": [
-                "Why not? Sounds like a\ngood opportunity to me.",
-                "Why not? Sounds like a\ngood opportunity to me."
+                "Why not? Sounds like a good opportunity to me.",
+                "Why not? Sounds like a good opportunity to me."
             ]
         },
         {
@@ -156,7 +157,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "You must go when both of your<n>affairs have\ncalmed down. And the<n>ideal person to go\nwith is someone<n>who is always by your side!"
+            "text": "You must go when both of your affairs<n>have\ncalmed down. And the ideal person<n>to go\nwith is someone who is always by<n>your side!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -184,18 +185,18 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "You didn't let me answer for myself<n>and\njust let her do whatever she<n>wanted."
+            "text": "You didn't let me answer for myself and<n>\njust let her do whatever she wanted."
         },
         {
             "name": "Mejiro Dober",
-            "text": "That's true. Anyway, if either of us<n>\nwants to go with someone else, we<n>\ncan just give them this voucher."
+            "text": "That's true. Anyway, if either of\nus wants<n>to go with someone else,\nwe can just<n>give them this voucher."
         },
         {
-            "text": "Anyway, I'll hold on to the\nvoucher<n>until things calm down."
+            "text": "Anyway, I'll hold on to the\nvoucher until<n>things calm down."
         },
         {
             "name": "Mejiro Dober",
-            "text": "But if we end up deciding to go<n>\ntogether, well... We can cross\nthat<n>bridge when we get to it."
+            "text": "But if we end up deciding to go<n>together, well...\nWe can cross that<n>bridge when we get to it."
         },
         {
             "name": "Monólogo",
@@ -225,11 +226,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Whoa, what are you so excited<n>about? I mean,\nI know I was the one<n>who mentioned it..."
+            "text": "Whoa, what are you so excited about? I<n>mean,\nI know I was the one who<n>mentioned it..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hehe. You're right. Maybe this\nis a<n>sign of good things to come!"
+            "text": "Hehe. You're right. Maybe this\nis a sign<n>of good things to come!"
         },
         {
             "name": "Funcionário do Sorteio",
@@ -245,15 +246,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Huh? A bonus gift? We\ncouldn't<n>possibly accept..."
+            "text": "Huh? A bonus gift? We\ncouldn't possibly<n>accept..."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Here you go—two pieces of candy.<n>\nThat's all you're getting, since I<n>can't\nbe handing out extra steaks<n>willy-nilly.\nBe good and share those,<n>now!"
+            "text": "Here you go—two pieces of candy.<n>That's all\nyou're getting, since I can't be<n>handing out extra\nsteaks willy-nilly. Be<n>good and share those, now!"
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Here you go—two pieces of candy.<n>\nThat's all you're getting, since I<n>can't\nbe handing out extra steaks<n>willy-nilly.\nBe good and share those,<n>now!"
+            "text": "Here you go—two pieces of candy.<n>That's all\nyou're getting, since I can't be<n>handing out extra\nsteaks willy-nilly. Be<n>good and share those, now!"
         },
         {
             "name": "Mejiro Dober",
@@ -268,7 +269,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Huh? Oh, you mean the candy? If\nit's<n>between orange and strawberry,\nI<n>guess I prefer the strawberry.",
+            "text": "Huh? Oh, you mean the candy? If\nit's<n>between orange and strawberry,\nI guess<n>I prefer the strawberry.",
             "choice_data_list": [
                 "Okay. I'll make sure to give it to you along\nwith this hamburger steak when we part ways."
             ]
@@ -283,11 +284,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Right, yeah... Trainer wouldn't ask<n>me\nto eat it together. What was I<n>thinking?)"
+            "text": "(Right, yeah... Trainer wouldn't ask me<n>\nto eat it together. What was I thinking?)"
         },
         {
             "name": "Mejiro Dober",
-            "text": "(Am I out of my mind? This isn't<n>\nsome cheesy manga—it's real life!)"
+            "text": "(Am I out of my mind? This isn't\nsome<n>cheesy manga—it's real life!)"
         },
         {
             "name": "Monólogo",
@@ -295,7 +296,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "We got a second-prize winner!\nIt's<n>your lucky day! You're going\nhome<n>with a bushel of carrots!"
+            "text": "We got a second-prize winner! It's your<n>lucky\nday! You're going home with a<n>bushel of carrots!"
         },
         {
             "name": "Monólogo",
@@ -306,7 +307,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Wow! Hehe. I guess this would<n>equate\nto drawing a good fortune,<n>huh?",
+            "text": "Wow! Hehe. I guess this would equate\nto<n>drawing a good fortune, huh?",
             "choice_data_list": [
                 "Not bad!",
                 "Not bad!"
@@ -318,7 +319,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Yeah. I hope this is a sign of\neven<n>better things to come."
+            "text": "Yeah. I hope this is a sign of\neven better<n>things to come."
         },
         {
             "name": "Mejiro Dober",
@@ -354,19 +355,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I guess it's fine if it\ndoesn't bother<n>you..."
+            "text": "I guess it's fine if it doesn't bother you..."
         },
         {
             "name": "Monólogo",
-            "text": "As we walk home in the light of the<n>\nsetting sun, Mejiro Dober's cheeks<n>\nseem just a bit redder than normal."
+            "text": "As we walk home in the light of the<n>\nsetting sun, Mejiro Dober's cheeks\nseem<n>just a bit redder than normal."
         },
         {
             "name": "Monólogo",
-            "text": "As we walk home in the light of the<n>\nsetting sun, Mejiro Dober's cheeks<n>\nseem just a bit redder than normal."
+            "text": "As we walk home in the light of the<n>\nsetting sun, Mejiro Dober's cheeks\nseem<n>just a bit redder than normal."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Would you lookie here! You've won<n>\nthe third prize! Here's your carrot!"
+            "text": "Would you lookie here! You've won\nthe<n>third prize! Here's your carrot!"
         },
         {
             "name": "Monólogo",
@@ -377,7 +378,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I suppose this is the same\nas a<n>modest fortune. Hehe.",
+            "text": "I suppose this is the same\nas a modest<n>fortune. Hehe.",
             "choice_data_list": [
                 "You look pretty pleased about it.",
                 "You look pretty pleased about it."
@@ -389,11 +390,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I just feel like it's a\nfitting prize for<n>me."
+            "text": "I just feel like it's a fitting prize for me."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Winning this means there are still<n>\ngreater and higher heights I can aim<n>for.",
+            "text": "Winning this means there are still<n>\ngreater and higher heights I can aim for.",
             "choice_data_list": [
                 "That's a good point.",
                 "That's a good point."
@@ -401,7 +402,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Winning this means there are still<n>\ngreater and higher heights I can aim<n>for.",
+            "text": "Winning this means there are still<n>\ngreater and higher heights I can aim for.",
             "choice_data_list": [
                 "That's a good point.",
                 "That's a good point."
@@ -409,11 +410,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Right. That's why I have to\nkeep up<n>this momentum."
+            "text": "Right. That's why I have to\nkeep up this<n>momentum."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Right. That's why I have to\nkeep up<n>this momentum."
+            "text": "Right. That's why I have to\nkeep up this<n>momentum."
         },
         {
             "name": "Mejiro Dober",
@@ -421,11 +422,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober smiles as she\nlooks at<n>the lone carrot she won."
+            "text": "Mejiro Dober smiles as she\nlooks at the<n>lone carrot she won."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Ohhh, tough luck! Looks like you<n>\npulled a blank one! Take this pack\nof<n>tissues as a consolation prize."
+            "text": "Ohhh, tough luck! Looks like you\npulled<n>a blank one! Take this pack\nof tissues as<n>a consolation prize."
         },
         {
             "name": "Monólogo",
@@ -464,19 +465,19 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Sorry. I shouldn't have even<n>\nsuggested doing this raffle."
+            "text": "Sorry. I shouldn't have even\nsuggested<n>doing this raffle."
         },
         {
             "name": "Mejiro Dober",
-            "text": "<i>Sigh.</i> Sorry for making things weird<n>\nand forcing you to walk on<n>eggshells..."
+            "text": "<i>Sigh.</i> Sorry for making things weird\nand<n>forcing you to walk on eggshells..."
         },
         {
             "name": "Monólogo",
-            "text": "As we head home, I try reassuring<n>Mejiro\nDober that she has nothing to<n>feel bad\nabout, but she remains<n>despondent."
+            "text": "As we head home, I try reassuring Mejiro<n>\nDober that she has nothing to feel bad<n>\nabout, but she remains despondent."
         },
         {
             "name": "Monólogo",
-            "text": "As we head home, I try reassuring<n>Mejiro\nDober that she has nothing to<n>feel bad\nabout, but she remains<n>despondent."
+            "text": "As we head home, I try reassuring Mejiro<n>\nDober that she has nothing to feel bad<n>\nabout, but she remains despondent."
         }
     ]
 }

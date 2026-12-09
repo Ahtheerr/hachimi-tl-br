@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Gold Ship",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship não parece ela mesma<n>hoje.",
+            "text": "Gold Ship não parece ela mesma hoje.",
             "choice_data_list": [
                 "O que foi?",
                 "O que foi?"
@@ -18,7 +19,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Aventuras Misteriosas</i>' foi<n>cancelado!\nEra meu programa<n>favorito!"
+            "text": "<i>Aventuras Misteriosas</i>' foi cancelado!<n>\nEra meu programa favorito!"
         },
         {
             "name": "Gold Ship",

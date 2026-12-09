@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto caminho pelo<n>\ncorredor, percebo Rice Shower\ncom<n>um aspecto meio sombrio."
+            "text": "Um dia, enquanto caminho pelo<n>\ncorredor, percebo Rice Shower\ncom um<n>aspecto meio sombrio."
         },
         {
             "name": "Rice Shower",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hm... Não aconteceu nada, mas...<n>\nBem, a previsão do tempo diz que\nvai<n>ter uma chuva forte amanhã."
+            "text": "Hm... Não aconteceu nada, mas...\nBem,<n>a previsão do tempo diz que\nvai ter uma<n>chuva forte amanhã."
         },
         {
             "name": "Rice Shower",
-            "text": "Eu estava planejando treinar muito<n>amanhã,\njá que tenho uma corrida<n>chegando,\nmas agora... Ah, eu não sei<n>o que fazer!",
+            "text": "Eu estava planejando treinar muito<n>amanhã,\njá que tenho uma corrida<n>chegando,\nmas agora... Ah, eu não sei o<n>que fazer!",
             "choice_data_list": [
                 "Alugue o ginásio e corra lá!",
                 "Faça alguns bonecos de sol para afastar a\nchuva!"
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não será o mesmo que correr em<n>uma pista,\nmas sugiro que ela treine<n>no ginásio para\npraticar sua<n>aceleração em tiros curtos."
+            "text": "Não será o mesmo que correr em uma<n>pista,\nmas sugiro que ela treine no<n>ginásio para\npraticar sua aceleração em<n>tiros curtos."
         },
         {
             "name": "Rice Shower",
@@ -37,23 +38,23 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mas se eu alugar para mim\nmesma,<n>isso não significa que mais\nninguém<n>poderá usar o ginásio?"
+            "text": "Mas se eu alugar para mim\nmesma, isso<n>não significa que mais\nninguém poderá<n>usar o ginásio?"
         },
         {
             "name": "Monólogo",
-            "text": "Sugiro que ela convide outras<n>Umamusume\npara treinar com ela, e<n>ela parece muito\nmais feliz com a<n>ideia depois disso."
+            "text": "Sugiro que ela convide outras<n>Umamusume\npara treinar com ela, e ela<n>parece muito\nmais feliz com a ideia<n>depois disso."
         },
         {
             "name": "Rice Shower",
-            "text": "Sim, faz sentido! Obrigada pela\nsua<n>sugestão! Ehehe, estou\nempolgada<n>para correr amanhã!"
+            "text": "Sim, faz sentido! Obrigada pela sua<n>sugestão!\nEhehe, estou empolgada para<n>correr amanhã!"
         },
         {
             "name": "Monólogo",
-            "text": "E com isso, sua sessão de\ntreino<n>ocorre sem problemas."
+            "text": "E com isso, sua sessão de\ntreino ocorre<n>sem problemas."
         },
         {
             "name": "Rice Shower",
-            "text": "É uma ótima ideia! Tenho certeza de<n>que\no céu vai limpar se fizermos<n>muitos deles."
+            "text": "É uma ótima ideia! Tenho certeza de que<n>\no céu vai limpar se fizermos muitos<n>deles."
         },
         {
             "name": "Rice Shower",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah! Mas... Não, isso não vai<n>funcionar..."
+            "text": "Ah! Mas... Não, isso não vai funcionar..."
         },
         {
             "name": "Rice Shower",
-            "text": "Se eu os fizer, eles provavelmente\nsó<n>vão trazer uma tempestade\ninteira<n>para nós em vez disso...",
+            "text": "Se eu os fizer, eles provavelmente só<n>vão trazer\numa tempestade inteira para<n>nós em vez disso...",
             "choice_data_list": [
                 "Não se preocupe. Eu farei um monte deles\ntambém.",
                 "Não se preocupe. Eu farei um monte deles\ntambém."
@@ -73,11 +74,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Sério? Que alívio! Tenho certeza de<n>que vão\nfuncionar bem se <i>você</i> fizer!<n>Eu vou fazer\nos melhores bonecos<n>de sol que eu puder!"
+            "text": "Sério? Que alívio! Tenho certeza de que<n>vão\nfuncionar bem se <i>você</i> fizer! Eu vou<n>fazer\nos melhores bonecos de sol que eu<n>puder!"
         },
         {
             "name": "Monólogo",
-            "text": "Os céus devem ter ouvido as preces<n>\nda Rice Shower, porque não há uma<n>\núnica nuvem à vista no dia seguinte."
+            "text": "Os céus devem ter ouvido as preces\nda<n>Rice Shower, porque não há uma\núnica<n>nuvem à vista no dia seguinte."
         }
     ]
 }

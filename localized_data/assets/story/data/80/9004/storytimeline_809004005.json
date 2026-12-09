@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Treinadora Kiryuin",
-            "text": "Treinador <username>! Obrigado<n>\npor me convidar para sair hoje!"
+            "text": "Treinador <username>! Obrigado\npor<n>me convidar para sair hoje!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Uma trilha? Você quer dizer na<n>\nfloresta ou algo assim? Vou lá\ncom<n>frequência para treinar."
+            "text": "Uma trilha? Você quer dizer na floresta<n>ou algo\nassim? Vou lá com frequência<n>para treinar."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -21,41 +22,41 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Estamos bem embrenhados na<n>floresta,\nnão estamos? Eu nunca<n>estive aqui ant—"
+            "text": "Estamos bem embrenhados na floresta,<n>\nnão estamos? Eu nunca estive aqui ant—"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Ah, aquela colina ali na frente é bem<n>\níngreme! Veja como o caminho faz<n>tantas\ncurvas também... Sem<n>mencionar o vento!"
+            "text": "Ah, aquela colina ali na frente é bem<n>\níngreme! Veja como o caminho faz<n>tantas\ncurvas também... Sem mencionar<n>o vento!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Eu não tinha ideia de que isso\nexistia.<n>Aposto que seria um lugar\nperfeito<n>para o treinamento..."
+            "text": "Eu não tinha ideia de que isso existia.<n>Aposto\nque seria um lugar perfeito para<n>o treinamento..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Er... Você tem usado esta área\ncomo<n>um local de treino, por acaso?",
+            "text": "Er... Você tem usado esta área\ncomo um<n>local de treino, por acaso?",
             "choice_data_list": [
                 "Não, eu acabei de encontrar—"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Obrigada por me mostrar\num lugar tão<n>valioso!"
+            "text": "Obrigada por me mostrar um lugar tão<n>valioso!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Eu estava pensando justamente em<n>\nimplementar um novo regime de<n>treino\npara a Meek, então o momento<n>é perfeito!"
+            "text": "Eu estava pensando justamente em<n>\nimplementar um novo regime de treino<n>\npara a Meek, então o momento é<n>perfeito!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Eu realmente não consigo\nte<n>agradecer o suficiente!",
+            "text": "Eu realmente não consigo\nte agradecer<n>o suficiente!",
             "choice_data_list": [
                 "R-realmente, eu não fiz—"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Não seja tão modesto! Não vou<n>\ndeixar este favor ser em vão!\nPerdoe<n>minha empolgação, mas—"
+            "text": "Não seja tão modesto! Não vou\ndeixar<n>este favor ser em vão!\nPerdoe minha<n>empolgação, mas—"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -71,15 +72,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela volta para o meu lado\nnum piscar<n>de olhos."
+            "text": "Ela volta para o meu lado num piscar de<n>olhos."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Hm... É menos escorregadio do\nque<n>eu pensei. Então talvez..."
+            "text": "Hm... É menos escorregadio do\nque eu<n>pensei. Então talvez..."
         },
         {
             "name": "Monólogo",
-            "text": "Dessa vez ela sai em uma direção<n>\ndiferente... mas o caminho está<n>bloqueado\nem vários pontos por<n>árvores caídas!",
+            "text": "Dessa vez ela sai em uma direção<n>\ndiferente... mas o caminho está<n>bloqueado\nem vários pontos por árvores<n>caídas!",
             "choice_data_list": [
                 "Cuidado!"
             ]
@@ -94,7 +95,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Eu só fiz alguns exercícios<n>\npreliminares, mas... consegui<n>confirmar\nquase tudo o que eu<n>precisava!"
+            "text": "Eu só fiz alguns exercícios\npreliminares,<n>mas... consegui confirmar\nquase tudo o<n>que eu precisava!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -102,7 +103,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Não há nada de especialmente<n>perigoso aqui,\nentão este é o lugar<n>perfeito para treinar!",
+            "text": "Não há nada de especialmente perigoso<n>aqui,\nentão este é o lugar perfeito para<n>treinar!",
             "choice_data_list": [
                 "Você é tão atlética!"
             ]
@@ -121,7 +122,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Claro que estou longe de ser uma<n>atleta\nprofissional. E não sou páreo<n>para uma\nUmamusume quando se<n>trata de corrida."
+            "text": "Claro que estou longe de ser uma atleta<n>\nprofissional. E não sou páreo para uma<n>\nUmamusume quando se trata de corrida."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -132,7 +133,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "N-não mesmo... Ainda sou\napenas<n>uma novata, de verdade..."
+            "text": "N-não mesmo... Ainda sou apenas\numa<n>novata, de verdade..."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -140,11 +141,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Prometo que não vou te decepcionar.<n>Vou\ncontinuar me esforçando de<n>agora em diante!"
+            "text": "Prometo que não vou te decepcionar.<n>Vou\ncontinuar me esforçando de agora<n>em diante!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Enfim, obrigada por me mostrar este<n>\nlugar! Assim que chegar em casa,<n>vou\ntrabalhar naquele regime de<n>treino!"
+            "text": "Enfim, obrigada por me mostrar este<n>\nlugar! Assim que chegar em casa, vou<n>\ntrabalhar naquele regime de treino!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -152,7 +153,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, a Treinadora Kiryuin<n>\ncompartilha seu novo regime de<n>treino\nespecial comigo, exatamente<n>como prometido."
+            "text": "No dia seguinte, a Treinadora Kiryuin<n>\ncompartilha seu novo regime de treino<n>\nespecial comigo, exatamente como<n>prometido."
         }
     ]
 }

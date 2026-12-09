@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Assim que entro no espaço de VR,<n>passo\npor uma aluna com lágrimas<n>nos olhos.",
+            "text": "Assim que entro no espaço de VR, passo<n>\npor uma aluna com lágrimas nos olhos.",
             "choice_data_list": [
                 "Ei, o que aconteceu?",
                 "Ei, o que aconteceu?"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Monologue",
-            "text": "Ela sai correndo antes que eu<n>consiga\nperguntar mais alguma coisa.<n>Vou até Byerley\nTurk para descobrir o<n>que está acontecendo."
+            "text": "Ela sai correndo antes que eu consiga<n>\nperguntar mais alguma coisa. Vou até<n>Byerley\nTurk para descobrir o que está<n>acontecendo."
         },
         {
             "name": "Byerley Turk",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Byerley Turk",
-            "text": "...Ela escolheu recuar. Se meu\nmétodo<n>de treino não serve para\nela, não<n>tenho motivo para forçá-la.",
+            "text": "...Ela escolheu recuar. Se meu\nmétodo<n>de treino não serve para\nela, não tenho<n>motivo para forçá-la.",
             "choice_data_list": [
                 "Você não pode desistir!",
                 "Você é durona."
@@ -41,11 +42,11 @@
         },
         {
             "name": "Byerley Turk",
-            "text": "Hmph. Está tentando motivar uma<n>IA?\nSua ingenuidade está bem<n>evidente."
+            "text": "Hmph. Está tentando motivar uma IA?<n>\nSua ingenuidade está bem evidente."
         },
         {
             "name": "Byerley Turk",
-            "text": "Nem preciso dizer que não desisti.<n>Uma\ncorredora deve sempre se<n>manter\nforte e encarar suas<n>fraquezas."
+            "text": "Nem preciso dizer que não desisti.\nUma<n>corredora deve sempre se\nmanter forte e<n>encarar suas fraquezas."
         },
         {
             "name": "Monologue",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Byerley Turk",
-            "text": "Você deixaria algo tão insignificante te<n>\nabalar? Essa fraqueza não combina<n>com alguém\nque deveria orientar<n>alunas promissoras."
+            "text": "Você deixaria algo tão insignificante te<n>abalar?\nEssa fraqueza não combina com<n>alguém\nque deveria orientar alunas<n>promissoras."
         },
         {
             "name": "Monologue",
-            "text": "Na verdade, isso só reforçou minha<n>\nopinião de que ela deveria ir atrás da<n>\naluna. Percebendo minhas dúvidas,<n>\nByerley Turk abre um sorriso."
+            "text": "Na verdade, isso só reforçou minha<n>opinião de\nque ela deveria ir atrás da<n>aluna. Percebendo\nminhas dúvidas,<n>Byerley Turk abre um sorriso."
         },
         {
             "name": "Byerley Turk",
@@ -73,21 +74,21 @@
         },
         {
             "name": "Byerley Turk",
-            "text": "Lembre-se de que não sou a única\nIA<n>de suporte. Você pode encontrar\numa<n>mentora mais adequada para ela.",
+            "text": "Lembre-se de que não sou a única\nIA de<n>suporte. Você pode encontrar\numa<n>mentora mais adequada para ela.",
             "choice_data_list": [
                 "É verdade... Certo, deixa comigo!"
             ]
         },
         {
             "name": "Byerley Turk",
-            "text": "Bem, então não tenho mais nada a<n>\nfazer. Se houver alunas em busca\nde<n>força, serão muito bem-vindas!",
+            "text": "Bem, então não tenho mais nada a\nfazer.<n>Se houver alunas em busca\nde força,<n>serão muito bem-vindas!",
             "choice_data_list": [
                 "Já está toda animada?"
             ]
         },
         {
             "name": "Byerley Turk",
-            "text": "É claro. Meu único desejo é<n>\nfortalecer o maior número possível\nde<n>corredoras, e o quanto antes."
+            "text": "É claro. Meu único desejo é\nfortalecer o<n>maior número possível\nde corredoras, e<n>o quanto antes."
         }
     ]
 }

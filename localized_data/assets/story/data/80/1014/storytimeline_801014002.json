@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou de folga hoje e, enquanto<n>\nprocuro um lugar para sentar\ne comer<n>no início da tarde..."
+            "text": "Estou de folga hoje e, enquanto procuro<n>um\nlugar para sentar e comer no início<n>da tarde..."
         },
         {
             "name": "Monólogo",
-            "text": "Noto um caderno de aparência<n>\ncuriosa embaixo de um dos assentos."
+            "text": "Noto um caderno de aparência\ncuriosa<n>embaixo de um dos assentos."
         },
         {
             "name": "El Condor Pasa",
@@ -14,15 +15,15 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Graças a Dios! ¡Estive\nprocurando<n>por toda parte!"
+            "text": "¡Graças a Dios! ¡Estive\nprocurando por<n>toda parte!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Então esteve aqui o tempo todo, huh?<n>\nDevo ter deixado cair enquanto comia<n>meu\nsanduíche super ultra picante<n>mais cedo..."
+            "text": "Então esteve aqui o tempo todo, huh?<n>\nDevo ter deixado cair enquanto comia<n>meu\nsanduíche super ultra picante mais<n>cedo..."
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Bueno! ¡Muchas gracias por<n>pegá-lo!\n¡Não consigo te agradecer o<n>suficiente,\nnão importa quantos<n>idiomas eu use!",
+            "text": "¡Bueno! ¡Muchas gracias por pegá-lo!<n>\n¡Não consigo te agradecer o suficiente,<n>\nnão importa quantos idiomas eu use!",
             "choice_data_list": [
                 "Esse caderno deve ser muito importante para\nvocê.",
                 "Esse caderno deve ser muito importante para\nvocê."
@@ -30,11 +31,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Sí! Quando meu papai era um<n>luchador,\nele costumava escrever<n>novos\ngolpes em um caderno como<n>este!"
+            "text": "¡Sí! Quando meu papai era um\nluchador,<n>ele costumava escrever novos\ngolpes em<n>um caderno como este!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Em outras palavras, esse caderno<n>está\ncheio com todos os truques que<n>descobri\npara correr e outras<n>informações especiais—"
+            "text": "Em outras palavras, esse caderno está<n>cheio\ncom todos os truques que<n>descobri para\ncorrer e outras<n>informações especiais—"
         },
         {
             "name": "El Condor Pasa",
@@ -42,7 +43,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Eu recomendo o \"Programa de<n>Treino\nde Força Estilo El\" ou \"Dicas<n>para Correr\nem Dias Ensolarados\"!<n>Qual será?!",
+            "text": "¡Eu recomendo o \"Programa de Treino<n>\nde Força Estilo El\" ou \"Dicas para Correr<n>\nem Dias Ensolarados\"! Qual será?!",
             "choice_data_list": [
                 "O Programa de Treino de Força Estilo El.",
                 "Dicas para Correr em Dias Ensolarados."
@@ -50,11 +51,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Vooooocê quem manda!<n>¡Considere-se\ngarantido para<n>explodir com força!"
+            "text": "¡Vooooocê quem manda! ¡Considere-se<n>\ngarantido para explodir com força!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Agora me empreste seus ouvidos!<n>\n¡Isto é assunto confidencial, sabe!"
+            "text": "¡Agora me empreste seus ouvidos!\n¡Isto<n>é assunto confidencial, sabe!"
         },
         {
             "name": "El Condor Pasa",
@@ -66,7 +67,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Agora me empreste seus ouvidos!<n>\n¡Isto é assunto confidencial, sabe!"
+            "text": "¡Agora me empreste seus ouvidos!\n¡Isto<n>é assunto confidencial, sabe!"
         },
         {
             "name": "El Condor Pasa",

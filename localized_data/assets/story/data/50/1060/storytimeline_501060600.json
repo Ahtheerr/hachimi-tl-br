@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Aaarg, o que é que eu tô falando?<n>\nQual é, Nature! Não zica as coisas!",
+            "text": "Aaarg, o que é que eu tô falando?\nQual<n>é, Nature! Não zica as coisas!",
             "choice_data_list": [
                 "Você consegue!",
                 "Você consegue!"
@@ -18,11 +19,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Não piora as coisas! Só tô\nme<n>sentindo bem, é só isso..."
+            "text": "Não piora as coisas! Só tô\nme sentindo<n>bem, é só isso..."
         },
         {
             "name": "Nice Nature",
-            "text": "Mas não cria muitas expectativas.\nÉ<n>só que... Se for bem, foi bem!"
+            "text": "Mas não cria muitas expectativas.\nÉ só<n>que... Se for bem, foi bem!"
         }
     ]
 }

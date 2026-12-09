@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Maruzensky",
-            "text": "Essa torcida é incrível... Quando\né<n>você correndo, a multidão\nsoa<n>completamente diferente."
+            "text": "Essa torcida é incrível... Quando\né você<n>correndo, a multidão\nsoa<n>completamente diferente."
         },
         {
             "name": "Maruzensky",
-            "text": "Parece que as esperanças e sonhos<n>\nde todo mundo estão aqui hoje.<n>Agora\nentendi... <i>É disso</i> que se trata o<n>Derby!",
+            "text": "Parece que as esperanças e sonhos de<n>\ntodo mundo estão aqui hoje. Agora<n>\nentendi... <i>É disso</i> que se trata o Derby!",
             "color_text_info_list": [
                 "Derby"
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Aqui, na maior corrida do Japão,\nvou<n>mostrar a todo mundo minha\nrapidez<n>de pirar o cabeção!",
+            "text": "Aqui, na maior corrida do Japão, vou<n>mostrar a\ntodo mundo minha rapidez de<n>pirar o cabeção!",
             "choice_data_list": [
                 "Divirta-se lá fora!",
                 "Divirta-se lá fora!"
@@ -41,7 +42,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Você sabe que vou! Torça\nbem alto<n>por mim, tá?"
+            "text": "Você sabe que vou! Torça bem alto por<n>mim, tá?"
         }
     ]
 }

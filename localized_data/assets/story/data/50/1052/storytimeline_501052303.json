@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
-            "text": "Minha nossa! Eu consegui!\nEu fiquei<n>em primeiro lugar!"
+            "text": "Minha nossa! Eu consegui!\nEu fiquei em<n>primeiro lugar!"
         },
         {
             "name": "Haru Urara",
-            "text": "Pela primeira vez não tinha ninguém<n>\nna minha frente! Eu finalmente\ntô no<n>círculo de vencedores!",
+            "text": "Pela primeira vez não tinha ninguém\nna<n>minha frente! Eu finalmente\ntô no círculo<n>de vencedores!",
             "choice_data_list": [
                 "Mandou bem, Urara!",
                 "Mandou bem, Urara!"
@@ -25,11 +26,11 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Muito mais incrível do que eu<n>esperava!\nEu quero ficar em primeiro<n>de novo!"
+            "text": "Muito mais incrível do que eu esperava!<n>\nEu quero ficar em primeiro de novo!"
         },
         {
             "name": "Haru Urara",
-            "text": "Ei, me inscreve num montão de<n>corridas!\nEu vou me esforçar ainda<n>mais!"
+            "text": "Ei, me inscreve num montão de\ncorridas!<n>Eu vou me esforçar ainda mais!"
         },
         {
             "name": "Monólogo",
@@ -37,9 +38,9 @@
         },
         {
             "name": "Monólogo",
-            "text": "E já que ela está nisso, tenho<n>certeza\nque ela também vai encontrar<n>uma nova\ncorrida que ela realmente<n>queira buscar.",
+            "text": "E já que ela está nisso, tenho certeza<n>\nque ela também vai encontrar uma nova<n>\ncorrida que ela realmente queira buscar.",
             "choice_data_list": [
-                "Beleza, então é bom você\ncorrer como o vento!"
+                "Beleza, então é bom você correr como o vento!"
             ]
         },
         {
@@ -60,11 +61,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sigo a linha de visão da Haru Urara e<n>\nvejo os seus amigos apoiadores do<n>\ndistrito comercial todos agrupados."
+            "text": "Sigo a linha de visão da Haru Urara\ne<n>vejo os seus amigos apoiadores do<n>\ndistrito comercial todos agrupados."
         },
         {
             "name": "Lojista Energético",
-            "text": "A Urara tá aqui! Beleza, pessoal...<n><I>agora!</I>"
+            "text": "A Urara tá aqui! Beleza, pessoal... <I>agora!</I>"
         },
         {
             "name": "Lojistas",
@@ -76,15 +77,15 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Uau! Vocês fizeram uma faixa pra<n>mim?!"
+            "text": "Uau! Vocês fizeram uma faixa pra mim?!"
         },
         {
             "name": "Monólogo",
-            "text": "Os lojistas seguram uma faixa que<n>\ndiz \"Parabéns pela sua estreia,<n>Urara!\""
+            "text": "Os lojistas seguram uma faixa que diz<n>\n\"Parabéns pela sua estreia, Urara!\""
         },
         {
             "name": "Lojista Gentil",
-            "text": "Eu fiquei tão animada vendo\nvocê<n>correr tão rápido na pista!"
+            "text": "Eu fiquei tão animada vendo\nvocê correr<n>tão rápido na pista!"
         },
         {
             "name": "Lojista Feliz",
@@ -92,18 +93,18 @@
         },
         {
             "name": "Haru Urara",
-            "text": "Aww, obrigada! Eu vou dar tudo de<n>mim!"
+            "text": "Aww, obrigada! Eu vou dar tudo de mim!"
         },
         {
             "name": "Lojistas",
             "text": "Isso aí! Você consegue!"
         },
         {
-            "text": "Ela acabou de estrear, mas já parece<n>que\nestão dando um festival para ela.<n>Parece que\nos lojistas realmente<n>amam a Haru Urara."
+            "text": "Ela acabou de estrear, mas já parece<n>que\nestão dando um festival para ela.<n>Parece que\nos lojistas realmente amam a<n>Haru Urara."
         },
         {
             "name": "Monólogo",
-            "text": "Já que eles estão esperando grandes<n>\ncoisas da Haru Urara, prometo<n>treiná-la bem!"
+            "text": "Já que eles estão esperando grandes<n>coisas\nda Haru Urara, prometo treiná-la<n>bem!"
         }
     ]
 }

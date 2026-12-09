@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É a terceira rodada da pré-temporada<n>\nda Unity Cup! Haru Urara está cheia<n>\nde confiança na sala de espera."
+            "text": "É a terceira rodada da pré-temporada<n>\nda Unity Cup! Haru Urara está cheia\nde<n>confiança na sala de espera."
         },
         {
             "name": "Haru Urara",
-            "text": "É, eu sei que a gente vai ganhar<n>hoje!",
+            "text": "É, eu sei que a gente vai ganhar hoje!",
             "choice_data_list": [
                 "Você parece tão certa disso."
             ],

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "<i>Suspiro...</i> Isso está me deixando<n>louca.\nNão importa quantas vezes eu<n>amarre,\nnão consigo deixar meu<n>cabelo certo.",
+            "text": "<i>Suspiro...</i> Isso está me deixando louca.<n>\nNão importa quantas vezes eu amarre,<n>\nnão consigo deixar meu cabelo certo.",
             "choice_data_list": [
                 "...Tem algo errado com ele?",
                 "...Tem algo errado com ele?"
@@ -18,11 +19,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Argh! Não consigo me concentrar<n>\nassim! Volto quando consertar isso!"
+            "text": "Argh! Não consigo me concentrar\nassim!<n>Volto quando consertar isso!"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Daiwa Scarlet não<n>\nconsegue se concentrar quando\no<n>cabelo dela não está perfeito."
+            "text": "Parece que Daiwa Scarlet não\nconsegue<n>se concentrar quando\no cabelo dela não<n>está perfeito."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Quero ensinar Twin Turbo a vencer. E,<n>pra isso, vou precisar convencê-la de<n>algum jeito a se tornar minha aluna.",
+            "text": "Quero ensinar Twin Turbo a vencer. E,<n>pra isso, vou precisar\nconvencê-la de<n>algum jeito a se tornar minha aluna.",
             "choice_data_list": [
                 "Já pensou em receber um\npouco de treinamento?",
                 "Já pensou em receber um\npouco de treinamento?"
@@ -10,11 +11,11 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Treinamento? Nem pensar! A Turbo<n>odeia quando ficam dizendo o que ela<n>tem que fazer!"
+            "text": "Treinamento? Nem pensar! A Turbo<n>odeia\nquando ficam dizendo o que ela<n>tem que fazer!"
         },
         {
             "name": "Nice Nature",
-            "text": "Ah, que pena. Com um talento como o<n>seu, você poderia vencer a Teio se<n>recebesse só um pouquinho de<n>orientação."
+            "text": "Ah, que pena. Com um talento como o<n>seu, você poderia\nvencer a Teio se<n>recebesse só um pouquinho de<n>orientação."
         },
         {
             "name": "Twin Turbo",
@@ -29,13 +30,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Graças àquela observação na hora<n>certa, consigo formar uma parceria<n>com Twin Turbo."
+            "text": "Graças àquela observação na hora<n>certa,\nconsigo formar uma parceria com<n>Twin Turbo."
         },
         {
             "name": "Twin Turbo",
-            "text": "Então, o que é esse tal de<n>treinamento, afinal?",
+            "text": "Então, o que é esse tal de treinamento,<n>afinal?",
             "choice_data_list": [
-                "Primeiro, vamos descobrir\nseu estilo de corrida."
+                "Primeiro, vamos descobrir seu estilo de corrida."
             ]
         },
         {
@@ -44,15 +45,15 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Existem quatro estilos: Fugitiva,<n>perseguidora, Avançante e<n>Atropeladora. Vamos descobrir qual<n>combina mais com você."
+            "text": "Existem quatro estilos: Fugitiva,<n>perseguidora, Avançante e<n>\nAtropeladora. Vamos descobrir qual<n>combina mais com você."
         },
         {
             "name": "Nice Nature",
-            "text": "Primeiro, perseguidora e avançante.<n>São os estilos intermediários, então<n>vamos testar esses dois. Vamos lá,<n>Turbo!"
+            "text": "Primeiro, perseguidora e avançante. São<n>os estilos\nintermediários, então vamos<n>testar esses dois. Vamos lá, Turbo!"
         },
         {
             "name": "Nice Nature",
-            "text": "Turbo, fique numa posição logo à<n>minha frente ou logo atrás de mim.<n>Tanto faz!"
+            "text": "Turbo, fique numa posição logo à minha<n>\nfrente ou logo atrás de mim. Tanto faz!"
         },
         {
             "name": "Twin Turbo",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "(A Nature tá me deixando nervosa...<n>Parece que vou esbarrar nela se ficar<n>tão perto... Hngh...)"
+            "text": "(A Nature tá me deixando nervosa...<n>Parece que\nvou esbarrar nela se ficar tão<n>perto... Hngh...)"
         },
         {
             "name": "Twin Turbo",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Esse exercício exige um pouco de<n>controle, mas parece que Twin Turbo<n>tem muita dificuldade em se segurar."
+            "text": "Esse exercício exige um pouco de<n>controle, mas parece\nque Twin Turbo<n>tem muita dificuldade em se segurar."
         },
         {
             "name": "Nice Nature",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "A grande Turbo não para por<n>ninguém! Heh heh!"
+            "text": "A grande Turbo não para por ninguém!<n>Heh heh!"
         },
         {
             "name": "Nice Nature",
@@ -96,31 +97,31 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela finge ser durona pra esconder o<n>medo. Também percebi isso na<n>corrida de treino. Ela parecia<n>desconfortável correndo perto das<n>outras, então os estilos de<n>perseguidora e arrancada tardia não<n>vão funcionar pra ela."
+            "text": "Ela finge ser durona pra esconder o<n>medo. Também percebi\nisso na corrida<n>de treino. Ela parecia desconfortável<n>\ncorrendo perto das outras, então os<n>estilos de\nperseguidora e arrancada<n>tardia não vão funcionar pra ela."
         },
         {
             "name": "Twin Turbo",
-            "text": "Eu não tô com medo. Só não gosto<n>disso. Tá bom, então vou tentar ser<n>esmagadora.",
+            "text": "Eu não tô com medo. Só não gosto<n>disso.\nTá bom, então vou tentar ser<n>esmagadora.",
             "choice_data_list": [
-                "Você quer dizer \"atropeladora\"?\nMesmo assim...",
-                "Você quer dizer \"atropeladora\"?\nMesmo assim..."
+                "Você quer dizer \"atropeladora\"? Mesmo assim...",
+                "Você quer dizer \"atropeladora\"? Mesmo assim..."
             ]
         },
         {
             "name": "Nice Nature",
             "text": "Você acha que não vai dar certo?",
             "choice_data_list": [
-                "Ela simplesmente não\ntem velocidade pra isso.",
-                "Ela simplesmente não\ntem velocidade pra isso."
+                "Ela simplesmente não tem velocidade pra isso.",
+                "Ela simplesmente não tem velocidade pra isso."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Também percebi isso durante a<n>corrida de treino. Em termos de<n>tempos por volta, não teve nenhum<n>trecho de três furlongs que fosse<n>excepcionalmente rápido."
+            "text": "Também percebi isso durante a corrida<n>de treino. Em\ntermos de tempos por<n>volta, não teve nenhum trecho\nde três<n>furlongs que fosse excepcionalmente<n>rápido."
         },
         {
             "name": "Monólogo",
-            "text": "Perseguidora, avançante e<n>atropeladora estão fora de cogitação.<n>Só resta uma opção..."
+            "text": "Perseguidora, avançante e atropeladora<n>estão\nfora de cogitação. Só resta uma<n>opção..."
         },
         {
             "name": "Twin Turbo",
@@ -136,7 +137,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ser fugitiva é a única opção dela,<n>mas, não importa quantas vezes<n>tente, ela perde o controle. Se não<n>consegue se segurar, vai precisar de<n>mais resistência."
+            "text": "Ser fugitiva é a única opção dela, mas,<n>não importa\nquantas vezes tente, ela<n>perde o controle. Se não\nconsegue se<n>segurar, vai precisar de mais resistência."
         },
         {
             "name": "Twin Turbo",
@@ -155,7 +156,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Com licença. Você parou o<n>treinamento pra fazer exatamente o<n>quê?"
+            "text": "Com licença. Você parou o treinamento<n>pra fazer exatamente o quê?"
         },
         {
             "name": "Twin Turbo",
@@ -170,26 +171,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "É preciso praticar com regularidade<n>pra melhorar a resistência, mas Twin<n>Turbo já desistiu."
+            "text": "É preciso praticar com regularidade pra<n>melhorar\na resistência, mas Twin Turbo<n>já desistiu."
         },
         {
             "name": "Nice Nature",
-            "text": "Ahaha, não fica tão desanimado,<n>Treinador. Você sabia onde tava se<n>metendo."
+            "text": "Ahaha, não fica tão desanimado,<n>Treinador.\nVocê sabia onde tava se<n>metendo."
         },
         {
             "name": "Nice Nature",
-            "text": "Sabe, é meio como fazer uma criança<n>comer legumes. Tem que cortar tudo<n>em pedacinhos pra ela nem perceber.",
+            "text": "Sabe, é meio como fazer uma criança<n>comer legumes. Tem\nque cortar tudo em<n>pedacinhos pra ela nem perceber.",
             "choice_data_list": [
                 "Espera... Cadê a Turbo?"
             ]
         },
         {
             "name": "Nice Nature",
-            "text": "Hã? Ah, ela tá... ali, na pista. Pode até<n>odiar treinar, mas também não<n>consegue ficar parada por muito<n>tempo."
+            "text": "Hã? Ah, ela tá... ali, na pista. Pode até<n>odiar treinar, mas\ntambém não consegue<n>ficar parada por muito tempo."
         },
         {
             "name": "Twin Turbo",
-            "text": "<i>Uff, uff... Gasp... Wheeze...</i> Não<n>consigo mais correr... Ugh..."
+            "text": "<i>Uff, uff... Gasp... Wheeze...</i> Não consigo<n>mais correr... Ugh..."
         },
         {
             "name": "Twin Turbo",
@@ -200,7 +201,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tem algo diferente nela quando corre<n>por conta própria. Mesmo dizendo<n>que é horrível, ela não dá sinal de que<n>vai parar. Na verdade..."
+            "text": "Tem algo diferente nela quando corre<n>por conta própria. Mesmo\ndizendo que<n>é horrível, ela não dá sinal de que vai<n>parar. Na verdade..."
         },
         {
             "name": "Twin Turbo",
@@ -208,23 +209,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela tá se divertindo ao<n>levar o próprio limite cada vez mais<n>longe. Continua, persistindo..."
+            "text": "Parece que ela tá se divertindo ao levar<n>o próprio\nlimite cada vez mais longe.<n>Continua, persistindo..."
         },
         {
             "name": "Nice Nature",
-            "text": "Ah, então ela é do tipo que não<n>escuta o que mandam, mas dá tudo<n>de si quando faz as coisas do jeito<n>dela."
+            "text": "Ah, então ela é do tipo que não escuta<n>o que mandam,\nmas dá tudo de si<n>quando faz as coisas do jeito dela."
         },
         {
             "name": "Nice Nature",
-            "text": "Você viu com seus próprios olhos,<n>lembra? Quando ela tava editando<n>vídeos. Ela entra nessa mesma vibe."
+            "text": "Você viu com seus próprios olhos,<n>lembra? Quando\nela tava editando<n>vídeos. Ela entra nessa mesma vibe."
         },
         {
             "name": "Monólogo",
-            "text": "Vejo um brilho de esperança na<n>corrida dela. Se ela não odeia correr<n>em si, então..."
+            "text": "Vejo um brilho de esperança na corrida<n>\ndela. Se ela não odeia correr em si,<n>então..."
         },
         {
             "name": "Twin Turbo",
-            "text": "Então, Treinador, sobre o que você<n>queria falar? Se for sobre<n>treinamento, não tô interessada!",
+            "text": "Então, Treinador, sobre o que você<n>queria falar?\nSe for sobre treinamento,<n>não tô interessada!",
             "choice_data_list": [
                 "Vamos fazer uma viagem juntos. Nós três."
             ]
@@ -235,11 +236,11 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Uma viagem?! Ebaaa, vamos! Eu<n>adoro sair pra brincar!"
+            "text": "Uma viagem?! Ebaaa, vamos! Eu adoro<n>sair pra brincar!"
         },
         {
             "name": "Monólogo",
-            "text": "Então vou planejar um acampamento<n>de treinamento disfarçado de férias.<n>Vamos ver se consigo fazer ela<n>comer os legumes."
+            "text": "Então vou planejar um acampamento de<n>treinamento disfarçado\nde férias. Vamos<n>ver se consigo fazer ela comer os<n>legumes."
         }
     ]
 }

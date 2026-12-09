@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Uau... Eu dei uma espiadinha lá<n>\ndentro, e tem <i>taaantos</i> repórteres!"
+            "text": "Uau... Eu dei uma espiadinha lá\ndentro,<n>e tem <i>taaantos</i> repórteres!"
         },
         {
             "name": "Special Week",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "É a primeira coletiva de imprensa<n>dela,\nentão é natural que esteja<n>tensa."
+            "text": "É a primeira coletiva de imprensa\ndela,<n>então é natural que esteja tensa."
         },
         {
             "name": "Monólogo",
-            "text": "Decido sugerir algo para\najudá-la a<n>se acalmar.",
+            "text": "Decido sugerir algo para ajudá-la a se<n>acalmar.",
             "choice_data_list": [
                 "A gente pode ir comer o que\nvocê quiser quando isso acabar!",
                 "A gente pode ir comer o que\nvocê quiser quando isso acabar!"
@@ -38,7 +39,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Treinador... Meus ouvidos não\nestão<n>me enganando, né?!",
+            "text": "Treinador... Meus ouvidos não\nestão me<n>enganando, né?!",
             "choice_data_list": [
                 "Claro que não!",
                 "Claro que não!"
@@ -46,11 +47,11 @@
         },
         {
             "name": "Special Week",
-            "text": "E por qualquer coisa, você quer<n>\ndizer... <i>qualquer coisa,</i> certo?"
+            "text": "E por qualquer coisa, você quer\ndizer...<n><i>qualquer coisa,</i> certo?"
         },
         {
             "name": "Special Week",
-            "text": "Até o Combo Montanha Monstruosa<n>\nde Carne com Overdose de Cenoura<n>\ndaquele restaurante de ramen perto<n>\nda academia que todo mundo vai?",
+            "text": "Até o Combo Montanha Monstruosa\nde<n>Carne com Overdose de Cenoura<n>\ndaquele restaurante de ramen perto\nda<n>academia que todo mundo vai?",
             "choice_data_list": [
                 "S-sim!",
                 "S-sim!"
@@ -58,7 +59,7 @@
         },
         {
             "name": "Special Week",
-            "text": "E... a gente pode passar na<n>lanchonete\ndepois pra eu pegar um<n>Parfait Torre de\nCenoura Ultra Mega<n>Max Supremo?!",
+            "text": "E... a gente pode passar na lanchonete<n>\ndepois pra eu pegar um Parfait Torre\nde<n>Cenoura Ultra Mega Max Supremo?!",
             "choice_data_list": [
                 "...Claro!",
                 "...Claro!"
@@ -72,7 +73,7 @@
             "name": "Special Week",
             "text": "Eu consigo. Coletiva de imprensa,<n>\ntapete vermelho — pode vir!",
             "choice_data_list": [
-                "Q-que bom ouvir isso! (O olhar dela\nmudou completamente agora.)"
+                "Q-que bom ouvir isso! (O olhar\ndela mudou completamente agora.)"
             ]
         },
         {
@@ -85,7 +86,7 @@
         },
         {
             "name": "Special Week",
-            "text": "É melhor prestar muita\natenção na<n>coletiva, viu!",
+            "text": "É melhor prestar muita atenção na<n>coletiva, viu!",
             "choice_data_list": [
                 "Spe?"
             ]
@@ -100,7 +101,7 @@
         },
         {
             "name": "Repórter B",
-            "text": "O Derby Japonês está chegando!<n>\nConte-nos como você está se<n>\nsentindo, Special Week. Quais são<n>suas\nmotivações para participar<n>desta corrida?"
+            "text": "O Derby Japonês está chegando!<n>\nConte-nos como você está se sentindo,<n>\nSpecial Week. Quais são suas<n>motivações\npara participar desta<n>corrida?"
         },
         {
             "name": "Special Week",
@@ -108,15 +109,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Meu sonho é me tornar a melhor<n>\nUmamusume de todo o Japão. E é<n>\npor isso que decidi correr no Derby."
+            "text": "Meu sonho é me tornar a melhor<n>\nUmamusume de todo o Japão. E é\npor<n>isso que decidi correr no Derby."
         },
         {
             "name": "Special Week",
-            "text": "Quero ficar mais forte e vencer o<n>\nDerby pra mostrar pras minhas duas<n>\nmães o quanto me tornei capaz."
+            "text": "Quero ficar mais forte e vencer o\nDerby<n>pra mostrar pras minhas duas\nmães o<n>quanto me tornei capaz."
         },
         {
             "name": "Special Week",
-            "text": "...Eu tenho mais um\nmotivo pra querer<n>vencer."
+            "text": "...Eu tenho mais um motivo pra querer<n>vencer."
         },
         {
             "name": "Repórter B",
@@ -124,11 +125,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Estou aqui hoje graças a algumas<n>\npessoas que significam muito pra<n>mim."
+            "text": "Estou aqui hoje graças a algumas<n>\npessoas que significam muito pra mim."
         },
         {
             "name": "Special Week",
-            "text": "Minha mãe que me deu à luz,\nminha<n>mãe que me criou, e..."
+            "text": "Minha mãe que me deu à luz,\nminha mãe<n>que me criou, e..."
         },
         {
             "name": "Special Week",
@@ -139,7 +140,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Quero deixar minhas mães<n>orgulhosas\nsendo a melhor do Japão!<n>E quero tornar\nmeu treinador um<n>treinador do Derby!"
+            "text": "Quero deixar minhas mães orgulhosas<n>\nsendo a melhor do Japão! E quero<n>tornar\nmeu treinador um treinador do<n>Derby!"
         },
         {
             "name": "Special Week",
@@ -147,7 +148,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A sala explode em aplausos e\nvivas,<n>e Special Week olha pra mim\ncom um<n>enorme sorriso no rosto."
+            "text": "A sala explode em aplausos e\nvivas, e<n>Special Week olha pra mim\ncom um<n>enorme sorriso no rosto."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,30 +7,30 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh dear, I just can't get one in. It<n>\nmust be how I'm snapping my wrist."
+            "text": "Oh dear, I just can't get one in. It\nmust<n>be how I'm snapping my wrist."
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh... I'm sorry, Trainer. Is it\ntime for<n>our training session?",
+            "text": "Oh... I'm sorry, Trainer. Is it\ntime for our<n>training session?",
             "choice_data_list": [
                 "What were you up to?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Practicing free throws. I'll be\ntaking<n>part in a basketball game\nwith my<n>classmates soon."
+            "text": "Practicing free throws. I'll be taking part<n>in\na basketball game with my classmates<n>soon."
         },
         {
             "name": "Grass Wonder",
-            "text": "And no matter the contest,\nlosing is<n>not an option for me."
+            "text": "And no matter the contest,\nlosing is not<n>an option for me."
         },
         {
             "name": "Grass Wonder",
-            "text": "So I'm sorry, but I do have five<n>\nminutes until training, correct?"
+            "text": "So I'm sorry, but I do have five\nminutes<n>until training, correct?"
         },
         {
             "name": "Monólogo",
-            "text": "She's not wrong, so I wait as she<n>\nspends those last five minutes<n>practicing\nfuriously. By the end of our<n>actual\ntraining, she's completely<n>wiped."
+            "text": "She's not wrong, so I wait as she spends<n>those\nlast five minutes practicing<n>furiously. By the end\nof our actual<n>training, she's completely wiped."
         }
     ]
 }

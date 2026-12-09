@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -9,15 +10,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Viemos juntos ao santuário\npara<n>rezar por seu sucesso."
+            "text": "Viemos juntos ao santuário\npara rezar<n>por seu sucesso."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Parece que os instrutores já<n>chegaram."
+            "text": "Parece que os instrutores já chegaram."
         },
         {
             "name": "Instrutor A da Academia Tracen",
-            "text": "Ora, Rudolf! Veio fazer\na visita de<n>Ano-Novo?"
+            "text": "Ora, Rudolf! Veio fazer a visita de<n>Ano-Novo?"
         },
         {
             "name": "Symboli Rudolf",
@@ -25,19 +26,19 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Pretendo voltar mais tarde com o<n>\nrestante do conselho estudantil, mas<n>\npensei em fazer uma visita informal<n>\nprimeiro. Espero que não se<n>importem."
+            "text": "Pretendo voltar mais tarde com o<n>\nrestante do conselho estudantil, mas<n>\npensei em fazer uma visita informal<n>\nprimeiro. Espero que não se importem."
         },
         {
             "name": "Instrutor B da Academia Tracen",
-            "text": "De forma alguma. Imagino que vá<n>\nrezar pelo sucesso nas suas<n>corridas?"
+            "text": "De forma alguma. Imagino que vá\nrezar<n>pelo sucesso nas suas corridas?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Claro. Embora, considerando minha<n>\nposição, também seja apropriado<n>\nrezar pelo sucesso da academia."
+            "text": "Claro. Embora, considerando minha<n>\nposição, também seja apropriado\nrezar<n>pelo sucesso da academia."
         },
         {
             "name": "Instrutor C da Academia Tracen",
-            "text": "Você está sempre no modo<n>presidente,\nnão é? É por isso que<n>todos as alunas\ndizem que podem<n>contar com você!"
+            "text": "Você está sempre no modo presidente,<n>\nnão é? É por isso que todos as alunas<n>\ndizem que podem contar com você!"
         },
         {
             "name": "Symboli Rudolf",
@@ -45,11 +46,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por um instante, uma sombra\npassa<n>pelo rosto de Rudolf, mas\ndesaparece<n>tão rápido quanto surgiu."
+            "text": "Por um instante, uma sombra\npassa pelo<n>rosto de Rudolf, mas\ndesaparece tão<n>rápido quanto surgiu."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "...Curioso... Meus pais vivem dizendo<n>que\neu nunca dou <i>conta</i> de avisar<n>como estou."
+            "text": "...Curioso... Meus pais vivem dizendo<n>que\neu nunca dou <i>conta</i> de avisar como<n>estou."
         },
         {
             "name": "Instrutor A da Academia Tracen",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Nem te \"conto\"? M-minha\nnossa,<n>essa foi boa... Ahahaha!"
+            "text": "Nem te \"conto\"? M-minha\nnossa, essa<n>foi boa... Ahahaha!"
         },
         {
             "name": "Monólogo",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de um tempo, os\nprofessores<n>vão embora..."
+            "text": "Depois de um tempo, os\nprofessores vão<n>embora..."
         },
         {
             "name": "Symboli Rudolf",
@@ -73,14 +74,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "...Mas Rudolf ainda\nparece ter algo<n>em mente.",
+            "text": "...Mas Rudolf ainda parece ter algo em<n>mente.",
             "choice_data_list": [
                 "O que foi?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Espero ouvir o motivo de sua<n>\nexpressão ter ficado sombria alguns<n>\nminutos atrás, mas, em vez disso..."
+            "text": "Espero ouvir o motivo de sua\nexpressão<n>ter ficado sombria alguns\nminutos atrás,<n>mas, em vez disso..."
         },
         {
             "name": "Symboli Rudolf",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Inventei uma mentira apenas\npor<n>causa de uma piada...",
+            "text": "Inventei uma mentira apenas\npor causa<n>de uma piada...",
             "choice_data_list": [
                 "...Huh?"
             ]
@@ -99,7 +100,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Aquela piada que contei foi pura<n>\ninvenção. E eu deveria saber melhor<n>\ndo que ninguém que refletir a<n>\nrealidade é a essência da comédia..."
+            "text": "Aquela piada que contei foi pura<n>invenção. E\neu deveria saber melhor do<n>que ninguém que\nrefletir a realidade é a<n>essência da comédia..."
         },
         {
             "name": "Symboli Rudolf",
@@ -110,11 +111,11 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Sim, vamos. Não temos tempo para<n>ficar\nlamentando crimes contra a<n>comédia."
+            "text": "Sim, vamos. Não temos tempo para ficar<n>\nlamentando crimes contra a comédia."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Nossa agenda está completamente<n>lotada.\nAté mesmo esta visita ao<n>santuário\nprecisou ser encaixada às<n>pressas.",
+            "text": "Nossa agenda está completamente<n>\nlotada. Até mesmo esta visita ao<n>santuário\nprecisou ser encaixada às<n>pressas.",
             "choice_data_list": [
                 "Este ano começou bem corrido, hein?",
                 "Este ano começou bem corrido, hein?"
@@ -126,19 +127,19 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Temos conhecidos para<n>cumprimentar,\nencontros de<n>Ano-Novo para comparecer,\ntrabalho<n>pendente do ano anterior...\nNossos<n>deveres são muitos e variados."
+            "text": "Temos conhecidos para cumprimentar,<n>\nencontros de Ano-Novo para<n>comparecer,\ntrabalho pendente do ano<n>anterior...\nNossos deveres são muitos e<n>variados."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Então, já que temos tão pouco<n>\ntempo, vamos direto ao ponto."
+            "text": "Então, já que temos tão pouco\ntempo,<n>vamos direto ao ponto."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Dizem que um desejo perde sua<n>força quando\né colocado em palavras,<n>mas também dizem que\numa<n>promessa feita é uma promessa<n>cumprida."
+            "text": "Dizem que um desejo perde sua força<n>quando é\ncolocado em palavras, mas<n>também dizem que\numa promessa feita é<n>uma promessa cumprida."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "E eu prefiro expressarmos nossos<n>\ndesejos em voz alta, para que<n>\npossamos compartilhá-los. O que<n>acha?",
+            "text": "E eu prefiro expressarmos nossos<n>\ndesejos em voz alta, para que\npossamos<n>compartilhá-los. O que acha?",
             "choice_data_list": [
                 "Concordo.",
                 "Concordo."
@@ -146,7 +147,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Então me diga: qual é o\nseu desejo<n>para este ano?",
+            "text": "Então me diga: qual é o\nseu desejo para<n>este ano?",
             "choice_data_list": [
                 "Boa saúde. Quero que você se alimente bem.",
                 "Domínio absoluto. Quero que você se\ntorne a maior Imperadora da história.",
@@ -155,7 +156,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Uma excelente ideia. Toda<n>\nUmamusume deveria buscar o<n>mesmo."
+            "text": "Uma excelente ideia. Toda\nUmamusume<n>deveria buscar o mesmo."
         },
         {
             "name": "Symboli Rudolf",
@@ -167,7 +168,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Percebi que estão vendendo uma<n>\ncerta bebida naquela barraca ali.",
+            "text": "Percebi que estão vendendo uma\ncerta<n>bebida naquela barraca ali.",
             "choice_data_list": [
                 "Está falando do amazake?"
             ]
@@ -178,31 +179,31 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Certamente podemos tirar cinco<n>minutos\nde descanso em nome da<n>boa saúde."
+            "text": "Certamente podemos tirar cinco<n>minutos\nde descanso em nome da boa<n>saúde."
         },
         {
             "name": "Monólogo",
-            "text": "Symboli Rudolf e eu brindamos com<n>\nnossos copos enquanto<n>aproveitamos\num breve momento de<n>descanso."
+            "text": "Symboli Rudolf e eu brindamos com<n>\nnossos copos enquanto aproveitamos<n>\num breve momento de descanso."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Domínio absoluto? Ora, ora.\nEsse sim<n>é um objetivo ousado."
+            "text": "Domínio absoluto? Ora, ora.\nEsse sim é<n>um objetivo ousado."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Está me pedindo para alcançar o<n>mesmo\nnível das divindades das<n>lendas?"
+            "text": "Está me pedindo para alcançar o\nmesmo<n>nível das divindades das lendas?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "O caminho será longo e árduo...\nmas,<n>sinceramente, eu não\ngostaria que<n>fosse diferente."
+            "text": "O caminho será longo e árduo...\nmas,<n>sinceramente, eu não\ngostaria que fosse<n>diferente."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Além disso, admiro sua capacidade<n>\nde fazer declarações tão\ngrandiosas<n>sem sequer piscar."
+            "text": "Além disso, admiro sua capacidade de<n>fazer\ndeclarações tão grandiosas sem<n>sequer piscar."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Muito bem. Vamos trilhar juntos o<n>caminho\nda supremacia. Tenho<n>certeza de que\neste será o nosso<n>melhor ano até agora."
+            "text": "Muito bem. Vamos trilhar juntos o<n>caminho\nda supremacia. Tenho certeza<n>de que\neste será o nosso melhor ano até<n>agora."
         },
         {
             "name": "Symboli Rudolf",
@@ -221,11 +222,11 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Devíamos fazer uma sessão de<n>\nestudos o quanto antes. Poderia\nvir<n>preparado com algumas ideias?"
+            "text": "Devíamos fazer uma sessão de\nestudos o<n>quanto antes. Poderia\nvir preparado<n>com algumas ideias?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Vejamos... cem devem ser<n>suficientes.",
+            "text": "Vejamos... cem devem ser suficientes.",
             "choice_data_list": [
                 "Cem trocadilhos?!"
             ]
@@ -236,11 +237,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Algum tempo depois, Symboli Rudolf e<n>\neu realizamos uma verdadeira<n>sessão\nde brainstorming de<n>trocadilhos,\ne ela realmente deu tudo<n>de si."
+            "text": "Algum tempo depois, Symboli Rudolf\ne<n>eu realizamos uma verdadeira sessão\nde<n>brainstorming de trocadilhos,\ne ela<n>realmente deu tudo de si."
         },
         {
             "name": "Monólogo",
-            "text": "O esforço que colocamos nisso não<n>foi\nbrincadeira. Acho que valeu a<n>pena, embora\nainda haja um longo<n>caminho pela frente."
+            "text": "O esforço que colocamos nisso não foi<n>\nbrincadeira. Acho que valeu a pena,<n>embora\nainda haja um longo caminho<n>pela frente."
         }
     ]
 }

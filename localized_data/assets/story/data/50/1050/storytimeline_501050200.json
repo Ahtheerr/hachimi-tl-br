@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Finalmente chegou a hora da\ncorrida<n>de estreia de Narita Taishin!",
+            "text": "Finalmente chegou a hora da\ncorrida de<n>estreia de Narita Taishin!",
             "color_text_info_list": [
                 "debut race"
             ]
@@ -27,7 +28,7 @@
         },
         {
             "name": "Antendente da Corrida",
-            "text": "Narita Taishin! Por favor,\ndirija-se ao<n>paddock!"
+            "text": "Narita Taishin! Por favor, dirija-se ao<n>paddock!"
         },
         {
             "name": "Narita Taishin",
@@ -39,7 +40,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto ela se afasta, consigo ver<n>\nsuas pernas tremendo levemente.",
+            "text": "Enquanto ela se afasta, consigo ver\nsuas<n>pernas tremendo levemente.",
             "choice_data_list": [
                 "(O que posso fazer para incentivá-la?)",
                 "(O que posso fazer para incentivá-la?)"
@@ -47,19 +48,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os espectadores se aglomeram,<n>ansiosos\npara ver de perto as<n>Umamusume no paddock,\nque um dia<n>poderão se tornar lendas."
+            "text": "Os espectadores se aglomeram,<n>ansiosos para\nver de perto as<n>Umamusume no paddock,\nque um dia<n>poderão se tornar lendas."
         },
         {
             "name": "Monólogo",
-            "text": "Vejo Narita Taishin entre\nas outras<n>corredoras."
+            "text": "Vejo Narita Taishin entre as outras<n>corredoras."
         },
         {
             "name": "Fan A",
-            "text": "Ei, o que há com aquela ali?\nEla é<n>bem pequenininha..."
+            "text": "Ei, o que há com aquela ali?\nEla é bem<n>pequenininha..."
         },
         {
             "name": "Fan B",
-            "text": "Será que ela tem alguma chance\ncom<n>esse tamanho? Parece\nque pode ser<n>levada pelo vento."
+            "text": "Será que ela tem alguma chance\ncom<n>esse tamanho? Parece que\npode ser<n>levada pelo vento."
         },
         {
             "name": "Fan C",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ninguém espera muito<n>dela.\nEla mantém a cabeça baixa em<n>meio\nàs vozes murmurantes que a<n>cercam."
+            "text": "Parece que ninguém espera muito dela.<n>\nEla mantém a cabeça baixa em meio\nàs<n>vozes murmurantes que a cercam."
         },
         {
             "name": "Monólogo",
@@ -86,11 +87,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Já tô de saco cheio de\nouvir todas<n>essas coisas!"
+            "text": "Já tô de saco cheio de ouvir todas essas<n>coisas!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Entenderam?! Não me importo com o<n>que dizem!\nVou continuar firme na<n>pista de grama!\nVou mostrar a todos<n>vocês, seus idiotas!"
+            "text": "Entenderam?! Não me importo com o<n>que\ndizem! Vou continuar firme na pista<n>de grama!\nVou mostrar a todos vocês,<n>seus idiotas!"
         },
         {
             "name": "Narita Taishin",
@@ -98,15 +99,15 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "E vou rir da cara de todos\nvocês<n>enquanto mando vocês\nengolirem, lá<n>do pódio da vitória!"
+            "text": "E vou rir da cara de todos vocês<n>enquanto\nmando vocês engolirem, lá do<n>pódio da vitória!"
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin é mais forte e<n>determinada\na vencer do que<n>qualquer outra pessoa,\ne tem<n>capacidade para transformar\ntodas<n>as suas declarações em realidade."
+            "text": "Narita Taishin é mais forte e<n>determinada\na vencer do que qualquer<n>outra pessoa,\ne tem capacidade para<n>transformar\ntodas as suas declarações<n>em realidade."
         },
         {
             "name": "Monólogo",
-            "text": "Como seu Treinador, sei\ndisso melhor<n>do que ninguém.",
+            "text": "Como seu Treinador, sei\ndisso melhor do<n>que ninguém.",
             "choice_data_list": [
                 "Taishiiin!"
             ]
@@ -128,7 +129,7 @@
         },
         {
             "name": "Fan A",
-            "text": "Poxa, o que estamos fazendo?<n>\nDeveríamos estar torcendo\npor ela.<n>Afinal, é sua estreia."
+            "text": "Poxa, o que estamos fazendo?<n>Deveríamos\nestar torcendo por ela.<n>Afinal, é sua estreia."
         },
         {
             "name": "Fan B",
@@ -144,7 +145,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Olha só a besteira que\naquele idiota<n>começou!"
+            "text": "Olha só a besteira que aquele idiota<n>começou!"
         },
         {
             "name": "Narita Taishin",

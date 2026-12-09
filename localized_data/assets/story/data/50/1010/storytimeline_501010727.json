@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
-            "text": "Howdy do, você tirou a sorte\ngrande!<n>E ainda por cima controlou\na máquina<n>com muita habilidade!",
+            "text": "Howdy do, você tirou a sorte\ngrande! E<n>ainda por cima controlou\na máquina<n>com muita habilidade!",
             "choice_data_list": [
                 "Foi moleza!",
                 "Foi moleza!"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Bem, já que você é tão bom nisso,<n>\nda próxima vez não se esqueça de<n>\npegar umazinha pra mim também!"
+            "text": "Bem, já que você é tão bom nisso,\nda<n>próxima vez não se esqueça de\npegar<n>umazinha pra mim também!"
         },
         {
             "name": "Taiki Shuttle",

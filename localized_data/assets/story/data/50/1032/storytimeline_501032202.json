@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Tachyon",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dou uma segunda olhada ao ver<n>Agnes Tachyon\ntão concentrada, algo<n>bem incomum nela.",
+            "text": "Dou uma segunda olhada ao ver Agnes<n>Tachyon\ntão concentrada, algo bem<n>incomum nela.",
             "choice_data_list": [
                 "É raro ver você tão séria assim.",
                 "É raro ver você tão séria assim."
@@ -14,19 +15,19 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Sim. Hoje estou realizando um<n>\nchamado teste de verificação."
+            "text": "Sim. Hoje estou realizando um\nchamado<n>teste de verificação."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Os resultados deste teste servirão\nde<n>base para futuros experimentos.<n>\nPortanto, é fundamental que meus<n>\npreparativos sejam impecáveis."
+            "text": "Os resultados deste teste servirão de<n>base para\nfuturos experimentos.<n>Portanto, é fundamental\nque meus<n>preparativos sejam impecáveis."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "...Espera aí, como assim \"raro\"?\nEu<n>sempre levo as coisas a\nsério<n>quando a situação exige!"
+            "text": "...Espera aí, como assim \"raro\"? Eu<n>sempre\nlevo as coisas a sério quando a<n>situação exige!"
         },
         {
             "name": "Monólogo",
-            "text": "Verdade ou não, uma coisa é certa:<n>\nAgnes Tachyon normalmente não se<n>\ncomporta assim antes de uma<n>corrida."
+            "text": "Verdade ou não, uma coisa é certa:<n>\nAgnes Tachyon normalmente não se<n>\ncomporta assim antes de uma corrida."
         }
     ]
 }

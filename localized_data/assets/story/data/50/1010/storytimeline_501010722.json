@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Alguém invadiu minha cabeça!<n>\nAposto que isso é obra de um ninja!"
+            "text": "Alguém invadiu minha cabeça!\nAposto<n>que isso é obra de um ninja!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Está toda formigando e, às vezes,<n>lateja\nde um jeito absurdo! Aquele<n>ninja está\narremessando kunais no<n>ritmo da música!",
+            "text": "Está toda formigando e, às vezes, lateja<n>\nde um jeito absurdo! Aquele ninja está<n>\narremessando kunais no ritmo da<n>música!",
             "choice_data_list": [
                 "Você quer dizer que está com dor de cabeça?"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Ah, não é nada! Dor, dor, vá\nembora!<n>E não volte nunca mais!"
+            "text": "Ah, não é nada! Dor, dor, vá\nembora! E<n>não volte nunca mais!"
         },
         {
             "name": "Monólogo",

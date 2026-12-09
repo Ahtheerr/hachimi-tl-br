@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Digital",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "It's the moment of truth! Time to<n>\ncheck the results of the ticket raffle!"
+            "text": "It's the moment of truth! Time to\ncheck<n>the results of the ticket raffle!"
         },
         {
             "name": "Agnes Digital",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Agnes Digital spends the whole\nday<n>down in the dumps after\nlosing a<n>concert ticket raffle."
+            "text": "Agnes Digital spends the whole day<n>down in\nthe dumps after losing a concert<n>ticket raffle."
         }
     ]
 }

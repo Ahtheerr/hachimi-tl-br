@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Treinadora Kiryuin",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "O palco onde a <chrname><n>\npode brilhar mais intensamente.\nMais<n>do que qualquer outra."
+            "text": "O palco onde a <chrname> pode<n>brilhar\nmais intensamente. Mais do que<n>qualquer outra."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Claro, isso vale para a\nminha<n>aprendiz também."
+            "text": "Claro, isso vale para a minha aprendiz<n>também."
         },
         {
             "name": "Happy Meek",

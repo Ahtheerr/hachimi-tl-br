@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Aaaah, errei de novo...\nPreciso<n>continuar praticando...",
+            "text": "Aaaah, errei de novo...\nPreciso continuar<n>praticando...",
             "choice_data_list": [
                 "Está suando a camisa, hein?",
                 "Está suando a camisa, hein?"
@@ -26,18 +27,18 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Desculpa... A Rice só achou que<n>poderia\naproveitar para praticar um<n>pouco,\njá que não tinha ninguém por<n>perto.",
+            "text": "Desculpa... A Rice só achou que poderia<n>\naproveitar para praticar um pouco,\njá<n>que não tinha ninguém por perto.",
             "choice_data_list": [
                 "Por que está praticando sozinha?"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Mais cedo, durante a aula com a<n>turma,\na... ahn, a energia do estúdio<n>acabou."
+            "text": "Mais cedo, durante a aula com a turma,<n>\na... ahn, a energia do estúdio acabou."
         },
         {
             "name": "Rice Shower",
-            "text": "A aula foi cancelada... Se eu não<n>\nestivesse lá, tenho certeza de\nque<n>isso não teria acontecido..."
+            "text": "A aula foi cancelada... Se eu não<n>estivesse lá,\ntenho certeza de que isso<n>não teria acontecido..."
         },
         {
             "name": "Rice Shower",
@@ -63,14 +64,14 @@
         },
         {
             "name": "Rice Shower",
-            "text": "N-não é isso! Não me incomoda ter<n>você aqui!",
+            "text": "N-não é isso! Não me incomoda ter você<n>aqui!",
             "choice_data_list": [
                 "Então deixe-me ajudar no seu treino."
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "N-não é isso! Não me incomoda ter<n>você aqui!",
+            "text": "N-não é isso! Não me incomoda ter você<n>aqui!",
             "choice_data_list": [
                 "Então deixe-me ajudar no seu treino."
             ]
@@ -111,16 +112,16 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hã?! N-não, não quero\ndar trabalho<n>para você!",
+            "text": "Hã?! N-não, não quero dar trabalho<n>para você!",
             "choice_data_list": [
-                "E eu não quero ver você\nse esforçando sozinha."
+                "E eu não quero ver você se esforçando sozinha."
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Hã?! N-não, não quero\ndar trabalho<n>para você!",
+            "text": "Hã?! N-não, não quero dar trabalho<n>para você!",
             "choice_data_list": [
-                "E eu não quero ver você\nse esforçando sozinha."
+                "E eu não quero ver você se esforçando sozinha."
             ]
         },
         {
@@ -140,7 +141,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "O-obrigada! Na verdade,\ntem um<n>passo bem difícil..."
+            "text": "O-obrigada! Na verdade,\ntem um passo<n>bem difícil..."
         },
         {
             "name": "Monólogo",

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Biwa Hayahide",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Não me poupe, pode falar sem<n>\nrodeios. Sentimentos só vão<n>\natrapalhar os meus cálculos.",
+            "text": "Não me poupe, pode falar sem rodeios.<n>\nSentimentos só vão atrapalhar os meus<n>cálculos.",
             "choice_data_list": [
                 "Afinal, é pelo bem da nossa próxima corrida!",
                 "Afinal, é pelo bem da nossa próxima corrida!",
@@ -24,7 +25,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Não me poupe, pode falar sem<n>\nrodeios. Sentimentos só vão<n>\natrapalhar os meus cálculos.",
+            "text": "Não me poupe, pode falar sem rodeios.<n>\nSentimentos só vão atrapalhar os meus<n>cálculos.",
             "choice_data_list": [
                 "Afinal, é pelo bem da nossa próxima corrida!",
                 "Afinal, é pelo bem da nossa próxima corrida!",
@@ -42,27 +43,27 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "É um processo meticuloso e<n>\ndemorado, mas traçar estratégias em<n>\nprol da vitória vale cada segundo!"
+            "text": "É um processo meticuloso e\ndemorado,<n>mas traçar estratégias em\nprol da vitória<n>vale cada segundo!"
         },
         {
-            "text": "Mais tarde, Biwa Hayahide e eu nos<n>\ndebruçamos sobre os dados para<n>\ndiscutir a corrida e o que pode ser<n>feito\npara melhorar o desempenho<n>dela."
-        },
-        {
-            "name": "Biwa Hayahide",
-            "text": "E no que mais eu deveria\nfocar, se<n>não nisso?"
+            "text": "Mais tarde, Biwa Hayahide e eu nos<n>\ndebruçamos sobre os dados para<n>\ndiscutir a corrida e o que pode ser feito<n>\npara melhorar o desempenho dela."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Claramente há algo de errado na<n>forma\ncomo estou correndo agora!<n>Por qual\noutro motivo eu teria falhado<n>tão feio?!",
+            "text": "E no que mais eu deveria focar, se não<n>nisso?"
+        },
+        {
+            "name": "Biwa Hayahide",
+            "text": "Claramente há algo de errado na forma<n>\ncomo estou correndo agora! Por qual<n>\noutro motivo eu teria falhado tão feio?!",
             "choice_data_list": [
-                "Essa não é a maneira\ncerta de encarar as coisas."
+                "Essa não é a maneira certa de encarar as coisas."
             ]
         },
         {
             "name": "Biwa Hayahide",
             "text": "...!",
             "choice_data_list": [
-                "Você precisa olhar tanto para os\nerros quanto para os acertos."
+                "Você precisa olhar tanto para\nos erros quanto para os acertos."
             ]
         },
         {
@@ -71,7 +72,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Talvez seja eu quem está deixando<n>\nos sentimentos atrapalharem."
+            "text": "Talvez seja eu quem está deixando\nos<n>sentimentos atrapalharem."
         },
         {
             "name": "Biwa Hayahide",
@@ -79,10 +80,10 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Obrigada pela franqueza.\nEu<n>precisava ouvir isso."
+            "text": "Obrigada pela franqueza.\nEu precisava<n>ouvir isso."
         },
         {
-            "text": "Biwa Hayahide dá uma corrida rápida<n>\npara desabafar. Mais tarde, ela se<n>\njunta a mim para uma reunião de<n>\nestratégia, sentindo-se muito melhor."
+            "text": "Biwa Hayahide dá uma corrida rápida<n>\npara desabafar. Mais tarde, ela se\njunta<n>a mim para uma reunião de\nestratégia,<n>sentindo-se muito melhor."
         }
     ]
 }

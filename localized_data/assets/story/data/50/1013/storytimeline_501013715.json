@@ -1,27 +1,28 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Achei que Mejiro McQueen voltaria<n>ao\ndormitório depois do treinamento<n>de hoje,\nmas, por algum motivo, ela<n>voltou para cá."
+            "text": "Achei que Mejiro McQueen voltaria ao<n>\ndormitório depois do treinamento de<n>hoje,\nmas, por algum motivo, ela voltou<n>para cá."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Treinador, preciso continuar<n>desenvolvendo\nminha força. Por<n>favor, poderia\nestender o treinamento<n>de hoje?",
+            "text": "Treinador, preciso continuar<n>\ndesenvolvendo minha força. Por favor,<n>\npoderia estender o treinamento de<n>hoje?",
             "choice_data_list": [
                 "Aconteceu alguma coisa?"
             ]
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...No caminho de volta, encontrei Ryan,<n>que\nestava indo começar seu<n>treinamento."
+            "text": "...No caminho de volta, encontrei Ryan,<n>\nque estava indo começar seu<n>treinamento."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não posso me permitir descansar<n>sabendo que\nela está por aí se<n>esforçando ainda mais."
+            "text": "Não posso me permitir descansar<n>sabendo\nque ela está por aí se<n>esforçando ainda mais."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Meu objetivo é sempre manter uma<n>\nvantagem magnífica. Não posso\nme<n>dar ao luxo de ficar para trás.",
+            "text": "Meu objetivo é sempre manter uma<n>\nvantagem magnífica. Não posso\nme dar<n>ao luxo de ficar para trás.",
             "choice_data_list": [
                 "Então vamos correr atrás desse objetivo!",
                 "Não posso permitir. Estender\no treino não seria eficiente."
@@ -37,11 +38,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dentro de limites razoáveis, Mejiro<n>\nMcQueen e eu continuamos o<n>\ntreinamento pelo resto do dia."
+            "text": "Dentro de limites razoáveis, Mejiro<n>McQueen e\neu continuamos o<n>treinamento pelo resto do dia."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Pode-se dizer que estou me<n>\nesforçando demais, mas seria um<n>\ndesperdício ainda maior ignorar essa<n>\nonda de energia que estou sentindo!",
+            "text": "Pode-se dizer que estou me esforçando<n>demais,\nmas seria um desperdício ainda<n>maior ignorar\nessa onda de energia que<n>estou sentindo!",
             "choice_data_list": [
                 "Não há necessidade de apressar as coisas."
             ]
@@ -52,15 +53,15 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não, talvez eu tenha perdido\num<n>pouco a compostura."
+            "text": "Não, talvez eu tenha perdido\num pouco<n>a compostura."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Se não praticar o autocontrole,<n>\nacabarei perdendo ainda mais o<n>\nrumo. A dignidade é um dos princípios<n>\nfundamentais da família Mejiro."
+            "text": "Se não praticar o autocontrole, acabarei<n>\nperdendo ainda mais o rumo. A<n>dignidade é um\ndos princípios<n>fundamentais da família Mejiro."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen leva minha<n>preocupação\nem consideração e<n>retorna ao dormitório."
+            "text": "Mejiro McQueen leva minha<n>preocupação\nem consideração e retorna<n>ao dormitório."
         }
     ]
 }

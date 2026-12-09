@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,14 +7,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mais por curiosidade, vou dar uma<n>olhada\nna área de eventos na praça<n>de alimentação\nda loja de<n>departamentos. Porém...",
+            "text": "Mais por curiosidade, vou dar uma<n>olhada\nna área de eventos na praça de<n>alimentação\nda loja de departamentos.<n>Porém...",
             "choice_data_list": [
                 "(Isso aqui tá uma loucura!)"
             ]
         },
         {
             "name": "???",
-            "text": "Dê o seu melhor, Treinador! Não<n>pense duas\nvezes, só continue<n>seguindo em frente!",
+            "text": "Dê o seu melhor, Treinador! Não pense<n>\nduas vezes, só continue seguindo em<n>frente!",
             "choice_data_list": [
                 "Hã?"
             ]
@@ -40,11 +41,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Estou sendo arrastada por aí. Ela me<n>\nfez ir a esse café com uma<n>decoração\npavorosa... e a uma<n>barraca que\nvendia apenas coisas<n>fluorescentes."
+            "text": "Estou sendo arrastada por aí. Ela me fez<n>ir a esse\ncafé com uma decoração<n>pavorosa... e a uma\nbarraca que vendia<n>apenas coisas fluorescentes."
         },
         {
             "name": "Curren Chan",
-            "text": "Haha! Não é culpa minha se\na cidade<n>fica cheia de lugares\ninstagramáveis<n>no Dia de São Valentim."
+            "text": "Haha! Não é culpa minha se a\ncidade<n>fica cheia de lugares\ninstagramáveis no<n>Dia de São Valentim."
         },
         {
             "name": "Curren Chan",
@@ -55,7 +56,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu sei o que você está pensando.<n>\nNão tenha a ideia errada."
+            "text": "Eu sei o que você está pensando.\nNão<n>tenha a ideia errada."
         },
         {
             "name": "Admire Vega",
@@ -63,7 +64,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu... hum... Eu quero pedir<n>desculpas...\npelo que aconteceu antes<n>do Kikuka Sho."
+            "text": "Eu... hum... Eu quero pedir desculpas...<n>\npelo que aconteceu antes do Kikuka<n>Sho."
         },
         {
             "name": "Admire Vega",
@@ -87,7 +88,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "<i>Snif... soluço...</i> Aquilo realmente...<n>\n<i>Snif...</i> Aquilo realmente me assustou,<n>sabia!"
+            "text": "<i>Snif... soluço...</i> Aquilo realmente... <i>Snif...</i><n>\nAquilo realmente me assustou, sabia!"
         },
         {
             "name": "Curren Chan",
@@ -99,7 +100,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Me desculpe... De verdade. Eu não<n>me sinto\nmais assim... E eu nunca<n>diria nada do tipo."
+            "text": "Me desculpe... De verdade. Eu não me<n>sinto\nmais assim... E eu nunca diria nada<n>do tipo."
         },
         {
             "name": "Curren Chan",
@@ -115,7 +116,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Você tem que me compensar<n>primeiro.\nNão me dê desculpas. Me<n>dê a sua\ncompanhia. Muuuita<n>companhia!"
+            "text": "Você tem que me compensar primeiro.<n>\nNão me dê desculpas. Me dê a sua<n>\ncompanhia. Muuuita companhia!"
         },
         {
             "name": "Admire Vega",
@@ -123,7 +124,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Esse é o único motivo de eu estar<n>aqui. É o\nque eu tenho que fazer para<n>me desculpar..."
+            "text": "Esse é o único motivo de eu estar aqui. É<n>o\nque eu tenho que fazer para me<n>desculpar..."
         },
         {
             "name": "Curren Chan",
@@ -131,7 +132,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Hoje, eu vou te mostrar vááários<n>lugares\ne coisas que você nunca viu<n>na vida!"
+            "text": "Hoje, eu vou te mostrar vááários lugares<n>\ne coisas que você nunca viu na vida!"
         },
         {
             "name": "Curren Chan",
@@ -147,11 +148,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O silêncio após a declaração da<n>Curren\nChan me lembra de uma<n>discussão\nanterior que a Admire Vega<n>e eu tivemos."
+            "text": "O silêncio após a declaração da Curren<n>\nChan me lembra de uma discussão<n>\nanterior que a Admire Vega e eu<n>tivemos."
         },
         {
             "name": "Admire Vega",
-            "text": "Tudo que não fosse relacionado\na<n>correr... Eu tinha que ignorar\ntudo o<n>que <i>eu</i> sempre quis."
+            "text": "Tudo que não fosse relacionado a<n>correr... Eu\ntinha que ignorar tudo o que<n><i>eu</i> sempre quis."
         },
         {
             "name": "Admire Vega",
@@ -159,15 +160,15 @@
         },
         {
             "name": "Admire Vega",
-            "text": "E agora, eu não faço ideia do que<n>fazer."
+            "text": "E agora, eu não faço ideia do que fazer."
         },
         {
             "name": "Monólogo",
-            "text": "Ela está no processo de juntar os<n>pedaços\nde si mesma que havia<n>abandonado.\nEla está tentando viver<n>a sua vida ao\nmáximo, exatamente<n>como conversamos."
+            "text": "Ela está no processo de juntar os<n>pedaços\nde si mesma que havia<n>abandonado.\nEla está tentando viver a<n>sua vida ao\nmáximo, exatamente como<n>conversamos."
         },
         {
             "name": "Monólogo",
-            "text": "Encontrar algo que ela goste é<n>provavelmente\no que ela deveria<n>estar fazendo agora.",
+            "text": "Encontrar algo que ela goste é<n>provavelmente\no que ela deveria estar<n>fazendo agora.",
             "choice_data_list": [
                 "Faça ela se divertir, Curren!",
                 "Faça ela se divertir, Curren!"
@@ -195,7 +196,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Estamos nos esbarrando muito<n>hoje...",
+            "text": "Estamos nos esbarrando muito hoje...",
             "choice_data_list": [
                 "Pois é. Indo de volta para a academia?",
                 "Pois é. Indo de volta para a academia?"
@@ -203,7 +204,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Não. A Curren e eu já voltamos para<n>o nosso\ndormitório. E... eu decidi sair<n>de novo."
+            "text": "Não. A Curren e eu já voltamos para o<n>\nnosso dormitório. E... eu decidi sair de<n>novo."
         },
         {
             "name": "Admire Vega",
@@ -211,7 +212,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu não tenho ido com tanta<n>\nfrequência... desde que ela foi embora<n>\ne não pudemos mais conversar."
+            "text": "Eu não tenho ido com tanta\nfrequência...<n>desde que ela foi embora\ne não<n>pudemos mais conversar."
         },
         {
             "name": "Admire Vega",
@@ -242,14 +243,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dou um sorriso suave enquanto ela<n>se\nafirma. Então, noto que há uma<n>máquina\nde venda ali perto e decido<n>comprar algo\npara ela na sua ida para<n>ver as estrelas.",
+            "text": "Dou um sorriso suave enquanto ela se<n>\nafirma. Então, noto que há uma máquina<n>\nde venda ali perto e decido comprar<n>algo\npara ela na sua ida para ver as<n>estrelas.",
             "choice_data_list": [
                 "Você gostaria de uma bebida\nquente para levar com você?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Menciono que vou comprar uma para<n>mim\ntambém, então não é nenhum<n>incômodo.\nEu espero um segundo<n>pela sua resposta..."
+            "text": "Menciono que vou comprar uma para<n>mim\ntambém, então não é nenhum<n>incômodo.\nEu espero um segundo pela<n>sua resposta..."
         },
         {
             "name": "Admire Vega",
@@ -261,7 +262,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu a observo ir embora com um leve<n>\nsalto no seu andar. Eu me pergunto<n>\nse eu deveria passar a noite na<n>minha\njanela olhando para as<n>estrelas também."
+            "text": "Eu a observo ir embora com um leve<n>\nsalto no seu andar. Eu me pergunto\nse<n>eu deveria passar a noite na minha<n>\njanela olhando para as estrelas também."
         },
         {
             "name": "Admire Vega",
@@ -273,7 +274,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Penso um pouco a respeito e me<n>lembro\ndo evento que visitei mais<n>cedo à tarde.",
+            "text": "Penso um pouco a respeito e me lembro<n>\ndo evento que visitei mais cedo à tarde.",
             "choice_data_list": [
                 "Eu vou pegar um chocolate quente. É\nDia de São Valentim, afinal de contas."
             ]
@@ -295,7 +296,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após receber a lata de chocolate<n>\nquente, a Admire Vega sai\ncorrendo<n>em direção à colina."
+            "text": "Após receber a lata de chocolate<n>quente, a\nAdmire Vega sai correndo em<n>direção à colina."
         },
         {
             "name": "Admire Vega",

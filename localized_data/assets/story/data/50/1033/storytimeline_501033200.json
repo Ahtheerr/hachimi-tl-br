@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "???",
@@ -6,15 +7,15 @@
         },
         {
             "name": "???",
-            "text": "Louvem! Louvem! Doravante,\neste<n>solo se tornará um dueto!"
+            "text": "Louvem! Louvem! Doravante,\neste solo<n>se tornará um dueto!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Aah, ha, ha, ha! É isso mesmo! A<n>\nprimeiríssima batalha da nossa<n>Ayabe!"
+            "text": "Aah, ha, ha, ha! É isso mesmo! A<n>\nprimeiríssima batalha da nossa Ayabe!"
         },
         {
             "name": "Monólogo",
-            "text": "A voz estrondosa de T.M. Opera<n>\nO—uma das contemporâneas de<n>\nAdmire Vega e autoproclamada<n>\n\"Soberana\"—ressoa pelas<n>arquibancadas.",
+            "text": "A voz estrondosa de T.M. Opera<n>\nO—uma das contemporâneas de\nAdmire<n>Vega e autoproclamada<n>\n\"Soberana\"—ressoa pelas<n>arquibancadas.",
             "color_text_info_list": [
                 "Soberana",
                 "T.M. Opera O"
@@ -22,18 +23,18 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Meus bons amigos, guiados pela<n>estrela\ndo destino, devemos ser<n>testemunhas\ndesta performance<n>inaugural!"
+            "text": "Meus bons amigos, guiados pela estrela<n>\ndo destino, devemos ser testemunhas<n>\ndesta performance inaugural!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ah, mas ouça-me bem, Doto! Hoje<n>deve ser o\ndia em que Ayabe<n>assume o centro do palco!",
+            "text": "Ah, mas ouça-me bem, Doto! Hoje deve<n>ser o\ndia em que Ayabe assume o centro<n>do palco!",
             "color_text_info_list": [
                 "Doto"
             ]
         },
         {
             "name": "T.M. Opera O",
-            "text": "Portanto, confio em você! Avise-me<n>\nse o brilho espetacular que eu\nemito<n>inconscientemente começar a\nofuscar<n>a luz daquela outra estrela!"
+            "text": "Portanto, confio em você! Avise-me se o<n>brilho\nespetacular que eu emito<n>inconscientemente\ncomeçar a ofuscar a<n>luz daquela outra estrela!"
         },
         {
             "name": "Meisho Doto",
@@ -52,11 +53,11 @@
             "text": "Ngh... Mas com certeza a Ayabe<n>\ntambém vai conseguir ficar radiante,<n>né?"
         },
         {
-            "text": "Ainda bem que consegui vir assistir.<n>Eu\nfiquei um pouco preocupada<n>quando\npeguei o trem errado pela<n>sétima vez..."
+            "text": "Ainda bem que consegui vir assistir. Eu<n>\nfiquei um pouco preocupada quando<n>\npeguei o trem errado pela sétima vez..."
         },
         {
             "name": "Monólogo",
-            "text": "Meisho Doto é outra de suas<n>colegas.\nEla é tímida, porém<n>perseverante,\ne hoje sua peculiar<n>falta de\njeito parece estar a todo<n>vapor.",
+            "text": "Meisho Doto é outra de suas colegas.<n>Ela é\ntímida, porém perseverante, e hoje<n>sua peculiar\nfalta de jeito parece estar a<n>todo vapor.",
             "color_text_info_list": [
                 "Meisho Doto"
             ]
@@ -82,7 +83,7 @@
         },
         {
             "name": "Fã da Top Road A",
-            "text": "Sim! Quando eu te vi no especial\nNova<n>Esperança da Academia\nTracen, eu<n>fiquei totalmente cativada!",
+            "text": "Sim! Quando eu te vi no especial\nNova<n>Esperança da Academia Tracen,\neu<n>fiquei totalmente cativada!",
             "color_text_info_list": [
                 "Academia Tracen"
             ]
@@ -99,15 +100,15 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Ahaha! Obrigada! Fico\nmuito feliz em<n>ouvir isso."
+            "text": "Ahaha! Obrigada! Fico muito feliz em<n>ouvir isso."
         },
         {
             "name": "Narita Top Road",
-            "text": "Mas eu ainda estou no meio do<n>\ntreinamento para a minha corrida de<n>\nestreia, então me deem um tempinho<n>e..."
+            "text": "Mas eu ainda estou no meio do<n>\ntreinamento para a minha corrida de<n>\nestreia, então me deem um tempinho e..."
         },
         {
             "name": "Narita Top Road",
-            "text": "Eu farei o meu melhor para estar à<n>\naltura das expectativas de vocês!"
+            "text": "Eu farei o meu melhor para estar à\naltura<n>das expectativas de vocês!"
         },
         {
             "name": "Narita Top Road",
@@ -123,11 +124,11 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Doto e Opera O! Desculpem por isso!<n>\nEu estava só batendo um papo."
+            "text": "Doto e Opera O! Desculpem por\nisso! Eu<n>estava só batendo um papo."
         },
         {
             "name": "Meisho Doto",
-            "text": "U-uau, Top Road, você continua<n>\npopular como sempre!",
+            "text": "U-uau, Top Road, você\ncontinua<n>popular como sempre!",
             "color_text_info_list": [
                 "Top Road"
             ]
@@ -138,7 +139,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela também está aqui para\nobservar<n>a estreia da Admire Vega."
+            "text": "Ela também está aqui para\nobservar a<n>estreia da Admire Vega."
         },
         {
             "name": "Narita Top Road",
@@ -165,7 +166,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Achei que a notícia pudesse acalmar<n>os\nnervos dela, mas talvez eu não<n>tivesse\nmotivos para me preocupar.<n>Admire Vega\nestá focada e<n>solenemente preparada."
+            "text": "Achei que a notícia pudesse acalmar os<n>\nnervos dela, mas talvez eu não tivesse<n>\nmotivos para me preocupar. Admire<n>Vega\nestá focada e solenemente<n>preparada."
         },
         {
             "name": "Monólogo",
@@ -187,11 +188,11 @@
             ]
         },
         {
-            "text": "Eu avisarei se eu tiver algum<n>problema.\nVocê não precisa ficar<n>perguntando toda vez."
+            "text": "Eu avisarei se eu tiver algum problema.<n>Você\nnão precisa ficar perguntando<n>toda vez."
         },
         {
             "name": "Admire Vega",
-            "text": "De qualquer forma, eu não\nseria<n>capaz de retribuir.",
+            "text": "De qualquer forma, eu não\nseria capaz<n>de retribuir.",
             "choice_data_list": [
                 "...?"
             ]
@@ -209,7 +210,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dou uma risada inconsciente. Depois<n>de\ntudo isso, no mínimo, consegui<n>uma resposta\npara a minha<n>pergunta—ela está bem."
+            "text": "Dou uma risada inconsciente. Depois de<n>\ntudo isso, no mínimo, consegui uma<n>resposta\npara a minha pergunta—ela<n>está bem."
         },
         {
             "name": "Monólogo",
@@ -221,7 +222,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não estou pedindo sua atenção\nou<n>consideração. Não importa\ncomo ela<n>se relacione comigo...",
+            "text": "Não estou pedindo sua atenção\nou<n>consideração. Não importa\ncomo ela se<n>relacione comigo...",
             "choice_data_list": [
                 "Eu te seguirei por qualquer\ncaminho que você tomar.",
                 "Eu te seguirei por qualquer\ncaminho que você tomar."
@@ -237,7 +238,7 @@
         },
         {
             "name": "Oficial",
-            "text": "Chegou a hora! Todas as\ncorredoras<n>estreantes, por\nfavor, dirijam-se ao<n>paddock.",
+            "text": "Chegou a hora! Todas as corredoras<n>\nestreantes, por favor, dirijam-se ao<n>paddock.",
             "choice_data_list": [
                 "Boa sorte na sua estreia!"
             ]
@@ -252,7 +253,7 @@
         },
         {
             "name": "Narrador",
-            "text": "As promissoras Umamusume<n>fazendo suas\nestreias hoje estão<n>finalmente no paddock!"
+            "text": "As promissoras Umamusume fazendo<n>suas\nestreias hoje estão finalmente no<n>paddock!"
         },
         {
             "name": "Narrador",
@@ -271,7 +272,7 @@
             "text": "(É... eu sei. Eu estou tremendo.)"
         },
         {
-            "text": "(A parte de você que ficou em mim<n>está\ntremendo de alegria e<n>expectativa.)"
+            "text": "(A parte de você que ficou em mim está<n>\ntremendo de alegria e expectativa.)"
         },
         {
             "name": "Admire Vega",

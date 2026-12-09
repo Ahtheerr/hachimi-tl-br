@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Maruzen! Muito obrigada por<n>\npreparar uma festa tão maravilhosa!"
+            "text": "Maruzen! Muito obrigada por\npreparar<n>uma festa tão maravilhosa!"
         },
         {
             "name": "Maruzensky",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Tudo bem! Desde o momento em que<n>a\nfesta começou, eu já aceitei meu<n>destino!"
+            "text": "Tudo bem! Desde o momento em que a<n>\nfesta começou, eu já aceitei meu<n>destino!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Não vejo como isso resolve, mas<n>está bien..."
+            "text": "Não vejo como isso resolve, mas está<n>bien..."
         },
         {
             "name": "Seiun Sky",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "O melhor é se divertir e comer todos<n>os\nquitutes que der! O resto a gente<n>esquece!"
+            "text": "O melhor é se divertir e comer todos os<n>\nquitutes que der! O resto a gente<n>esquece!"
         },
         {
             "name": "King Halo",
@@ -46,15 +47,15 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Então manda ver, King! Amanhã\na<n>gente chora na balança."
+            "text": "Então manda ver, King! Amanhã\na gente<n>chora na balança."
         },
         {
             "name": "King Halo",
-            "text": "Sky, tem certeza de que seu conceito<n>de\nfesta não consiste em caçoar de<n>mim?"
+            "text": "Sky, tem certeza de que seu conceito de<n>\nfesta não consiste em caçoar de mim?"
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehehe, que dia maravilhoso<n>estamos tendo. ♪"
+            "text": "Hehehe, que dia maravilhoso estamos<n>tendo. ♪"
         },
         {
             "name": "Grass Wonder",
@@ -86,11 +87,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Agora está tudo pronto para botar a<n>\ncasa abaixo com as alunas mais<n>novas."
+            "text": "Agora está tudo pronto para botar a<n>\ncasa abaixo com as alunas mais novas."
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe! Mal posso esperar para\nver a<n>carinha feliz de todo mundo!",
+            "text": "Hehe! Mal posso esperar para ver\na<n>carinha feliz de todo mundo!",
             "choice_data_list": [
                 "Você sempre é tão atenciosa\ncom as alunas mais novas.",
                 "Você sempre é tão atenciosa\ncom as alunas mais novas."
@@ -102,7 +103,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu só quero ficar de olho nelas,<n>sacou?\nQuero ver todas felizes e<n>saudáveis."
+            "text": "Eu só quero ficar de olho nelas, sacou?<n>\nQuero ver todas felizes e saudáveis."
         },
         {
             "name": "Maruzensky",
@@ -113,15 +114,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hã? Minha mãe fala isso o tempo<n>todo..."
+            "text": "Hã? Minha mãe fala isso o tempo todo..."
         },
         {
             "name": "Maruzensky",
-            "text": "Enfim, eu quero recompensar todas<n>elas\npor terem se esforçado tanto<n>este ano!"
+            "text": "Enfim, eu quero recompensar todas elas<n>\npor terem se esforçado tanto este ano!"
         },
         {
             "name": "Maruzensky",
-            "text": "Então espero que você me\najude a<n>levar isso até o fim!",
+            "text": "Então espero que você me\najude a levar<n>isso até o fim!",
             "choice_data_list": [
                 "Certo, vamos fazer uma festa daquelas!",
                 "Certo, vamos fazer uma festa daquelas!"
@@ -133,11 +134,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Ehehe, fico tão feliz de me\ndivertir<n>assim com todo mundo!"
+            "text": "Ehehe, fico tão feliz de me\ndivertir assim<n>com todo mundo!"
         },
         {
             "name": "Special Week",
-            "text": "Você e seu treinador são\ncomo<n>nossos Papais Noéis!"
+            "text": "Você e seu treinador são\ncomo nossos<n>Papais Noéis!"
         },
         {
             "name": "Maruzensky",
@@ -145,7 +146,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu queria dar presentes a todas<n>\nvocês, minhas boas potrinhas! ♪"
+            "text": "Eu queria dar presentes a todas\nvocês,<n>minhas boas potrinhas! ♪"
         },
         {
             "name": "Maruzensky",
@@ -165,7 +166,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Beleza, já distribuí os presentes,<n>\nentão agora é hora da Mamãe\nNoel<n>voltar para o Polo Norte! ♪",
+            "text": "Beleza, já distribuí os presentes,\nentão<n>agora é hora da Mamãe\nNoel voltar<n>para o Polo Norte! ♪",
             "choice_data_list": [
                 "Você também não deveria ganhar um presente?",
                 "Você também não deveria ganhar um presente?"
@@ -173,11 +174,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Desde que todo mundo esteja\nfeliz,<n>isso é o que importa pra mim!"
+            "text": "Desde que todo mundo esteja\nfeliz, isso<n>é o que importa pra mim!"
         },
         {
             "name": "Maruzensky",
-            "text": "Além do mais, eu pareço o tipo que<n>fica\ntoda animada para ganhar<n>presentes?",
+            "text": "Além do mais, eu pareço o tipo que fica<n>\ntoda animada para ganhar presentes?",
             "choice_data_list": [
                 "Mas você também se comportou\nbem, então quero te dar algo!"
             ]
@@ -192,15 +193,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe! Então acho que isso faz\nde<n>você o meu Papai Noel, hein?"
+            "text": "Hehe! Então acho que isso faz\nde você o<n>meu Papai Noel, hein?"
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe! Então acho que isso faz\nde<n>você o meu Papai Noel, hein?"
+            "text": "Hehe! Então acho que isso faz\nde você o<n>meu Papai Noel, hein?"
         },
         {
             "name": "Maruzensky",
-            "text": "Seria falta de educação não\naceitar,<n>então acho que vou deixar\nvocê me<n>mimar um pouquinho!"
+            "text": "Seria falta de educação não aceitar,<n>então acho\nque vou deixar você me<n>mimar um pouquinho!"
         },
         {
             "name": "Maruzensky",
@@ -208,7 +209,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, nossa animada festa<n>continua."
+            "text": "E assim, nossa animada festa continua."
         },
         {
             "name": "Special Week",
@@ -224,7 +225,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Então é por isso que eu também<n>quero\nte dar um presente! O que você<n>gostaria?"
+            "text": "Então é por isso que eu também quero<n>te\ndar um presente! O que você<n>gostaria?"
         },
         {
             "name": "Maruzensky",
@@ -243,7 +244,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Ah, já sei! E se <i>eu</i> for o seu<n>presente?"
+            "text": "Ah, já sei! E se <i>eu</i> for o seu presente?"
         },
         {
             "name": "Special Week",
@@ -251,7 +252,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "E eu também continuarei correndo<n>\ncom você, assim como a Spe! ♪"
+            "text": "E eu também continuarei correndo\ncom<n>você, assim como a Spe! ♪"
         },
         {
             "name": "El Condor Pasa",
@@ -259,7 +260,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Eu também serei sua\nparceira de<n>corrida, Maruzen!"
+            "text": "Eu também serei sua parceira\nde corrida,<n>Maruzen!"
         },
         {
             "name": "King Halo",
@@ -275,7 +276,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Começando pela Special Week, todas<n>\nas alunas mais novas se oferecem<n>para\nser parceiras de corrida da<n>Maruzensky."
+            "text": "Começando pela Special Week, todas<n>\nas alunas mais novas se oferecem para<n>\nser parceiras de corrida da Maruzensky."
         },
         {
             "name": "Maruzensky",

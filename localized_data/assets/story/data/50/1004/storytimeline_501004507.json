@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Entrego uma pilha enorme de\ncartas<n>de fãs para Maruzensky."
+            "text": "Entrego uma pilha enorme de\ncartas de<n>fãs para Maruzensky."
         },
         {
             "name": "Maruzensky",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, eu tenho um tempinho agora.<n>Posso ler?",
+            "text": "Ei, eu tenho um tempinho agora. Posso<n>ler?",
             "choice_data_list": [
                 "Claro, foi por isso que eu trouxe.",
                 "Claro, foi por isso que eu trouxe."
@@ -18,15 +19,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Obrigada! Certo, deixa\neu dar uma<n>olhadinha..."
+            "text": "Obrigada! Certo, deixa eu dar uma<n>olhadinha..."
         },
         {
             "name": "Maruzensky",
-            "text": "Você incendeia a pista feito um hot<n>rod!\nVocê é demais! Awn, que<n>chuchuzinho! ♪"
+            "text": "Você incendeia a pista feito um hot rod!<n>\nVocê é demais! Awn, que chuchuzinho!<n>♪"
         },
         {
             "name": "Maruzensky",
-            "text": "Estou ansioso pela sua próxima<n>\ncorrida! Então vou te dar uma\ncorrida<n>pra ficar na memória!"
+            "text": "Estou ansioso pela sua próxima corrida!<n>Então\nvou te dar uma corrida pra ficar<n>na memória!"
         },
         {
             "name": "Maruzensky",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É como se dissessem que sou o<n>\ndesejo do coração deles! ♪ Fico tão<n>\nfeliz que tenham curtido meu show!"
+            "text": "É como se dissessem que sou o\ndesejo<n>do coração deles! ♪ Fico tão\nfeliz que<n>tenham curtido meu show!"
         },
         {
             "name": "Maruzensky",
-            "text": "Ufa... Acho que é tudo.\nFoi divertido<n>demais! ♪"
+            "text": "Ufa... Acho que é tudo. Foi divertido<n>demais! ♪"
         },
         {
             "name": "Maruzensky",
@@ -46,18 +47,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Quero correr não só por mim, mas<n>\ntambém pela diversão de todo<n>mundo..."
+            "text": "Quero correr não só por mim, mas<n>\ntambém pela diversão de todo mundo..."
         },
         {
             "name": "Maruzensky",
-            "text": "Parece mesmo que meus<n>sentimentos\nestão chegando até as<n>pessoas."
-        },
-        {
-            "name": "Maruzensky",
-            "text": "Você também acha isso, não acha,<n>Treinador?",
-            "choice_data_list": [
-                "Claro."
-            ]
+            "text": "Parece mesmo que meus sentimentos<n>\nestão chegando até as pessoas."
         },
         {
             "name": "Maruzensky",
@@ -68,7 +62,14 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É por isso que vou engatar a\nquinta<n>de novo na próxima corrida."
+            "text": "Você também acha isso, não acha,<n>Treinador?",
+            "choice_data_list": [
+                "Claro."
+            ]
+        },
+        {
+            "name": "Maruzensky",
+            "text": "É por isso que vou engatar a\nquinta de<n>novo na próxima corrida."
         },
         {
             "name": "Maruzensky",

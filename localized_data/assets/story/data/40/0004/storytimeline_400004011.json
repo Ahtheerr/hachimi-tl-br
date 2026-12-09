@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Repórter Otonashi",
-            "text": "<username>! Tenho notícias<n>\nincríveis para compartilhar!",
+            "text": "<username>! Tenho notícias\nincríveis<n>para compartilhar!",
             "choice_data_list": [
                 "Vamos ouvir."
             ]
@@ -18,14 +18,14 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Acabei de ouvir notícias excelentes<n>da URA.\nVocê já deve ter recebido um<n>e-mail, mas achei\nmelhor avisar<n>pessoalmente de qualquer forma.",
+            "text": "Acabei de ouvir notícias excelentes da<n>URA.\nVocê já deve ter recebido um<n>e-mail, mas achei\nmelhor avisar<n>pessoalmente de qualquer forma.",
             "color_text_info_list": [
                 "URA"
             ]
         },
         {
             "name": "Riko Kashimoto",
-            "text": "...Ah, mas vejo que você tem visita.<n>\nPeço desculpas por entrar sem<n>avisar."
+            "text": "...Ah, mas vejo que você tem visita.\nPeço<n>desculpas por entrar sem avisar."
         },
         {
             "name": "Repórter Otonashi",
@@ -41,7 +41,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Cara <chrname>, temos o<n>prazer de\ninformar que você foi<n>selecionada como a\nMelhor<n>Umamusume do Ano Clássico deste<n>ano.",
+            "text": "Cara <chrname>, temos o prazer<n>de\ninformar que você foi selecionada<n>como a\nMelhor Umamusume do Ano<n>Clássico deste ano.",
             "choice_data_list": [
                 "Melhor Umamusume do Ano Clássico?!"
             ],
@@ -55,7 +55,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Este não é um prêmio que qualquer<n>uma\npode esperar ganhar. Em outras<n>palavras..."
+            "text": "Este não é um prêmio que qualquer uma<n>\npode esperar ganhar. Em outras<n>palavras..."
         },
         {
             "name": "Riko Kashimoto",
@@ -74,7 +74,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Dito isto, a Twinkle Series está longe<n>de terminar."
+            "text": "Dito isto, a Twinkle Series\nestá longe de<n>terminar."
         },
         {
             "name": "Riko Kashimoto",
@@ -85,7 +85,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mais tarde, <chrname> e\neu<n>juramos continuar trabalhando\nduro<n>no ano que vem também."
+            "text": "Mais tarde, <chrname> e\neu<n>juramos continuar trabalhando\nduro no<n>ano que vem também."
         }
     ]
 }

@@ -1,33 +1,34 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
-            "text": "Hehe. Hoje estou com um<n>\ntemperinho especial, Trainer!",
+            "text": "Hehe. Hoje estou com um\ntemperinho<n>especial, Trainer!",
             "choice_data_list": [
                 "Tempero?"
             ]
         },
         {
-            "text": "Bem, estou me sentindo um<n>pouquinho melhor\ndo que de costume.<n>Como é mesmo aquela\nexpressão?<n>Estou com um gás a mais hoje?",
+            "text": "Bem, estou me sentindo um pouquinho<n>melhor\ndo que de costume. Como é<n>mesmo aquela\nexpressão? Estou com um<n>gás a mais hoje?",
             "choice_data_list": [
                 "Quer dizer que você está com disposição?"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Isso mesmo! Estou com um gás a<n>mais!"
+            "text": "Isso mesmo! Estou com um gás a mais!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Se eu perder de novo como da última<n>vez,\nvou deixar todos os meus fãs<n>tristes."
+            "text": "Se eu perder de novo como da última<n>\nvez, vou deixar todos os meus fãs<n>tristes."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Vou sair dessa corrida como<n>vencedora e\ndar uma grande festa<n>para todo mundo!"
+            "text": "Vou sair dessa corrida como vencedora<n>e\ndar uma grande festa para todo<n>mundo!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Quem ficar no meu caminho vai levar<n>\numa bela surra! Estas minhas pernas<n>\nvão mandar todo mundo pelos ares!"
+            "text": "Quem ficar no meu caminho vai levar<n>\numa bela surra! Estas minhas pernas\nvão<n>mandar todo mundo pelos ares!"
         }
     ]
 }

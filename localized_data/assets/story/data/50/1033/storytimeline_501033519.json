@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
             "text": "(É sempre tão relaxante vir aqui\ne<n>observar as estrelas sozinha...)"
         },
         {
-            "text": "Este é aquele lugar escondido\nque<n>viralizou?! Tem tanta gente.\nO poder<n>da internet é assustador."
+            "text": "Este é aquele lugar escondido\nque<n>viralizou?! Tem tanta gente.\nO poder da<n>internet é assustador."
         },
         {
             "name": "Mulher",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A agitação da multidão arruína<n>\ncompletamente a noite da Admire<n>Vega."
+            "text": "A agitação da multidão arruína<n>\ncompletamente a noite da Admire Vega."
         }
     ]
 }

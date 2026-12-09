@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "We're gonna have a one-off,<n>all-or-nothin'.\nNo whinin' if you lose,<n>all right?"
+            "text": "We're gonna have a one-off,<n>all-or-nothin'.\nNo whinin' if you lose, all<n>right?"
         },
         {
             "name": "Figure in Black A",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "What do I find but a standoff between<n>an\nUmamusume in a Tracen Academy<n>uniform and a\nlady with an entourage<n>of figures in black!",
+            "text": "What do I find but a standoff between<n>an\nUmamusume in a Tracen Academy<n>uniform and\na lady with an entourage of<n>figures in black!",
             "choice_data_list": [
                 "What's going on here?!"
             ]
@@ -29,11 +30,11 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Everyone just relax. That goes\nfor<n>you too, Trainer. We're just\ngonna<n>have a friendly game."
+            "text": "Everyone just relax. That goes for you<n>too,\nTrainer. We're just gonna have a<n>friendly game."
         },
         {
             "name": "Nakayama Festa",
-            "text": "It's just a regular bout of<n>\nConcentration, me versus her."
+            "text": "It's just a regular bout of\nConcentration,<n>me versus her."
         },
         {
             "name": "Figure in Black B",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Uh-oh... Is that something you can<n>just\nfreely disclose to a random<n>passerby?"
+            "text": "Uh-oh... Is that something you can just<n>\nfreely disclose to a random passerby?"
         },
         {
             "name": "Angel of the Night",
@@ -68,35 +69,35 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "If ya get what I'm sayin', scurry on<n>\nhome. You wouldn't wanna go and<n>spoil\nthat nice career of yours, would<n>ya?"
+            "text": "If ya get what I'm sayin', scurry on\nhome.<n>You wouldn't wanna go and spoil\nthat<n>nice career of yours, would ya?"
         },
         {
             "name": "Monólogo",
-            "text": "The line of black-clad figures<n>continues\nto glare at me. If looks<n>could kill... It\nseems like they might<n>actually be\ndenizens of society's<n>underbelly."
+            "text": "The line of black-clad figures continues<n>\nto glare at me. If looks could kill...\nIt<n>seems like they might actually be<n>\ndenizens of society's underbelly."
         },
         {
             "name": "Monólogo",
-            "text": "However, a Tracen Academy student<n>is\nright here in front of me. I have no<n>doubt\nshe runs to realize her dreams.<n>As a\ntrainer, there's only one thing I<n>can do...",
+            "text": "However, a Tracen Academy student\nis<n>right here in front of me. I have no<n>\ndoubt she runs to realize her dreams. As<n>a\ntrainer, there's only one thing I can<n>do...",
             "choice_data_list": [
-                "There's no way I can look\nthe other way! Let me\nhandle this!",
-                "There's no way I can look\nthe other way! Let me\nhandle this!",
+                "There's no way I can look the other way! Let me\nhandle this!",
+                "There's no way I can look the other way! Let me\nhandle this!",
                 "Let's get out of here as fast as we can!",
                 "Let's get out of here as fast as we can!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "However, a Tracen Academy student<n>is\nright here in front of me. I have no<n>doubt\nshe runs to realize her dreams.<n>As a\ntrainer, there's only one thing I<n>can do...",
+            "text": "However, a Tracen Academy student\nis<n>right here in front of me. I have no<n>\ndoubt she runs to realize her dreams. As<n>a\ntrainer, there's only one thing I can<n>do...",
             "choice_data_list": [
-                "There's no way I can look\nthe other way! Let me\nhandle this!",
-                "There's no way I can look\nthe other way! Let me\nhandle this!",
+                "There's no way I can look the other way! Let me\nhandle this!",
+                "There's no way I can look the other way! Let me\nhandle this!",
                 "Let's get out of here as fast as we can!",
                 "Let's get out of here as fast as we can!"
             ]
         },
         {
             "name": "Nakayama Festa",
-            "text": "...Um, were ya listening\nto a single<n>word I said?"
+            "text": "...Um, were ya listening to a single word<n>I said?"
         },
         {
             "name": "Nakayama Festa",
@@ -112,7 +113,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "You're no more than a fool if you'd<n>go to\nsuch lengths for someone you<n>just met.",
+            "text": "You're no more than a fool if you'd go<n>to\nsuch lengths for someone you just<n>met.",
             "choice_data_list": [
                 "Even so, I'm doing it!",
                 "Even so, I'm doing it!"
@@ -120,19 +121,19 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "...You're just intent on putting\na<n>damper on things, huh?"
+            "text": "...You're just intent on putting\na damper<n>on things, huh?"
         },
         {
             "name": "Nakayama Festa",
-            "text": "...I'm outta here. It seems\ntoday's not<n>the day."
+            "text": "...I'm outta here. It seems today's not the<n>day."
         },
         {
             "name": "Figure in Black C",
-            "text": "Huh?! What the hell? You said this<n>\nwas the only day you had time!"
+            "text": "Huh?! What the hell? You said this\nwas<n>the only day you had time!"
         },
         {
             "name": "Angel of the Night",
-            "text": "...I don't mind. There's no point if<n>\nyou're not in the mood for it. After\nall,<n>I want to face you at your best."
+            "text": "...I don't mind. There's no point if\nyou're<n>not in the mood for it. After\nall, I want<n>to face you at your best."
         },
         {
             "name": "Figure in Black B",
@@ -140,11 +141,11 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "My game was interrupted and I've<n>\ngot practically nothing to show\nfor it.<n>What a waste of a night."
+            "text": "My game was interrupted and I've got<n>practically\nnothing to show for it. What<n>a waste of a night."
         },
         {
             "name": "Nakayama Festa",
-            "text": "Still, it's been some time\nsince I saw<n>a scene like that...\nHeh. See ya<n>around, <i>Trainer.</i>"
+            "text": "Still, it's been some time since I saw a<n>scene\nlike that... Heh. See ya around,<n><i>Trainer.</i>"
         },
         {
             "name": "Nakayama Festa",
@@ -163,7 +164,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Tch! The hell'd ya do that for?!<n>\nThings were just about to get<n>\ninteresting! I was right on the edge!",
+            "text": "Tch! The hell'd ya do that for?! Things<n>were just\nabout to get interesting! I was<n>right on the edge!",
             "choice_data_list": [
                 "We're even more on the edge right now."
             ]
@@ -172,8 +173,8 @@
             "name": "Nakayama Festa",
             "text": "...Huh? Whaddya mean?",
             "choice_data_list": [
-                "I mean, we're in deep\ntrouble if we get caught,\nright?",
-                "I mean, we're in deep\ntrouble if we get caught,\nright?"
+                "I mean, we're in deep trouble if we get caught,\nright?",
+                "I mean, we're in deep trouble if we get caught,\nright?"
             ]
         },
         {
@@ -182,7 +183,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Heheh. Hahaha! Looks like we\nreally<n>are cut from the same cloth."
+            "text": "Heheh. Hahaha! Looks like we\nreally are<n>cut from the same cloth."
         },
         {
             "name": "Monólogo",
@@ -201,7 +202,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "...And we've crossed the finish line.<n>\nI've pulled off a daring escape,<n>joined\nby an addlebrained trainer...<n>Haha."
+            "text": "...And we've crossed the finish line.\nI've<n>pulled off a daring escape, joined\nby an<n>addlebrained trainer... Haha."
         }
     ]
 }

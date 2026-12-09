@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Acho que não posso esquecer que<n>você é um\nadulto, Treinador — por<n>mais fofo que seja.",
+            "text": "Acho que não posso esquecer que você<n>é um\nadulto, Treinador — por mais fofo<n>que seja.",
             "choice_data_list": [
                 "O que te fez pensar nisso?",
                 "O que te fez pensar nisso?"
@@ -22,11 +23,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hoje estou me sentindo ótima, já<n>\nque pude mimar você bastante! ♪"
+            "text": "Hoje estou me sentindo ótima, já\nque<n>pude mimar você bastante! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Fico até sem palavras... mas pelo<n>\nmenos ela parece ter descansado<n>bem."
+            "text": "Fico até sem palavras... mas pelo\nmenos<n>ela parece ter descansado bem."
         }
     ]
 }

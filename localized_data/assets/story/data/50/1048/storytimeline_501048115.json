@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Local A",
-            "text": "Ah, saiu a Twinkle Monthly deste<n>\nmês. Eu sabia que a matéria\nsobre a<n>Oka Sho ia ser enorme."
+            "text": "Ah, saiu a Twinkle Monthly deste mês.<n>Eu sabia\nque a matéria sobre a Oka Sho<n>ia ser enorme."
         },
         {
             "name": "Local B",
-            "text": "Mas a vencedora da Satsuki Sho foi<n>\nincrível mesmo! ...Qual era o nome<n>dela?"
+            "text": "Mas a vencedora da Satsuki Sho foi<n>\nincrível mesmo! ...Qual era o nome dela?"
         },
         {
             "name": "Gyaru A",
-            "text": "Ah, Jordan! Aquelas unhas que você<n>postou\nontem estavam fofíssimas!<n>Tipo, tô obcecada!"
+            "text": "Ah, Jordan! Aquelas unhas que você<n>postou\nontem estavam fofíssimas! Tipo,<n>tô obcecada!"
         },
         {
             "name": "Tosen Jordan",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Nossa, ficou bom demais!\nVou postar<n>no UmaTok.",
+            "text": "Nossa, ficou bom demais!\nVou postar no<n>UmaTok.",
             "color_text_info_list": [
                 "UmaTok"
             ]
@@ -53,7 +54,7 @@
         },
         {
             "name": "Professora",
-            "text": "Ei! Já chega! Vou conversar\ncom seu<n>treinador!"
+            "text": "Ei! Já chega! Vou conversar com seu<n>treinador!"
         },
         {
             "name": "Tosen Jordan",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Olha só quem apareceu! Tosen<n>Jordan. E aí?"
+            "text": "Olha só quem apareceu! Tosen Jordan. E<n>aí?"
         },
         {
             "name": "Tosen Jordan",
@@ -73,11 +74,11 @@
         },
         {
             "name": "Gyaru B",
-            "text": "Meu Deus! Aquela é a Jordan... com<n>a City?!\nTipo, essa é a dupla mais<n>poderosa de todas!"
+            "text": "Meu Deus! Aquela é a Jordan... com a<n>City?!\nTipo, essa é a dupla mais<n>poderosa de todas!"
         },
         {
             "name": "Gold City",
-            "text": "Heh. Parece que você tem algumas<n>\nfãs. Continua assim, Jordan."
+            "text": "Heh. Parece que você tem algumas\nfãs.<n>Continua assim, Jordan."
         },
         {
             "name": "Tosen Jordan",
@@ -108,18 +109,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela é uma treinadora que entrou na<n>Tracen\nna mesma época que eu. Nós<n>duas nos\nesforçamos bastante pra<n>ajudar uma\nà outra a sermos<n>treinadoras melhores."
+            "text": "Ela é uma treinadora que entrou na<n>Tracen\nna mesma época que eu. Nós<n>duas nos\nesforçamos bastante pra<n>ajudar uma à\noutra a sermos treinadoras<n>melhores."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Você vai assistir a \"Uma Nova<n>\nProposta para sapatos de Treino\"?",
+            "text": "Você vai assistir a \"Uma Nova\nProposta<n>para sapatos de Treino\"?",
             "choice_data_list": [
                 "Vou. Também vou..."
             ]
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Ah, nem precisa falar! Você\ntambém<n>vai assistir a \"Pliometria\nna Prática\" e<n>\"Padrões de Corrida\ne Estratégia<n>Competitiva\"?"
+            "text": "Ah, nem precisa falar! Você também vai<n>\nassistir a \"Pliometria na Prática\" e<n>\"Padrões\nde Corrida e Estratégia<n>Competitiva\"?"
         },
         {
             "name": "Trainer Kiryuin",
@@ -127,7 +128,7 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Pensei que poderíamos comparar<n>\nnossas anotações caso seja\ndifícil<n>acompanhar o conteúdo.",
+            "text": "Pensei que poderíamos comparar\nnossas<n>anotações caso seja\ndifícil acompanhar<n>o conteúdo.",
             "choice_data_list": [
                 "Claro!"
             ]
@@ -138,30 +139,30 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Como ultrapassar corredoras da<n>dianteira\nobservando seus sinais.<n>Praticar a\nprevisão dos movimentos<n>em duplas, com\numa correndo à<n>frente da outra... Hmm."
+            "text": "Como ultrapassar corredoras da<n>dianteira\nobservando seus sinais.<n>Praticar a previsão\ndos movimentos em<n>duplas, com uma\ncorrendo à frente da<n>outra... Hmm."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Meek é boa tanto como corredora de<n>\nritmo quanto como velocista final,<n>então\nesse treino deve ser eficaz pra<n>ela!"
+            "text": "Meek é boa tanto como corredora\nde<n>ritmo quanto como velocista final,<n>\nentão esse treino deve ser eficaz pra ela!"
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Ah, Treinador <username>!\nSe<n>não for incômodo, que tal<n>\nexperimentarmos esse método<n>juntas?"
+            "text": "Ah, Treinador <username>!\nSe não for<n>incômodo, que tal\nexperimentarmos<n>esse método juntas?"
         },
         {
             "name": "Monólogo",
-            "text": "Não poderia ter recebido uma<n>sugestão\nmelhor. Tosen Jordan<n>também é ótima\ncomo corredora de<n>ritmo e velocista\nfinal. Esse treino<n>certamente será útil.",
+            "text": "Não poderia ter recebido uma sugestão<n>\nmelhor. Tosen Jordan também é ótima<n>\ncomo corredora de ritmo e velocista<n>\nfinal. Esse treino certamente será útil.",
             "choice_data_list": [
                 "Será um prazer!"
             ]
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Muito obrigada! Estou ansiosa por<n>isso!"
+            "text": "Muito obrigada! Estou ansiosa por isso!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Tosen Jordan e eu nos<n>juntamos à\nTreinadora Kiryuin e sua<n>aluna, Happy Meek,\npara uma<n>sessão de treino em conjunto.",
+            "text": "E assim, Tosen Jordan e eu nos juntamos<n>à\nTreinadora Kiryuin e sua aluna, Happy<n>Meek,\npara uma sessão de treino em<n>conjunto.",
             "color_text_info_list": [
                 "Happy Meek"
             ]
@@ -172,7 +173,7 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Meek. Hoje, gostaria que vocês<n>\nduas praticassem assumir a\nliderança<n>depois da terceira curva."
+            "text": "Meek. Hoje, gostaria que vocês\nduas<n>praticassem assumir a\nliderança depois<n>da terceira curva."
         },
         {
             "name": "Happy Meek",
@@ -180,17 +181,17 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Uma de vocês ficará atrás até a<n>última\ncurva, observando os sinais da<n>outra."
+            "text": "Uma de vocês ficará atrás até a última<n>\ncurva, observando os sinais da outra."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Veja se ela se move para dentro ou<n>\npara fora, como muda a distribuição<n>do\npeso... Depois, use esses sinais<n>pra\ndecidir a melhor forma de<n>ultrapassá-la."
+            "text": "Veja se ela se move para dentro ou\npara<n>fora, como muda a distribuição\ndo<n>peso... Depois, use esses sinais pra<n>\ndecidir a melhor forma de ultrapassá-la."
         },
         {
             "name": "Tosen Jordan",
             "text": "Caramba. Isso é tipo coisa de outro<n>nível.\nTá muito além da minha<n>capacidade.",
             "choice_data_list": [
-                "Você poderia explicar de um jeito\num pouquinho mais simples?"
+                "Você poderia explicar de um\njeito um pouquinho mais simples?"
             ]
         },
         {
@@ -199,11 +200,11 @@
         },
         {
             "name": "Happy Meek",
-            "text": "Tudo bem, Treinadora. Não precisa\nse<n>esforçar pra simplificar."
+            "text": "Tudo bem, Treinadora. Não\nprecisa se<n>esforçar pra simplificar."
         },
         {
             "name": "Happy Meek",
-            "text": "Quero entender o que você disse...<n>Também\nvou estudar essas palavras<n>difíceis."
+            "text": "Quero entender o que você disse...<n>\nTambém vou estudar essas palavras<n>difíceis."
         },
         {
             "name": "Trainer Kiryuin",
@@ -227,11 +228,11 @@
         },
         {
             "name": "Happy Meek",
-            "text": "Mas minha treinadora se\nesforça<n>muito por minha causa."
+            "text": "Mas minha treinadora se\nesforça muito<n>por minha causa."
         },
         {
             "name": "Happy Meek",
-            "text": "Eu... quero estar à altura disso.<n>Mesmo\nsendo difícil, também preciso<n>me esforçar."
+            "text": "Eu... quero estar à altura disso. Mesmo<n>\nsendo difícil, também preciso me<n>esforçar."
         },
         {
             "name": "Tosen Jordan",
@@ -239,7 +240,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "...Mas tipo, não tem vezes em que<n>\nvocê simplesmente não consegue<n>\nentender, mesmo querendo muito?"
+            "text": "...Mas tipo, não tem vezes em que\nvocê<n>simplesmente não consegue\nentender,<n>mesmo querendo muito?"
         },
         {
             "name": "Tosen Jordan",
@@ -264,7 +265,7 @@
             "name": "Tosen Jordan",
             "text": "Ahh, tipo...",
             "choice_data_list": [
-                "Se as orelhas dela se mexerem na\nquarta curva, passe pelo lado de dentro."
+                "Se as orelhas dela se mexerem na quarta\ncurva, passe pelo lado de dentro."
             ]
         },
         {
@@ -273,7 +274,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "É só isso mesmo? Era disso que ela<n>\ntava falando com toda aquela história<n>de\ndistribuir o peso e observar os<n>sinais?",
+            "text": "É só isso mesmo? Era disso que ela tava<n>\nfalando com toda aquela história de<n>\ndistribuir o peso e observar os sinais?",
             "choice_data_list": [
                 "Não precisa pensar demais."
             ]
@@ -284,11 +285,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Elas começam o exercício, e dessa<n>vez\né a vez de Tosen Jordan<n>ultrapassar."
+            "text": "Elas começam o exercício, e dessa vez\né<n>a vez de Tosen Jordan ultrapassar."
         },
         {
             "name": "Happy Meek",
-            "text": "Se a corredora da frente fizer um<n>movimento\ntípico de quem vai manter<n>a liderança... É\npossível confundir a<n>adversária e... hã?"
+            "text": "Se a corredora da frente fizer um<n>movimento\ntípico de quem vai manter a<n>liderança...\nÉ possível confundir a<n>adversária e... hã?"
         },
         {
             "name": "Tosen Jordan",
@@ -296,7 +297,7 @@
         },
         {
             "name": "Happy Meek",
-            "text": "Hã? Não tô ouvindo os passos dela<n>se\naproximando. Será que ela... não<n>vai\ntentar me ultrapassar? Então,<n>acho que..."
+            "text": "Hã? Não tô ouvindo os passos dela se<n>\naproximando. Será que ela... não vai<n>\ntentar me ultrapassar? Então, acho<n>que..."
         },
         {
             "name": "Happy Meek",
@@ -304,15 +305,15 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "(As orelhas dela se mexeram na<n>\nquarta curva! Isso significa que...)"
+            "text": "(As orelhas dela se mexeram na\nquarta<n>curva! Isso significa que...)"
         },
         {
             "name": "Happy Meek",
-            "text": "Ela vai avançar! Não\nposso deixar...<n>Hã? Aaaah!"
+            "text": "Ela vai avançar! Não posso deixar... Hã?<n>Aaaah!"
         },
         {
             "name": "Monólogo",
-            "text": "Na quarta curva, Happy Meek abaixa<n>as\norelhas e acelera, mas a força<n>centrífuga a\nempurra cada vez mais<n>para o lado de fora."
+            "text": "Na quarta curva, Happy Meek abaixa as<n>\norelhas e acelera, mas a força centrífuga<n>a\nempurra cada vez mais para o lado de<n>fora."
         },
         {
             "name": "Tosen Jordan",
@@ -324,26 +325,26 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Treinador <username>. Aquilo<n>foi...",
+            "text": "Treinador <username>. Aquilo foi...",
             "choice_data_list": [
                 "A estratégia só funciona numa\nsituação bem específica, mas..."
             ]
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "É verdade que o espaço interno<n>costuma\nficar livre quando elas<n>aceleram na\nquarta curva. A força<n>centrífuga vai\nempurrá-las para fora<n>de qualquer jeito."
+            "text": "É verdade que o espaço interno costuma<n>\nficar livre quando elas aceleram na<n>\nquarta curva. A força centrífuga vai<n>\nempurrá-las para fora de qualquer jeito."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "E também é verdade que muitas<n>\nUmamusume abaixam as orelhas<n>\ninstintivamente quando estão prestes<n>\na disparar... inclusive a Meek."
+            "text": "E também é verdade que muitas<n>Umamusume\nabaixam as orelhas<n>instintivamente quando\nestão prestes a<n>disparar... inclusive a Meek."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Pensando bem, é simples até demais.<n>Fiquei\ntão concentrada no que<n>ouvimos na palestra\nque esqueci de<n>um sinal básico como esse."
+            "text": "Pensando bem, é simples até demais.<n>Fiquei\ntão concentrada no que ouvimos<n>na palestra\nque esqueci de um sinal<n>básico como esse."
         },
         {
             "name": "Happy Meek",
-            "text": "Ela me ultrapassou, treinadora...<n>Mesmo\nvocê tendo me ensinado o<n>que fazer..."
+            "text": "Ela me ultrapassou, treinadora... Mesmo<n>\nvocê tendo me ensinado o que fazer..."
         },
         {
             "name": "Trainer Kiryuin",
@@ -355,15 +356,15 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Esse exercício foi muito esclarecedor.<n>Que\ntal conversarmos sobre ele<n>quando voltarmos?\nTem tanta coisa<n>que quero te ensinar."
+            "text": "Esse exercício foi muito esclarecedor.<n>Que tal\nconversarmos sobre ele quando<n>voltarmos?\nTem tanta coisa que quero<n>te ensinar."
         },
         {
             "name": "Happy Meek",
-            "text": "Sim... Eu gostaria. Quero entender o<n>\nque você estava tentando me<n>ensinar!"
+            "text": "Sim... Eu gostaria. Quero entender o\nque<n>você estava tentando me ensinar!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, nosso treino em\nconjunto<n>chega ao fim."
+            "text": "E assim, nosso treino em conjunto chega<n>ao fim."
         },
         {
             "name": "Tosen Jordan",
@@ -379,7 +380,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Esse é o seu problema.\nAprende a<n>aceitar um elogio, pô."
+            "text": "Esse é o seu problema. Aprende\na<n>aceitar um elogio, pô."
         },
         {
             "name": "Tosen Jordan",
@@ -391,7 +392,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "...Se ao menos eu conseguisse<n>entender\ntodas as suas estratégias,<n>talvez pudesse\nme tornar uma<n>corredora ainda melhor."
+            "text": "...Se ao menos eu conseguisse entender<n>\ntodas as suas estratégias, talvez<n>pudesse\nme tornar uma corredora ainda<n>melhor."
         }
     ]
 }

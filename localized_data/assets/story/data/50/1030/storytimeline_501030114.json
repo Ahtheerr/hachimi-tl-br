@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "É isso mesmo! Fiquei arrepiada<n>\nvendo você correr contra a Bourbon!"
+            "text": "É isso mesmo! Fiquei arrepiada\nvendo<n>você correr contra a Bourbon!"
         },
         {
             "name": "Umamusume B",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Sim! A Bourbon é\nsuper-rápida... E<n>muito incrível!"
+            "text": "Sim! A Bourbon é\nsuper-rápida... E muito<n>incrível!"
         },
         {
             "name": "Umamusume A",
-            "text": "Por isso, não pode desistir,\nRice!<n>Vamos torcer por você!"
+            "text": "Por isso, não pode desistir,\nRice! Vamos<n>torcer por você!"
         },
         {
             "name": "Rice Shower",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Todo mundo na arquibancada estava<n>\ntorcendo por ela na Kikuka Sho,<n>então...",
+            "text": "Todo mundo na arquibancada estava<n>\ntorcendo por ela na Kikuka Sho, então...",
             "choice_data_list": [
                 "Eles também estavam torcendo\nporque a rival dela estava lá — você.",
                 "Eles também estavam torcendo\nporque a rival dela estava lá — você."
@@ -61,11 +62,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah... N-não me elogie\ntanto assim,<n>Maninho..."
+            "text": "Ah... N-não me elogie tanto assim,<n>Maninho..."
         },
         {
             "name": "Rice Shower",
-            "text": "Ah... N-não me elogie\ntanto assim,<n>Maninha..."
+            "text": "Ah... N-não me elogie tanto assim,<n>Maninha..."
         },
         {
             "name": "Rice Shower",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Umamusume B",
-            "text": "Olha só o que aconteceu com a<n>Bourbon...\nEla está sempre em<n>perfeita forma,\nmas logo depois de<n>correr contra\na Rice Shower... Bem,<n>você sabe."
+            "text": "Olha só o que aconteceu com a<n>\nBourbon... Ela está sempre em perfeita<n>\nforma, mas logo depois de correr\ncontra<n>a Rice Shower... Bem, você sabe."
         },
         {
             "name": "Monólogo",
@@ -112,7 +113,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Por que eu sempre trago infortúnio<n>\npara as pessoas ao meu redor?\nPor<n>que sempre causo problemas?!",
+            "text": "Por que eu sempre trago infortúnio\npara<n>as pessoas ao meu redor?\nPor que<n>sempre causo problemas?!",
             "choice_data_list": [
                 "Rice..."
             ]
@@ -127,19 +128,19 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Fique longe! Vocês só vai se<n>\nmachucar se chegar perto de mim!"
+            "text": "Fique longe! Vocês só vai se\nmachucar<n>se chegar perto de mim!"
         },
         {
             "name": "Rice Shower",
-            "text": "...Por mais que treinasse, Bourbon<n>\nnunca havia se machucado... Até<n>que..."
+            "text": "...Por mais que treinasse, Bourbon\nnunca<n>havia se machucado... Até que..."
         },
         {
             "name": "Rice Shower",
-            "text": "A culpa é toda minha... Isso<n>aconteceu\nporque ela se tornou rival<n>da Rice..."
+            "text": "A culpa é toda minha... Isso aconteceu<n>\nporque ela se tornou rival da Rice..."
         },
         {
             "name": "Rice Shower",
-            "text": "Os três primeiros anos da carreira de<n>uma\nUmamusume mudam sua vida...<n>e eu estraguei\nesse período tão<n>importante para ela.",
+            "text": "Os três primeiros anos da carreira de<n>uma\nUmamusume mudam sua vida... e eu<n>estraguei\nesse período tão importante<n>para ela.",
             "choice_data_list": [
                 "Ela te disse isso?"
             ]
@@ -173,11 +174,11 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Não há problema. Ultimamente, já\nme<n>acostumei a receber visitas\nque vêm<n>me desejar melhoras."
+            "text": "Não há problema. Ultimamente, já me<n>acostumei\na receber visitas que vêm me<n>desejar melhoras."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Agora, por favor, diga\nqual é o seu<n>objetivo."
+            "text": "Agora, por favor, diga qual é o seu<n>objetivo."
         },
         {
             "name": "Rice Shower",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "A culpa é da Rice por você ter se<n>\nmachucado! Eu estraguei esse<n>\nperíodo tão importante para você!"
+            "text": "A culpa é da Rice por você ter\nse<n>machucado! Eu estraguei esse\nperíodo<n>tão importante para você!"
         },
         {
             "name": "Mihono Bourbon",
@@ -193,7 +194,7 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Por que está se desculpando? Meus<n>\ndados indicam que você não tem<n>relação\nalguma com a causa da<n>minha lesão."
+            "text": "Por que está se desculpando? Meus<n>\ndados indicam que você não tem<n>relação\nalguma com a causa da minha<n>lesão."
         },
         {
             "name": "Rice Shower",
@@ -201,11 +202,11 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Seu raciocínio é insuficiente. Minha<n>\nprobabilidade de sofrer uma lesão<n>permaneceu\nconstante. Conclusão:<n>sua teoria não\ntem praticamente<n>nenhum fundamento."
+            "text": "Seu raciocínio é insuficiente. Minha<n>\nprobabilidade de sofrer uma lesão<n>permaneceu\nconstante. Conclusão: sua<n>teoria não\ntem praticamente nenhum<n>fundamento."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Se insiste que possui a capacidade<n>de atrair\ninfortúnios, então testarei<n>essa hipótese\nusando a mim mesma<n>como objeto de estudo."
+            "text": "Se insiste que possui a capacidade de<n>atrair\ninfortúnios, então testarei essa<n>hipótese\nusando a mim mesma como<n>objeto de estudo."
         },
         {
             "name": "Rice Shower",
@@ -217,7 +218,7 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Percebi seu potencial de\ncrescimento<n>na Kikuka Sho.\nDepositei minhas<n>expectativas nele."
+            "text": "Percebi seu potencial de crescimento na<n>Kikuka\nSho. Depositei minhas<n>expectativas nele."
         },
         {
             "name": "Mihono Bourbon",
@@ -225,11 +226,11 @@
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Também previ a possibilidade de um<n>\nsuposto milagre: que, um dia, nós<n>duas\npudéssemos disputar a corrida<n>definitiva."
+            "text": "Também previ a possibilidade de um<n>\nsuposto milagre: que, um dia, nós duas<n>\npudéssemos disputar a corrida<n>definitiva."
         },
         {
             "name": "Mihono Bourbon",
-            "text": "Se minha má sorte tiver alguma<n>\nrelação com você, Rice, então\nessa<n>corrida jamais acontecerá."
+            "text": "Se minha má sorte tiver alguma\nrelação<n>com você, Rice, então\nessa corrida<n>jamais acontecerá."
         },
         {
             "name": "Rice Shower",
@@ -245,7 +246,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower não consegue<n>responder, abalada\naté o âmago<n>pelas palavras de Bourbon."
+            "text": "Rice Shower não consegue responder,<n>abalada\naté o âmago pelas palavras de<n>Bourbon."
         }
     ]
 }

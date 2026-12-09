@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, enquanto\npasseava com<n>Oguri Cap..."
+            "text": "Certo dia, enquanto passeava com<n>Oguri Cap..."
         },
         {
             "name": "Oguri Cap",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela está encarando uma máquina de<n>garra\ncheia de bichinhos de pelúcia<n>das Umamusume.",
+            "text": "Ela está encarando uma máquina de<n>garra\ncheia de bichinhos de pelúcia das<n>Umamusume.",
             "choice_data_list": [
                 "Você quer um bichinho de pelúcia?",
                 "Você quer um bichinho de pelúcia?"
@@ -18,15 +19,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Eles me lembram os bichinhos de<n>\npelúcia que a Masa costumava me<n>dar."
+            "text": "Eles me lembram os bichinhos de\npelúcia<n>que a Masa costumava me dar."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sempre que eu vencia uma corrida, a<n>\nMasa me dava um bichinho de<n>pelúcia pra\nme incentivar a continuar<n>me esforçando."
+            "text": "Sempre que eu vencia uma corrida, a<n>Masa\nme dava um bichinho de pelúcia<n>pra me\nincentivar a continuar me<n>esforçando."
         },
         {
             "name": "Oguri Cap",
-            "text": "Eles tinham formatos meio estranhos<n>e eram\nfeitos à mão, mas me<n>deixavam muito feliz.",
+            "text": "Eles tinham formatos meio estranhos e<n>eram\nfeitos à mão, mas me deixavam<n>muito feliz.",
             "choice_data_list": [
                 "Certo, vamos pegar um!"
             ]
@@ -40,7 +41,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ah... Obrigada. Fico feliz em ouvir<n>\nvocê dizer isso. Nesse caso, vou<n>\ncontinuar me esforçando por você."
+            "text": "Ah... Obrigada. Fico feliz em ouvir\nvocê<n>dizer isso. Nesse caso, vou\ncontinuar me<n>esforçando por você."
         },
         {
             "name": "Monólogo",

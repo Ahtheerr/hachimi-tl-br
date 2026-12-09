@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Matikanefukukitaru me\narrasta pela<n>mão certo dia."
+            "text": "Matikanefukukitaru me\narrasta pela mão<n>certo dia."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Treinador, hoje vamos escalar uma<n>montanha.\nTalvez eu não consiga<n>mover montanhas, mas\ncom certeza<n>consigo mover estas pernas!",
+            "text": "Treinador, hoje vamos escalar uma<n>montanha.\nTalvez eu não consiga mover<n>montanhas,\nmas com certeza consigo<n>mover estas pernas!",
             "choice_data_list": [
                 "Por que vamos escalar uma montanha do nada?"
             ]
@@ -17,23 +18,23 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Se você ligar para um certo número<n>de\ntelefone de um lugar místico,<n>dizem que\nvocê ganha muita sorte...<n>supostamente!"
+            "text": "Se você ligar para um certo número de<n>\ntelefone de um lugar místico, dizem que<n>\nvocê ganha muita sorte... supostamente!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Então, meu plano é escalar esta<n>\nfamosa montanha espiritual\ne ligar<n>para esse número!"
+            "text": "Então, meu plano é escalar esta famosa<n>\nmontanha espiritual e ligar para esse<n>número!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Vamos nessa! Nem pedras\nnem<n>raízes vão me impedir!"
+            "text": "Vamos nessa! Nem pedras\nnem raízes<n>vão me impedir!"
         },
         {
             "name": "Monólogo",
-            "text": "Subimos a montanha, mas<n>descobrimos\nque não são pedras<n>nem raízes\ncom que devemos nos<n>preocupar."
+            "text": "Subimos a montanha, mas descobrimos<n>\nque não são pedras nem raízes\ncom que<n>devemos nos preocupar."
         },
         {
             "name": "Fantasma",
-            "text": "Mwahaha! Então você ousou mostrar<n>\na cara! Você não sairá vivo deste<n>lugar!"
+            "text": "Mwahaha! Então você ousou mostrar a<n>\ncara! Você não sairá vivo deste lugar!"
         },
         {
             "name": "Fantasma",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ignorando os lamentos aterrorizantes,<n>\nseguimos em frente pela trilha. Esta<n>\nrealmente é uma montanha<n>espiritual... no\nsentido de parecer<n>estar cheia de espíritos."
+            "text": "Ignorando os lamentos aterrorizantes,<n>\nseguimos em frente pela trilha. Esta<n>\nrealmente é uma montanha espiritual...<n>no\nsentido de parecer estar cheia de<n>espíritos."
         },
         {
             "name": "Matikanefukukitaru",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ouvindo o quê? Ah, os passarinhos?<n>Até que\neles têm um canto bonitinho,<n>né? Piu, piu!",
+            "text": "Ouvindo o quê? Ah, os passarinhos? Até<n>que\neles têm um canto bonitinho, né?<n>Piu, piu!",
             "choice_data_list": [
                 "Você não está percebendo nenhum espírito?",
                 "Você não está percebendo nenhum espírito?"
@@ -69,19 +70,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por mais obcecada que seja por tudo<n>que\nenvolva o sobrenatural, parece<n>que ela\nnão tem nem um pingo de<n>sexto sentido."
+            "text": "Por mais obcecada que seja por tudo<n>que\nenvolva o sobrenatural, parece que<n>ela\nnão tem nem um pingo de sexto<n>sentido."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ufa. Certo, acho que esse lugar<n>serve."
+            "text": "Ufa. Certo, acho que esse lugar serve."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Não vamos perder tempo. Agora,<n>\nonde está aquele número da sorte?"
+            "text": "Não vamos perder tempo. Agora,\nonde<n>está aquele número da sorte?"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "M-minha nossa! Bem na hora em que<n>\neu ia ligar, meu celular começou a<n>tocar!"
+            "text": "M-minha nossa! Bem na hora em que eu<n>\nia ligar, meu celular começou a tocar!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -89,11 +90,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Hm, talvez seja melhor atender?<n>Afinal,\nestamos numa montanha da<n>sorte. Não tem\ncomo receber uma<n>ligação azarada aqui."
+            "text": "Hm, talvez seja melhor atender? Afinal,<n>\nestamos numa montanha da sorte. Não<n>tem\ncomo receber uma ligação azarada<n>aqui."
         },
         {
             "name": "Monólogo",
-            "text": "Eu não compartilho desse otimismo,<n>\nconsiderando o que anda rondando<n>\neste lugar. Hora de decidir.",
+            "text": "Eu não compartilho desse otimismo,<n>\nconsiderando o que anda rondando\neste<n>lugar. Hora de decidir.",
             "choice_data_list": [
                 "Atende então.",
                 "Acho melhor não atender..."
@@ -101,11 +102,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Tá bom! Hehe, acho que o dono<n>\ndesse número da sorte simplesmente<n>\nnão resistiu e resolveu me ligar."
+            "text": "Tá bom! Hehe, acho que o dono\ndesse<n>número da sorte simplesmente\nnão<n>resistiu e resolveu me ligar."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Alô, estou falando com Mash Q.<n>Sorte?"
+            "text": "Alô, estou falando com Mash Q. Sorte?"
         },
         {
             "name": "Taiki Shuttle",
@@ -113,11 +114,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ah, é você, Taiki... Meu celular<n>mostrou\ncomo número desconhecido.<n>Você está\nusando um telefone público<n>ou algo assim?"
+            "text": "Ah, é você, Taiki... Meu celular mostrou<n>\ncomo número desconhecido. Você está<n>\nusando um telefone público ou algo<n>assim?"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "É que eu estava prestes a ligar\npara<n>um número que traz felicidade."
+            "text": "É que eu estava prestes a ligar para\num<n>número que traz felicidade."
         },
         {
             "name": "Taiki Shuttle",
@@ -125,7 +126,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Você não calçou as botas ao<n>contrário,\nnão? Porque eu só conheço<n>número\nque amaldiçoa quem liga pra<n>ele. Hehe..."
+            "text": "Você não calçou as botas ao contrário,<n>\nnão? Porque eu só conheço número que<n>\namaldiçoa quem liga pra ele. Hehe..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -145,11 +146,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eeeyikes! Eu não quero ser<n>\namaldiçoada! Socorroooooo!"
+            "text": "Eeeyikes! Eu não quero ser\namaldiçoada!<n>Socorroooooo!"
         },
         {
             "name": "Monólogo",
-            "text": "Matikanefukukitaru desce a<n>montanha\nnuma velocidade que<n>deixaria\naté um maratonista sem<n>fôlego."
+            "text": "Matikanefukukitaru desce a montanha<n>\nnuma velocidade que deixaria\naté um<n>maratonista sem fôlego."
         },
         {
             "name": "Taiki Shuttle",
@@ -157,7 +158,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Como assim? Eu falei pra você<n>quando\nestávamos conversando no<n>telefone."
+            "text": "Como assim? Eu falei pra você quando<n>\nestávamos conversando no telefone."
         },
         {
             "name": "Matikanefukukitaru",
@@ -165,23 +166,23 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Se você não tivesse me contado<n>sobre\naquele número amaldiçoado, eu<n>teria\nme metido numa bela enrascada."
+            "text": "Se você não tivesse me contado sobre<n>\naquele número amaldiçoado, eu teria<n>\nme metido numa bela enrascada."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Que aviso? Do que você está<n>falando?\nA gente nem conversou por<n>telefone!"
+            "text": "Que aviso? Do que você está falando?<n>\nA gente nem conversou por telefone!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Claro que conversou, sua boba! Você<n>me ligou\nmais cedo... de um telefone...<n>público..."
+            "text": "Claro que conversou, sua boba! Você<n>me\nligou mais cedo... de um telefone...<n>público..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Mas por que faria isso se você tem<n>\nseu próprio celular bem... aí? Ah..."
+            "text": "Mas por que faria isso se você tem\nseu<n>próprio celular bem... aí? Ah..."
         },
         {
             "name": "Monólogo",
-            "text": "Quem foi que ligou, afinal? Seja quem<n>\nfor, toda aquela correria pela<n>montanha\nparece ter feito bem para a<n>Fukukitaru."
+            "text": "Quem foi que ligou, afinal? Seja quem<n>\nfor, toda aquela correria pela montanha<n>\nparece ter feito bem para a Fukukitaru."
         },
         {
             "name": "Matikanefukukitaru",
@@ -201,7 +202,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Isso não parece ser um bom\nsinal...<n>Estou sentindo que\nalguma coisa<n>ruim vai acontecer..."
+            "text": "Isso não parece ser um bom sinal... Estou<n>\nsentindo que alguma coisa ruim vai<n>acontecer..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -216,11 +217,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ughaa! E-eu não fazia ideia!<n>Socorrooo!"
+            "text": "Ughaa! E-eu não fazia ideia! Socorrooo!"
         },
         {
             "name": "Monólogo",
-            "text": "Matikanefukukitaru dispara<n>montanha\nabaixo o mais rápido que<n>consegue."
+            "text": "Matikanefukukitaru dispara montanha<n>\nabaixo o mais rápido que consegue."
         },
         {
             "name": "Matikanefukukitaru",
@@ -247,7 +248,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Acho que ela vai fingir que o\ncelular<n>não está amaldiçoado e\ncontinuar<n>usando mesmo assim."
+            "text": "Acho que ela vai fingir que o celular não<n>está\namaldiçoado e continuar usando<n>mesmo assim."
         }
     ]
 }

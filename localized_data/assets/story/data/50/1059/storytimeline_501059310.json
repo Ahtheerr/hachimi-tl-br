@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "<i>Huff... huff! Wheeze! Puff...</i>"
@@ -17,19 +18,19 @@
         },
         {
             "name": "Air Groove",
-            "text": "You ran spectacularly, Dober. Can<n>you walk?"
+            "text": "You ran spectacularly, Dober. Can you<n>walk?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Air Groove... I'm sorry...\nYou don't<n>have to—"
+            "text": "Air Groove... I'm sorry... You don't have<n>to—"
         },
         {
             "name": "Air Groove",
-            "text": "Lean on me all you want, and don't<n>\ntalk unless you really must. I'll walk<n>\nwith you to the winner's circle."
+            "text": "Lean on me all you want, and don't\ntalk<n>unless you really must. I'll walk\nwith you<n>to the winner's circle."
         },
         {
             "name": "Air Groove",
-            "text": "Your fans are awaiting your<n>\ntriumphant return, champion."
+            "text": "Your fans are awaiting your\ntriumphant<n>return, champion."
         },
         {
             "name": "Dober's Fans",
@@ -40,11 +41,11 @@
             "text": "<i>Wheeze...</i> Urgh..."
         },
         {
-            "text": "(...It's useless. I don't have\nthe<n>energy to face them...)"
+            "text": "(...It's useless. I don't have\nthe energy to<n>face them...)"
         },
         {
             "name": "Groove's Fans",
-            "text": "Air Groove! You were so,\nso close!<n>You did great!"
+            "text": "Air Groove! You were so,\nso close! You<n>did great!"
         },
         {
             "name": "Air Groove",
@@ -55,7 +56,7 @@
             "text": "(Air Groove...)"
         },
         {
-            "text": "Will I ever be able to\ncarry myself like<n>her?"
+            "text": "Will I ever be able to carry myself like<n>her?"
         },
         {
             "text": "At the very least..."
@@ -66,7 +67,7 @@
         },
         {
             "name": "Fan B",
-            "text": "Hmm, yeah, she certainly doesn't<n>have\nMcQueen's consistency. I doubt<n>she'll\nbe able to snag a victory next<n>time."
+            "text": "Hmm, yeah, she certainly doesn't have<n>\nMcQueen's consistency. I doubt she'll\nbe<n>able to snag a victory next time."
         },
         {
             "name": "Mejiro Bright",
@@ -77,29 +78,29 @@
             "text": "The following day, I find myself<n>watching\nthe rain come down from<n>inside my office."
         },
         {
-            "text": "I'm trying to get some work done in<n>\nmy office when Mejiro Dober walks<n>in.",
+            "text": "I'm trying to get some work done in\nmy<n>office when Mejiro Dober walks in.",
             "choice_data_list": [
                 "You want to use my TV? What for?"
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "Bright told me that a program about<n>this\nyear's classic racers is about to<n>start."
+            "text": "Bright told me that a program about this<n>\nyear's classic racers is about to start."
         },
         {
             "name": "Mejiro Dober",
-            "text": "They'll probably cover\nyesterday's<n>Arima Kinen too. I\nfigured I should<n>give it a watch.",
+            "text": "They'll probably cover yesterday's Arima<n>\nKinen too. I figured I should give it a<n>watch.",
             "choice_data_list": [
                 "Oh, good idea!",
                 "Oh, good idea!"
             ]
         },
         {
-            "text": "Since Mejiro Dober managed to<n>come\nin first at the Arima Kinen<n>yesterday, the\nprogram is bound to<n>feature her prominently!"
+            "text": "Since Mejiro Dober managed to come in<n>\nfirst at the Arima Kinen yesterday, the<n>\nprogram is bound to feature her<n>prominently!"
         },
         {
             "name": "Monólogo",
-            "text": "Hopefully, this will help convince\nher<n>that she's getting closer to\nbuilding a<n>new Mejiro legacy."
+            "text": "Hopefully, this will help convince her<n>that she's\ngetting closer to building a<n>new Mejiro legacy."
         },
         {
             "name": "Mejiro Dober",
@@ -107,14 +108,14 @@
         },
         {
             "name": "Announcer",
-            "text": "Moving on... Didn't Dober's<n>\nperformance at the Japanese Oaks<n>\nremind you of Mejiro Ramonu?",
+            "text": "Moving on... Didn't Dober's<n>performance at the\nJapanese Oaks<n>remind you of Mejiro Ramonu?",
             "color_text_info_list": [
                 "Mejiro Ramonu"
             ]
         },
         {
             "name": "Announcer",
-            "text": "Ah, the Dark Duchess! She sure\nwas<n>something. I still have the image\nof<n>her running etched in my mind!"
+            "text": "Ah, the Dark Duchess! She sure was<n>\nsomething. I still have the image\nof her<n>running etched in my mind!"
         },
         {
             "name": "Mejiro Dober",
@@ -122,27 +123,27 @@
         },
         {
             "name": "Commentator A",
-            "text": "We can't talk about the Arima Kinen<n>\nwithout mentioning Mejiro Palmer<n>and\nher back-to-back Grand Prix<n>victories!\nHer runaway style is the<n>stuff of dreams.",
+            "text": "We can't talk about the Arima Kinen<n>\nwithout mentioning Mejiro Palmer and<n>\nher back-to-back Grand Prix victories!<n>\nHer runaway style is the stuff of dreams.",
             "choice_data_list": [
                 "(What the...)"
             ]
         },
         {
             "name": "Commentator B",
-            "text": "Seeing Mejiro Bright win the Triple<n>\nCrown also brought back memories<n>\nof Mejiro Ryan. You can't help but<n>\nwant to cheer for her, you know?"
+            "text": "Seeing Mejiro Bright win the Triple<n>Crown also\nbrought back memories of<n>Mejiro Ryan. You\ncan't help but want to<n>cheer for her, you know?"
         },
         {
             "name": "Commentator C",
-            "text": "Exactly. And we mustn't forget the<n>\nspring Tenno Sho if we're talking<n>\nabout the Mejiro family! Mejiro<n>\nMcQueen was so impressive in it!",
+            "text": "Exactly. And we mustn't forget the<n>spring\nTenno Sho if we're talking about<n>the Mejiro\nfamily! Mejiro McQueen was<n>so impressive in it!",
             "color_text_info_list": [
                 "spring Tenno Sho"
             ]
         },
         {
-            "text": "As the segment continues, <i>Legacies<n>\nof the Mejiro Family</i> flashes across<n>\nthe screen, and footage of past<n>\nMejiros' feats is played back."
+            "text": "As the segment continues, <i>Legacies of<n>the\nMejiro Family</i> flashes across the<n>screen, and\nfootage of past Mejiros'<n>feats is played back."
         },
         {
-            "text": "The commentators continue lauding<n>\nthe bygone Mejiros' achievements,<n>\nand the social media comments at the<n>\nbottom of the screen do much the<n>same."
+            "text": "The commentators continue lauding\nthe<n>bygone Mejiros' achievements,\nand the<n>social media comments at the\nbottom of<n>the screen do much the same."
         },
         {
             "name": "Monólogo",
@@ -165,11 +166,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Bright and Mejiro Dober<n>have done\nfantastically throughout<n>their classic year."
+            "text": "Mejiro Bright and Mejiro Dober have<n>done\nfantastically throughout their<n>classic year."
         },
         {
             "name": "Monólogo",
-            "text": "And yet, no one was praising them<n>for their\naccomplishments. It was as if<n>they were just\nthere to help highlight<n>the other racers.",
+            "text": "And yet, no one was praising them for<n>their\naccomplishments. It was as if they<n>were just\nthere to help highlight the<n>other racers.",
             "choice_data_list": [
                 "That was ridiculous!"
             ]
@@ -182,11 +183,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I said let it go! To be honest,\nI knew<n>this would happen..."
+            "text": "I said let it go! To be honest,\nI knew this<n>would happen..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Yesterday during the Arima Kinen, I<n>could\ntell how intense the senior<n>racers were—and\nhow inadequate I<n>was next to them."
+            "text": "Yesterday during the Arima Kinen, I<n>could\ntell how intense the senior racers<n>were—and\nhow inadequate I was next to<n>them."
         },
         {
             "name": "Mejiro Dober",
@@ -194,7 +195,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "It was fine when all I was doing\nwas<n>blindly worshipping them. I was<n>\nsimply proud and dazzled by how<n>\nbrilliantly Ryan and the others shone."
+            "text": "It was fine when all I was doing was<n>\nblindly worshipping them. I was\nsimply<n>proud and dazzled by how\nbrilliantly<n>Ryan and the others shone."
         },
         {
             "name": "Mejiro Dober",
@@ -202,11 +203,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "It wasn't until I started chasing after<n>\nthem in earnest that I realized how<n>\ncrushingly steep the trail they blazed<n>is."
+            "text": "It wasn't until I started chasing after<n>\nthem in earnest that I realized how<n>\ncrushingly steep the trail they blazed is."
         },
         {
             "name": "Mejiro Dober",
-            "text": "And the closer I get to their\nlight, the<n>more I find myself\nimprisoned in their<n>shadows!",
+            "text": "And the closer I get to their light, the<n>more\nI find myself imprisoned in their<n>shadows!",
             "choice_data_list": [
                 "Dober..."
             ]
@@ -217,11 +218,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I promised Bright that we'd\nforge<n>new legacies as the next\ngeneration<n>of Mejiros, but..."
+            "text": "I promised Bright that we'd forge new<n>legacies\nas the next generation of<n>Mejiros, but..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I didn't realize how unfathomably\nfar<n>I would have to go in\norder to reach<n>that light."
+            "text": "I didn't realize how unfathomably far I<n>would\nhave to go in order to reach that<n>light."
         },
         {
             "name": "Mejiro Dober",
@@ -237,7 +238,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "She looks up in surprise,\nand I lock<n>eyes with her.",
+            "text": "She looks up in surprise, and I lock eyes<n>with her.",
             "choice_data_list": [
                 "And I should know. I've been\nby your side this whole time.",
                 "And I should know. I've been\nby your side this whole time."
@@ -249,27 +250,27 @@
         },
         {
             "name": "Monólogo",
-            "text": "I'll tell her as many times as I\nneed,<n>but Mejiro Dober did an\nincredible<n>job during her classic year."
+            "text": "I'll tell her as many times as I\nneed, but<n>Mejiro Dober did an\nincredible job<n>during her classic year."
         },
         {
             "name": "Mejiro Dober",
-            "text": "The truth is, I haven't\nmanaged to<n>stop my shaking..."
+            "text": "The truth is, I haven't\nmanaged to stop<n>my shaking..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Despite knowing the real reason why<n>\nI shake, I'm still scared. Even so..."
+            "text": "Despite knowing the real reason why\nI<n>shake, I'm still scared. Even so..."
         },
         {
             "name": "Monólogo",
-            "text": "No matter how hard she was<n>\ntrembling or how dispirited she felt,<n>\nshe always rose to the challenge."
+            "text": "No matter how hard she was\ntrembling<n>or how dispirited she felt,\nshe always<n>rose to the challenge."
         },
         {
             "name": "Monólogo",
-            "text": "I know better than anyone how<n>brilliant\nthe mark she's left on racing<n>history is."
+            "text": "I know better than anyone how brilliant<n>\nthe mark she's left on racing history is."
         },
         {
             "name": "Monólogo",
-            "text": "I know how much work she's put in<n>over the\npast two years, trying to<n>forge her legacy.",
+            "text": "I know how much work she's put in over<n>the\npast two years, trying to forge her<n>legacy.",
             "choice_data_list": [
                 "I won't let anyone look down on\nall your hard work! Not even you!",
                 "I won't let anyone look down on\nall your hard work! Not even you!"
@@ -285,7 +286,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "I don't care how many times I have<n>\nto say it until she believes me. I'll\nsay<n>it a million times if I have to.",
+            "text": "I don't care how many times I have\nto<n>say it until she believes me. I'll\nsay it a<n>million times if I have to.",
             "choice_data_list": [
                 "Mejiro Dober, you are an incredible racer.",
                 "Mejiro Dober, you are an incredible racer."
@@ -301,22 +302,22 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I'm so mad and disappointed,<n>\nTrainer! <i>Hic...</i> Waaaaah!"
+            "text": "I'm so mad and disappointed,\nTrainer!<n><i>Hic...</i> Waaaaah!"
         },
         {
             "name": "Monólogo",
-            "text": "The pounding rain that falls on the turf<n>\noutside seems to mirror the stream of<n>tears\nspilling down Mejiro Dober's<n>cheeks."
+            "text": "The pounding rain that falls on the turf<n>\noutside seems to mirror the stream of<n>\ntears spilling down Mejiro Dober's<n>cheeks."
         },
         {
             "name": "Monólogo",
-            "text": "I know it's my job to wipe her tears,<n>but I\ncan't stop my own from falling.<n>Tearfully,\nwe swear to make a<n>comeback from this."
+            "text": "I know it's my job to wipe her tears, but I<n>\ncan't stop my own from falling.<n>Tearfully,\nwe swear to make a comeback<n>from this."
         },
         {
             "text": "And before we know it, the rain stops."
         },
         {
             "name": "Mejiro Dober",
-            "text": "We still haven't discussed\nour next<n>goal, but..."
+            "text": "We still haven't discussed our next goal,<n>but..."
         },
         {
             "name": "Mejiro Dober",
@@ -330,7 +331,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The Osaka Hai, the spring Tenno Sho,<n>and the\nTakarazuka Kinen comprise<n>the conventional\npath the best senior<n>racers take.",
+            "text": "The Osaka Hai, the spring Tenno Sho,<n>\nand the Takarazuka Kinen comprise the<n>\nconventional path the best senior racers<n>take.",
             "choice_data_list": [
                 "All the more reason to run in it, right?",
                 "All the more reason to run in it, right?"
@@ -341,7 +342,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Exactly. I don't want to give up the<n>\nfight. And I'm not going to abandon<n>\nthe promise I made with Bright. Not<n>yet."
+            "text": "Exactly. I don't want to give up the<n>\nfight. And I'm not going to abandon the<n>\npromise I made with Bright. Not yet."
         },
         {
             "name": "Mejiro Dober",
@@ -349,7 +350,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Our next goal is now the Osaka\nHai!<n>We'll shoot the flare signaling\nMejiro<n>Dober's comeback right there\namid<n>the cherry trees at Hanshin!"
+            "text": "Our next goal is now the Osaka Hai!<n>We'll shoot\nthe flare signaling Mejiro<n>Dober's comeback\nright there amid the<n>cherry trees at Hanshin!"
         }
     ]
 }

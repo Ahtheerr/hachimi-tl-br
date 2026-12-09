@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Sério, Spe? Esse já é o quarto. Acho<n>\nque você já comeu o bastante..."
+            "text": "Sério, Spe? Esse já é o quarto. Acho\nque<n>você já comeu o bastante..."
         },
         {
             "name": "Special Week",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Bem... acho que vale a\npena dar uma<n><i>conferida</i>..."
+            "text": "Bem... acho que vale a pena dar uma<n><i>conferida</i>..."
         },
         {
             "name": "Special Week",
@@ -34,37 +35,37 @@
         },
         {
             "name": "Monólogo",
-            "text": "O refeitório está lotado de<n>\nUmamusume. Enquanto tento\nabrir<n>caminho entre a multidão..."
+            "text": "O refeitório está lotado de<n>Umamusume.\nEnquanto tento abrir<n>caminho entre a multidão..."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Ah, Treinador! Aí está você.<n>Bem-vindo à\nfesta de fim de ano do<n>conselho estudantil.",
+            "text": "Ah, Treinador! Aí está você. Bem-vindo<n>à\nfesta de fim de ano do conselho<n>estudantil.",
             "choice_data_list": [
-                "Foi o conselho estudantil\nque organizou isso?"
+                "Foi o conselho estudantil que organizou isso?"
             ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Naturalmente. Fazemos isso todos os<n>\nanos. Eventos públicos são uma<n>excelente\nforma de elevar o moral<n>das alunas."
+            "text": "Naturalmente. Fazemos isso todos os<n>\nanos. Eventos públicos são uma<n>excelente\nforma de elevar o moral das<n>alunas."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "E, deixando os motivos<n>organizacionais\nde lado, seria uma<n>pena não comemorar\nas festas de<n><i>alguma</i> maneira, não acha?"
+            "text": "E, deixando os motivos organizacionais<n>\nde lado, seria uma pena não comemorar<n>\nas festas de <i>alguma</i> maneira, não acha?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "A participação é voluntária, e as<n>\nalunas podem entrar e sair quando<n>\nquiserem. Normalmente, cerca de<n>\ncinquenta por cento comparecem..."
+            "text": "A participação é voluntária, e as alunas<n>podem\nentrar e sair quando quiserem.<n>Normalmente,\ncerca de cinquenta por<n>cento comparecem..."
         },
         {
             "name": "Air Groove",
-            "text": "Mas este ano a participação passou<n>dos\nnoventa por cento. Em outras<n>palavras,\npraticamente toda a<n>academia está aqui.",
+            "text": "Mas este ano a participação passou dos<n>\nnoventa por cento. Em outras palavras,<n>\npraticamente toda a academia está<n>aqui.",
             "choice_data_list": [
                 "Noventa?! Tipo, nove-zero?!"
             ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Como uma das organizadoras, não<n>\nposso negar que isso é gratificante.<n>\nMas, ao mesmo tempo, não nos<n>\npreparamos para receber tanta gente."
+            "text": "Como uma das organizadoras, não<n>posso negar\nque isso é gratificante.<n>Mas, ao mesmo tempo,\nnão nos<n>preparamos para receber tanta gente."
         },
         {
             "name": "Symboli Rudolf",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Lamento tê-lo chamado aqui só para<n>acabar\ndeixando-o sozinho, mas<n>parece que você terá\nde aproveitar a<n>festa por conta própria."
+            "text": "Lamento tê-lo chamado aqui só para<n>acabar\ndeixando-o sozinho, mas parece<n>que você\nterá de aproveitar a festa por<n>conta própria."
         },
         {
             "name": "Symboli Rudolf",
@@ -83,7 +84,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Peço desculpas. Mas, pelo menos,<n>tenho\ncerteza de que você vai<n>aproveitar a festa."
+            "text": "Peço desculpas. Mas, pelo menos, tenho<n>\ncerteza de que você vai aproveitar a<n>festa."
         },
         {
             "name": "Symboli Rudolf",
@@ -99,7 +100,7 @@
         },
         {
             "name": "Umamusume B",
-            "text": "N-nós queríamos perguntar uma<n>coisa...\nSerá que poderia tirar uma<n>foto conosco?"
+            "text": "N-nós queríamos perguntar uma coisa...<n>\nSerá que poderia tirar uma foto<n>conosco?"
         },
         {
             "name": "Symboli Rudolf",
@@ -111,7 +112,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Desculpe interromper vocês,<n>Treinador, mas\nachamos que essa<n>seria nossa única chance!"
+            "text": "Desculpe interromper vocês, Treinador,<n>mas\nachamos que essa seria nossa única<n>chance!"
         },
         {
             "name": "Umamusume B",
@@ -127,7 +128,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Não posso deixar que a câmera<n>registre\nmeu constrangimento.<n>Falando nisso...",
+            "text": "Não posso deixar que a câmera registre<n>\nmeu constrangimento. Falando nisso...",
             "choice_data_list": [
                 "Quer que eu tire a foto?"
             ]
@@ -141,7 +142,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Espera! Hum... Presidente, pode\nficar<n>no meio? E cruzar os braços?"
+            "text": "Espera! Hum... Presidente, pode\nficar no<n>meio? E cruzar os braços?"
         },
         {
             "name": "Symboli Rudolf",
@@ -149,7 +150,7 @@
         },
         {
             "name": "Umamusume B",
-            "text": "Você precisa parecer mesmo uma<n>\nImperadora! Quero registrar você\nna<n>sua pose mais imponente!"
+            "text": "Você precisa parecer mesmo\numa<n>Imperadora! Quero registrar\nvocê na sua<n>pose mais imponente!"
         },
         {
             "name": "Symboli Rudolf",
@@ -165,7 +166,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Também conheço outras poses,<n>sabia?"
+            "text": "Também conheço outras poses, sabia?"
         },
         {
             "name": "Students",
@@ -177,7 +178,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No fim das contas, a festa de fim de<n>ano\nacaba sendo uma ótima<n>oportunidade para\nver Rudolf um<n>pouco mais descontraída."
+            "text": "No fim das contas, a festa de fim de ano<n>\nacaba sendo uma ótima oportunidade<n>para\nver Rudolf um pouco mais<n>descontraída."
         },
         {
             "name": "Air Groove",
@@ -189,19 +190,19 @@
         },
         {
             "name": "Air Groove",
-            "text": "Você está trabalhando desde esta<n>\nmanhã. Deve estar exausta. Por\nque<n>não vai tomar um pouco de ar?"
+            "text": "Você está trabalhando desde esta<n>\nmanhã. Deve estar exausta. Por\nque não<n>vai tomar um pouco de ar?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "O mesmo vale para você. Você<n>\ncomeçou o dia tão cedo quanto eu."
+            "text": "O mesmo vale para você. Você\ncomeçou<n>o dia tão cedo quanto eu."
         },
         {
             "name": "Air Groove",
-            "text": "<i>Eu</i> fiz uma pausa mais cedo,<n>conforme\nseu decreto imperial. Ou já<n>se esqueceu?"
+            "text": "<i>Eu</i> fiz uma pausa mais cedo, conforme<n>\nseu decreto imperial. Ou já se<n>esqueceu?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Bem... suponho que tenha razão,<n>mas..."
+            "text": "Bem... suponho que tenha razão, mas..."
         },
         {
             "name": "Air Groove",
@@ -209,11 +210,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Só causaria confusão se eu\nmudasse<n>a história agora. Tem\ncerteza de que<n>isso seria sensato?"
+            "text": "Só causaria confusão se eu mudasse a<n>história\nagora. Tem certeza de que isso<n>seria sensato?"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Ou é impressão minha, ou você anda<n>bem menos\ndisposto a ceder<n>ultimamente. Muito bem.\nVocê deixou<n>claro que não tenho escolha."
+            "text": "Ou é impressão minha, ou você anda<n>bem\nmenos disposto a ceder<n>ultimamente. Muito\nbem. Você deixou<n>claro que não tenho escolha."
         },
         {
             "name": "Symboli Rudolf",
@@ -229,7 +230,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Daqui de cima conseguimos ver\ntoda<n>a academia. Claro que, a essa\nhora,<n>quase tudo já está escuro..."
+            "text": "Daqui de cima conseguimos ver\ntoda a<n>academia. Claro que, a essa\nhora, quase<n>tudo já está escuro..."
         },
         {
             "name": "Symboli Rudolf",
@@ -237,11 +238,11 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Cada aluna da Academia Tracen<n>possui sua\nprópria luz. E, quando<n>todas se reúnem, seu\nbrilho se torna<n>verdadeiramente radiante."
+            "text": "Cada aluna da Academia Tracen possui<n>sua\nprópria luz. E, quando todas se<n>reúnem, seu\nbrilho se torna<n>verdadeiramente radiante."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "É meu dever fazer tudo o que estiver<n>ao meu\nalcance para ajudá-las a<n>brilhar ainda mais.",
+            "text": "É meu dever fazer tudo o que estiver ao<n>meu\nalcance para ajudá-las a brilhar<n>ainda mais.",
             "choice_data_list": [
                 "E o meu dever é ajudar\n<i>você</i> a brilhar ainda mais.",
                 "E o meu dever é ajudar\n<i>você</i> a brilhar ainda mais."
@@ -268,19 +269,19 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Nós Umamusumes temos audição<n>melhor do\nque a dos humanos, então<n>é de se esperar."
+            "text": "Nós Umamusumes temos audição melhor<n>do\nque a dos humanos, então é de se<n>esperar."
         },
         {
             "name": "Monólogo",
-            "text": "Eu realmente não escuto nada... mas,<n>\nse ela diz isso, deve ser verdade."
+            "text": "Eu realmente não escuto nada... mas,\nse<n>ela diz isso, deve ser verdade."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Bem, não vamos conseguir voltar<n>antes\nque esta música termine. Nesse<n>caso..."
+            "text": "Bem, não vamos conseguir voltar antes<n>\nque esta música termine. Nesse caso..."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Que tal fazermos a nossa\nprópria<n>dança aqui mesmo?",
+            "text": "Que tal fazermos a nossa\nprópria dança<n>aqui mesmo?",
             "choice_data_list": [
                 "V-você quer dançar?!"
             ]
@@ -295,7 +296,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "A menos que tenha ficado com<n>medo?",
+            "text": "A menos que tenha ficado com medo?",
             "choice_data_list": [
                 "Não... Eu adoraria."
             ]
@@ -314,15 +315,15 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Agora vire para cá e... Ora?\nVocê<n>dança muito bem."
+            "text": "Agora vire para cá e... Ora?\nVocê dança<n>muito bem."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Haha. Acho que encontrei o\nparceiro<n>de dança perfeito."
+            "text": "Haha. Acho que encontrei o\nparceiro de<n>dança perfeito."
         },
         {
             "name": "Monólogo",
-            "text": "E assim, nós dois desfrutamos de\num<n>baile particular de fim de ano,\naté que<n>Symboli Rudolf finalmente\nse dá por<n>satisfeita com a dança."
+            "text": "E assim, nós dois desfrutamos de um<n>baile\nparticular de fim de ano, até que<n>Symboli Rudolf\nfinalmente se dá por<n>satisfeita com a dança."
         }
     ]
 }

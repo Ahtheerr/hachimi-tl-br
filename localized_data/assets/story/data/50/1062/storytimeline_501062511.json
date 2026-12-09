@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, err... A máquina de vendas não<n>\nquer me dar a bebida que eu paguei."
+            "text": "Ah, err... A máquina de vendas não\nquer<n>me dar a bebida que eu paguei."
         },
         {
             "name": "Rice Shower",
-            "text": "A-A culpa deve ser minha... E se ela<n>\nquebrou porque eu tentei comprar<n>algo?"
+            "text": "A-A culpa deve ser minha... E se ela<n>\nquebrou porque eu tentei comprar algo?"
         },
         {
             "name": "Matikanetannhauser",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Não é incômodo nenhum. Aqui,\nvamos<n>ver se não conseguimos\nanimar essa<n>máquina ranzinza!"
+            "text": "Não é incômodo nenhum. Aqui, vamos<n>ver se\nnão conseguimos animar essa<n>máquina ranzinza!"
         },
         {
             "name": "Matikanetannhauser",
@@ -42,11 +43,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Você deve estar super cansada,<n>\ntrabalhando tanto sem folga...\nDiga,<n>quer beliscar uma pilha?"
+            "text": "Você deve estar super cansada,<n>trabalhando\ntanto sem folga... Diga,<n>quer beliscar uma pilha?"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Vá em frente, não precisa ter<n>vergonha! É\numa recompensa pelo<n>seu trabalho duro!"
+            "text": "Vá em frente, não precisa ter vergonha!<n>É\numa recompensa pelo seu trabalho<n>duro!"
         },
         {
             "name": "Matikanetannhauser",
@@ -58,14 +59,14 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ué... tenho certeza de que fiz isso<n>várias\nvezes até a TV voltar a<n>funcionar.",
+            "text": "Ué... tenho certeza de que fiz isso\nvárias<n>vezes até a TV voltar a funcionar.",
             "choice_data_list": [
                 "Talvez tenha sido só coincidência\nela voltar a funcionar..."
             ]
         },
         {
             "name": "Matikanetannhauser",
-            "text": "O quê?! Você acha?! Bem,\nacho que é<n>possível..."
+            "text": "O quê?! Você acha?! Bem, acho que é<n>possível..."
         },
         {
             "name": "Matikanetannhauser",
@@ -73,11 +74,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Você realmente não precisa fazer<n>mais nada.\nDesculpa por desperdiçar<n>seu tempo, tá\nbom? Eu vou tentar dar<n>um jeito sozinha!"
+            "text": "Você realmente não precisa fazer mais<n>nada.\nDesculpa por desperdiçar seu<n>tempo, tá\nbom? Eu vou tentar dar um<n>jeito sozinha!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Não tem nada pelo que você precise<n>\nse desculpar! Se quer saber,\neu estou<n>me divertindo muito!"
+            "text": "Não tem nada pelo que você\nprecise se<n>desculpar! Se quer saber,\neu estou me<n>divertindo muito!"
         },
         {
             "name": "Rice Shower",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ei, tá tudo certo! Agora, vamos\nvoltar<n>a consertar essa máquina!"
+            "text": "Ei, tá tudo certo! Agora, vamos\nvoltar a<n>consertar essa máquina!"
         },
         {
             "name": "Matikanetannhauser",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Treinador! Empreste-nos seu<n>\ncérebro! Me dê algo com impacto!",
+            "text": "Treinador! Empreste-nos seu\ncérebro!<n>Me dê algo com impacto!",
             "choice_data_list": [
                 "Continue fazendo o que está fazendo.",
                 "Continue fazendo o que está fazendo.",
@@ -118,7 +119,7 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Treinador! Empreste-nos seu<n>\ncérebro! Me dê algo com impacto!",
+            "text": "Treinador! Empreste-nos seu\ncérebro!<n>Me dê algo com impacto!",
             "choice_data_list": [
                 "Continue fazendo o que está fazendo.",
                 "Continue fazendo o que está fazendo.",
@@ -127,11 +128,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Então eu deveria mostrar ainda mais<n>amor\npela máquina?! Entendido! Lá<n>vou eu!"
+            "text": "Então eu deveria mostrar ainda mais<n>amor\npela máquina?! Entendido! Lá vou<n>eu!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Você está mesmo bem assim, minha<n>\nmaquininha-quinha querida? Se não<n>for\ncomeçar a funcionar agora,<n>quando será?"
+            "text": "Você está mesmo bem assim, minha<n>\nmaquininha-quinha querida? Se não for<n>\ncomeçar a funcionar agora, quando<n>será?"
         },
         {
             "name": "Rice Shower",
@@ -139,23 +140,23 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ooh, boa assistência, Rice! E então,<n>\nmáquina de vendas? Já sentiu\no<n>desejo de entrar em ação?"
+            "text": "Ooh, boa assistência, Rice! E então,<n>máquina de\nvendas? Já sentiu o desejo<n>de entrar em ação?"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Oh, nossa... Por que vocês duas estão<n>\nfalando com essa máquina de<n>vendas?"
+            "text": "Oh, nossa... Por que vocês duas estão<n>\nfalando com essa máquina de vendas?"
         },
         {
             "name": "Monólogo",
-            "text": "Tazuna, que por acaso estava<n>\npassando, conecta o cabo de\nenergia<n>da máquina, devolvendo<n>\ninstantaneamente a vida elétrica a<n>ela."
+            "text": "Tazuna, que por acaso estava\npassando,<n>conecta o cabo de\nenergia da máquina,<n>devolvendo\ninstantaneamente a vida<n>elétrica a ela."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "O quê?! Quer dizer que ela\nnão estava<n>quebrada?!"
+            "text": "O quê?! Quer dizer que\nela não estava<n>quebrada?!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Espere, me dê só mais uma chance.<n>\nVou liberar minha arma secreta."
+            "text": "Espere, me dê só mais uma chance.\nVou<n>liberar minha arma secreta."
         },
         {
             "name": "Matikanetannhauser",
@@ -163,7 +164,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "A Matikanetannhauser acabou de<n>passar\ncorrendo por mim... Aconteceu<n>alguma coisa?"
+            "text": "A Matikanetannhauser acabou de passar<n>\ncorrendo por mim... Aconteceu alguma<n>coisa?"
         },
         {
             "name": "Rice Shower",
@@ -171,11 +172,11 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Pronto — deve estar tudo bem agora.<n>\nTalvez alguém tenha tropeçado no<n>\ncabo e o desconectado sem querer."
+            "text": "Pronto — deve estar tudo bem agora.<n>\nTalvez alguém tenha tropeçado no\ncabo<n>e o desconectado sem querer."
         },
         {
             "name": "Rice Shower",
-            "text": "Oh... Então não estava quebrada,<n>afinal.\nAlguém devia avisar a<n>Tannhauser..."
+            "text": "Oh... Então não estava quebrada, afinal.<n>\nAlguém devia avisar a Tannhauser..."
         },
         {
             "name": "Monólogo",

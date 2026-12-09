@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
-            "text": "Ufa... Isso deve ser tudo o que<n>\npreciso revisar do treino de hoje."
+            "text": "Ufa... Isso deve ser tudo o que\npreciso<n>revisar do treino de hoje."
         },
         {
             "text": "Agora, um descanso rápido..."
@@ -17,7 +18,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega está em choque após<n>\nderramar café no caderno que usa<n>para\nmanter suas anotações<n>meticulosas."
+            "text": "Admire Vega está em choque após<n>\nderramar café no caderno que usa para<n>\nmanter suas anotações meticulosas."
         }
     ]
 }

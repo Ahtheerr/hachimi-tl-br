@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Tenho conseguido me sair bem\nnas<n>corridas, então do que você tá<n>\nreclamando? Não sou nenhuma<n>fracote!",
+            "text": "Tenho conseguido me sair bem\nnas<n>corridas, então do que você tá<n>\nreclamando? Não sou nenhuma fracote!",
             "choice_data_list": [
                 "É que..."
             ]
@@ -25,19 +26,19 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "(O que há de errado comigo? Estou<n>\ntão cansada e mal-humorada,<n>\ndescontando em todo mundo.)"
+            "text": "(O que há de errado comigo? Estou tão<n>cansada\ne mal-humorada, descontando<n>em todo mundo.)"
         },
         {
             "name": "Narita Taishin",
-            "text": "(Talvez eu <i>esteja</i> mesmo<n>desanimada...\nAcho que deveria<n>descansar um pouco...)"
+            "text": "(Talvez eu <i>esteja</i> mesmo desanimada...<n>\nAcho que deveria descansar um<n>pouco...)"
         },
         {
             "name": "Monólogo",
-            "text": "Nos despedimos, mas Narita\nTaishin<n>se afasta cabisbaixa."
+            "text": "Nos despedimos, mas Narita\nTaishin se<n>afasta cabisbaixa."
         },
         {
             "name": "Monólogo",
-            "text": "O cansaço deve estar finalmente<n>\ncobrando seu preço. Parece que<n>preciso\nrepensar o calendário de<n>corridas dela."
+            "text": "O cansaço deve estar finalmente<n>\ncobrando seu preço. Parece que preciso<n>\nrepensar o calendário de corridas dela."
         }
     ]
 }

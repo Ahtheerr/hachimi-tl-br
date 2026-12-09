@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Noto a Eishin Flash em frente a uma<n>\nloja com uma expressão angustiada.",
+            "text": "Noto a Eishin Flash em frente a uma\nloja<n>com uma expressão angustiada.",
             "choice_data_list": [
                 "Algum problema?",
                 "Algum problema?"
@@ -18,59 +19,59 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "Isso causará grandes atrasos\nem<n>meus planos. Eu não havia<n>\ncontabilizado isso. O que devo fazer?",
+            "text": "Isso causará grandes atrasos em meus<n>planos. Eu\nnão havia contabilizado isso.<n>O que devo fazer?",
             "choice_data_list": [
                 "Por que não faz você mesma?",
                 "Por que não faz você mesma?",
-                "Tenho certeza de que há\noutra loja que o venda.",
-                "Tenho certeza de que há\noutra loja que o venda."
+                "Tenho certeza de que há outra loja que o venda.",
+                "Tenho certeza de que há outra loja que o venda."
             ]
         },
         {
             "name": "Eishin Flash",
-            "text": "Isso causará grandes atrasos\nem<n>meus planos. Eu não havia<n>\ncontabilizado isso. O que devo fazer?",
+            "text": "Isso causará grandes atrasos em meus<n>planos. Eu\nnão havia contabilizado isso.<n>O que devo fazer?",
             "choice_data_list": [
                 "Por que não faz você mesma?",
                 "Por que não faz você mesma?",
-                "Tenho certeza de que há\noutra loja que o venda.",
-                "Tenho certeza de que há\noutra loja que o venda."
+                "Tenho certeza de que há outra loja que o venda.",
+                "Tenho certeza de que há outra loja que o venda."
             ]
         },
         {
             "name": "Eishin Flash",
-            "text": "Nunca pensei em fazer isso,\nmas<n>você tem toda a razão."
+            "text": "Nunca pensei em fazer isso,\nmas você<n>tem toda a razão."
         },
         {
             "name": "Eishin Flash",
-            "text": "Se não posso comprar, posso<n>\nsimplesmente fazer. Felizmente, sou<n>capaz\nde lembrar do seu sabor<n>vividamente."
+            "text": "Se não posso comprar, posso<n>simplesmente\nfazer. Felizmente, sou<n>capaz de\nlembrar do seu sabor<n>vividamente."
         },
         {
             "name": "Eishin Flash",
-            "text": "Se eu usar a receita dos meus pais<n>como\nbase, deve ser possível<n>reproduzir o sabor."
+            "text": "Se eu usar a receita dos meus pais como<n>\nbase, deve ser possível reproduzir o<n>sabor."
         },
         {
             "name": "Eishin Flash",
-            "text": "Obrigada por seus conselhos.\nDevo<n>retornar ao meu dormitório\npara<n>fazê-lo imediatamente."
+            "text": "Obrigada por seus conselhos. Devo<n>retornar ao\nmeu dormitório para fazê-lo<n>imediatamente."
         },
         {
             "name": "Eishin Flash",
-            "text": "Você está corretíssimo. Considerando<n>\na situação atual, eu deveria ter<n>\npreparado opções alternativas."
+            "text": "Você está corretíssimo. Considerando\na<n>situação atual, eu deveria ter\npreparado<n>opções alternativas."
         },
         {
             "name": "Eishin Flash",
-            "text": "Felizmente, meus planos atuais<n>\nconsistem em dar um passeio\ne<n>comprar stollen pelo caminho."
+            "text": "Felizmente, meus planos atuais<n>consistem em\ndar um passeio e comprar<n>stollen pelo caminho."
         },
         {
             "name": "Eishin Flash",
-            "text": "Como a tarefa de encontrar outra<n>loja se\nenquadra na categoria de dar<n>um passeio,\nmeus planos<n>permanecem intactos."
+            "text": "Como a tarefa de encontrar outra loja<n>se\nenquadra na categoria de dar um<n>passeio,\nmeus planos permanecem<n>intactos."
         },
         {
             "name": "Eishin Flash",
-            "text": "Devo fazer todos os esforços para<n>\nencontrar outra loja antes que o<n>\nprazo para estas tarefas termine!"
+            "text": "Devo fazer todos os esforços para<n>\nencontrar outra loja antes que o\nprazo<n>para estas tarefas termine!"
         },
         {
             "name": "Eishin Flash",
-            "text": "Obrigada por seus conselhos.<n>\nProcurarei outra loja imediatamente."
+            "text": "Obrigada por seus conselhos.\nProcurarei<n>outra loja imediatamente."
         }
     ]
 }

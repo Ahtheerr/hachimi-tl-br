@@ -1,10 +1,11 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
             "text": "Aaaaah! Não acredito que não venci!",
             "choice_data_list": [
-                "Mas você ainda se\nclassificou para o Oka Sho."
+                "Mas você ainda se classificou para o Oka Sho."
             ]
         },
         {
@@ -13,7 +14,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Isso não é nem de longe o bastante!<n>Da\npróxima vez, vou levar o ouro com<n>certeza!",
+            "text": "Isso não é nem de longe o bastante! Da<n>\npróxima vez, vou levar o ouro com<n>certeza!",
             "choice_data_list": [
                 "Você ainda derrotou a Vodka."
             ]
@@ -24,22 +25,22 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mas não tem graça só derrotar ela<n>uma vez.\nEu preciso acabar<n>completamente com ela!",
+            "text": "Mas não tem graça só derrotar ela uma<n>vez.\nEu preciso acabar completamente<n>com ela!",
             "choice_data_list": [
                 "Você se cobra muito, sabia."
             ]
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Porque eu tenho que me cobrar!\nPor<n>que meu próprio treinador\nestá<n>pegando tão leve comigo?!"
+            "text": "Porque eu tenho que me cobrar!\nPor que<n>meu próprio treinador\nestá pegando tão<n>leve comigo?!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você devia estar mais bravo! Mais<n>\nfrustrado! Mais determinado a nunca<n>deixar\nninguém roubar o primeiro<n>lugar de novo!"
+            "text": "Você devia estar mais bravo! Mais<n>\nfrustrado! Mais determinado a nunca<n>deixar\nninguém roubar o primeiro lugar<n>de novo!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Precisamos começar a treinar assim<n>que\nvoltarmos! Vou corrigir cada<n>mínima falha!"
+            "text": "Precisamos começar a treinar assim que<n>\nvoltarmos! Vou corrigir cada mínima<n>falha!"
         }
     ]
 }

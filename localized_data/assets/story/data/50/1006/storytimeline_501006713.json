@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Na verdade, não é nada. Ainda<n>\nconsigo correr numa boa.",
+            "text": "Na verdade, não é nada. Ainda\nconsigo<n>correr numa boa.",
             "choice_data_list": [
                 "Você precisa descansar.",
                 "Você tem certeza?"
@@ -14,18 +15,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas por quê? É só dar um beijinho<n>\nque passa e continuar o caminho."
+            "text": "Mas por quê? É só dar um beijinho\nque<n>passa e continuar o caminho."
         },
         {
             "name": "Oguri Cap",
-            "text": "Coisas assim fazem parte\ndo dia a<n>dia lá na minha terra.",
+            "text": "Coisas assim fazem parte do\ndia a dia lá<n>na minha terra.",
             "choice_data_list": [
                 "Se não tomar cuidado, isso pode\nacabar trazendo problemas depois."
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmph... Tudo bem, se você insiste.<n>Não quero\nacabar perdendo uma<n>corrida por causa disso."
+            "text": "Hmph... Tudo bem, se você insiste. Não<n>quero\nacabar perdendo uma corrida por<n>causa disso."
         },
         {
             "name": "Monólogo",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "É. Eu me machucava assim o tempo<n>todo\nquando costumava correr pela<n>floresta."
+            "text": "É. Eu me machucava assim o tempo todo<n>\nquando costumava correr pela floresta."
         },
         {
             "name": "Oguri Cap",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Eu nem tinha percebido antes.\nIsso<n>não é um bom sinal."
+            "text": "Eu nem tinha percebido antes.\nIsso não<n>é um bom sinal."
         },
         {
             "name": "Monólogo",
@@ -57,14 +58,14 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Se você me mandasse pular até o<n>topo\nde um penhasco, talvez eu<n>tivesse um\npouquinho de dificuldade,<n>mas ainda assim...",
+            "text": "Se você me mandasse pular até o topo<n>\nde um penhasco, talvez eu tivesse um<n>\npouquinho de dificuldade, mas ainda<n>assim...",
             "choice_data_list": [
                 "Que tipo de exemplo é esse?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Ah, esse era o tipo de treino que eu<n>\ncostumava fazer sozinha<n>antigamente.\nDesde que eu não<n>precise fazer isso,\nacho que posso<n>continuar sem problemas."
+            "text": "Ah, esse era o tipo de treino que eu<n>\ncostumava fazer sozinha antigamente.<n>\nDesde que eu não precise fazer isso,<n>\nacho que posso continuar sem<n>problemas."
         },
         {
             "name": "Oguri Cap",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois de cuidar do ferimento, aceito<n>o\npedido de Oguri Cap e retomamos o<n>treino."
+            "text": "Depois de cuidar do ferimento, aceito o<n>\npedido de Oguri Cap e retomamos o<n>treino."
         }
     ]
 }

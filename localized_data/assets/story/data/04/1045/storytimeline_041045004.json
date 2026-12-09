@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Estou tão feliz que você veio hoje<n>para me apoiar, Tamtam."
+            "text": "Estou tão feliz que você veio hoje para<n>me apoiar, Tamtam."
         },
         {
             "name": "Tamamo Cross",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Mas enfim, claro que eu viria. Nóis<n>treinamos junto esse tempo todo,<n>então é bom ocê me mostrar<n>resultado!"
+            "text": "Mas enfim, claro que eu viria. Nóis<n>treinamos junto esse\ntempo todo, então<n>é bom ocê me mostrar resultado!"
         },
         {
             "name": "Super Creek",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Como está se sentindo, Treinador?<n>Está nervoso?",
+            "text": "Como está se sentindo, Treinador? Está<n>nervoso?",
             "choice_data_list": [
                 "Eu é que deveria te perguntar isso...",
                 "Eu é que deveria te perguntar isso..."
@@ -30,23 +31,23 @@
         },
         {
             "name": "Super Creek",
-            "text": "Você sabe o que faz, mas não<n>consigo evitar me preocupar um<n>pouquinho com você."
+            "text": "Você sabe o que faz, mas não consigo<n>evitar\nme preocupar um pouquinho com<n>você."
         },
         {
             "name": "Super Creek",
-            "text": "Mas eu me sinto ótima, porque sei<n>que você está me apoiando em todo<n>o caminho."
+            "text": "Mas eu me sinto ótima, porque sei que<n>\nvocê está me apoiando em todo o<n>caminho."
         },
         {
             "name": "Treinador(a) de Elite",
-            "text": "Bom dia, Novato e Super Creek.<n>Parece que vocês fizeram o<n>treinamento adequadamente."
+            "text": "Bom dia, Novato e Super Creek. Parece<n>que\nvocês fizeram o treinamento<n>adequadamente."
         },
         {
             "name": "Super Creek",
-            "text": "Bom dia. Estou ansiosa pela corrida<n>de hoje."
+            "text": "Bom dia. Estou ansiosa pela corrida de<n>hoje."
         },
         {
             "name": "Treinador(a) de Elite",
-            "text": "Você está levando isso com muita<n>naturalidade. Suponho que isso<n>signifique que está totalmente pronta<n>para se juntar à minha equipe.",
+            "text": "Você está levando isso com muita<n>naturalidade. Suponho que isso<n>\nsignifique que está totalmente pronta<n>para se juntar à minha equipe.",
             "choice_data_list": [
                 "A Super Creek não vai perder."
             ]
@@ -57,7 +58,7 @@
         },
         {
             "name": "Treinador(a) de Elite",
-            "text": "V-vejo que vocês dois são próximos,<n>mas esse relacionamento termina<n>hoje. Já tenho o novo plano de treino<n>da Super Creek pronto."
+            "text": "V-vejo que vocês dois são próximos,<n>mas esse relacionamento\ntermina hoje.<n>Já tenho o novo plano de treino da<n>Super Creek pronto."
         },
         {
             "name": "Monólogo",
@@ -65,11 +66,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Agora que terminamos de<n>cumprimentá-lo, por que não vamos<n>logo nos preparar?"
+            "text": "Agora que terminamos de<n>cumprimentá-lo,\npor que não vamos<n>logo nos preparar?"
         },
         {
             "name": "Super Creek",
-            "text": "Embora a corrida de hoje não seja<n>oficial, com certeza vou garantir<n>nossa primeira vitória. Pense nisso<n>como um pequeno presente meu.",
+            "text": "Embora a corrida de hoje não seja<n>oficial, com certeza vou garantir\nnossa<n>primeira vitória. Pense nisso como um<n>pequeno presente meu.",
             "choice_data_list": [
                 "Você consegue, Creek!",
                 "Você consegue, Creek!"
@@ -81,7 +82,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, começa a corrida entre a<n>Super Creek e a corredora do<n>treinador veterano."
+            "text": "E assim, começa a corrida entre a Super<n>\nCreek e a corredora do treinador<n>veterano."
         },
         {
             "name": "Umamusume A",
@@ -89,31 +90,31 @@
         },
         {
             "name": "Super Creek",
-            "text": "Arf, arf... Como eu esperava, ela é<n>bem rápida."
+            "text": "Arf, arf... Como eu esperava, ela é bem<n>rápida."
         },
         {
             "name": "Super Creek",
-            "text": "Mas não vou deixar os esforços do<n>meu treinador e da Tamtam serem<n>em vão!"
+            "text": "Mas não vou deixar os esforços do meu<n>\ntreinador e da Tamtam serem em vão!"
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek acelera a um ritmo<n>alucinante, apesar de ser apenas a<n>primeira metade da corrida."
+            "text": "Super Creek acelera a um ritmo<n>alucinante, apesar\nde ser apenas a<n>primeira metade da corrida."
         },
         {
             "name": "Monólogo",
-            "text": "Está igualzinho às seletivas, mas de<n>alguma forma ela está correndo ainda<n>mais rápido."
+            "text": "Está igualzinho às seletivas, mas de<n>alguma\nforma ela está correndo ainda<n>mais rápido."
         },
         {
             "name": "Treinador(a) de Elite",
-            "text": "Ela não chegou nem na metade do<n>percurso, mas já está partindo para o<n>pique final?"
+            "text": "Ela não chegou nem na metade do<n>percurso,\nmas já está partindo para o<n>pique final?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Nah, ocê que num tá entendendo. Isso<n>num é pique final — é o estilo de<n>corrida dela. Ela sempre teve as<n>manha pra estrear quando quisesse."
+            "text": "Nah, ocê que num tá entendendo. Isso<n>num é pique final — é o estilo\nde corrida<n>dela. Ela sempre teve as manha pra<n>estrear quando quisesse."
         },
         {
             "name": "Tamamo Cross",
-            "text": "O único motivo pra ela num ter<n>estreado ainda é porque o treinador<n>dela tava cuidando dela."
+            "text": "O único motivo pra ela num ter estreado<n>ainda\né porque o treinador dela tava<n>cuidando dela."
         },
         {
             "name": "Tamamo Cross",
@@ -133,31 +134,31 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ela num tava muito bem há uns dias,<n>desde que ocê virou o treinador dela...<n>Bem, imagino que ocê num saberia,<n>já que ela num é do tipo que conta<n>pra ninguém. Ela num gosta de<n>preocupar os outro."
+            "text": "Ela num tava muito bem há uns dias,<n>desde que ocê virou o treinador\ndela...<n>Bem, imagino que ocê num saberia, já<n>que ela num é do\ntipo que conta pra<n>ninguém. Ela num gosta de preocupar os<n>outro."
         },
         {
             "name": "Monólogo",
-            "text": "O tempo todo, pensei que fosse<n>minha incapacidade como novato de<n>criar um plano de treino adequado.<n>Mal sabia eu que ela estava<n>sofrendo..."
+            "text": "O tempo todo, pensei que fosse minha<n>incapacidade\ncomo novato de criar um<n>plano de treino\nadequado. Mal sabia eu<n>que ela estava sofrendo..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "...Mas ocê mudou o treino dela, num<n>foi? Isso deixou ela bem feliz. Ficou<n>me falando como ocê tava crescendo<n>dia após dia."
+            "text": "...Mas ocê mudou o treino dela, num<n>foi? Isso deixou ela bem\nfeliz. Ficou me<n>falando como ocê tava crescendo dia<n>após dia."
         },
         {
             "name": "Tamamo Cross",
-            "text": "No fim das conta, qualquer erro que<n>ocê cometeu no plano num importa. O<n>mais importante é que ocê se importa<n>com ela."
+            "text": "No fim das conta, qualquer erro que ocê<n>cometeu no plano\nnum importa. O mais<n>importante é que ocê se importa com<n>ela."
         },
         {
             "name": "Monólogo",
-            "text": "Mas ainda não consigo escapar da<n>sensação persistente de que ela tem<n>cuidado de mim muito mais do que eu<n>fui capaz de cuidar dela!",
+            "text": "Mas ainda não consigo escapar da<n>sensação persistente de que ela\ntem<n>cuidado de mim muito mais do que eu<n>fui capaz de cuidar dela!",
             "choice_data_list": [
-                "Eu prometo que serei o\nmelhor e mais confiável\ntreinador para você!",
-                "Eu prometo que serei o\nmelhor e mais confiável\ntreinador para você!"
+                "Eu prometo que serei o melhor e mais confiável\ntreinador para você!",
+                "Eu prometo que serei o melhor e mais confiável\ntreinador para você!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Reunindo todos os meus sentimentos,<n>grito pelo campo com todas as<n>minhas forças para a Super Creek."
+            "text": "Reunindo todos os meus sentimentos,<n>grito pelo\ncampo com todas as minhas<n>forças para a Super Creek."
         },
         {
             "name": "Super Creek",
@@ -165,11 +166,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Eu vou vencer para poder continuar<n>dando a você toda a atenção que<n>precisa!"
+            "text": "Eu vou vencer para poder continuar<n>\ndando a você toda a atenção que<n>precisa!"
         },
         {
             "name": "Monólogo",
-            "text": "Fiel à sua palavra, Super Creek<n>termina muito à frente de sua<n>oponente e garante a vitória."
+            "text": "Fiel à sua palavra, Super Creek termina<n>muito\nà frente de sua oponente e<n>garante a vitória."
         },
         {
             "name": "Monólogo",
@@ -177,7 +178,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Ooh, na verdade estou meio nervosa<n>agora que minha corrida de estreia<n>está se aproximando.",
+            "text": "Ooh, na verdade estou meio nervosa<n>agora que\nminha corrida de estreia está<n>se aproximando.",
             "choice_data_list": [
                 "Eu também...",
                 "Eu também..."
@@ -185,15 +186,15 @@
         },
         {
             "name": "Super Creek",
-            "text": "Ora, não podemos permitir isso agora.<n>Tudo vai ficar bem, Treinador. Você<n>está fazendo um excelente trabalho."
+            "text": "Ora, não podemos permitir isso agora.<n>Tudo vai ficar bem,\nTreinador. Você<n>está fazendo um excelente trabalho."
         },
         {
             "name": "Super Creek",
-            "text": "Assim que eu estrear, vou trazer<n>todos os troféus para nós. Vou<n>mostrar a todos o treinador<n>maravilhoso que você é."
+            "text": "Assim que eu estrear, vou trazer todos<n>os troféus para nós.\nVou mostrar a todos<n>o treinador maravilhoso que você é."
         },
         {
             "name": "Super Creek",
-            "text": "Prometo que cuidarei bem de você,<n>está bem? ♪"
+            "text": "Prometo que cuidarei bem de você, está<n>bem? ♪"
         }
     ]
 }

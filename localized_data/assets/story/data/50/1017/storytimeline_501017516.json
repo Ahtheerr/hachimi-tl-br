@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, encontro Symboli Rudolf\nno<n>refeitório, sentada diante de um<n>\nverdadeiro banquete de pratos."
+            "text": "Um dia, encontro Symboli Rudolf\nno<n>refeitório, sentada diante de\num<n>verdadeiro banquete de pratos."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Ah, Treinador. Que surpresa<n>agradável.",
+            "text": "Ah, Treinador. Que surpresa agradável.",
             "choice_data_list": [
                 "O que é toda essa comida?"
             ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "É uma visão e tanto, não é? São<n>\npratos novos que o chef... tirou do<n>\nforno, se me permite o trocadilho."
+            "text": "É uma visão e tanto, não é? São\npratos<n>novos que o chef... tirou do\nforno, se me<n>permite o trocadilho."
         },
         {
             "name": "Symboli Rudolf",
@@ -21,20 +22,11 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Isso inclui revisar o cardápio do<n>refeitório\nde tempos em tempos. É<n>difícil exagerar\nao falar da dívida que<n>temos com eles."
+            "text": "Isso inclui revisar o cardápio do<n>refeitório\nde tempos em tempos. É difícil<n>exagerar\nao falar da dívida que temos<n>com eles."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Visto que compartilhamos um<n>objetivo\nem comum, pensei que o<n>mínimo que\npoderia fazer seria dar<n>uma mão..."
-        },
-        {
-            "name": "Symboli Rudolf",
-            "text": "Por isso, ofereci-me para\natuar como<n>degustadora.",
-            "choice_data_list": [
-                "Não acha que isso é um pouco demais?",
-                "Não acha que isso é um pouco demais?",
-                "Uma missão nobre, de fato!"
-            ]
+            "text": "Visto que compartilhamos um objetivo<n>\nem comum, pensei que o mínimo que<n>\npoderia fazer seria dar uma mão..."
         },
         {
             "name": "Symboli Rudolf",
@@ -47,11 +39,20 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "De fato. Aprecio o entusiasmo do<n>chef,\nmas não há como eu terminar<n>tudo isso."
+            "text": "Por isso, ofereci-me para\natuar como<n>degustadora.",
+            "choice_data_list": [
+                "Não acha que isso é um pouco demais?",
+                "Não acha que isso é um pouco demais?",
+                "Uma missão nobre, de fato!"
+            ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Ainda assim, agora que ofereci\nminha<n>ajuda, preciso cumprir\nminha palavra.<n>O que fazer...",
+            "text": "De fato. Aprecio o entusiasmo do chef,<n>\nmas não há como eu terminar tudo isso."
+        },
+        {
+            "name": "Symboli Rudolf",
+            "text": "Ainda assim, agora que ofereci minha<n>ajuda,\npreciso cumprir minha palavra. O<n>que fazer...",
             "choice_data_list": [
                 "Talvez eu possa ajudar?"
             ]
@@ -66,7 +67,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Se eu quisesse encontrar alguém que<n>se\nimporta profundamente com as<n>Umamusume,\nnão precisaria procurar<n>muito, não é?"
+            "text": "Se eu quisesse encontrar alguém que se<n>\nimporta profundamente com as<n>Umamusume,\nnão precisaria procurar<n>muito, não é?"
         },
         {
             "name": "Symboli Rudolf",
@@ -74,23 +75,23 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Com nossos esforços combinados,<n>\npodemos fazer deste refeitório\no<n>melhor que ele pode ser!"
+            "text": "Com nossos esforços combinados,<n>podemos\nfazer deste refeitório o melhor<n>que ele pode ser!"
         },
         {
             "name": "Monólogo",
-            "text": "Symboli Rudolf e eu passamos o<n>resto do dia\nexperimentando uma<n>variedade de pratos."
+            "text": "Symboli Rudolf e eu passamos o resto<n>do dia\nexperimentando uma variedade<n>de pratos."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "De fato. Há uma quantidade<n>formidável\nde pratos para provar, e<n>todos\nparecem bastante<n>substanciosos..."
+            "text": "De fato. Há uma quantidade formidável<n>\nde pratos para provar, e todos\nparecem<n>bastante substanciosos..."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Mas, se isso ajudar a criar um<n>\ncardápio capaz de satisfazer o apetite<n>\ndas alunas, farei tudo o que puder."
+            "text": "Mas, se isso ajudar a criar um cardápio<n>\ncapaz de satisfazer o apetite das\nalunas,<n>farei tudo o que puder."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Para começar, temos... a Tigela<n>Deluxe\nde Massa Alfredo com<n>Camarão!"
+            "text": "Para começar, temos... a Tigela Deluxe<n>\nde Massa Alfredo com Camarão!"
         },
         {
             "name": "Monólogo",

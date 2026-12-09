@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Apesar do nervosismo antes da<n>\ncorrida, as passadas da Gold Ship<n>\nsão fortes e livres assim que<n>começa!"
+            "text": "Apesar do nervosismo antes da\ncorrida,<n>as passadas da Gold Ship\nsão fortes e<n>livres assim que começa!"
         },
         {
             "name": "Monólogo",
-            "text": "Este é um ótimo sinal para as<n>próximas\ncorridas, e me deixa ainda<n>mais\nansioso para ajudar a Gold Ship<n>a\ndefinir um objetivo e manter o<n>curso!",
+            "text": "Este é um ótimo sinal para as próximas<n>\ncorridas, e me deixa ainda mais\nansioso<n>para ajudar a Gold Ship a\ndefinir um<n>objetivo e manter o curso!",
             "choice_data_list": [
                 "Você foi ótima!",
                 "Você foi ótima!"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Você é o que você come,\ne eu sou<n><i>feita</i> de soja!"
+            "text": "Você é o que você come, e eu sou <i>feita</i><n>de soja!"
         },
         {
             "name": "Gold Ship",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Ótimo. Agora, vou lá preparar a<n>\nfornada de leite de soja de hoje!"
+            "text": "Ótimo. Agora, vou lá preparar a\nfornada<n>de leite de soja de hoje!"
         },
         {
             "name": "Gold Ship",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship começa a marchar para<n>\nlonge, mas eu ainda preciso falar com<n>\nela sobre o nosso próximo objetivo!",
+            "text": "Gold Ship começa a marchar para\nlonge,<n>mas eu ainda preciso falar com\nela sobre<n>o nosso próximo objetivo!",
             "choice_data_list": [
                 "Para aí agora mesmo!"
             ]
@@ -56,27 +57,27 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Bem, essa veio do nada. O que você<n>\né, o Quincas das Perguntas Curiosas?"
+            "text": "Bem, essa veio do nada. O que você\né, o<n>Quincas das Perguntas Curiosas?"
         },
         {
             "name": "Gold Ship",
-            "text": "Qualquer coisa serve, desde que<n>seja\nquente! ...Mas não tão quente<n>quanto um\nudon de curry saindo<n>direto da panela."
+            "text": "Qualquer coisa serve, desde que seja<n>\nquente! ...Mas não tão quente quanto<n>um\nudon de curry saindo direto da<n>panela."
         },
         {
             "name": "Gold Ship",
-            "text": "Além disso... não sei. Você é o<n>treinador\npro, não eu. Agora vai lá,<n>campeão."
+            "text": "Além disso... não sei. Você é o treinador<n>\npro, não eu. Agora vai lá, campeão."
         },
         {
             "name": "Monólogo",
-            "text": "Saio da conversa com mais<n>\nperguntas do que respostas, mas\nela<n>já foi embora há muito tempo."
+            "text": "Saio da conversa com mais\nperguntas do<n>que respostas, mas\nela já foi embora há<n>muito tempo."
         },
         {
             "name": "Monólogo",
-            "text": "Usando meu melhor julgamento,<n>\ndecido colocá-la em uma corrida\nonde<n>ela possa ostentar sua aptidão\nde<n>longa distância para animá-la."
+            "text": "Usando meu melhor julgamento,\ndecido<n>colocá-la em uma corrida\nonde ela<n>possa ostentar sua aptidão\nde longa<n>distância para animá-la."
         },
         {
             "name": "Monólogo",
-            "text": "E para isso, o Hopeful Stakes\nparece<n>um bom lugar para começar!",
+            "text": "E para isso, o Hopeful Stakes\nparece um<n>bom lugar para começar!",
             "color_text_info_list": [
                 "Hopeful Stakes"
             ]

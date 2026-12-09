@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Funcionário da Loja",
-            "text": "Aqui está, um bilhete de sorteio<n>\nbônus! Obrigado por comprar<n>conosco!"
+            "text": "Aqui está, um bilhete de sorteio\nbônus!<n>Obrigado por comprar conosco!"
         },
         {
             "name": "Admire Vega",
@@ -14,18 +15,18 @@
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Aproximem-se e testem a sorte no<n>\nnosso sorteio de Ano Novo! O grande<n>\nprêmio deste ano é uma viagem para<n>\nas fontes termais para duas<n>pessoas!",
+            "text": "Aproximem-se e testem a sorte no\nnosso<n>sorteio de Ano Novo! O grande\nprêmio<n>deste ano é uma viagem para\nas fontes<n>termais para duas pessoas!",
             "color_text_info_list": [
                 "viagem para as fontes termais para duas pessoas"
             ]
         },
         {
             "name": "Atendente da Rifa",
-            "text": "As vencedoras do primeiro prêmio<n>ganham\num bife de hambúrguer de<n>cenoura de\nluxo! As vencedoras do<n>segundo prêmio\nganham um cesto de<n>cenouras! E as\nvencedoras do<n>terceiro prêmio podem\nlevar para<n>casa uma única cenoura!"
+            "text": "As vencedoras do primeiro prêmio<n>ganham\num bife de hambúrguer de<n>cenoura de\nluxo! As vencedoras do<n>segundo prêmio\nganham um cesto de<n>cenouras! E as\nvencedoras do terceiro<n>prêmio podem\nlevar para casa uma<n>única cenoura!"
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Não deixem essa oportunidade<n>passar!\nPeguem um bilhete agora e<n>girem\npara ter a sua chance de<n>ganhar!",
+            "text": "Não deixem essa oportunidade passar!<n>\nPeguem um bilhete agora e girem\npara<n>ter a sua chance de ganhar!",
             "choice_data_list": [
                 "Isso deve fazer parte daquele evento\nde liquidação que está rolando.",
                 "Isso deve fazer parte daquele evento\nde liquidação que está rolando."
@@ -37,7 +38,7 @@
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Vocês podem ganhar uma viagem<n>\npara uma fonte termal com um<n>cenário\nincrível no interior! O céu<n>estrelado com\ncerteza vai ajudar<n>vocês a relaxarem!"
+            "text": "Vocês podem ganhar uma viagem\npara<n>uma fonte termal com um cenário<n>\nincrível no interior! O céu estrelado com<n>\ncerteza vai ajudar vocês a relaxarem!"
         },
         {
             "name": "Admire Vega",
@@ -56,18 +57,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela já tem um bilhete. Seria\numa<n>pena deixá-lo ir para o lixo."
+            "text": "Ela já tem um bilhete. Seria uma\npena<n>deixá-lo ir para o lixo."
         },
         {
             "text": "É verdade... Seria um desperdício."
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Certo, prontos para tentar? Que\ntal<n>fazerem isso juntos? Girem\no tambor<n>com todo o coração!"
+            "text": "Certo, prontos para tentar? Que tal<n>fazerem isso\njuntos? Girem o tambor<n>com todo o coração!"
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Certo, prontos para tentar? Que\ntal<n>fazerem isso juntos? Girem\no tambor<n>com todo o coração!"
+            "text": "Certo, prontos para tentar? Que tal<n>fazerem isso\njuntos? Girem o tambor<n>com todo o coração!"
         },
         {
             "name": "Admire Vega",
@@ -89,7 +90,7 @@
             "text": "Uma pequena bola de plástico\ncai da<n>abertura do tambor..."
         },
         {
-            "text": "Minha nossa senhora! Temos aqui<n>uma\nvencedora do grande prêmio!<n>Venha\npegar o cupom para a sua<n>viagem\npara as fontes termais!<n>Parabéns!"
+            "text": "Minha nossa senhora! Temos aqui uma<n>\nvencedora do grande prêmio! Venha<n>\npegar o cupom para a sua viagem\npara<n>as fontes termais! Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Quando ela finalmente começa a<n>falar..."
+            "text": "Quando ela finalmente começa a falar..."
         },
         {
             "text": "Aqui... Você pode segurá-lo?"
@@ -132,17 +133,17 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Será que eu realmente quero\nir? Ou<n>eu só... Eu não sei."
+            "text": "Será que eu realmente quero\nir? Ou eu<n>só... Eu não sei."
         },
         {
             "name": "Admire Vega",
-            "text": "Mas não é como se ver um céu<n>\nestrelado especial não me<n>interessasse."
+            "text": "Mas não é como se ver um céu\nestrelado<n>especial não me interessasse."
         },
         {
             "text": "..."
         },
         {
-            "text": "Se chegar muito perto da data de<n>\nvalidade, você pode usá-lo como<n>quiser."
+            "text": "Se chegar muito perto da data de<n>\nvalidade, você pode usá-lo como quiser."
         },
         {
             "name": "Admire Vega",
@@ -170,11 +171,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E é assim que eu acabo com o<n>cupom\npara uma viagem para as<n>fontes termais\naté que a Admire Vega<n>se decida."
+            "text": "E é assim que eu acabo com o cupom<n>\npara uma viagem para as fontes termais<n>\naté que a Admire Vega se decida."
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Parece que temos outra vencedora do<n>\nprimeiro prêmio! Parabéns! Você<n>ganha um\nbife de hambúrguer de<n>cenoura de luxo!"
+            "text": "Parece que temos outra vencedora do<n>\nprimeiro prêmio! Parabéns! Você ganha<n>um\nbife de hambúrguer de cenoura de<n>luxo!"
         },
         {
             "text": "Você obteve: <itemname>"
@@ -218,7 +219,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Eu normalmente não como\ncoisas<n>caras como esta.",
+            "text": "Eu normalmente não como\ncoisas caras<n>como esta.",
             "choice_data_list": [
                 "Mais um motivo para comemorar\no seu sorteio de sorte!"
             ]
@@ -240,11 +241,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Desfrutamos de uma refeição<n>completa com\no bife de hambúrguer<n>como prato principal."
+            "text": "Desfrutamos de uma refeição completa<n>com\no bife de hambúrguer como prato<n>principal."
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Temos uma vencedora do segundo<n>\nprêmio! É o seu dia de sorte! Você vai<n>\npara casa com um cesto de<n>cenouras!"
+            "text": "Temos uma vencedora do segundo<n>\nprêmio! É o seu dia de sorte! Você vai<n>\npara casa com um cesto de cenouras!"
         },
         {
             "text": "Você obteve: <itemname>"
@@ -271,11 +272,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Sim! Está super bem temperado e<n>\nmuito leve! Sinto que conseguiria<n>\ncomer um monte sem ficar cheia!"
+            "text": "Sim! Está super bem temperado e\nmuito<n>leve! Sinto que conseguiria\ncomer um<n>monte sem ficar cheia!"
         },
         {
             "name": "Special Week",
-            "text": "Mas seria de boa?! Sinto\nque já comi<n>bastante!"
+            "text": "Mas seria de boa?! Sinto que já comi<n>bastante!"
         },
         {
             "name": "Admire Vega",
@@ -302,7 +303,7 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Isso combinaria perfeitamente com...<n>café.\nAcho que eu vou querer um<n>também."
+            "text": "Isso combinaria perfeitamente com...<n>\ncafé. Acho que eu vou querer um<n>também."
         },
         {
             "name": "Air Shakur",
@@ -310,7 +311,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ha ha ha! De fato, eu não deverei\nter<n>problema em recrutar alguém\npara<n>me alimentar enquanto estou\nno meio<n>dos meus experimentos!"
+            "text": "Ha ha ha! De fato, eu não deverei ter<n>problema\nem recrutar alguém para me<n>alimentar enquanto\nestou no meio dos<n>meus experimentos!"
         },
         {
             "name": "Air Shakur",
@@ -318,21 +319,21 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Uau! Eles são tão coloridos! Posso<n>\npegar um para comer enquanto leio?"
+            "text": "Uau! Eles são tão coloridos! Posso\npegar<n>um para comer enquanto leio?"
         },
         {
-            "text": "Haha! É como se tivéssemos sido<n>\natraídas aqui pelo destino! ☆ Reunidas<n>\npor esses maravilhosos sanduíches!<n>★☆"
+            "text": "Haha! É como se tivéssemos sido<n>\natraídas aqui pelo destino! ☆ Reunidas<n>\npor esses maravilhosos sanduíches! ★☆"
         },
         {
             "text": "Acho que convidamos gente demais..."
         },
         {
             "name": "Monólogo",
-            "text": "A voz da Admire Vega goteja<n>arrependimento,\nmas, olhando para o<n>seu rosto, ela\nnão parece realmente<n>se importar."
+            "text": "A voz da Admire Vega goteja<n>arrependimento,\nmas, olhando para o<n>seu rosto, ela\nnão parece realmente se<n>importar."
         },
         {
             "name": "Atendente da Rifa",
-            "text": "Mas vejam só! Você ganhou o<n>terceiro\nprêmio! Aqui está a sua<n>cenoura!"
+            "text": "Mas vejam só! Você ganhou o terceiro<n>\nprêmio! Aqui está a sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -348,7 +349,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Isso não é muito fácil de conseguir.<n>\nSuponho que seja melhor do que<n>nada."
+            "text": "Isso não é muito fácil de conseguir.<n>\nSuponho que seja melhor do que nada."
         },
         {
             "name": "Admire Vega",
@@ -367,7 +368,7 @@
             "text": "Você não precisa chorar!\nEu também<n>esqueci, Aiko!"
         },
         {
-            "text": "Mas não podemos fazer curry sem<n>uma\ncenoura... O que a mamãe vai<n>fazer?"
+            "text": "Mas não podemos fazer curry sem uma<n>\ncenoura... O que a mamãe vai fazer?"
         },
         {
             "name": "Admire Vega",
@@ -375,15 +376,15 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Ei. Vocês disseram que esqueceram<n>\nde comprar uma cenoura?"
+            "text": "Ei. Vocês disseram que esqueceram\nde<n>comprar uma cenoura?"
         },
         {
             "name": "Irmãs Jovens (Irmã Mais Velha)",
-            "text": "Ah, hum... sim. Nossa mamãe\npediu<n>para a gente ir às compras."
+            "text": "Ah, hum... sim. Nossa mamãe\npediu para<n>a gente ir às compras."
         },
         {
             "name": "Irmãs Jovens (Irmã Mais Nova)",
-            "text": "<i>Snif...</i> É minha culpa! Eu estava<n>olhando\npara os doces e esqueci de<n>ajudar!"
+            "text": "<i>Snif...</i> É minha culpa! Eu estava olhando<n>\npara os doces e esqueci de ajudar!"
         },
         {
             "text": "Entendo... É admirável da sua\nparte<n>refletir sobre o seu erro."
@@ -405,11 +406,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Vocês duas se dão bem. ...Cuidado<n>\ncom os carros no caminho para casa."
+            "text": "Vocês duas se dão bem. ...Cuidado\ncom<n>os carros no caminho para casa."
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega fala suavemente<n>enquanto\nentrega a cenoura para as<n>duas irmãs que\nainda estão de mãos<n>dadas apertadas."
+            "text": "Admire Vega fala suavemente enquanto<n>\nentrega a cenoura para as duas irmãs<n>que\nainda estão de mãos dadas<n>apertadas."
         },
         {
             "name": "Atendente da Rifa",
@@ -431,7 +432,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "É a sua reação inabalável de sempre,<n>\nmas eu consigo perceber que ela<n>está se\nsentindo mais pra baixo do<n>que o normal."
+            "text": "É a sua reação inabalável de sempre,<n>\nmas eu consigo perceber que ela está se<n>\nsentindo mais pra baixo do que o<n>normal."
         }
     ]
 }

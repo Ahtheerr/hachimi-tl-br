@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Juntos, navegamos com sucesso<n>pelos cruciais\ntrês primeiros anos da<n>sua carreira."
+            "text": "Juntos, navegamos com sucesso pelos<n>\ncruciais três primeiros anos da sua<n>carreira."
         },
         {
             "name": "Monólogo",
-            "text": "Reflito sobre os meus sentimentos<n>\ncomplicados enquanto caminho para<n>\na minha sala em um dia de descanso."
+            "text": "Reflito sobre os meus sentimentos<n>\ncomplicados enquanto caminho para\na<n>minha sala em um dia de descanso."
         },
         {
             "name": "Fuji Kiseki",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fico surpreso ao ver a Fuji Kiseki, já<n>que\nnão temos nenhuma reunião<n>marcada para\nhoje. Será que ela<n>precisa de alguma coisa?",
+            "text": "Fico surpreso ao ver a Fuji Kiseki, já que<n>\nnão temos nenhuma reunião marcada<n>para\nhoje. Será que ela precisa de<n>alguma coisa?",
             "choice_data_list": [
                 "Tudo bem?",
                 "Tudo bem?"
@@ -26,7 +27,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu só estava praticando\nuns truques<n>de mágica!"
+            "text": "Eu só estava praticando uns truques de<n>mágica!"
         },
         {
             "name": "Fuji Kiseki",
@@ -34,22 +35,22 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não tenho certeza do porquê, mas<n>\ntalvez seja porque meu corpo se<n>\nlembra da sensação de treinar aqui.",
+            "text": "Não tenho certeza do porquê, mas<n>\ntalvez seja porque meu corpo se\nlembra<n>da sensação de treinar aqui.",
             "choice_data_list": [
                 "(É assim que ela se sente?)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Quando penso em como a Fuji Kiseki<n>\nencontrou um porto seguro nesta<n>sala, uma\nleve sensação de felicidade<n>brota em mim."
+            "text": "Quando penso em como a Fuji Kiseki<n>\nencontrou um porto seguro nesta sala,<n>uma\nleve sensação de felicidade brota<n>em mim."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Enfim, já que você voltou, é melhor<n>\neu encerrar minha sessão de prática!"
+            "text": "Enfim, já que você voltou, é melhor\neu<n>encerrar minha sessão de prática!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Agora que você tá aqui, é hora do<n>show!"
+            "text": "Agora que você tá aqui, é hora do show!"
         },
         {
             "name": "Monólogo",
@@ -57,11 +58,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Bem-vindo ao show de mágica da<n>\nFuji Kiseki! Deixe-se guiar por um<n>\nmundo de mágica e maravilhas!"
+            "text": "Bem-vindo ao show de mágica da\nFuji<n>Kiseki! Deixe-se guiar por um\nmundo de<n>mágica e maravilhas!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Como pode ver, não há truques\nna<n>minha manga, e isto não\npassa de<n>uma simples moeda!"
+            "text": "Como pode ver, não há truques na<n>minha\nmanga, e isto não passa de uma<n>simples moeda!"
         },
         {
             "name": "Monólogo",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela joga a moeda para o alto, e eu\na<n>vejo girar com muita força até\nque,<n>de repente, ela desaparece!",
+            "text": "Ela joga a moeda para o alto, e eu\na<n>vejo girar com muita força até\nque, de<n>repente, ela desaparece!",
             "choice_data_list": [
                 "Uau!"
             ]
@@ -99,15 +100,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tira um deck de cartas para seu<n>\npróximo ato, mas eu ainda estou<n>preso\nna sua pequena exclamação<n>de triunfo."
+            "text": "Ela tira um deck de cartas para seu<n>\npróximo ato, mas eu ainda estou preso<n>\nna sua pequena exclamação de triunfo."
         },
         {
             "name": "Monólogo",
-            "text": "Nos três anos que a conheço, a Fuji<n>Kiseki\nsempre desempenhou o papel<n>de \"Fuji Kiseki\"."
+            "text": "Nos três anos que a conheço, a Fuji<n>Kiseki\nsempre desempenhou o papel de<n>\"Fuji Kiseki\"."
         },
         {
             "name": "Monólogo",
-            "text": "É extremamente raro a máscara dela<n>cair e os\nseus verdadeiros<n>sentimentos transparecerem."
+            "text": "É extremamente raro a máscara dela cair<n>e os\nseus verdadeiros sentimentos<n>transparecerem."
         },
         {
             "name": "Fuji Kiseki",
@@ -115,7 +116,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ai, meu Deus... Você ouviu\naquilo<n>agora há pouco?",
+            "text": "Ai, meu Deus... Você ouviu\naquilo agora<n>há pouco?",
             "choice_data_list": [
                 "Ouvi sim."
             ]
@@ -130,7 +131,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E assim como pensei, funcionou do<n>\njeitinho que deveria. Mas acho que<n>\nme empolguei um pouco demais."
+            "text": "E assim como pensei, funcionou do<n>\njeitinho que deveria. Mas acho que\nme<n>empolguei um pouco demais."
         },
         {
             "name": "Monólogo",
@@ -138,22 +139,22 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você acha que poderia\nguardar<n>segredo sobre isso?"
+            "text": "Você acha que poderia\nguardar segredo<n>sobre isso?"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela realmente não\ntinha a<n>intenção de deixar escapar\naquele<n>sussurro triunfante, e o\npequeno erro<n>a deixou nervosa.",
+            "text": "Parece que ela realmente não tinha a<n>\nintenção de deixar escapar aquele<n>sussurro\ntriunfante, e o pequeno erro a<n>deixou nervosa.",
             "choice_data_list": [
                 "(Ela deve ter baixado a guarda.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Se eu não fosse seu treinador,\nduvido<n>que ela teria vindo à\nminha sala<n>praticar seus truques."
+            "text": "Se eu não fosse seu treinador, duvido<n>que ela\nteria vindo à minha sala praticar<n>seus truques."
         },
         {
             "name": "Monólogo",
-            "text": "Em momento algum eu duvidei que a<n>\nFuji Kiseki fosse algo além de uma<n>\nartista perfeita. E quando penso<n>nisso...",
+            "text": "Em momento algum eu duvidei que\na<n>Fuji Kiseki fosse algo além de uma<n>\nartista perfeita. E quando penso nisso...",
             "choice_data_list": [
                 "Fico tão feliz de ser o seu treinador.",
                 "Fico tão feliz de ser o seu treinador."
@@ -165,11 +166,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hum... Fico honrada em ouvir\nisso,<n>mas que coisa repentina..."
+            "text": "Hum... Fico honrada em ouvir\nisso, mas<n>que coisa repentina..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece envergonhada. Ela se<n>mexe, e\numa única moeda escorrega<n>da sua manga."
+            "text": "Ela parece envergonhada. Ela se mexe,<n>e\numa única moeda escorrega da sua<n>manga."
         }
     ]
 }

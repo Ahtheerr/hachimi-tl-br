@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Atrevo-me a dizer que você parece<n>um\npouco estranho hoje. Está se<n>sentindo bem?",
+            "text": "Atrevo-me a dizer que você parece um<n>\npouco estranho hoje. Está se sentindo<n>bem?",
             "choice_data_list": [
                 "Você também não parece você mesma.",
                 "Você também não parece você mesma."
@@ -26,7 +27,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Bom... Se quer mesmo saber, ando<n>tendo\numas dores de cabeça<n>estranhas ultimamente."
+            "text": "Bom... Se quer mesmo saber, ando<n>tendo\numas dores de cabeça estranhas<n>ultimamente."
         },
         {
             "name": "Gold Ship",

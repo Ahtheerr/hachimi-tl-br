@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Happy Meek",
-            "text": "Água, água por todo lado... e a\nchuva<n>só está ficando mais forte."
+            "text": "Água, água por todo lado... e a\nchuva só<n>está ficando mais forte."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "A previsão diz que há uma grande<n>\ntempestade chegando, então\nnão<n>poderemos treinar lá fora."
+            "text": "A previsão diz que há uma grande<n>tempestade\nchegando, então não<n>poderemos treinar lá fora."
         },
         {
             "name": "Monólogo",
-            "text": "Verifico as notícias, apenas\npara ver<n>relatos de ventos e\nchuvas recordes<n>em todo o país."
+            "text": "Verifico as notícias, apenas para ver<n>relatos\nde ventos e chuvas recordes em<n>todo o país."
         },
         {
             "name": "Diretora Akikawa",
@@ -22,26 +23,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "A tempestade deixa sua marca por<n>onde passa."
+            "text": "A tempestade deixa sua marca por onde<n>passa."
         },
         {
             "name": "Monólogo",
-            "text": "Nem mesmo a URA Finale está<n>segura..."
+            "text": "Nem mesmo a URA Finale está segura..."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "CHEGA! Eu mesma irei negociar! Vou<n>\nfazer isso acontecer, não importa o<n>quê!"
+            "text": "CHEGA! Eu mesma irei negociar! Vou<n>\nfazer isso acontecer, não importa o quê!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Diretora, por favor! Isso não vai<n>ajudar!",
+            "text": "Diretora, por favor! Isso não vai ajudar!",
             "choice_data_list": [
                 "Qual é o problema?"
             ]
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Ah... Treinador. Veja bem, a questão<n>é..."
+            "text": "Ah... Treinador. Veja bem, a questão é..."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Você sabe que os hipódromos\nsão<n>feitos de grama, certo?"
+            "text": "Você sabe que os hipódromos\nsão feitos<n>de grama, certo?"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Essa grama é cultivada em uma\nde<n>poucas fazendas designadas\ne<n>depois colocada na pista."
+            "text": "Essa grama é cultivada em uma de<n>poucas\nfazendas designadas e depois<n>colocada na pista."
         },
         {
             "name": "Diretora Akikawa",
@@ -68,19 +69,19 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Por razões de segurança, a superfície<n>da\npista deve ser substituída antes<n>da corrida."
+            "text": "Por razões de segurança, a superfície da<n>\npista deve ser substituída antes da<n>corrida."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "No entanto, com a grama\nde<n>reposição destruída..."
+            "text": "No entanto, com a grama\nde reposição<n>destruída..."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Suponho que seria possível restringir<n>\no evento às pistas de areia, mas—"
+            "text": "Suponho que seria possível restringir\no<n>evento às pistas de areia, mas—"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "INCONCEBÍVEL! Isso não serve de<n>jeito\nnenhum! A URA Finale deve dar<n>a <i>todas</i>\nas Umamusume uma chance<n>de glória!"
+            "text": "INCONCEBÍVEL! Isso não serve de jeito<n>\nnenhum! A URA Finale deve dar a <i>todas</i><n>\nas Umamusume uma chance de glória!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -88,15 +89,15 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "DETERMINAÇÃO! Vou fazer isso<n>\nacontecer por qualquer meio<n>necessário!"
+            "text": "DETERMINAÇÃO! Vou fazer isso<n>\nacontecer por qualquer meio necessário!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Eu <i>não</i> vou trair as Umamusume\nque<n>trabalharam tanto por esta\ncorrida...<n>ou os fãs que as apoiaram!"
+            "text": "Eu <i>não</i> vou trair as Umamusume\nque<n>trabalharam tanto por esta\ncorrida... ou<n>os fãs que as apoiaram!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Eu me propus a dar a cada<n>Umamusume\numa chance de brilhar!<n>Até que esse\nobjetivo seja<n>cumprido, eu não vou parar!"
+            "text": "Eu me propus a dar a cada Umamusume<n>\numa chance de brilhar! Até que esse<n>\nobjetivo seja cumprido, eu não vou<n>parar!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -108,14 +109,14 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Isso dificilmente foge do feitio dela,<n>mas\nespero que ela não se<n>sobrecarregue demais.",
+            "text": "Isso dificilmente foge do feitio dela, mas<n>\nespero que ela não se sobrecarregue<n>demais.",
             "choice_data_list": [
                 "Eu também estou preocupado..."
             ]
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "É difícil não estar, não é? Desde\nque<n>a conheci, ela sempre\nfoi uma força<n>da natureza.",
+            "text": "É difícil não estar, não é? Desde que a<n>\nconheci, ela sempre foi uma força da<n>natureza.",
             "choice_data_list": [
                 "Ela sempre foi assim?"
             ]
@@ -126,29 +127,29 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Sua experiência em relação às<n>Umamusume\nera ativamente<n>requisitada não apenas no\nJapão,<n>mas em todo o mundo...<n>Eventualmente,\nela decidiu mudar seu<n>foco para o exterior."
+            "text": "Sua experiência em relação às<n>Umamusume\nera ativamente requisitada<n>não apenas no\nJapão, mas em todo o<n>mundo... Eventualmente,\nela decidiu<n>mudar seu foco para o exterior."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Considerando a pouca idade da\nfilha,<n>o plano original era que outra\npessoa<n>a sucedesse como diretora."
+            "text": "Considerando a pouca idade da\nfilha, o<n>plano original era que outra\npessoa a<n>sucedesse como diretora."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "No entanto, a Senhorita Akikawa\nse<n>manifestou e pediu para\nassumir ela<n>mesma o cargo.",
+            "text": "No entanto, a Senhorita Akikawa se<n>manifestou\ne pediu para assumir ela<n>mesma o cargo.",
             "color_text_info_list": [
                 "Senhorita Akikawa"
             ]
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Ela conquistou o cargo com um<n>discurso\nque rivalizaria com o de<n>qualquer adulto.",
+            "text": "Ela conquistou o cargo com um discurso<n>\nque rivalizaria com o de qualquer<n>adulto.",
             "color_text_info_list": [
                 "★★★"
             ]
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Foi realmente inspirador, sabe. Todos<n>que\nouviram puderam sentir a<n>amplitude de\nseu conhecimento, a<n>clareza de sua visão..."
+            "text": "Foi realmente inspirador, sabe. Todos<n>que\nouviram puderam sentir a amplitude<n>de\nseu conhecimento, a clareza de sua<n>visão..."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -156,11 +157,11 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Ela pode parecer imatura, e<n>certamente pode\nagir de forma<n>caótica às vezes, mas seus<n>\nsentimentos pelas Umamusume são<n>genuínos."
+            "text": "Ela pode parecer imatura, e certamente<n>pode\nagir de forma caótica às vezes,<n>mas seus\nsentimentos pelas Umamusume<n>são genuínos."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Ela colocou todo esse amor no<n>\nplanejamento desta corrida... e\nagora<n>tudo pode dar em nada.",
+            "text": "Ela colocou todo esse amor no<n>planejamento\ndesta corrida... e agora<n>tudo pode dar em nada.",
             "choice_data_list": [
                 "Então... temos que fazer acontecer!"
             ]
@@ -171,7 +172,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Vou quebrar a cabeça em\nbusca de<n>uma solução."
+            "text": "Vou quebrar a cabeça em busca de uma<n>solução."
         },
         {
             "name": "Tazuna Hayakawa",
@@ -179,7 +180,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A URA Finale... cancelada? Com sorte,<n>\npodemos encontrar uma maneira de<n>\nimpedir que isso aconteça, mas... o<n>\nque podemos possivelmente fazer?"
+            "text": "A URA Finale... cancelada? Com sorte,<n>\npodemos encontrar uma maneira de<n>\nimpedir que isso aconteça, mas... o\nque<n>podemos possivelmente fazer?"
         }
     ]
 }

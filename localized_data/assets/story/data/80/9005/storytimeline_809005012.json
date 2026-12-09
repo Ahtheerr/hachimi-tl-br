@@ -1,39 +1,40 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Vou à enfermaria visitar a<n><chrname>,\njá que ela se<n>machucou recentemente...\napenas<n>para ver uma figura familiar\njá de pé<n>ao lado da cama dela."
+            "text": "Vou à enfermaria visitar a<n><chrname>,\njá que ela se<n>machucou recentemente...\napenas para<n>ver uma figura familiar\njá de pé ao lado<n>da cama dela."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Lá vou eu! Uma espetadinha e sua<n>\nlesão estará praticamente curada!",
+            "text": "Lá vou eu! Uma espetadinha e sua\nlesão<n>estará praticamente curada!",
             "choice_data_list": [
                 "O que você pensa que está fazendo?!"
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Tratando uma paciente, óbvio! Esta<n>pobre\nUmamusume precisa de<n>cuidados médicos!"
+            "text": "Tratando uma paciente, óbvio! Esta<n>pobre\nUmamusume precisa de cuidados<n>médicos!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E se não for uma acupunturista para<n>dar\numa boa espetada nela, quem<n>será?!"
+            "text": "E se não for uma acupunturista para dar<n>\numa boa espetada nela, quem será?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Eu até pesquisei pontos de chakra<n>\nque ajudam a tratar lesões! Você tem<n>\nque me dar uma chance! Por favor!"
+            "text": "Eu até pesquisei pontos de chakra\nque<n>ajudam a tratar lesões! Você tem\nque me<n>dar uma chance! Por favor!"
         },
         {
             "name": "Monólogo",
-            "text": "Embora eu queira fazer tudo o que<n>puder pelo\nbem da<n><chrname>, não parece<n>seguro\ndeixá-la nas mãos de Sasami<n>Anshinzawa."
+            "text": "Embora eu queira fazer tudo o que<n>puder pelo\nbem da <chrname>,<n>não parece seguro\ndeixá-la nas mãos de<n>Sasami Anshinzawa."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Acho que você pode estar<n>interpretando\nmal minhas intenções.<n>Não estou tratando\nUmamusume<n>apenas pelo bem da acupuntura."
+            "text": "Acho que você pode estar interpretando<n>\nmal minhas intenções. Não estou<n>tratando\nUmamusume apenas pelo bem<n>da acupuntura."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "É o contrário! Estou fazendo<n>acupuntura\npelo bem de toda a<n>espécie Umamusume!",
+            "text": "É o contrário! Estou fazendo acupuntura<n>\npelo bem de toda a espécie<n>Umamusume!",
             "choice_data_list": [
                 "...Será possível? Você\nrealmente se importa tanto\nassim com as Umamusume?!"
             ]
@@ -51,7 +52,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E já que estou nisso, vou aproveitar<n>a\noportunidade para testar algumas<n>coisas! ☆"
+            "text": "E já que estou nisso, vou aproveitar a<n>\noportunidade para testar algumas<n>coisas! ☆"
         },
         {
             "name": "Monólogo",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "É-é um milagre! Ela está em uma<n>\nforma ainda melhor do que antes\nde<n>se machucar... Como pode ser?!"
+            "text": "É-é um milagre! Ela está em uma\nforma<n>ainda melhor do que antes\nde se<n>machucar... Como pode ser?!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -67,11 +68,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Exatamente como Sasami proclamou,<n>\n<chrname> teve uma<n>\nrecuperação completa e agora\nestá<n>mais forte do que nunca!"
+            "text": "Exatamente como Sasami proclamou,<n>\n<chrname> teve uma<n>recuperação\ncompleta e agora está mais<n>forte do que nunca!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Foi um grande sucesso! Acho\nque as<n>informações no Umatter\npodem ser<n>bem confiáveis, afinal..."
+            "text": "Foi um grande sucesso! Acho que as<n>informações\nno Umatter podem ser bem<n>confiáveis, afinal..."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -79,7 +80,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Exatamente como Sasami proclamou,<n>\n<chrname> se recuperou\nde<n>sua lesão e ficou mais forte!"
+            "text": "Exatamente como Sasami proclamou,<n>\n<chrname> se recuperou\nde sua<n>lesão e ficou mais forte!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -87,11 +88,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, todo mundo tem dias ruins!<n>Enfim,\nestou indo! O resto é com<n>você! ☆"
+            "text": "Bem, todo mundo tem dias ruins! Enfim,<n>\nestou indo! O resto é com você! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Ela pode não ter se curado de suas<n>\nlesões, mas estou apenas feliz que a<n>\n<chrname> esteja sã e<n>salva."
+            "text": "Ela pode não ter se curado de suas<n>\nlesões, mas estou apenas feliz que a<n>\n<chrname> esteja sã e salva."
         }
     ]
 }

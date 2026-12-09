@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Enquanto faço compras, vejo\numa<n>promoção por tempo limitado\nde um<n>pacote sortido de donuts."
+            "text": "Enquanto faço compras, vejo uma<n>promoção por\ntempo limitado de um<n>pacote sortido de donuts."
         },
         {
             "name": "Vodka",
-            "text": "Heheh! O Pacote Sortido Super\nXXL...<n>Hoje você é meu!",
+            "text": "Heheh! O Pacote Sortido\nSuper XXL...<n>Hoje você é meu!",
             "choice_data_list": [
                 "Vodka?"
             ]
@@ -23,14 +24,14 @@
             ]
         },
         {
-            "text": "D-de jeito nenhum que eu comeria<n>uma comida\nde criança dessas. Eu<n>nem gosto de doces!"
+            "text": "D-de jeito nenhum que eu comeria uma<n>comida\nde criança dessas. Eu nem gosto<n>de doces!"
         },
         {
             "text": "Mas, hum, uma amiga me pediu pra<n>comprar,\nentão eu só tô aqui porque<n>preciso..."
         },
         {
             "name": "Vodka",
-            "text": "E-enfim, você também\nveio pelo<n>pacote sortido?",
+            "text": "E-enfim, você também veio pelo pacote<n>sortido?",
             "choice_data_list": [
                 "Eh, isso é um pouco demais pra mim...",
                 "Sim! Parece gostoso!",
@@ -39,7 +40,7 @@
         },
         {
             "name": "Vodka",
-            "text": "E-enfim, você também\nveio pelo<n>pacote sortido?",
+            "text": "E-enfim, você também veio pelo pacote<n>sortido?",
             "choice_data_list": [
                 "Eh, isso é um pouco demais pra mim...",
                 "Sim! Parece gostoso!",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Ah, deixa pra lá! Esquece o que eu<n>falei!"
+            "text": "Ah, deixa pra lá! Esquece o que eu falei!"
         },
         {
             "name": "Vodka",
-            "text": "Acho que é um pouco demais pra<n>\numa pessoa só mesmo... Vou dizer<n>\npra minha amiga que tinha esgotado."
+            "text": "Acho que é um pouco demais pra\numa<n>pessoa só mesmo... Vou dizer\npra minha<n>amiga que tinha esgotado."
         },
         {
             "name": "Vodka",
@@ -64,7 +65,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Donuts recém-assados,\ncheios de<n>creme fofinho..."
+            "text": "Donuts recém-assados,\ncheios de creme<n>fofinho..."
         },
         {
             "name": "Vodka",
@@ -72,19 +73,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Vodka arranca o olhar dos\ndonuts e<n>sai correndo..."
+            "text": "Vodka arranca o olhar dos\ndonuts e sai<n>correndo..."
         },
         {
-            "text": "Né? E como são recém-assados, o<n>\ncreme fica ainda mais fofinho e<n>incrível!"
+            "text": "Né? E como são recém-assados, o\ncreme<n>fica ainda mais fofinho e incrível!"
         },
         {
-            "text": "...Ou pelo menos foi o que\nminha<n>amiga disse! Haha... ha..."
+            "text": "...Ou pelo menos foi o que\nminha amiga<n>disse! Haha... ha..."
         },
         {
-            "text": "Ei, por que a gente não compra<n>\nalguns pra dividir? Vão esgotar\nse a<n>gente ficar enrolando aqui."
+            "text": "Ei, por que a gente não compra\nalguns<n>pra dividir? Vão esgotar\nse a gente ficar<n>enrolando aqui."
         },
         {
-            "text": "Com os donuts comprados em<n>segurança, Vodka\ne eu exploramos<n>seus sabores ao máximo."
+            "text": "Com os donuts comprados em<n>segurança, Vodka\ne eu exploramos seus<n>sabores ao máximo."
         },
         {
             "name": "Vodka",
@@ -92,18 +93,18 @@
         },
         {
             "name": "Vodka",
-            "text": "Não é simplesmente perfeito o jeito<n>que\no creme derrete na ponta da<n>língua?",
+            "text": "Não é simplesmente perfeito o jeito que<n>\no creme derrete na ponta da língua?",
             "choice_data_list": [
                 "Achei que você não gostasse de doces."
             ]
         },
         {
             "name": "Vodka",
-            "text": "E-eu só tô testando o sabor! Não é<n>como\nse eu estivesse viciada nem<n>nada!"
+            "text": "E-eu só tô testando o sabor! Não é<n>\ncomo se eu estivesse viciada nem nada!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela diz isso, mas Vodka devora<n>\ntranquilamente o Pacote\nSortido Super<n>XXL inteiro..."
+            "text": "Ela diz isso, mas Vodka devora<n>tranquilamente\no Pacote Sortido Super<n>XXL inteiro..."
         }
     ]
 }

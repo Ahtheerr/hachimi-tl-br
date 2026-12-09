@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Veja bem, uma roupa funciona como<n>um\ninterruptor que muda o seu<n>humor. Só de\nfazer algo com um<n>visual diferente, você\njá sente uma<n>mudança na mentalidade."
+            "text": "Veja bem, uma roupa funciona como um<n>\ninterruptor que muda o seu humor. Só<n>de\nfazer algo com um visual diferente,<n>você\njá sente uma mudança na<n>mentalidade."
         },
         {
             "name": "Special Week",
@@ -77,22 +78,22 @@
         },
         {
             "name": "Special Week",
-            "text": "Deu sim! É como se... eu finalmente<n>\nconseguisse correr bem!"
+            "text": "Deu sim! É como se... eu\nfinalmente<n>conseguisse correr bem!"
         },
         {
             "name": "Special Week",
             "text": "Então tá!",
             "choice_data_list": [
-                "Talvez você devesse\ntrocar de roupa primeiro..."
+                "Talvez você devesse trocar de roupa primeiro..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "A Special Week sai correndo\nantes<n>que eu consiga impedi-la."
+            "text": "A Special Week sai correndo\nantes que<n>eu consiga impedi-la."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Calma, calma, você ouviu o que ela<n>disse.\nQue tal só relaxar e ver como<n>ela se sai?"
+            "text": "Calma, calma, você ouviu o que ela<n>disse.\nQue tal só relaxar e ver como ela<n>se sai?"
         },
         {
             "name": "Special Week",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Maiôs são incríveis! Quem diria que<n>\neles podiam dar <i>tanta</i> energia assim?"
+            "text": "Maiôs são incríveis! Quem diria que\neles<n>podiam dar <i>tanta</i> energia assim?"
         },
         {
             "name": "Special Week",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Treinador! O que você acha\nque eu<n>deveria fazer?",
+            "text": "Treinador! O que você\nacha que eu<n>deveria fazer?",
             "choice_data_list": [
                 "Que tal arrumar o seu quarto?",
                 "Que tal estudar direitinho?"
@@ -120,7 +121,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Ah, Fuji. E você deve ser o treinador<n>\nda Spe. Que bom que vieram. Tem<n>uma\nsituação um tanto... estranha<n>acontecendo..."
+            "text": "Ah, Fuji. E você deve ser o treinador\nda<n>Spe. Que bom que vieram. Tem uma<n>\nsituação um tanto... estranha<n>acontecendo..."
         },
         {
             "name": "Silence Suzuka",
@@ -140,27 +141,27 @@
         },
         {
             "name": "Special Week",
-            "text": "Ah, Suzuka! Terminei de arrumar<n>\ntudo! Deixei o quarto brilhando!"
+            "text": "Ah, Suzuka! Terminei de arrumar\ntudo!<n>Deixei o quarto brilhando!"
         },
         {
             "name": "Special Week",
-            "text": "Maiôs são incríveis mesmo! Será que<n>\neu deveria ficar com ele o tempo<n>todo..."
+            "text": "Maiôs são incríveis mesmo! Será que eu<n>\ndeveria ficar com ele o tempo todo..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você quer dizer... sempre?! Spe,\nacho<n>que isso seria um pouco\nestranho...<n>Por favor, vista algo."
+            "text": "Você quer dizer... sempre?! Spe, acho<n>que isso\nseria um pouco estranho... Por<n>favor, vista algo."
         },
         {
             "name": "Monólogo",
-            "text": "É verdade. Ela não pode fazer suas<n>\natividades do dia a dia de maiô.\nPor<n>sorte, consigo convencê-la\na não<n>seguir com o plano."
+            "text": "É verdade. Ela não pode fazer suas<n>atividades\ndo dia a dia de maiô. Por<n>sorte, consigo\nconvencê-la a não seguir<n>com o plano."
         },
         {
             "name": "Special Week",
-            "text": "Ooh, estudar! Então bora pra<n>biblioteca!"
+            "text": "Ooh, estudar! Então bora pra biblioteca!"
         },
         {
             "name": "King Halo",
-            "text": "Espere um momento, Special Week! O<n>que\nvocê está fazendo na biblioteca<n>de maiô?"
+            "text": "Espere um momento, Special Week! O<n>que\nvocê está fazendo na biblioteca de<n>maiô?"
         },
         {
             "name": "Special Week",
@@ -168,11 +169,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Isso não responde minha pergunta<n>nem um\npouco! Não existe a menor<n>possibilidade\nde que usar maiô<n>melhore suas notas!"
+            "text": "Isso não responde minha pergunta nem<n>um\npouco! Não existe a menor<n>possibilidade\nde que usar maiô melhore<n>suas notas!"
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, os\nresultados da<n>prova saem..."
+            "text": "No dia seguinte, os resultados da prova<n>saem..."
         },
         {
             "name": "Special Week",
@@ -184,7 +185,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Impossível! Isso simplesmente...\nnão<n>pode ser! Não acredito que\nfui<n>superada pela Special Week."
+            "text": "Impossível! Isso simplesmente...\nnão<n>pode ser! Não acredito que\nfui superada<n>pela Special Week."
         },
         {
             "name": "King Halo",
@@ -195,11 +196,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Que ótima ideia, King! Vamos\nusar<n>maiô e estudar juntas!"
+            "text": "Que ótima ideia, King! Vamos\nusar maiô<n>e estudar juntas!"
         },
         {
             "name": "Monólogo",
-            "text": "Agradavelmente surpresa com suas<n>notas\naltas, Special Week<n>alegremente convida\nas amigas para<n>uma sessão de estudos."
+            "text": "Agradavelmente surpresa com suas<n>notas\naltas, Special Week alegremente<n>convida\nas amigas para uma sessão de<n>estudos."
         }
     ]
 }

@@ -1,20 +1,21 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje é o dia do Wakagoma Stakes,<n>\numa corrida que vai nos preparar<n>para\nas Clássicas que vêm pela<n>frente."
+            "text": "Hoje é o dia do Wakagoma Stakes,\numa<n>corrida que vai nos preparar\npara as<n>Clássicas que vêm pela frente."
         },
         {
             "name": "Tokai Teio",
-            "text": "Respira fundo, Teio.\nHoo... Hah...<n>Hoo... Hah..."
+            "text": "Respira fundo, Teio. Hoo... Hah... Hoo...<n>Hah..."
         },
         {
             "name": "Tokai Teio",
-            "text": "...Ah, você provavelmente\nacha que<n>eu tô nervosa, né?"
+            "text": "...Ah, você provavelmente\nacha que eu<n>tô nervosa, né?"
         },
         {
             "name": "Tokai Teio",
-            "text": "Mas tá errado! Só tô empolgada<n>\nporque estamos chegando cada\nvez<n>mais perto das Clássicas!"
+            "text": "Mas tá errado! Só tô empolgada porque<n>estamos\nchegando cada vez mais perto<n>das Clássicas!"
         },
         {
             "name": "Tokai Teio",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Vai comprar um sorvete, senta e<n>\nrelaxa! Quando você terminar, eu\njá<n>vou ter fisgado o primeiro lugar!",
+            "text": "Vai comprar um sorvete, senta e\nrelaxa!<n>Quando você terminar, eu\njá vou ter<n>fisgado o primeiro lugar!",
             "choice_data_list": [
                 "Vai lá e domina tudo!",
                 "Vai lá e domina tudo!"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "É! Vou mostrar pra todo mundo do<n>que\na estrela em ascensão Teio é<n>feita!"
+            "text": "É! Vou mostrar pra todo mundo do\nque<n>a estrela em ascensão Teio é feita!"
         }
     ]
 }

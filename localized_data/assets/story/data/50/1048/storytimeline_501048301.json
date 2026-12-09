@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -21,7 +22,7 @@
             "text": "Bakushin, BAKUSHIIIIIN!"
         },
         {
-            "text": "Ufa... Agora sim, isso foi\num Bakushin<n>daqueles!"
+            "text": "Ufa... Agora sim, isso foi um Bakushin<n>daqueles!"
         },
         {
             "name": "Tosen Jordan",
@@ -29,11 +30,11 @@
         },
         {
             "name": "Sakura Bakushin O",
-            "text": "Bom, hoje é nosso último dia! Temos<n>\nque dar tudo de nós e terminar sem<n>\narrependimentos! Então bora fazer<n>\nmais uma corrida depois do intervalo!"
+            "text": "Bom, hoje é nosso último dia! Temos<n>\nque dar tudo de nós e terminar sem<n>\narrependimentos! Então bora fazer\nmais<n>uma corrida depois do intervalo!"
         },
         {
             "name": "New Trainer",
-            "text": "Hã? A Tosen Jordan tá correndo\ncom<n>a Sakura Bakushin O de novo?"
+            "text": "Hã? A Tosen Jordan tá correndo\ncom a<n>Sakura Bakushin O de novo?"
         },
         {
             "name": "Skilled Trainer",
@@ -41,10 +42,10 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "É, pelo visto todo mundo\ntem uma<n>opinião, né?"
+            "text": "É, pelo visto todo mundo tem uma<n>opinião, né?"
         },
         {
-            "text": "E mesmo assim, tanto a\nresistência<n>da Bakushin O quanto a\nvelocidade<n>da Jordan aumentaram."
+            "text": "E mesmo assim, tanto a resistência da<n>Bakushin\nO quanto a velocidade da<n>Jordan aumentaram."
         },
         {
             "name": "Gold City",
@@ -56,22 +57,22 @@
         },
         {
             "name": "Daitaku Helios",
-            "text": "E aííí, Jordan! Quero participar<n>\ntambém! ☆ Bakushin! Bakushin!"
+            "text": "E aííí, Jordan! Quero participar\ntambém!<n>☆ Bakushin! Bakushin!"
         },
         {
             "text": "E lá vai mais uma. Quer\nparticipar<n>também, City?"
         },
         {
             "name": "Gold City",
-            "text": "Sabe de uma coisa? Acho que vou<n>sim."
+            "text": "Sabe de uma coisa? Acho que vou sim."
         },
         {
             "name": "Daitaku Helios",
-            "text": "Jordan! Se prepara pra minha fuga<n>\népica no próximo Bakushin! ☆"
+            "text": "Jordan! Se prepara pra minha fuga\népica<n>no próximo Bakushin! ☆"
         },
         {
             "name": "Tosen Jordan",
-            "text": "Hã?! Você também, Helios?\nSe nós<n>três corrermos..."
+            "text": "Hã?! Você também, Helios?\nSe nós três<n>corrermos..."
         },
         {
             "name": "Sakura Bakushin O",
@@ -79,7 +80,7 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Nesse caso, por que não deixamos<n>nós\nduas participarmos também e<n>fazemos\num Bakushin de cinco<n>pessoas?"
+            "text": "Nesse caso, por que não deixamos\nnós<n>duas participarmos também e\nfazemos<n>um Bakushin de cinco pessoas?"
         },
         {
             "name": "Tosen Jordan",
@@ -87,7 +88,7 @@
         },
         {
             "name": "Gold City",
-            "text": "Isso mesmo. Agora, bora\nlá.<n>Bakushin, Bakushin."
+            "text": "Isso mesmo. Agora, bora lá. Bakushin,<n>Bakushin."
         },
         {
             "name": "Sakura Bakushin O",
@@ -97,7 +98,7 @@
             "name": "Tosen Jordan",
             "text": "Hã? O que tá acontecendo?",
             "choice_data_list": [
-                "Vai ficar sem a liderança\nse não se apressar."
+                "Vai ficar sem a liderança se não se apressar."
             ]
         },
         {
@@ -106,7 +107,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No último dia do acampamento de<n>verão, a\npalavra \"Bakushin\" ecoa por<n>toda a praia."
+            "text": "No último dia do acampamento de<n>verão,\na palavra \"Bakushin\" ecoa por<n>toda a praia."
         }
     ]
 }

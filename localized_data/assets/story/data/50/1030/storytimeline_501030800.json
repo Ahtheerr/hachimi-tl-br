@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou terminando alguns\ntrabalhos no<n>meu escritório\ndurante meu dia de<n>folga, quando..."
+            "text": "Estou terminando alguns trabalhos no<n>meu\nescritório durante meu dia de folga,<n>quando..."
         },
         {
             "name": "Rice Shower",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower vem até mim fantasiada<n>\ne, de repente, morde meu braço!"
+            "text": "Rice Shower vem até mim fantasiada\ne,<n>de repente, morde meu braço!"
         },
         {
             "name": "Rice Shower",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Agora você tem que ficar ao meu<n>lado...\nEntão pare de trabalhar e<n>venha comigo!"
+            "text": "Agora você tem que ficar ao meu lado...<n>\nEntão pare de trabalhar e venha comigo!"
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower me leva a um parque de<n>\ndiversões para um evento de<n>Halloween."
+            "text": "Rice Shower me leva a um parque de<n>\ndiversões para um evento de Halloween."
         },
         {
             "name": "Rice Shower",
@@ -65,7 +66,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower aponta para uma longa\ne<n>sinuosa fila que leva à entrada\nde<n>uma casa mal-assombrada."
+            "text": "Rice Shower aponta para uma longa\ne<n>sinuosa fila que leva à entrada\nde uma<n>casa mal-assombrada."
         },
         {
             "name": "Rice Shower",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "V-vamos! Maninha! Já que estamos<n>\naqui, e parece ser popular, então..."
+            "text": "V-vamos! Maninha! Já que estamos\naqui,<n>e parece ser popular, então..."
         },
         {
             "name": "Monólogo",
@@ -95,7 +96,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Eu também estou bem! Afinal, hoje<n>é—"
+            "text": "Eu também estou bem! Afinal, hoje é—"
         },
         {
             "name": "Monólogo",
@@ -119,15 +120,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "N-não! Eu disse que\nhoje eu cuidaria<n>de você!"
+            "text": "N-não! Eu disse que hoje eu cuidaria de<n>você!"
         },
         {
             "name": "Rice Shower",
-            "text": "N-não! Eu disse que\nhoje eu cuidaria<n>de você!"
-        },
-        {
-            "name": "Rice Shower",
-            "text": "Você cuida de mim todos os dias!<n>Então..."
+            "text": "N-não! Eu disse que hoje eu cuidaria de<n>você!"
         },
         {
             "name": "Rice Shower",
@@ -135,19 +132,23 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hoje... Pelo menos por um dia... quero<n>\nque você descanse e se divirta!"
+            "text": "Você cuida de mim todos os dias!<n>Então..."
         },
         {
             "name": "Rice Shower",
-            "text": "Hoje... Pelo menos por um dia... quero<n>\nque você descanse e se divirta!"
+            "text": "Hoje... Pelo menos por um dia...\nquero<n>que você descanse e se divirta!"
+        },
+        {
+            "name": "Rice Shower",
+            "text": "Hoje... Pelo menos por um dia...\nquero<n>que você descanse e se divirta!"
         },
         {
             "name": "Monólogo",
-            "text": "De repente, entendo por que ela\nme<n>trouxe até aqui. Ela deve ter me\nvisto<n>trabalhando no meu dia de\nfolga e<n>quis demonstrar sua gratidão."
+            "text": "De repente, entendo por que ela me<n>trouxe até\naqui. Ela deve ter me visto<n>trabalhando no meu\ndia de folga e quis<n>demonstrar sua gratidão."
         },
         {
             "name": "Monólogo",
-            "text": "Pensando nisso, como devo<n>responder?",
+            "text": "Pensando nisso, como devo responder?",
             "choice_data_list": [
                 "Deixe isso com seu familiar, Mestra!",
                 "Você consegue, Rice!",
@@ -156,7 +157,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pensando nisso, como devo<n>responder?",
+            "text": "Pensando nisso, como devo responder?",
             "choice_data_list": [
                 "Deixe isso com sua familiar, Mestra!",
                 "Você consegue, Rice!",
@@ -165,15 +166,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Familiar? Ah, é mesmo, já\nque eu<n>mordi você antes..."
+            "text": "Familiar? Ah, é mesmo, já\nque eu mordi<n>você antes..."
         },
         {
             "name": "Monólogo",
-            "text": "Consigo sair da casa<n>\nmal-assombrada, protegendo Rice<n>\nShower durante todo o caminho."
+            "text": "Consigo sair da casa\nmal-assombrada,<n>protegendo Rice\nShower durante todo o<n>caminho."
         },
         {
             "name": "Rice Shower",
-            "text": "Desculpa... Era para eu\ncuidar de<n>você hoje...",
+            "text": "Desculpa... Era para eu cuidar de você<n>hoje...",
             "choice_data_list": [
                 "Não se preocupe. Eu me diverti bastante!"
             ]
@@ -184,11 +185,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, Maninho? Quero que você fique<n>\nao meu lado por muito, muito tempo."
+            "text": "Ah, Maninho? Quero que você fique\nao<n>meu lado por muito, muito tempo."
         },
         {
             "name": "Rice Shower",
-            "text": "Ah, Maninha? Quero que você fique<n>\nao meu lado por muito, muito tempo."
+            "text": "Ah, Maninha? Quero que você fique\nao<n>meu lado por muito, muito tempo."
         },
         {
             "name": "Rice Shower",
@@ -200,23 +201,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower se esforçou ao máximo<n>\npara me divertir durante o dia, então<n>\nprometo que não vou trabalhar<n>demais."
+            "text": "Rice Shower se esforçou ao máximo\npara<n>me divertir durante o dia, então<n>\nprometo que não vou trabalhar demais."
         },
         {
             "name": "Rice Shower",
-            "text": "Isso! Afinal, agora eu sou uma<n>vampira!"
+            "text": "Isso! Afinal, agora eu sou uma vampira!"
         },
         {
             "name": "Rice Shower",
-            "text": "E-e esta vampira... é mais<n>\nassustadora que você!"
+            "text": "E-e esta vampira... é mais assustadora<n>que você!"
         },
         {
             "name": "Rice Shower",
-            "text": "Eu, ahn... vou sugar seu sangue! O-ou<n>\ntalvez me transforme em fumaça e<n>me\naproxime sorrateiramente de<n>você!"
+            "text": "Eu, ahn... vou sugar seu sangue! O-ou<n>\ntalvez me transforme em fumaça e me<n>\naproxime sorrateiramente de você!"
         },
         {
             "name": "Rice Shower",
-            "text": "E-e... Se você olhar nos meus olhos,<n>\nvai virar pedra! Ou talvez eu lance<n>uma\nmaldição em você! De qualquer<n>forma, eu\nsou uma vampira muito,<n>muito assustadora!"
+            "text": "E-e... Se você olhar nos meus olhos,\nvai<n>virar pedra! Ou talvez eu lance uma<n>\nmaldição em você! De qualquer forma,<n>eu\nsou uma vampira muito, muito<n>assustadora!"
         },
         {
             "name": "Rice Shower",
@@ -244,7 +245,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "A-ahm, você ficou com medo,<n>maninho?\nEspero muito que tenha se<n>divertido...",
+            "text": "A-ahm, você ficou com medo, maninho?<n>\nEspero muito que tenha se divertido...",
             "choice_data_list": [
                 "Graças a uma certa vampira\nassustadora, eu me diverti.",
                 "Graças a uma certa vampira\nassustadora, eu me diverti."
@@ -252,7 +253,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "A-ahm, você ficou com medo,<n>maninha?\nEspero muito que tenha se<n>divertido...",
+            "text": "A-ahm, você ficou com medo, maninha?<n>\nEspero muito que tenha se divertido...",
             "choice_data_list": [
                 "Graças a uma certa vampira\nassustadora, eu me diverti.",
                 "Graças a uma certa vampira\nassustadora, eu me diverti."

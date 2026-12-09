@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Os dias agitados de Taiki\nShuttle no<n>acampamento de\nverão estão<n>chegando ao fim..."
+            "text": "Os dias agitados de Taiki Shuttle no<n>\nacampamento de verão estão chegando<n>ao fim..."
         },
         {
             "name": "Taiki Shuttle",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Mas esse acampamento de verão<n>me\ndeixou muito mais forte! Agora<n>sou fortona!"
+            "text": "Mas esse acampamento de verão me<n>\ndeixou muito mais forte! Agora sou<n>fortona!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Nunca mais vou perder uma\nguerra<n>de travesseiros!",
+            "text": "Nunca mais vou perder\numa guerra de<n>travesseiros!",
             "choice_data_list": [
                 "E quanto às suas corridas?"
             ]

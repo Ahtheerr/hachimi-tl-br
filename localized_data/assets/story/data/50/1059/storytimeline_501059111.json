@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,13 +15,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Her dazzling path will continue on, as<n>\nshe surpasses her own limits and<n>seeks\nto become a newer version of<n>herself."
+            "text": "Her dazzling path will continue on, as<n>\nshe surpasses her own limits and seeks\nto<n>become a newer version of herself."
         },
         {
             "text": "<i>Pant, pant, pant!</i>"
         },
         {
-            "text": "<i>Huff...</i> Dober! When did\nyour form...<n>get so sharp?"
+            "text": "<i>Huff...</i> Dober! When did\nyour form... get<n>so sharp?"
         },
         {
             "name": "Mejiro Ryan",
@@ -32,11 +33,11 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Enough partner running!\nI'm heading<n>to the gym."
+            "text": "Enough partner running! I'm heading to<n>the gym."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "I can't let the new Mejiro\nposter<n>child steal <i>all</i> the limelight!"
+            "text": "I can't let the new Mejiro poster\nchild<n>steal <i>all</i> the limelight!"
         },
         {
             "name": "Mejiro Dober",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "I have a message for\nyou from my<n>older sister."
+            "text": "I have a message for you from my older<n>sister."
         },
         {
             "name": "Mejiro Dober",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "I wouldn't have made it this far<n>without\nyou as my peer, and my<n>kindred spirit."
+            "text": "I wouldn't have made it this far without<n>\nyou as my peer, and my kindred spirit."
         },
         {
             "name": "Mejiro Bright",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I was able to do my very best<n>\nbecause you were always by my<n>side."
+            "text": "I was able to do my very best\nbecause<n>you were always by my side."
         },
         {
             "name": "Mejiro Dober",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "We can head for the very top<n>together."
+            "text": "We can head for the very top together."
         },
         {
             "name": "Mejiro Bright",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "It is not I who has been\nclosest by<n>your side, is it?"
+            "text": "It is not I who has been\nclosest by your<n>side, is it?"
         },
         {
             "name": "Mejiro Dober",
@@ -136,15 +137,15 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Oh! That reminds me—I have<n>\nsomewhere to be. I must take my<n>leave."
+            "text": "Oh! That reminds me—I have\nsomewhere<n>to be. I must take my leave."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Please give my regards to your<n>trainer."
+            "text": "Please give my regards to your trainer."
         },
         {
             "name": "Mejiro Dober",
-            "text": "...I'm ready. Bright had\nsomething to<n>do, so she left first.",
+            "text": "...I'm ready. Bright had\nsomething to do,<n>so she left first.",
             "choice_data_list": [
                 "Okay."
             ]
@@ -174,7 +175,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Wait! No, no, no! I\ndidn't mean it like<n>that!"
+            "text": "Wait! No, no, no! I didn't mean it like<n>that!"
         },
         {
             "name": "Mejiro Dober",
@@ -182,14 +183,14 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "A-and that didn't mean anything<n>either!\nUrgh! Anyway, what I'm trying<n>to say is—",
+            "text": "A-and that didn't mean anything either!<n>\nUrgh! Anyway, what I'm trying to say is—",
             "choice_data_list": [
                 "I think you're strong."
             ]
         },
         {
             "name": "Mejiro Dober",
-            "text": "B-but I don't mean anything by that<n>either!\nEr, I mean, what I'm trying to<n>say is—",
+            "text": "B-but I don't mean anything by that<n>either!\nEr, I mean, what I'm trying to say<n>is—",
             "choice_data_list": [
                 "I think you're strong."
             ]
@@ -210,7 +211,7 @@
             ]
         },
         {
-            "text": "She fearlessly confronts her own<n>\nweaknesses, tirelessly searches for<n>her\ntrue self, and ceaselessly makes<n>me proud.",
+            "text": "She fearlessly confronts her own<n>\nweaknesses, tirelessly searches for her<n>\ntrue self, and ceaselessly makes me<n>proud.",
             "choice_data_list": [
                 "As far as I'm concerned, you're\nthe strongest runner in the world.",
                 "As far as I'm concerned, you're\nthe strongest runner in the world."
@@ -252,11 +253,11 @@
             "text": "After all..."
         },
         {
-            "text": "You've been by my side since day<n>one."
+            "text": "You've been by my side since day one."
         },
         {
             "name": "Mejiro Dober",
-            "text": "And there could be no one closer to<n>me."
+            "text": "And there could be no one closer to me."
         }
     ]
 }

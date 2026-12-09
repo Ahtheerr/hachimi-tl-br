@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Hehe! Finalmente chegou o dia em<n>\nque posso mostrar pro mundo o\nmeu<n>nado borboleta deslumbrante!"
+            "text": "Hehe! Finalmente chegou o dia em\nque<n>posso mostrar pro mundo o\nmeu nado<n>borboleta deslumbrante!"
         },
         {
             "name": "Gold Ship",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela com certeza está empolgada\ncom<n>a coisa errada, mas pelo menos\nestá<n>empolgada para correr no geral!",
+            "text": "Ela com certeza está empolgada\ncom a<n>coisa errada, mas pelo menos\nestá<n>empolgada para correr no geral!",
             "choice_data_list": [
                 "D-dê o seu melhor!"
             ]

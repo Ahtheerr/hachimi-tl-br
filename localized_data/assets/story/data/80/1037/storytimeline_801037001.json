@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Noto a Eishin Flash encarando\ntodos<n>os pratos em exibição com\numa<n>expressão preocupada.",
+            "text": "Noto a Eishin Flash encarando todos os<n>pratos\nem exibição com uma expressão<n>preocupada.",
             "choice_data_list": [
                 "O que aconteceu?",
                 "O que aconteceu?"
@@ -18,37 +19,37 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "O prato de minha preferência foi<n>\nsubitamente removido do cardápio<n>hoje\ndevido a problemas de<n>abastecimento..."
+            "text": "O prato de minha preferência foi<n>\nsubitamente removido do cardápio hoje<n>\ndevido a problemas de abastecimento..."
         },
         {
             "name": "Eishin Flash",
-            "text": "Isso interrompeu meu planejamento<n>\nnutricional e me deixou\nindecisa<n>sobre como proceder."
+            "text": "Isso interrompeu meu planejamento<n>nutricional\ne me deixou indecisa sobre<n>como proceder."
         },
         {
             "name": "Eishin Flash",
-            "text": "Formular um novo plano de refeição<n>\nagora acarretaria um alto risco de<n>\ncausar atrasos prolongados no<n>restante\ndas minhas atividades<n>agendadas...",
+            "text": "Formular um novo plano de refeição<n>\nagora acarretaria um alto risco de<n>\ncausar atrasos prolongados no restante<n>\ndas minhas atividades agendadas...",
             "choice_data_list": [
-                "Por que não aproveita a\nchance para tentar algo\nnovo?",
+                "Por que não aproveita a chance para tentar algo\nnovo?",
                 "Parece que você terá que\npensar em algo rápido.",
                 "Parece que você terá que\npensar em algo rápido."
             ]
         },
         {
             "name": "Eishin Flash",
-            "text": "Formular um novo plano de refeição<n>\nagora acarretaria um alto risco de<n>\ncausar atrasos prolongados no<n>restante\ndas minhas atividades<n>agendadas...",
+            "text": "Formular um novo plano de refeição<n>\nagora acarretaria um alto risco de<n>\ncausar atrasos prolongados no restante<n>\ndas minhas atividades agendadas...",
             "choice_data_list": [
-                "Por que não aproveita a\nchance para tentar algo\nnovo?",
+                "Por que não aproveita a chance para tentar algo\nnovo?",
                 "Parece que você terá que\npensar em algo rápido.",
                 "Parece que você terá que\npensar em algo rápido."
             ]
         },
         {
             "name": "Eishin Flash",
-            "text": "Talvez você esteja correto. Devo<n>usar esta\noportunidade para expandir<n>a variedade\nda minha seleção de<n>alimentos aqui."
+            "text": "Talvez você esteja correto. Devo usar<n>esta\noportunidade para expandir a<n>variedade\nda minha seleção de<n>alimentos aqui."
         },
         {
             "name": "Eishin Flash",
-            "text": "Dessa forma, poderei criar um<n>\nsubplano para lidar com ocorrências<n>\ninesperadas como a que aconteceu<n>hoje.",
+            "text": "Dessa forma, poderei criar um\nsubplano<n>para lidar com ocorrências\ninesperadas<n>como a que aconteceu hoje.",
             "choice_data_list": [
                 "Você também pode acabar descobrindo algo\ninesperadamente delicioso.",
                 "Você também pode acabar descobrindo algo\ninesperadamente delicioso."
@@ -56,7 +57,7 @@
         },
         {
             "name": "Eishin Flash",
-            "text": "De fato. Se for esse o caso, talvez<n>esta\nmudança de planos seja<n>bastante benéfica."
+            "text": "De fato. Se for esse o caso, talvez esta<n>\nmudança de planos seja bastante<n>benéfica."
         },
         {
             "name": "Eishin Flash",
@@ -64,15 +65,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após me agradecer, Eishin Flash<n>\nvolta a escolher um prato para comer."
+            "text": "Após me agradecer, Eishin Flash\nvolta a<n>escolher um prato para comer."
         },
         {
             "name": "Eishin Flash",
-            "text": "É como você diz. Tudo o que\nresta é<n>eu realizar uma rápida\nreformulação<n>do meu plano."
+            "text": "É como você diz. Tudo o que resta é eu<n>realizar\numa rápida reformulação do<n>meu plano."
         },
         {
             "name": "Eishin Flash",
-            "text": "Verificarei minha ingestão nutricional<n>\nplanejada para hoje e a compararei<n>\ncom os itens do cardápio que\nestão<n>atualmente em exibição."
+            "text": "Verificarei minha ingestão nutricional<n>planejada\npara hoje e a compararei com<n>os itens do\ncardápio que estão<n>atualmente em exibição."
         },
         {
             "name": "Eishin Flash",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após me agradecer, Eishin Flash<n>\nvolta a escolher um prato para comer."
+            "text": "Após me agradecer, Eishin Flash\nvolta a<n>escolher um prato para comer."
         }
     ]
 }

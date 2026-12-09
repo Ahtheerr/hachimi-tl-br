@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Daiwa Scarlet",
-            "text": "Hã? Já terminamos por hoje? Isso<n>não\né o bastante! Preciso treinar<n>muito mais!"
+            "text": "Hã? Já terminamos por hoje? Isso não é<n>\no bastante! Preciso treinar muito mais!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu estou mirando no primeiro lugar,<n>não\nno segundo! Não vou parar até<n>conseguir\npassar na frente de todo<n>mundo!",
+            "text": "Eu estou mirando no primeiro lugar,\nnão<n>no segundo! Não vou parar até<n>\nconseguir passar na frente de todo<n>mundo!",
             "choice_data_list": [
                 "Não se preocupe, preparei séries extras.",
                 "Não se preocupe, preparei séries extras.",
@@ -16,7 +17,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Eu estou mirando no primeiro lugar,<n>não\nno segundo! Não vou parar até<n>conseguir\npassar na frente de todo<n>mundo!",
+            "text": "Eu estou mirando no primeiro lugar,\nnão<n>no segundo! Não vou parar até<n>\nconseguir passar na frente de todo<n>mundo!",
             "choice_data_list": [
                 "Não se preocupe, preparei séries extras.",
                 "Não se preocupe, preparei séries extras.",
@@ -30,11 +31,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet se joga de\ncabeça no<n>treino até o fim do dia."
+            "text": "Daiwa Scarlet se joga de cabeça\nno<n>treino até o fim do dia."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Isso... na verdade, é um bom\nponto.<n>Tá bom, tudo bem. Mas\ndeixa eu dar<n>só mais uma volta!"
+            "text": "Isso... na verdade, é um bom ponto. Tá<n>bom,\ntudo bem. Mas deixa eu dar só<n>mais uma volta!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet corre uma volta em seu<n>\nmelhor tempo até agora. Ela termina o<n>\ntreino satisfeita com sua<n>performance."
+            "text": "Daiwa Scarlet corre uma volta em seu<n>\nmelhor tempo até agora. Ela termina o<n>\ntreino satisfeita com sua performance."
         }
     ]
 }

@@ -1,22 +1,23 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Depois da corrida, Tokai Teio\nsolta<n>um suspiro profundo."
+            "text": "Depois da corrida, Tokai Teio\nsolta um<n>suspiro profundo."
         },
         {
             "name": "Tokai Teio",
-            "text": "Ei, Treinador! Eu tô morrendo de<n>fome aqui!"
+            "text": "Ei, Treinador! Eu tô morrendo de fome<n>aqui!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Quero bife de cenoura-da-neve com<n>suco\nde cenoura orgânica, e quero<n><i>agora!</i>",
+            "text": "Quero bife de cenoura-da-neve com<n>\nsuco de cenoura orgânica, e quero<n><i>agora!</i>",
             "choice_data_list": [
                 "Isso vai ser impossível..."
             ]
         },
         {
-            "text": "O quê?! Nããão! Mas eu tô\ncom<n>taaanta fome! Qual ééé!"
+            "text": "O quê?! Nããão! Mas eu tô\ncom taaanta<n>fome! Qual ééé!"
         },
         {
             "name": "Tokai Teio",

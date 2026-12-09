@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Can you hear them? The\nwaves in<n>the distance..."
+            "text": "Can you hear them? The waves in the<n>distance..."
         },
         {
             "name": "Grass Wonder",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Our path to the Japan Cup has<n>already\nbegun... I'll be relying on your<n>guidance."
+            "text": "Our path to the Japan Cup has already<n>\nbegun... I'll be relying on your guidance."
         }
     ]
 }

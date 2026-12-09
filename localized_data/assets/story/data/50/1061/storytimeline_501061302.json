@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É o feriado de Ano Novo, mas em\nvez<n>de descansar, a King Halo e eu<n>\nestamos treinando como sempre."
+            "text": "É o feriado de Ano Novo, mas em\nvez de<n>descansar, a King Halo e eu\nestamos<n>treinando como sempre."
         },
         {
             "name": "King Halo",
@@ -10,14 +11,14 @@
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Aproximem-se e tentem a sorte na<n>\nnossa loteria de Ano Novo! O prêmio<n>\nprincipal deste ano é um cupom de<n>\nférias nas fontes termais para dois!",
+            "text": "Aproximem-se e tentem a sorte na nossa<n>loteria\nde Ano Novo! O prêmio principal<n>deste ano é\num cupom de férias nas<n>fontes termais para dois!",
             "color_text_info_list": [
                 "férias nas fontes termais"
             ]
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Os ganhadores do primeiro prêmio<n>levam\num bife de hambúrguer de<n>cenoura de\nluxo! Os ganhadores do<n>segundo prêmio\nlevam um monte<n>gigante de cenouras! E\nos<n>ganhadores do terceiro prêmio podem<n>\nlevar para casa uma única cenoura!"
+            "text": "Os ganhadores do primeiro prêmio<n>levam\num bife de hambúrguer de<n>cenoura de\nluxo! Os ganhadores do<n>segundo prêmio\nlevam um monte<n>gigante de cenouras! E\nos ganhadores<n>do terceiro prêmio podem\nlevar para<n>casa uma única cenoura!"
         },
         {
             "name": "Atendente do Sorteio",
@@ -25,11 +26,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Ooh, esses prêmios não parecem<n>nada maus."
+            "text": "Ooh, esses prêmios não parecem nada<n>maus."
         },
         {
             "name": "King Halo",
-            "text": "Principalmente o cupom das fontes<n>\ntermais. Aposto que é de uma<n>instalação\nde relaxamento de primeira<n>classe.",
+            "text": "Principalmente o cupom das fontes<n>\ntermais. Aposto que é de uma instalação<n>\nde relaxamento de primeira classe.",
             "choice_data_list": [
                 "Ora, você não é a especialista?",
                 "Ora, você não é a especialista?"
@@ -37,11 +38,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Esqueceu com quem está falando?<n>Eu\nsou uma Umamusume de primeira<n>classe!"
+            "text": "Esqueceu com quem está falando? Eu<n>\nsou uma Umamusume de primeira classe!"
         },
         {
             "name": "King Halo",
-            "text": "É mais do que natural que eu saiba<n>\numa coisa ou duas sobre isso!"
+            "text": "É mais do que natural que eu saiba\numa<n>coisa ou duas sobre isso!"
         },
         {
             "name": "King Halo",
@@ -49,7 +50,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Estou lhe concedendo o direito de<n>ganhar\num prêmio especial em meu<n>nome! E espero\nque você coloque o<n>seu coração nisso!"
+            "text": "Estou lhe concedendo o direito de<n>ganhar\num prêmio especial em meu<n>nome! E espero\nque você coloque o seu<n>coração nisso!"
         },
         {
             "name": "Monólogo",
@@ -57,11 +58,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pode até ser em nome dela, mas<n>\nainda sou eu quem está pagando."
+            "text": "Pode até ser em nome dela, mas\nainda<n>sou eu quem está pagando."
         },
         {
             "name": "King Halo",
-            "text": "Você só tem uma chance, Treinador!<n>\nGire essa roleta com toda a sua força<n>\ne ganhe o prêmio especial para mim!"
+            "text": "Você só tem uma chance, Treinador!<n>\nGire essa roleta com toda a sua força\ne<n>ganhe o prêmio especial para mim!"
         },
         {
             "name": "Monólogo",
@@ -69,7 +70,7 @@
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Minha nossa! Temos aqui um<n>ganhador do\nprêmio principal! Venha<n>pegar o seu cupom\nde férias nas<n>fontes termais! Parabéns!"
+            "text": "Minha nossa! Temos aqui um ganhador<n>do\nprêmio principal! Venha pegar o seu<n>cupom\nde férias nas fontes termais!<n>Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -80,22 +81,22 @@
         },
         {
             "name": "King Halo",
-            "text": "Isso é incrível! Até você consegue<n>fazer\num bom trabalho quando se<n>empenha!"
+            "text": "Isso é incrível! Até você consegue fazer<n>\num bom trabalho quando se empenha!"
         },
         {
             "name": "King Halo",
-            "text": "Pois bem, eu vou ficar com esse<n>cupom\ndas fontes termais, muito<n>obrigada!\n♪ Excelente trabalho,<n>Treinador.",
+            "text": "Pois bem, eu vou ficar com esse cupom<n>\ndas fontes termais, muito obrigada!\n♪<n>Excelente trabalho, Treinador.",
             "choice_data_list": [
                 "O quê?!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "King Halo arranca o cupom das<n>fontes\ntermais da minha mão e o<n>guarda no bolso."
+            "text": "King Halo arranca o cupom das fontes<n>\ntermais da minha mão e o guarda no<n>bolso."
         },
         {
             "name": "King Halo",
-            "text": "Agora eu tenho mais uma\ncoisa pela<n>qual ansiar!",
+            "text": "Agora eu tenho mais uma coisa pela<n>qual ansiar!",
             "choice_data_list": [
                 "O meu cupom das fontes termais...",
                 "O meu cupom das fontes termais..."
@@ -110,11 +111,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Neste momento, nós dois\nestamos<n>muito ocupados."
+            "text": "Neste momento, nós dois\nestamos muito<n>ocupados."
         },
         {
             "name": "King Halo",
-            "text": "Mesmo se formos a algum lugar<n>\nrelaxar o corpo agora, a nossa\nmente<n>não estará totalmente em paz."
+            "text": "Mesmo se formos a algum lugar\nrelaxar<n>o corpo agora, a nossa mente\nnão estará<n>totalmente em paz."
         },
         {
             "name": "King Halo",
@@ -133,11 +134,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Sou eu que estou com o cupom,\nnão<n>se esqueça. É melhor você\ntomar<n>cuidado com essa atitude."
+            "text": "Sou eu que estou com o cupom, não se<n>esqueça.\nÉ melhor você tomar cuidado<n>com essa atitude."
         },
         {
             "name": "King Halo",
-            "text": "Por exemplo, as primeiras palavras a<n>saírem\nda sua boca deveriam ser<n>\"Muito obrigado!\".\nNão é pedir<n>demais, não é mesmo? Ohohoho!"
+            "text": "Por exemplo, as primeiras palavras a<n>saírem\nda sua boca deveriam ser \"Muito<n>obrigado!\".\nNão é pedir demais, não é<n>mesmo? Ohohoho!"
         },
         {
             "name": "Monólogo",
@@ -145,11 +146,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar disso, mal posso esperar<n>\npara passar um dia inteiro apenas<n>\nrelaxando e descansando."
+            "text": "Apesar disso, mal posso esperar para<n>passar um\ndia inteiro apenas relaxando<n>e descansando."
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Parece que temos outro ganhador do<n>\nprimeiro prêmio! Parabéns! Você leva<n>um\nbife de hambúrguer de cenoura<n>de luxo!"
+            "text": "Parece que temos outro ganhador do<n>\nprimeiro prêmio! Parabéns! Você leva<n>um\nbife de hambúrguer de cenoura de<n>luxo!"
         },
         {
             "name": "Monólogo",
@@ -164,7 +165,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Esse bife de hambúrguer de\ncenoura<n>de luxo foi feito pelo chef\nde um hotel<n>cinco estrelas. O sabor\ntambém é de<n>primeira classe.",
+            "text": "Esse bife de hambúrguer de cenoura de<n>\nluxo foi feito pelo chef de um hotel<n>cinco\nestrelas. O sabor também é de<n>primeira classe.",
             "choice_data_list": [
                 "Você é muito bem informada.",
                 "Você é muito bem informada."
@@ -172,22 +173,22 @@
         },
         {
             "name": "King Halo",
-            "text": "Tenho certeza de que já lhe disse<n>\nisso antes, mas eu sou uma<n>\nUmamusume de primeira classe!"
+            "text": "Tenho certeza de que já lhe disse isso<n>antes,\nmas eu sou uma Umamusume de<n>primeira classe!"
         },
         {
             "name": "King Halo",
-            "text": "É mais do que natural que eu saiba<n>\numa coisa ou duas sobre isso!",
+            "text": "É mais do que natural que eu saiba\numa<n>coisa ou duas sobre isso!",
             "choice_data_list": [
                 "Então você já experimentou antes?"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Sim. Comi ele fresquinho\nno<n>restaurante deles."
+            "text": "Sim. Comi ele fresquinho no restaurante<n>deles."
         },
         {
             "name": "King Halo",
-            "text": "Estava esplêndido. O jeito como o<n>molho\nde tomate e os sucos<n>escorrem quando\nvocê morde, junto<n>daquele queijo farto..."
+            "text": "Estava esplêndido. O jeito como o<n>molho\nde tomate e os sucos escorrem<n>quando\nvocê morde, junto daquele<n>queijo farto..."
         },
         {
             "name": "King Halo",
@@ -195,15 +196,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Treinador, vamos voltar para a<n>academia\nde uma vez! Estou lhe<n>concedendo\no direito de preparar o<n>meu jantar!"
+            "text": "Treinador, vamos voltar para a<n>academia\nde uma vez! Estou lhe<n>concedendo\no direito de preparar o meu<n>jantar!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece pronta para devorar um<n>\nrestaurante inteiro. Nós voltamos\npara<n>a academia e eu preparo o\nbife de<n>hambúrguer imediatamente."
+            "text": "Ela parece pronta para devorar um<n>restaurante\ninteiro. Nós voltamos para a<n>academia e eu\npreparo o bife de<n>hambúrguer imediatamente."
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Temos um ganhador do segundo<n>prêmio!\nÉ o seu dia de sorte! Você vai<n>para casa\ncom um monte gigante de<n>cenouras!"
+            "text": "Temos um ganhador do segundo prêmio!<n>\nÉ o seu dia de sorte! Você vai para casa<n>\ncom um monte gigante de cenouras!"
         },
         {
             "name": "Monólogo",
@@ -230,15 +231,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto o atendente continua a<n>\nempilhar cenoura após cenoura em<n>\ncima daquele monte já monstruoso,\na<n>King Halo vai ficando ansiosa."
+            "text": "Enquanto o atendente continua a<n>empilhar\ncenoura após cenoura em cima<n>daquele monte\njá monstruoso, a King<n>Halo vai ficando ansiosa."
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Ainda tem mais! Eu não tava<n>\nmentindo sobre a parte do monte!"
+            "text": "Ainda tem mais! Eu não tava\nmentindo<n>sobre a parte do monte!"
         },
         {
             "name": "King Halo",
-            "text": "Eek! Você não pode estar falando<n>sério!"
+            "text": "Eek! Você não pode estar falando sério!"
         },
         {
             "name": "Monólogo",
@@ -257,7 +258,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Várias viagens depois, nós finalmente<n>\nconseguimos levar o <i>monte gigante</i><n>\nde cenouras de volta à academia."
+            "text": "Várias viagens depois, nós finalmente<n>\nconseguimos levar o <i>monte gigante</i>\nde<n>cenouras de volta à academia."
         },
         {
             "name": "Monólogo",
@@ -265,7 +266,7 @@
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Mas vejam só! Você ganhou o<n>terceiro\nprêmio! Aqui está a sua<n>cenoura!"
+            "text": "Mas vejam só! Você ganhou o terceiro<n>\nprêmio! Aqui está a sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -276,11 +277,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Uma cenoura... Uma. Única. Cenoura?<n>Onde\nestá o prêmio luxuoso que eu<n>lhe pedi?"
+            "text": "Uma cenoura... Uma. Única. Cenoura?<n>Onde\nestá o prêmio luxuoso que eu lhe<n>pedi?"
         },
         {
             "name": "King Halo",
-            "text": "Isso só serve para um suco<n>pós-treino!",
+            "text": "Isso só serve para um suco pós-treino!",
             "choice_data_list": [
                 "(Bem, pelo menos ela sabe como prepará-lo.)",
                 "(Bem, pelo menos ela sabe como prepará-lo.)"
@@ -296,7 +297,7 @@
         },
         {
             "name": "King Halo",
-            "text": "<i>Suspiro...</i> Vamos nos apressar e<n>voltar para\na academia. Espero um<n>suco dos bons."
+            "text": "<i>Suspiro...</i> Vamos nos apressar e voltar<n>para\na academia. Espero um suco dos<n>bons."
         },
         {
             "name": "Monólogo",
@@ -304,7 +305,7 @@
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Ahhh, que falta de sorte! Parece que<n>\nvocê não tirou nada! Leve este<n>pacote\nde lenços como prêmio de<n>consolação."
+            "text": "Ahhh, que falta de sorte! Parece que<n>\nvocê não tirou nada! Leve este pacote<n>\nde lenços como prêmio de consolação."
         },
         {
             "name": "Monólogo",
@@ -330,7 +331,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "No entanto, nós só podíamos tentar<n>\numa vez com o nosso único bilhete<n>\nde loteria. Eu consigo acalmá-la\nno<n>caminho de volta à academia."
+            "text": "No entanto, nós só podíamos tentar<n>uma vez\ncom o nosso único bilhete de<n>loteria. Eu consigo\nacalmá-la no<n>caminho de volta à academia."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Não parece ter ninguém por\nperto,<n>mas ainda sinto como se\nalguém<n>estivesse me observando."
+            "text": "Não parece ter ninguém por perto, mas<n>ainda\nsinto como se alguém estivesse me<n>observando."
         },
         {
             "name": "Oguri Cap",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Será que é a estátua das Três<n>Deusas?!"
+            "text": "Será que é a estátua das Três Deusas?!"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Digital",
-            "text": "<i>Sigh...</i> Thank goodness it's\nnothing<n>more than a scratch."
+            "text": "<i>Sigh...</i> Thank goodness it's\nnothing more<n>than a scratch."
         },
         {
             "name": "Agnes Digital",
@@ -10,19 +11,19 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "The truth is, I've got invitations from<n>\n<i>tons</i> of people to go running<n>tomorrow!"
+            "text": "The truth is, I've got invitations from<n>\n<i>tons</i> of people to go running tomorrow!"
         },
         {
             "name": "Agnes Digital",
-            "text": "And then I have a concert this<n>weekend!\nI couldn't possibly be<n>responsible\nfor an empty seat in the<n>audience!"
+            "text": "And then I have a concert this weekend!<n>\nI couldn't possibly be responsible\nfor an<n>empty seat in the audience!"
         },
         {
             "name": "Agnes Digital",
-            "text": "There's too much I wanna do to\nlet<n>this light injury hold me down!"
+            "text": "There's too much I wanna do to\nlet this<n>light injury hold me down!"
         },
         {
             "name": "Agnes Digital",
-            "text": "Either way, I'm totally fine! I can<n>totally\nmove! Come on, let's get back<n>to training!",
+            "text": "Either way, I'm totally fine! I can totally<n>\nmove! Come on, let's get back to<n>training!",
             "choice_data_list": [
                 "You need to rest.",
                 "All right!"
@@ -34,7 +35,7 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "There's training and simping to\nbe<n>done! I've got no time to rest!",
+            "text": "There's training and simping to\nbe done!<n>I've got no time to rest!",
             "choice_data_list": [
                 "True, but you need your health for both!"
             ]
@@ -45,11 +46,11 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "You're right... it's hard to have\nfun if<n>I'm not healthy... <i>Sigh...</i>"
+            "text": "You're right... it's hard to have\nfun if I'm<n>not healthy... <i>Sigh...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "After that, Agnes Digital and I share<n>some\nquiet time while I try to cheer<n>her up."
+            "text": "After that, Agnes Digital and I share<n>some\nquiet time while I try to cheer her<n>up."
         },
         {
             "name": "Agnes Digital",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "Now, just you watch! ♪ An injury like<n>this\nis nothing in the face of my love<n>for Umas!"
+            "text": "Now, just you watch! ♪ An injury like<n>this\nis nothing in the face of my love for<n>Umas!"
         },
         {
             "name": "Agnes Digital",
@@ -73,22 +74,22 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "It's no fair... My plans with\nall the<n>Umas... My concert...\nI wanna<n>GOOO—ugh! Ouchie!"
+            "text": "It's no fair... My plans with all the<n>Umas...\nMy concert... I wanna<n>GOOO—ugh! Ouchie!"
         },
         {
             "name": "Monólogo",
-            "text": "Agnes Digital tries to push herself too<n>hard\nand ends up making her injury<n>worse."
+            "text": "Agnes Digital tries to push herself too<n>\nhard and ends up making her injury<n>worse."
         },
         {
             "name": "Agnes Digital",
-            "text": "What do you think, Trainer? I can<n>\nmove around just fine, right?!",
+            "text": "What do you think, Trainer? I\ncan move<n>around just fine, right?!",
             "choice_data_list": [
                 "Yeah, I guess you look okay."
             ]
         },
         {
             "name": "Agnes Digital",
-            "text": "Yesss! All right! After training, I'm\noff<n>to my concert, just as planned!<n>\nNothing can stand in my way!"
+            "text": "Yesss! All right! After training, I'm\noff to<n>my concert, just as planned!\nNothing can<n>stand in my way!"
         },
         {
             "name": "Monólogo",

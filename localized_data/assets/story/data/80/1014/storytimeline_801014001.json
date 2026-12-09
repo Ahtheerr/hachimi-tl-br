@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto passo\npela entrada<n>da academia..."
+            "text": "Um dia, enquanto passo\npela entrada da<n>academia..."
         },
         {
             "name": "El Condor Pasa",
@@ -10,7 +11,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ah não... ainda falta força! Mas esse<n>\nera o golpe final no meu arsenal...",
+            "text": "Ah não... ainda falta força! Mas esse\nera<n>o golpe final no meu arsenal...",
             "choice_data_list": [
                 "O que houve?"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Não tem como eu mostrar meu\nrosto<n>para o meu papai luchador se\neu<n>perder em uma batalha de força!"
+            "text": "¡Não tem como eu mostrar meu\nrosto<n>para o meu papai luchador se\neu perder<n>em uma batalha de força!"
         },
         {
             "name": "El Condor Pasa",
@@ -33,7 +34,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¿Você conhece alguma forma de<n>aumentar\na força? Me dê algumas<n>dicas, por favor!",
+            "text": "¿Você conhece alguma forma de<n>aumentar\na força? Me dê algumas dicas,<n>por favor!",
             "choice_data_list": [
                 "Você poderia comer uma\nrefeição que aumente o\nvigor.",
                 "Você poderia tentar correr com um pneu\namarrado em você."
@@ -41,7 +42,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Ooh, interesante! Então tudo o\nque<n>tenho que fazer é gerar a\nforça de<n>dentro do meu corpo, eh?"
+            "text": "¡Ooh, interesante! Então tudo\no que<n>tenho que fazer é gerar a\nforça de<n>dentro do meu corpo, eh?"
         },
         {
             "name": "El Condor Pasa",
@@ -49,11 +50,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Ohhh! ¡Problema resolvido<n>\napaixonadamente! ¡Pode me chamar<n>de\nEl Condor Happy! Essa é uma<n>ótima ideia!"
+            "text": "¡Ohhh! ¡Problema resolvido<n>\napaixonadamente! ¡Pode me chamar de<n>\nEl Condor Happy! Essa é uma ótima<n>ideia!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "¡Estou muy motivada agora!\n¡Hora<n>de ir para a piistaa!"
+            "text": "¡Estou muy motivada agora!\n¡Hora de ir<n>para a piistaa!"
         }
     ]
 }

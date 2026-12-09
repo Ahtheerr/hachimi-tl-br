@@ -1,14 +1,15 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Finalmente, chegou a hora da\ncorrida<n>de estreia da Fuji Kiseki.",
+            "text": "Finalmente, chegou a hora da\ncorrida de<n>estreia da Fuji Kiseki.",
             "color_text_info_list": [
                 "corrida de estreia"
             ]
         },
         {
             "name": "Locutor A",
-            "text": "Aqui está a Fuji Kiseki! Ela já fez<n>\nbastante fama antes mesmo de sua<n>\nestreia. Dizem as más línguas que<n>\nhavia uma multidão de treinadores<n>\ncompetindo para trabalhar com ela."
+            "text": "Aqui está a Fuji Kiseki! Ela já fez<n>bastante\nfama antes mesmo de sua<n>estreia. Dizem\nas más línguas que havia<n>uma multidão de\ntreinadores<n>competindo para trabalhar com ela."
         },
         {
             "name": "Locutor B",
@@ -19,10 +20,10 @@
         },
         {
             "name": "Locutor A",
-            "text": "Pode ser que sim! Agora, não sei<n>\nvocê, mas mal posso esperar para<n>\nver como eles se saem hoje!"
+            "text": "Pode ser que sim! Agora, não sei você,<n>mas mal\nposso esperar para ver como<n>eles se saem hoje!"
         },
         {
-            "text": "Mesmo sendo a corrida da Fuji<n>\nKiseki, uma grande atenção de<n>\nrepente se volta para mim também.",
+            "text": "Mesmo sendo a corrida da Fuji\nKiseki,<n>uma grande atenção de\nrepente se volta<n>para mim também.",
             "choice_data_list": [
                 "(I-isso dá muito nervosismo!)"
             ]
@@ -37,10 +38,10 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "É um feitiço especial que vai te<n>encher\nde coragem. Me dê a sua<n>mão."
+            "text": "É um feitiço especial que vai te\nencher<n>de coragem. Me dê a sua mão."
         },
         {
-            "text": "Estendo a minha mão direita<n>conforme pedido,\ne ela a segura entre<n>as duas mãos dela."
+            "text": "Estendo a minha mão direita conforme<n>pedido,\ne ela a segura entre as duas<n>mãos dela."
         },
         {
             "name": "Fuji Kiseki",
@@ -48,7 +49,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Quando eu soltar a sua mão, o seu<n>coração\nvai transbordar de coragem.<n>Quando\nvocê olhar para cima, verá<n>um arco-íris."
+            "text": "Quando eu soltar a sua mão, o seu<n>coração\nvai transbordar de coragem.<n>Quando\nvocê olhar para cima, verá um<n>arco-íris."
         },
         {
             "name": "Fuji Kiseki",
@@ -58,7 +59,7 @@
             "text": "Ela vai soltando o aperto lentamente."
         },
         {
-            "text": "Sinto algo repousando na minha<n>\npalma, e quando verifico, percebo que<n>\né um pedaço de chocolate embalado."
+            "text": "Sinto algo repousando na minha palma,<n>\ne quando verifico, percebo que é\num<n>pedaço de chocolate embalado."
         },
         {
             "name": "Fuji Kiseki",
@@ -78,13 +79,13 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ah, é melhor eu ir agora.\nTe vejo<n>mais tarde."
+            "text": "Ah, é melhor eu ir agora. Te vejo mais<n>tarde."
         },
         {
             "text": "A Fuji Kiseki sai do recinto\ncom um<n>floreio galante."
         },
         {
-            "text": "A minha mão direita está quente e o<n>\nchocolate é doce. Quando dou por<n>mim,\nnão estou mais nem um pouco<n>nervoso."
+            "text": "A minha mão direita está quente e o<n>\nchocolate é doce. Quando dou por mim,<n>\nnão estou mais nem um pouco nervoso."
         }
     ]
 }

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -20,11 +21,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Para incentivar Narita Taishin, digo<n>\nque, se ela continuar vencendo, será<n>\nimpossível que as pessoas não<n>\nfiquem impressionadas com ela.<n>Mas..."
+            "text": "Para incentivar Narita Taishin, digo\nque,<n>se ela continuar vencendo,\nserá<n>impossível que as pessoas não\nfiquem<n>impressionadas com ela. Mas..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Aff, você estragou o momento. Valeu<n>aí.",
+            "text": "Aff, você estragou o momento. Valeu aí.",
             "choice_data_list": [
                 "Eu estraguei?! Desculpa!"
             ]
@@ -73,11 +74,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Eu venço essas corridas por mim<n>mesma."
+            "text": "Eu venço essas corridas por mim mesma."
         },
         {
             "name": "Monólogo",
-            "text": "Ao fazer essa declaração, mais uma<n>vez sou\nencantado pela determinação<n>dela de vencer."
+            "text": "Ao fazer essa declaração, mais uma vez<n>sou\nencantado pela determinação dela<n>de vencer."
         }
     ]
 }

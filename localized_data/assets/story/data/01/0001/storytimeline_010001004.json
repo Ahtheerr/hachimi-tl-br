@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Diretora Akikawa",
-            "text": "Esplêndido! Você atingiu seu<n>\nobjetivo! Bem feito! Bravo!"
+            "text": "Esplêndido! Você atingiu seu\nobjetivo!<n>Bem feito! Bravo!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Por favor, ajude suas aprendizes\na<n>alcançarem seus objetivos\ndurante<n>suas Carreiras!"
+            "text": "Por favor, ajude suas aprendizes a<n>alcançarem\nseus objetivos durante suas<n>Carreiras!"
         }
     ]
 }

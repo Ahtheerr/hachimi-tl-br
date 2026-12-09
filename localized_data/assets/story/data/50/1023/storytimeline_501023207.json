@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Biwa Hayahide",
@@ -6,21 +7,21 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Vem cá, deixe-me olhar bem para o<n>seu rosto.",
+            "text": "Vem cá, deixe-me olhar bem para o seu<n>rosto.",
             "choice_data_list": [
                 "Ah..."
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Hmm. Suas olheiras estão um pouco<n>\nmais suaves do que no outro dia.<n>Ótimo.\nIsso me deixa um pouco mais<n>tranquila.",
+            "text": "Hmm. Suas olheiras estão um pouco<n>\nmais suaves do que no outro dia. Ótimo.<n>\nIsso me deixa um pouco mais tranquila.",
             "choice_data_list": [
                 "(Fico feliz em ouvir isso, mas ela tá...)"
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Eu conheço essa cara. Está achando<n>que\nestou me preocupando demais<n>de novo, não é?"
+            "text": "Eu conheço essa cara. Está achando que<n>estou\nme preocupando demais de novo,<n>não é?"
         },
         {
             "name": "Biwa Hayahide",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "De todo modo, já vou indo. Chegou\na<n>hora de provar a eficácia da\nequação<n>que criamos juntos."
+            "text": "De todo modo, já vou indo.\nChegou a<n>hora de provar a eficácia\nda equação<n>que criamos juntos."
         }
     ]
 }

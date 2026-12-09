@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tokai Teio",
@@ -10,15 +11,15 @@
         },
         {
             "name": "Espectador B",
-            "text": "Vou torcer por você na próxima<n>\ncorrida! Não me decepcione!"
+            "text": "Vou torcer por você na próxima\ncorrida!<n>Não me decepcione!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Pode deixar! Vou levar o primeiro<n>\nlugar pra casa com certeza!"
+            "text": "Pode deixar! Vou levar o primeiro\nlugar<n>pra casa com certeza!"
         },
         {
             "name": "Monólogo",
-            "text": "Com isso, Tokai Teio ergue dois<n>\ndedos decididamente para o alto."
+            "text": "Com isso, Tokai Teio ergue dois\ndedos<n>decididamente para o alto."
         },
         {
             "name": "Tokai Teio",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Hehe! Eu sou bem incrível, né?\nMais<n>um passo pra alcançar a Presi!"
+            "text": "Hehe! Eu sou bem incrível, né?\nMais um<n>passo pra alcançar a Presi!"
         },
         {
             "name": "Tokai Teio",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com o entusiasmo da Tokai Teio,<n>com\ncerteza ela vai realizar seu<n>sonho!",
+            "text": "Com o entusiasmo da Tokai Teio, com<n>\ncerteza ela vai realizar seu sonho!",
             "choice_data_list": [
                 "Agora vamos repetir no Kikuka Sho!"
             ]
@@ -80,7 +81,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seu olhar está fixo na corrida final,<n>\naquela que lhe concederá o título de<n>\ncampeã da Tríplice Coroa — o Kikuka<n>Sho!"
+            "text": "Seu olhar está fixo na corrida final,<n>aquela\nque lhe concederá o título de<n>campeã\nda Tríplice Coroa — o Kikuka<n>Sho!"
         }
     ]
 }

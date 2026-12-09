@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "During training, Grass Wonder\nseems<n>to be suffering from the heat.",
+            "text": "During training, Grass Wonder\nseems to<n>be suffering from the heat.",
             "choice_data_list": [
                 "Are you okay?",
                 "Are you okay?"
@@ -14,24 +15,24 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I'm sorry to have forced this\npause<n>on our training session."
+            "text": "I'm sorry to have forced this\npause on<n>our training session."
         },
         {
             "name": "Grass Wonder",
-            "text": "I wish my body would adapt to<n>summer better.",
+            "text": "I wish my body would adapt to summer<n>better.",
             "choice_data_list": [
                 "Not a fan of the heat?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "I suppose not. Cold weather\ndoesn't<n>bother me, but sweltering\nheat like<n>this is a different matter..."
+            "text": "I suppose not. Cold weather doesn't<n>\nbother me, but sweltering heat\nlike this<n>is a different matter..."
         },
         {
             "name": "Grass Wonder",
-            "text": "If only there were a good\nway to<n>overcome it...",
+            "text": "If only there were a good way to<n>overcome it...",
             "choice_data_list": [
-                "If you clear your mind,\neven fire will feel cool!",
+                "If you clear your mind, even fire will feel cool!",
                 "There are traditional ways to beat the heat!"
             ]
         },
@@ -41,13 +42,13 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "If I cool my thoughts, the\nheat can't<n>bother me."
+            "text": "If I cool my thoughts, the heat can't<n>bother me."
         },
         {
             "name": "Grass Wonder",
             "text": "I see. This type of mentality\nmight be<n>what I need right now.",
             "choice_data_list": [
-                "Let's see whose focus\ncan outlast the other's!"
+                "Let's see whose focus can outlast the other's!"
             ]
         },
         {
@@ -56,11 +57,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Very well, Trainer. I accept,\nand I<n>won't lose. ♪"
+            "text": "Very well, Trainer. I accept, and I won't<n>lose. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Today's session was a bit rough on<n>her,\nbut it seems like Grass Wonder<n>has gotten\nthe hang of dealing with<n>hot weather."
+            "text": "Today's session was a bit rough on her,<n>\nbut it seems like Grass Wonder has<n>gotten\nthe hang of dealing with hot<n>weather."
         },
         {
             "name": "Grass Wonder",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Eheh—you know, I feel cooler already<n>\njust saying those words. So... which<n>\ndo you think we should try, Trainer?",
+            "text": "Eheh—you know, I feel cooler already<n>\njust saying those words. So... which\ndo<n>you think we should try, Trainer?",
             "choice_data_list": [
                 "Let's try them all!"
             ]
@@ -87,7 +88,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Today's session was a bit rough on<n>\nher, but it seems like Grass Wonder<n>\nhas learned how to enjoy hot<n>weather."
+            "text": "Today's session was a bit rough on\nher,<n>but it seems like Grass Wonder\nhas<n>learned how to enjoy hot weather."
         }
     ]
 }

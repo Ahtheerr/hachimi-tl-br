@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "Ohhhh, King... I'm so worried...\nSo<n>very, very worried...",
+            "text": "Ohhhh, King... I'm so worried...\nSo very,<n>very worried...",
             "choice_data_list": [
                 "What're you so worried about?",
                 "What're you so worried about?"
@@ -14,23 +15,23 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "Eek! How long have you been<n>standing\nthere?! I-I haven't done<n>anything, okay?!"
+            "text": "Eek! How long have you been standing<n>\nthere?! I-I haven't done anything, okay?!"
         },
         {
             "name": "King Halo",
-            "text": "What a racket... What is\nhappening<n>over here?"
+            "text": "What a racket... What is happening over<n>here?"
         },
         {
             "name": "Agnes Digital",
-            "text": "Oh no, no, no! She's found me\ntoo!<n>It's over, it's so over!"
+            "text": "Oh no, no, no! She's found\nme too! It's<n>over, it's so over!"
         },
         {
             "name": "King Halo",
-            "text": "Hm? It's you... I've seen you out of<n>the\ncorner of my eye several times<n>since\nmorning. Do you have business<n>with me?"
+            "text": "Hm? It's you... I've seen you out of the<n>\ncorner of my eye several times since<n>\nmorning. Do you have business with me?"
         },
         {
             "name": "Agnes Digital",
-            "text": "I, um, uhh... N-n-nope! No business<n>here!",
+            "text": "I, um, uhh... N-n-nope! No business here!",
             "choice_data_list": [
                 "Didn't you just say you were worried about\nher?"
             ]
@@ -41,11 +42,11 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "Guh! It's come to this, I have no<n>choice\nbut to come clean and spill my<n>guts!"
+            "text": "Guh! It's come to this, I have no choice<n>\nbut to come clean and spill my guts!"
         },
         {
             "name": "Agnes Digital",
-            "text": "The truth is, what worries me is that<n>your\nday has been so different from<n>usual!"
+            "text": "The truth is, what worries me is that your<n>\nday has been so different from usual!"
         },
         {
             "name": "Agnes Digital",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "Naturally, this means you didn't<n>receive\nyour customary morning King<n>Commendation,\nso your whole day is<n>now in disarray!"
+            "text": "Naturally, this means you didn't receive<n>your\ncustomary morning King<n>Commendation,\nso your whole day is<n>now in disarray!"
         },
         {
             "name": "King Halo",
-            "text": "Why do you know so much about<n>me?!"
+            "text": "Why do you know so much about me?!"
         },
         {
             "name": "Agnes Digital",
-            "text": "Needless to say, I'm worried\nyou<n>might not be in top form!"
+            "text": "Needless to say, I'm worried\nyou might<n>not be in top form!"
         },
         {
             "name": "King Halo",
@@ -81,23 +82,23 @@
         },
         {
             "name": "King Halo",
-            "text": "To remedy that, I bestow upon\nyou<n>the honor of commending me!"
+            "text": "To remedy that, I bestow upon\nyou the<n>honor of commending me!"
         },
         {
             "name": "King Halo",
-            "text": "That knowledge of yours proves\nto<n>me that you're a true fan,\nso I can<n>think of no one better!"
+            "text": "That knowledge of yours proves to me<n>that\nyou're a true fan, so I can think of<n>no one better!"
         },
         {
             "name": "Agnes Digital",
-            "text": "Y-you're giving me official permission<n>\nto commend you?! I can't believe<n>I've\nbeen blessed with such an<n>honor!"
+            "text": "Y-you're giving me official permission\nto<n>commend you?! I can't believe\nI've been<n>blessed with such an honor!"
         },
         {
             "name": "Agnes Digital",
-            "text": "Your wish is my command! I shall<n>\ngladly take on this mantle and\ncheer<n>for you with all my might!"
+            "text": "Your wish is my command! I shall gladly<n>take on\nthis mantle and cheer for you<n>with all my might!"
         },
         {
             "name": "King Halo",
-            "text": "Well then, I assume you're familiar<n>\nwith my call-and-response chant, but<n>\nlet's see just how well you know it!"
+            "text": "Well then, I assume you're familiar\nwith<n>my call-and-response chant, but\nlet's<n>see just how well you know it!"
         },
         {
             "name": "King Halo",
@@ -125,7 +126,7 @@
         },
         {
             "name": "King Halo",
-            "text": "That's right! For I am the one and<n>only—"
+            "text": "That's right! For I am the one and only—"
         },
         {
             "name": "Agnes Digital",
@@ -133,11 +134,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Stupendous! I can't believe how<n>\nperfect your responses were."
+            "text": "Stupendous! I can't believe how\nperfect<n>your responses were."
         },
         {
             "name": "King Halo",
-            "text": "Thanks to that, I am now brimming<n>with\npower! Keep your eyes on me!<n>I'll be\nthe one to emerge victorious<n>today!"
+            "text": "Thanks to that, I am now brimming with<n>\npower! Keep your eyes on me! I'll be\nthe<n>one to emerge victorious today!"
         },
         {
             "name": "Agnes Digital",
@@ -145,7 +146,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "King Halo claims a flawless\nvictory,<n>bathing in Agnes Digital's\nfervent<n>cheers throughout the race."
+            "text": "King Halo claims a flawless victory,<n>\nbathing in Agnes Digital's fervent\ncheers<n>throughout the race."
         },
         {
             "name": "King Halo",
@@ -153,7 +154,7 @@
         },
         {
             "name": "King Halo",
-            "text": "I was hoping to thank her,\nbut where<n>has she gone?"
+            "text": "I was hoping to thank her,\nbut where has<n>she gone?"
         },
         {
             "name": "Monólogo",
@@ -161,11 +162,11 @@
         },
         {
             "name": "Agnes Digital",
-            "text": "It was an honor to aid you in your<n>\nvictory, King... There is no need\nfor<n>you to thank me personally!"
+            "text": "It was an honor to aid you in your<n>victory, King...\nThere is no need for you<n>to thank me personally!"
         },
         {
             "name": "Agnes Digital",
-            "text": "It'll be more than enough for me to<n>hear the\nKing Commendation again<n>starting tomorrow!"
+            "text": "It'll be more than enough for me to hear<n>the\nKing Commendation again starting<n>tomorrow!"
         }
     ]
 }

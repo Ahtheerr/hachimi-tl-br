@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Um dia no corredor da academia..."
@@ -8,14 +9,14 @@
             "text": "Isso deve ser tudo."
         },
         {
-            "text": "Air Groove parece estar imersa em<n>\npensamentos enquanto encara uma<n>pilha\nde caixas de papelão no canto<n>do corredor.",
+            "text": "Air Groove parece estar imersa em<n>\npensamentos enquanto encara uma<n>pilha\nde caixas de papelão no canto do<n>corredor.",
             "choice_data_list": [
                 "O que são todas essas caixas?"
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Nem pense em se aproximar de mim<n>com\ntal imprudência. Eu mesma<n>guardarei essas\ncaixas. Sua<n>preocupação não é necessária.",
+            "text": "Nem pense em se aproximar de mim com<n>\ntal imprudência. Eu mesma guardarei<n>essas\ncaixas. Sua preocupação não é<n>necessária.",
             "choice_data_list": [
                 "O que tem nelas, afinal?"
             ]
@@ -26,7 +27,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Como parte do conselho estudantil,<n>vou\nreorganizar esses itens em outra<n>sala.",
+            "text": "Como parte do conselho estudantil, vou<n>\nreorganizar esses itens em outra sala.",
             "choice_data_list": [
                 "Você vai ficar bem carregando tudo isso\nsozinha?",
                 "Você vai ficar bem carregando tudo isso\nsozinha?",
@@ -35,7 +36,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Como parte do conselho estudantil,<n>vou\nreorganizar esses itens em outra<n>sala.",
+            "text": "Como parte do conselho estudantil, vou<n>\nreorganizar esses itens em outra sala.",
             "choice_data_list": [
                 "Você vai ficar bem carregando tudo isso\nsozinha?",
                 "Você vai ficar bem carregando tudo isso\nsozinha?",
@@ -47,28 +48,28 @@
             "text": "Hmph. Você está tentando expressar<n>\npreocupação por mim? Isso não<n>representa\ndesafio algum para quem<n>treina diariamente."
         },
         {
-            "text": "Air Groove levanta a pilha de\ncaixas<n>de papelão como se fosse\num saco<n>de penas e vai embora."
+            "text": "Air Groove levanta a pilha de caixas de<n>papelão\ncomo se fosse um saco de<n>penas e vai embora."
         },
         {
-            "text": "É evidente por seus passos firmes<n>que\nela treinou cada centímetro de<n>seu corpo."
-        },
-        {
-            "name": "Air Groove",
-            "text": "Hmph. Se eu não puder lidar com<n>essa\npilha insignificante em tempo<n>hábil..."
+            "text": "É evidente por seus passos firmes que<n>ela\ntreinou cada centímetro de seu<n>corpo."
         },
         {
             "name": "Air Groove",
-            "text": "Então não mereço mostrar meu rosto<n>\naos outros como a Imperatriz ou a<n>\nvice-presidente do conselho<n>estudantil."
+            "text": "Hmph. Se eu não puder lidar com essa<n>\npilha insignificante em tempo hábil..."
         },
         {
             "name": "Air Groove",
-            "text": "Chega de conversa fiada. Tenho<n>certeza\nde que você tem coisas mais<n>importantes a\nfazer do que se<n>preocupar comigo. Vá logo."
+            "text": "Então não mereço mostrar meu rosto<n>\naos outros como a Imperatriz ou a<n>\nvice-presidente do conselho estudantil."
         },
         {
-            "text": "Air Groove levanta a pilha de\ncaixas<n>de papelão como se fosse\num saco<n>de penas e vai embora."
+            "name": "Air Groove",
+            "text": "Chega de conversa fiada. Tenho certeza<n>\nde que você tem coisas mais<n>importantes a\nfazer do que se preocupar<n>comigo. Vá logo."
         },
         {
-            "text": "Ela não desperdiça um único<n>movimento\nenquanto carrega as<n>caixas grandes, o que\natesta o rigor<n>que ela aplica ao cotidiano."
+            "text": "Air Groove levanta a pilha de caixas de<n>papelão\ncomo se fosse um saco de<n>penas e vai embora."
+        },
+        {
+            "text": "Ela não desperdiça um único movimento<n>\nenquanto carrega as caixas grandes, o<n>que\natesta o rigor que ela aplica ao<n>cotidiano."
         }
     ]
 }

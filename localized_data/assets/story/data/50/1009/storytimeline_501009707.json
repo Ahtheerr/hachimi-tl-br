@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet diz que quer visitar\num<n>santuário, então vou com ela.\nAssim<n>que chegamos, ela começa\na rezar<n>com muita seriedade."
+            "text": "Daiwa Scarlet diz que quer visitar um<n>santuário,\nentão vou com ela. Assim que<n>chegamos,\nela começa a rezar com<n>muita seriedade."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Certo, isso deve bastar.\nEspero que<n>funcione...",
+            "text": "Certo, isso deve bastar. Espero que<n>funcione...",
             "choice_data_list": [
                 "Pelo que você rezou?"
             ]
@@ -17,7 +18,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Dizem que este lugar tem<n>\npropriedades curativas, então\nachei<n>que não custava tentar.",
+            "text": "Dizem que este lugar tem propriedades<n>\ncurativas, então achei que não custava<n>tentar.",
             "choice_data_list": [
                 "Então eu também vou rezar por você.",
                 "Então eu também vou rezar por você."
@@ -29,11 +30,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rezo do fundo do coração para que a<n>\ncondição de Daiwa Scarlet melhore."
+            "text": "Rezo do fundo do coração para que\na<n>condição de Daiwa Scarlet melhore."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hmph. Você parece mesmo sério com<n>isso.\nAcho que você <i>é</i> meu treinador<n>e tudo mais...",
+            "text": "Hmph. Você parece mesmo sério com<n>isso.\nAcho que você <i>é</i> meu treinador e<n>tudo mais...",
             "choice_data_list": [
                 "Já está funcionando?"
             ]
@@ -44,7 +45,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Mas... Hã. Acho que eu <i>me\nsinto</i> um<n>pouco melhor... talvez?"
+            "text": "Mas... Hã. Acho que eu <i>me sinto</i>\num<n>pouco melhor... talvez?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -52,11 +53,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Vamos, vamos voltar! Quero correr<n>\nantes que seja lá o que for isso<n>passe!"
+            "text": "Vamos, vamos voltar! Quero correr<n>\nantes que seja lá o que for isso passe!"
         },
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet está animada. As<n>\npreces devem ter funcionado mesmo."
+            "text": "Daiwa Scarlet está animada. As\npreces<n>devem ter funcionado mesmo."
         },
         {
             "name": "Daiwa Scarlet",
@@ -68,11 +69,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Quem diabos cospe chiclete num<n>lugar\ndesses?! E logo quando eu<n>estava\ncomeçando a me sentir<n>melhor!"
+            "text": "Quem diabos cospe chiclete num\nlugar<n>desses?! E logo quando eu\nestava<n>começando a me sentir melhor!"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que as preces não fizeram<n>muito\npara melhorar a sorte de Daiwa<n>Scarlet..."
+            "text": "Parece que as preces não fizeram muito<n>\npara melhorar a sorte de Daiwa Scarlet..."
         }
     ]
 }

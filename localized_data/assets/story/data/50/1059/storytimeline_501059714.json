@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober has injured\nherself<n>during training..."
+            "text": "Mejiro Dober has injured\nherself during<n>training..."
         },
         {
             "name": "Mejiro Dober",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Ugh... Why was I so stupid? I<n>shouldn't\nhave pushed myself so<n>hard..."
+            "text": "Ugh... Why was I so stupid? I shouldn't<n>\nhave pushed myself so hard..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "And the worst part is, I won't\nbe able<n>to run for a while...",
+            "text": "And the worst part is, I won't\nbe able to<n>run for a while...",
             "choice_data_list": [
                 "Let's just focus on healing up.",
                 "We'll make up for it once you're better!"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Yeah... I know. Not like I could\ndo<n>much even if I wanted to."
+            "text": "Yeah... I know. Not like I could\ndo much<n>even if I wanted to."
         },
         {
             "name": "Mejiro Dober",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Sorry for worrying you. I'm going to<n>get\nsome rest, so you can get back to<n>work now."
+            "text": "Sorry for worrying you. I'm going to get<n>\nsome rest, so you can get back to work<n>now."
         },
         {
             "name": "Mejiro Dober",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I'll get better little by little\nand return<n>to training."
+            "text": "I'll get better little by little\nand return to<n>training."
         },
         {
             "name": "Mejiro Dober",
@@ -58,27 +59,27 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Urgh... I barely even moved... Just<n>\nhow long is this going to take to heal?"
+            "text": "Urgh... I barely even moved... Just\nhow<n>long is this going to take to heal?"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober looks beyond<n>\ndevastated when she realizes how<n>\nsevere and persistent her pain is."
+            "text": "Mejiro Dober looks beyond\ndevastated<n>when she realizes how\nsevere and<n>persistent her pain is."
         },
         {
             "name": "Mejiro Dober",
-            "text": "...I need to stay optimistic. This could<n>\nbe a good learning experience!"
+            "text": "...I need to stay optimistic. This\ncould be<n>a good learning experience!"
         },
         {
             "name": "Mejiro Dober",
-            "text": "Hey, since I can't move at all,\ncan<n>you give lectures instead?"
+            "text": "Hey, since I can't move at all,\ncan you<n>give lectures instead?"
         },
         {
             "name": "Mejiro Dober",
-            "text": "That way, when I'm all recovered, I'll<n>be\nbetter equipped to make up for lost<n>time!"
+            "text": "That way, when I'm all recovered, I'll be<n>\nbetter equipped to make up for lost<n>time!"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober makes the most out of<n>her\nconvalescence, and afterwards<n>seems\nto have discovered something<n>new!"
+            "text": "Mejiro Dober makes the most out of her<n>\nconvalescence, and afterwards seems\nto<n>have discovered something new!"
         }
     ]
 }

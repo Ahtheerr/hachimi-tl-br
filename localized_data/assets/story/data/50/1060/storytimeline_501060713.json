@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Nice Nature",
-            "text": "Aaarg... Dessa vez eu\nfiz besteira de<n>verdade."
+            "text": "Aaarg... Dessa vez eu fiz besteira de<n>verdade."
         },
         {
             "name": "Nice Nature",
-            "text": "...Bom, uma coisinha de nada como<n>\nessa sara num piscar de olhos."
+            "text": "...Bom, uma coisinha de nada como\nessa<n>sara num piscar de olhos."
         },
         {
             "name": "Nice Nature",
-            "text": "Então vamos esquecer que isso<n>aconteceu\ne começar o nosso treino<n>do zero!",
+            "text": "Então vamos esquecer que isso<n>aconteceu\ne começar o nosso treino do<n>zero!",
             "choice_data_list": [
                 "Você tem que pegar leve por um tempo."
             ]
@@ -52,7 +53,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não entendo muito bem o que ela<n>está\ndizendo, mas consigo convencer<n>a\nNice Nature a descansar um pouco."
+            "text": "Não entendo muito bem o que ela\nestá<n>dizendo, mas consigo convencer\na Nice<n>Nature a descansar um pouco."
         },
         {
             "name": "Nice Nature",
@@ -60,11 +61,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Falando desse jeito... sei lá, me\nfaz<n>me sentir culpada de repente."
+            "text": "Falando desse jeito... sei lá, me\nfaz me<n>sentir culpada de repente."
         },
         {
             "name": "Nice Nature",
-            "text": "Aaarg, não! Não vou voltar\natrás no<n>que eu disse!"
+            "text": "Aaarg, não! Não vou voltar\natrás no que<n>eu disse!"
         },
         {
             "name": "Monólogo",
@@ -76,11 +77,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Bom, vou tentar tomar mais cuidado.<n>\nÉ o mínimo que posso fazer."
+            "text": "Bom, vou tentar tomar mais cuidado.\nÉ o<n>mínimo que posso fazer."
         },
         {
             "name": "Monólogo",
-            "text": "Como a Nice Nature prometeu, ela se<n>\nrecupera rapidamente de sua lesão...<n>e seu\ndesempenho está melhor do<n>que nunca!"
+            "text": "Como a Nice Nature prometeu, ela se<n>\nrecupera rapidamente de sua lesão... e<n>seu\ndesempenho está melhor do que<n>nunca!"
         }
     ]
 }

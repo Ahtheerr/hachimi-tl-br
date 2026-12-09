@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Vodka",
-            "text": "E aí, Scarlet? Parece que eu te venci!<n>\nAcho que isso me faz a rainha."
+            "text": "E aí, Scarlet? Parece que eu te\nvenci!<n>Acho que isso me faz a rainha."
         },
         {
             "name": "Daiwa Scarlet",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Calma aí só um segundo! A gente<n>\nprometeu, não prometeu? Quem<n>perde\ntem que fazer o que a rainha<n>mandar."
+            "text": "Calma aí só um segundo! A gente<n>\nprometeu, não prometeu? Quem perde<n>\ntem que fazer o que a rainha mandar."
         },
         {
             "name": "Daiwa Scarlet",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Vodka",
-            "text": "Beleza, Treinador. A gente pode<n>\nmandar ela fazer qualquer coisa\nque<n>quiser. Me dá uma ideia irada."
+            "text": "Beleza, Treinador. A gente pode\nmandar<n>ela fazer qualquer coisa\nque quiser. Me<n>dá uma ideia irada."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de pensar bastante, eu<n>decido...",
+            "text": "Depois de pensar bastante, eu decido...",
             "choice_data_list": [
                 "Cante meus louvores!"
             ]
@@ -33,23 +34,23 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você é mesmo incrível, Treinador. Eu<n>\nnunca imaginei que vocês dois me<n>\nvenceriam na Queen Elizabeth II Cup."
+            "text": "Você é mesmo incrível, Treinador.\nEu<n>nunca imaginei que vocês dois me<n>\nvenceriam na Queen Elizabeth II Cup."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você deve ser algum tipo de gênio.<n>\nEu não consigo evitar... te admirar..."
+            "text": "Você deve ser algum tipo de gênio.\nEu<n>não consigo evitar... te admirar..."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Pronto! Isso é bom o bastante pra<n>você?"
+            "text": "Pronto! Isso é bom o bastante pra você?"
         },
         {
             "name": "Vodka",
-            "text": "Belezaaa, minha vez!\nAgora, o que eu<n>escolho?"
+            "text": "Belezaaa, minha vez! Agora, o que eu<n>escolho?"
         },
         {
             "name": "Vodka",
-            "text": "Quero ouvir você dizer: \"Vodka, você<n>\né a verdadeira número um! Eu sou\nsó<n>uma fracassada de baixo nível\nque<n>nem merece o segundo lugar.\""
+            "text": "Quero ouvir você dizer: \"Vodka,\nvocê é<n>a verdadeira número um! Eu\nsou só uma<n>fracassada de baixo nível\nque nem<n>merece o segundo lugar.\""
         },
         {
             "name": "Daiwa Scarlet",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "V-Vodka... você é a\nverdadeira...<n>n-número um..."
+            "text": "V-Vodka... você é a verdadeira...<n>n-número um..."
         },
         {
             "name": "Vodka",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você é uma bela dor de cabeça,\nisso<n>sim! Não consigo pensar\nem ninguém<n>que me irrite mais!"
+            "text": "Você é uma bela dor de cabeça, isso<n>sim! Não\nconsigo pensar em ninguém<n>que me irrite mais!"
         },
         {
             "name": "Vodka",
-            "text": "Ei! Que droga foi essa?! Não\nfoi isso<n>que a gente prometeu!"
+            "text": "Ei! Que droga foi essa?! Não\nfoi isso que<n>a gente prometeu!"
         },
         {
             "name": "Monólogo",
-            "text": "Apesar da multidão ainda observar<n>\nas duas, elas continuam discutindo,<n>\nperdidas em seu próprio mundo."
+            "text": "Apesar da multidão ainda observar\nas<n>duas, elas continuam discutindo,<n>\nperdidas em seu próprio mundo."
         }
     ]
 }

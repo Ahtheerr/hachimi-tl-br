@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, while walking along\nthe<n>street back to my place..."
+            "text": "One day, while walking along\nthe street<n>back to my place..."
         },
         {
             "name": "Shinko Windy",
@@ -18,14 +19,14 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Ooh, when'd you get here,\nminion?!<n>Your timin's perfect!\nHelp me with my<n>gate trainin'!",
+            "text": "Ooh, when'd you get here, minion?!<n>Your\ntimin's perfect! Help me with my<n>gate trainin'!",
             "choice_data_list": [
                 "...Uh, \"gate training\"?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "I assume that scream just now was<n>\nthe sound of her struggling with<n>training,\nso I decide to help her out.<n>However..."
+            "text": "I assume that scream just now was the<n>\nsound of her struggling with training,\nso<n>I decide to help her out. However..."
         },
         {
             "name": "Shinko Windy",
@@ -52,26 +53,26 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Grrrr... DANG IT! Why do I keep<n>fallin'?!"
+            "text": "Grrrr... DANG IT! Why do I keep fallin'?!"
         },
         {
             "name": "Shinko Windy",
-            "text": "And after all that fidgetin' I\ndid to<n>build up power! GAH!",
+            "text": "And after all that fidgetin' I\ndid to build<n>up power! GAH!",
             "choice_data_list": [
-                "I think the fidgeting\nmight be the problem..."
+                "I think the fidgeting might be the problem..."
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "That's not true! The fidgetin' is proof<n>I'm\ngettin' fired up to run like the<n>wind! Plus\nit helps with gettin' off to a<n>good start!"
+            "text": "That's not true! The fidgetin' is proof I'm<n>\ngettin' fired up to run like the wind! Plus<n>\nit helps with gettin' off to a good start!"
         },
         {
             "name": "Shinko Windy",
-            "text": "That puts all eyes on me! And that's<n>\nwhen I chomp down hard on first<n>\nplace! That's the perfect race, right?!"
+            "text": "That puts all eyes on me! And that's<n>\nwhen I chomp down hard on first\nplace!<n>That's the perfect race, right?!"
         },
         {
             "name": "Monólogo",
-            "text": "While it's true that a competitive spirit<n>\nis vital for racing, her fidgeting feet<n>\nare what dug the hole that tripped her<n>\nup and bungled her all-important start."
+            "text": "While it's true that a competitive spirit\nis<n>vital for racing, her fidgeting feet are<n>\nwhat dug the hole that tripped her up<n>\nand bungled her all-important start."
         },
         {
             "name": "Monólogo",
@@ -85,7 +86,7 @@
             "name": "Shinko Windy",
             "text": "Wh-what?! Whatcha tryin' to say?!",
             "choice_data_list": [
-                "If you save all that fire\nfor after the gates open,\npeople are gonna go wild."
+                "If you save all that fire for after the gates open,\npeople are gonna go wild."
             ]
         },
         {
@@ -98,11 +99,11 @@
         },
         {
             "name": "Spectators",
-            "text": "Huh? She's awfully quiet.\nMaybe<n>she's nervous."
+            "text": "Huh? She's awfully quiet. Maybe she's<n>nervous."
         },
         {
             "name": "Caster",
-            "text": "And the gates are open! Who\nwill<n>make the first move?!"
+            "text": "And the gates are open! Who\nwill make<n>the first move?!"
         },
         {
             "name": "Shinko Windy",
@@ -110,15 +111,15 @@
         },
         {
             "name": "Spectators",
-            "text": "What's with that fighting spirit?!<n>\nWasn't she totally silent a second<n>\nago?! She's so cool! Wow!"
+            "text": "What's with that fighting spirit?! Wasn't<n>she\ntotally silent a second ago?! She's so<n>cool! Wow!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Hehehe. Guess I'll have to\ngive it a<n>shot, if ya insist!"
+            "text": "Hehehe. Guess I'll have to\ngive it a shot,<n>if ya insist!"
         },
         {
             "name": "Shinko Windy",
-            "text": "All right, I'm in the gate. Gotta<n>\nsuppress the fidgets... Stay cooool!"
+            "text": "All right, I'm in the gate. Gotta\nsuppress<n>the fidgets... Stay cooool!"
         },
         {
             "name": "Shinko Windy",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "I did it! I didn't trip up!\nHey, hey! How<n>was I?!",
+            "text": "I did it! I didn't trip up! Hey, hey! How<n>was I?!",
             "choice_data_list": [
                 "Super cool!",
                 "Super cool!"
@@ -141,11 +142,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Uh-huh! So you're gonna get to<n>\nwitness me being cool a hundred<n>\nmore times! Aren't you lucky!"
+            "text": "Uh-huh! So you're gonna get to witness<n>me being\ncool a hundred more times!<n>Aren't you lucky!"
         },
         {
             "name": "Monólogo",
-            "text": "...Unable to say no to her beaming<n>smile, I\nstay with her until she wears<n>herself out."
+            "text": "...Unable to say no to her beaming<n>smile,\nI stay with her until she wears<n>herself out."
         },
         {
             "name": "Shinko Windy",
@@ -161,11 +162,11 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "I'm... fine, but... I think...\nImma call it...<n>a day..."
+            "text": "I'm... fine, but... I think... Imma call it... a<n>day..."
         },
         {
             "name": "Monólogo",
-            "text": "She runs off in tears from the sheer<n>pain."
+            "text": "She runs off in tears from the sheer pain."
         }
     ]
 }

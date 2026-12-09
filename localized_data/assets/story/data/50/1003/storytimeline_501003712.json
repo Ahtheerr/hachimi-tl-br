@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ouvi dizer que as alunas vêm aqui<n>\npara despejar todos os sentimentos<n>\nnegativos de frustração, mas hoje..."
+            "text": "Ouvi dizer que as alunas vêm aqui\npara<n>despejar todos os sentimentos\nnegativos<n>de frustração, mas hoje..."
         },
         {
             "name": "Tokai Teio",
-            "text": "Vou me tornar igualzinha\nà Presi! Eu<n>juro que vou!",
+            "text": "Vou me tornar igualzinha\nà Presi! Eu juro<n>que vou!",
             "choice_data_list": [
                 "Não veio aqui para desabafar?"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Gritar suas esperanças e sonhos em<n>\nvoz alta faz você se sentir renovada<n>\ne pronta para encarar qualquer coisa!",
+            "text": "Gritar suas esperanças e sonhos em\nvoz<n>alta faz você se sentir renovada\ne<n>pronta para encarar qualquer coisa!",
             "choice_data_list": [
                 "Isso é legal e tudo, mas e o treino?"
             ]
@@ -36,7 +37,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela me pede desculpas repetidas<n>vezes,\ne não consigo deixar de<n>perdoá-la."
+            "text": "Ela me pede desculpas repetidas vezes,<n>\ne não consigo deixar de perdoá-la."
         }
     ]
 }

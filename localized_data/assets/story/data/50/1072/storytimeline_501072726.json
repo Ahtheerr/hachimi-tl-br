@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto passeava\ncom<n>Yaeno Muteki..."
+            "text": "Um dia, enquanto passeava\ncom Yaeno<n>Muteki..."
         },
         {
             "name": "Yaeno Muteki",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seus olhos parecem atraídos por uma<n>\nmáquina de pegar pelúcias cheia de<n>pelúcias\nde Umamusumes chamadas<n>fofuras.",
+            "text": "Seus olhos parecem atraídos por uma<n>\nmáquina de pegar pelúcias cheia de<n>\npelúcias de Umamusumes chamadas<n>fofuras.",
             "choice_data_list": [
                 "Você quer uma daquelas pelúcias?",
                 "Você quer uma daquelas pelúcias?"
@@ -30,7 +31,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Se eu pegasse uma... Se eu a<n>\nembalasse em meus braços..."
+            "text": "Se eu pegasse uma... Se eu a\nembalasse<n>em meus braços..."
         },
         {
             "name": "Yaeno Muteki",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Pegar pelúcias com o propósito\nde<n>protegê-las? Essa é uma\nforma de<n>ver as coisas..."
+            "text": "Pegar pelúcias com o propósito de<n>protegê-las?\nEssa é uma forma de ver as<n>coisas..."
         },
         {
             "name": "Yaeno Muteki",

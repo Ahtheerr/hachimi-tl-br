@@ -1,15 +1,16 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Chegou o dia de conhecer a mãe da<n>\nFuji Kiseki. Estamos esperando por<n>ela\nnum café que ela escolheu para a<n>gente.",
+            "text": "Chegou o dia de conhecer a mãe da\nFuji<n>Kiseki. Estamos esperando por ela\nnum<n>café que ela escolheu para a gente.",
             "choice_data_list": [
                 "(Como será que ela é...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Minha mente começa a vagar, mas<n>\nsou abruptamente tirado dos meus<n>\npensamentos por algo estranho."
+            "text": "Minha mente começa a vagar, mas\nsou<n>abruptamente tirado dos meus<n>\npensamentos por algo estranho."
         },
         {
             "name": "Garçom",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como se fosse em resposta, as<n>\npessoas ao nosso redor se levantam<n>\ne começam a cantar também."
+            "text": "Como se fosse em resposta, as pessoas<n>ao nosso\nredor se levantam e começam<n>a cantar também."
         },
         {
             "name": "Clientes do Café",
@@ -32,7 +33,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Músicos tocando instrumentos\nde<n>sopro se juntam ao show,\ndepois<n>dançarinos e, por fim..."
+            "text": "Músicos tocando instrumentos de sopro<n>se\njuntam ao show, depois dançarinos e,<n>por fim..."
         },
         {
             "name": "Mãe da Fuji",
@@ -40,7 +41,7 @@
         },
         {
             "name": "Mãe da Fuji",
-            "text": "E o meu... é o de sua mãe!\nAh, quanto<n>tempo, minha filha!"
+            "text": "E o meu... é o de sua mãe! Ah,\nquanto<n>tempo, minha filha!"
         },
         {
             "name": "Monólogo",
@@ -51,23 +52,23 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Quanto tempo, mãe! Desculpa,<n>Treinador.\nEsqueci de te avisar, mas<n>a minha mãe tem o\npéssimo hábito de<n>surpreender as pessoas."
+            "text": "Quanto tempo, mãe! Desculpa,<n>Treinador.\nEsqueci de te avisar, mas a<n>minha mãe tem\no péssimo hábito de<n>surpreender as pessoas."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Olha só quem fala, não é, querida?<n>\nEntão, você é o treinador da Fuji.<n>Muito\nprazer, e obrigada por cuidar<n>dela."
+            "text": "Olha só quem fala, não é, querida?<n>\nEntão, você é o treinador da Fuji. Muito<n>\nprazer, e obrigada por cuidar dela."
         },
         {
             "name": "Monólogo",
-            "text": "Eu não esperava que o meu primeiro<n>\nencontro com a mãe da Fuji Kiseki<n>\nfosse tão teatral, mas aqui estamos<n>nós!"
+            "text": "Eu não esperava que o meu primeiro<n>\nencontro com a mãe da Fuji Kiseki\nfosse<n>tão teatral, mas aqui estamos nós!"
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Entendo. Então, basicamente, você<n>quer\nsaber como superar o medo do<n>palco?"
+            "text": "Entendo. Então, basicamente, você quer<n>\nsaber como superar o medo do palco?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sim. Eu esperava que você pudesse<n>me contar,\njá que nunca te vi com<n>medo no palco."
+            "text": "Sim. Eu esperava que você pudesse me<n>\ncontar, já que nunca te vi com medo no<n>palco."
         },
         {
             "name": "Mãe da Fuji",
@@ -84,18 +85,18 @@
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Eu queria fazer um show perfeito,\njá<n>que é a minha primeira vez<n>\nconhecendo o seu treinador."
+            "text": "Eu queria fazer um show perfeito, já que<n>é a\nminha primeira vez conhecendo o<n>seu treinador."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Mas eu estava igualmente<n>aterrorizada\nde que iria fracassar.<n>Teria sido uma\npéssima primeira<n>impressão se eu errasse.",
+            "text": "Mas eu estava igualmente aterrorizada<n>\nde que iria fracassar. Teria sido uma<n>\npéssima primeira impressão se eu<n>errasse.",
             "choice_data_list": [
-                "Não deu pra perceber que\nvocê estava nervosa!"
+                "Não deu pra perceber que você estava nervosa!"
             ]
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Isso é porque você é um membro do<n>\npúblico. Eu não poderia jamais<n>mostrar\nqualquer sinal de fraqueza<n>para você!"
+            "text": "Isso é porque você é um membro do<n>\npúblico. Eu não poderia jamais mostrar<n>\nqualquer sinal de fraqueza para você!"
         },
         {
             "name": "Fuji Kiseki",
@@ -115,11 +116,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "A mãe da Fuji Kiseki dá um sorriso<n>de\nleve diante da exclamação<n>chocada dela."
+            "text": "A mãe da Fuji Kiseki dá um sorriso de<n>\nleve diante da exclamação chocada<n>dela."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "O teatro é uma arte viva! Há<n>momentos\nem que as coisas dão<n>certo, há\nmomentos em que não dão.<n>Críticas e\ndesespero não são<n>estranhos para mim."
+            "text": "O teatro é uma arte viva! Há momentos<n>\nem que as coisas dão certo, há<n>\nmomentos em que não dão. Críticas e<n>\ndesespero não são estranhos para mim."
         },
         {
             "name": "Mãe da Fuji",
@@ -127,11 +128,11 @@
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Enquanto você for uma artista em<n>cima de\num palco, as coisas<n>simplesmente são assim."
+            "text": "Enquanto você for uma artista em cima<n>de\num palco, as coisas simplesmente são<n>assim."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Eu apenas fiz o meu melhor para não<n>\nmostrar esse meu lado para você. Eu<n>\ntinha que manter as aparências<n>diante\nde você como sua mãe,<n>entende?"
+            "text": "Eu apenas fiz o meu melhor para não<n>\nmostrar esse meu lado para você. Eu<n>\ntinha que manter as aparências diante<n>\nde você como sua mãe, entende?"
         },
         {
             "name": "Mãe da Fuji",
@@ -139,15 +140,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela nos leva para a frente de uma<n>estação\nde trem, onde um outdoor do<n>autumn Tenno\nSho com uma foto<n>enorme da própria Fuji\nKiseki se<n>ergue acima da multidão agitada."
+            "text": "Ela nos leva para a frente de uma<n>estação\nde trem, onde um outdoor do<n>autumn Tenno\nSho com uma foto<n>enorme da própria Fuji\nKiseki se ergue<n>acima da multidão agitada."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Eu tenho acompanhado como você<n>tem se\nsaído. Sei do desafio que você<n>assumiu, bem\ncomo da sua<n>aclamação no mundo das corridas."
+            "text": "Eu tenho acompanhado como você tem<n>se\nsaído. Sei do desafio que você<n>assumiu, bem\ncomo da sua aclamação<n>no mundo das corridas."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Então, quando você entrou em<n>contato\ncomigo, eu de repente percebi<n>o que havia\nde errado. Você deve<n>sentir como se\nestivesse no limite de<n>suas forças, não é?"
+            "text": "Então, quando você entrou em contato<n>\ncomigo, eu de repente percebi o que<n>\nhavia de errado. Você deve sentir como<n>se\nestivesse no limite de suas forças, não<n>é?"
         },
         {
             "name": "Fuji Kiseki",
@@ -155,19 +156,19 @@
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Você deve estar preocupada se<n>consegue\natender às expectativas de<n>todos — se é\nsequer digna de tantas<n>esperanças. Eu sei\ncomo se sente.<n>Eu já estive no seu lugar."
+            "text": "Você deve estar preocupada se<n>consegue\natender às expectativas de<n>todos — se é\nsequer digna de tantas<n>esperanças. Eu sei\ncomo se sente. Eu já<n>estive no seu lugar."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "...É claro que você já sabia. Eu<n>deveria\nter te perguntado desde o<n>começo."
+            "text": "...É claro que você já sabia. Eu deveria<n>\nter te perguntado desde o começo."
         },
         {
             "name": "Monólogo",
-            "text": "A Fuji Kiseki estica o pescoço para<n>\nolhar para a sua versão no outdoor<n>\nsorrindo com um sorriso feroz e<n>ousado."
+            "text": "A Fuji Kiseki estica o pescoço para\nolhar<n>para a sua versão no outdoor\nsorrindo<n>com um sorriso feroz e ousado."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mãe? O que eu faço se fracassar? O<n>\nque eu faço com todas as pessoas<n>\nque vou acabar decepcionando?"
+            "text": "Mãe? O que eu faço se fracassar? O\nque<n>eu faço com todas as pessoas\nque vou<n>acabar decepcionando?"
         },
         {
             "name": "Mãe da Fuji",
@@ -179,15 +180,15 @@
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Uma artista não pode fazer nada além<n>\nde atuar. Como o público decide<n>aceitar\na sua performance depende<n>deles."
+            "text": "Uma artista não pode fazer nada além<n>\nde atuar. Como o público decide aceitar<n>\na sua performance depende deles."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Depois que um ator desce do palco,<n>não há\nnada que ele possa dizer ao<n>seu público."
+            "text": "Depois que um ator desce do palco, não<n>\nhá nada que ele possa dizer ao seu<n>público."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Por exemplo, mesmo se eu<n>perseguisse\nvocês dois mais cedo e<n>ficasse perguntando\nse vocês<n>gostaram do meu show..."
+            "text": "Por exemplo, mesmo se eu perseguisse<n>\nvocês dois mais cedo e ficasse<n>perguntando\nse vocês gostaram do meu<n>show..."
         },
         {
             "name": "Mãe da Fuji",
@@ -199,15 +200,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Fuji Kiseki parece relutante\nem<n>aceitar o conselho, e a mãe\ndela sorri<n>para ela com carinho."
+            "text": "A Fuji Kiseki parece relutante\nem aceitar<n>o conselho, e a mãe\ndela sorri para ela<n>com carinho."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Tendo sucesso ou fracassando,\ntudo<n>o que podemos fazer é o nosso<n>\nmelhor para seguir em frente, querida."
+            "text": "Tendo sucesso ou fracassando, tudo\no<n>que podemos fazer é o nosso\nmelhor<n>para seguir em frente, querida."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "É isso que você precisa aceitar\nno<n>seu coração para poder se\nerguer<n>diante de uma multidão."
+            "text": "É isso que você precisa aceitar no seu<n>coração\npara poder se erguer diante de<n>uma multidão."
         },
         {
             "name": "Fuji Kiseki",
@@ -215,19 +216,19 @@
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Eu não sei os detalhes mínimos das<n>suas\npreocupações, mas tenho a<n>sensação de\nque o que te falta agora<n>é determinação."
+            "text": "Eu não sei os detalhes mínimos das suas<n>\npreocupações, mas tenho a sensação de<n>\nque o que te falta agora é<n>determinação."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "O seu medo de decepcionar os outros<n>\nvem do desejo de se proteger."
+            "text": "O seu medo de decepcionar os\noutros<n>vem do desejo de se proteger."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Neste momento, você teme perder o<n>\nseu valor próprio mais do que está<n>\ndeterminada a se tornar uma boa<n>artista."
+            "text": "Neste momento, você teme perder\no seu<n>valor próprio mais do que está<n>\ndeterminada a se tornar uma boa artista."
         },
         {
             "name": "Mãe da Fuji",
-            "text": "Você nunca vai conseguir se tornar<n>\numa artista que deleita o seu público<n>\nde verdade com essa atitude."
+            "text": "Você nunca vai conseguir se tornar\numa<n>artista que deleita o seu público\nde<n>verdade com essa atitude."
         },
         {
             "name": "Fuji Kiseki",
@@ -251,51 +252,51 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas graças a ela, eu percebi uma<n>coisa!"
+            "text": "Mas graças a ela, eu percebi uma coisa!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Quando eu ainda atuava, eu só me<n>preocupava\ncom o que ela achava de<n>mim e com o que os\noutros achavam<n>quando me comparavam com ela."
+            "text": "Quando eu ainda atuava, eu só me<n>\npreocupava com o que ela achava de<n>\nmim e com o que os outros achavam<n>\nquando me comparavam com ela."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Enquanto isso, ela colocava o<n>coração e\na alma dela totalmente na<n>sua arte. Não\ntinha como eu ganhar<n>dela desse jeito."
+            "text": "Enquanto isso, ela colocava o coração e<n>\na alma dela totalmente na sua arte. Não<n>\ntinha como eu ganhar dela desse jeito."
         },
         {
             "name": "Monólogo",
-            "text": "Um pequeno suspiro escapa dos<n>lábios dela."
+            "text": "Um pequeno suspiro escapa dos lábios<n>dela."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Desde que comecei o meu ano<n>\nsênior, não consegui focar nas<n>\nminhas corridas como antes."
+            "text": "Desde que comecei o meu ano sênior,<n>não\nconsegui focar nas minhas corridas<n>como antes."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu fui ficando cada vez mais<n>\npreocupada em como consertar as<n>\ncoisas se eu fizesse alguma<n>besteira..."
+            "text": "Eu fui ficando cada vez mais<n>\npreocupada em como consertar as<n>\ncoisas se eu fizesse alguma besteira..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E quanto mais eu pensava nisso,<n>\nmais estressada eu ficava. Se eu<n>\ntivesse conseguido me concentrar,<n>\nnão teria chegado a esse estado."
+            "text": "E quanto mais eu pensava nisso, mais<n>estressada\neu ficava. Se eu tivesse<n>conseguido me\nconcentrar, não teria<n>chegado a esse estado."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Do jeito que eu tô agora, não tem<n>\ncomo eu me tornar a maior artista..."
+            "text": "Do jeito que eu tô agora, não tem\ncomo<n>eu me tornar a maior artista..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Se eu quiser conquistar todo mundo<n>\nque tá me assistindo, então não<n>posso\nme preocupar em me<n>machucar."
+            "text": "Se eu quiser conquistar todo mundo\nque<n>tá me assistindo, então não\nposso me<n>preocupar em me machucar."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não dá pra se tornar a maior\nartista<n>do mundo sem estar\npreparada para<n>falhar tentando!"
+            "text": "Não dá pra se tornar a maior artista do<n>mundo\nsem estar preparada para falhar<n>tentando!"
         },
         {
             "name": "Monólogo",
-            "text": "Apesar da dura verdade com a qual<n>ela ainda\ndeve estar lidando, a Fuji<n>Kiseki parece\nque tirou um peso<n>enorme das costas."
+            "text": "Apesar da dura verdade com a qual ela<n>\nainda deve estar lidando, a Fuji Kiseki<n>\nparece que tirou um peso enorme das<n>costas."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Sinto que finalmente entendi! Eu<n>\nainda tô apavorada com os palcos<n>\nrestantes que tenho pela frente..."
+            "text": "Sinto que finalmente entendi! Eu\nainda<n>tô apavorada com os palcos\nrestantes<n>que tenho pela frente..."
         },
         {
             "name": "Fuji Kiseki",
@@ -303,7 +304,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Há uma leve tensão no sorriso<n>\nconfiante da Fuji Kiseki, mas..."
+            "text": "Há uma leve tensão no sorriso\nconfiante<n>da Fuji Kiseki, mas..."
         },
         {
             "name": "Fuji Kiseki",
@@ -323,15 +324,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Contemplem, uma estrela digna da<n>sua graça!"
+            "text": "Contemplem, uma estrela digna da sua<n>graça!"
         },
         {
             "name": "Monólogo",
-            "text": "Contemplem, uma estrela digna da<n>sua graça!"
+            "text": "Contemplem, uma estrela digna da sua<n>graça!"
         },
         {
             "name": "Monólogo",
-            "text": "E essa coisa é que a Fuji Kiseki é<n>igual à\nestrela da noite, mais<n>fascinante e sedutora\ndo que<n>qualquer outro brilho no céu noturno.",
+            "text": "E essa coisa é que a Fuji Kiseki é igual à<n>\nestrela da noite, mais fascinante e<n>sedutora\ndo que qualquer outro brilho<n>no céu noturno.",
             "choice_data_list": [
                 "Porque você é uma estrela mais\nbrilhante que qualquer coisa no mundo."
             ]
@@ -342,7 +343,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe... Eu sou uma estrela,\né? Acho<n>que você tem razão."
+            "text": "Hehe... Eu sou uma estrela,\né? Acho que<n>você tem razão."
         },
         {
             "name": "Fuji Kiseki",
@@ -350,7 +351,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os olhos azuis dela começam a<n>\nbrilhar com uma luz travessa, assim<n>\ncomo naquele dia, muito tempo atrás."
+            "text": "Os olhos azuis dela começam a brilhar<n>\ncom uma luz travessa, assim como<n>\nnaquele dia, muito tempo atrás."
         }
     ]
 }

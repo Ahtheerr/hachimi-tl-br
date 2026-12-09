@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Oguri Cap e Inari One estão<n>\nalmoçando juntas durante o intervalo."
+            "text": "Oguri Cap e Inari One estão\nalmoçando<n>juntas durante o intervalo."
         },
         {
             "name": "Oguri Cap",
@@ -10,19 +11,19 @@
         },
         {
             "name": "Inari One",
-            "text": "Você devorou aquele pratão num<n>\npiscar de olhos. Pelo visto seu\napetite<n>continua impressionante!"
+            "text": "Você devorou aquele pratão num\npiscar<n>de olhos. Pelo visto seu\napetite continua<n>impressionante!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Ah, não precisa me elogiar... Eu só<n>estava\npensando em pedir um curry<n>pra sobremesa."
+            "text": "Ah, não precisa me elogiar... Eu só<n>estava\npensando em pedir um curry pra<n>sobremesa."
         },
         {
             "name": "Inari One",
-            "text": "Não foi elogio, sua idiota... Espera,\ncê<n>vai comer ainda <i>mais?!</i>"
+            "text": "Não foi elogio, sua idiota...\nEspera, cê<n>vai comer ainda <i>mais?!</i>"
         },
         {
             "name": "Inari One",
-            "text": "Teu treinador não vai ficar bravo\npor<n>cê comer tanto assim? Ainda\nmais<n>com uma corrida chegando..."
+            "text": "Teu treinador não vai ficar bravo\npor cê<n>comer tanto assim? Ainda\nmais com uma<n>corrida chegando..."
         },
         {
             "name": "Inari One",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Ah, Treinador... Você não acha\nque eu<n>como demais, né?",
+            "text": "Ah, Treinador... Você não\nacha que eu<n>como demais, né?",
             "choice_data_list": [
                 "Tudo com moderação.",
                 "Você precisa de comida pra ter energia!"
@@ -46,15 +47,15 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Acho que você tem razão. Só\nmais<n>um prato e depois paro."
+            "text": "Acho que você tem razão. Só\nmais um<n>prato e depois paro."
         },
         {
             "name": "Inari One",
-            "text": "...Cê não ouviu nada do\nque eu acabei<n>de dizer?!"
+            "text": "...Cê não ouviu nada do que eu acabei<n>de dizer?!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Isso mesmo! Nunca conseguiria<n>\ncorrer de barriga vazia!"
+            "text": "Isso mesmo! Nunca conseguiria\ncorrer de<n>barriga vazia!"
         },
         {
             "name": "Oguri Cap",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Inari One",
-            "text": "Acho que agora entendi por que a<n>\nOguri te escolheu como treinador..."
+            "text": "Acho que agora entendi por que a\nOguri<n>te escolheu como treinador..."
         }
     ]
 }

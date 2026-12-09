@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Desde que decidimos mirar nas<n>Clássicas,\nviemos nos fortalecendo<n>aos poucos\ncom treinos e corridas<n>constantes."
+            "text": "Desde que decidimos mirar nas<n>Clássicas,\nviemos nos fortalecendo aos<n>poucos\ncom treinos e corridas<n>constantes."
         },
         {
             "name": "Monólogo",
-            "text": "A primeira das Clássicas é a Satsuki<n>Sho,\nonde ela pode aproveitar seus<n>pontos fortes.",
+            "text": "A primeira das Clássicas é a Satsuki Sho,<n>\nonde ela pode aproveitar seus pontos<n>fortes.",
             "choice_data_list": [
                 "(Mas essa subida para uma\nprova tão grande me preocupa.)"
             ],
@@ -16,7 +17,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Será que não seria melhor chegar lá<n>aos\npoucos, com corridas menores,<n>como—"
+            "text": "Será que não seria melhor chegar lá aos<n>\npoucos, com corridas menores, como—"
         },
         {
             "name": "Silence Suzuka",
@@ -27,7 +28,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Assim como a Satsuki Sho, a Yayoi<n>Sho\ntambém acontece no Hipódromo<n>de Nakayama.\nÉ a prova perfeita para<n>ela entrar no ritmo.",
+            "text": "Assim como a Satsuki Sho, a Yayoi Sho<n>também\nacontece no Hipódromo de<n>Nakayama. É\na prova perfeita para ela<n>entrar no ritmo.",
             "choice_data_list": [
                 "Pense nisso como um\naquecimento para a Satsuki Sho."
             ]
@@ -38,7 +39,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, decidimos correr a Yayoi<n>Sho."
+            "text": "E assim, decidimos correr a Yayoi Sho."
         },
         {
             "name": "Silence Suzuka",
@@ -83,18 +84,18 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Não, nós viemos juntos. Eu vou<n>esperar."
+            "text": "Não, nós viemos juntos. Eu vou esperar."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Isso é tão revigorante.\nNormalmente,<n>eu corro aqui sozinha.",
+            "text": "Isso é tão revigorante.\nNormalmente, eu<n>corro aqui sozinha.",
             "choice_data_list": [
                 "E-eu tô morrendo!"
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "(Será que eu deveria tentar incentivar<n>\nvocê numa hora dessas...?)"
+            "text": "(Será que eu deveria tentar\nincentivar<n>você numa hora dessas...?)"
         },
         {
             "name": "Silence Suzuka",
@@ -102,22 +103,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Continuamos a trilha, com Silence<n>\nSuzuka me incentivando, até<n>\nfinalmente alcançarmos o topo."
+            "text": "Continuamos a trilha, com Silence<n>\nSuzuka me incentivando, até\nfinalmente<n>alcançarmos o topo."
         },
         {
             "name": "Monólogo",
-            "text": "A vista lá de cima é\nsimplesmente<n>deslumbrante.",
+            "text": "A vista lá de cima é simplesmente<n>deslumbrante.",
             "choice_data_list": [
                 "Uau!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "A neve no topo das montanhas ao<n>longe brilha\nsuavemente sob o céu de<n>um azul profundo."
+            "text": "A neve no topo das montanhas ao longe<n>brilha\nsuavemente sob o céu de um azul<n>profundo."
         },
         {
             "name": "Monólogo",
-            "text": "Olho para o lado e vejo Silence<n>\nSuzuka contemplando a paisagem.",
+            "text": "Olho para o lado e vejo Silence\nSuzuka<n>contemplando a paisagem.",
             "choice_data_list": [
                 "Você vem muito aqui?",
                 "Você vem muito aqui?"
@@ -125,22 +126,22 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Só às vezes, como parte do treino.<n>\nPrincipalmente na primavera, quando<n>\nas cerejeiras florescem. E também<n>no\noutono, quando as folhas ficam<n>vermelhas."
+            "text": "Só às vezes, como parte do treino.<n>\nPrincipalmente na primavera, quando\nas<n>cerejeiras florescem. E também no<n>\noutono, quando as folhas ficam<n>vermelhas."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas acho que ela fica mais\nbonita<n>nesta época do ano.",
+            "text": "Mas acho que ela fica mais\nbonita nesta<n>época do ano.",
             "choice_data_list": [
                 "Por quê?"
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Quando faz frio... a terra\ntem um<n>cheiro tão fresco."
+            "text": "Quando faz frio... a terra\ntem um cheiro<n>tão fresco."
         },
         {
             "name": "Silence Suzuka",
-            "text": "E eu subo voando por aquela trilha<n>estreita\nsabendo que é <i>isso</i> que está<n>me esperando."
+            "text": "E eu subo voando por aquela trilha<n>estreita\nsabendo que é <i>isso</i> que está me<n>esperando."
         },
         {
             "name": "Silence Suzuka",
@@ -152,14 +153,14 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Colocando dessa forma...\nSim, acho<n>que entendo."
+            "text": "Colocando dessa forma...\nSim, acho que<n>entendo."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Há algum tempo eu queria<n>\ncompartilhar esta vista com você.",
+            "text": "Há algum tempo eu queria\ncompartilhar<n>esta vista com você.",
             "choice_data_list": [
-                "Eu também estou feliz\npor ter vindo até aqui.",
-                "Eu também estou feliz\npor ter vindo até aqui."
+                "Eu também estou feliz por ter vindo até aqui.",
+                "Eu também estou feliz por ter vindo até aqui."
             ]
         },
         {
@@ -172,7 +173,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela solta uma risadinha suave.\nTenho<n>a sensação de que\nficamos um pouco<n>mais próximos."
+            "text": "Ela solta uma risadinha suave. Tenho a<n>sensação\nde que ficamos um pouco mais<n>próximos."
         }
     ]
 }

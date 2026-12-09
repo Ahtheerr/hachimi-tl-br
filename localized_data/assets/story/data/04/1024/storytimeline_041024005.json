@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mayano Top Gun",
@@ -10,14 +11,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mayano Top Gun vem correndo<n>direto na minha direção, mas eu de<n>algum jeito consigo pará-la em<n>segurança.",
+            "text": "Mayano Top Gun vem correndo direto<n>na minha direção,\nmas eu de algum jeito<n>consigo pará-la em segurança.",
             "choice_data_list": [
                 "Você está bem?"
             ]
         },
         {
             "name": "Mayano Top Gun",
-            "text": "<i>Ufa...</i> Desculpa por isso. E valeu por<n>me segurar."
+            "text": "<i>Ufa...</i> Desculpa por isso. E valeu por me<n>segurar."
         },
         {
             "name": "Mayano Top Gun",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Math Professora",
-            "text": "Volte aqui agora mesmo, Mayano!<n>Pela última vez, eu tô te falando pra<n>entregar sua lição de casa hoje!"
+            "text": "Volte aqui agora mesmo, Mayano! Pela<n>última vez,\neu tô te falando pra entregar<n>sua lição de casa hoje!"
         },
         {
             "name": "Mayano Top Gun",
@@ -33,19 +34,19 @@
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Enfim, preciso dar no pé! A gente se<n>vê depois!"
+            "text": "Enfim, preciso dar no pé! A gente se vê<n>depois!"
         },
         {
             "name": "Math Professora",
-            "text": "Ah, ela dá tanto trabalho! Ela é rápida<n>demais para o próprio bem. Perdão,<n>mas você poderia dar um sermão<n>nela também?"
+            "text": "Ah, ela dá tanto trabalho! Ela é rápida<n>demais para o próprio\nbem. Perdão, mas<n>você poderia dar um sermão nela<n>também?"
         },
         {
             "name": "Math Professora",
-            "text": "Ela precisa entregar a lição, a menos<n>que queira um castigo que vai comer<n>o tempo de treino dela!"
+            "text": "Ela precisa entregar a lição, a menos<n>que queira\num castigo que vai comer o<n>tempo de treino dela!"
         },
         {
             "name": "Monólogo",
-            "text": "Eu procuro apressadamente pela<n>minha aprendiz arruaceira, apenas<n>para encontrá-la escondida sob<n>minha mesa na sala dos treinadores.",
+            "text": "Eu procuro apressadamente pela minha<n>aprendiz arruaceira, apenas\npara<n>encontrá-la escondida sob minha mesa<n>na sala dos treinadores.",
             "choice_data_list": [
                 "Então foi para cá que você veio, Mayano.",
                 "Então foi para cá que você veio, Mayano."
@@ -53,11 +54,11 @@
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Ahhh — ah, pera, é só você. Eu não<n>me importo de ser encontrada por<n>você! ♪"
+            "text": "Ahhh — ah, pera, é só você. Eu não me<n>\nimporto de ser encontrada por você! ♪"
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Pra onde a professora foi? Ela não tá<n>aqui, né? Ufa... Achei que eu tava <i>frita</i>!",
+            "text": "Pra onde a professora foi? Ela não tá<n>\naqui, né? Ufa... Achei que eu tava <i>frita</i>!",
             "choice_data_list": [
                 "Você não tem feito sua lição de casa?",
                 "Você não tem feito sua lição de casa?"
@@ -65,22 +66,22 @@
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Não é justo! Ela me dá lição extra só<n>porque eu pego no sono durante a<n>aula!"
+            "text": "Não é justo! Ela me dá lição extra só<n>\nporque eu pego no sono durante a aula!"
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Eu só dormi enquanto a gente tava<n>revisando as coisas de ontem! Além<n>disso, eu consigo sacar tudo se eu ler<n>o livro!"
+            "text": "Eu só dormi enquanto a gente tava<n>revisando as coisas de\nontem! Além<n>disso, eu consigo sacar tudo se eu ler o<n>livro!"
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Ela também me diz pra \"mostrar o<n>cálculo\" ou sei lá o quê nas provas,<n>mas quem liga, contanto que a<n>resposta esteja certa?!"
+            "text": "Ela também me diz pra \"mostrar o<n>cálculo\" ou sei lá o quê nas\nprovas, mas<n>quem liga, contanto que a resposta<n>esteja certa?!"
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Por que ela vive pegando no meu<n>pé?!",
+            "text": "Por que ela vive pegando no meu pé?!",
             "choice_data_list": [
-                "Se você não fizer a lição,\nvai ficar de castigo na\nmatemática em vez de treinar.",
-                "Se você não fizer a lição,\nvai ficar de castigo na\nmatemática em vez de treinar."
+                "Se você não fizer a lição, vai ficar de castigo na\nmatemática em vez de treinar.",
+                "Se você não fizer a lição, vai ficar de castigo na\nmatemática em vez de treinar."
             ]
         },
         {
@@ -89,7 +90,7 @@
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Ahhh! Eu esqueci totalmente disso!<n>Ficar de castigo me faz perder o<n>treino!"
+            "text": "Ahhh! Eu esqueci totalmente disso!\nFicar<n>de castigo me faz perder o treino!"
         },
         {
             "name": "Mayano Top Gun",
@@ -97,7 +98,7 @@
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Por que isso tem que acontecer<n><i>depois</i> que eu decidi começar a<n>treinar com você?! Tudo o que eu<n>queria era me tornar uma adulta<n>brilhante..."
+            "text": "Por que isso tem que acontecer <i>depois</i><n>que eu decidi começar a treinar\ncom<n>você?! Tudo o que eu queria era me<n>tornar uma adulta brilhante..."
         },
         {
             "name": "Mayano Top Gun",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Se você tá dizendo que isso vai<n>ajudar, acho que não custa nada<n>tentar...",
+            "text": "Se você tá dizendo que isso vai ajudar,<n>\nacho que não custa nada tentar...",
             "choice_data_list": [
                 "Assim que se fala!",
                 "Assim que se fala!"
@@ -136,7 +137,7 @@
         },
         {
             "name": "Mayano Top Gun",
-            "text": "Mas! Se eu fizer isso, vou querer algo<n>em troca. Tipo outro encontro! ♪ E tem<n>que ser algo que adultos fazem!"
+            "text": "Mas! Se eu fizer isso, vou querer algo em<n>troca. Tipo\noutro encontro! ♪ E tem que<n>ser algo que adultos fazem!"
         },
         {
             "name": "Mayano Top Gun",
@@ -144,7 +145,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mayano Top Gun cantarola<n>alegremente para si mesma enquanto<n>termina sua lição de casa."
+            "text": "Mayano Top Gun cantarola alegremente<n>para\nsi mesma enquanto termina sua<n>lição de casa."
         }
     ]
 }

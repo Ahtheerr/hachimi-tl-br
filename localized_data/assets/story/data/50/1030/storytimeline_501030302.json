@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certa tarde, enquanto caminhamos<n>\npelo distrito comercial..."
+            "text": "Certa tarde, enquanto caminhamos\npelo<n>distrito comercial..."
         },
         {
             "name": "Rice Shower",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Tem um sorteio de Ano-Novo\nno<n>distrito comercial."
+            "text": "Tem um sorteio de Ano-Novo\nno distrito<n>comercial."
         },
         {
             "name": "Rice Shower",
@@ -78,25 +79,25 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Venham participar do nosso sorteio<n>de\nAno-Novo e tentem a sorte! O<n>grande\nprêmio deste ano é uma<n>viagem para\numa fonrte termal para<n>duas pessoas!",
+            "text": "Venham participar do nosso sorteio de<n>\nAno-Novo e tentem a sorte! O grande<n>\nprêmio deste ano é uma viagem para<n>\numa fonrte termal para duas pessoas!",
             "color_text_info_list": [
                 "fonrte termal"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Os vencedores do primeiro prêmio<n>\nganham um hambúrguer de cenoura<n>\ndeluxe! Os do segundo prêmio<n>ganham\num alqueire de cenouras! E<n>os do terceiro\nprêmio podem levar<n>uma única cenoura!",
+            "text": "Os vencedores do primeiro prêmio<n>ganham um\nhambúrguer de cenoura<n>deluxe! Os do segundo\nprêmio ganham<n>um alqueire de cenouras! E os do<n>\nterceiro prêmio podem levar uma única<n>cenoura!",
             "choice_data_list": [
                 "Queremos participar!"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Temos participantes! Venham,<n>\nvenham tentar a sorte!"
+            "text": "Temos participantes! Venham,\nvenham<n>tentar a sorte!"
         },
         {
             "name": "Rice Shower",
-            "text": "V-você realmente quer\nfazer isso...<n>com a Rice?",
+            "text": "V-você realmente quer fazer isso... com<n>a Rice?",
             "choice_data_list": [
                 "É claro!",
                 "É claro!"
@@ -104,7 +105,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Torcendo para termos sorte,<n>\nseguramos juntos a manivela\ndo<n>globo de sorteio e a giramos..."
+            "text": "Torcendo para termos sorte, seguramos<n>juntos\na manivela do globo de sorteio e<n>a giramos..."
         },
         {
             "name": "Monólogo",
@@ -112,7 +113,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Minha nossa! Temos aqui um<n>vencedor do\ngrande prêmio! Venha<n>pegar o cupom para\nsua viagem à<n>estância termal! Parabéns!"
+            "text": "Minha nossa! Temos aqui um vencedor<n>do\ngrande prêmio! Venha pegar o<n>cupom para\nsua viagem à estância<n>termal! Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -137,7 +138,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe, mas quem ganhou foi você,<n>não eu.",
+            "text": "Hehe, mas quem ganhou foi você, não<n>eu.",
             "choice_data_list": [
                 "Nós giramos o globo juntos, não foi?",
                 "Nós giramos o globo juntos, não foi?"
@@ -145,7 +146,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe, mas quem ganhou foi você,<n>não eu.",
+            "text": "Hehe, mas quem ganhou foi você, não<n>eu.",
             "choice_data_list": [
                 "Nós giramos o globo juntas, não foi?",
                 "Nós giramos o globo juntas, não foi?"
@@ -179,11 +180,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Será que isso significa... que\nnós<n>vamos à fonte termal?"
+            "text": "Será que isso significa... que\nnós vamos<n>à fonte termal?"
         },
         {
             "name": "Rice Shower",
-            "text": "Já que nós ganhamos... eu\ngostaria<n>de ir com você."
+            "text": "Já que nós ganhamos... eu\ngostaria de ir<n>com você."
         },
         {
             "name": "Rice Shower",
@@ -198,19 +199,19 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe! Então, quando terminarmos<n>tudo\no que queremos fazer e<n>precisarmos de\numa pausa, nós<n>vamos juntos, Maninho!"
+            "text": "Hehe! Então, quando terminarmos tudo<n>\no que queremos fazer e precisarmos de<n>\numa pausa, nós vamos juntos, Maninho!"
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe! Então, quando terminarmos<n>tudo\no que queremos fazer e<n>precisarmos de\numa pausa, nós<n>vamos juntas, Maninha!"
+            "text": "Hehe! Então, quando terminarmos tudo<n>\no que queremos fazer e precisarmos de<n>\numa pausa, nós vamos juntas, Maninha!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Rice Shower e eu<n>\nprometemos usar juntos o bilhete\nda<n>viagem à estância termal."
+            "text": "E assim, Rice Shower e eu prometemos<n>usar\njuntos o bilhete da viagem à<n>estância termal."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Parece que temos outro vencedor do<n>\nprimeiro prêmio! Parabéns! Você<n>ganhou\num hambúrguer de cenoura<n>deluxe!"
+            "text": "Parece que temos outro vencedor do<n>\nprimeiro prêmio! Parabéns! Você ganhou<n>\num hambúrguer de cenoura deluxe!"
         },
         {
             "name": "Monólogo",
@@ -243,7 +244,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Uau... Parece delicioso. Minha\nboca já<n>está aguando—"
+            "text": "Uau... Parece delicioso.\nMinha boca já<n>está aguando—"
         },
         {
             "name": "Monólogo",
@@ -270,7 +271,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Temos um vencedor do segundo<n>\nprêmio! Que dia de sorte! Você vai<n>para\ncasa com um alqueire de<n>cenouras!"
+            "text": "Temos um vencedor do segundo\nprêmio!<n>Que dia de sorte! Você vai\npara casa<n>com um alqueire de cenouras!"
         },
         {
             "name": "Monólogo",
@@ -299,7 +300,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "...Ah! É mesmo. Não sei se minha<n>\nbarriga tem espaço para tantas."
+            "text": "...Ah! É mesmo. Não sei se minha\nbarriga<n>tem espaço para tantas."
         },
         {
             "name": "Rice Shower",
@@ -307,14 +308,14 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Se eu fizer alguns doces com elas,<n>\nvocê come comigo, Maninho?",
+            "text": "Se eu fizer alguns doces com elas,\nvocê<n>come comigo, Maninho?",
             "choice_data_list": [
                 "Com certeza!"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Se eu fizer alguns doces com elas,<n>\nvocê come comigo, Maninha?",
+            "text": "Se eu fizer alguns doces com elas,\nvocê<n>come comigo, Maninha?",
             "choice_data_list": [
                 "Com certeza!"
             ]
@@ -325,7 +326,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Alguns dias depois, saboreio\nalguns<n>biscoitos caseiros de\ncenoura com<n>Rice Shower."
+            "text": "Alguns dias depois, saboreio alguns<n>biscoitos\ncaseiros de cenoura com Rice<n>Shower."
         },
         {
             "name": "Funcionário do Sorteio",
@@ -360,7 +361,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Hehe... Não consigo acreditar. Achei<n>que\nminha má sorte faria com que<n>não ganhássemos\nabsolutamente<n>nada, como sempre..."
+            "text": "Hehe... Não consigo acreditar. Achei<n>que\nminha má sorte faria com que não<n>ganhássemos\nabsolutamente nada,<n>como sempre..."
         },
         {
             "name": "Monólogo",
@@ -368,7 +369,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Ahhh, que pena! Parece que você<n>tirou\numa bolinha sem prêmio! Leve<n>este pacote\nde lenços como prêmio<n>de consolação."
+            "text": "Ahhh, que pena! Parece que você tirou<n>\numa bolinha sem prêmio! Leve este<n>pacote\nde lenços como prêmio de<n>consolação."
         },
         {
             "name": "Monólogo",
@@ -379,25 +380,25 @@
         },
         {
             "name": "Rice Shower",
-            "text": "<i>Suspiro...</i> É claro que\nperdi. Desculpa,<n>Maninho.",
+            "text": "<i>Suspiro...</i> É claro que perdi. Desculpa,<n>Maninho.",
             "choice_data_list": [
-                "Mas, ainda assim,\nobrigado por tentar comigo!"
+                "Mas, ainda assim, obrigado por tentar comigo!"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "<i>Suspiro...</i> É claro que\nperdi. Desculpa,<n>Maninha.",
+            "text": "<i>Suspiro...</i> É claro que perdi. Desculpa,<n>Maninha.",
             "choice_data_list": [
-                "Mas, ainda assim,\nobrigada por tentar comigo!"
+                "Mas, ainda assim, obrigada por tentar comigo!"
             ]
         },
         {
             "name": "Rice Shower",
-            "text": "Mas eu queria que você\nganhasse<n>um prêmio bom... <i>Snif...</i>"
+            "text": "Mas eu queria que você\nganhasse um<n>prêmio bom... <i>Snif...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Rapidamente, pego um lenço do<n>\npacote e entrego a Rice Shower\npara<n>enxugar suas lágrimas."
+            "text": "Rapidamente, pego um lenço do\npacote<n>e entrego a Rice Shower\npara enxugar<n>suas lágrimas."
         }
     ]
 }

@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tazuna Hayakawa",
-            "text": "Olá, Treinador. A sinergia da\nsua<n>equipe é realmente incrível."
+            "text": "Olá, Treinador. A sinergia da\nsua equipe<n>é realmente incrível."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Eu queria expressar meu apoio a<n>todas vocês,\nentão preparei isto<n>especialmente para você."
+            "text": "Eu queria expressar meu apoio a todas<n>vocês,\nentão preparei isto<n>especialmente para você."
         },
         {
             "name": "Monólogo",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O presente especial da Tazuna ajuda<n>\na unir a equipe ainda mais. Agora<n>\nestamos prontos para a Unity Cup!"
+            "text": "O presente especial da Tazuna ajuda\na<n>unir a equipe ainda mais. Agora\nestamos<n>prontos para a Unity Cup!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Espero que goste da mudança.<n>Continue assim."
+            "text": "Espero que goste da mudança. Continue<n>assim."
         }
     ]
 }

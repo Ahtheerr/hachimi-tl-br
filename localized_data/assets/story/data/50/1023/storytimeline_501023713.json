@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Biwa Hayahide",
-            "text": "Ai... Deixar a mente vagar durante\no<n>treino não foi uma atitude nada<n>\ninteligente. Preciso focar no que\nestá<n>acontecendo na minha frente."
+            "text": "Ai... Deixar a mente vagar durante o<n>treino\nnão foi uma atitude nada<n>inteligente. Preciso\nfocar no que está<n>acontecendo na minha frente."
         },
         {
             "name": "Biwa Hayahide",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Não posso dizer que não... Mas\nisso<n>não é nada comparado à lesão\nque<n>sofri quando era pequena."
+            "text": "Não posso dizer que não... Mas\nisso não<n>é nada comparado à lesão\nque sofri<n>quando era pequena."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Tenho certeza de que ficará tudo\nbem<n>depois de enfaixar. Agora,\nnão vamos<n>perder mais tempo.",
+            "text": "Tenho certeza de que ficará tudo bem<n>depois de\nenfaixar. Agora, não vamos<n>perder mais tempo.",
             "choice_data_list": [
                 "Você precisa descansar.",
                 "Vou parar o treino se notar que você\nestá forçando demais, combinado?",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Tenho certeza de que ficará tudo\nbem<n>depois de enfaixar. Agora,\nnão vamos<n>perder mais tempo.",
+            "text": "Tenho certeza de que ficará tudo bem<n>depois de\nenfaixar. Agora, não vamos<n>perder mais tempo.",
             "choice_data_list": [
                 "Você precisa descansar.",
                 "Vou parar o treino se notar que você\nestá forçando demais, combinado?",
@@ -62,14 +63,14 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Desculpe... Farei o que você diz e<n>\ntirarei um tempo para descansar."
+            "text": "Desculpe... Farei o que você diz e\ntirarei<n>um tempo para descansar."
         },
         {
             "name": "Biwa Hayahide",
             "text": "Por mim, tudo bem!"
         },
         {
-            "text": "Faço os primeiros socorros na lesão<n>\ndela e fico de olho no seu estado."
+            "text": "Faço os primeiros socorros na lesão\ndela<n>e fico de olho no seu estado."
         },
         {
             "name": "Biwa Hayahide",
@@ -81,7 +82,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "A região ao redor da lesão está<n>ficando\num pouco inchada, mas está<n>tudo bem. Só\npreciso de alguns<n>analgésicos e já vou...",
+            "text": "A região ao redor da lesão está ficando<n>\num pouco inchada, mas está tudo bem.<n>Só\npreciso de alguns analgésicos e já<n>vou...",
             "choice_data_list": [
                 "Nada disso. Chega de correr.\nVocê prometeu, lembra?",
                 "Nada disso. Chega de correr.\nVocê prometeu, lembra?"
@@ -93,11 +94,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Argh... Esse seu olhar de reprovação<n>\ndói muito mais do que a própria lesão."
+            "text": "Argh... Esse seu olhar de reprovação\ndói<n>muito mais do que a própria lesão."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Está bem... Vou até a\nenfermaria<n>examinar isso."
+            "text": "Está bem... Vou até a enfermaria<n>examinar isso."
         },
         {
             "name": "Biwa Hayahide",
@@ -112,14 +113,14 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Você sempre acreditou em mim... e<n>atendeu\nàs minhas exigências à<n>altura. Agora é\na minha vez de seguir<n>o seu conselho."
+            "text": "Você sempre acreditou em mim... e<n>atendeu\nàs minhas exigências à altura.<n>Agora é\na minha vez de seguir o seu<n>conselho."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Certo! Começarei com cerca de dez<n>por\ncento da minha força para ver<n>como me saio."
+            "text": "Certo! Começarei com cerca de dez por<n>\ncento da minha força para ver como me<n>saio."
         },
         {
-            "text": "O treino corre super bem, e a lesão<n>dela\nse recupera sem nenhuma<n>complicação!"
+            "text": "O treino corre super bem, e a lesão dela<n>\nse recupera sem nenhuma complicação!"
         }
     ]
 }

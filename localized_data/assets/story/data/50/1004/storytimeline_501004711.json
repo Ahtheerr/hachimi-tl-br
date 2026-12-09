@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Maruzensky",
@@ -6,15 +7,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu queria muito mostrar a todos<n>\nminha determinação juvenil."
+            "text": "Eu queria muito mostrar a todos\nminha<n>determinação juvenil."
         },
         {
             "name": "Maruzensky",
             "text": "Resultados assim são totalmente sem<n>\ngraça... Tenho que me esforçar mais!",
             "choice_data_list": [
                 "Vamos ir com calma.",
-                "Na verdade, vamos, hã... botar pra\nferver e ficar no hype máximo!",
-                "Na verdade, vamos, hã... botar pra\nferver e ficar no hype máximo!"
+                "Na verdade, vamos, hã... botar\npra ferver e ficar no hype máximo!",
+                "Na verdade, vamos, hã... botar\npra ferver e ficar no hype máximo!"
             ]
         },
         {
@@ -22,8 +23,8 @@
             "text": "Resultados assim são totalmente sem<n>\ngraça... Tenho que me esforçar mais!",
             "choice_data_list": [
                 "Vamos ir com calma.",
-                "Na verdade, vamos, hã... botar pra\nferver e ficar no hype máximo!",
-                "Na verdade, vamos, hã... botar pra\nferver e ficar no hype máximo!"
+                "Na verdade, vamos, hã... botar\npra ferver e ficar no hype máximo!",
+                "Na verdade, vamos, hã... botar\npra ferver e ficar no hype máximo!"
             ]
         },
         {
@@ -40,7 +41,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Então hoje vai ser dia de<n>recuperação!\nVou me trocar e depois<n>comer alguma\ncoisa num bistrô bem<n>badalado."
+            "text": "Então hoje vai ser dia de recuperação!<n>\nVou me trocar e depois comer alguma<n>\ncoisa num bistrô bem badalado."
         },
         {
             "name": "Maruzensky",
@@ -58,13 +59,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "A mudança de cenário nos ajuda\na<n>nos recompor, e voltamos nosso\nfoco<n>para a próxima corrida."
+            "text": "A mudança de cenário nos ajuda\na nos<n>recompor, e voltamos nosso\nfoco para a<n>próxima corrida."
         },
         {
             "name": "Maruzensky",
             "text": "...O quê?",
             "choice_data_list": [
-                "Sabe, vamos virar o jogo\ne surpreender todo mundo!"
+                "Sabe, vamos virar o jogo e\nsurpreender todo mundo!"
             ]
         },
         {
@@ -73,7 +74,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "É como aquele personagem disse no<n>filme\nfavorito da minha mãe,<n><i>Treinador em Brasa!</i>"
+            "text": "É como aquele personagem disse no<n>filme\nfavorito da minha mãe, <i>Treinador<n>em Brasa!</i>"
         },
         {
             "name": "Maruzensky",
@@ -81,11 +82,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Certo! Vamos começar o treino\nassim<n>que voltarmos! Vamos\nperseguir<n>aquele pôr do sol!"
+            "text": "Certo! Vamos começar o treino assim<n>que\nvoltarmos! Vamos perseguir aquele<n>pôr do sol!"
         },
         {
             "name": "Monólogo",
-            "text": "Trabalhamos duro, prometendo<n>celebrar com\nsmoothies de laranja<n>quando vencermos."
+            "text": "Trabalhamos duro, prometendo celebrar<n>com\nsmoothies de laranja quando<n>vencermos."
         }
     ]
 }

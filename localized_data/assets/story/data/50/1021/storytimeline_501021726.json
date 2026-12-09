@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, enquanto estou\npasseando<n>com Tamamo Cross..."
+            "text": "Um dia, enquanto estou\npasseando com<n>Tamamo Cross..."
         },
         {
             "name": "Tamamo Cross",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tamamo Cross aponta para uma<n>máquina\nde garra cheia de pelúcias<n>de Umamusume.",
+            "text": "Tamamo Cross aponta para uma<n>máquina\nde garra cheia de pelúcias de<n>Umamusume.",
             "choice_data_list": [
                 "Você quer uma?",
                 "Você quer uma?"
@@ -18,11 +19,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Quero. Os pirralhos lá de casa<n>disseram\nque isso aí tá super na<n>moda na escola."
+            "text": "Quero. Os pirralhos lá de casa disseram<n>\nque isso aí tá super na moda na escola."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Mas... quantas tentativas será que<n>vai\nlevar pra pegar uma? Se eu<n>conseguir\nde primeira, são só cem<n>ienes.",
+            "text": "Mas... quantas tentativas será que vai<n>\nlevar pra pegar uma? Se eu conseguir\nde<n>primeira, são só cem ienes.",
             "choice_data_list": [
                 "Mas se eu acabar ficando viciado nisso..."
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Pera, por que eu tô zicando tudo?!<n>Tenho que\nentrar nessa acreditando<n>que vou ganhar!",
+            "text": "Pera, por que eu tô zicando tudo?!<n>Tenho\nque entrar nessa acreditando que<n>vou ganhar!",
             "choice_data_list": [
                 "Não procure mais, porque eu tenho\nexatamente o que você precisa.",
                 "Não procure mais, porque eu tenho\nexatamente o que você precisa."
@@ -41,7 +42,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ah, é? Tá falando como se tivesse<n>um\nplano especial aí. Anda,<n>desembucha.",
+            "text": "Ah, é? Tá falando como se tivesse um<n>\nplano especial aí. Anda, desembucha.",
             "choice_data_list": [
                 "Eu vou jogar a máquina pra você!",
                 "Eu vou jogar a máquina pra você!"
@@ -53,7 +54,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto Tamamo Cross ainda está<n>\ndesnorteada, eu coloco uma moeda<n>na máquina."
+            "text": "Enquanto Tamamo Cross ainda está<n>\ndesnorteada, eu coloco uma moeda na<n>máquina."
         },
         {
             "name": "Tamamo Cross",

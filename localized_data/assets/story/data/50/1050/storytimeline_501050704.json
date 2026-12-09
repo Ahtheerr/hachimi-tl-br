@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -9,11 +10,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois daquele dia que passamos<n>\njuntos, Narita Taishin e eu<n>começamos\na batalhar regularmente<n>no RDLI."
+            "text": "Depois daquele dia que passamos<n>\njuntos, Narita Taishin e eu começamos\na<n>batalhar regularmente no RDLI."
         },
         {
             "name": "Narita Taishin",
-            "text": "Tô ficando entediada de vencer você<n>\ntodas as vezes. Chegou a um ponto<n>\nem que acho que estou meio que<n>\nperdendo o interesse nesse jogo...",
+            "text": "Tô ficando entediada de vencer você<n>\ntodas as vezes. Chegou a um ponto\nem<n>que acho que estou meio que\nperdendo<n>o interesse nesse jogo...",
             "choice_data_list": [
                 "Tudo bem, esta será nossa última\npartida, mas não vou perder!"
             ]
@@ -28,7 +29,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tenho um motivo para estar tão<n>\nconfiante: encontrei uma das amigas<n>\npróximas dela para pedir conselhos<n>\nsobre como vencer. E essa pessoa<n>foi...",
+            "text": "Tenho um motivo para estar tão<n>\nconfiante: encontrei uma das amigas<n>\npróximas dela para pedir conselhos<n>\nsobre como vencer. E essa pessoa foi...",
             "choice_data_list": [
                 "Winning Ticket.",
                 "Biwa Hayahide.",
@@ -48,22 +49,22 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Isso mesmo! O segredo para<n>\nqualquer coisa é ter a atitude certa!"
+            "text": "Isso mesmo! O segredo para\nqualquer<n>coisa é ter a atitude certa!"
         },
         {
             "name": "Winning Ticket",
-            "text": "Taishin não é exatamente a\npessoa<n>mais aberta do mundo,\no que pode<n>ser complicado..."
+            "text": "Taishin não é exatamente a pessoa mais<n>aberta\ndo mundo, o que pode ser<n>complicado..."
         },
         {
             "name": "Winning Ticket",
-            "text": "Mas ela também não é uma pessoa<n>\nruim! Então, tudo o que você\nprecisa<n>fazer é ter persistência!",
+            "text": "Mas ela também não é uma pessoa ruim!<n>Então,\ntudo o que você precisa fazer é<n>ter persistência!",
             "choice_data_list": [
                 "Oookay..."
             ]
         },
         {
             "name": "Winning Ticket",
-            "text": "Mas nossa, fico tão feliz que\nTaishin<n>tenha você como treinador!\nVocê se<n>importa tanto com ela!"
+            "text": "Mas nossa, fico tão feliz que Taishin<n>tenha você\ncomo treinador! Você se<n>importa tanto com ela!"
         },
         {
             "name": "Winning Ticket",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Sei que talvez esteja pedindo<n>demais,\nmas, por favor, cuide bem<n>dela!"
+            "text": "Sei que talvez esteja pedindo demais,<n>\nmas, por favor, cuide bem dela!"
         },
         {
             "name": "Winning Ticket",
@@ -79,7 +80,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pensando bem, nós nem<n>conversamos\nmuito sobre o jogo em<n>si. O importante é...",
+            "text": "Pensando bem, nós nem conversamos<n>\nmuito sobre o jogo em si. O importante<n>é...",
             "choice_data_list": [
                 "(Tenho que me esforçar!)"
             ]
@@ -90,7 +91,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E o resultado final da\nnossa batalha<n>acirrada é..."
+            "text": "E o resultado final da nossa batalha<n>acirrada é..."
         },
         {
             "name": "Monólogo",
@@ -102,11 +103,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Meu último jogo contra Narita\nTaishin<n>é uma derrota esmagadora."
+            "text": "Meu último jogo contra Narita\nTaishin é<n>uma derrota esmagadora."
         },
         {
             "name": "Narita Taishin",
-            "text": "Parecia que você tinha alguma<n>\nestratégia, mas ainda assim perdeu...<n>\nO que tava tentando fazer, afinal?",
+            "text": "Parecia que você tinha alguma<n>\nestratégia, mas ainda assim perdeu...\nO<n>que tava tentando fazer, afinal?",
             "choice_data_list": [
                 "Eu estava me esforçando muito!"
             ]
@@ -143,7 +144,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Espero que ela vá embora furiosa<n>depois\nde ficar ainda mais irritada,<n>mas, em vez\ndisso, ela fica parada,<n>olhando para mim."
+            "text": "Espero que ela vá embora furiosa depois<n>\nde ficar ainda mais irritada, mas, em vez<n>\ndisso, ela fica parada, olhando para<n>mim."
         },
         {
             "name": "Narita Taishin",
@@ -151,15 +152,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que ela está esperando\npor<n>mim para irmos embora juntos.<n>\nNunca me senti tão próximo de Narita<n>\nTaishin quanto naquele momento."
+            "text": "Percebo que ela está esperando\npor mim<n>para irmos embora juntos.\nNunca me<n>senti tão próximo de Narita\nTaishin<n>quanto naquele momento."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Ah, então você joga com a Taishin.<n>\nAgora tudo faz sentido. Eu bem<n>\nestava me perguntando por que\nela<n>andava com um humor tão..."
+            "text": "Ah, então você joga com a Taishin.<n>Agora tudo\nfaz sentido. Eu bem estava<n>me perguntando\npor que ela andava<n>com um humor tão..."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Opa, não ligue para mim. Desculpe,<n>\nadoraria dar dicas de como\nvencê-la,<n>mas, infelizmente, jogos\nnão são<n>minha especialidade.",
+            "text": "Opa, não ligue para mim. Desculpe,<n>adoraria\ndar dicas de como vencê-la,<n>mas, infelizmente,\njogos não são minha<n>especialidade.",
             "choice_data_list": [
                 "Oh...",
                 "Oh..."
@@ -174,15 +175,15 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Hehe. Nada impede você de usar<n>alguns\ntruques fora do jogo para<n>conseguir vencer."
+            "text": "Hehe. Nada impede você de usar alguns<n>\ntruques fora do jogo para conseguir<n>vencer."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Mesmo assim, não será tão fácil<n>\nquanto estou fazendo parecer.\nIsto<n>fica entre nós, mas a Taishin..."
+            "text": "Mesmo assim, não será tão fácil\nquanto<n>estou fazendo parecer.\nIsto fica entre<n>nós, mas a Taishin..."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de se recusar teimosamente<n>a\nperder em várias batalhas,<n>chegamos à\nmorte súbita. Finalmente<n>posso colocar\nem prática a dica de<n>Biwa Hayahide."
+            "text": "Depois de se recusar teimosamente a<n>\nperder em várias batalhas, chegamos à<n>\nmorte súbita. Finalmente posso colocar<n>\nem prática a dica de Biwa Hayahide."
         },
         {
             "name": "Narita Taishin",
@@ -220,7 +221,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela murmura incrédula,<n>aparentemente\nmuito chocada com a<n>derrota.",
+            "text": "Ela murmura incrédula, aparentemente<n>\nmuito chocada com a derrota.",
             "choice_data_list": [
                 "Obrigado por jogar comigo uma última vez."
             ]
@@ -244,7 +245,7 @@
             "name": "Narita Taishin",
             "text": "Eu quero uma revanche!",
             "choice_data_list": [
-                "Mas você disse que\naquela seria a última vez..."
+                "Mas você disse que aquela seria a última vez..."
             ]
         },
         {
@@ -260,11 +261,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não foi exatamente assim que<n>imaginei que\nas coisas aconteceriam,<n>mas sinto que estou\num pouco mais<n>próximo de Narita Taishin."
+            "text": "Não foi exatamente assim que imaginei<n>que\nas coisas aconteceriam, mas sinto<n>que estou\num pouco mais próximo de<n>Narita Taishin."
         },
         {
             "name": "Narita Taishin",
-            "text": "Não vou deixar o placar terminar<n>assim!\nChega de pegar leve — você<n>já era!"
+            "text": "Não vou deixar o placar terminar assim!<n>\nChega de pegar leve — você já era!"
         },
         {
             "name": "Monólogo",
@@ -272,11 +273,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Ah, nossa! Então você está\ntentando<n>entretê-la com um\ntempinho divertido<n>de brincadeiras?"
+            "text": "Ah, nossa! Então você está tentando<n>entretê-la\ncom um tempinho divertido<n>de brincadeiras?"
         },
         {
             "name": "Super Creek",
-            "text": "Que treinador gentil você é! Sim, você<n>é!",
+            "text": "Que treinador gentil você é! Sim, você é!",
             "choice_data_list": [
                 "Hã, Eu...",
                 "Hã, Eu..."
@@ -284,18 +285,18 @@
         },
         {
             "name": "Super Creek",
-            "text": "Ah, a Taishin pode ser só um<n>\npouquinho — e quero dizer só um<n>\n<i>tiquinho</i> — difícil de lidar, mas é\nisso<n>que a torna tão encantadora!",
+            "text": "Ah, a Taishin pode ser só um pouquinho<n>— e\nquero dizer só um <i>tiquinho</i> — difícil<n>de lidar,\nmas é isso que a torna tão<n>encantadora!",
             "choice_data_list": [
                 "Você tem razão, mas não era\nsobre isso que eu queria falar..."
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Ah! Onde estão meus modos? Espere<n>aqui\nmesmo, vou preparar um chá<n>para nós."
+            "text": "Ah! Onde estão meus modos? Espere<n>aqui\nmesmo, vou preparar um chá para<n>nós."
         },
         {
             "name": "Super Creek",
-            "text": "Afinal, raramente tenho a<n>oportunidade\nde conversar com<n>alguém\nsobre a nossa pequena<n>Taishin.",
+            "text": "Afinal, raramente tenho a\noportunidade<n>de conversar com\nalguém sobre a nossa<n>pequena Taishin.",
             "choice_data_list": [
                 "Você realmente não precisa...",
                 "Você realmente não precisa..."
@@ -311,7 +312,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Agora que penso nisso, não aprendi<n>\nabsolutamente nada com a Super<n>Creek!"
+            "text": "Agora que penso nisso, não aprendi<n>\nabsolutamente nada com a Super Creek!"
         },
         {
             "name": "Narita Taishin",
@@ -331,7 +332,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Narita Taishin está arrasando, e não<n>consigo\npensar em nenhuma maneira<n>de contra-atacar.\nEstou lutando pela<n>minha vida!"
+            "text": "Narita Taishin está arrasando, e não<n>\nconsigo pensar em nenhuma maneira de<n>\ncontra-atacar. Estou lutando pela minha<n>vida!"
         },
         {
             "name": "Narita Taishin",
@@ -339,7 +340,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Quando penso que estou prestes a<n>\nperder, uma mensagem aparece na<n>tela."
+            "text": "Quando penso que estou prestes a<n>\nperder, uma mensagem aparece na tela."
         },
         {
             "name": "Narita Taishin",
@@ -347,14 +348,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "O tempo se esgota, e a\npartida<n>termina empatada.",
+            "text": "O tempo se esgota, e a\npartida termina<n>empatada.",
             "choice_data_list": [
                 "Por que não me derrotou?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Normalmente, ela só pensa em partir<n>para o\nataque, mas, desta vez,<n>passou a maior parte\ndo tempo<n>observando e quase não atacou."
+            "text": "Normalmente, ela só pensa em partir<n>para o\nataque, mas, desta vez, passou a<n>maior parte\ndo tempo observando e<n>quase não atacou."
         },
         {
             "name": "Narita Taishin",
@@ -365,11 +366,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Você parecia tão confiante, então<n>queria ver\nque tipo de estratégia<n>estava preparando."
+            "text": "Você parecia tão confiante, então<n>queria ver\nque tipo de estratégia estava<n>preparando."
         },
         {
             "name": "Monólogo",
-            "text": "O fato de ela ter segurado as forças<n>\nde propósito para me dar uma\nchance<n>de vencer me comove muito.\nSem<n>perceber, acabo soltando...",
+            "text": "O fato de ela ter segurado as forças de<n>\npropósito para me dar uma chance de<n>vencer me\ncomove muito. Sem perceber,<n>acabo soltando...",
             "choice_data_list": [
                 "Você é uma garotinha tão gentil.",
                 "Você é uma garotinha tão gentil."
@@ -388,7 +389,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Me preparo para uma enxurrada de<n>\ninsultos furiosos... mas eles nunca<n>vêm."
+            "text": "Me preparo para uma enxurrada de<n>\ninsultos furiosos... mas eles nunca vêm."
         },
         {
             "name": "Narita Taishin",
@@ -399,15 +400,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "As palavras dela são duras, mas ela<n>\nnão parece irritada. Normalmente,\nela<n>odeia ser tratada como criança..."
+            "text": "As palavras dela são duras, mas ela\nnão<n>parece irritada. Normalmente,\nela odeia<n>ser tratada como criança..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Olha, se você não conseguiu\ncolocar<n>sua estratégia em\nprática, podemos<n>jogar de novo."
+            "text": "Olha, se você não conseguiu colocar sua<n>\nestratégia em prática, podemos jogar de<n>novo."
         },
         {
             "name": "Monólogo",
-            "text": "Por algum motivo, ela está sendo<n>\nmuito mais gentil do que de costume."
+            "text": "Por algum motivo, ela está sendo\nmuito<n>mais gentil do que de costume."
         }
     ]
 }

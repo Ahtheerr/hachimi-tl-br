@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Super Creek",
-            "text": "Eu... Eu não consigo\nacreditar... Eu<n>venci o Derby..."
+            "text": "Eu... Eu não consigo\nacreditar... Eu venci<n>o Derby..."
         },
         {
             "name": "Super Creek",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Super Creek",
-            "text": "Você poderia beliscar minhas<n>bochechas\nsó para termos certeza<n>absoluta?",
+            "text": "Você poderia beliscar minhas bochechas<n>\nsó para termos certeza absoluta?",
             "choice_data_list": [
                 "Não nos faça passar vergonha!"
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Ah, é mesmo. Todos os nossos\nfãs<n>estão assistindo agora."
+            "text": "Ah, é mesmo. Todos os nossos\nfãs estão<n>assistindo agora."
         },
         {
             "name": "Super Creek",
-            "text": "Mas falando sério, como você<n>\nconseguiu fazer isso acontecer? Eu<n>\nnão estava em condições de vencer.",
+            "text": "Mas falando sério, como você\nconseguiu<n>fazer isso acontecer? Eu\nnão estava em<n>condições de vencer.",
             "choice_data_list": [
                 "Eu só me esforcei o máximo que pude."
             ]
@@ -32,11 +33,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Sabe, talvez você seja ainda\nmais<n>incrível do que eu imaginava."
+            "text": "Sabe, talvez você seja ainda mais<n>\nincrível do que eu imaginava."
         },
         {
             "name": "Super Creek",
-            "text": "Hoje você foi muito além de ser<n>\napenas um “bom Treinador”.",
+            "text": "Hoje você foi muito além de ser\napenas<n>um “bom Treinador”.",
             "choice_data_list": [
                 "Então eu não sou mais um “bom Treinador”?"
             ]
@@ -47,14 +48,14 @@
         },
         {
             "name": "Super Creek",
-            "text": "Posso elogiar você com o melhor<n>\nelogio que consigo imaginar?",
+            "text": "Posso elogiar você com o melhor\nelogio<n>que consigo imaginar?",
             "choice_data_list": [
                 "Por favor."
             ]
         },
         {
             "name": "Super Creek",
-            "text": "Certo! Lá vou eu! Todos os fãs\nque<n>estão assistindo, digam\ncomigo!<n>Prontos? Um, dois, três..."
+            "text": "Certo! Lá vou eu! Todos os fãs\nque estão<n>assistindo, digam\ncomigo! Prontos? Um,<n>dois, três..."
         },
         {
             "name": "Super Creek",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parabéns pela sua vitória\nmilagrosa<n>no Derby, Super Creek!"
+            "text": "Parabéns pela sua vitória\nmilagrosa no<n>Derby, Super Creek!"
         }
     ]
 }

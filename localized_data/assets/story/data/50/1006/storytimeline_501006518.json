@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Oguri Cap não parece estar se<n>\nsentindo muito bem. Ela tá meio<n>pálida.",
+            "text": "Oguri Cap não parece estar se sentindo<n>\nmuito bem. Ela tá meio pálida.",
             "choice_data_list": [
                 "Você tá bem?",
                 "Você tá bem?"
@@ -22,11 +23,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "A multidão apertada e o ar\nabafado<n>me fizeram passar mal..."
+            "text": "A multidão apertada e o ar\nabafado me<n>fizeram passar mal..."
         },
         {
             "name": "Monólogo",
-            "text": "Ela tá bem abatida hoje. Parece que<n>\no estresse realmente pesou pra ela."
+            "text": "Ela tá bem abatida hoje. Parece que\no<n>estresse realmente pesou pra ela."
         }
     ]
 }

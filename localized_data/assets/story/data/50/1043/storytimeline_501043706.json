@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "I'm at the movie theater with\nShinko<n>Windy when she stops\nin front of one<n>of the posters."
+            "text": "I'm at the movie theater with Shinko<n>Windy\nwhen she stops in front of one of<n>the posters."
         },
         {
             "name": "Shinko Windy",
-            "text": "Ooh! Check this out! The main<n>character\nof this animated movie is a<n>wolf!",
+            "text": "Ooh! Check this out! The main character<n>\nof this animated movie is a wolf!",
             "choice_data_list": [
                 "Are you interested?",
                 "Are you interested?"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Wolves are super cool! They've\ngot<n>shiny fangs, and they'll bite\nanyone<n>who messes with 'em."
+            "text": "Wolves are super cool! They've got shiny<n>fangs,\nand they'll bite anyone who<n>messes with 'em."
         },
         {
             "name": "Shinko Windy",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "So I'm always lookin' forward\nto<n>seein' what kinda evil deeds\nthey're<n>gonna pull off! Ya get me?",
+            "text": "So I'm always lookin' forward\nto seein'<n>what kinda evil deeds\nthey're gonna pull<n>off! Ya get me?",
             "choice_data_list": [
                 "So you like them because they're villains.",
                 "So you like them because they're villains."
@@ -30,19 +31,19 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "I'll have you know they're <i>global</i><n>\nvillains—they've got the whole\nworld<n>shakin' in their boots!"
+            "text": "I'll have you know they're <i>global</i><n>villains—they've\ngot the whole world<n>shakin' in their boots!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Heh heh, I bet everyone who<n>\nwatches this movie will be shiverin'<n>\nin their seats the whole time!"
+            "text": "Heh heh, I bet everyone who watches<n>this movie\nwill be shiverin' in their seats<n>the whole time!"
         },
         {
             "name": "Shinko Windy",
-            "text": "C'mon! We're watchin'\nthis<n>together! Wahahaaa!"
+            "text": "C'mon! We're watchin' this together!<n>Wahahaaa!"
         },
         {
             "name": "Shinko Windy",
-            "text": "What the heck did we just watch?!<n>\nWhy was the wolf a good guy?!",
+            "text": "What the heck did we just watch?!\nWhy<n>was the wolf a good guy?!",
             "choice_data_list": [
                 "<i>Sniffle...</i> What a heartwarming movie.",
                 "<i>Sniffle...</i> What a heartwarming movie."
@@ -50,42 +51,42 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Whatcha leakin' tears all over the<n>place\nfor?! Wolves are supposed to<n>be big <i>and</i> bad!"
+            "text": "Whatcha leakin' tears all over the place<n>for?!\nWolves are supposed to be big <i>and</i><n>bad!"
         },
         {
             "name": "Monologue",
-            "text": "How could I possibly feel scared?\nIt<n>was a beautiful movie about a<n>\nkindhearted wolf living peacefully<n>\nwith a group of herbivores."
+            "text": "How could I possibly feel scared? It was<n>a\nbeautiful movie about a kindhearted<n>wolf\nliving peacefully with a group of<n>herbivores."
         },
         {
             "name": "Shinko Windy",
-            "text": "Grrr! A wolf has to have\nmore<n>villainous charisma!",
+            "text": "Grrr! A wolf has to have\nmore villainous<n>charisma!",
             "choice_data_list": [
                 "Surely there are good wolves out there too."
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Shut it! It's a million light-years\ntoo<n>early for a lowly lackey to talk\nabout<n>wolves like you know 'em!"
+            "text": "Shut it! It's a million light-years\ntoo early<n>for a lowly lackey to talk\nabout wolves<n>like you know 'em!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Forget it! I'm gonna find someone<n>who gets\nit! I <i>know</i> that I'm not<n>wrong about this!"
+            "text": "Forget it! I'm gonna find someone who<n>gets\nit! I <i>know</i> that I'm not wrong about<n>this!"
         },
         {
             "name": "Shinko Windy",
-            "text": "...And that's what happened.\nI'm<n>right, aren't I? Wolves\nare supposed<n>to be fearsome!"
+            "text": "...And that's what happened. I'm right,<n>aren't\nI? Wolves are supposed to be<n>fearsome!"
         },
         {
             "name": "Narita Brian",
-            "text": "I don't really care. Why are\nyou<n>asking me about wolves?"
+            "text": "I don't really care. Why are\nyou asking<n>me about wolves?"
         },
         {
             "name": "Shinko Windy",
-            "text": "'Cause Pearl said you're a real lone<n>wolf!"
+            "text": "'Cause Pearl said you're a real lone wolf!"
         },
         {
             "name": "Shinko Windy",
-            "text": "And you're always chompin' on<n>\nsome kinda meat! So you gotta\nknow<n>how wolves oughta be!"
+            "text": "And you're always chompin' on some<n>kinda\nmeat! So you gotta know how<n>wolves oughta be!"
         },
         {
             "name": "Narita Brian",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "I can't say much about wolves, but<n>\nthey probably don't go around<n>thinking\nof themselves as heroes or<n>villains."
+            "text": "I can't say much about wolves, but they<n>\nprobably don't go around thinking\nof<n>themselves as heroes or villains."
         },
         {
             "name": "Narita Brian",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Narita Brian",
-            "text": "Were there any scenes\nlike that in the<n>movie?",
+            "text": "Were there any scenes like that in the<n>movie?",
             "choice_data_list": [
                 "The wolf did fight to protect his friends."
             ]
@@ -124,15 +125,15 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "He bared his fangs at a beast waaay<n>\nbigger than him and went \"Grrrr!\"\nTalk<n>about chills! ...But I think I get\nit now—a<n>wolf's gotta be brave!"
+            "text": "He bared his fangs at a beast waaay<n>bigger than\nhim and went \"Grrrr!\" Talk<n>about chills! ...But\nI think I get it now—a<n>wolf's gotta be brave!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Y'know, I see potential in you. Let's<n>\nchat about wolves again sometime."
+            "text": "Y'know, I see potential in you. Let's\nchat<n>about wolves again sometime."
         },
         {
             "name": "Narita Brian",
-            "text": "I'll pass. Geez, Trainer, you sure<n>\npicked an oddball to team up with.",
+            "text": "I'll pass. Geez, Trainer, you sure\npicked<n>an oddball to team up with.",
             "choice_data_list": [
                 "It never gets boring, that's for sure.",
                 "Who knew she was this into wolves?"
@@ -148,7 +149,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "That's 'cause ya lack wolf<n>knowledge! The\nthree of us have<n>some wolf studyin' to do."
+            "text": "That's 'cause ya lack wolf knowledge!<n>The\nthree of us have some wolf studyin'<n>to do."
         },
         {
             "name": "Narita Brian",

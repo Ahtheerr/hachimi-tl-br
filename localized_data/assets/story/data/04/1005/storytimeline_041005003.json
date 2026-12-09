@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,38 +11,38 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "<i>Suspiro...</i> Desculpe te parar assim,<n>mas estou à procura de alguém."
+            "text": "<i>Suspiro...</i> Desculpe te parar assim, mas<n>estou à procura de alguém."
         },
         {
             "name": "Monólogo",
-            "text": "Fuji Kiseki me informa que não<n>consegue encontrar uma das<n>estudantes sob seus cuidados.<n>Infelizmente, não faço ideia de onde<n>procurar...",
+            "text": "Fuji Kiseki me informa que não<n>consegue encontrar uma das estudantes<n>\nsob seus cuidados. Infelizmente, não<n>faço ideia de onde procurar...",
             "choice_data_list": [
                 "Desculpe. Não a vi."
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Entendo... Bem, obrigada de qualquer<n>forma. Se você por acaso a encontrar,<n>poderia dizer para ela entrar em<n>contato comigo imediatamente?"
+            "text": "Entendo... Bem, obrigada de qualquer<n>forma. Se\nvocê por acaso a encontrar,<n>poderia dizer para\nela entrar em contato<n>comigo imediatamente?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não precisa dizer como—todo membro<n>do dormitório Ritto conhece meus<n>contatos. Obrigada novamente! Agora,<n>preciso ir."
+            "text": "Não precisa dizer como—todo membro<n>do dormitório Ritto\nconhece meus<n>contatos. Obrigada novamente! Agora,<n>preciso ir."
         },
         {
             "name": "Umamusume Junior A",
-            "text": "Ei, não era a Fuji? Me pergunto por<n>que ela estava com tanta pressa."
+            "text": "Ei, não era a Fuji? Me pergunto por que<n>ela estava com tanta pressa."
         },
         {
             "name": "Umamusume Junior B",
-            "text": "Aparentemente, uma estudante do<n>Ritto não foi vista o dia todo. Ouvi<n>dizer que ela pode ter fugido<n>escondida da escola."
+            "text": "Aparentemente, uma estudante do Ritto<n>não foi vista o dia\ntodo. Ouvi dizer que<n>ela pode ter fugido escondida da<n>escola."
         },
         {
             "name": "Estudante Júnior A",
-            "text": "Ah, bem, isso não é tão raro assim,<n>né... Espera, então a Fuji tá<n>procurando desde de manhã?! As<n>seletivas são amanhã!"
+            "text": "Ah, bem, isso não é tão raro assim, né...<n>Espera, então a Fuji\ntá procurando<n>desde de manhã?! As seletivas são<n>amanhã!"
         },
         {
             "name": "Estudante Júnior B",
-            "text": "Pois é, né? Será que ela vai conseguir<n>treinar...? Mas é dela que estamos<n>falando. Tenho certeza que vai ficar<n>tudo bem.",
+            "text": "Pois é, né? Será que ela vai conseguir<n>treinar...? Mas é dela\nque estamos<n>falando. Tenho certeza que vai ficar<n>tudo bem.",
             "choice_data_list": [
                 "(Eu tenho que ajudar a procurar!)",
                 "(Eu tenho que ajudar a procurar!)"
@@ -49,15 +50,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por mais que eu tente encontrar uma<n>estudante que combine com a<n>descrição que a Fuji me deu, minha<n>busca termina em fracasso."
+            "text": "Por mais que eu tente encontrar uma<n>estudante que combine com\na descrição<n>que a Fuji me deu, minha busca termina<n>em fracasso."
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto isso, já ficou escuro lá<n>fora."
+            "text": "Enquanto isso, já ficou escuro lá fora."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Treinador?! O que diabos você está<n>fazendo aqui? E você está<n>encharcado de suor...",
+            "text": "Treinador?! O que diabos você está<n>fazendo\naqui? E você está encharcado<n>de suor...",
             "choice_data_list": [
                 "Eu queria ajudar na busca."
             ]
@@ -68,7 +69,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Temo dizer que este parque é o único<n>lugar que ainda não foi verificado—"
+            "text": "Temo dizer que este parque é o único<n>\nlugar que ainda não foi verificado—"
         },
         {
             "name": "Umamusume Junior C",
@@ -80,23 +81,23 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Boa noite, minha querida poneizinha.<n>O que você poderia estar fazendo em<n>um lugar tão solitário?"
+            "text": "Boa noite, minha querida poneizinha. O<n>que você\npoderia estar fazendo em um<n>lugar tão solitário?"
         },
         {
             "name": "Umamusume Junior C",
-            "text": "Hã? F-Fuji?! Mas, por que você está<n>aqui?! Você deveria estar se<n>preparando para sua corrida amanhã,<n>não se preocupando comigo!"
+            "text": "Hã? F-Fuji?! Mas, por que você está<n>aqui?! Você deveria estar se\npreparando<n>para sua corrida amanhã, não se<n>preocupando comigo!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não preciso me preocupar com você?<n>Por que você diria uma coisa dessas?<n>Quer dizer, você é uma das minhas<n>amigas mais queridas na Academia<n>Tracen."
+            "text": "Não preciso me preocupar com você?<n>Por que você\ndiria uma coisa dessas?<n>Quer dizer, você é uma das\nminhas<n>amigas mais queridas na Academia<n>Tracen."
         },
         {
             "name": "Estudante Júnior C",
-            "text": "Não pode ser! Eu... Eu não sirvo para<n>ninguém aqui. Não sou mais<n>adequada para esta escola."
+            "text": "Não pode ser! Eu... Eu não sirvo para<n>ninguém\naqui. Não sou mais adequada<n>para esta escola."
         },
         {
             "name": "Estudante Júnior C",
-            "text": "O treino é difícil demais pra mim. Eu<n>só quero ver minha família... Toda<n>minha motivação para correr<n>desapareceu como uma baforada de<n>fumaça!"
+            "text": "O treino é difícil demais pra mim. Eu só<n>quero ver\nminha família... Toda minha<n>motivação para correr\ndesapareceu<n>como uma baforada de fumaça!"
         },
         {
             "name": "Fuji Kiseki",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Você não quer tentar recuperar essa<n>sensação? Ou prefere jogar tudo<n>isso fora e ir para casa?"
+            "text": "Você não quer tentar recuperar essa<n>sensação?\nOu prefere jogar tudo isso<n>fora e ir para casa?"
         },
         {
             "name": "Estudante Júnior C",
@@ -112,7 +113,7 @@
         },
         {
             "name": "Umamusume Júnior C",
-            "text": "Quer dizer, eu gostaria de recuperar a<n>sensação, <i>se eu conseguir</i>... Correr<n>em corridas de verdade sempre foi<n>meu sonho, mas—"
+            "text": "Quer dizer, eu gostaria de recuperar a<n>sensação, <i>se eu conseguir</i>...\nCorrer em<n>corridas de verdade sempre foi meu<n>sonho, mas—"
         },
         {
             "name": "Fuji Kiseki",
@@ -120,7 +121,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Observe-me—vou fazer você se<n>lembrar da sua motivação. Toda ela.<n>Nas seletivas amanhã, vou te mostrar<n>um verdadeiro milagre!"
+            "text": "Observe-me—vou fazer você se lembrar<n>da sua motivação. Toda\nela. Nas<n>seletivas amanhã, vou te mostrar um<n>verdadeiro milagre!"
         },
         {
             "name": "Estudante Júnior C",
@@ -132,15 +133,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Através de uma promessa<n>inspiradora de um milagre, Fuji Kiseki<n>consegue trazer a estudante em<n>segurança para casa."
+            "text": "Através de uma promessa inspiradora de<n>um milagre, Fuji\nKiseki consegue trazer<n>a estudante em segurança para casa."
         },
         {
             "name": "Hishi Amazon",
-            "text": "Nossa... Tô com os nervos à flor da<n>pele, Fuji. Achei que tínhamos te<n>perdido também."
+            "text": "Nossa... Tô com os nervos à flor da pele,<n>\nFuji. Achei que tínhamos te perdido<n>também."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hahaha! Me perdoe! Mas te<n>agradeço, Hishiama, por ter ficado de<n>olho em tudo enquanto eu estava<n>fora."
+            "text": "Hahaha! Me perdoe! Mas te agradeço,<n>Hishiama, por\nter ficado de olho em<n>tudo enquanto eu estava fora."
         },
         {
             "name": "Fuji Kiseki",
@@ -151,11 +152,11 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Vamos, já tá quase na hora de<n>apagar as luzes. Vão pra cama logo.<n>Você tem aquela corrida amanhã."
+            "text": "Vamos, já tá quase na hora de apagar as<n>luzes. Vão\npra cama logo. Você tem<n>aquela corrida amanhã."
         },
         {
             "name": "Hishi Amazon",
-            "text": "Você perdeu um dia inteiro de treino,<n>mas eu não suaria isso. Levaria mais<n>que um dia pra te deixar fora de<n>forma. Só concentre-se em<n>descansar."
+            "text": "Você perdeu um dia inteiro de treino,<n>mas eu não\nsuaria isso. Levaria mais que<n>um dia pra te deixar\nfora de forma. Só<n>concentre-se em descansar."
         },
         {
             "name": "Fuji Kiseki",
@@ -163,7 +164,7 @@
         },
         {
             "name": "Hishi Amazon",
-            "text": "Não vá ter nenhuma ideia engraçada<n>ou algo assim, tá? Boa noite."
+            "text": "Não vá ter nenhuma ideia engraçada ou<n>algo assim, tá? Boa noite."
         },
         {
             "name": "Fuji Kiseki",
@@ -171,61 +172,61 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu me despeço das duas e volto para<n>meu quarto, mas não consigo parar<n>de me preocupar com o jeito que a<n>Fuji estava agindo..."
+            "text": "Eu me despeço das duas e volto para<n>meu quarto, mas não consigo\nparar de<n>me preocupar com o jeito que a Fuji<n>estava agindo..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Pois eu sou Fuji Kiseki—a entertainer<n>que traz alegria para todos! Pelo<n>menos, esse é o ideal que desejo me<n>tornar."
+            "text": "Pois eu sou Fuji Kiseki—a entertainer<n>que traz alegria para\ntodos! Pelo menos,<n>esse é o ideal que desejo me tornar."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Vou fazer uma performance<n>milagrosa que fará todo mundo sorrir!"
+            "text": "Vou fazer uma performance milagrosa<n>que fará todo mundo sorrir!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Pois eu... sou o milagre da grama,<n>Fuji Kiseki!"
+            "text": "Pois eu... sou o milagre da grama, Fuji<n>Kiseki!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Observe-me—vou fazer você se<n>lembrar da sua motivação. Toda ela.<n>Nas seletivas amanhã, vou te mostrar<n>um verdadeiro milagre!"
+            "text": "Observe-me—vou fazer você se lembrar<n>da sua motivação. Toda\nela. Nas<n>seletivas amanhã, vou te mostrar um<n>verdadeiro milagre!"
         },
         {
             "name": "Monólogo",
-            "text": "Ela quer tanto entreter e empolgar as<n>pessoas. Espero que ela esteja<n>calma em relação a isso...",
+            "text": "Ela quer tanto entreter e empolgar as<n>pessoas.\nEspero que ela esteja calma em<n>relação a isso...",
             "choice_data_list": [
                 "(Mas tenho um mau pressentimento.)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Incapaz de me livrar da minha<n>estranha intuição, eu vou me certificar<n>de que a Fuji está descansando."
+            "text": "Incapaz de me livrar da minha estranha<n>intuição, eu\nvou me certificar de que a<n>Fuji está descansando."
         },
         {
             "name": "Hishi Amazon",
-            "text": "Que idiota! Ela parecia calma<n>demais—eu sabia que ela faria alguma<n>besteira dessas!"
+            "text": "Que idiota! Ela parecia calma<n>demais—eu\nsabia que ela faria alguma<n>besteira dessas!"
         },
         {
             "name": "Hishi Amazon",
-            "text": "Ah, é você. Você é aquele treinador<n>que estava com a Fuji, não é?",
+            "text": "Ah, é você. Você é aquele treinador que<n>estava com a Fuji, não é?",
             "choice_data_list": [
                 "Aconteceu alguma coisa?"
             ]
         },
         {
             "name": "Hishi Amazon",
-            "text": "Ah, só ela me deixando com raiva!<n>Ela sumiu sem deixar rastros. Uma<n>coisa é as outras quebrarem o toque<n>de recolher, mas a líder do<n>dormitório? Imperdoável!"
+            "text": "Ah, só ela me deixando com raiva! Ela<n>sumiu sem deixar\nrastros. Uma coisa é as<n>outras quebrarem o toque de\nrecolher,<n>mas a líder do dormitório? Imperdoável!"
         },
         {
             "name": "Hishi Amazon",
-            "text": "Que bom que você tá aqui, no<n>entanto—estamos atrás da mesma<n>coisa. Vamos nos separar."
+            "text": "Que bom que você tá aqui, no<n>entanto—estamos\natrás da mesma coisa.<n>Vamos nos separar."
         },
         {
             "name": "Hishi Amazon",
-            "text": "Deixa eu pensar onde ela ama<n>treinar... Tem lá perto do rio, o<n>santuário..."
+            "text": "Deixa eu pensar onde ela ama treinar...<n>\nTem lá perto do rio, o santuário..."
         },
         {
             "name": "Monólogo",
-            "text": "Depois de pensar em todos os<n>lugares onde ela poderia estar, Hishi<n>Amazon e eu nos separamos para<n>procurar Fuji Kiseki."
+            "text": "Depois de pensar em todos os lugares<n>onde ela poderia estar,\nHishi Amazon e<n>eu nos separamos para procurar Fuji<n>Kiseki."
         },
         {
             "name": "Monólogo",

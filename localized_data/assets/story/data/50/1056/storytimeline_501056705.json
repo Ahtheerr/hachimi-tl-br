@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Matikanefukukitaru quer passar\nem<n>algum lugar antes de voltar\npara<n>casa, então vou com ela..."
+            "text": "Matikanefukukitaru quer passar em<n>algum lugar\nantes de voltar para casa,<n>então vou com ela..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Bem, deixe-me explicar primeiro!\nNa<n>leitura da sorte de hoje para\nduplas,<n>dizia que saltar de bungee\njump<n>juntos nos traria boa sorte!"
+            "text": "Bem, deixe-me explicar primeiro! Na<n>leitura\nda sorte de hoje para duplas,<n>dizia que saltar\nde bungee jump juntos<n>nos traria boa sorte!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Leve-se ao limite! Uma experiência de<n>\nbungee jump tão divina que<n>atravessará\nos céus! Em outras<n>palavras, isso\nnos levará ao reino<n>dos deuses!"
+            "text": "Leve-se ao limite! Uma experiência\nde<n>bungee jump tão divina que\natravessará<n>os céus! Em outras palavras,\nisso nos<n>levará ao reino dos deuses!"
         },
         {
             "name": "Cliente",
@@ -36,11 +37,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "N-não podemos! Minhas<n>adivinhações\nsão um pacto entre mim<n>e Shiraoki!\nPreciso cumprir isso, custe<n>o que custar!"
+            "text": "N-não podemos! Minhas adivinhações<n>\nsão um pacto entre mim e Shiraoki!<n>\nPreciso cumprir isso, custe o que custar!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "E preparei um amuleto da\nsorte<n>especial para a ocasião!"
+            "text": "E preparei um amuleto da\nsorte especial<n>para a ocasião!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -48,20 +49,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Normalmente isso é para<n>videogames,\nmas achei que serviria<n>perfeitamente\npara situações reais de<n>vida ou morte."
+            "text": "Normalmente isso é para videogames,<n>\nmas achei que serviria perfeitamente<n>\npara situações reais de vida ou morte."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Enquanto eu estiver com ele, minha<n>\nalma deve permanecer firmemente<n>\ndentro do meu corpo, cem por cento!<n>Hm,\nmelhor, setenta. Talvez menos.<n>Enfim,\ntenho certeza de que vou ficar<n>bem!"
-        },
-        {
-            "name": "Matikanefukukitaru",
-            "text": "-V-vamos! Vamos tentar e provar\no<n>quanto nossa dupla é poderosa!",
-            "choice_data_list": [
-                "Vamos dar o nosso melhor!",
-                "Eu salto no seu lugar.",
-                "Eu salto no seu lugar."
-            ]
+            "text": "Enquanto eu estiver com ele, minha<n>alma\ndeve permanecer firmemente<n>dentro\ndo meu corpo, cem por cento!<n>Hm,\nmelhor, setenta. Talvez menos.<n>Enfim,\ntenho certeza de que vou ficar<n>bem!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -74,7 +66,16 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Esse é o espírito! Vai ser\nmoleza!<n>Uma moleza... de cair!"
+            "text": "-V-vamos! Vamos tentar e provar\no<n>quanto nossa dupla é poderosa!",
+            "choice_data_list": [
+                "Vamos dar o nosso melhor!",
+                "Eu salto no seu lugar.",
+                "Eu salto no seu lugar."
+            ]
+        },
+        {
+            "name": "Matikanefukukitaru",
+            "text": "Esse é o espírito! Vai ser\nmoleza! Uma<n>moleza... de cair!"
         },
         {
             "name": "Monólogo",
@@ -82,14 +83,14 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eek, por que estamos tão alto?!<n>Desse\njeito não vamos atravessar<n>os céus — os\ndeuses é que vão abrir<n>a porta para nós!",
+            "text": "Eek, por que estamos tão alto?! Desse<n>\njeito não vamos atravessar os céus — os<n>\ndeuses é que vão abrir a porta para nós!",
             "choice_data_list": [
                 "Vamos nessa!"
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "-S-sim! Preciso fortalecer meu<n>\nespírito... Glória à folha de espinafre!<n>\nGlória à folha de espinafre!"
+            "text": "-S-sim! Preciso fortalecer meu espírito...<n>Glória\nà folha de espinafre! Glória à<n>folha de espinafre!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -108,11 +109,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Sem você aqui, acho que teria<n>deixado\nminha alma escapar de tanto<n>desespero..."
+            "text": "Sem você aqui, acho que teria deixado<n>\nminha alma escapar de tanto<n>desespero..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Talvez esse tenha sido o verdadeiro<n>\nsignificado oculto da minha<n>\nadivinhação. Uma oportunidade de<n>\ncriar um forte vínculo com você.",
+            "text": "Talvez esse tenha sido o verdadeiro<n>\nsignificado oculto da minha<n>\nadivinhação. Uma oportunidade\nde criar<n>um forte vínculo com você.",
             "choice_data_list": [
                 "Fukukitaru..."
             ]
@@ -123,22 +124,22 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Agora então! Sei que isso pode<n>\nparecer repentino, mas chegou a hora<n>\nde colocarmos esse vínculo à prova!",
+            "text": "Agora então! Sei que isso pode\nparecer<n>repentino, mas chegou a hora\nde<n>colocarmos esse vínculo à prova!",
             "choice_data_list": [
                 "O que você quer dizer?"
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Estou sobrevivendo com apenas 1 de<n>HP,\nentão prove nosso vínculo<n>cuidando de mim!"
+            "text": "Estou sobrevivendo com apenas 1 de<n>HP,\nentão prove nosso vínculo cuidando<n>de mim!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Me carregue nas costas! Ou<n>podemos\npegar um táxi também. Não<n>me\nimporto com nenhum dos dois!"
+            "text": "Me carregue nas costas! Ou podemos<n>\npegar um táxi também. Não me\nimporto<n>com nenhum dos dois!"
         },
         {
             "name": "Monólogo",
-            "text": "Se é nosso vínculo que estamos<n>\ncolocando à prova, não deveríamos<n>\nsuperar essa dificuldade juntos?\nNo<n>fim, voltamos para casa a pé."
+            "text": "Se é nosso vínculo que estamos<n>colocando à\nprova, não deveríamos<n>superar essa dificuldade\njuntos? No fim,<n>voltamos para casa a pé."
         },
         {
             "name": "Matikanefukukitaru",
@@ -158,11 +159,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Nossos corações realmente batem<n>como\num só... Tenho certeza de que a<n>grande\nShiraoki entenderá nossa<n>decisão!"
+            "text": "Nossos corações realmente batem como<n>\num só... Tenho certeza de que a grande<n>\nShiraoki entenderá nossa decisão!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Treinador, estarei com você em<n>\nespírito, mas não faz mal levar\neste<n>amuleto da sorte também."
+            "text": "Treinador, estarei com você em espírito,<n>mas\nnão faz mal levar este amuleto da<n>sorte também."
         },
         {
             "name": "Matikanefukukitaru",
@@ -177,7 +178,7 @@
         },
         {
             "name": "Staff",
-            "text": "Tudo certo, prepare-se!\nHora do<n>grande salto!"
+            "text": "Tudo certo, prepare-se! Hora do grande<n>salto!"
         },
         {
             "name": "???",
@@ -192,11 +193,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Graças aos deuses! Você voltou!<n>Está tudo\nbem? Sua alma ainda está<n>aí dentro, né?"
+            "text": "Graças aos deuses! Você voltou! Está<n>tudo\nbem? Sua alma ainda está aí<n>dentro, né?"
         },
         {
             "name": "Monólogo",
-            "text": "Por um breve momento, senti como<n>\nse estivesse em um lugar estranho e<n>\nouvi uma voz falando comigo... mas<n>\nparece que consegui passar pelo<n>salto\nde bungee jump sem<n>problemas.",
+            "text": "Por um breve momento, senti como se<n>estivesse\nem um lugar estranho e ouvi<n>uma voz falando\ncomigo... mas parece<n>que consegui passar\npelo salto de<n>bungee jump sem problemas.",
             "choice_data_list": [
                 "S-sim, estou bem..."
             ]
@@ -207,11 +208,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ah, é mesmo! Viver com apenas 1 de<n>\nHP deve ser difícil, então comprei um<n>\nmonte de coisas enquanto esperava!"
+            "text": "Ah, é mesmo! Viver com apenas 1 de\nHP<n>deve ser difícil, então comprei um<n>\nmonte de coisas enquanto esperava!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Comprei um suco de cenoura cheio<n>\nde nutrientes e um taiyaki que\nparecia<n>extremamente auspicioso..."
+            "text": "Comprei um suco de cenoura cheio\nde<n>nutrientes e um taiyaki que\nparecia<n>extremamente auspicioso..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -219,7 +220,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Também pesquisei os horários do<n>\nônibus para nós, então é só relaxar!",
+            "text": "Também pesquisei os horários do\nônibus<n>para nós, então é só relaxar!",
             "choice_data_list": [
                 "Obrigado."
             ]
@@ -230,7 +231,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Matikanefukukitaru pode ser<n>imprevisível e\num pouco excêntrica,<n>mas sua consideração\né sincera e<n>vem do fundo do coração."
+            "text": "A Matikanefukukitaru pode ser<n>imprevisível e\num pouco excêntrica, mas<n>sua consideração\né sincera e vem do<n>fundo do coração."
         }
     ]
 }

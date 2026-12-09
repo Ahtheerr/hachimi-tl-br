@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Tachyon",
-            "text": "Treinador... Por algum motivo, estou<n>\nme sentindo um pouco cansada.",
+            "text": "Treinador... Por algum motivo, estou\nme<n>sentindo um pouco cansada.",
             "choice_data_list": [
                 "Você está bem?",
                 "Você está bem?"
@@ -10,7 +11,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Até que ponto podemos considerar<n>\nalgo \"estar bem\"? Ainda assim, o fato<n>\nde eu ter percebido esse cansaço<n>\nprovavelmente merece uma atenção<n>especial."
+            "text": "Até que ponto podemos considerar algo<n>\n\"estar bem\"? Ainda assim, o fato de eu<n>ter\npercebido esse cansaço<n>provavelmente\nmerece uma atenção<n>especial."
         },
         {
             "name": "Agnes Tachyon",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "<i>Gemido...</i> Mesmo assim, esse<n>\ncansaço... O que devo fazer?"
+            "text": "<i>Gemido...</i> Mesmo assim, esse\ncansaço...<n>O que devo fazer?"
         },
         {
             "name": "Monólogo",

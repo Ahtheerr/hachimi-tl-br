@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Yaeno Muteki ainda não apareceu<n>\npara o treinamento. Começo a me<n>\nperguntar onde ela está, quando..."
+            "text": "Yaeno Muteki ainda não apareceu\npara<n>o treinamento. Começo a me\nperguntar<n>onde ela está, quando..."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Treinador! Minhas mais profundas<n>\ndesculpas por deixá-lo esperando.<n>Não tenho\ndesculpa para essa falta<n>de disciplina!"
+            "text": "Treinador! Minhas mais profundas<n>desculpas\npor deixá-lo esperando. Não<n>tenho\ndesculpa para essa falta de<n>disciplina!"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Estou totalmente preparada para<n>enfrentar\nas consequências deste<n>erro indesculpável!",
+            "text": "Estou totalmente preparada para<n>enfrentar\nas consequências deste erro<n>indesculpável!",
             "choice_data_list": [
                 "Por que você se atrasou?",
                 "Por que você se atrasou?"
@@ -18,15 +19,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Para dizer a verdade, eu<n>\ninstintivamente ataquei uma bicicleta<n>\nque parecia que ia me atropelar."
+            "text": "Para dizer a verdade, eu instintivamente<n>ataquei\numa bicicleta que parecia que ia<n>me atropelar."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Felizmente, tanto a bicicleta quanto a<n>\nciclista saíram ilesas. Nós<n>concordamos\nque foi um caso de<n>imprudência mútua,\nmas me esqueci<n>do treinamento\nno meio de toda a<n>confusão..."
+            "text": "Felizmente, tanto a bicicleta quanto a<n>ciclista\nsaíram ilesas. Nós concordamos<n>que foi um\ncaso de imprudência mútua,<n>mas me esqueci\ndo treinamento no meio<n>de toda a confusão..."
         },
         {
             "name": "Monólogo",
-            "text": "Yaeno Muteki parece arrependida\npor<n>se atrasar, então a libero com\num<n>aviso para ter cuidado no futuro."
+            "text": "Yaeno Muteki parece arrependida\npor<n>se atrasar, então a libero com\num aviso<n>para ter cuidado no futuro."
         }
     ]
 }

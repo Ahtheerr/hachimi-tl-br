@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Comentarista",
-            "text": "A Fuji Kiseki conquistou a multidão<n>\ncom a sua performance hipnotizante!"
+            "text": "A Fuji Kiseki conquistou a multidão\ncom<n>a sua performance hipnotizante!"
         },
         {
             "name": "Fuji Kiseki",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Espectador A",
-            "text": "Ela tá quase caindo dura! Acho que<n>ela\nnão tava brincando quando disse<n>que\nse dá melhor em corridas de<n>milha..."
+            "text": "Ela tá quase caindo dura! Acho que ela<n>\nnão tava brincando quando disse que\nse<n>dá melhor em corridas de milha..."
         },
         {
             "name": "Espectador B",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Espectador C",
-            "text": "Você foi fantástica! Eu\nfiquei tão<n>emocionada!"
+            "text": "Você foi fantástica! Eu fiquei tão<n>emocionada!"
         },
         {
             "name": "Monólogo",
@@ -38,19 +39,19 @@
         },
         {
             "name": "Membro do Fã-clube da Fuji A",
-            "text": "Ahhh! As pessoas tão tão<n>preocupadas\ncom ela, mas tão<n>torcendo por ela\ntambém! A-ai meu<n>Deus, ela fica\ntão graciosa ajoelhada<n>desse jeito!"
+            "text": "Ahhh! As pessoas tão tão preocupadas<n>\ncom ela, mas tão torcendo por ela<n>\ntambém! A-ai meu Deus, ela fica\ntão<n>graciosa ajoelhada desse jeito!"
         },
         {
             "name": "Membro do Fã-clube da Fuji B",
-            "text": "Não se esqueça de que ela é uma<n>artista\ncomo nenhuma outra! Pode ser<n>tudo parte da\nperformance dela!<n>Aaah, ela é tão incrível!"
+            "text": "Não se esqueça de que ela é uma artista<n>\ncomo nenhuma outra! Pode ser tudo<n>parte da\nperformance dela! Aaah, ela é<n>tão incrível!"
         },
         {
             "name": "Umamusume de Cabelo Escuro",
-            "text": "...Acho que posso acompanhar\ncomo<n>ela se sai por mais um tempo."
+            "text": "...Acho que posso acompanhar\ncomo ela<n>se sai por mais um tempo."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eba! Todo mundo parece ter gostado<n>do show!"
+            "text": "Eba! Todo mundo parece ter gostado do<n>show!"
         },
         {
             "name": "Fuji Kiseki",
@@ -66,11 +67,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas a sensação foi tão boa enquanto<n>eu\ncorria! Gastei até a última gota de<n>energia!"
+            "text": "Mas a sensação foi tão boa enquanto eu<n>\ncorria! Gastei até a última gota de<n>energia!"
         },
         {
             "name": "Monólogo",
-            "text": "O sorriso dela é genuíno e cheio\nde<n>pura alegria... Mas tem uma\ncoisa que<n>eu quero confirmar com\nela antes que<n>seja tarde demais.",
+            "text": "O sorriso dela é genuíno e cheio de pura<n>\nalegria... Mas tem uma coisa que eu<n>quero\nconfirmar com ela antes que seja<n>tarde demais.",
             "choice_data_list": [
                 "Você acha que consegue fazer o Kikuka Sho?",
                 "Você acha que consegue fazer o Kikuka Sho?"
@@ -85,11 +86,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu espero a resposta dela, pronto<n>\npara aceitar o que ela disser."
+            "text": "Eu espero a resposta dela, pronto\npara<n>aceitar o que ela disser."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Quando penso nisso, eu\nsó... eu sinto<n>tanto medo, e—"
+            "text": "Quando penso nisso, eu só...\neu sinto<n>tanto medo, e—"
         },
         {
             "name": "Fuji Kiseki",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Fuji Kiseki cobre o rosto com as<n>\nmãos e começa a chorar. Corro para<n>\no seu lado e começo a dar tapinhas<n>\nnas costas dela para acalmá-la."
+            "text": "A Fuji Kiseki cobre o rosto com as\nmãos<n>e começa a chorar. Corro para\no seu<n>lado e começo a dar tapinhas\nnas costas<n>dela para acalmá-la."
         },
         {
             "name": "Fuji Kiseki",
@@ -108,23 +109,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Quando ela levanta o rosto, está<n>usando\numa elegante máscara<n>veneziana, daquelas\nque se usaria<n>em um baile de máscaras.",
+            "text": "Quando ela levanta o rosto, está usando<n>\numa elegante máscara veneziana,<n>daquelas\nque se usaria em um baile de<n>máscaras.",
             "choice_data_list": [
                 "?!"
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ahaha! Desculpa, eu só queria<n>brincar\num pouco com você! Você se<n>assustou?",
+            "text": "Ahaha! Desculpa, eu só queria brincar<n>\num pouco com você! Você se assustou?",
             "choice_data_list": [
                 "É um jeito de ver a coisa!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Se ela está de bom humor a ponto de<n>\nfazer pegadinhas, então deve estar<n>bem.",
+            "text": "Se ela está de bom humor a ponto de<n>\nfazer pegadinhas, então deve estar bem.",
             "choice_data_list": [
-                "Vamos continuar assim e dar\no nosso melhor no Kikuka Sho."
+                "Vamos continuar assim e dar o\nnosso melhor no Kikuka Sho."
             ]
         },
         {
@@ -137,7 +138,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "A 3.000 metros de distância, a longa<n>corrida\ndo Kikuka Sho é um palco<n>para stayers."
+            "text": "A 3.000 metros de distância, a longa<n>corrida\ndo Kikuka Sho é um palco para<n>stayers."
         },
         {
             "name": "Fuji Kiseki",
@@ -145,21 +146,21 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas é por isso que quero virar as<n>\nexpectativas deles de cabeça para<n>\nbaixo e superar essa parede numa<n>\nvitória dramática e deslumbrante!"
+            "text": "Mas é por isso que quero virar as<n>expectativas\ndeles de cabeça para<n>baixo e superar essa\nparede numa<n>vitória dramática e deslumbrante!"
         },
         {
             "name": "Fuji Kiseki",
             "text": "Vamos ficar ainda mais fortes neste<n>verão!"
         },
         {
-            "text": "Nós voltamos nossos\nolhares para o<n>Kikuka Sho.",
+            "text": "Nós voltamos nossos olhares para o<n>Kikuka Sho.",
             "color_text_info_list": [
                 "Kikuka Sho"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "A nossa corrida durante o verão em<n>direção\nao Kikuka Sho e as fortes<n>oponentes\nque nos aguardam lá<n>começa agora!"
+            "text": "A nossa corrida durante o verão em<n>direção\nao Kikuka Sho e as fortes<n>oponentes\nque nos aguardam lá começa<n>agora!"
         }
     ]
 }

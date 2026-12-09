@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Durante uma reunião para\ndiscutir<n>nossa rotina de treino..."
+            "text": "Durante uma reunião para\ndiscutir nossa<n>rotina de treino..."
         },
         {
             "name": "Nice Nature",
-            "text": "Aiiii... Sinto que minha\ncabeça vai<n>explodir...",
+            "text": "Aiiii... Sinto que minha cabeça vai<n>explodir...",
             "choice_data_list": [
                 "Tudo bem com você?"
             ]
@@ -17,7 +18,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Minha mãe fica muito tempo\nem pé<n>no trabalho, então eu\ncostumava<n>fazer massagem nela."
+            "text": "Minha mãe fica muito tempo em pé no<n>trabalho,\nentão eu costumava fazer<n>massagem nela."
         },
         {
             "name": "Nice Nature",
@@ -29,11 +30,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Ugh. Parece que os pontos de<n>\nacupuntura não vão adiantar dessa<n>vez."
+            "text": "Ugh. Parece que os pontos de<n>\nacupuntura não vão adiantar dessa vez."
         },
         {
             "name": "Monólogo",
-            "text": "A dor de cabeça impede Nice\nNature<n>de dar o seu melhor."
+            "text": "A dor de cabeça impede Nice\nNature de<n>dar o seu melhor."
         }
     ]
 }

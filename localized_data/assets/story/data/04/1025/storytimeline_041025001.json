@@ -1,30 +1,31 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "text": "Você consegue acreditar naquilo que<n>não pode ver?"
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Hehe... Você é incrivelmente rápida,<n>sem dúvida alguma... Eu terei que<n>fazer melhor do que isso..."
+            "text": "Hehe... Você é incrivelmente rápida,<n>sem dúvida\nalguma... Eu terei que fazer<n>melhor do que isso..."
         },
         {
             "text": "Aquilo que só é contemplado pelos<n>olhos de outra pessoa?"
         },
         {
             "name": "Manhattan Cafe",
-            "text": "...Para que eu possa alcançar... a<n>minha amiga..."
+            "text": "...Para que eu possa alcançar... a minha<n>amiga..."
         },
         {
             "text": "Quem exatamente é você?"
         },
         {
-            "text": "Já passou muito do anoitecer quando<n>percebo que esqueci meu celular em<n>algum lugar."
+            "text": "Já passou muito do anoitecer quando<n>percebo\nque esqueci meu celular em<n>algum lugar."
         },
         {
-            "text": "Provavelmente o deixei em algum<n>lugar enquanto focava em assistir a<n>algumas sessões de treino pela<n>academia hoje."
+            "text": "Provavelmente o deixei em algum lugar<n>enquanto focava\nem assistir a algumas<n>sessões de treino pela academia hoje."
         },
         {
-            "text": "Corro de volta para onde suponho ter<n>deixado o aparelho, e sou<n>tranquilizadoramente recebido por<n>uma luz piscante de bateria fraca.",
+            "text": "Corro de volta para onde suponho ter<n>deixado o aparelho, e sou<n>\ntranquilizadoramente recebido por uma<n>luz piscante de bateria fraca.",
             "choice_data_list": [
                 "Ah, graças a Deus—"
             ]
@@ -38,7 +39,7 @@
             "text": "—sso é divertido... hehe... —omo<n>posso... —lcançar?"
         },
         {
-            "text": "Não espero ouvir nada na pista a esta<n>hora, muito menos risadas. Tem<n>alguém realmente aqui fora treinando<n>agora?"
+            "text": "Não espero ouvir nada na pista a esta<n>hora, muito menos\nrisadas. Tem alguém<n>realmente aqui fora treinando agora?"
         },
         {
             "name": "Manhattan Cafe",
@@ -50,13 +51,13 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "...Eu realmente amo... correr com<n>você...",
+            "text": "...Eu realmente amo... correr com você...",
             "choice_data_list": [
                 "(Só que, er... com quem ela está falando?)"
             ]
         },
         {
-            "text": "Com certeza não há ninguém por<n>perto além de nós. Eu sei que está<n>bem escuro lá fora, mas ainda assim.<n>Achando estranho, eu me aproximo<n>da estudante solitária, quando..."
+            "text": "Com certeza não há ninguém por perto<n>além de nós. Eu\nsei que está bem escuro<n>lá fora, mas ainda assim. Achando<n>\nestranho, eu me aproximo da estudante<n>solitária, quando..."
         },
         {
             "text": "<i>Tum!</i>",
@@ -65,32 +66,32 @@
             ]
         },
         {
-            "text": "Sinto como se algo tivesse batido no<n>meu ombro. No entanto, não consigo<n>ver nada nas proximidades.",
+            "text": "Sinto como se algo tivesse batido no<n>meu ombro.\nNo entanto, não consigo<n>ver nada nas proximidades.",
             "choice_data_list": [
                 "(Certo... Eu <i>estou</i> bem exausto, afinal...)"
             ]
         },
         {
-            "text": "Mas uma garota falando com alguém<n>que não está lá? E então eu colidindo<n>com algum tipo de força invisível?"
+            "text": "Mas uma garota falando com alguém<n>que não está lá?\nE então eu colidindo<n>com algum tipo de força invisível?"
         },
         {
-            "text": "O ar da noite não é a única coisa me<n>dando calafrios... Embora seja<n>provavelmente apenas minha<n>imaginação indo longe demais..."
+            "text": "O ar da noite não é a única coisa me<n>dando calafrios... Embora\nseja<n>provavelmente apenas minha<n>imaginação indo longe demais..."
         },
         {
             "name": "Umamusume A",
-            "text": "É sério? Eu aceito a oferta com<n>prazer! Sempre foi meu sonho fazer<n>sucesso em uma corrida G1!"
+            "text": "É sério? Eu aceito a oferta com prazer!<n>Sempre\nfoi meu sonho fazer sucesso em<n>uma corrida G1!"
         },
         {
             "name": "Treinador(a) Habilidoso(a) A",
-            "text": "É sério. Vamos transformar esse<n>sonho em realidade!"
+            "text": "É sério. Vamos transformar esse sonho<n>em realidade!"
         },
         {
             "name": "Umamusume B",
-            "text": "T-tudo bem! Eu estive planejando<n>estrear na Twinkle Series esse tempo<n>todo, então..."
+            "text": "T-tudo bem! Eu estive planejando<n>estrear\nna Twinkle Series esse tempo<n>todo, então..."
         },
         {
             "name": "Treinador Veterano A",
-            "text": "Sinto que você tem o que é preciso.<n>Eu voltarei para assistir à sua corrida<n>de teste. Acha que pode me mostrar<n>tudo o que tem?"
+            "text": "Sinto que você tem o que é preciso. Eu<n>voltarei para assistir à\nsua corrida de<n>teste. Acha que pode me mostrar tudo o<n>que tem?"
         },
         {
             "name": "Manhattan Cafe",
@@ -101,22 +102,22 @@
         },
         {
             "name": "Novo Treinador A",
-            "text": "Ei, <username>! Parece que você<n>está de olho em alguém."
+            "text": "Ei, <username>! Parece que você está<n>de olho em alguém."
         },
         {
             "name": "Novo Treinador A",
-            "text": "Ah, a garota ali? ...Ela corre com uma<n>forma excelente. Você vai recrutá-la?",
+            "text": "Ah, a garota ali? ...Ela corre com uma<n>\nforma excelente. Você vai recrutá-la?",
             "choice_data_list": [
                 "Bem, eu ainda não tenho certeza..."
             ]
         },
         {
             "name": "Novo Treinador A",
-            "text": "Sério? Mas eu com certeza já a vi<n>em algum lugar... Er, talvez nestes<n>panfletos, não?"
+            "text": "Sério? Mas eu com certeza já a vi em<n>algum\nlugar... Er, talvez nestes<n>panfletos, não?"
         },
         {
             "name": "Novo Treinador A",
-            "text": "Achei — Manhattan Cafe. Ela é boa.<n>Se você não vai recrutá-la, então eu<n>vou lá falar com ela."
+            "text": "Achei — Manhattan Cafe. Ela é boa. Se<n>você\nnão vai recrutá-la, então eu vou lá<n>falar com ela."
         },
         {
             "name": "Manhattan Cafe",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Novo Treinador A",
-            "text": "Sim! Se você não tiver mais ninguém<n>em mente, por que não miramos no<n>topo da Twinkle Series juntos?"
+            "text": "Sim! Se você não tiver mais ninguém em<n>mente, por\nque não miramos no topo da<n>Twinkle Series juntos?"
         },
         {
             "name": "Manhattan Cafe",
@@ -132,11 +133,11 @@
         },
         {
             "name": "Novo Treinador A",
-            "text": "Você consegue superar qualquer<n>outra pessoa aqui com certeza!"
+            "text": "Você consegue superar qualquer outra<n>pessoa aqui com certeza!"
         },
         {
             "name": "Manhattan Cafe",
-            "text": "...Qualquer outra pessoa? Hm... Você<n>acha... que eu poderia até superar...<n><i>ela</i>?"
+            "text": "...Qualquer outra pessoa? Hm... Você<n>\nacha... que eu poderia até superar... <i>ela</i>?"
         },
         {
             "name": "Novo Treinador A",
@@ -152,11 +153,11 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Ela se parece comigo... Foi ela quem<n>me trouxe até aqui. Minha querida<n>amiga..."
+            "text": "Ela se parece comigo... Foi ela quem me<n>\ntrouxe até aqui. Minha querida amiga..."
         },
         {
             "name": "Manhattan Cafe",
-            "text": "Ela não mudou desde que éramos<n>crianças... Sempre correndo à minha<n>frente... Eu sonho em... alcançá-la..."
+            "text": "Ela não mudou desde que éramos<n>crianças... Sempre\ncorrendo à minha<n>frente... Eu sonho em... alcançá-la..."
         },
         {
             "name": "Novo Treinador A",
@@ -164,14 +165,14 @@
         },
         {
             "name": "Novo Treinador A",
-            "text": "<i>Suspiro</i>... Poupe seu fôlego. Não acho<n>que ela esteja querendo realmente<n>falar com ninguém, muito menos ser<n>recrutada.",
+            "text": "<i>Suspiro</i>... Poupe seu fôlego. Não acho<n>que ela esteja querendo\nrealmente falar<n>com ninguém, muito menos ser<n>recrutada.",
             "choice_data_list": [
                 "O que você quer dizer?"
             ]
         },
         {
             "name": "Novo Treinador A",
-            "text": "Eu não consegui entender patavina<n>de nada do que ela estava<n>balbuciando... Parecia que ela estava<n>tentando me espantar. E<n>honestamente, as coisas que ela<n>estava dizendo eram meio, er..."
+            "text": "Eu não consegui entender patavina de<n>nada do que ela estava\nbalbuciando...<n>Parecia que ela estava tentando me<n>espantar. E\nhonestamente, as coisas que<n>ela estava dizendo eram meio, er..."
         },
         {
             "name": "Novo Treinador A",
@@ -182,10 +183,10 @@
         },
         {
             "name": "Novo Treinador A",
-            "text": "Só estou dizendo que talvez você não<n>devesse se incomodar. Ela parece<n>ser mais problema do que qualquer<n>outra coisa..."
+            "text": "Só estou dizendo que talvez você não<n>devesse se incomodar.\nEla parece ser<n>mais problema do que qualquer outra<n>coisa..."
         },
         {
-            "text": "Lembro-me do que aconteceu ontem<n>à noite."
+            "text": "Lembro-me do que aconteceu ontem à<n>noite."
         },
         {
             "name": "Manhattan Cafe",
@@ -193,16 +194,16 @@
         },
         {
             "name": "Manhattan Cafe",
-            "text": "...Eu realmente amo... correr com<n>você..."
+            "text": "...Eu realmente amo... correr com você..."
         },
         {
-            "text": "Eu atribuo tudo o que aconteceu<n>ontem à noite à minha imaginação,<n>mas talvez haja algo mais em jogo<n>aqui."
+            "text": "Eu atribuo tudo o que aconteceu ontem<n>à noite à minha\nimaginação, mas talvez<n>haja algo mais em jogo aqui."
         },
         {
-            "text": "Ela realmente não tem nenhum<n>interesse em ser recrutada?"
+            "text": "Ela realmente não tem nenhum interesse<n>em ser recrutada?"
         },
         {
-            "text": "Minha mente divaga, ponderando<n>sobre a misteriosa Manhattan Cafe.<n>Quando percebo, o céu escureceu em<n>uma noite sombria..."
+            "text": "Minha mente divaga, ponderando sobre<n>a misteriosa Manhattan\nCafe. Quando<n>percebo, o céu escureceu em uma noite<n>sombria..."
         }
     ]
 }

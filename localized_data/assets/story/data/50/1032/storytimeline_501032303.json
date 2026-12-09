@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Fã A",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Fã B",
-            "text": "Pois é, ela já é tão talentosa e\nainda<n>tem muito espaço pra crescer!"
+            "text": "Pois é, ela já é tão talentosa e\nainda tem<n>muito espaço pra crescer!"
         },
         {
             "name": "Monólogo",
-            "text": "A apresentação deslumbrante de<n>Agnes Tachyon\nencanta todos os<n>presentes na corrida!"
+            "text": "A apresentação deslumbrante de Agnes<n>\nTachyon encanta todos os presentes na<n>corrida!"
         },
         {
             "name": "Agnes Tachyon",
@@ -22,19 +23,19 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ora, ora, se não é o Treinador! Como<n>\nsempre, com esse olhar puro e<n>inocente,\ndigno de uma cobaia<n>exemplar!"
+            "text": "Ora, ora, se não é o Treinador! Como<n>\nsempre, com esse olhar puro e inocente,<n>\ndigno de uma cobaia exemplar!"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Conseguiu as folhas de chá que eu<n>pedi?"
+            "text": "Conseguiu as folhas de chá que eu pedi?"
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah, é mesmo! Agora não é hora<n>disso.\nPreciso falar com você sobre<n>outra coisa."
+            "text": "Ah, é mesmo! Agora não é hora disso.<n>\nPreciso falar com você sobre outra<n>coisa."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Agora que a corrida de estreia<n>terminou, em\nvez de tirar um<n>tempinho pra descansar,\npreciso te<n>contar algo importante. Já\nsabe do<n>que estou falando, não é?"
+            "text": "Agora que a corrida de estreia terminou,<n>\nem vez de tirar um tempinho pra<n>descansar,\npreciso te contar algo<n>importante. Já\nsabe do que estou<n>falando, não é?"
         },
         {
             "name": "Monólogo",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Minhas pesquisas chegaram a\num<n>impasse, veja bem. Preciso\nvoltar ao<n>laboratório imediatamente."
+            "text": "Minhas pesquisas chegaram a um<n>\nimpasse, veja bem. Preciso voltar\nao<n>laboratório imediatamente."
         },
         {
             "name": "Agnes Tachyon",
@@ -60,11 +61,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela sai rapidinho, sem sequer<n>\ncomentar sobre a corrida de estreia<n>\nou fazer alguma observação sobre<n>\nsuas perspectivas para o futuro."
+            "text": "Ela sai rapidinho, sem sequer comentar<n>sobre a\ncorrida de estreia ou fazer<n>alguma observação\nsobre suas<n>perspectivas para o futuro."
         },
         {
             "name": "Monólogo",
-            "text": "Ainda assim, não há como negar\nque<n>ela chamou bastante atenção\ncomo<n>uma corredora promissora!"
+            "text": "Ainda assim, não há como negar\nque ela<n>chamou bastante atenção\ncomo uma<n>corredora promissora!"
         }
     ]
 }

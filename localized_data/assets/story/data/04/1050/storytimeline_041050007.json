@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Vou correr mais uma antes de perder<n>o ritmo.",
+            "text": "Vou correr mais uma antes de perder o<n>ritmo.",
             "choice_data_list": [
                 "Não exagere!",
                 "Não exagere!"
@@ -30,30 +31,30 @@
         },
         {
             "name": "Monólogo",
-            "text": "Todas as corredoras estão animadas<n>para a parte principal do<n>acampamento de verão. Até a Taishin<n>está <i>realmente</i> empenhada."
+            "text": "Todas as corredoras estão animadas<n>para a parte principal do\nacampamento<n>de verão. Até a Taishin está <i>realmente</i><n>empenhada."
         },
         {
             "name": "Monólogo",
-            "text": "Ela está começando a me preocupar.<n>Eu gostaria que houvesse uma<n>maneira de fazê-la dar uma pausa e<n>relaxar..."
+            "text": "Ela está começando a me preocupar. Eu<n>gostaria que\nhouvesse uma maneira de<n>fazê-la dar uma pausa e relaxar..."
         },
         {
             "name": "Umamusume Fervorosa",
-            "text": "ISSO! Terminamos todos os<n>exercícios! Vou me preparar para o<n>festival como prometido!"
+            "text": "ISSO! Terminamos todos os exercícios!<n>Vou\nme preparar para o festival como<n>prometido!"
         },
         {
             "name": "Treinador(a) Habilidoso(a)",
-            "text": "Ah, sim, o festival. Então vamos nos<n>encontrar logo antes de os fogos<n>começarem, às sete.",
+            "text": "Ah, sim, o festival. Então vamos nos<n>encontrar\nlogo antes de os fogos<n>começarem, às sete.",
             "choice_data_list": [
                 "(Vai ter um festival?)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Eu não fazia ideia, embora algo me<n>diga que a Taishin não gostaria de<n>multidões."
+            "text": "Eu não fazia ideia, embora algo me diga<n>\nque a Taishin não gostaria de multidões."
         },
         {
             "name": "Monólogo",
-            "text": "Mas ainda assim, parece um<n>desperdício ficar de fora. Pensa... Algo<n>divertido, mas relaxante...",
+            "text": "Mas ainda assim, parece um desperdício<n>ficar\nde fora. Pensa... Algo divertido,<n>mas relaxante...",
             "choice_data_list": [
                 "(É isso! Os fogos de artifício!)"
             ]
@@ -99,7 +100,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Aonde diabos estamos indo? Já<n>estamos bem longe.",
+            "text": "Aonde diabos estamos indo? Já estamos<n>bem longe.",
             "choice_data_list": [
                 "Aqui deve estar bom. Espere um segundo.",
                 "Aqui deve estar bom. Espere um segundo."
@@ -111,7 +112,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os fogos começam às sete horas. O<n>que significa que devem começar em<n>cinco, quatro, três, dois..."
+            "text": "Os fogos começam às sete horas. O que<n>significa\nque devem começar em cinco,<n>quatro, três, dois..."
         },
         {
             "name": "Monólogo",
@@ -123,7 +124,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Como você sabia que isso ia<n>acontecer? Ei, você planejou isso?",
+            "text": "Como você sabia que isso ia acontecer?<n>Ei, você planejou isso?",
             "choice_data_list": [
                 "Eu? De jeito nenhum. Que coincidência, né?",
                 "Eu? De jeito nenhum. Que coincidência, né?"
@@ -139,11 +140,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fogos de artifício iluminam o céu um<n>após o outro e preenchem a noite<n>com um arco-íris de cores."
+            "text": "Fogos de artifício iluminam o céu um<n>após o outro\ne preenchem a noite com<n>um arco-íris de cores."
         },
         {
             "name": "Monólogo",
-            "text": "Por um minuto, nós os ouvimos<n>estalar com a brisa. Então, Narita<n>Taishin começa suavemente a falar."
+            "text": "Por um minuto, nós os ouvimos estalar<n>com a brisa.\nEntão, Narita Taishin<n>começa suavemente a falar."
         },
         {
             "name": "Narita Taishin",
@@ -151,7 +152,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Multidões de pessoas todas<n>amontoadas. Como alguém ia querer<n>estar num lugar desses? Não que eu<n>tenha tentado.",
+            "text": "Multidões de pessoas todas<n>amontoadas. Como alguém ia\nquerer<n>estar num lugar desses? Não que eu<n>tenha tentado.",
             "choice_data_list": [
                 "Imaginei."
             ]
@@ -162,7 +163,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas os fogos... Eles não são ruins. E<n>não tem nenhum idiota bloqueando a<n>visão."
+            "text": "Mas os fogos... Eles não são ruins. E não<n>\ntem nenhum idiota bloqueando a visão."
         },
         {
             "name": "Narita Taishin",
@@ -170,7 +171,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como ela disse, ela parece<n>totalmente relaxada agora. Estar<n>longe de olhares críticos é importante<n>para ela..."
+            "text": "Como ela disse, ela parece totalmente<n>relaxada agora.\nEstar longe de olhares<n>críticos é importante para ela..."
         },
         {
             "name": "Monólogo",
@@ -193,19 +194,19 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Você é como um daqueles peixes.<n>Não importa se você está por perto ou<n>não."
+            "text": "Você é como um daqueles peixes. Não<n>\nimporta se você está por perto ou não."
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas e vocês, peixinhos? Será que<n>eles me notam... Hehe."
+            "text": "Mas e vocês, peixinhos? Será que eles<n>me notam... Hehe."
         },
         {
             "name": "Narita Taishin",
-            "text": "Tanto faz, não importa. Eles não<n>estão olhando de verdade. Só estão<n>por perto."
+            "text": "Tanto faz, não importa. Eles não estão<n>\nolhando de verdade. Só estão por perto."
         },
         {
             "name": "Narita Taishin",
-            "text": "Está tudo bem... Eu gosto<n>assim—deixa as coisas mais fáceis<n>para mim."
+            "text": "Está tudo bem... Eu gosto assim—deixa<n>as coisas mais fáceis para mim."
         },
         {
             "name": "Narita Taishin",
@@ -213,11 +214,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Então, aparentemente, estou no nível<n>de um peixe. Mas, vindo dela, isso é<n>a melhor coisa—"
+            "text": "Então, aparentemente, estou no nível<n>de um\npeixe. Mas, vindo dela, isso é a<n>melhor coisa—"
         },
         {
             "name": "Narita Taishin",
-            "text": "Ei, para com isso. Você está<n>encarando feito um idiota.",
+            "text": "Ei, para com isso. Você está encarando<n>feito um idiota.",
             "choice_data_list": [
                 "Ah, estou? Desculpa.",
                 "Ah, estou? Desculpa."
@@ -229,7 +230,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar das palavras rudes de<n>Taishin, a luz dos fogos estourando<n>ilumina seu sorriso decididamente<n>gentil."
+            "text": "Apesar das palavras rudes de Taishin, a<n>luz dos fogos\nestourando ilumina seu<n>sorriso decididamente gentil."
         }
     ]
 }

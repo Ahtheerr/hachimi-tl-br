@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,29 +11,29 @@
         },
         {
             "name": "Bitter Glasse",
-            "text": "Ah, foi você que eu vi na sala\nde<n>descanso outro dia! Ahm... Oi!"
+            "text": "Ah, foi você que eu vi na sala de<n>\ndescanso outro dia! Ahm... Oi!"
         },
         {
             "name": "Monólogo",
-            "text": "Bitter Glasse, uma das aprendizes\nda<n>treinadora Kashimoto, me<n>\ncumprimenta toda animada.",
+            "text": "Bitter Glasse, uma das aprendizes da<n>treinadora\nKashimoto, me cumprimenta<n>toda animada.",
             "color_text_info_list": [
                 "Bitter Glasse"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Ela vem chamando muita atenção<n>\ndesde que fez bonito na estreia.",
+            "text": "Ela vem chamando muita atenção\ndesde<n>que fez bonito na estreia.",
             "choice_data_list": [
                 "Vieram treinar?"
             ]
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Sim. Depois da boa estreia,\npodemos<n>intensificar a preparação\npara as<n>próximas corridas."
+            "text": "Sim. Depois da boa estreia, podemos<n>intensificar\na preparação para as<n>próximas corridas."
         },
         {
             "name": "Bitter Glasse",
-            "text": "Tô doida pra ver o que me espera!<n>Tomara que\no treino de hoje me leve<n>até o meu limite!",
+            "text": "Tô doida pra ver o que me espera!<n>Tomara\nque o treino de hoje me leve até<n>o meu limite!",
             "choice_data_list": [
                 "Você prefere treino puxado?",
                 "Você prefere treino puxado?"
@@ -40,7 +41,7 @@
         },
         {
             "name": "Bitter Glasse",
-            "text": "Claro! Se o treino não for puxado,<n>\ncomo é que eu vou ficar mais forte?"
+            "text": "Claro! Se o treino não for puxado,\ncomo<n>é que eu vou ficar mais forte?"
         },
         {
             "name": "Riko Kashimoto",
@@ -48,7 +49,7 @@
         },
         {
             "name": "Bitter Glasse",
-            "text": "Mas não quero ganhar qualquer<n>\ncorrida, não! Quero sair por cima<n>\nnuma disputa de tirar o fôlego!"
+            "text": "Mas não quero ganhar qualquer\ncorrida,<n>não! Quero sair por cima\nnuma disputa<n>de tirar o fôlego!"
         },
         {
             "name": "Bitter Glasse",
@@ -56,15 +57,15 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "E não é só conversa. Ela já\nmostrou<n>que tem capacidade."
+            "text": "E não é só conversa. Ela já\nmostrou que<n>tem capacidade."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Em vista do que ela quer alcançar,<n>decidimos\npedir a ajuda de Byerley<n>Turk nos treinos."
+            "text": "Em vista do que ela quer alcançar,<n>decidimos\npedir a ajuda de Byerley Turk<n>nos treinos."
         },
         {
             "name": "Monólogo",
-            "text": "Faz sentido, se o que ela quer é\nficar<n>mais forte. Mas como será que\na<n>Byerley Turk ajuda na prática?",
+            "text": "Faz sentido, se o que ela quer é\nficar<n>mais forte. Mas como será que\na Byerley<n>Turk ajuda na prática?",
             "choice_data_list": [
                 "Posso ficar pra assistir?"
             ]
@@ -79,7 +80,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Bitter Glasse encara aquela bateria<n>de\nexercícios pesados com um<n>sorriso no rosto."
+            "text": "Bitter Glasse encara aquela bateria de<n>\nexercícios pesados com um sorriso no<n>rosto."
         },
         {
             "name": "Bitter Glasse",
@@ -91,7 +92,7 @@
         },
         {
             "name": "Bitter Glasse",
-            "text": "Você me conhece bem! Beleza,\nbora<n>pro próximo exercício!"
+            "text": "Você me conhece bem! Beleza,\nbora pro<n>próximo exercício!"
         },
         {
             "name": "Byerley Turk",
@@ -99,11 +100,11 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "A força física dela a distingue de<n>todas as\noutras corredoras que<n>estrearam este ano."
+            "text": "A força física dela a distingue de todas<n>as\noutras corredoras que estrearam este<n>ano."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "E nunca ouvi uma reclamação\ndela. É<n>um exemplo de dedicação."
+            "text": "E nunca ouvi uma reclamação\ndela. É um<n>exemplo de dedicação."
         },
         {
             "name": "Byerley Turk",
@@ -115,18 +116,18 @@
         },
         {
             "name": "Byerley Turk",
-            "text": "Treinar na areia e na grama pesada<n>\npode fortalecer ainda mais o físico<n>dela.",
+            "text": "Treinar na areia e na grama pesada<n>\npode fortalecer ainda mais o físico dela.",
             "choice_data_list": [
-                "Você quer deixar o treino\n<i>ainda mais</i> puxado?!"
+                "Você quer deixar o treino <i>ainda mais</i> puxado?!"
             ]
         },
         {
             "name": "Byerley Turk",
-            "text": "Há corredoras no exterior com um<n>físico bem\nmais resistente. Se ela<n>pretende competir\nlá fora, convém<n>considerar essa opção."
+            "text": "Há corredoras no exterior com um físico<n>bem\nmais resistente. Se ela pretende<n>competir\nlá fora, convém considerar<n>essa opção."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Entendo... Assim, podemos aumentar<n>\na intensidade sem acrescentar\nmais<n>sessões ao plano de treino."
+            "text": "Entendo... Assim, podemos aumentar\na<n>intensidade sem acrescentar\nmais<n>sessões ao plano de treino."
         },
         {
             "name": "Riko Kashimoto",
@@ -141,19 +142,19 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "A disciplina é a base do raciocínio\nde<n>Byerley Turk. Para ela,\numa corredora<n>forte é o ideal."
+            "text": "A disciplina é a base do raciocínio de<n>Byerley\nTurk. Para ela, uma corredora<n>forte é o ideal."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Por isso, ela consegue propor<n>\nsoluções para o treino da Bitter<n>\nGlasse que jamais me ocorreriam."
+            "text": "Por isso, ela consegue propor\nsoluções<n>para o treino da Bitter\nGlasse que jamais<n>me ocorreriam."
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Byerley Turk, vamos testar suas<n>sugestões.\nSó não nos exercícios que<n>exigem velocidade."
+            "text": "Byerley Turk, vamos testar suas<n>sugestões. Só\nnão nos exercícios que<n>exigem velocidade."
         },
         {
             "name": "Byerley Turk",
-            "text": "Quer priorizar o preparo físico\ndela.<n>De acordo. Nesse caso..."
+            "text": "Quer priorizar o preparo físico\ndela. De<n>acordo. Nesse caso..."
         },
         {
             "name": "Bitter Glasse",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "De nada. Bom trabalho. O que\nachou<n>do treino de hoje?"
+            "text": "De nada. Bom trabalho. O\nque achou do<n>treino de hoje?"
         },
         {
             "name": "Bitter Glasse",
@@ -173,7 +174,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por mais puxado que o treino\ntenha<n>sido, Bitter Glasse parece\nmais<n>animada do que cansada.",
+            "text": "Por mais puxado que o treino tenha<n>sido, Bitter\nGlasse parece mais animada<n>do que cansada.",
             "choice_data_list": [
                 "Parece que você tá se divertindo pra valer.",
                 "Parece que você tá se divertindo pra valer."
@@ -189,7 +190,7 @@
         },
         {
             "name": "Bitter Glasse",
-            "text": "Mas ela me incentiva a fazer o que<n>eu\nquero e ainda me ajuda a ficar<n>mais forte!"
+            "text": "Mas ela me incentiva a fazer o que eu<n>\nquero e ainda me ajuda a ficar mais<n>forte!"
         },
         {
             "name": "Bitter Glasse",
@@ -197,7 +198,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Hehe. Com uma aprendiz tão<n>receptiva,\naté para mim o trabalho fica<n>mais divertido."
+            "text": "Hehe. Com uma aprendiz tão receptiva,<n>até\npara mim o trabalho fica mais<n>divertido."
         },
         {
             "name": "Riko Kashimoto",
@@ -213,7 +214,7 @@
         },
         {
             "name": "Riko Kashimoto",
-            "text": "Um bom desempenho nas Clássicas<n>dá\nprestígio à carreira de qualquer<n>corredora.",
+            "text": "Um bom desempenho nas Clássicas dá<n>\nprestígio à carreira de qualquer<n>corredora.",
             "color_text_info_list": [
                 "Clássicas"
             ]
@@ -224,11 +225,11 @@
         },
         {
             "name": "Bitter Glasse",
-            "text": "Caramba, as Clássicas...\nHehe! Por<n>mim, fechado!"
+            "text": "Caramba, as Clássicas...\nHehe! Por mim,<n>fechado!"
         },
         {
             "name": "Bitter Glasse",
-            "text": "Peraí, vou dar mais uma volta! Eu já<n>tava só\no pó, mas essa conversa me<n>deu um gás!"
+            "text": "Peraí, vou dar mais uma volta! Eu já tava<n>\nsó o pó, mas essa conversa me deu um<n>gás!"
         },
         {
             "name": "Riko Kashimoto",
@@ -240,11 +241,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Bitter Glasse quer ficar mais\nforte. A<n>treinadora Kashimoto quer\napoiá-la. E<n>Byerley Turk tem a\nsabedoria de que<n>as duas precisam."
+            "text": "Bitter Glasse quer ficar mais forte. A<n>treinadora\nKashimoto quer apoiá-la. E<n>Byerley Turk\ntem a sabedoria de que as<n>duas precisam."
         },
         {
             "name": "Monólogo",
-            "text": "As três estão empenhadas em<n>alcançar esse\nobjetivo juntas. Isso<n>dá para ver de longe."
+            "text": "As três estão empenhadas em alcançar<n>esse\nobjetivo juntas. Isso dá para ver de<n>longe."
         }
     ]
 }

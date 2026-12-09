@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -9,7 +10,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Recebi uma carta de uma fã! Ela<n>disse\nque assistir às minhas corridas<n>e\napresentações a deixou muito feliz!"
+            "text": "Recebi uma carta de uma fã! Ela\ndisse<n>que assistir às minhas corridas\ne<n>apresentações a deixou muito feliz!"
         },
         {
             "name": "Taiki Shuttle",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Já sei o que fazer! Vou até\nessa fã e<n>dar um abração nela!",
+            "text": "Já sei o que fazer! Vou até\nessa fã e dar<n>um abração nela!",
             "choice_data_list": [
                 "Espera, espera, espera!"
             ]

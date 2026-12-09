@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
-            "text": "Hm. Um item que recupera vigor\ncaiu.<n>Já que tenho um tempinho\nsobrando,<n>acho que vou usá-lo."
+            "text": "Hm. Um item que recupera vigor\ncaiu. Já<n>que tenho um tempinho\nsobrando, acho<n>que vou usá-lo."
         },
         {
             "name": "Winning Ticket",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Argh! Por que diabos você tá<n>chorando?!"
+            "text": "Argh! Por que diabos você tá chorando?!"
         },
         {
             "name": "Winning Ticket",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Estou tão emocionada! Não acredito<n>que\nvocê se acostumou tanto a<n>conversar com\nas pessoas! Estou<n>tão orgulhosa de vocêêê!"
+            "text": "Estou tão emocionada! Não acredito<n>que\nvocê se acostumou tanto a<n>conversar com\nas pessoas! Estou tão<n>orgulhosa de vocêêê!"
         },
         {
             "name": "Narita Taishin",
@@ -58,22 +59,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Encorajado por isso, decido<n>conversar com\nela sobre seu<n>programa de treinamento."
+            "text": "Encorajado por isso, decido conversar<n>com\nela sobre seu programa de<n>treinamento."
         },
         {
             "name": "Narita Taishin",
-            "text": "Hoje vou apenas ouvir,\nentão diga o<n>que quiser.",
+            "text": "Hoje vou apenas ouvir, então diga o que<n>quiser.",
             "choice_data_list": [
                 "Hein?!"
             ]
         },
         {
             "name": "Narita Taishin",
-            "text": "Por que tá tão surpreso? Tudo\no que<n>eu disse foi que ia ouvir!"
+            "text": "Por que tá tão surpreso? Tudo\no que eu<n>disse foi que ia ouvir!"
         },
         {
             "name": "Monólogo",
-            "text": "Por algum motivo, Narita Taishin<n>\nparece extremamente constrangida."
+            "text": "Por algum motivo, Narita Taishin\nparece<n>extremamente constrangida."
         }
     ]
 }

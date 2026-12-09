@@ -1,24 +1,25 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Eu e Maruzensky vamos fazer<n>\ncompras juntos certo dia..."
+            "text": "Eu e Maruzensky vamos fazer\ncompras<n>juntos certo dia..."
         },
         {
             "name": "Maruzensky",
-            "text": "Hmm... Estas cebolinhas\nparecem<n>maravilhosas."
+            "text": "Hmm... Estas cebolinhas parecem<n>maravilhosas."
         },
         {
             "name": "Maruzensky",
-            "text": "Com licença! Posso levar algumas<n>\ndestas junto com o repolho?"
+            "text": "Com licença! Posso levar algumas\ndestas<n>junto com o repolho?"
         },
         {
             "name": "Vendedor de Verduras",
-            "text": "Você com certeza tem um bom\nolho<n>para hortaliças! Leve também\num<n>bilhete de sorteio de brinde!"
+            "text": "Você com certeza tem um bom\nolho<n>para hortaliças! Leve também\num bilhete<n>de sorteio de brinde!"
         },
         {
             "name": "Maruzensky",
-            "text": "Um brinde? Você está distribuindo<n>\npara todo mundo, não está?"
+            "text": "Um brinde? Você está distribuindo\npara<n>todo mundo, não está?"
         },
         {
             "name": "Vendedor de Verduras",
@@ -44,18 +45,18 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Mas vamos aproveitar o dia mais\num<n>pouquinho! Sabe, aquela senhora\nme<n>contou uma coisa interessante..."
+            "text": "Mas vamos aproveitar o dia mais um<n>\npouquinho! Sabe, aquela senhora\nme<n>contou uma coisa interessante..."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Chegue mais e tente a sorte no<n>nosso sorteio\nde Ano-Novo! O grande<n>prêmio deste ano é uma\nviagem para<n>águas termais para duas pessoas!",
+            "text": "Chegue mais e tente a sorte no nosso<n>sorteio de\nAno-Novo! O grande prêmio<n>deste ano é uma\nviagem para águas<n>termais para duas pessoas!",
             "color_text_info_list": [
                 "viagem para águas termais"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Quem ganhar o primeiro prêmio\nleva<n>um hambúrguer de cenoura\nde luxo! O<n>segundo prêmio é uma\ncesta de<n>cenouras! E quem ganhar o\nterceiro<n>leva uma cenoura para casa!"
+            "text": "Quem ganhar o primeiro prêmio leva um<n>\nhambúrguer de cenoura de luxo! O<n>segundo\nprêmio é uma cesta de<n>cenouras! E quem\nganhar o terceiro leva<n>uma cenoura para casa!"
         },
         {
             "name": "Funcionário do Sorteio",
@@ -65,35 +66,35 @@
             "name": "Maruzensky",
             "text": "Tcharam! Vamos tentar juntos?",
             "choice_data_list": [
-                "Ah, entendi! Você quer\nparticipar do sorteio?",
-                "Ah, entendi! Você quer\nparticipar do sorteio?"
+                "Ah, entendi! Você quer participar do sorteio?",
+                "Ah, entendi! Você quer participar do sorteio?"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Isso mesmo! Ganhei um bilhete da<n>moça\nda mercearia! Não dá para <i>não</i><n>usar, né?"
+            "text": "Isso mesmo! Ganhei um bilhete da moça<n>\nda mercearia! Não dá para <i>não</i> usar, né?"
         },
         {
             "name": "Maruzensky",
-            "text": "E, se eu ganhar, pensei em te<n>recompensar\npor ter vindo comigo<n>hoje te dando o prêmio!",
+            "text": "E, se eu ganhar, pensei em te<n>recompensar\npor ter vindo comigo hoje<n>te dando o prêmio!",
             "choice_data_list": [
                 "Você acha mesmo que vai ganhar?"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "E, se eu ganhar, pensei em te<n>recompensar\npor ter vindo comigo<n>hoje te dando o prêmio!",
+            "text": "E, se eu ganhar, pensei em te<n>recompensar\npor ter vindo comigo hoje<n>te dando o prêmio!",
             "choice_data_list": [
                 "Você acha mesmo que vai ganhar?"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Ousa duvidar de mim? Haha! Bom,<n>mal\nposso esperar para ver sua<n>reação\nquando eu ganhar o grande<n>prêmio! ♪"
+            "text": "Ousa duvidar de mim? Haha! Bom,\nmal<n>posso esperar para ver sua reação<n>\nquando eu ganhar o grande prêmio! ♪"
         },
         {
             "name": "Maruzensky",
-            "text": "Sem mais delongas, permita-me<n>\nmostrar a lendária sorte Maruzen!"
+            "text": "Sem mais delongas, permita-me\nmostrar<n>a lendária sorte Maruzen!"
         },
         {
             "name": "Maruzensky",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Maruzensky cantarola enquanto\ngira<n>a manivela da roleta do sorteio."
+            "text": "Maruzensky cantarola enquanto\ngira a<n>manivela da roleta do sorteio."
         },
         {
             "name": "Monólogo",
@@ -109,7 +110,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Santo nabo! Temos uma vencedora<n>do\ngrande prêmio! Venha pegar o<n>cupom da\nsua viagem para águas<n>termais! Parabéns!"
+            "text": "Santo nabo! Temos uma vencedora do<n>\ngrande prêmio! Venha pegar o cupom<n>da\nsua viagem para águas termais!<n>Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -162,7 +163,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sinto culpa em receber algo assim só<n>\npor fazer compras com a<n>Maruzensky.\nAlém disso, foi ela<n>quem ganhou.",
+            "text": "Sinto culpa em receber algo assim só<n>\npor fazer compras com a Maruzensky.<n>\nAlém disso, foi ela quem ganhou.",
             "choice_data_list": [
                 "Não, não posso aceitar isto.",
                 "Não, não posso aceitar isto."
@@ -174,18 +175,18 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hmm... Beleza! Então que tal<n>\ntransformarmos isso em um<n>encontro?",
+            "text": "Hmm... Beleza! Então que tal<n>\ntransformarmos isso em um encontro?",
             "choice_data_list": [
                 "...Um encontro?"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Sim, igual ao passeio de compras\nde<n>hoje! Você vem comigo na\nviagem<n>para as águas termais!"
+            "text": "Sim, igual ao passeio de compras de<n>hoje! Você\nvem comigo na viagem para<n>as águas termais!"
         },
         {
             "name": "Maruzensky",
-            "text": "Sim, igual ao passeio de compras\nde<n>hoje! Você vem comigo na\nviagem<n>para as águas termais!"
+            "text": "Sim, igual ao passeio de compras de<n>hoje! Você\nvem comigo na viagem para<n>as águas termais!"
         },
         {
             "name": "Maruzensky",
@@ -200,19 +201,19 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Fechado, meu chegado! Eu te<n>\nconvido quando deixar tudo acertado!"
+            "text": "Fechado, meu chegado! Eu te convido<n>\nquando deixar tudo acertado!"
         },
         {
             "name": "Maruzensky",
-            "text": "Vou fazer essa viagem ser\ndivertida<n>pra chuchu, então\nesteja pronto para<n>curtir muito!"
+            "text": "Vou fazer essa viagem ser divertida pra<n>\nchuchu, então esteja pronto para curtir<n>muito!"
         },
         {
             "name": "Monólogo",
-            "text": "E foi assim que acabei prometendo\nir<n>numa viagem para águas termais<n>\ncom Maruzensky no ano que vem."
+            "text": "E foi assim que acabei prometendo\nir<n>numa viagem para águas termais\ncom<n>Maruzensky no ano que vem."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Parece que temos outra vencedora do<n>\nprimeiro prêmio! Parabéns! Você<n>ganhou\num hambúrguer de cenoura<n>de luxo!"
+            "text": "Parece que temos outra vencedora do<n>\nprimeiro prêmio! Parabéns! Você ganhou<n>\num hambúrguer de cenoura de luxo!"
         },
         {
             "name": "Monólogo",
@@ -241,11 +242,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Lembre-se de que foi você quem<n>disse\nisso quando eu exagerar ainda<n><i>mais</i>! ♪"
+            "text": "Lembre-se de que foi você quem disse<n>\nisso quando eu exagerar ainda <i>mais</i>! ♪"
         },
         {
             "name": "Maruzensky",
-            "text": "Lembre-se de que foi você quem<n>disse\nisso quando eu exagerar ainda<n><i>mais</i>! ♪"
+            "text": "Lembre-se de que foi você quem disse<n>\nisso quando eu exagerar ainda <i>mais</i>! ♪"
         },
         {
             "name": "Maruzensky",
@@ -253,33 +254,33 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Que tal comermos este\nhambúrguer<n>no almoço juntos?",
+            "text": "Que tal comermos este\nhambúrguer no<n>almoço juntos?",
             "choice_data_list": [
                 "Parece ótimo!"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Que tal comermos este\nhambúrguer<n>no almoço juntos?",
+            "text": "Que tal comermos este\nhambúrguer no<n>almoço juntos?",
             "choice_data_list": [
                 "Parece ótimo!"
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe! Fico feliz em ver que você<n>\ntambém sabe se soltar um<n>pouquinho! ♪"
+            "text": "Hehe! Fico feliz em ver que você<n>\ntambém sabe se soltar um pouquinho! ♪"
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe! Fico feliz em ver que você<n>\ntambém sabe se soltar um<n>pouquinho! ♪"
+            "text": "Hehe! Fico feliz em ver que você<n>\ntambém sabe se soltar um pouquinho! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "E foi assim que eu e Maruzensky<n>\nacabamos dividindo um hambúrguer<n>de\ncenoura de luxo no nosso próximo<n>almoço."
+            "text": "E foi assim que eu e Maruzensky<n>acabamos\ndividindo um hambúrguer de<n>cenoura\nde luxo no nosso próximo<n>almoço."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Temos uma vencedora do segundo<n>\nprêmio! Hoje é seu dia de sorte!<n>Você vai\npara casa com uma cesta de<n>cenouras!"
+            "text": "Temos uma vencedora do segundo<n>\nprêmio! Hoje é seu dia de sorte! Você<n>vai\npara casa com uma cesta de<n>cenouras!"
         },
         {
             "name": "Monólogo",
@@ -294,7 +295,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Mas ter tantas cenouras assim é<n>\nmeio demais, mesmo para nós dois...<n>\nAfinal, cenouras estragam rápido.",
+            "text": "Mas ter tantas cenouras assim é\nmeio<n>demais, mesmo para nós dois...\nAfinal,<n>cenouras estragam rápido.",
             "choice_data_list": [
                 "Que tal dividir com todo mundo, então?",
                 "Que tal dividir com todo mundo, então?"
@@ -302,7 +303,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Mas ter tantas cenouras assim é<n>\nmeio demais, mesmo para nós dois...<n>\nAfinal, cenouras estragam rápido.",
+            "text": "Mas ter tantas cenouras assim é\nmeio<n>demais, mesmo para nós dois...\nAfinal,<n>cenouras estragam rápido.",
             "choice_data_list": [
                 "Que tal dividir com todo mundo, então?",
                 "Que tal dividir com todo mundo, então?"
@@ -314,7 +315,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, quem está com fome?!\nVenham<n>pegar cenouras!"
+            "text": "Ei, quem está com fome?!\nVenham pegar<n>cenouras!"
         },
         {
             "name": "As Duas",
@@ -322,7 +323,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe! Todo mundo ficou<n>animadíssimo\ndepois de devorar<n>aquelas cenouras!",
+            "text": "Hehe! Todo mundo ficou animadíssimo<n>\ndepois de devorar aquelas cenouras!",
             "choice_data_list": [
                 "Aqui, pegue uma também."
             ]
@@ -337,15 +338,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu e Maruzensky pegamos\numa<n>cenoura para cada um."
+            "text": "Eu e Maruzensky pegamos\numa cenoura<n>para cada um."
         },
         {
             "name": "Monólogo",
-            "text": "Elas são levemente salgadas e têm<n>\numa robustez que cai<n>agradavelmente\nem nossos corpos<n>cansados."
+            "text": "Elas são levemente salgadas e têm\numa<n>robustez que cai agradavelmente\nem<n>nossos corpos cansados."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Olha só! Você ganhou o terceiro<n>\nprêmio! Aqui está sua cenoura!"
+            "text": "Olha só! Você ganhou o terceiro\nprêmio!<n>Aqui está sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -371,11 +372,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ah, já sei! Vou usar isto e as<n>\ncebolinhas que comprei mais\ncedo<n>para fazer um refogado!"
+            "text": "Ah, já sei! Vou usar isto e as cebolinhas<n>que\ncomprei mais cedo para fazer um<n>refogado!"
         },
         {
             "name": "Maruzensky",
-            "text": "É a receita secreta da minha mãe,<n>\nentão vai ficar o bicho! Você vai amar!"
+            "text": "É a receita secreta da minha mãe,\nentão<n>vai ficar o bicho! Você vai amar!"
         },
         {
             "name": "Monólogo",
@@ -383,7 +384,7 @@
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Opa, essa não deu — que azar! Aqui<n>está este\npacote de lenços como<n>prêmio de consolação."
+            "text": "Opa, essa não deu — que azar! Aqui<n>está este\npacote de lenços como prêmio<n>de consolação."
         },
         {
             "name": "Monólogo",
@@ -400,14 +401,14 @@
             "name": "Maruzensky",
             "text": "Ai... Desculpa, Treinador. Minha sorte<n>\nMaruzen me deixou na mão hoje...",
             "choice_data_list": [
-                "Tudo bem. Às vezes se\nganha, às vezes se perde."
+                "Tudo bem. Às vezes se ganha, às vezes se perde."
             ]
         },
         {
             "name": "Maruzensky",
             "text": "Ai... Desculpa, Treinador. Minha sorte<n>\nMaruzen me deixou na mão hoje...",
             "choice_data_list": [
-                "Tudo bem. Às vezes se\nganha, às vezes se perde."
+                "Tudo bem. Às vezes se ganha, às vezes se perde."
             ]
         },
         {
@@ -416,7 +417,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com os ombros caídos de<n>\nMaruzensky, deixamos a rua<n>comercial."
+            "text": "Com os ombros caídos de Maruzensky,<n>\ndeixamos a rua comercial."
         }
     ]
 }

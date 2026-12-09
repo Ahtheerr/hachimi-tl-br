@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Nunca imaginei que essas duas<n>\nfossem se enfrentar tão cedo!"
+            "text": "Nunca imaginei que essas duas\nfossem<n>se enfrentar tão cedo!"
         },
         {
             "name": "Umamusume B",
-            "text": "Quem vocês acham que vai vencer?<n>Creek\nou Oguri? Mal posso esperar<n>pra descobrir!",
+            "text": "Quem vocês acham que vai vencer?<n>Creek\nou Oguri? Mal posso esperar pra<n>descobrir!",
             "color_text_info_list": [
                 "Creek"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ei, não tô enxergando nada! Foi mal,<n>\nmas preciso passar! Vou lá pra<n>frente!"
+            "text": "Ei, não tô enxergando nada! Foi mal,<n>\nmas preciso passar! Vou lá pra frente!"
         },
         {
             "name": "Tamamo Cross",
@@ -33,11 +34,11 @@
         },
         {
             "name": "Inari One",
-            "text": "Não acredito que uma corrida simples<n>\ndessas conseguiu atrair tanta gente!<n>A\nOguri e a Creek são incríveis<n>mesmo!"
+            "text": "Não acredito que uma corrida simples<n>\ndessas conseguiu atrair tanta gente! A<n>\nOguri e a Creek são incríveis mesmo!"
         },
         {
             "name": "Monólogo",
-            "text": "Não é à toa. Oguri Cap melhorou\ntanto<n>em habilidade quanto em<n>\npopularidade ultimamente, e agora<n>\nestá enfrentando Super Creek."
+            "text": "Não é à toa. Oguri Cap melhorou\ntanto<n>em habilidade quanto em\npopularidade<n>ultimamente, e agora\nestá enfrentando<n>Super Creek."
         },
         {
             "name": "Oguri Cap",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "As duas afundam os pés na areia<n>escaldante\nda praia e largam<n>exatamente ao mesmo tempo."
+            "text": "As duas afundam os pés na areia<n>escaldante da\npraia e largam<n>exatamente ao mesmo tempo."
         },
         {
             "name": "Monólogo",
@@ -65,15 +66,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "<i>Cof.</i> Essa areia é fogo! Mas tô<n>\nbotando fé na Oguri. Ela já tá<n>\nacostumada com pistas de areia!"
+            "text": "<i>Cof.</i> Essa areia é fogo! Mas tô botando<n>fé na\nOguri. Ela já tá acostumada com<n>pistas de areia!"
         },
         {
             "name": "Inari One",
-            "text": "A Creek ficou pra trás! Será que a<n>largada\nexplosiva da Oguri já<n>garantiu a vitória?!"
+            "text": "A Creek ficou pra trás! Será que a<n>largada\nexplosiva da Oguri já garantiu a<n>vitória?!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Não fala besteira, Inari! Ocê sabe\nque<n>a Creek só está começando!"
+            "text": "Não fala besteira, Inari! Ocê sabe\nque a<n>Creek só está começando!"
         },
         {
             "name": "Super Creek",
@@ -81,7 +82,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como Tamamo Cross previu, Super<n>Creek\ncomeça a diminuir a distância<n>aos poucos\nquando chegam à<n>metade do percurso."
+            "text": "Como Tamamo Cross previu, Super<n>Creek\ncomeça a diminuir a distância aos<n>poucos\nquando chegam à metade do<n>percurso."
         },
         {
             "name": "Oguri Cap",
@@ -93,11 +94,11 @@
         },
         {
             "name": "Inari One",
-            "text": "Elas tão lado a lado! Oguri\ne Creek<n>tão lado a lado!"
+            "text": "Elas tão lado a lado! Oguri\ne Creek tão<n>lado a lado!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ufa, agora a coisa ficou emocionante!<n>Quem\nvai assumir a liderança na reta<n>final?!"
+            "text": "Ufa, agora a coisa ficou emocionante!<n>\nQuem vai assumir a liderança na reta<n>final?!"
         },
         {
             "name": "Tamamo Cross",
@@ -116,11 +117,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "As duas cruzam a linha de chegada<n>\nexatamente ao mesmo tempo. No fim<n>das\ncontas, nenhuma conseguiu<n>vencer. Porém..."
+            "text": "As duas cruzam a linha de chegada<n>\nexatamente ao mesmo tempo. No fim<n>das\ncontas, nenhuma conseguiu vencer.<n>Porém..."
         },
         {
             "name": "Super Creek",
-            "text": "Hmm... Achei que conseguiria<n>ultrapassar\nvocê no final, mas acho<n>que te subestimei."
+            "text": "Hmm... Achei que conseguiria<n>ultrapassar\nvocê no final, mas acho que<n>te subestimei."
         },
         {
             "name": "Oguri Cap",
@@ -132,7 +133,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Espero que a gente possa\ncompetir<n>de novo algum dia. ♪"
+            "text": "Espero que a gente possa\ncompetir de<n>novo algum dia. ♪"
         },
         {
             "name": "Oguri Cap",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Se a corrida tivesse mais 500<n>metros...",
+            "text": "Se a corrida tivesse mais 500 metros...",
             "choice_data_list": [
                 "O que foi?"
             ]
@@ -151,7 +152,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Oguri Cap observa em silêncio<n>\nenquanto Super Creek se afasta."
+            "text": "Oguri Cap observa em silêncio\nenquanto<n>Super Creek se afasta."
         }
     ]
 }

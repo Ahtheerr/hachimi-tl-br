@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, levo <chrname> para<n>\na enfermaria para fazer um check-up."
+            "text": "Um dia, levo <chrname> para\na<n>enfermaria para fazer um check-up."
         },
         {
             "name": "???",
@@ -11,21 +11,21 @@
         },
         {
             "name": "???",
-            "text": "Está machucada? Doente?<n>Estressada?\nSeja o que for, eu cuido<n>de tudo!",
+            "text": "Está machucada? Doente? Estressada?<n>\nSeja o que for, eu cuido de tudo!",
             "choice_data_list": [
                 "Quem é você?!"
             ]
         },
         {
             "name": "???",
-            "text": "Bem, considerando que estamos na<n>enfermaria\nda academia, eu diria que<n>isso me torna\na sua enfermeira<n>escolar de confiança!\nSim, só uma<n>funcionária comum da escola!",
+            "text": "Bem, considerando que estamos na<n>enfermaria\nda academia, eu diria que<n>isso me torna\na sua enfermeira escolar<n>de confiança!\nSim, só uma funcionária<n>comum da escola!",
             "choice_data_list": [
                 "...Não, você não é?"
             ]
         },
         {
             "name": "???",
-            "text": "Ahaha! Acho que não dá para te<n>enganar. Imagino\nque eu deva<n>começar dizendo o meu nome."
+            "text": "Ahaha! Acho que não dá para te<n>\nenganar. Imagino que eu deva\ncomeçar<n>dizendo o meu nome."
         },
         {
             "name": "???",
@@ -33,11 +33,11 @@
         },
         {
             "name": "???",
-            "text": "Eu sou a (provável) salvadora de<n>todas\nas Umamusume, a<n>(autoproclamada)\nacupunturista<n>lendária com o toque mágico..."
+            "text": "Eu sou a (provável) salvadora de todas<n>\nas Umamusume, a (autoproclamada)<n>\nacupunturista lendária com o toque<n>mágico..."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "A única e exclusiva Sasami<n>\nAnshinzawa! Viu? Zero<n>preocupações! ☆",
+            "text": "A única e exclusiva Sasami Anshinzawa!<n>\nViu? Zero preocupações! ☆",
             "choice_data_list": [
                 "..."
             ],
@@ -51,30 +51,30 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Nossa! Você parece bem preocupada!<n>☆"
+            "text": "Nossa! Você parece bem preocupada! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Não importa! Não importa! Já nos<n>\napresentamos, então deite-se e<n>deixe-me\ncolocar estas agulhas em<n>ação!"
+            "text": "Não importa! Não importa! Já nos<n>\napresentamos, então deite-se e<n>\ndeixe-me colocar estas agulhas em<n>ação!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "E-ei! Espera aí! Pelo menos\nme dá<n>uma chance de pensar!"
+            "text": "E-ei! Espera aí! Pelo menos\nme dá uma<n>chance de pensar!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Hahaha! Não precisa ter medo! Tudo<n>o que vou\nfazer é inserir estas<n>agulhas extraordinárias\nprecisamente<n>nos seus pontos de chakra."
+            "text": "Hahaha! Não precisa ter medo! Tudo o<n>que vou\nfazer é inserir estas agulhas<n>extraordinárias\nprecisamente nos seus<n>pontos de chakra."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E então voilà, num piscar de olhos!<n>\nAlgo indescritível vai acontecer!",
+            "text": "E então voilà, num piscar de olhos!\nAlgo<n>indescritível vai acontecer!",
             "choice_data_list": [
                 "(Isso é indescritivelmente suspeito...)"
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E garanto para você, não tem<n>\nabsolutamente nada de suspeito<n>nisso!\nSempre deu tudo mais do que<n>perfeito!"
+            "text": "E garanto para você, não tem<n>\nabsolutamente nada de suspeito nisso!<n>\nSempre deu tudo mais do que perfeito!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -100,7 +100,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "De jeito nenhum que vamos fazer<n>\nisso. Pego a <chrname> e<n>\nvou em direção à porta, quando..."
+            "text": "De jeito nenhum que vamos fazer\nisso.<n>Pego a <chrname> e\nvou em<n>direção à porta, quando..."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -108,18 +108,18 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Você é a Mejiro Palmer, não é?!<n>Aquela\nUmamusume simpática que<n>ouve qualquer\npessoa! Aquela com<n>uma positividade absurda\ne uma<n>velocidade de fuga ainda mais<n>insana!",
+            "text": "Você é a Mejiro Palmer, não é?! Aquela<n>\nUmamusume simpática que ouve<n>qualquer\npessoa! Aquela com uma<n>positividade absurda\ne uma velocidade<n>de fuga ainda mais insana!",
             "choice_data_list": [
                 "Você já ouviu falar dela?"
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Se eu já ouvi falar dela? É claro\nque<n>sim! Sou uma grande fã!"
+            "text": "Se eu já ouvi falar dela? É claro\nque sim!<n>Sou uma grande fã!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "É exatamente por isso que estou<n>aqui! Para\nte dar o meu apoio!<n>Deixe-me te ajudar!"
+            "text": "É exatamente por isso que estou aqui!<n>Para\nte dar o meu apoio! Deixe-me te<n>ajudar!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -127,7 +127,7 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Hmm... Bem, se você insiste tanto,<n>\nacho que posso pensar no caso..."
+            "text": "Hmm... Bem, se você insiste tanto,\nacho<n>que posso pensar no caso..."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -135,7 +135,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Eu tenho <i>certeza</i> de que não vou<n>errar!"
+            "text": "Eu tenho <i>certeza</i> de que não vou errar!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -146,15 +146,15 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Quero dizer, tá mais para o lado da<n>certeza! Isso\né <i>bom,</i> né? Enfim, não<n>se apegue aos detalhes!"
+            "text": "Quero dizer, tá mais para o lado da<n>certeza! Isso\né <i>bom,</i> né? Enfim, não se<n>apegue aos detalhes!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Vamos ao que interessa! Qual chakra<n>devo\nativar? Quer um reforço nas<n>suas habilidades?\nNa sua saúde? Ou<n>quem sabe no seu <i>charme?</i>"
+            "text": "Vamos ao que interessa! Qual chakra<n>devo\nativar? Quer um reforço nas suas<n>habilidades?\nNa sua saúde? Ou quem<n>sabe no seu <i>charme?</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Sinto cheiro de perigo no ar, mas<n>imagino que\ntalvez — e eu enfatizo,<n><i>talvez</i> — haja uma chance\nde<n>conseguir algo especial com este<n>tratamento."
+            "text": "Sinto cheiro de perigo no ar, mas<n>\nimagino que talvez — e eu enfatizo,<n>\n<i>talvez</i> — haja uma chance de conseguir<n>\nalgo especial com este tratamento."
         },
         {
             "name": "Monólogo",
@@ -181,11 +181,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou<n>não, lá vou eu!"
+            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou não,<n>lá vou eu!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora é só relaxaaar... Viu? Zero<n>preocupações! ☆"
+            "text": "Agora é só relaxaaar...\nViu? Zero<n>preocupações! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -205,23 +205,23 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e<n>correr\naté o outro lado do mundo<n>agora mesmo!"
+            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e correr<n>\naté o outro lado do mundo agora<n>mesmo!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Ah! Não acredito... Funcionou<n>mesmo?!"
+            "text": "Ah! Não acredito... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Mentira! Não acredito! Eu sou uma<n>gênia completa!"
+            "text": "Mentira! Não acredito! Eu\nsou uma gênia<n>completa!"
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> está<n>transbordando de\ntanto poder que<n>está quase irreconhecível!"
+            "text": "<chrname> está transbordando<n>de\ntanto poder que está quase<n>irreconhecível!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é um<n>\ngrande salto rumo ao nosso objetivo!"
         },
         {
             "name": "Mejiro Palmer",
@@ -229,11 +229,11 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e<n>não disparando..."
+            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e não<n>disparando..."
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname><n>\npiora rapidamente."
+            "text": "A condição de <chrname>\npiora<n>rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -241,11 +241,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso\ndar o<n>fora! Tchauzinho! ☆"
+            "text": "Bem, olha só a hora! Preciso\ndar o fora!<n>Tchauzinho! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que não devia testar<n>a nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
+            "text": "Eu devia saber que não devia testar a<n>nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -261,11 +261,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou<n>não, lá vou eu!"
+            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou não,<n>lá vou eu!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora é só relaxaaar... Viu? Zero<n>preocupações! ☆"
+            "text": "Agora é só relaxaaar...\nViu? Zero<n>preocupações! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -285,23 +285,23 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e<n>correr\naté o outro lado do mundo<n>agora mesmo!"
+            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e correr<n>\naté o outro lado do mundo agora<n>mesmo!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Ah! Não acredito... Funcionou<n>mesmo?!"
+            "text": "Ah! Não acredito... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Mentira! Não acredito! Eu sou uma<n>gênia completa!"
+            "text": "Mentira! Não acredito! Eu\nsou uma gênia<n>completa!"
         },
         {
             "name": "Monólogo",
-            "text": "Consigo sentir uma melhora enorme<n>\nnas habilidades de<n><chrname>!"
+            "text": "Consigo sentir uma melhora enorme\nnas<n>habilidades de <chrname>!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é um<n>\ngrande salto rumo ao nosso objetivo!"
         },
         {
             "name": "Mejiro Palmer",
@@ -309,11 +309,11 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e<n>não disparando..."
+            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e não<n>disparando..."
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname><n>\npiora rapidamente."
+            "text": "A condição de <chrname>\npiora<n>rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -321,11 +321,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso\ndar o<n>fora! Tchauzinho! ☆"
+            "text": "Bem, olha só a hora! Preciso\ndar o fora!<n>Tchauzinho! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que não devia testar<n>a nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
+            "text": "Eu devia saber que não devia testar a<n>nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -341,11 +341,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou<n>não, lá vou eu!"
+            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou não,<n>lá vou eu!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora é só relaxaaar... Viu? Zero<n>preocupações! ☆"
+            "text": "Agora é só relaxaaar...\nViu? Zero<n>preocupações! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -365,23 +365,23 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e<n>correr\naté o outro lado do mundo<n>agora mesmo!"
+            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e correr<n>\naté o outro lado do mundo agora<n>mesmo!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Ah! Não acredito... Funcionou<n>mesmo?!"
+            "text": "Ah! Não acredito... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Mentira! Não acredito! Eu sou uma<n>gênia completa!"
+            "text": "Mentira! Não acredito! Eu\nsou uma gênia<n>completa!"
         },
         {
             "name": "Monólogo",
-            "text": "O corpo inteiro de <chrname><n>\nestá irradiando um brilho saudável!<n>\nEla é o próprio retrato da saúde!"
+            "text": "O corpo inteiro de <chrname><n>\nestá irradiando um brilho saudável!\nEla é<n>o próprio retrato da saúde!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é um<n>\ngrande salto rumo ao nosso objetivo!"
         },
         {
             "name": "Mejiro Palmer",
@@ -389,11 +389,11 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e<n>não disparando..."
+            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e não<n>disparando..."
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname><n>\npiora rapidamente."
+            "text": "A condição de <chrname>\npiora<n>rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -401,11 +401,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso\ndar o<n>fora! Tchauzinho! ☆"
+            "text": "Bem, olha só a hora! Preciso\ndar o fora!<n>Tchauzinho! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que não devia testar<n>a nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
+            "text": "Eu devia saber que não devia testar a<n>nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -421,11 +421,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou<n>não, lá vou eu!"
+            "text": "Tudo bem, deixa comigo! Hora de<n>localizar\nesse chakra! Prontinho ou não,<n>lá vou eu!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Agora é só relaxaaar... Viu? Zero<n>preocupações! ☆"
+            "text": "Agora é só relaxaaar...\nViu? Zero<n>preocupações! ☆"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -445,23 +445,23 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e<n>correr\naté o outro lado do mundo<n>agora mesmo!"
+            "text": "Sinto tanto poder crescendo dentro de<n>\nmim! Sinto que poderia disparar e correr<n>\naté o outro lado do mundo agora<n>mesmo!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Ah! Não acredito... Funcionou<n>mesmo?!"
+            "text": "Ah! Não acredito... Funcionou mesmo?!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Mentira! Não acredito! Eu sou uma<n>gênia completa!"
+            "text": "Mentira! Não acredito! Eu\nsou uma gênia<n>completa!"
         },
         {
             "name": "Monólogo",
-            "text": "<chrname> está<n>transbordando\ncharme! Com certeza<n>vai atrair\ntodos os olhares por onde<n>passar!"
+            "text": "<chrname> está transbordando<n>\ncharme! Com certeza vai atrair\ntodos os<n>olhares por onde passar!"
         },
         {
             "name": "Monólogo",
-            "text": "Arriscamos e valeu a pena! Este é<n>um\ngrande salto rumo ao nosso<n>objetivo!"
+            "text": "Arriscamos e valeu a pena! Este é um<n>\ngrande salto rumo ao nosso objetivo!"
         },
         {
             "name": "Mejiro Palmer",
@@ -469,11 +469,11 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e<n>não disparando..."
+            "text": "Por que é tão difícil... levantar? Acho<n>que estou\nme... desmanchando... e não<n>disparando..."
         },
         {
             "name": "Monólogo",
-            "text": "A condição de <chrname><n>\npiora rapidamente."
+            "text": "A condição de <chrname>\npiora<n>rapidamente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -481,11 +481,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Bem, olha só a hora! Preciso\ndar o<n>fora! Tchauzinho! ☆"
+            "text": "Bem, olha só a hora! Preciso\ndar o fora!<n>Tchauzinho! ☆"
         },
         {
             "name": "Monólogo",
-            "text": "Eu devia saber que não devia testar<n>a nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
+            "text": "Eu devia saber que não devia testar a<n>nossa\nsorte. Não sou eu quem está<n>sofrendo,\nmas estou cheio de<n>arrependimento."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -513,7 +513,7 @@
         },
         {
             "name": "Mejiro Palmer",
-            "text": "O que foi tudo isso? Talvez eu tente<n>correr\natrás dela na próxima vez que<n>a vir."
+            "text": "O que foi tudo isso? Talvez eu tente<n>\ncorrer atrás dela na próxima vez que a<n>vir."
         },
         {
             "name": "Mejiro Palmer",
@@ -525,7 +525,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Fiquei curioso para saber quem essa<n>\nAnshinzawa realmente é, mas não<n>\nadianta ficar remoendo isso. O melhor<n>é\nesquecer o dia de hoje e seguir em<n>frente."
+            "text": "Fiquei curioso para saber quem essa<n>\nAnshinzawa realmente é, mas não<n>\nadianta ficar remoendo isso. O melhor é<n>\nesquecer o dia de hoje e seguir em<n>frente."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -537,7 +537,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "E então?! Não nos deixe em<n>suspense! Espera\num segundo... Há<n>quanto tempo estou aqui?"
+            "text": "E então?! Não nos deixe em suspense!<n>Espera\num segundo... Há quanto tempo<n>estou aqui?"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -561,7 +561,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O que foi tudo isso?<n><chrname>\ne eu nos<n>entreolhamos, confusos."
+            "text": "O que foi tudo isso? <chrname><n>\ne eu nos entreolhamos, confusos."
         }
     ]
 }

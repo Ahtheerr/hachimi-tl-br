@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Matikanefukukitaru insistiu para\nque<n>eu fosse ao santuário com\nela. No fim,<n>acabei indo, mas..."
+            "text": "Matikanefukukitaru insistiu para que eu<n>fosse ao\nsantuário com ela. No fim,<n>acabei indo, mas..."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ó deus do vigor, poderia, por favor,<n>\nacalmar sua ira e me conceder\num<n>pouco da sua energia?"
+            "text": "Ó deus do vigor, poderia, por favor,<n>acalmar\nsua ira e me conceder um pouco<n>da sua energia?"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "<i>Suspiro.</i> Não adiantou. Ainda estou<n>\nme sentindo do mesmo jeito.",
+            "text": "<i>Suspiro.</i> Não adiantou. Ainda\nestou me<n>sentindo do mesmo jeito.",
             "choice_data_list": [
                 "Você não está se sentindo bem?",
                 "Você não está se sentindo bem?"
@@ -22,15 +23,15 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Tenho estado tão ocupada<n>ultimamente\nque não tenho feito<n>minhas oferendas\nno santuário. Devo<n>ter irritado o\ndeus do vigor! Tenho<n>certeza disso!"
+            "text": "Tenho estado tão ocupada ultimamente<n>que não\ntenho feito minhas oferendas<n>no santuário. Devo\nter irritado o deus<n>do vigor! Tenho certeza disso!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ngh... Acho que não tem jeito. Vou<n>\naumentar um pouco minha oferta...<n>\nEm vez de cinco, vou oferecer<n>\ncinquenta ienes e rezar mais uma<n>vez!"
+            "text": "Ngh... Acho que não tem jeito. Vou<n>aumentar\num pouco minha oferta... Em<n>vez de cinco, vou\noferecer cinquenta<n>ienes e rezar mais uma vez!"
         },
         {
             "name": "Monólogo",
-            "text": "Parece que ela ainda está cansada.<n>\nProvavelmente devo reavaliar sua<n>programação\nde corridas para<n>garantir que ela possa\ndar o seu<n>melhor daqui para frente."
+            "text": "Parece que ela ainda está cansada.<n>\nProvavelmente devo reavaliar sua<n>\nprogramação de corridas para garantir<n>que\nela possa dar o seu melhor daqui<n>para frente."
         }
     ]
 }

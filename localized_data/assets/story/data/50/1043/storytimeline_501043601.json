@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Shinko Windy",
@@ -10,18 +11,18 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "I'm not gonna lose again! I'll\nshow<n>'em all how great I am!"
+            "text": "I'm not gonna lose again! I'll\nshow 'em all<n>how great I am!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Victory is all but guaranteed for an\nevil<n>prodigy like Wicked Windy!",
+            "text": "Victory is all but guaranteed for\nan evil<n>prodigy like Wicked Windy!",
             "choice_data_list": [
                 "Let's show them how powerful\nthe forces of evil truly are!"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Mwahaha! Just watch! All\nwill cower<n>in fear before me!"
+            "text": "Mwahaha! Just watch! All\nwill cower in<n>fear before me!"
         }
     ]
 }

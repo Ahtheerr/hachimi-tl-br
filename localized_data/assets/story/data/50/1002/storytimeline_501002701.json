@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Como acordei cedo, vou com calma<n>\naté a academia para aproveitar\nao<n>máximo o ar fresco da manhã."
+            "text": "Como acordei cedo, vou com calma\naté<n>a academia para aproveitar\nao máximo<n>o ar fresco da manhã."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Bom dia, Treinador. A\nmanhã está<n>linda, não está?",
+            "text": "Bom dia, Treinador. A\nmanhã está linda,<n>não está?",
             "choice_data_list": [
                 "Alguém parece estar animada hoje."
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim. Ontem tive um dia relaxante.\nOu<n>talvez seja por causa do\nbelo sonho<n>que tive esta noite...",
+            "text": "Sim. Ontem tive um dia relaxante. Ou<n>talvez seja\npor causa do belo sonho que<n>tive esta noite...",
             "choice_data_list": [
                 "Com o que você sonhou?"
             ]
@@ -32,7 +33,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka parece<n>completamente\nrevigorada e<n>transbordando\ndeterminação e<n>energia."
+            "text": "Silence Suzuka parece completamente<n>\nrevigorada e transbordando<n>\ndeterminação e energia."
         }
     ]
 }

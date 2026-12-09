@@ -1,7 +1,8 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "I'm walking by the river\non my day<n>off, when..."
+            "text": "I'm walking by the river on my day off,<n>when..."
         },
         {
             "name": "Twin Turbo",
@@ -9,7 +10,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "How about we take a break? We've<n>\nboth got races coming up, so we<n>\ncan't be overworking ourselves.",
+            "text": "How about we take a break? We've\nboth<n>got races coming up, so we\ncan't be<n>overworking ourselves.",
             "choice_data_list": [
                 "You two sure are working hard.",
                 "You two sure are working hard."
@@ -17,11 +18,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Well, I wasn't exactly planning\nto get<n>so carried away, but then..."
+            "text": "Well, I wasn't exactly planning to\nget so<n>carried away, but then..."
         },
         {
             "name": "Nice Nature",
-            "text": "Phew! I think that'll do it for today.\nI<n>know I'm up against some\nreal<n>speedsters in my next race,\nbut I<n>don't want to overdo it..."
+            "text": "Phew! I think that'll do it for today. I<n>know\nI'm up against some real<n>speedsters in my\nnext race, but I don't<n>want to overdo it..."
         },
         {
             "name": "Ikuno Dictus",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Ahaha, yeah. Can you believe it? All<n>this\nsweat from a light jog... That's<n>what I\nget for trying to do solo training<n>for once."
+            "text": "Ahaha, yeah. Can you believe it? All this<n>\nsweat from a light jog... That's what I get<n>\nfor trying to do solo training for once."
         },
         {
             "name": "Ikuno Dictus",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "You see, we are in the\nmiddle of a...<n>situation."
+            "text": "You see, we are in the middle of a...<n>situation."
         },
         {
             "name": "Twin Turbo",
@@ -57,19 +58,19 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "It looks like the wait\nwas well worth it,<n>Turbo."
+            "text": "It looks like the wait was well worth it,<n>Turbo."
         },
         {
             "name": "Twin Turbo",
-            "text": "Hm?! The wait was <i>whale</i> worth\nit?!<n>When it comes to seafood,\nI'm a fan<n>of scallops myself!"
+            "text": "Hm?! The wait was <i>whale</i> worth it?!<n>When it\ncomes to seafood, I'm a fan of<n>scallops myself!"
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Ah yes, I see you had a <i>whale</i> of a<n>time\nwaiting patiently to have a run<n>with Nature."
+            "text": "Ah yes, I see you had a <i>whale</i> of a time<n>\nwaiting patiently to have a run with<n>Nature."
         },
         {
             "name": "Twin Turbo",
-            "text": "Yep, that's right! I was waiting\nlike a<n>beached whale! And\nnow it's time to<n>race, Nature!"
+            "text": "Yep, that's right! I was waiting like a<n>beached\nwhale! And now it's time to<n>race, Nature!"
         },
         {
             "name": "Nice Nature",
@@ -77,23 +78,23 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Aaand that's how I ended up in this<n>\nhere situation. To be fair, this has<n>been\nsome good extra training for me<n>so far."
+            "text": "Aaand that's how I ended up in this\nhere<n>situation. To be fair, this has been\nsome<n>good extra training for me so far."
         },
         {
             "name": "Twin Turbo",
-            "text": "Yup! It's been great for me too! In<n>\nfact... I'm all done! Let's go home!"
+            "text": "Yup! It's been great for me too! In\nfact...<n>I'm all done! Let's go home!"
         },
         {
             "name": "Nice Nature",
-            "text": "...What?! We're going back\nalready?!<n>Do you always turbo boost\nthrough<n>your training like that?!"
+            "text": "...What?! We're going back\nalready?! Do<n>you always turbo boost\nthrough your<n>training like that?!"
         },
         {
             "name": "Nice Nature",
-            "text": "Oh, geez... Now there's someone\nelse<n>in front of the dorm.\nWhat's the deal<n>this time?"
+            "text": "Oh, geez... Now there's someone else in<n>\nfront of the dorm. What's the deal this<n>time?"
         },
         {
             "name": "Nice Nature",
-            "text": "...Hold up! You're the kids from<n>where I\nvolunteer! Now what's going<n>on here?!"
+            "text": "...Hold up! You're the kids from where I<n>\nvolunteer! Now what's going on here?!"
         },
         {
             "name": "Umamusume Kids",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Energetic Young Umamusume",
-            "text": "Um, so... We heard that you're gonna<n>run\nagainst real fast racers in your<n>next race!"
+            "text": "Um, so... We heard that you're gonna<n>run\nagainst real fast racers in your next<n>race!"
         },
         {
             "name": "Matikanetannhauser",
@@ -120,15 +121,15 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Nature, we know how hard you've<n>been working\nevery day in the<n>lead-up to your race."
+            "text": "Nature, we know how hard you've been<n>\nworking every day in the lead-up to your<n>race."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Yep! You might've laughed and said<n>\nyou didn't stand a chance when you<n>\nsaw the racer list, but you can't trick<n>us!"
+            "text": "Yep! You might've laughed and said\nyou<n>didn't stand a chance when you\nsaw the<n>racer list, but you can't trick us!"
         },
         {
             "name": "Nice Nature",
-            "text": "Hang on, I'm kinda having trouble<n>\nprocessing all this... So you guys<n>knew\nI was practicing on my own?<n>Oh, geez...",
+            "text": "Hang on, I'm kinda having trouble<n>\nprocessing all this... So you guys knew I<n>\nwas practicing on my own? Oh, geez...",
             "choice_data_list": [
                 "You've got some great friends.",
                 "You've got some great friends."
@@ -136,7 +137,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "<i>Siiiiigh...</i> I don't know if you should<n>\ncall them \"great\" or just plain \"nosy.\""
+            "text": "<i>Siiiiigh...</i> I don't know if you should\ncall<n>them \"great\" or just plain \"nosy.\""
         },
         {
             "name": "Nice Nature",
@@ -144,10 +145,10 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Even I can't help thinking I've gotta<n>win!\nAnd that's totally not like me!<n>Gahhhh!"
+            "text": "Even I can't help thinking I've gotta win!<n>\nAnd that's totally not like me! Gahhhh!"
         },
         {
-            "text": "Despite her disgruntled complaints,<n>\nNice Nature smiles and joins the<n>\nparty. It looks like the extra support<n>\nhas motivated her even more."
+            "text": "Despite her disgruntled complaints,<n>Nice Nature\nsmiles and joins the party. It<n>looks like the\nextra support has<n>motivated her even more."
         }
     ]
 }

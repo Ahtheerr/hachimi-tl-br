@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Taiki Shuttle",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Olhem só como a multidão tá feliz!<n>\nVocê também tá feliz, Trainer?",
+            "text": "Olhem só como a multidão tá feliz!\nVocê<n>também tá feliz, Trainer?",
             "choice_data_list": [
                 "Não poderia estar mais feliz!",
                 "Não poderia estar mais feliz!"
@@ -34,15 +35,15 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Uhuuu! Se todo mundo\ntá feliz, eu<n>também tô! ♪"
+            "text": "Uhuuu! Se todo mundo tá feliz, eu<n>também tô! ♪"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Essa foi mais uma vitória em uma<n>G1!\nQual será minha próxima<n>conquista?"
+            "text": "Essa foi mais uma vitória em uma G1!<n>\nQual será minha próxima conquista?"
         },
         {
             "name": "Monólogo",
-            "text": "Os fãs de Taiki Shuttle são atraídos<n>por\nsua velocidade. E a corrida que<n>permitirá a\ntodos apreciarem isso da<n>melhor maneira é...",
+            "text": "Os fãs de Taiki Shuttle são atraídos por<n>\nsua velocidade. E a corrida que<n>permitirá a\ntodos apreciarem isso da<n>melhor maneira é...",
             "choice_data_list": [
                 "A próxima será a Sprinters Stakes!",
                 "A próxima será a Sprinters Stakes!"

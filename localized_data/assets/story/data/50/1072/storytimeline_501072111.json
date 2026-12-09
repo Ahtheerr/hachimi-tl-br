@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Yaeno Muteki teve um desempenho<n>excepcional\nnos três primeiros anos<n>da Twinkle Series."
+            "text": "Yaeno Muteki teve um desempenho<n>excepcional\nnos três primeiros anos da<n>Twinkle Series."
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo em uma geração cheia\nde<n>corredoras formidáveis, ela\ncontinuou<n>correndo destemidamente e<n>\nconseguiu obter resultados tangíveis."
+            "text": "Mesmo em uma geração cheia\nde<n>corredoras formidáveis, ela\ncontinuou<n>correndo destemidamente e\nconseguiu<n>obter resultados tangíveis."
         },
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Treinador, terminei meus\nsprints<n>intervalados!"
+            "text": "Treinador, terminei meus sprints<n>intervalados!"
         },
         {
             "name": "Bamboo Memory",
@@ -38,11 +39,11 @@
         },
         {
             "name": "Bamboo Memory",
-            "text": "Ele me parou nos portões da<n>academia,\nentão eu o convidei para<n>entrar!"
+            "text": "Ele me parou nos portões da academia,<n>\nentão eu o convidei para entrar!"
         },
         {
             "name": "Bamboo Memory",
-            "text": "De qualquer forma, eu cuido\nda<n>papelada da visita enquanto\nvocês<n>dois botam o papo em dia!"
+            "text": "De qualquer forma, eu cuido\nda<n>papelada da visita enquanto\nvocês dois<n>botam o papo em dia!"
         },
         {
             "name": "Yaeno Muteki",
@@ -50,26 +51,26 @@
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Bem, eu esperava obter permissão<n>\npara observar o seu treino.\nTudo bem<n>para você, Treinador?",
+            "text": "Bem, eu esperava obter permissão para<n>observar\no seu treino. Tudo bem para<n>você, Treinador?",
             "choice_data_list": [
                 "Com certeza!"
             ]
         },
         {
             "name": "Yaeno Muteki",
-            "text": "O senhor deseja observar o meu<n>treino?"
+            "text": "O senhor deseja observar o meu treino?"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "É porque eu fui contra os<n>ensinamentos\ndo estilo Kongo<n>Yaegaki?"
+            "text": "É porque eu fui contra os ensinamentos<n>\ndo estilo Kongo Yaegaki?"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Afinal, eu desafiei os ensinamentos<n>que\nme diziam para suprimir minhas<n>emoções\ne, em vez disso, corri<n>tolamente de\nacordo com o meu<n>desejo por elogios..."
+            "text": "Afinal, eu desafiei os ensinamentos que<n>\nme diziam para suprimir minhas emoções<n>\ne, em vez disso, corri tolamente de<n>\nacordo com o meu desejo por elogios..."
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Sim... Mas não exatamente. Não acho<n>que você\ntenha ido contra os nossos<n>ensinamentos."
+            "text": "Sim... Mas não exatamente. Não acho<n>que\nvocê tenha ido contra os nossos<n>ensinamentos."
         },
         {
             "name": "Yaeno Muteki",
@@ -77,7 +78,7 @@
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Tenho certeza de que escolheu fazer<n>\nisso por necessidade em sua busca<n>\npela vitória, já que estava<n>enfrentando\numa série de oponentes<n>formidáveis."
+            "text": "Tenho certeza de que escolheu fazer<n>\nisso por necessidade em sua busca\npela<n>vitória, já que estava enfrentando\numa<n>série de oponentes formidáveis."
         },
         {
             "name": "Yaeno's Grandfather",
@@ -89,11 +90,11 @@
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Superar um defeito não é a única<n>prova de\ncrescimento. Reconhecê-lo e<n>aceitá-lo é uma\nforma de crescimento<n>igualmente válida."
+            "text": "Superar um defeito não é a única prova<n>de\ncrescimento. Reconhecê-lo e<n>aceitá-lo é uma\nforma de crescimento<n>igualmente válida."
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Sendo assim, não é que você tenha<n>\nido contra os nossos ensinamentos...<n>\nmas sim que se tornou mais forte."
+            "text": "Sendo assim, não é que você tenha\nido<n>contra os nossos ensinamentos...\nmas<n>sim que se tornou mais forte."
         },
         {
             "name": "Yaeno Muteki",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Treinador, seria correto presumir que<n>\nsugeriu que Yaeno libertasse a<n>chama\nferoz dentro dela porque<n>pensou o mesmo?",
+            "text": "Treinador, seria correto presumir que<n>\nsugeriu que Yaeno libertasse a chama<n>feroz\ndentro dela porque pensou o<n>mesmo?",
             "choice_data_list": [
                 "Isso mesmo."
             ]
@@ -116,7 +117,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Certo! Vamos para a pista,\nentão!<n>Venha comigo!"
+            "text": "Certo! Vamos para a pista,\nentão! Venha<n>comigo!"
         },
         {
             "name": "Sakura Chiyono O",
@@ -124,7 +125,7 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Hmm... Sinto que o meu tempo<n>\npoderia ter sido melhor..."
+            "text": "Hmm... Sinto que o meu tempo\npoderia<n>ter sido melhor..."
         },
         {
             "name": "Yaeno Muteki",
@@ -136,11 +137,11 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "...Neste ritmo, vou acabar ficando para<n>\ntrás. Terei que redobrar meus<n>esforços."
+            "text": "...Neste ritmo, vou acabar ficando para<n>\ntrás. Terei que redobrar meus esforços."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Ehehe! Muito obrigada por\ncorrerem<n>comigo hoje!"
+            "text": "Ehehe! Muito obrigada\npor correrem<n>comigo hoje!"
         },
         {
             "name": "Yaeno Muteki",
@@ -164,23 +165,23 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Tem também a Oguri, a Bamboo, a<n>Creek, a\nInari e muitas outras... Sou<n>abençoada com\num grande número<n>de adversárias dignas."
+            "text": "Tem também a Oguri, a Bamboo, a<n>Creek, a\nInari e muitas outras... Sou<n>abençoada com\num grande número de<n>adversárias dignas."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Competir com corredoras como elas<n>\nfoi o que me permitiu ficar mais forte..."
+            "text": "Competir com corredoras como elas\nfoi<n>o que me permitiu ficar mais forte..."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "E os dias que passo batalhando\ncom<n>elas são muito divertidos."
+            "text": "E os dias que passo batalhando\ncom elas<n>são muito divertidos."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Com elas, sou capaz de deixar o fogo<n>dentro\nde mim arder o mais quente<n>que eu desejar e\nenfrentá-las<n>revelando o meu verdadeiro eu."
+            "text": "Com elas, sou capaz de deixar o fogo<n>dentro\nde mim arder o mais quente que<n>eu desejar e\nenfrentá-las revelando o<n>meu verdadeiro eu."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "A satisfação de poder\nfazer isso é<n>incomparável."
+            "text": "A satisfação de poder fazer isso é<n>incomparável."
         },
         {
             "name": "Yaeno Muteki",
@@ -188,15 +189,15 @@
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Então esse é o caminho que<n>escolheu."
+            "text": "Então esse é o caminho que escolheu."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Sim, Mestre! Eu gostaria de continuar<n>\nconstruindo o meu próprio estilo<n>\nKongo Yaegaki através das corridas!"
+            "text": "Sim, Mestre! Eu gostaria de continuar<n>\nconstruindo o meu próprio estilo\nKongo<n>Yaegaki através das corridas!"
         },
         {
             "name": "Yaeno's Grandfather",
-            "text": "Então vá em frente! Siga o\ncaminho<n>no qual você acredita!"
+            "text": "Então vá em frente! Siga o\ncaminho no<n>qual você acredita!"
         },
         {
             "name": "Yaeno Muteki",
@@ -223,22 +224,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Yaeno Muteki e eu nos despedimos<n>do avô dela\nnos portões, e então<n>voltamos para dentro."
+            "text": "Yaeno Muteki e eu nos despedimos do<n>avô dela\nnos portões, e então voltamos<n>para dentro."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "No fim, tudo o que ele fez foi\nobservar<n>a nossa sessão de treino.",
+            "text": "No fim, tudo o que ele fez foi\nobservar a<n>nossa sessão de treino.",
             "choice_data_list": [
                 "Eu acho que ele estava muito feliz."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Pelo que ouvi dizer, o avô dela disse<n>\numa vez que ela nunca estaria<n>\nsozinha enquanto ele estivesse vivo."
+            "text": "Pelo que ouvi dizer, o avô dela\ndisse<n>uma vez que ela nunca estaria\nsozinha<n>enquanto ele estivesse vivo."
         },
         {
             "name": "Monólogo",
-            "text": "Tenho certeza de que ele ficou muito<n>feliz\nao vê-la competindo e rindo com<n>as amigas,\njá que ela costuma ser<n>tão reservada."
+            "text": "Tenho certeza de que ele ficou muito<n>feliz\nao vê-la competindo e rindo com as<n>amigas,\njá que ela costuma ser tão<n>reservada."
         },
         {
             "name": "Monólogo",
@@ -250,11 +251,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hehe... hehehe! Finalmente sinto que<n>\nele reconheceu a minha habilidade."
+            "text": "Hehe... hehehe! Finalmente sinto que\nele<n>reconheceu a minha habilidade."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "...Estou feliz por ter escolhido<n>\nacreditar em você, Treinador."
+            "text": "...Estou feliz por ter escolhido\nacreditar<n>em você, Treinador."
         },
         {
             "name": "Yaeno Muteki",
@@ -262,11 +263,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Em troca, eu confiei em\nvocê de todo<n>o coração."
+            "text": "Em troca, eu confiei em você de todo o<n>coração."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Se não fosse por você, meus<n>\nsentimentos ainda estariam\nardendo<n>lentamente dentro de mim.",
+            "text": "Se não fosse por você, meus<n>sentimentos ainda\nestariam ardendo<n>lentamente dentro de mim.",
             "choice_data_list": [
                 "Isso foi tudo graças a você\ne ao seu próprio esforço.",
                 "Isso foi tudo graças a você\ne ao seu próprio esforço."
@@ -274,7 +275,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Seus constantes elogios foram o que<n>\nme permitiram dar o meu melhor."
+            "text": "Seus constantes elogios foram o que\nme<n>permitiram dar o meu melhor."
         },
         {
             "name": "Yaeno Muteki",
@@ -282,7 +283,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Espero que continue a me<n>acompanhar\nem meu caminho a partir<n>de agora."
+            "text": "Espero que continue a me acompanhar<n>\nem meu caminho a partir de agora."
         }
     ]
 }

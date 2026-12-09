@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Funcionário do Karaokê",
-            "text": "Com licença. Aqui estão as\ntrês<n>porções para compartilhar."
+            "text": "Com licença. Aqui estão as três\nporções<n>para compartilhar."
         },
         {
             "name": "Tokai Teio",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Ufa! Tô cheia! Tá, vamos\npara a<n>próxima música..."
+            "text": "Ufa! Tô cheia! Tá, vamos\npara a próxima<n>música..."
         },
         {
             "name": "Tokai Teio",
-            "text": "...Hã? O que foi, Treinador? Tem<n>\nalguma coisa no meu rosto?",
+            "text": "...Hã? O que foi, Treinador?\nTem<n>alguma coisa no meu rosto?",
             "choice_data_list": [
                 "Talvez você devesse maneirar um pouco."
             ]
@@ -41,7 +42,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nesse instante, uma música<n>acelerada\ncomeça a tocar. Ela tem<n>uma coreografia\nelaborada de que<n>Teio gosta bastante."
+            "text": "Nesse instante, uma música acelerada<n>\ncomeça a tocar. Ela tem uma<n>coreografia\nelaborada de que Teio<n>gosta bastante."
         },
         {
             "name": "Tokai Teio",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "E, hum, você pode me dar um treino<n>\nespecial para consertar isso pra<n>ontem?!",
+            "text": "E, hum, você pode me dar um treino<n>\nespecial para consertar isso pra ontem?!",
             "choice_data_list": [
                 "Deixa comigo!",
                 "Deixa comigo!"
@@ -85,7 +86,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, Tokai Teio consegue<n>\nvoltar à forma e mais uma vez<n>executar\ngraciosamente seu<n>Passinho da Teio."
+            "text": "Depois disso, Tokai Teio consegue<n>\nvoltar à forma e mais uma vez executar<n>\ngraciosamente seu Passinho da Teio."
         }
     ]
 }

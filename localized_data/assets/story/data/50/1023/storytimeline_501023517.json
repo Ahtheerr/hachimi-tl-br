@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Certo dia, encontro a Biwa\nHayahide<n>no corredor, suspirando\npara o<n>próprio reflexo na janela."
+            "text": "Certo dia, encontro a Biwa\nHayahide no<n>corredor, suspirando\npara o próprio<n>reflexo na janela."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "<i>Suspiro...</i> Argh, não consigo nem<n>\nfazer as laterais abaixarem.",
+            "text": "<i>Suspiro...</i> Argh, não consigo\nnem fazer<n>as laterais abaixarem.",
             "choice_data_list": [
                 "O que você está fazendo?",
                 "O que você está fazendo?"
@@ -13,11 +14,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "O mesmo de sempre, infelizmente.<n>\nLidando com mais um dia de cabelo<n>\nrebelde. E a umidade de hoje deixou<n>a\nsituação especialmente crítica.<n><i>Suspiro...</i>"
+            "text": "O mesmo de sempre, infelizmente.<n>\nLidando com mais um dia de cabelo<n>\nrebelde. E a umidade de hoje deixou a<n>\nsituação especialmente crítica. <i>Suspiro...</i>"
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Desculpe pedir isso sempre,\nmas<n>você se importaria de dar\numa olhada<n>aqui atrás, Tick—"
+            "text": "Desculpe pedir isso sempre, mas você se<n>\nimportaria de dar uma olhada aqui<n>atrás, Tick—"
         },
         {
             "name": "Biwa Hayahide",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "D-desculpe! Por favor, não\nrepare em<n>mim. Achei que você\nfosse a Ticket<n>por um instante."
+            "text": "D-desculpe! Por favor, não repare em<n>mim.\nAchei que você fosse a Ticket por<n>um instante."
         },
         {
             "name": "Biwa Hayahide",

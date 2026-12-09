@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,34 +7,34 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "O-olá. Você é um treinador da<n>\nacademia, certo? Por acaso você<n>\ntambém assistiu a este filme?",
+            "text": "O-olá. Você é um treinador da<n>academia, certo?\nPor acaso você<n>também assistiu a este filme?",
             "choice_data_list": [
                 "Sim."
             ]
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "S-sério?! Se não se importar, eu<n>\nadoraria saber o que achou dele."
+            "text": "S-sério?! Se não se importar, eu\nadoraria<n>saber o que achou dele."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Desculpe perguntar de repente.\nÉ<n>que... este filme é baseado em\num<n>dos meus livros favoritos."
+            "text": "Desculpe perguntar de repente. É que...<n>este\nfilme é baseado em um dos meus<n>livros favoritos."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Estou tão feliz que ganhou uma<n>adaptação\npara o cinema, não<n>consigo evitar\nquerer saber o que os<n>outros acharam!",
+            "text": "Estou tão feliz que ganhou uma<n>adaptação\npara o cinema, não consigo<n>evitar\nquerer saber o que os outros<n>acharam!",
             "choice_data_list": [
-                "Aquela perseguição de\ncarro no final foi incrível.",
+                "Aquela perseguição de carro no final foi incrível.",
                 "O visual estava deslumbrante."
             ]
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Sim! Aquela cena me deixou\nroendo<n>as unhas também!"
+            "text": "Sim! Aquela cena me deixou\nroendo as<n>unhas também!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Não é de admirar que velocidade\ne<n>tensão sejam elementos\ntão<n>importantes para filmes...",
+            "text": "Não é de admirar que velocidade e<n>tensão\nsejam elementos tão importantes<n>para filmes...",
             "choice_data_list": [
                 "Com certeza deixam as coisas emocionantes,\nné?"
             ]
@@ -44,15 +45,15 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "A propósito, no romance, o herói e a<n>\nheroína originalmente se<n>confessaram\num ao outro enquanto<n>fugiam a pé..."
+            "text": "A propósito, no romance, o herói e a<n>\nheroína originalmente se confessaram<n>\num ao outro enquanto fugiam a pé..."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Mas acho que a cena ganhou muito<n>\nmais presença após ser mudada para<n>\numa perseguição de carro. A direção<n>\ndefensiva foi de tirar o fôlego<n>também!"
+            "text": "Mas acho que a cena ganhou muito\nmais<n>presença após ser mudada para\numa<n>perseguição de carro. A direção<n>\ndefensiva foi de tirar o fôlego também!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Eu gostaria que tivessem focado<n>mais\nnas sutilezas das emoções<n>deles, no\nentanto. Por exemplo, eles<n>poderiam ter\nabandonado o carro e<n>ido a pé para que..."
+            "text": "Eu gostaria que tivessem focado mais<n>\nnas sutilezas das emoções deles, no<n>\nentanto. Por exemplo, eles poderiam ter<n>\nabandonado o carro e ido a pé para<n>que..."
         },
         {
             "name": "Zenno Rob Roy",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O \"fangirlismo\" da Zenno Rob Roy é<n>tão\nacelerado e cheio de ação quanto<n>o filme."
+            "text": "O \"fangirlismo\" da Zenno Rob Roy é tão<n>\nacelerado e cheio de ação quanto o<n>filme."
         },
         {
             "name": "Zenno Rob Roy",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "A trilha sonora foi um<n>\nacompanhamento perfeito também.<n>\nOuvi-la realmente me renovou."
+            "text": "A trilha sonora foi um acompanhamento<n>perfeito\ntambém. Ouvi-la realmente me<n>renovou."
         },
         {
             "name": "Zenno Rob Roy",
@@ -76,17 +77,17 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "E quanto mais eu treinar, mais forte<n>\nficarei, o que significa que com<n>certeza\nme sairei bem na minha<n>próxima corrida!"
+            "text": "E quanto mais eu treinar, mais forte<n>\nficarei, o que significa que com certeza<n>\nme sairei bem na minha próxima corrida!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "E se eu continuar vencendo, minha<n>\nvida se tornará sua própria história..."
+            "text": "E se eu continuar vencendo, minha\nvida<n>se tornará sua própria história..."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Então alguém escreverá um livro<n>\nsobre mim, e ele ganhará sua\nprópria<n>adaptação para o cinema, e...",
+            "text": "Então alguém escreverá um livro\nsobre<n>mim, e ele ganhará sua própria<n>\nadaptação para o cinema, e...",
             "choice_data_list": [
-                "Eu irei assistir se fizerem\num filme da sua vida."
+                "Eu irei assistir se fizerem um filme da sua vida."
             ]
         },
         {
@@ -95,7 +96,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Aaaaah! Por favor, esqueça\ntudo o<n>que eu disse!"
+            "text": "Aaaaah! Por favor, esqueça tudo o que<n>eu disse!"
         }
     ]
 }

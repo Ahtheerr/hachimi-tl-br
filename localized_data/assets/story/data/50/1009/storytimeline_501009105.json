@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje é o primeiro dia do<n>\nacampamento de verão."
+            "text": "Hoje é o primeiro dia do\nacampamento<n>de verão."
         },
         {
             "name": "Daiwa Scarlet",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "<i>Suspiro...</i> E essa era a chance<n>\nperfeita para abrir vantagem\nsobre<n>ela. Que sorte a minha..."
+            "text": "<i>Suspiro...</i> E essa era a chance perfeita<n>para\nabrir vantagem sobre ela. Que<n>sorte a minha..."
         },
         {
             "name": "Daiwa Scarlet",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Vou precisar dar tudo de mim\nno<n>Tenno Sho de outono para\nvencê-la e<n>me tornar a número um.",
+            "text": "Vou precisar dar tudo de mim no Tenno<n>Sho de\noutono para vencê-la e me<n>tornar a número um.",
             "choice_data_list": [
                 "Vamos dar o nosso melhor!"
             ]
@@ -29,7 +30,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Este verão, vou treinar mais duro do<n>que\nnunca! Vou fazer o que for<n>preciso para\nme tornar a<n>Umamusume número um!"
+            "text": "Este verão, vou treinar mais duro do que<n>\nnunca! Vou fazer o que for preciso para<n>\nme tornar a Umamusume número um!"
         }
     ]
 }

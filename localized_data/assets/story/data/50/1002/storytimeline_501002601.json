@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Silence Suzuka",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu simplesmente não consigo<n>\nesquecer aquela última corrida..."
+            "text": "Eu simplesmente não consigo\nesquecer<n>aquela última corrida..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "No momento em que minha visão foi<n>\nbloqueada pelas outras corredoras...<n>eu me\nsenti presa... como se<n>estivesse sufocando.",
+            "text": "No momento em que minha visão foi<n>\nbloqueada pelas outras corredoras... eu<n>me\nsenti presa... como se estivesse<n>sufocando.",
             "choice_data_list": [
                 "É por isso que vamos ficar\nem primeiro desta vez!"
             ]

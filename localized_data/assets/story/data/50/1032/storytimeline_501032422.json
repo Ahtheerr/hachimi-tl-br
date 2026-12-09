@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Agnes Tachyon runs a magnificent<n>\nrace in the Japanese Derby."
+            "text": "Agnes Tachyon runs a magnificent\nrace<n>in the Japanese Derby."
         },
         {
             "name": "Monólogo",
-            "text": "Only the Kikuka Sho remains in the<n>\nTriple Crown tour. However, Agnes<n>\nTachyon reminds me not to get my<n>\nhopes up and returns to the academy.",
+            "text": "Only the Kikuka Sho remains in the<n>Triple Crown\ntour. However, Agnes<n>Tachyon reminds me not\nto get my<n>hopes up and returns to the academy.",
             "color_text_info_list": [
                 "Kikuka Sho"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Still uncertain as to whether or not<n>\nshe'll run in the Kikuka Sho, we\nbegin<n>our preparations all the same."
+            "text": "Still uncertain as to whether or not\nshe'll<n>run in the Kikuka Sho, we\nbegin our<n>preparations all the same."
         }
     ]
 }

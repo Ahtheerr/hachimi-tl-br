@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "A Fuku me disse que meu\nitem da<n>sorte hoje é a lua!"
+            "text": "A Fuku me disse que meu\nitem da sorte<n>hoje é a lua!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Acho que posso ganhar algum tipo\nde<n>poder incrível se eu correr à\nnoite!<n>Esta é a minha grande chance\nde ir<n>além da minha eu comum!",
+            "text": "Acho que posso ganhar algum tipo de<n>poder\nincrível se eu correr à noite! Esta<n>é a minha\ngrande chance de ir além da<n>minha eu comum!",
             "choice_data_list": [
                 "Vá lá e tente alcançar a lua!",
                 "Desculpe, mas você vai\nacabar se esforçando demais."
@@ -22,35 +23,35 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Certo! Prepare-se para ver\nmeu<n>upgrade de luz do luar!"
+            "text": "Certo! Prepare-se para ver\nmeu upgrade<n>de luz do luar!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "E lá vou eu, subindo e\navançando! Ei,<n>ei, mun! ♪"
+            "text": "E lá vou eu, subindo e avançando! Ei, ei,<n>mun! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Matikanetannhauser continua<n>\ncorrendo alegremente noite adentro."
+            "text": "Matikanetannhauser continua\ncorrendo<n>alegremente noite adentro."
         },
         {
             "name": "Matikanetannhauser",
             "text": "Hrm... Mas se o poder vem da luz do<n>luar...",
             "choice_data_list": [
-                "Só olhar para a lua já\nnão seria o suficiente?",
-                "Só olhar para a lua já\nnão seria o suficiente?"
+                "Só olhar para a lua já não seria o suficiente?",
+                "Só olhar para a lua já não seria o suficiente?"
             ]
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, agora que você falou, ela nunca<n>\ndisse que eu tinha que correr."
+            "text": "Ah, agora que você falou, ela\nnunca<n>disse que eu tinha que correr."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Nesse caso, eu vou só contemplar\na<n>lua do meu quarto hoje à noite\naté eu<n>estar cheia de poder!"
+            "text": "Nesse caso, eu vou só contemplar a lua<n>do meu\nquarto hoje à noite até eu estar<n>cheia de poder!"
         },
         {
             "name": "Monólogo",
-            "text": "Com isso decidido,<n>Matikanetannhauser\nvolta para o seu<n>dormitório."
+            "text": "Com isso decidido, Matikanetannhauser<n>\nvolta para o seu dormitório."
         }
     ]
 }

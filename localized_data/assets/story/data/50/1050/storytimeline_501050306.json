@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "<i>Suspiro.</i> Que bobões<n>despreocupados."
+            "text": "<i>Suspiro.</i> Que bobões despreocupados."
         },
         {
             "name": "Narita Taishin",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Hmph. Isso não é o bastante pra mim.<n>Não\nposso deixar as coisas<n>terminarem assim.",
+            "text": "Hmph. Isso não é o bastante pra mim.<n>Não\nposso deixar as coisas terminarem<n>assim.",
             "choice_data_list": [
                 "É!",
                 "É!"
@@ -61,7 +62,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Precisamos redobrar nossos<n>\nesforços para o Derby Japonês!",
+            "text": "Precisamos redobrar nossos\nesforços<n>para o Derby Japonês!",
             "choice_data_list": [
                 "Certo!",
                 "Certo!"
@@ -73,19 +74,19 @@
         },
         {
             "name": "Garota Ruiva",
-            "text": "Você foi incrível! Se você\nconseguiu,<n>então talvez... Só talvez..."
+            "text": "Você foi incrível! Se você conseguiu,<n>\nentão talvez... Só talvez..."
         },
         {
             "name": "Fan A",
-            "text": "Ora essa! Está tudo bem?\nPor que<n>está chorando?"
+            "text": "Ora essa! Está tudo bem?\nPor que está<n>chorando?"
         },
         {
             "name": "Monólogo",
-            "text": "Embora não tenha vencido, a atuação<n>\nimpressionante de Narita Taishin<n>parece ter\nconquistado o coração de<n>muitas pessoas."
+            "text": "Embora não tenha vencido, a atuação<n>\nimpressionante de Narita Taishin parece<n>ter\nconquistado o coração de muitas<n>pessoas."
         },
         {
             "name": "Monólogo",
-            "text": "Com a Satsuki Sho encerrada, é\nhora<n>de concentrarmos nossos\nesforços<n>no Derby Japonês!"
+            "text": "Com a Satsuki Sho encerrada, é\nhora de<n>concentrarmos nossos\nesforços no Derby<n>Japonês!"
         }
     ]
 }

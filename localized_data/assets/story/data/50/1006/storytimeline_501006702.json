@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Oguri Cap e eu estamos voltando\nde<n>um passeio quando..."
+            "text": "Oguri Cap e eu estamos voltando\nde um<n>passeio quando..."
         },
         {
             "name": "Umamusume A",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmm... Mexa as pernas... o\nmais<n>rápido que conseguir."
+            "text": "Hmm... Mexa as pernas... o\nmais rápido<n>que conseguir."
         },
         {
             "name": "Umamusume C",
-            "text": "Ah... Faz sentido. É meio simples,\nmas<n>já que foi você quem disse,\nacho que<n>vale a pena tentar!"
+            "text": "Ah... Faz sentido. É meio simples, mas já<n>que foi\nvocê quem disse, acho que vale<n>a pena tentar!"
         },
         {
             "name": "Umamusume B",
@@ -38,18 +39,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os fãs de Oguri vão embora,<n>\nparecendo bem satisfeitos."
+            "text": "Os fãs de Oguri vão embora,\nparecendo<n>bem satisfeitos."
         },
         {
             "name": "Oguri Cap",
             "text": "<i>...Suspiro.</i>",
             "choice_data_list": [
-                "Ainda não se acostumou\ncom tanta atenção, né?"
+                "Ainda não se acostumou com tanta atenção, né?"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Hmm... Nunca parei muito pra\npensar<n>nisso. Mas agora que\nvocê falou,<n>talvez seja verdade."
+            "text": "Hmm... Nunca parei muito pra pensar<n>nisso.\nMas agora que você falou, talvez<n>seja verdade."
         },
         {
             "name": "Oguri Cap",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Mas, quanto mais eu corro, mais<n>percebo que\nas pessoas vêm falar<n>comigo em público."
+            "text": "Mas, quanto mais eu corro, mais<n>percebo\nque as pessoas vêm falar<n>comigo em público."
         },
         {
             "name": "Oguri Cap",
@@ -68,8 +69,8 @@
             "text": "Tem alguma dica?",
             "choice_data_list": [
                 "Vamos pensar em algo juntos!",
-                "Às vezes, você só precisa\nse jogar de cabeça!",
-                "Às vezes, você só precisa\nse jogar de cabeça!"
+                "Às vezes, você só precisa se jogar de cabeça!",
+                "Às vezes, você só precisa se jogar de cabeça!"
             ]
         },
         {
@@ -77,13 +78,13 @@
             "text": "Tem alguma dica?",
             "choice_data_list": [
                 "Vamos pensar em algo juntos!",
-                "Às vezes, você só precisa\nse jogar de cabeça!",
-                "Às vezes, você só precisa\nse jogar de cabeça!"
+                "Às vezes, você só precisa se jogar de cabeça!",
+                "Às vezes, você só precisa se jogar de cabeça!"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "Obrigada. Tenho certeza de que nós<n>dois\nvamos conseguir bolar algum<n>tipo de plano."
+            "text": "Obrigada. Tenho certeza de que nós<n>dois\nvamos conseguir bolar algum tipo<n>de plano."
         },
         {
             "name": "Oguri Cap",
@@ -98,19 +99,19 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Enfim, o que quero dizer é que lidar<n>\ncom algo assim vai levar tempo."
+            "text": "Enfim, o que quero dizer é que lidar\ncom<n>algo assim vai levar tempo."
         },
         {
             "name": "Oguri Cap",
-            "text": "Então... conto com você pra me<n>\najudar até que a morte nos separe!"
+            "text": "Então... conto com você pra me\najudar<n>até que a morte nos separe!"
         },
         {
             "name": "Monólogo",
-            "text": "Deixando de lado a escolha peculiar<n>de\npalavras de Oguri Cap, decidimos<n>praticar\ncomo lidar com situações<n>envolvendo\ngrupos de pessoas da<n>idade dela."
+            "text": "Deixando de lado a escolha peculiar de<n>\npalavras de Oguri Cap, decidimos<n>praticar\ncomo lidar com situações<n>envolvendo\ngrupos de pessoas da idade<n>dela."
         },
         {
             "name": "Oguri Cap",
-            "text": "Você tem razão. Preciso fazer\nalguma<n>coisa a respeito. Me jogar\nde cabeça<n>pode ser difícil, mas, se é\nafundar ou<n>nadar, então vou nadar!"
+            "text": "Você tem razão. Preciso fazer alguma<n>coisa a\nrespeito. Me jogar de cabeça<n>pode ser difícil,\nmas, se é afundar ou<n>nadar, então vou nadar!"
         },
         {
             "name": "Oguri Cap",
@@ -126,11 +127,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Oguri Cap e eu seguimos\naté o centro<n>comercial, mas..."
+            "text": "Oguri Cap e eu seguimos até\no centro<n>comercial, mas..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Não sobrou nada... Acho que<n>\nchegamos tarde demais."
+            "text": "Não sobrou nada... Acho\nque chegamos<n>tarde demais."
         },
         {
             "name": "Shopper A",
@@ -138,7 +139,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Entendi. Então é meio que uma<n>corrida...\nDa próxima vez, vou<n>começar com tudo."
+            "text": "Entendi. Então é meio que uma corrida...<n>\nDa próxima vez, vou começar com tudo."
         },
         {
             "name": "Shopper B",
@@ -146,19 +147,19 @@
         },
         {
             "name": "Shopper B",
-            "text": "Aqui, podem ficar com esses.\nVocê e<n>seu treinador precisam\ncomer pra<n>recuperar as energias!"
+            "text": "Aqui, podem ficar com esses.\nVocê e seu<n>treinador precisam\ncomer pra recuperar<n>as energias!"
         },
         {
             "name": "Monólogo",
-            "text": "Recebemos dois croquetes\nque<n>estavam na promoção."
+            "text": "Recebemos dois croquetes\nque estavam<n>na promoção."
         },
         {
             "name": "Oguri Cap",
-            "text": "Sério? Muito obrigada! Vou dar\ntudo<n>de mim na próxima corrida!"
+            "text": "Sério? Muito obrigada! Vou dar\ntudo de<n>mim na próxima corrida!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Hm... Me jogar de cabeça foi uma<n>\nboa ideia. Nem fiquei nervosa, mesmo<n>\ncom tanta gente ao meu redor."
+            "text": "Hm... Me jogar de cabeça foi uma boa<n>\nideia. Nem fiquei nervosa, mesmo\ncom<n>tanta gente ao meu redor."
         },
         {
             "name": "Oguri Cap",

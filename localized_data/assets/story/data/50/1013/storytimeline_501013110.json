@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Conseguimos atravessar juntos\nos<n>três primeiros anos, tão\nimportantes<n>para nossa jornada."
+            "text": "Conseguimos atravessar juntos os três<n>primeiros\nanos, tão importantes para<n>nossa jornada."
         },
         {
             "name": "Monólogo",
-            "text": "Certo dia, enquanto apreciávamos<n>\ntudo o que havíamos conquistado..."
+            "text": "Certo dia, enquanto apreciávamos\ntudo<n>o que havíamos conquistado..."
         },
         {
             "name": "Mejiro McQueen",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "E, além disso, escreveram que<n>\nesperam que você também<n>compareça!"
+            "text": "E, além disso, escreveram que\nesperam<n>que você também compareça!"
         },
         {
             "name": "Mejiro McQueen",
@@ -41,7 +42,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "As damas usarão vestidos\nsimples, e<n>os cavalheiros, ternos.",
+            "text": "As damas usarão vestidos\nsimples, e os<n>cavalheiros, ternos.",
             "choice_data_list": [
                 "Estou ficando superansioso...",
                 "Estou ficando superansioso..."
@@ -57,11 +58,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Gostaria de apresentar devidamente<n>\na todos a pessoa que tenho orgulho<n>\nde chamar de meu treinador!"
+            "text": "Gostaria de apresentar devidamente\na<n>todos a pessoa que tenho orgulho\nde<n>chamar de meu treinador!"
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Espero que esteja preparado para<n>isso."
+            "text": "Espero que esteja preparado para isso."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "On my way back from an errand I<n>was given by\nDirector Akikawa,<n>Winning Ticket stops me."
+            "text": "On my way back from an errand I was<n>given by\nDirector Akikawa, Winning<n>Ticket stops me."
         },
         {
             "name": "Winning Ticket",
@@ -15,12 +16,12 @@
             "name": "Sweep Tosho",
             "text": "Another empty lead? White\nsnake,<n>where could you be?!",
             "choice_data_list": [
-                "Why are you looking for\na white snake anyway?"
+                "Why are you looking for a white snake anyway?"
             ]
         },
         {
             "name": "Sweep Tosho",
-            "text": "I need one for a good luck charm!\nIt's<n>a super high-level spell!"
+            "text": "I need one for a good luck charm!\nIt's a<n>super high-level spell!"
         },
         {
             "name": "Winning Ticket",
@@ -31,11 +32,11 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "She ran off before I had the chance<n>to! And\nwe didn't even have any<n>clues to go on!"
+            "text": "She ran off before I had the chance to!<n>And\nwe didn't even have any clues to go<n>on!"
         },
         {
             "name": "Sweep Tosho",
-            "text": "<i>Sigh...</i> I bet Granny'd use her\nmagic<n>and find it straight away.",
+            "text": "<i>Sigh...</i> I bet Granny'd use her\nmagic and<n>find it straight away.",
             "choice_data_list": [
                 "She sounds like an incredible woman.",
                 "She sounds like an incredible woman."
@@ -43,11 +44,11 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "She is! That's why I wanna be\na<n>great witch like her one day!"
+            "text": "She is! That's why I wanna be\na great<n>witch like her one day!"
         },
         {
             "name": "Winning Ticket",
-            "text": "In that case, let's go ask\nyour granny<n>to help us out!"
+            "text": "In that case, let's go ask\nyour granny to<n>help us out!"
         },
         {
             "name": "Sweep Tosho",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "I <i>will</i> find that white snake, and\nI <i>will</i><n>use it for the ritual! And\nthen I'll<n>become a real witch!"
+            "text": "I <i>will</i> find that white snake, and I <i>will</i> use<n>it for\nthe ritual! And then I'll become a<n>real witch!"
         },
         {
             "name": "Winning Ticket",
@@ -67,7 +68,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "You're really trying to make your<n>\ndream come true! That fighting\nspirit<n>makes me feel sooo... FIRED\nUP!<n>Wooo! Thanks for the boost!"
+            "text": "You're really trying to make your dream<n>\ncome true! That fighting spirit makes me<n>feel\nsooo... FIRED UP! Wooo! Thanks for<n>the boost!"
         },
         {
             "name": "Winning Ticket",
@@ -75,22 +76,22 @@
         },
         {
             "name": "Sweep Tosho",
-            "text": "Heh! Then the search is\nback on! You<n>help too!"
+            "text": "Heh! Then the search is back on! You<n>help too!"
         },
         {
             "name": "Monólogo",
-            "text": "And so I find myself roped into a<n>\nsnake hunt... We comb the fields<n>\ntogether but come up empty-handed."
+            "text": "And so I find myself roped into a\nsnake<n>hunt... We comb the fields\ntogether but<n>come up empty-handed."
         },
         {
             "name": "Sweep Tosho",
-            "text": "That's <i>it!</i> I'm tired of walking!\nI<n>wanna go hooooome!",
+            "text": "That's <i>it!</i> I'm tired of walking!\nI wanna go<n>hooooome!",
             "choice_data_list": [
                 "You're heading back already?"
             ]
         },
         {
             "name": "Winning Ticket",
-            "text": "We can't quit now! Let's search the<n>town!"
+            "text": "We can't quit now! Let's search the town!"
         },
         {
             "name": "Sweep Tosho",
@@ -98,11 +99,11 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "We have to try, no matter how slim<n>\nour chances! Come on, we're just<n>\ngetting warmed up here, guys!"
+            "text": "We have to try, no matter how\nslim our<n>chances! Come on, we're\njust getting<n>warmed up here, guys!"
         },
         {
             "name": "Winning Ticket",
-            "text": "I'm gonna give you all I got, Sweep! If<n>you\nfeel like dropping out, I'm gonna<n>pick you\nright back up! That's what<n>I'm here to do!"
+            "text": "I'm gonna give you all I got, Sweep! If<n>you\nfeel like dropping out, I'm gonna<n>pick you\nright back up! That's what I'm<n>here to do!"
         },
         {
             "name": "Sweep Tosho",
@@ -118,7 +119,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Whoa! Hold on a sec... Do you see<n>\nwhat I see in that store window?!"
+            "text": "Whoa! Hold on a sec... Do you see\nwhat<n>I see in that store window?!"
         },
         {
             "name": "Winning Ticket",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "With its geometric patterns and\neyes<n>like glass marbles, the snake\nlooks<n>like something an artist would\nmake...<n>Oh wait, it <i>is</i> a work of art.",
+            "text": "With its geometric patterns and eyes<n>like glass\nmarbles, the snake looks like<n>something an\nartist would make... Oh<n>wait, it <i>is</i> a work of art.",
             "choice_data_list": [
                 "It's not real."
             ]
@@ -137,23 +138,23 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Waaaah! I'm so sorry, Sweep!\nI<n>thought we finally had it! <i>Sob!</i>"
+            "text": "Waaaah! I'm so sorry, Sweep! I\nthought<n>we finally had it! <i>Sob!</i>"
         },
         {
             "name": "Sweep Tosho",
-            "text": "...It's fine, we'll go with this snake.<n>\nIt'll be less effective, but a doll\ncan<n>work as a substitute—at least,\nthat's<n>what my grimoire says."
+            "text": "...It's fine, we'll go with this snake. It'll<n>be less\neffective, but a doll can work as<n>a substitute—at\nleast, that's what my<n>grimoire says."
         },
         {
             "name": "Sweep Tosho",
-            "text": "Yep, this'll do! I'm gonna be a<n>\nfull-fledged witch, so I'll prove that I<n>\ncan pull this ritual off, real snake or<n>no!"
+            "text": "Yep, this'll do! I'm gonna be a<n>\nfull-fledged witch, so I'll prove that I\ncan<n>pull this ritual off, real snake or no!"
         },
         {
             "name": "Winning Ticket",
-            "text": "Sweep! Ohhhh, Sweeeeep! You're<n>\ngonna make such an amazing witch!"
+            "text": "Sweep! Ohhhh, Sweeeeep! You're\ngonna<n>make such an amazing witch!"
         },
         {
             "name": "Monólogo",
-            "text": "We successfully purchase—er,<n>\n\"capture\" the white snake,\nbringing a<n>joyful end to our ordeal."
+            "text": "We successfully purchase—er, \"capture\"<n>the\nwhite snake, bringing a joyful end to<n>our ordeal."
         }
     ]
 }

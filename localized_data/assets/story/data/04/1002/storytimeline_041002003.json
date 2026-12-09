@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Alguns dias depois, ao passar pela<n>pista de treinamento, vejo uma figura<n>familiar correndo pela reta final."
+            "text": "Alguns dias depois, ao passar pela pista<n>de treinamento,\nvejo uma figura familiar<n>correndo pela reta final."
         },
         {
             "name": "Monólogo",
-            "text": "É Silence Suzuka. Seu treinador não<n>está em lugar algum, então presumo<n>que ela esteja treinando sozinha."
+            "text": "É Silence Suzuka. Seu treinador não está<n>em lugar\nalgum, então presumo que ela<n>esteja treinando sozinha."
         },
         {
             "name": "Silence Suzuka",
@@ -17,11 +18,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Corro até Silence Suzuka, que está<n>caída, para me certificar de que não<n>se machucou."
+            "text": "Corro até Silence Suzuka, que está<n>caída,\npara me certificar de que não se<n>machucou."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Oh... d-desculpe. Estou bem, de<n>verdade. Minhas pernas só estão...<n>um pouco pesadas.",
+            "text": "Oh... d-desculpe. Estou bem, de<n>verdade.\nMinhas pernas só estão... um<n>pouco pesadas.",
             "choice_data_list": [
                 "É só isso mesmo?"
             ]
@@ -36,22 +37,22 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "É como se houvesse uma bola de<n>ferro presa a um dos meus<n>tornozelos. E, não importa o quanto<n>eu corra, tudo o que vejo é<n>escuridão...",
+            "text": "É como se houvesse uma bola de ferro<n>presa a um dos meus tornozelos.\nE, não<n>importa o quanto eu corra, tudo o que<n>vejo é escuridão...",
             "choice_data_list": [
                 "Talvez você esteja se esforçando demais."
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Demais? ...Não acho. Isso nunca foi<n>um problema para mim antes."
+            "text": "Demais? ...Não acho. Isso nunca foi um<n>problema para mim antes."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu costumava conseguir correr sem<n>me preocupar com nada. Correr era<n>tudo para mim."
+            "text": "Eu costumava conseguir correr sem me<n>\npreocupar com nada. Correr era tudo<n>para mim."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas agora... O que devo fazer?<n>...Nunca me senti assim antes."
+            "text": "Mas agora... O que devo fazer? ...Nunca<n>me senti assim antes."
         },
         {
             "name": "Silence Suzuka",
@@ -62,11 +63,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sua expressão não se parece nem<n>um pouco com aquele olhar de pura<n>felicidade que estou tão acostumado<n>a ver enquanto ela corre."
+            "text": "Sua expressão não se parece nem um<n>pouco com aquele olhar de\npura<n>felicidade que estou tão acostumado a<n>ver enquanto ela corre."
         },
         {
             "name": "Monólogo",
-            "text": "Temo que ela esteja perdendo de<n>vista sua verdadeira paixão. Deve<n>haver algo que eu possa fazer..."
+            "text": "Temo que ela esteja perdendo de vista<n>sua verdadeira\npaixão. Deve haver algo<n>que eu possa fazer..."
         },
         {
             "name": "Silence Suzuka",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "E talvez seja só impressão minha,<n>mas as estrelas parecem um pouco<n>mais brilhantes do que de costume<n>esta noite."
+            "text": "E talvez seja só impressão minha, mas as<n>estrelas parecem\num pouco mais<n>brilhantes do que de costume esta noite."
         },
         {
             "name": "Silence Suzuka",
@@ -82,13 +83,13 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pensando bem, naquela noite ela<n>falou com tanto carinho sobre sua<n>bela paisagem. Talvez Suzuka goste<n>de apreciar o cenário?"
+            "text": "Pensando bem, naquela noite ela falou<n>com tanto carinho sobre\nsua bela<n>paisagem. Talvez Suzuka goste de<n>apreciar o cenário?"
         },
         {
             "name": "Monólogo",
             "text": "Nesse caso...",
             "choice_data_list": [
-                "Você gostaria de tentar\ncorrer em outro lugar?"
+                "Você gostaria de tentar correr em outro lugar?"
             ]
         },
         {
@@ -104,7 +105,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Será que existe mesmo um lugar<n>assim perto da academia? Sinto que<n>já estou bastante acostumada com<n>todas as paisagens daqui...",
+            "text": "Será que existe mesmo um lugar assim<n>perto da academia? Sinto\nque já estou<n>bastante acostumada com todas as<n>paisagens daqui...",
             "choice_data_list": [
                 "Vou mostrar algo novo para você."
             ]
@@ -115,7 +116,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Felizmente, tenho exatamente o lugar<n>em mente. Os arredores são repletos<n>de uma vegetação exuberante, e há<n>bastante espaço aberto para correr."
+            "text": "Felizmente, tenho exatamente o lugar<n>em mente.\nOs arredores são repletos de<n>uma vegetação\nexuberante, e há<n>bastante espaço aberto para correr."
         },
         {
             "name": "Silence Suzuka",
@@ -123,7 +124,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "O céu abriu enquanto estávamos no<n>trem. Há tanto verde, banhado pela<n>luz do sol... É lindo."
+            "text": "O céu abriu enquanto estávamos no<n>trem. Há\ntanto verde, banhado pela luz<n>do sol... É lindo."
         },
         {
             "name": "Silence Suzuka",
@@ -146,7 +147,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "(Minhas pernas ainda estão um<n>pouco pesadas. Mas...)"
+            "text": "(Minhas pernas ainda estão um pouco<n>pesadas. Mas...)"
         },
         {
             "name": "Silence Suzuka",
@@ -162,11 +163,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "(A sensação de levantar poeira com<n>meus pés... Meu corpo esquentando...<n>A brisa fresca...)"
+            "text": "(A sensação de levantar poeira com<n>meus pés...\nMeu corpo esquentando... A<n>brisa fresca...)"
         },
         {
             "name": "Silence Suzuka",
-            "text": "(É isso. Essa sensação... Correr<n>assim...)"
+            "text": "(É isso. Essa sensação... Correr assim...)"
         },
         {
             "name": "Silence Suzuka",
@@ -178,7 +179,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "(Silêncio absoluto. Apenas os sons do<n>vento e do meu próprio coração<n>batendo. Este mundo é meu...)"
+            "text": "(Silêncio absoluto. Apenas os sons do<n>vento e do\nmeu próprio coração<n>batendo. Este mundo é meu...)"
         },
         {
             "name": "Silence Suzuka",
@@ -193,7 +194,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim, muito. Fazia um tempo que eu<n>não conseguia simplesmente correr<n>sem me preocupar com nada."
+            "text": "Sim, muito. Fazia um tempo que eu não<n>conseguia\nsimplesmente correr sem me<n>preocupar com nada."
         },
         {
             "name": "Silence Suzuka",
@@ -204,15 +205,15 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu adorava correr assim mesmo<n>quando era pequena. Um dia, meus<n>pais me incentivaram a tentar correr<n>em uma corrida."
+            "text": "Eu adorava correr assim mesmo quando<n>era pequena. Um dia,\nmeus pais me<n>incentivaram a tentar correr em uma<n>corrida."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Enquanto eu estivesse correndo, eu<n>estava feliz, então aceitei participar da<n>corrida... Mas... foi muito difícil no<n>começo."
+            "text": "Enquanto eu estivesse correndo, eu<n>estava feliz, então aceitei\nparticipar da<n>corrida... Mas... foi muito difícil no<n>começo."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu estava cercada por outras<n>crianças... Era barulhento, e eu me<n>sentia presa."
+            "text": "Eu estava cercada por outras crianças...<n>\nEra barulhento, e eu me sentia presa."
         },
         {
             "name": "Silence Suzuka",
@@ -223,11 +224,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Sim. Eu precisava ir para algum lugar<n>longe das outras, onde elas não<n>pudessem me alcançar. Então corri o<n>mais rápido que pude... e, de repente,<n>tudo se abriu diante de mim."
+            "text": "Sim. Eu precisava ir para algum lugar<n>longe das outras, onde\nelas não<n>pudessem me alcançar. Então corri o<n>mais rápido\nque pude... e, de repente,<n>tudo se abriu diante de mim."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Era... silencioso. E eu estava sozinha.<n>Cheguei a um lugar onde ninguém<n>mais conseguia chegar."
+            "text": "Era... silencioso. E eu estava sozinha.<n>Cheguei a\num lugar onde ninguém mais<n>conseguia chegar."
         },
         {
             "name": "Silence Suzuka",
@@ -235,11 +236,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "...Preciso chegar àquele lugar, nem<n>que seja só mais uma vez! Não me<n>importo com mais nada!"
+            "text": "...Preciso chegar àquele lugar, nem que<n>seja só\nmais uma vez! Não me importo<n>com mais nada!"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Acho que devo contar exatamente<n>como me sinto ao meu treinador. Que<n>não consigo correr se não estiver na<n>frente."
+            "text": "Acho que devo contar exatamente como<n>me sinto ao meu\ntreinador. Que não<n>consigo correr se não estiver na frente."
         },
         {
             "name": "Silence Suzuka",
@@ -251,7 +252,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Você se importaria de me<n>acompanhar quando eu contar a ela?<n>Não sou muito boa em falar, sabe..."
+            "text": "Você se importaria de me acompanhar<n>quando eu\ncontar a ela? Não sou muito<n>boa em falar, sabe..."
         },
         {
             "name": "Silence Suzuka",
@@ -262,7 +263,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, voltamos à academia para<n>conversar com o treinador de Silence<n>Suzuka..."
+            "text": "E assim, voltamos à academia para<n>conversar\ncom o treinador de Silence<n>Suzuka..."
         }
     ]
 }

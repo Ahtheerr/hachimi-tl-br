@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, when Ines Fujin is riding<n>\nher bike to a far-off running course..."
+            "text": "One day, when Ines Fujin is riding\nher<n>bike to a far-off running course..."
         },
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "O-okay, I just have to patch\nit up! I'm<n>pretty sure I have\nsomething that'll<n>work. Um... Uh..."
+            "text": "O-okay, I just have to patch it up! I'm<n>pretty\nsure I have something that'll<n>work. Um... Uh..."
         },
         {
             "name": "Ines Fujin",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh man. Guess I'm all out of luck.<n>\nBetter get it fixed at a repair shop..."
+            "text": "Oh man. Guess I'm all out of luck.\nBetter<n>get it fixed at a repair shop..."
         }
     ]
 }

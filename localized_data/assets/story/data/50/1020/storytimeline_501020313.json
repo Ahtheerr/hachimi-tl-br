@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Seiun Sky",
@@ -29,15 +30,15 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "É, foi uma boa corrida...\nmas não foi<n>só isso."
+            "text": "É, foi uma boa corrida... mas não foi só<n>isso."
         },
         {
             "name": "Seiun Sky",
-            "text": "Depois dessa corrida, sinto que a\nSpe<n>tirou de mim tudo que podia tirar."
+            "text": "Depois dessa corrida, sinto que a Spe<n>\ntirou de mim tudo que podia tirar."
         },
         {
             "name": "Seiun Sky",
-            "text": "Ela provavelmente já está pensando<n>na\npróxima corrida, em derrotar a<n>Grass."
+            "text": "Ela provavelmente já está pensando na<n>\npróxima corrida, em derrotar a Grass."
         },
         {
             "name": "Seiun Sky",
@@ -60,14 +61,14 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "É por isso que tenho usado a\ncabeça<n>pra vencer. Meio óbvio, né?",
+            "text": "É por isso que tenho usado a\ncabeça pra<n>vencer. Meio óbvio, né?",
             "choice_data_list": [
                 "Sky..."
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Ei, Treinador? Sobre a nossa\npróxima<n>corrida... Eu tava\npensando na<n>Takarazuka Kinen.",
+            "text": "Ei, Treinador? Sobre a nossa próxima<n>corrida...\nEu tava pensando na<n>Takarazuka Kinen.",
             "color_text_info_list": [
                 "Takarazuka Kinen"
             ]
@@ -78,11 +79,11 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Acho que tanto a Spe quanto a\nGrass<n>vão correr nela. E tem uma\ncoisa que<n>eu quero confirmar lá."
+            "text": "Acho que tanto a Spe quanto a Grass<n>vão correr\nnela. E tem uma coisa que eu<n>quero confirmar lá."
         },
         {
             "name": "Monólogo",
-            "text": "Não era uma corrida que eu tinha em<n>\nmente pra ela... Mas olhando nos<n>\nolhos determinados da Sky, só tem<n>\numa resposta que eu posso dar.",
+            "text": "Não era uma corrida que eu tinha em<n>mente\npra ela... Mas olhando nos olhos<n>determinados\nda Sky, só tem uma<n>resposta que eu posso dar.",
             "choice_data_list": [
                 "Vamos nessa. Vamos correr\nna Takarazuka Kinen!"
             ]
@@ -93,7 +94,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Beleza. Eu vou virar o jogo mais uma<n>\nvez. Eu consigo... eu preciso<n>conseguir."
+            "text": "Beleza. Eu vou virar o jogo mais uma<n>\nvez. Eu consigo... eu preciso conseguir."
         }
     ]
 }

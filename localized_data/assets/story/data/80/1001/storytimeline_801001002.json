@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Special Week",
-            "text": "<i>Suspiro...</i> Acho que não adianta tentar<n>\nesconder que eu estava cantando...<n>\nSabe, hoje é minha folga, então\neu<n>estava pensando no que fazer."
+            "text": "<i>Suspiro...</i> Acho que não adianta tentar<n>esconder\nque eu estava cantando...<n>Sabe, hoje é minha\nfolga, então eu<n>estava pensando no que fazer."
         },
         {
             "name": "Special Week",
@@ -25,15 +26,15 @@
         },
         {
             "name": "Special Week",
-            "text": "Estou tentada a sair para comer\nalgo<n>gostoso, mas talvez eu\ndevesse ir<n>dar uma corridinha..."
+            "text": "Estou tentada a sair para comer algo<n>gostoso,\nmas talvez eu devesse ir dar<n>uma corridinha..."
         },
         {
             "name": "Special Week",
-            "text": "Lá em Hokkaido, o único lugar\nonde<n>eu podia ir nas folgas era na\nfazenda<n>vizinha, então não estou\nacostumada<n>a ter tantas opções. Ehehe."
+            "text": "Lá em Hokkaido, o único lugar onde eu<n>podia\nir nas folgas era na fazenda<n>vizinha, então não\nestou acostumada a<n>ter tantas opções. Ehehe."
         },
         {
             "name": "Special Week",
-            "text": "O que você acha que eu deveria<n>fazer?",
+            "text": "O que você acha que eu deveria fazer?",
             "choice_data_list": [
                 "Você deveria se dar um mimo e comer algo\ngostoso.",
                 "Você deveria se dar um mimo e comer algo\ngostoso.",
@@ -42,7 +43,7 @@
         },
         {
             "name": "Special Week",
-            "text": "O que você acha que eu deveria<n>fazer?",
+            "text": "O que você acha que eu deveria fazer?",
             "choice_data_list": [
                 "Você deveria se dar um mimo e comer algo\ngostoso.",
                 "Você deveria se dar um mimo e comer algo\ngostoso.",
@@ -63,7 +64,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Oh, essa também é uma opção! Acho<n>que\nmorar na cidade significa que eu<n>*posso*\naproveitar ao máximo e<n>fazer algo assim!"
+            "text": "Oh, essa também é uma opção! Acho<n>que\nmorar na cidade significa que eu<n>*posso*\naproveitar ao máximo e fazer<n>algo assim!"
         },
         {
             "name": "Special Week",
@@ -75,11 +76,11 @@
         },
         {
             "name": "Special Week",
-            "text": "Certinho! Vou sair e visitar *todos*<n>\nos lugares! Obrigada pelo conselho!"
+            "text": "Certinho! Vou sair e visitar *todos*\nos<n>lugares! Obrigada pelo conselho!"
         },
         {
             "name": "Monólogo",
-            "text": "E com isso, Special Week\nsai<n>correndo com alegria."
+            "text": "E com isso, Special Week\nsai correndo<n>com alegria."
         }
     ]
 }

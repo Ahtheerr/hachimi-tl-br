@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "After an outing with Ines Fujin, I<n>\naccompany her to the amusement<n>\npark where she'll be working today."
+            "text": "After an outing with Ines Fujin, I<n>\naccompany her to the amusement\npark<n>where she'll be working today."
         },
         {
             "name": "Ines Fujin",
-            "text": "Trainer, you're such a worrier! It's<n>\nstill bright out—you didn't have to<n>\ncome all the way here with me.",
+            "text": "Trainer, you're such a worrier! It's\nstill<n>bright out—you didn't have\nto come all<n>the way here with me.",
             "choice_data_list": [
-                "Just think of it as the\nlast stop of our trip."
+                "Just think of it as the last stop of our trip."
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "Hehe. Well, thanks! Okay,\ntime to<n>scrub this place clean!"
+            "text": "Hehe. Well, thanks! Okay,\ntime to scrub<n>this place clean!"
         },
         {
             "name": "Shift Supervisor",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Shift Supervisor",
-            "text": "We're a little short-staffed today,\nso I<n>made some last-minute\nchanges to<n>people's posts. Ines,\nyou'll be on<n>haunted house duty!"
+            "text": "We're a little short-staffed today, so I<n>made\nsome last-minute changes to<n>people's posts.\nInes, you'll be on<n>haunted house duty!"
         },
         {
             "name": "Ines Fujin",
@@ -33,14 +34,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ines Fujin freezes up as a\ndisturbed<n>expression spreads\nacross her face. I<n>vaguely recall that\nshe's not great<n>with scary stuff...",
+            "text": "Ines Fujin freezes up as a disturbed<n>expression\nspreads across her face. I<n>vaguely recall\nthat she's not great with<n>scary stuff...",
             "choice_data_list": [
                 "Are you going to be okay?\nDoesn't horror stuff scare—"
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "I-I'm just peachy! I can <i>totally</i>\nhandle<n>a haunted house!"
+            "text": "I-I'm just peachy! I can <i>totally</i>\nhandle a<n>haunted house!"
         },
         {
             "name": "Monólogo",
@@ -60,26 +61,26 @@
         },
         {
             "name": "Monólogo",
-            "text": "Having changed into work attire, Ines<n>\nFujin arrives at the haunted house<n>\nlooking disgruntled. The reason<n>being..."
+            "text": "Having changed into work attire, Ines<n>\nFujin arrives at the haunted house<n>\nlooking disgruntled. The reason being..."
         },
         {
             "name": "Ines Fujin",
-            "text": "Ugh, you worry <i>way</i> too much! I know<n>\nmy supervisor's fine with it and all,<n>\nbut asking to observe me on the job?",
+            "text": "Ugh, you worry <i>way</i> too much! I know<n>\nmy supervisor's fine with it and all,\nbut<n>asking to observe me on the job?",
             "choice_data_list": [
                 "Sorry, but I'm just worried about you."
             ]
         },
         {
             "name": "Ines Fujin",
-            "text": "...Well, I guess four hands\nare better<n>than two."
+            "text": "...Well, I guess four hands are better<n>than two."
         },
         {
             "name": "Ines Fujin",
-            "text": "The haunted house is closed right<n>now\nbecause of some machine<n>malfunctions.\nNo one else has been<n>assigned here, so\nyou're helping me<n>scrub this place down!"
+            "text": "The haunted house is closed right now<n>\nbecause of some machine malfunctions.<n>\nNo one else has been assigned here, so<n>\nyou're helping me scrub this place down!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Since you're here, I'll teach\nyou the<n>art of cleaning! First,\nyou start with<n>the ceiling dust—"
+            "text": "Since you're here, I'll teach you the art<n>of\ncleaning! First, you start with the<n>ceiling dust—"
         },
         {
             "name": "Monólogo",
@@ -91,15 +92,15 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "...Wh-whoa, what gives? Oh,\nlooks<n>like I got my foot tangled\nin the<n>vacuum cable... Ahaha..."
+            "text": "...Wh-whoa, what gives? Oh, looks like I<n>got\nmy foot tangled in the vacuum<n>cable... Ahaha..."
         },
         {
             "name": "Ines Fujin",
-            "text": "...Phew! I think that's most of it done.<n>I'm\nfeeling extra worn out today,<n>though—huh?"
+            "text": "...Phew! I think that's most of it done. I'm<n>\nfeeling extra worn out today,<n>though—huh?"
         },
         {
             "name": "Ines Fujin",
-            "text": "Ugh, someone's left their cleaning<n>\ncloth under the sofa. Guess they<n>\nforget to put it away. ...Okay, got it."
+            "text": "Ugh, someone's left their cleaning\ncloth<n>under the sofa. Guess they\nforget to put<n>it away. ...Okay, got it."
         },
         {
             "name": "Monólogo",
@@ -111,7 +112,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Lying underneath the sofa, hidden out<n>\nof view, is a mummy puppet. Its eyes<n>\nhappen to meet Ines Fujin's and—"
+            "text": "Lying underneath the sofa, hidden\nout<n>of view, is a mummy puppet. Its\neyes<n>happen to meet Ines Fujin's and—"
         },
         {
             "name": "Ines Fujin",
@@ -130,20 +131,20 @@
         },
         {
             "name": "Monólogo",
-            "text": "We somehow finish our cleaning<n>duties,\nbut Ines Fujin looks<n>completely exhausted.\nI feel like I<n>should break the silence...",
+            "text": "We somehow finish our cleaning duties,<n>\nbut Ines Fujin looks completely<n>exhausted.\nI feel like I should break the<n>silence...",
             "choice_data_list": [
                 "It's okay to admit when you\ncan't handle something.",
                 "It's okay to admit when you\ncan't handle something.",
-                "It was interesting seeing\nyou react like that."
+                "It was interesting seeing you react like that."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "We somehow finish our cleaning<n>duties,\nbut Ines Fujin looks<n>completely exhausted.\nI feel like I<n>should break the silence...",
+            "text": "We somehow finish our cleaning duties,<n>\nbut Ines Fujin looks completely<n>exhausted.\nI feel like I should break the<n>silence...",
             "choice_data_list": [
                 "It's okay to admit when you\ncan't handle something.",
                 "It's okay to admit when you\ncan't handle something.",
-                "It was interesting seeing\nyou react like that."
+                "It was interesting seeing you react like that."
             ]
         },
         {
@@ -152,7 +153,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Truth is, my supervisor's kind<n>enough\nto adjust my shifts when I<n>have training."
+            "text": "Truth is, my supervisor's kind enough\nto<n>adjust my shifts when I have training."
         },
         {
             "name": "Ines Fujin",
@@ -160,42 +161,42 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "But if you hadn't been there,\nTrainer,<n>I probably would've only\ncaused my<n>supervisor a headache."
+            "text": "But if you hadn't been there, Trainer, I<n>probably\nwould've only caused my<n>supervisor a headache."
         },
         {
             "name": "Ines Fujin",
-            "text": "...Yeah, you're right! I should ask\nfor<n>help when I need it. Okay,\nI'll show<n>my gratitude with..."
+            "text": "...Yeah, you're right! I should ask for<n>help when\nI need it. Okay, I'll show my<n>gratitude with..."
         },
         {
             "name": "Ines Fujin",
-            "text": "A good race! I think that suits me<n>best!"
+            "text": "A good race! I think that suits me best!"
         },
         {
             "name": "Monólogo",
-            "text": "I come away impressed by Ines<n>\nFujin's strong sense of duty—and by<n>\nthe way she somehow utilized<n>today's\nevents to fuel her passion<n>for racing!"
+            "text": "I come away impressed by Ines Fujin's<n>\nstrong sense of duty—and by the\nway<n>she somehow utilized today's\nevents to<n>fuel her passion for racing!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Oh, you thought that was entertaining,<n>huh?!\nHey now, it's not nice to tease<n>people!"
+            "text": "Oh, you thought that was entertaining,<n>\nhuh?! Hey now, it's not nice to tease<n>people!"
         },
         {
             "name": "Ines Fujin",
-            "text": "<i>Sigh...</i> I made a real spectacle of<n>\nmyself today, huh? I was so lame!"
+            "text": "<i>Sigh...</i> I made a real spectacle of\nmyself<n>today, huh? I was so lame!"
         },
         {
             "name": "Ines Fujin",
-            "text": "Trainer, could you keep what<n>\nhappened today between us?\nI'm<n>really embarrassed about it...",
+            "text": "Trainer, could you keep what happened<n>today\nbetween us? I'm really<n>embarrassed about it...",
             "choice_data_list": [
                 "Sure thing."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "I tell her that no matter how\nlame she<n>might have seemed\ntoday, I won't tell<n>a soul about it."
+            "text": "I tell her that no matter how lame she<n>might\nhave seemed today, I won't tell a<n>soul about it."
         },
         {
             "name": "Ines Fujin",
-            "text": "Hehe. You sure you can keep it<n>\nsecret? You might never see me<n>\nmess up this bad again, you know?"
+            "text": "Hehe. You sure you can keep it\nsecret?<n>You might never see me\nmess up this<n>bad again, you know?"
         },
         {
             "name": "Ines Fujin",
@@ -203,7 +204,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ines Fujin smiles softly. It\nlooks like<n>this experience has\nbrought us even<n>closer together!"
+            "text": "Ines Fujin smiles softly. It looks like this<n>\nexperience has brought us even closer<n>together!"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Caster",
-            "text": "Incredible! Grass Wonder finishes in<n>\nthe lead! Overtaking everything, she<n>\nstands atop this battle of the century!"
+            "text": "Incredible! Grass Wonder finishes in\nthe<n>lead! Overtaking everything, she\nstands<n>atop this battle of the century!"
         },
         {
             "name": "Monólogo",
@@ -12,7 +13,7 @@
             "name": "Grass Wonder",
             "text": "Trainer! I...",
             "choice_data_list": [
-                "Congratulations on\ngetting first place, Grass!"
+                "Congratulations on getting first place, Grass!"
             ]
         },
         {
@@ -21,11 +22,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh... Hehe. What should I say? I<n>should have\nstudied more Japanese<n>for this moment."
+            "text": "Oh... Hehe. What should I say? I should<n>have\nstudied more Japanese for this<n>moment."
         },
         {
             "name": "Grass Wonder",
-            "text": "Though even if I had, I doubt I\ncould<n>find the words to express\nwhat I'm<n>feeling right now."
+            "text": "Though even if I had, I doubt I could<n>find the\nwords to express what I'm<n>feeling right now."
         },
         {
             "text": "This exhilaration is indescribable!"
@@ -54,18 +55,18 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "One opportunity isn't enough. I\nwant<n>to run against you again."
+            "text": "One opportunity isn't enough. I\nwant to<n>run against you again."
         },
         {
             "name": "Silence Suzuka",
-            "text": "And next time... I won't give\nup the<n>lead. Not for a second."
+            "text": "And next time... I won't give\nup the lead.<n>Not for a second."
         },
         {
             "name": "Grass Wonder",
             "text": "I'll take those words to heart."
         },
         {
-            "text": "UUURAAAGH! I hate this, I\nhate this, I<n>HATE THIIIIIS!"
+            "text": "UUURAAAGH! I hate this,\nI hate this, I<n>HATE THIIIIIS!"
         },
         {
             "name": "El Condor Pasa",
@@ -81,7 +82,7 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "And you're hurtin' my\nheart! So just<n>deal with it!"
+            "text": "And you're hurtin' my heart! So just deal<n>with it!"
         },
         {
             "name": "Grass Wonder",
@@ -93,11 +94,11 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "I'm gonna leave Japan, travel the<n>world, and\ngrow stronger! And<n>stronger! And <i>stronger!</i>"
+            "text": "I'm gonna leave Japan, travel the world,<n>and\ngrow stronger! And stronger! And<n><i>stronger!</i>"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Then, I'm gonna come back like\na<n>burnin' phoenix! And that's the<n>\nmoment you'll finally taste defeat!"
+            "text": "Then, I'm gonna come back like\na<n>burnin' phoenix! And that's the\nmoment<n>you'll finally taste defeat!"
         },
         {
             "name": "Grass Wonder",
@@ -113,15 +114,15 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "It's good that I experienced\nthis<n>before headin' off."
+            "text": "It's good that I experienced\nthis before<n>headin' off."
         },
         {
             "name": "El Condor Pasa",
-            "text": "When I go out there to captivate the<n>\nworld... I'll need to remember how<n>\nyour runnin' always captivated me."
+            "text": "When I go out there to captivate the<n>\nworld... I'll need to remember how\nyour<n>runnin' always captivated me."
         },
         {
             "name": "Reporter A",
-            "text": "Wh-whoa... Wh-what have we just<n>seen?!"
+            "text": "Wh-whoa... Wh-what have we just seen?!"
         },
         {
             "name": "Reporter A",
@@ -129,10 +130,10 @@
         },
         {
             "name": "Reporter A",
-            "text": "Grass Wonder carves her name into<n>\nUmamusume history, ushering in a<n>new age!"
+            "text": "Grass Wonder carves her name into<n>\nUmamusume history, ushering in a new<n>age!"
         },
         {
-            "text": "Grass Wonder! I have to write\nabout<n>this! It'll be the best\narticle anyone's<n>ever read!"
+            "text": "Grass Wonder! I have to write about<n>this!\nIt'll be the best article anyone's<n>ever read!"
         },
         {
             "name": "Reporter A",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "My, my, look how pumped that<n>\nreporter is. Hehe, how adorbs."
+            "text": "My, my, look how pumped that\nreporter<n>is. Hehe, how adorbs."
         },
         {
             "name": "Special Week",
@@ -152,7 +153,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Y-yes?! Sorry, were you talking to<n>me?!"
+            "text": "Y-yes?! Sorry, were you talking to me?!"
         },
         {
             "name": "Maruzensky",
@@ -160,7 +161,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "You seem mad hung up on<n>\nsomething. Am I on the mark?"
+            "text": "You seem mad hung up on\nsomething.<n>Am I on the mark?"
         },
         {
             "name": "Special Week",
@@ -172,7 +173,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Suzuka, El, and Grass...\nIt's almost<n>scary..."
+            "text": "Suzuka, El, and Grass... It's almost<n>scary..."
         },
         {
             "name": "Special Week",
@@ -192,7 +193,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "First Grass Wonder, now Special<n>Week."
+            "text": "First Grass Wonder, now Special Week."
         },
         {
             "name": "Maruzensky",
@@ -200,19 +201,19 @@
         },
         {
             "name": "Maruzensky",
-            "text": "I'm just trying to be supportive\nso<n>they can all become big\nand strong. Is<n>that not normal?"
+            "text": "I'm just trying to be supportive so they<n>can all\nbecome big and strong. Is that<n>not normal?"
         },
         {
             "name": "Maruzensky",
-            "text": "And besides... you're\ncalling <i>me</i><n>\"self-indulgent\"?"
+            "text": "And besides... you're calling <i>me</i><n>\"self-indulgent\"?"
         },
         {
             "name": "Maruzensky",
-            "text": "How many Umamusume do you<n>know that aren't?"
+            "text": "How many Umamusume\ndo you know<n>that aren't?"
         },
         {
             "name": "Grass Wonder",
-            "text": "Trainer, concerning our next race<n>goal...",
+            "text": "Trainer, concerning our next race goal...",
             "choice_data_list": [
                 "Do you have one in mind?",
                 "Do you have one in mind?"
@@ -224,11 +225,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "There won't be a repeat of last<n>\nyear's half-heartedness. This year, I<n>\nmust show how much I've improved."
+            "text": "There won't be a repeat of last\nyear's<n>half-heartedness. This year, I\nmust show<n>how much I've improved."
         },
         {
             "name": "Grass Wonder",
-            "text": "So please, allow me to\nrun in the<n>Arima Kinen!",
+            "text": "So please, allow me to run in the Arima<n>Kinen!",
             "choice_data_list": [
                 "Then we'd better prepare like never before!"
             ]
@@ -239,7 +240,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "The path yet continues,\nbut I refuse to<n>stop!"
+            "text": "The path yet continues, but I refuse to<n>stop!"
         }
     ]
 }

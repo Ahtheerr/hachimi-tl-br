@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
-            "text": "Essa academia está cheia de nada<n>alem\ndas melhores das melhores<n>Umamusumes..."
+            "text": "Essa academia está cheia de nada alem<n>\ndas melhores das melhores<n>Umamusumes..."
         },
         {
             "name": "Oguri Cap",
-            "text": "Faz o meu coração bater muito. Mas<n>\nnão estou assustada... Estou<n>animada."
+            "text": "Faz o meu coração bater muito. Mas\nnão<n>estou assustada... Estou animada."
         },
         {
             "name": "Oguri Cap",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Me observa, Treinador.\nEu juro... Eu<n>vou ganhar!"
+            "text": "Me observa, Treinador. Eu juro... Eu vou<n>ganhar!"
         }
     ]
 }

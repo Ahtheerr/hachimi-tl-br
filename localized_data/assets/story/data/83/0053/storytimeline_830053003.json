@@ -1,28 +1,29 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje, voltei ao set para ajudar\nno<n>filme da Taiki Shuttle."
+            "text": "Hoje, voltei ao set para ajudar\nno filme<n>da Taiki Shuttle."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Finalmente vamos filmar o clímax<n>\ncheio de ação! Pode apostar que vou<n>\nmandar bem nessa performance!"
+            "text": "Finalmente vamos filmar o clímax\ncheio<n>de ação! Pode apostar que\nvou mandar<n>bem nessa performance!"
         },
         {
             "name": "Diretor",
-            "text": "Chegamos longe, pessoal! Hoje é<n>um\ndia muito importante no set, então<n>vamos\ndar o nosso melhor e fazer<n>tudo certi—"
+            "text": "Chegamos longe, pessoal! Hoje é um dia<n>\nmuito importante no set, então vamos<n>\ndar o nosso melhor e fazer tudo certi—"
         },
         {
             "name": "Diretor",
-            "text": "Isso é... chuva?! Só pode ser<n>brincadeira!\nPessoal, rápido, guardem<n>o set!"
+            "text": "Isso é... chuva?! Só pode ser brincadeira!<n>\nPessoal, rápido, guardem o set!"
         },
         {
             "name": "Membro da Equipe de Câmera A",
-            "text": "Parece que deu uma acalmada por<n>enquanto,\nmas pode voltar a chover.<n>Vai ser difícil\nfilmar uma cena de ação<n>nessas condições."
+            "text": "Parece que deu uma acalmada por<n>enquanto,\nmas pode voltar a chover. Vai<n>ser difícil\nfilmar uma cena de ação<n>nessas condições."
         },
         {
             "name": "Membro da Equipe de Câmera B",
-            "text": "Vai ser ainda pior se tivermos que<n>\nadiar a filmagem. Estamos no limite<n>\ntanto do prazo quanto do orçamento.",
+            "text": "Vai ser ainda pior se tivermos que\nadiar<n>a filmagem. Estamos no limite\ntanto do<n>prazo quanto do orçamento.",
             "choice_data_list": [
                 "(As coisas estão ficando bem feias...)",
                 "(As coisas estão ficando bem feias...)"
@@ -30,11 +31,11 @@
         },
         {
             "name": "Diretor",
-            "text": "Certo, pessoal. Vamos ter que fazer<n>isso\nem uma tomada. É uma cena de<n>ação em\nque um único disparo faz<n>toda a diferença..."
+            "text": "Certo, pessoal. Vamos ter que fazer isso<n>\nem uma tomada. É uma cena de ação em<n>\nque um único disparo faz toda a<n>diferença..."
         },
         {
             "name": "Diretor",
-            "text": "Então vamos usar <i>nosso</i> único<n>\ndisparo pra acertar em cheio!"
+            "text": "Então vamos usar <i>nosso</i> único\ndisparo<n>pra acertar em cheio!"
         },
         {
             "name": "Taiki Shuttle",
@@ -45,11 +46,11 @@
         },
         {
             "name": "Membro da Equipe de Câmera",
-            "text": "Lá vamos nós! Gravando\nem dez,<n>nove, oito, sete..."
+            "text": "Lá vamos nós! Gravando\nem dez, nove,<n>oito, sete..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "(É tudo ou nada. Heh... Minhas<n>\npernas tão começando a formigar.<n>\nConheço bem essa sensação...)"
+            "text": "(É tudo ou nada. Heh... Minhas\npernas<n>tão começando a formigar.\nConheço<n>bem essa sensação...)"
         },
         {
             "name": "Taiki Shuttle",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Eu só preciso aproveitar o dia.\nEstar<n>no agora, com tudo que tenho,\nfocada<n>no que tá na minha frente..."
+            "text": "Eu só preciso aproveitar o dia. Estar\nno<n>agora, com tudo que tenho,\nfocada no<n>que tá na minha frente..."
         },
         {
             "name": "Taiki Shuttle",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A lama voa enquanto Taiki Shuttle<n>avança\npela cena com uma<n>expressão de determinação\nferoz no<n>rosto, quando de repente...",
+            "text": "A lama voa enquanto Taiki Shuttle<n>avança pela\ncena com uma expressão de<n>determinação\nferoz no rosto, quando de<n>repente...",
             "choice_data_list": [
                 "(Ah, não!)"
             ]
@@ -99,7 +100,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hahaha! Quase queria poder curtir<n>\nisso pra sempre! Mas receio\nque<n>este seja o fim da linha!"
+            "text": "Hahaha! Quase queria poder curtir isso<n>pra\nsempre! Mas receio que este seja o<n>fim da linha!"
         },
         {
             "name": "Monólogo",
@@ -111,7 +112,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Mãos ao alto, malandro. Cê tá<n>acabado."
+            "text": "Mãos ao alto, malandro. Cê tá acabado."
         },
         {
             "name": "Diretor",
@@ -119,11 +120,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Concentrando todo o seu ser no<n>\nagora, Taiki Shuttle entrega uma<n>\natuação de cair o queixo. E, com\nisso,<n>as filmagens são concluídas."
+            "text": "Concentrando todo o seu ser no agora,<n>Taiki\nShuttle entrega uma atuação de<n>cair o queixo.\nE, com isso, as filmagens<n>são concluídas."
         },
         {
             "name": "Apresentador do Festival de Cinema",
-            "text": "E o prêmio de melhor filme estudantil<n>\ndeste ano vai para... a inscrição<n>\nnúmero dois, <i>Duelo no Curral Yasuda</i><n>!"
+            "text": "E o prêmio de melhor filme estudantil<n>\ndeste ano vai para... a inscrição\nnúmero<n>dois, <i>Duelo no Curral Yasuda</i> !"
         },
         {
             "name": "Taiki Shuttle",
@@ -131,18 +132,18 @@
         },
         {
             "name": "Diretor",
-            "text": "C-conseguimos! Conseguimos<n>mesmo, Taiki!",
+            "text": "C-conseguimos! Conseguimos mesmo,<n>Taiki!",
             "choice_data_list": [
                 "Parabéns de verdade desta vez!"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "All right! Não consigo me segurar!<n>\nHoje à noite vai ter festa com\ndança<n>e churrasco brisket!"
+            "text": "All right! Não consigo me segurar! Hoje<n>à noite\nvai ter festa com dança e<n>churrasco brisket!"
         },
         {
             "name": "Monólogo",
-            "text": "Por trás da energia alegre de Taiki<n>Shuttle\nexiste uma Umamusume de<n>força e\nintensidade. Fico feliz por ter<n>participado\ndo filme e visto um novo<n>lado dela."
+            "text": "Por trás da energia alegre de Taiki<n>Shuttle\nexiste uma Umamusume de força<n>e\nintensidade. Fico feliz por ter<n>participado\ndo filme e visto um novo<n>lado dela."
         }
     ]
 }

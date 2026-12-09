@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Os dias passam em um piscar de<n>olhos\nenquanto treino com<n><chrname>."
+            "text": "Os dias passam em um piscar de olhos<n>\nenquanto treino com <chrname>."
         },
         {
             "name": "Monólogo",
@@ -18,18 +19,18 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "PARABÉNS! Você conquistou\numa<n>vaga na URA Finale!",
+            "text": "PARABÉNS! Você conquistou\numa vaga<n>na URA Finale!",
             "choice_data_list": [
                 "Muito obrigado!"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "POR FAVOR! Eu é que\ndeveria estar<n>agradecida!"
+            "text": "POR FAVOR! Eu é que deveria estar<n>agradecida!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Eu lhe dei a tarefa de criar uma<n>\nUmamusume estrela, e basta dizer<n>que..."
+            "text": "Eu lhe dei a tarefa de criar uma<n>\nUmamusume estrela, e basta dizer que..."
         },
         {
             "name": "Diretora Akikawa",
@@ -37,11 +38,11 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Sem dúvida, a multidão irá à loucura<n>\npor uma Umamusume tão cativante!"
+            "text": "Sem dúvida, a multidão irá à loucura\npor<n>uma Umamusume tão cativante!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "A URA Finale está destinada a se<n>tornar um\npalco de sonhos que todos<n>podem desfrutar!"
+            "text": "A URA Finale está destinada a se tornar<n>um\npalco de sonhos que todos podem<n>desfrutar!"
         },
         {
             "name": "Diretora Akikawa",
@@ -53,7 +54,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Com sua aprendiz na disputa, o<n>\nevento tem sucesso garantido!"
+            "text": "Com sua aprendiz na disputa, o\nevento<n>tem sucesso garantido!"
         },
         {
             "name": "Diretora Akikawa",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Sem sua ajuda, jamais\nteríamos<n>chegado tão longe."
+            "text": "Sem sua ajuda, jamais\nteríamos chegado<n>tão longe."
         },
         {
             "name": "Diretora Akikawa",
@@ -69,22 +70,22 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "A grama que cultivamos agora<n>balança\ncom a brisa na pista da URA<n>Finale!"
+            "text": "A grama que cultivamos agora balança<n>\ncom a brisa na pista da URA Finale!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "APRECIAÇÃO! GRATIDÃO! Você tem<n>\nmeus mais profundos<n>agradecimentos!"
+            "text": "APRECIAÇÃO! GRATIDÃO! Você tem<n>\nmeus mais profundos agradecimentos!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Pois bem... A URA Finale está\nlogo ali<n>na esquina! Espero ver\nalgumas<n>corridas espetaculares!",
+            "text": "Pois bem... A URA Finale está\nlogo ali na<n>esquina! Espero ver\nalgumas corridas<n>espetaculares!",
             "choice_data_list": [
                 "Faremos disso um evento inesquecível!"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "ESPLÊNDIDO! Torne-se um farol\npara<n>o qual as futuras Umamusume<n>\npossam olhar em busca de<n>orientação!"
+            "text": "ESPLÊNDIDO! Torne-se um farol\npara o<n>qual as futuras Umamusume\npossam<n>olhar em busca de orientação!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "A Meek e eu vamos conquistar a<n>coroa."
+            "text": "A Meek e eu vamos conquistar a coroa."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -120,11 +121,11 @@
         },
         {
             "name": "Happy Meek",
-            "text": "...Eu não vou perder. Nem para\nvocê,<n>e nem para sua aprendiz."
+            "text": "...Eu não vou perder. Nem para\nvocê, e<n>nem para sua aprendiz."
         },
         {
             "name": "Happy Meek",
-            "text": "Porque eu tenho a melhor\ntreinadora<n>do mundo... Uau."
+            "text": "Porque eu tenho a melhor\ntreinadora do<n>mundo... Uau."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -132,11 +133,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Tudo bem, Treinador<n><username>!\nVamos fazer<n>nossas aprendizes brilharem!"
+            "text": "Tudo bem, Treinador <username>!<n>\nVamos fazer nossas aprendizes<n>brilharem!"
         },
         {
             "name": "Monólogo",
-            "text": "Finalmente, é oficial—vamos correr<n>com\nas melhores das melhores na<n>URA Finale!"
+            "text": "Finalmente, é oficial—vamos correr com<n>\nas melhores das melhores na URA Finale!"
         }
     ]
 }

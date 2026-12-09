@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narita Taishin",
-            "text": "Certo, já chega. Azar o seu,\nmas<n>acabou a brincadeira.",
+            "text": "Certo, já chega. Azar o seu,\nmas acabou<n>a brincadeira.",
             "choice_data_list": [
                 "Desculpa...",
                 "Desculpa..."
@@ -10,11 +11,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não entendo por que tá\nse<n>desculpando comigo."
+            "text": "Não entendo por que tá se desculpando<n>comigo."
         },
         {
             "name": "Narita Taishin",
-            "text": "Eu disse que não tenho interesse<n>nelas."
+            "text": "Eu disse que não tenho interesse nelas."
         },
         {
             "name": "Narita Taishin",

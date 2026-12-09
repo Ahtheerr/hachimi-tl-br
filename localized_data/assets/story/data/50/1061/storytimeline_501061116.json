@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Encontre-me daqui a uma hora.<n>Enviarei\na localização para o seu<n>celular."
+            "text": "Encontre-me daqui a uma hora. Enviarei<n>\na localização para o seu celular."
         },
         {
             "name": "Monólogo",
@@ -18,15 +19,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "A tela do meu celular acende e eu<n>\nvejo para onde ela quer que eu vá."
+            "text": "A tela do meu celular acende e eu\nvejo<n>para onde ela quer que eu vá."
         },
         {
             "name": "King Halo",
-            "text": "Aí está você, Treinador.\nEstá<n>preparado para isto?"
+            "text": "Aí está você, Treinador.\nEstá preparado<n>para isto?"
         },
         {
             "name": "King Halo",
-            "text": "Estamos prestes a embarcar em uma<n>\njornada digna de uma King — uma<n>que\nculmina em nos tornarmos de<n>primeira classe."
+            "text": "Estamos prestes a embarcar em uma<n>jornada\ndigna de uma King — uma que<n>culmina\nem nos tornarmos de primeira<n>classe."
         },
         {
             "name": "Espectador Comum",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Fã Fofoqueiro",
-            "text": "Aquela não é só uma Umamusume<n>qualquer! É a\nfilhinha da mamãe! Ela<n>correu na Kikuka Sho!"
+            "text": "Aquela não é só uma Umamusume<n>qualquer! É\na filhinha da mamãe! Ela<n>correu na Kikuka Sho!"
         },
         {
             "name": "Espectador Comum",
-            "text": "Ah, pior que é. Hmm? Não lembro\nde<n>ter ouvido falar dela correndo..."
+            "text": "Ah, pior que é. Hmm? Não lembro\nde ter<n>ouvido falar dela correndo..."
         },
         {
             "name": "King Halo",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Jornalista de Revista",
-            "text": "Opa! A filhinha da mamãe! Ela tá<n>mesmo aqui?"
+            "text": "Opa! A filhinha da mamãe! Ela tá mesmo<n>aqui?"
         },
         {
             "name": "Paparazzi",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Paparazzi",
-            "text": "Já até consigo ver! \"A Filhinha da<n>Mamãe\nFoge do Controle no Seu<n>Próprio Traje\nde Corrida!\" Vai<n>combinar perfeitamente\ncom as<n>últimas notícias sobre a mãe dela."
+            "text": "Já até consigo ver! \"A Filhinha da<n>Mamãe\nFoge do Controle no Seu<n>Próprio Traje\nde Corrida!\" Vai combinar<n>perfeitamente\ncom as últimas notícias<n>sobre a mãe dela."
         },
         {
             "name": "King Halo",
@@ -77,15 +78,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Hehe, está surpreso? Essa é\na minha<n>nova rotina de grito de\nguerra para<n>cumprimentar a mídia!"
+            "text": "Hehe, está surpreso? Essa é a minha<n>nova rotina\nde grito de guerra para<n>cumprimentar a mídia!"
         },
         {
             "name": "King Halo",
-            "text": "É por isso que você precisa decorar o<n>grito\ntambém! Quando eu perguntar<n>\"Qual é o\nmeu nome?\", você<n>responde com \"King!\""
+            "text": "É por isso que você precisa decorar o<n>grito\ntambém! Quando eu perguntar<n>\"Qual é o\nmeu nome?\", você responde<n>com \"King!\""
         },
         {
             "name": "King Halo",
-            "text": "Vamos logo, não temos tempo. É hora<n>\ndo show para o meu adorável<n>público!"
+            "text": "Vamos logo, não temos tempo. É hora<n>\ndo show para o meu adorável público!"
         },
         {
             "name": "King Halo",
@@ -105,7 +106,7 @@
             "name": "King Halo",
             "text": "Tsc! E a mais sábia! Então,<n>naturalmente...",
             "choice_data_list": [
-                "Ela é de primeira classe\ne admirada por todos!"
+                "Ela é de primeira classe e admirada por todos!"
             ]
         },
         {
@@ -114,7 +115,7 @@
         },
         {
             "name": "King Halo",
-            "text": "A mais rápida! A mais forte! Ela<n>\nsegue o seu próprio caminho! A única<n>\ne inigualável de primeira classe...",
+            "text": "A mais rápida! A mais forte! Ela\nsegue o<n>seu próprio caminho! A única\ne<n>inigualável de primeira classe...",
             "choice_data_list": [
                 "King Halo!"
             ]
@@ -129,11 +130,11 @@
         },
         {
             "name": "Paparazzi",
-            "text": "Hehe, nada mau! Nada mau!\nAdoro<n>esse tipo de coisa!"
+            "text": "Hehe, nada mau! Nada mau!\nAdoro esse<n>tipo de coisa!"
         },
         {
             "name": "King Halo",
-            "text": "Atenção, toda a mídia reunida aqui!<n>\nPreparem-se para um anúncio<n>especial\nsobre o meu próximo<n>objetivo!"
+            "text": "Atenção, toda a mídia reunida aqui!<n>\nPreparem-se para um anúncio especial<n>\nsobre o meu próximo objetivo!"
         },
         {
             "name": "King Halo",
@@ -144,23 +145,23 @@
         },
         {
             "name": "Jornalista de Revista",
-            "text": "Takamatsunomiya?! Mas essa é uma<n>\ncorrida de sprint! O que aconteceu<n>\ncom o seu plano para as Clássicas?!"
+            "text": "Takamatsunomiya?! Mas essa é uma<n>\ncorrida de sprint! O que aconteceu\ncom<n>o seu plano para as Clássicas?!"
         },
         {
             "name": "Repórter",
-            "text": "Uma mudança repentina de rumo!<n>Uau! Esse\nvai ser um ótimo assunto<n>para o nosso\nprograma de<n>entrevistas na hora do almoço!"
+            "text": "Uma mudança repentina de rumo! Uau!<n>\nEsse vai ser um ótimo assunto para o<n>nosso\nprograma de entrevistas na hora<n>do almoço!"
         },
         {
             "name": "King Halo",
-            "text": "Por favor! Esta não é uma mera<n>\nmudança de planos comum. O meu<n>\ncaminho foi assim desde o começo."
+            "text": "Por favor! Esta não é uma mera\nmudança<n>de planos comum. O meu\ncaminho foi<n>assim desde o começo."
         },
         {
             "name": "Fotógrafo",
-            "text": "Mas e quanto aos fãs da sua mãe?<n>Eles\ncertamente vão ficar<n>decepcionados."
+            "text": "Mas e quanto aos fãs da sua mãe? Eles<n>\ncertamente vão ficar decepcionados."
         },
         {
             "name": "King Halo",
-            "text": "Hmph. Não tenho nada a ver com a<n>base\nde fãs da minha mãe. Eu sigo o<n>meu\npróprio caminho, com os meus<n>próprios fãs."
+            "text": "Hmph. Não tenho nada a ver com a base<n>\nde fãs da minha mãe. Eu sigo o meu<n>\npróprio caminho, com os meus próprios<n>fãs."
         },
         {
             "name": "King Halo",
@@ -168,11 +169,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu tenho a minha própria força,\ne isso<n>é mais do que suficiente."
+            "text": "Eu tenho a minha própria força,\ne isso é<n>mais do que suficiente."
         },
         {
             "name": "King Halo",
-            "text": "Por que, você pergunta? Porque eu<n>sou\numa Umamusume de primeira<n>classe!\nMas não vou parar por aí —<n>vou superar\ntudo e todos para me<n>tornar uma\nUmamusume de <i>super</i><n>primeira classe!"
+            "text": "Por que, você pergunta? Porque eu sou<n>\numa Umamusume de primeira classe!<n>\nMas não vou parar por aí — vou superar<n>\ntudo e todos para me tornar uma<n>\nUmamusume de <i>super</i> primeira classe!"
         },
         {
             "name": "Fotógrafo",
@@ -180,7 +181,7 @@
         },
         {
             "name": "Repórter",
-            "text": "Pois bem, por favor, conte-nos!\nO que<n>fez você decidir correr\nna<n>Takamatsunomiya Kinen?"
+            "text": "Pois bem, por favor, conte-nos! O que<n>fez você\ndecidir correr na<n>Takamatsunomiya Kinen?"
         },
         {
             "name": "King Halo",
@@ -192,7 +193,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Hehe, despertei o interesse de<n>vocês?\nVamos, façam todas as suas<n>perguntas."
+            "text": "Hehe, despertei o interesse de vocês?<n>\nVamos, façam todas as suas perguntas."
         },
         {
             "name": "King Halo",
@@ -204,11 +205,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Com a sua risada triunfante e<n>inconfundível,\nela se prepara para se<n>desviar do caminho\nconvencional que<n>a trouxe até aqui."
+            "text": "Com a sua risada triunfante e<n>inconfundível,\nela se prepara para se<n>desviar do caminho\nconvencional que a<n>trouxe até aqui."
         },
         {
             "name": "King Halo",
-            "text": "Pois bem, Treinador. Você pode<n>começar\na preparar o meu novo<n>cronograma\nde treino para sprints<n>agora mesmo?",
+            "text": "Pois bem, Treinador. Você pode<n>começar\na preparar o meu novo<n>cronograma\nde treino para sprints agora<n>mesmo?",
             "choice_data_list": [
                 "Você tem muito trabalho pela frente.",
                 "Você tem muito trabalho pela frente."
@@ -220,15 +221,15 @@
         },
         {
             "name": "King Halo",
-            "text": "Pode-se dizer que estou dando uma<n>\nguinada de cento e oitenta graus<n>agora\nque terminei a turnê da Tríplice<n>Coroa."
+            "text": "Pode-se dizer que estou dando uma<n>\nguinada de cento e oitenta graus agora<n>\nque terminei a turnê da Tríplice Coroa."
         },
         {
             "name": "King Halo",
-            "text": "Mas mesmo com a mudança<n>repentina de rota,\nestou prestes a<n>subir no grande palco G1."
+            "text": "Mas mesmo com a mudança repentina<n>de rota,\nestou prestes a subir no grande<n>palco G1."
         },
         {
             "name": "King Halo",
-            "text": "Tenho certeza de que todos terão as<n>\nsuas próprias opiniões. As pessoas<n>\nvão querer me comparar com a<n>Special\nWeek, que não nada contra a<n>corrente."
+            "text": "Tenho certeza de que todos terão as<n>\nsuas próprias opiniões. As pessoas vão<n>\nquerer me comparar com a Special<n>\nWeek, que não nada contra a corrente."
         },
         {
             "name": "King Halo",
@@ -240,7 +241,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Não importam os perigos que\nme<n>aguardam, serei eu quem\nvai rir<n>vitoriosamente no final.",
+            "text": "Não importam os perigos que me<n>aguardam,\nserei eu quem vai rir<n>vitoriosamente no final.",
             "choice_data_list": [
                 "Vamos nessa!",
                 "Vamos nessa!"
@@ -252,7 +253,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A King Halo está correndo mais<n>rápido do\nque nunca, e o nosso<n>próximo objetivo\npassa a ser a<n>Takamatsunomiya Kinen."
+            "text": "A King Halo está correndo mais rápido<n>do\nque nunca, e o nosso próximo<n>objetivo\npassa a ser a Takamatsunomiya<n>Kinen."
         }
     ]
 }

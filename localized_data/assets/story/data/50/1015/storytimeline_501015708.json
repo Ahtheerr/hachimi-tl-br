@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,15 +7,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "As massas aplaudem e festejam.<n>Sou\nforte, porém elegante — a<n>personificação\nde um brilho que nada<n>pode obscurecer."
+            "text": "As massas aplaudem e festejam. Sou<n>forte,\nporém elegante — a<n>personificação de\num brilho que nada<n>pode obscurecer."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Eu sou a grandiosa, a\npoderosa, T.M.<n>Opera O!"
+            "text": "Eu sou a grandiosa, a poderosa, T.M.<n>Opera O!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Haaah ha ha! Agora, entoem\nlouvores<n>à minha vitória triunfante!",
+            "text": "Haaah ha ha! Agora, entoem\nlouvores à<n>minha vitória triunfante!",
             "choice_data_list": [
                 "Você é a melhor, Opera O!",
                 "Esta vitória é apenas o começo."
@@ -26,7 +27,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Heh... Aceito graciosamente sua<n>\ngentileza. Permita-me presenteá-lo<n>com\nalgumas de minhas próprias<n>palavras..."
+            "text": "Heh... Aceito graciosamente sua<n>\ngentileza. Permita-me presenteá-lo com<n>\nalgumas de minhas próprias palavras..."
         },
         {
             "name": "T.M. Opera O",
@@ -70,26 +71,26 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Não até que eu, a Soberana Centurial,<n>leve\nminha luz da boa fortuna ao<n>mundo inteiro!"
+            "text": "Não até que eu, a Soberana Centurial,<n>leve\nminha luz da boa fortuna ao mundo<n>inteiro!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Sendo assim, é apenas natural que<n>você,\nmeu Treinador, compreenda<n>essa filosofia."
+            "text": "Sendo assim, é apenas natural que você,<n>\nmeu Treinador, compreenda essa<n>filosofia."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Portanto, faço-lhe uma pergunta.\nO<n>que devemos fazer agora?",
+            "text": "Portanto, faço-lhe uma pergunta.\nO que<n>devemos fazer agora?",
             "choice_data_list": [
                 "...Treinar?"
             ]
         },
         {
             "name": "T.M. Opera O",
-            "text": "Excelente! Comecemos<n>imediatamente,\npara que eu possa<n>conquistar um brilho\nsem igual — e<n>iluminar os próprios céus!"
+            "text": "Excelente! Comecemos imediatamente,<n>\npara que eu possa conquistar um brilho<n>\nsem igual — e iluminar os próprios céus!"
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, em busca de\nnossa<n>próxima vitória, treinamos<n>\narduamente sob o sol radiante!"
+            "text": "No dia seguinte, em busca de\nnossa<n>próxima vitória, treinamos\narduamente<n>sob o sol radiante!"
         }
     ]
 }

@@ -1,19 +1,20 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Gold Ship parece estar\nprocurando<n>algo na praça."
+            "text": "Gold Ship parece estar\nprocurando algo<n>na praça."
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Ai, ai...</i> Ugh, eu devia saber que\ntentar<n>aproveitar esses piques de\nenergia<n>de madrugada era má ideia...",
+            "text": "<i>Ai, ai...</i> Ugh, eu devia saber que\ntentar<n>aproveitar esses piques de\nenergia de<n>madrugada era má ideia...",
             "choice_data_list": [
                 "O que você está procurando?"
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "Eu ia mandar a McQueen em uma<n>\ncaça ao tesouro, então passei a\nnoite<n>toda escondendo cupons\nde uma<n>confeitaria por todo lado."
+            "text": "Eu ia mandar a McQueen em uma caça<n>ao\ntesouro, então passei a noite toda<n>escondendo\ncupons de uma confeitaria<n>por todo lado."
         },
         {
             "name": "Gold Ship",
@@ -21,19 +22,19 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Essas belezinhas deveriam ser<n>\npresentes pros meus fãs pela<n>galáxia,\nentão não posso deixar<n>dando sopa\npra qualquer Zé ruela<n>achar, né?"
+            "text": "Essas belezinhas deveriam ser presentes<n>pros\nmeus fãs pela galáxia, então não<n>posso deixar\ndando sopa pra qualquer<n>Zé ruela achar, né?"
         },
         {
             "name": "Gold Ship",
-            "text": "É por isso que eu ralei a noite\ninteira<n>pra recolher tudo."
+            "text": "É por isso que eu ralei a noite\ninteira pra<n>recolher tudo."
         },
         {
             "name": "Gold Ship",
-            "text": "Ei, dá uma mãozinha aqui também!<n>\nVocê é meu treinador, afinal de<n>contas!"
+            "text": "Ei, dá uma mãozinha aqui também!\nVocê<n>é meu treinador, afinal de contas!"
         },
         {
             "name": "Monólogo",
-            "text": "Conseguimos encontrar todas as<n>\nfotos, mas Gold Ship acaba exausta<n>\napós passar a noite em claro."
+            "text": "Conseguimos encontrar todas as\nfotos,<n>mas Gold Ship acaba exausta\napós<n>passar a noite em claro."
         }
     ]
 }

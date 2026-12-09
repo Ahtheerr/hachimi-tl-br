@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -29,18 +30,18 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Haha! Tô sem guarda-chuva,\nentão<n>só me resta aproveitar!"
+            "text": "Haha! Tô sem guarda-chuva,\nentão só<n>me resta aproveitar!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Correr na chuva é outra história! É<n>\nbem diferente de nadar numa piscina!<n>\nÉ mais como... correr debaixo d'água!",
+            "text": "Correr na chuva é outra história! É\nbem<n>diferente de nadar numa piscina!\nÉ mais<n>como... correr debaixo d'água!",
             "choice_data_list": [
                 "Você vai acabar pegando um resfriado!"
             ]
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Não precisa se preocupar com isso!<n>\nEstá vendo? Eu nunca fico resfriada!"
+            "text": "Não precisa se preocupar com isso!\nEstá<n>vendo? Eu nunca fico resfriada!"
         },
         {
             "name": "Taiki Shuttle",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Haha! Só para você saber,\nnão<n>pretendo perder!"
+            "text": "Haha! Só para você saber, não pretendo<n>perder!"
         },
         {
             "name": "Monólogo",

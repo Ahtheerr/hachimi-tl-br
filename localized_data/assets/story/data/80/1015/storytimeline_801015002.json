@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, saio para observar\num show<n>de vitória."
+            "text": "Um dia, saio para observar um show de<n>vitória."
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ngh... Simplesmente <i>precisa</i> haver<n>\numa maneira de superar este dilema<n>\nde uma forma mais excelente!",
+            "text": "Ngh... Simplesmente <i>precisa</i> haver\numa<n>maneira de superar este dilema\nde uma<n>forma mais excelente!",
             "choice_data_list": [
                 "Veio observar também?",
                 "Veio observar também?"
@@ -14,11 +15,11 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Hm? Oh, sim. Estou reunindo<n>\nreferências e me preparando para\no<n>meu inevitável show de vitória!"
+            "text": "Hm? Oh, sim. Estou reunindo\nreferências<n>e me preparando para\no meu inevitável<n>show de vitória!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Para todas as Umamusume, o show<n>de vitória é\num lugar onde elas<n>podem realmente brilhar.\nContudo! Há<n>apenas um grande problema!"
+            "text": "Para todas as Umamusume, o show de<n>vitória\né um lugar onde elas podem<n>realmente brilhar.\nContudo! Há apenas<n>um grande problema!"
         },
         {
             "name": "T.M. Opera O",
@@ -26,7 +27,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Eu só posso performar uma única<n>\nmúsica! Como posso possivelmente<n>\nmostrar à audiência toda a extensão<n>\ndo meu charme em tão pouco<n>tempo?!"
+            "text": "Eu só posso performar uma única<n>música! Como\nposso possivelmente<n>mostrar à audiência toda a\nextensão do<n>meu charme em tão pouco tempo?!"
         },
         {
             "name": "T.M. Opera O",
@@ -38,19 +39,19 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Performar com tudo o que tenho? Ah!<n>É isso!"
+            "text": "Performar com tudo o que tenho? Ah! É<n>isso!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Em vez de arriscar abusar da minha<n>\nhospitalidade e me tornar um tédio, eu<n>\ndeveria usar meu tempo para deixar<n>um\nimpacto! Minha interpretação está<n>correta?"
+            "text": "Em vez de arriscar abusar da minha<n>\nhospitalidade e me tornar um tédio, eu<n>\ndeveria usar meu tempo para deixar um<n>\nimpacto! Minha interpretação está<n>correta?"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Haaah ha ha! Que sugestão<n>exemplar!\nIsso foi muito astuto da<n>sua parte!"
+            "text": "Haaah ha ha! Que sugestão exemplar!<n>\nIsso foi muito astuto da sua parte!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Mesmo que seja apenas uma única<n>\nmúsica, tenho certeza de que posso<n>fazer a\nperformance mais memorável<n>para a audiência!"
+            "text": "Mesmo que seja apenas uma única<n>música,\ntenho certeza de que posso<n>fazer a\nperformance mais memorável<n>para a audiência!"
         },
         {
             "name": "T.M. Opera O",
@@ -58,15 +59,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Haaah ha ha! Sim, é\nexatamente isso<n>que farei!"
+            "text": "Haaah ha ha! Sim, é exatamente isso<n>que farei!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Algum dia, reivindicarei o título de<n>\nSoberana Centurial e iluminarei\no<n>mundo com minha presença!"
+            "text": "Algum dia, reivindicarei o título\nde<n>Soberana Centurial e iluminarei\no<n>mundo com minha presença!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Assim como o sol brilha livre\nno céu,<n>eu também devo reinar\nlivre de<n>quaisquer restrições!"
+            "text": "Assim como o sol brilha livre no céu, eu<n>também\ndevo reinar livre de quaisquer<n>restrições!"
         }
     ]
 }

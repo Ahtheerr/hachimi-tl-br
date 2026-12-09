@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Um dia, Maruzensky entra em\ncontato<n>comigo sobre algum tipo de<n>\n\"compromisso especial\" e, quando<n>\nchego à estação para encontrá-la..."
+            "text": "Um dia, Maruzensky entra em contato<n>comigo\nsobre algum tipo de<n>\"compromisso especial\"\ne, quando<n>chego à estação para encontrá-la..."
         },
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, Treinador! Aproveitando\nseus dias<n>de ser jovem e livre?"
+            "text": "Ei, Treinador! Aproveitando\nseus dias de<n>ser jovem e livre?"
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, Treinadora! Aproveitando\nseus<n>dias de ser jovem e livre?"
+            "text": "Ei, Treinadora! Aproveitando\nseus dias<n>de ser jovem e livre?"
         },
         {
             "name": "Monólogo",
@@ -29,15 +30,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Ela disse: \"Você com certeza está<n>\naproveitando ao máximo a sua<n>\njuventude! Você deve se lembrar\nde<n>agradecer ao seu treinador.\""
+            "text": "Ela disse: \"Você com certeza está<n>aproveitando\nao máximo a sua<n>juventude! Você deve se\nlembrar de<n>agradecer ao seu treinador.\""
         },
         {
             "name": "Maruzensky",
-            "text": "Então, estou aqui para te agradecer\ne<n>entregar um pouco de exuberância<n>\njuvenil! Eu tenho um ingresso para a<n>\nprimaveralândia com o seu nome<n>nele! ♪"
+            "text": "Então, estou aqui para te agradecer\ne<n>entregar um pouco de exuberância<n>\njuvenil! Eu tenho um ingresso para a<n>\nprimaveralândia com o seu nome nele! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto diz isso, Maruzensky\ntira<n>algo para me mostrar..."
+            "text": "Enquanto diz isso, Maruzensky\ntira algo<n>para me mostrar..."
         },
         {
             "name": "Maruzensky",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela tem razão. Fizemos essa<n>promessa\nquando ela ganhou o vale<n>em uma rifa.",
+            "text": "Ela tem razão. Fizemos essa promessa<n>\nquando ela ganhou o vale em uma rifa.",
             "choice_data_list": [
                 "É claro! Então... vamos de trem?"
             ]
@@ -68,7 +69,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Assim que chegarmos à pousada,<n>vamos\npular direto na fonte termal,<n>depois\nbeber um pouco de leite e,<n>finalmente,\nter uma guerra de<n>travesseiros!"
+            "text": "Assim que chegarmos à pousada, vamos<n>\npular direto na fonte termal, depois<n>\nbeber um pouco de leite e, finalmente,<n>\nter uma guerra de travesseiros!"
         },
         {
             "name": "Maruzensky",
@@ -76,7 +77,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dirigindo loucamente em velocidade<n>\nmáxima, de alguma forma<n>conseguimos\nchegar às fontes<n>termais inteiros..."
+            "text": "Dirigindo loucamente em velocidade<n>\nmáxima, de alguma forma conseguimos<n>\nchegar às fontes termais inteiros..."
         },
         {
             "name": "Maruzensky",
@@ -84,11 +85,11 @@
         },
         {
             "name": "Proprietários da pousada",
-            "text": "Receio que sim. Pedimos nossas<n>mais\nsinceras desculpas por fazê-los<n>esperar."
+            "text": "Receio que sim. Pedimos nossas mais<n>\nsinceras desculpas por fazê-los esperar."
         },
         {
             "name": "Maruzensky",
-            "text": "Imagina! Agora que sei que os<n>\nbanhos estarão brilhando de limpos,<n>\nestou ansiosa por eles ainda mais!"
+            "text": "Imagina! Agora que sei que os\nbanhos<n>estarão brilhando de limpos,\nestou<n>ansiosa por eles ainda mais!"
         },
         {
             "name": "Maruzensky",
@@ -110,25 +111,25 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Mmm... O vento está tão\nrefrescante!<n>E tem um rio também!"
+            "text": "Mmm... O vento está tão\nrefrescante! E<n>tem um rio também!"
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, meu confrade! Vamos chapinhar<n>na água!",
+            "text": "Ei, meu confrade! Vamos chapinhar na<n>água!",
             "choice_data_list": [
                 "Descalço no rio... Bem como\nquando eu era criança."
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Ei, minha confrade! Vamos chapinhar<n>na água!",
+            "text": "Ei, minha confrade! Vamos chapinhar na<n>água!",
             "choice_data_list": [
                 "Descalça no rio... Bem como\nquando eu era criança."
             ]
         },
         {
             "name": "Maruzensky",
-            "text": "Exatamente! Esse é o\nmeu plano<n>\"joventástico\"!"
+            "text": "Exatamente! Esse é o meu plano<n>\"joventástico\"!"
         },
         {
             "name": "Maruzensky",
@@ -148,7 +149,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "As aulas acabaram para o verão,<n>\nentão é hora da zorra total!"
+            "text": "As aulas acabaram para o verão,\nentão<n>é hora da zorra total!"
         },
         {
             "name": "Maruzensky",
@@ -160,19 +161,19 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Haha! Isso é tããão bom!\nToma essa,<n>Treinador!"
+            "text": "Haha! Isso é tããão bom! Toma essa,<n>Treinador!"
         },
         {
             "name": "Maruzensky",
-            "text": "Haha! Isso é tããão bom!\nToma essa,<n>Treinadora!"
+            "text": "Haha! Isso é tããão bom! Toma essa,<n>Treinadora!"
         },
         {
             "name": "Monólogo",
-            "text": "Maruzensky e eu continuamos<n>\nbrincando no rio até o sol se pôr."
+            "text": "Maruzensky e eu continuamos\nbrincando<n>no rio até o sol se pôr."
         },
         {
             "name": "Monólogo",
-            "text": "Voltamos para a pousada<n>encharcados e\nseguimos para a fonte<n>termal, ainda rindo."
+            "text": "Voltamos para a pousada encharcados e<n>\nseguimos para a fonte termal, ainda<n>rindo."
         },
         {
             "name": "Monólogo",
@@ -188,7 +189,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Eu sou uma cabeça de vento\nmesmo!<n>Não acredito que\nesqueci de passar<n>protetor solar!"
+            "text": "Eu sou uma cabeça de vento mesmo!<n>Não\nacredito que esqueci de passar<n>protetor solar!"
         },
         {
             "name": "Maruzensky",
@@ -222,11 +223,11 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe. Fico feliz que esteja se<n>divertindo!"
+            "text": "Hehe. Fico feliz que esteja se divertindo!"
         },
         {
             "name": "Maruzensky",
-            "text": "Tudo bem, vamos beber um pouco\nde<n>leite agora! Depois será a hora\nda<n>nossa guerra de travesseiros!"
+            "text": "Tudo bem, vamos beber um pouco\nde<n>leite agora! Depois será a hora\nda nossa<n>guerra de travesseiros!"
         },
         {
             "name": "Maruzensky",
@@ -234,7 +235,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sinto que Maruzensky e eu<n>\nformamos um vínculo insubstituível<n>\ndurante este tempo juntos."
+            "text": "Sinto que Maruzensky e eu formamos<n>um\nvínculo insubstituível durante este<n>tempo juntos."
         }
     ]
 }

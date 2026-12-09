@@ -1,22 +1,23 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Today marks the start of a long and<n>\narduous journey in the Twinkle<n>Series\nfor me and my trainee. Her<n>name is...",
+            "text": "Today marks the start of a long and<n>\narduous journey in the Twinkle Series\nfor<n>me and my trainee. Her name is...",
             "color_text_info_list": [
                 "Twinkle Series"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Grrrr! It is I, the Demon\nQueen! Shinko<n>Windyyy!",
+            "text": "Grrrr! It is I, the Demon Queen! Shinko<n>Windyyy!",
             "color_text_info_list": [
                 "Shinko Windyyy"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "I'm gonna make each and every<n>\nracing fan out there see how cool I<n>am!",
+            "text": "I'm gonna make each and every racing<n>\nfan out there see how cool I am!",
             "color_text_info_list": [
                 "★★★"
             ]
@@ -27,7 +28,7 @@
         },
         {
             "name": "Monologue",
-            "text": "And so begin my days challenging the<n>\nTwinkle Series with<n><chrname>!"
+            "text": "And so begin my days challenging the<n>\nTwinkle Series with <chrname>!"
         }
     ]
 }

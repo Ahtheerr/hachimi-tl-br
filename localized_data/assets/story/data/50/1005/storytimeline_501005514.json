@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, saio para comprar umas<n>\nrevistas quando, por acaso, vejo a<n>\nFuji Kiseki e a Zenno Rob Roy juntas.",
+            "text": "Certo dia, saio para comprar umas<n>\nrevistas quando, por acaso, vejo a\nFuji<n>Kiseki e a Zenno Rob Roy juntas.",
             "choice_data_list": [
                 "Bem, vocês não são uma dupla improvável.",
                 "Bem, vocês não são uma dupla improvável."
@@ -10,7 +11,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe. Eu sou a irmã da Rob Roy<n>hoje.",
+            "text": "Hehe. Eu sou a irmã da Rob Roy hoje.",
             "choice_data_list": [
                 "Como é que é?",
                 "Como é que é?"
@@ -22,7 +23,7 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Ainda tô meio longe da livraria... Ah,<n>\nespero que ainda tenham cópias<n>\nautografadas do livro que eu quero..."
+            "text": "Ainda tô meio longe da livraria...\nAh,<n>espero que ainda tenham cópias<n>\nautografadas do livro que eu quero..."
         },
         {
             "name": "Zenno Rob Roy",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Golpista A (Mulher)",
-            "text": "Ah, não seja assim! ♪ Olha, a\nnossa<n>loja é logo ali na esquina!"
+            "text": "Ah, não seja assim! ♪ Olha, a\nnossa loja<n>é logo ali na esquina!"
         },
         {
             "name": "Fuji Kiseki",
@@ -46,15 +47,15 @@
         },
         {
             "name": "Golpista A (Mulher)",
-            "text": "Ah, então você tava esperando a sua<n>\nirmã! Por que vocês duas não vêm<n>dar\numa olhada nas nossas<n>mercadorias?"
+            "text": "Ah, então você tava esperando a sua<n>\nirmã! Por que vocês duas não vêm dar<n>\numa olhada nas nossas mercadorias?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Desculpa, mas temos que deixar uma<n>\ncoisa que encontramos na delegacia.<n>\nNossa mãe trabalha lá, então ela\nvai<n>saber o que fazer com isso."
+            "text": "Desculpa, mas temos que deixar uma<n>coisa que\nencontramos na delegacia.<n>Nossa mãe trabalha\nlá, então ela vai<n>saber o que fazer com isso."
         },
         {
             "name": "Golpista A (Mulher)",
-            "text": "A mãe de vocês é policial?!\n...Aham.<n>Digo, que pena que vocês\ntão<n>ocupadas, mas que seja! ♪"
+            "text": "A mãe de vocês é policial?! ...Aham.<n>Digo, que\npena que vocês tão<n>ocupadas, mas que seja! ♪"
         },
         {
             "name": "Zenno Rob Roy",
@@ -62,11 +63,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não foi nada! Mas o que você tá<n>\nfazendo aqui, afinal? Tem algum\nlivro<n>que você quer que não dê para<n>\nencontrar em nenhum outro lugar?"
+            "text": "Não foi nada! Mas o que você tá<n>fazendo aqui,\nafinal? Tem algum livro<n>que você quer que não\ndê para<n>encontrar em nenhum outro lugar?"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "É exatamente isso! Uma loja aqui<n>perto tá\nvendendo cópias<n>autografadas do novo\nlivro do meu<n>escritor de mistério favorito!"
+            "text": "É exatamente isso! Uma loja aqui perto<n>tá\nvendendo cópias autografadas do<n>novo\nlivro do meu escritor de mistério<n>favorito!"
         },
         {
             "name": "Fuji Kiseki",
@@ -74,11 +75,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Também tem um livro que eu quero<n>comprar. E,\nalém disso, eu tô muito<n>preocupada em deixar\na minha<n>querida <i>irmãzinha</i> ir lá sozinha."
+            "text": "Também tem um livro que eu quero<n>comprar.\nE, além disso, eu tô muito<n>preocupada em\ndeixar a minha querida<n><i>irmãzinha</i> ir lá sozinha."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Então, eu serei a guarda-costas<n>pessoal\nda Rob Roy até chegarmos à<n>livraria.",
+            "text": "Então, eu serei a guarda-costas pessoal<n>\nda Rob Roy até chegarmos à livraria.",
             "choice_data_list": [
                 "Nesse caso, eu serei o <i>seu</i> guarda-costas!",
                 "Nesse caso, eu serei o <i>seu</i> guarda-costas!",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Então, eu serei a guarda-costas<n>pessoal\nda Rob Roy até chegarmos à<n>livraria.",
+            "text": "Então, eu serei a guarda-costas pessoal<n>\nda Rob Roy até chegarmos à livraria.",
             "choice_data_list": [
                 "Nesse caso, eu serei o <i>seu</i> guarda-costas!",
                 "Nesse caso, eu serei o <i>seu</i> guarda-costas!",
@@ -106,11 +107,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe. Isso faz de você o meu irmão<n>\nmais velho superprotetor, então?"
+            "text": "Hehe. Isso faz de você o meu irmão\nmais<n>velho superprotetor, então?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Hehe. Isso faz de você a minha irmã<n>\nmais velha superprotetora, então?"
+            "text": "Hehe. Isso faz de você a minha irmã\nmais<n>velha superprotetora, então?"
         },
         {
             "name": "Fuji Kiseki",
@@ -118,49 +119,49 @@
         },
         {
             "name": "Monólogo",
-            "text": "Felizmente, a livraria ainda tem\ncópias<n>autografadas do livro\nque a Zenno<n>Rob Roy quer.",
+            "text": "Felizmente, a livraria ainda tem\ncópias<n>autografadas do livro\nque a Zenno Rob<n>Roy quer.",
             "choice_data_list": [
                 "Ué, cadê a Fuji?"
             ]
         },
         {
             "name": "Golpista B (Mulher)",
-            "text": "Como eu disse, se você estrear\nna<n>nossa agência, com certeza vai\nficar<n>rica e famosa! Eu garanto!"
+            "text": "Como eu disse, se você estrear na\nnossa<n>agência, com certeza vai\nficar rica e<n>famosa! Eu garanto!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Obrigada pela oferta, mas não tenho<n>\nintenção de mudar de carreira.",
+            "text": "Obrigada pela oferta, mas não\ntenho<n>intenção de mudar de carreira.",
             "choice_data_list": [
                 "O que você quer com a minha irmã?"
             ]
         },
         {
             "name": "Golpista B (Mulher)",
-            "text": "Nossa! Você é o irmão dela? Eu só<n>tava\noferecendo à sua irmã a chance<n>de fazer\nsucesso no mundo do<n>entretenimento!"
+            "text": "Nossa! Você é o irmão dela? Eu só tava<n>\noferecendo à sua irmã a chance de fazer<n>\nsucesso no mundo do entretenimento!"
         },
         {
             "name": "Golpista A (Mulher)",
-            "text": "Nossa! Você é a irmã dela? Eu só<n>tava\noferecendo à sua irmã a chance<n>de fazer\nsucesso no mundo do<n>entretenimento!"
+            "text": "Nossa! Você é a irmã dela? Eu só tava<n>\noferecendo à sua irmã a chance de fazer<n>\nsucesso no mundo do entretenimento!"
         },
         {
             "name": "Golpista B (Mulher)",
-            "text": "Ela disse que prefere continuar nas<n>corridas\na se tornar uma artista, mas<n>você não acha\nque ela se sairia<n>melhor no show business?",
+            "text": "Ela disse que prefere continuar nas<n>corridas\na se tornar uma artista, mas<n>você não acha\nque ela se sairia melhor<n>no show business?",
             "choice_data_list": [
                 "Não, na verdade não, porque eu\nrespeito as vontades da minha irmã."
             ]
         },
         {
             "name": "Golpista B (Mulher)",
-            "text": "Ela disse que prefere continuar nas<n>corridas\na se tornar uma artista, mas<n>você não acha\nque ela se sairia<n>melhor no show business?",
+            "text": "Ela disse que prefere continuar nas<n>corridas\na se tornar uma artista, mas<n>você não acha\nque ela se sairia melhor<n>no show business?",
             "choice_data_list": [
                 "Não, na verdade não, porque eu\nrespeito as vontades da minha irmã."
             ]
         },
         {
             "name": "Golpista B (Mulher)",
-            "text": "Mas qual é! Olha só pra ela! Fica<n>claro que\nela é mais adequada para<n>uma vida cheia\nde brilho e glamour,<n>não de suor e terra!",
+            "text": "Mas qual é! Olha só pra ela! Fica claro<n>que\nela é mais adequada para uma vida<n>cheia\nde brilho e glamour, não de suor e<n>terra!",
             "choice_data_list": [
-                "Diga o que quiser, mas\no sonho dela é correr."
+                "Diga o que quiser, mas o sonho dela é correr."
             ]
         },
         {
@@ -173,7 +174,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Esses olheiros de talentos<n>\ngeralmente são golpistas. Não são<n>\nnada com o que se deslumbrar."
+            "text": "Esses olheiros de talentos\ngeralmente<n>são golpistas. Não são\nnada com o que<n>se deslumbrar."
         },
         {
             "name": "Fuji Kiseki",
@@ -191,23 +192,23 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Hehe. Fico tão feliz que os meus<n>irmãos mais\nvelhos sejam pessoas<n>tão maravilhosas."
+            "text": "Hehe. Fico tão feliz que os meus irmãos<n>\nmais velhos sejam pessoas tão<n>maravilhosas."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Hehe. Fico tão feliz que as minhas<n>irmãs\nmais velhas sejam pessoas<n>tão maravilhosas."
+            "text": "Hehe. Fico tão feliz que as minhas irmãs<n>\nmais velhas sejam pessoas tão<n>maravilhosas."
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, damos uma<n>passadinha em\num café para<n>descansar e, em seguida,\nvoltamos<n>para casa. Já está totalmente\nescuro<n>quando chegamos à academia."
+            "text": "Depois disso, damos uma passadinha em<n>\num café para descansar e, em seguida,<n>\nvoltamos para casa. Já está totalmente<n>\nescuro quando chegamos à academia."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Muito obrigada por tudo hoje!<n>\nPrometo retribuir a bondade de vocês!"
+            "text": "Muito obrigada por tudo hoje!\nPrometo<n>retribuir a bondade de vocês!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "É melhor eu ir também. Foi divertido<n>ter\nvocê como meu irmão mais velho<n>hoje.",
+            "text": "É melhor eu ir também. Foi divertido ter<n>\nvocê como meu irmão mais velho hoje.",
             "choice_data_list": [
                 "Eu posso ser o seu irmão mais\nvelho quando você quiser.",
                 "Eu posso ser a sua irmã mais\nvelha quando você quiser."
@@ -215,7 +216,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "É melhor eu ir também. Foi divertido<n>ter\nvocê como minha irmã mais velha<n>hoje.",
+            "text": "É melhor eu ir também. Foi divertido ter<n>\nvocê como minha irmã mais velha hoje.",
             "choice_data_list": [
                 "Eu posso ser o seu irmão mais\nvelho quando você quiser.",
                 "Eu posso ser a sua irmã mais\nvelha quando você quiser."
@@ -227,7 +228,7 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Saber que você estava lá para me<n>\nproteger hoje me deixou feliz, mas<n>\ntambém quero mostrar o meu lado<n>legal."
+            "text": "Saber que você estava lá para me<n>\nproteger hoje me deixou feliz, mas<n>\ntambém quero mostrar o meu lado legal."
         },
         {
             "name": "Fuji Kiseki",
@@ -239,27 +240,27 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela pisca para mim de um jeito<n>\ntravesso e eu rio. O que quer que\nela<n>deseje ou sonhe, estarei lá\npara<n>garantir que se torne realidade."
+            "text": "Ela pisca para mim de um jeito travesso<n>e\neu rio. O que quer que ela deseje ou<n>sonhe,\nestarei lá para garantir que se<n>torne realidade."
         },
         {
             "name": "Monólogo",
-            "text": "Digo a elas que a cor dos cabelos e<n>\ndos olhos delas são tão parecidas<n>\nque tenho certeza de que ninguém<n>\nestranharia se dissessem que são<n>irmãs."
+            "text": "Digo a elas que a cor dos cabelos e\ndos<n>olhos delas são tão parecidas\nque tenho<n>certeza de que ninguém\nestranharia se<n>dissessem que são irmãs."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Mas a Fuji é tão maravilhosa, e eu<n>\nnão sou nada parecida com ela... Eu<n>\nnão poderia me passar por irmã<n>dela..."
+            "text": "Mas a Fuji é tão maravilhosa, e eu\nnão<n>sou nada parecida com ela... Eu\nnão<n>poderia me passar por irmã dela..."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Mas por que não? Eu adoraria ter<n>uma irmã\ncomo você. Todo dia seria<n>tão divertido!"
+            "text": "Mas por que não? Eu adoraria ter uma<n>irmã\ncomo você. Todo dia seria tão<n>divertido!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Nós poderíamos conversar sobre<n>peças\nde teatro juntas. Afinal, você<n>sempre tem\na análise de história mais<n>interessante!"
+            "text": "Nós poderíamos conversar sobre peças<n>\nde teatro juntas. Afinal, você sempre<n>tem\na análise de história mais<n>interessante!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "M-muito obrigada. Eu também me<n>\ndivirto muito quando a gente<n>conversa."
+            "text": "M-muito obrigada. Eu também me<n>\ndivirto muito quando a gente conversa."
         },
         {
             "name": "Fuji Kiseki",
@@ -267,19 +268,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Como eu também estava indo para\na<n>livraria, fomos todos juntos."
+            "text": "Como eu também estava indo\npara a<n>livraria, fomos todos juntos."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Ah, que bom que eu finalmente<n>consegui\numa cópia! Obrigada a<n>vocês dois!"
+            "text": "Ah, que bom que eu finalmente<n>consegui\numa cópia! Obrigada a vocês<n>dois!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Não foi nada. A propósito, vocês por<n>\nacaso estão livres depois daqui?"
+            "text": "Não foi nada. A propósito, vocês\npor<n>acaso estão livres depois daqui?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Os cinemas tão exibindo uma<n>transmissão\nao vivo da peça em que<n>a minha mãe\ntá atuando, e eu tava<n>pensando se\nvocês gostariam de<n>assistir comigo.",
+            "text": "Os cinemas tão exibindo uma<n>transmissão\nao vivo da peça em que a<n>minha mãe\ntá atuando, e eu tava<n>pensando se\nvocês gostariam de assistir<n>comigo.",
             "choice_data_list": [
                 "Claro! Parece divertido!",
                 "Claro! Parece divertido!"
@@ -291,38 +292,38 @@
         },
         {
             "name": "Monólogo",
-            "text": "Nós vamos para o cinema\ne curtimos<n>a peça juntos."
+            "text": "Nós vamos para o cinema\ne curtimos a<n>peça juntos."
         },
         {
             "name": "Monólogo",
-            "text": "A mãe da Fuji Kiseki continua tão<n>\npopular como sempre. A performance<n>\ndela, como sempre, cativa os<n>\ncorações de todos que assistem."
+            "text": "A mãe da Fuji Kiseki continua tão<n>popular como\nsempre. A performance<n>dela, como sempre,\ncativa os corações<n>de todos que assistem."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ah... Isso foi incrível. Queria\npoder<n>rever a parte em que eles\nfizeram um<n>juramento juntos."
+            "text": "Ah... Isso foi incrível. Queria poder rever<n>a\nparte em que eles fizeram um<n>juramento juntos."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Eu também! Fiquei tão comovida com<n>\na cena em que deram a entender\nque<n>o lobo do rio era a reencarnação\nda<n>falecida mãe da protagonista!"
+            "text": "Eu também! Fiquei tão comovida com a<n>cena em\nque deram a entender que o<n>lobo do rio era a\nreencarnação da<n>falecida mãe da protagonista!"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Espera, se o lobo do rio era a mãe...<n>\nHm, isso mudaria totalmente o<n>\nsignificado daquela cena de luta..."
+            "text": "Espera, se o lobo do rio era a mãe...\nHm,<n>isso mudaria totalmente o\nsignificado<n>daquela cena de luta..."
         },
         {
             "name": "Monólogo",
-            "text": "A Fuji Kiseki fica radiante e animada<n>\nenquanto fala sobre a peça. Ela<n>\nparece tão feliz por ter encontrado<n>\numa alma gêmea na Zenno Rob Roy."
+            "text": "A Fuji Kiseki fica radiante e animada<n>enquanto\nfala sobre a peça. Ela parece<n>tão feliz por ter\nencontrado uma alma<n>gêmea na Zenno Rob Roy."
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "H-hum, o que foi? Tem\nalguma coisa<n>no meu rosto?",
+            "text": "H-hum, o que foi? Tem\nalguma coisa no<n>meu rosto?",
             "choice_data_list": [
                 "Não, desculpa. Eu só tava pensando\nno quão bem vocês duas se dão."
             ]
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Eu sinto o mesmo. Se não se<n>importar, Rob\nRoy, eu adoraria assistir<n>a outra peça com\nvocê algum dia e<n>conversar sobre ela depois."
+            "text": "Eu sinto o mesmo. Se não se importar,<n>Rob\nRoy, eu adoraria assistir a outra<n>peça com\nvocê algum dia e conversar<n>sobre ela depois."
         },
         {
             "name": "Zenno Rob Roy",
@@ -330,7 +331,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Elas pareciam uma dupla estranha no<n>começo,\nmas depois de um dia<n>juntas, fica claro\nque são irmãs em<n>tudo, menos no sangue."
+            "text": "Elas pareciam uma dupla estranha no<n>começo,\nmas depois de um dia juntas,<n>fica claro\nque são irmãs em tudo, menos<n>no sangue."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É o último dia do acampamento de<n>\nverão, e a Biwa Hayahide evoluiu<n>\ntanto que parece até outra corredora."
+            "text": "É o último dia do acampamento de<n>\nverão, e a Biwa Hayahide evoluiu\ntanto<n>que parece até outra corredora."
         },
         {
             "name": "Monólogo",
@@ -18,11 +19,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "A essa altura, não sei se algum dia<n>\nvou conseguir alcançar aquelas<n>duas..."
+            "text": "A essa altura, não sei se algum dia\nvou<n>conseguir alcançar aquelas duas..."
         },
         {
             "name": "Monólogo",
-            "text": "Mal consigo ouvir o que ela murmura<n>enquanto\nencara uma enorme nuvem<n>de tempestade.\nEla claramente ainda<n>está insegura.",
+            "text": "Mal consigo ouvir o que ela murmura<n>\nenquanto encara uma enorme nuvem de<n>\ntempestade. Ela claramente ainda está<n>insegura.",
             "choice_data_list": [
                 "(Winning Ticket e Narita Taishin...)"
             ]

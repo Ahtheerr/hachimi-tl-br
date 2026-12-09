@@ -1,27 +1,28 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Uma noite, acompanho<n><chrname>\naté o dormitório<n>dela após o treino do\ndia durar mais<n>do que o esperado.\nLogo após nos<n>despedirmos..."
+            "text": "Uma noite, acompanho<n><chrname>\naté o dormitório dela<n>após o treino\ndo dia durar mais do que o<n>esperado.\nLogo após nos despedirmos..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Treinador <username>! Que bom<n>\nver você! Está indo para casa agora?",
+            "text": "Treinador <username>! Que bom\nver<n>você! Está indo para casa agora?",
             "choice_data_list": [
                 "Sim!"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Entendo! Acabei de me despedir da<n>Meek\ne estava pensando em voltar<n>para o\ndormitório dos treinadores<n>também, então..."
+            "text": "Entendo! Acabei de me despedir da<n>Meek\ne estava pensando em voltar para<n>o\ndormitório dos treinadores também,<n>então..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Se estiver tudo bem para você,\npor<n>que não voltamos juntos?"
+            "text": "Se estiver tudo bem para você,\npor que<n>não voltamos juntos?"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "A menos que você ache isso um<n>pouco\ndemais — como eu diria —<n>íntimo?\nSomos colegas de trabalho,<n>afinal...",
+            "text": "A menos que você ache isso um pouco<n>\ndemais — como eu diria — íntimo?<n>\nSomos colegas de trabalho, afinal...",
             "choice_data_list": [
                 "De jeito nenhum!"
             ]

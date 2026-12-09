@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A King Halo e eu estamos a\ncaminho<n>de casa após sairmos."
+            "text": "A King Halo e eu estamos a\ncaminho de<n>casa após sairmos."
         },
         {
             "name": "King Halo",
@@ -13,38 +14,38 @@
         },
         {
             "name": "King Halo",
-            "text": "Aquele pôster ali é de um filme\nque<n>eu queria ver faz tempo..."
+            "text": "Aquele pôster ali é de um filme\nque eu<n>queria ver faz tempo..."
         },
         {
             "name": "King Halo",
-            "text": "Eu nem tinha percebido que já<n>estava\nem cartaz. Terei que ir ver<n>logo."
+            "text": "Eu nem tinha percebido que já estava<n>\nem cartaz. Terei que ir ver logo."
         },
         {
             "name": "King Halo",
-            "text": "Espera um minuto! Diz\nque hoje é o<n>último dia!"
+            "text": "Espera um minuto! Diz que hoje é o<n>último dia!"
         },
         {
             "name": "King Halo",
-            "text": "Mas que falta de sorte! Se eu<n>soubesse,\nteria sugerido irmos ver<n>hoje!",
+            "text": "Mas que falta de sorte! Se eu soubesse,<n>\nteria sugerido irmos ver hoje!",
             "choice_data_list": [
                 "Você quer ir ver agora?"
             ]
         },
         {
             "name": "King Halo",
-            "text": "Agora mesmo?! ...Bem, se formos<n>agora\nmesmo, conseguimos pegar a<n>última sessão!"
+            "text": "Agora mesmo?! ...Bem, se formos agora<n>\nmesmo, conseguimos pegar a última<n>sessão!"
         },
         {
             "name": "King Halo",
-            "text": "Ah, mas não podemos! Se<n>assistirmos\nagora, vamos perder o<n>horário de recolher!"
+            "text": "Ah, mas não podemos! Se assistirmos<n>\nagora, vamos perder o horário de<n>recolher!"
         },
         {
             "name": "King Halo",
-            "text": "Eu sou de primeira classe, afinal!<n>\nQuebrar o horário de recolher é um<n>\ncomportamento tão de segunda<n>classe!"
+            "text": "Eu sou de primeira classe, afinal!<n>\nQuebrar o horário de recolher é um<n>\ncomportamento tão de segunda classe!"
         },
         {
             "name": "King Halo",
-            "text": "Mas também seria de segunda<n>\nclasse deixar minha última\nchance de<n>ver o filme escapar..."
+            "text": "Mas também seria de segunda classe<n>deixar\nminha última chance de ver o<n>filme escapar..."
         },
         {
             "name": "King Halo",
@@ -52,7 +53,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Oh, isso foi tão divertido! ♪ Assistir\nfoi<n>a escolha correta, afinal!",
+            "text": "Oh, isso foi tão divertido! ♪\nAssistir foi<n>a escolha correta, afinal!",
             "choice_data_list": [
                 "Nós não vamos chegar a tempo do recolher...",
                 "Nós não vamos chegar a tempo do recolher..."
@@ -64,7 +65,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Eu posso ter escolhido assistir ao<n>filme,\nmas isso não significa que<n>escolhi\nnão obedecer ao horário de<n>recolher!"
+            "text": "Eu posso ter escolhido assistir ao filme,<n>\nmas isso não significa que escolhi\nnão<n>obedecer ao horário de recolher!"
         },
         {
             "name": "King Halo",
@@ -72,7 +73,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Vamos, Treinador, agora é a sua<n>chance\nde brilhar! Eu lhe dou<n>permissão\npara bolar um plano<n>brilhante!",
+            "text": "Vamos, Treinador, agora é a sua\nchance<n>de brilhar! Eu lhe dou permissão\npara<n>bolar um plano brilhante!",
             "choice_data_list": [
                 "Você quer que <i>eu</i> resolva isso?!",
                 "Você quer que <i>eu</i> resolva isso?!"
@@ -80,9 +81,9 @@
         },
         {
             "name": "King Halo",
-            "text": "Como meu treinador, você deve estar<n>\npreparado para fazer o que for<n>preciso!\nNão há tempo a perder —<n>pense!",
+            "text": "Como meu treinador, você deve estar<n>\npreparado para fazer o que for preciso!<n>\nNão há tempo a perder — pense!",
             "choice_data_list": [
-                "Vamos entrar no dormitório de\nfininho sem sermos vistos.",
+                "Vamos entrar no dormitório\nde fininho sem sermos vistos.",
                 "Vamos encontrar uma\ndesculpa válida para o atraso."
             ]
         },
@@ -92,7 +93,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Enquanto você distrai a líder do<n>dormitório,\neu poderia passar na<n>ponta dos pés..."
+            "text": "Enquanto você distrai a líder do<n>dormitório,\neu poderia passar na ponta<n>dos pés..."
         },
         {
             "name": "King Halo",
@@ -100,11 +101,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após garantir que a King Halo\nesteja<n>bem escondida nos arbustos,\neu<n>chamo a líder do dormitório."
+            "text": "Após garantir que a King Halo\nesteja<n>bem escondida nos arbustos,\neu chamo<n>a líder do dormitório."
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ah, se não é o treinador da King.\nO<n>que posso fazer por você?",
+            "text": "Ah, se não é o treinador da King.\nO que<n>posso fazer por você?",
             "choice_data_list": [
                 "O tempo está bem agradável, não acha?"
             ]
@@ -135,11 +136,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Ela está acompanhada por um<n>guardião,\nentão vou fechar os olhos<n>desta vez.\nMas você poderia ser um<n>pouco\nmais cuidadoso de agora em<n>diante?"
+            "text": "Ela está acompanhada por um guardião,<n>\nentão vou fechar os olhos desta\nvez.<n>Mas você poderia ser um pouco\nmais<n>cuidadoso de agora em diante?"
         },
         {
             "name": "Monólogo",
-            "text": "Graças à sua benevolente líder\nde<n>dormitório, a King Halo evita\nse tornar<n>de segunda classe."
+            "text": "Graças à sua benevolente líder de<n>dormitório,\na King Halo evita se tornar<n>de segunda classe."
         },
         {
             "name": "King Halo",
@@ -158,11 +159,11 @@
         },
         {
             "name": "King Halo",
-            "text": "<i>Suspiro...</i> Mesmo se eu corresse<n>mais rápido\nque um trem-bala, não<n>chegaria a tempo."
+            "text": "<i>Suspiro...</i> Mesmo se eu corresse mais<n>rápido\nque um trem-bala, não chegaria<n>a tempo."
         },
         {
             "name": "King Halo",
-            "text": "O que a líder do dormitório dirá sobre<n>\numa aluna de primeira classe como<n>\neu quebrando o horário de recolher..."
+            "text": "O que a líder do dormitório dirá sobre<n>\numa aluna de primeira classe como\neu<n>quebrando o horário de recolher..."
         },
         {
             "name": "Fuji Kiseki",
@@ -170,11 +171,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Gyaaah! Fuji! O que você está<n>fazendo aqui?!"
+            "text": "Gyaaah! Fuji! O que você está fazendo<n>aqui?!"
         },
         {
             "name": "King Halo",
-            "text": "Você veio me deter por cometer um<n>ato\nindigno de uma aluna de primeira<n>classe?!"
+            "text": "Você veio me deter por cometer um ato<n>\nindigno de uma aluna de primeira<n>classe?!"
         },
         {
             "name": "Fuji Kiseki",
@@ -182,11 +183,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "E, por alguma providência divina,<n>acabei\nencontrando vocês dois!<n>Vocês estariam\ndispostos a me<n>ajudar com as compras?"
+            "text": "E, por alguma providência divina,<n>acabei\nencontrando vocês dois! Vocês<n>estariam\ndispostos a me ajudar com as<n>compras?"
         },
         {
             "name": "Fuji Kiseki",
-            "text": "Vou ter muita coisa para levar de<n>volta e\ncertamente me ajudaria ter<n>uma mãozinha.",
+            "text": "Vou ter muita coisa para levar de volta<n>e\ncertamente me ajudaria ter uma<n>mãozinha.",
             "choice_data_list": [
                 "Isso me soa como uma desculpa válida.",
                 "Isso me soa como uma desculpa válida."
@@ -198,7 +199,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Oh! Certo! Se a líder do dormitório\nme<n>pediu ajuda, seria um motivo<n>\nperfeitamente justificável para o<n>atraso!"
+            "text": "Oh! Certo! Se a líder do dormitório\nme<n>pediu ajuda, seria um motivo<n>\nperfeitamente justificável para o atraso!"
         },
         {
             "name": "Fuji Kiseki",
@@ -214,11 +215,11 @@
         },
         {
             "name": "Fuji Kiseki",
-            "text": "É encorajador ouvir isso. Então<n>\naceitarei agradecida a sua ajuda."
+            "text": "É encorajador ouvir isso. Então\naceitarei<n>agradecida a sua ajuda."
         },
         {
             "name": "Monólogo",
-            "text": "Em troca de carregar uma grande<n>quantidade\nde mercadorias, a King<n>Halo evita a\npunição por quebrar o<n>horário de recolher."
+            "text": "Em troca de carregar uma grande<n>quantidade\nde mercadorias, a King Halo<n>evita a\npunição por quebrar o horário de<n>recolher."
         }
     ]
 }

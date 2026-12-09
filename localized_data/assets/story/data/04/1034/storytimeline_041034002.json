@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "TV Program Host",
-            "text": "\"And that concludes this week's<n>Twinkle Series Highlights! Wooow,<n>this week was another for the history<n>books!\""
+            "text": "\"And that concludes this week's Twinkle<n>Series Highlights!\nWooow, this week was<n>another for the history books!\""
         },
         {
             "name": "Inari One",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Inari One",
-            "text": "Talk about makin' your heart skip a<n>beat... Heh, what am I even talkin'<n>about?"
+            "text": "Talk about makin' your heart skip a<n>\nbeat... Heh, what am I even talkin'<n>about?"
         },
         {
             "name": "Inari One",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Despite Inari One's rejection, I can't<n>get her race out of my mind, even<n>days later... and before I know it, I've<n>subconsciously made my way back<n>to the soba restaurant she took me to.",
+            "text": "Despite Inari One's rejection, I can't get<n>her race out of my\nmind, even days<n>later... and before I know it, I've<n>subconsciously\nmade my way back to<n>the soba restaurant she took me to.",
             "choice_data_list": [
                 "(The food here sure was tasty...)"
             ]
@@ -40,11 +41,11 @@
         },
         {
             "name": "Inari One",
-            "text": "Yup. Hehehe, you sure are a lucky<n>one, ya know that? There just so<n>happens to be a huge festival today."
+            "text": "Yup. Hehehe, you sure are a lucky one,<n>ya know that?\nThere just so happens to<n>be a huge festival today."
         },
         {
             "name": "Inari One",
-            "text": "Don't think ya can leave without<n>checkin' it out! This is a festival! I<n>want ya to go in, heart ablazin'!"
+            "text": "Don't think ya can leave without<n>checkin' it out!\nThis is a festival! I want<n>ya to go in, heart ablazin'!"
         },
         {
             "name": "Inari One",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Inari One",
-            "text": "C'mon, that includes you, too!<n>Wahoo! Wahoo!",
+            "text": "C'mon, that includes you, too! Wahoo!<n>Wahoo!",
             "choice_data_list": [
                 "W-wahoo! Wahoo!"
             ]
@@ -63,11 +64,11 @@
         },
         {
             "name": "Local Shopkeeper",
-            "text": "Graaaugh, you've done it again, Inari!<n>I swear, I should have ya booked for<n>highway robbery!"
+            "text": "Graaaugh, you've done it again, Inari! I<n>swear,\nI should have ya booked for<n>highway robbery!"
         },
         {
             "name": "Inari One",
-            "text": "Ahahaha! There, now ya got some<n>proper payback! Now... how's about<n>we continue our crime spree?",
+            "text": "Ahahaha! There, now ya got some<n>proper payback!\nNow... how's about we<n>continue our crime spree?",
             "choice_data_list": [
                 "You're so good at games!",
                 "You're so good at games!"
@@ -75,15 +76,15 @@
         },
         {
             "name": "Local Shopkeeper",
-            "text": "Oh yeah, Inari here's the bane of our<n>existence come festival time! Ah,<n>right, didja hear the diner's doin'<n>their first stall today?"
+            "text": "Oh yeah, Inari here's the bane of our<n>existence come festival\ntime! Ah, right,<n>didja hear the diner's doin' their first<n>stall today?"
         },
         {
             "name": "Local Shopkeeper",
-            "text": "They're sellin' those tasty pickled<n>cucumbers of theirs, so make sure ya<n>check it out! I'm sure they'll be<n>thrilled to see ya too."
+            "text": "They're sellin' those tasty pickled<n>cucumbers of theirs, so make\nsure ya<n>check it out! I'm sure they'll be thrilled<n>to see ya too."
         },
         {
             "name": "Inari One",
-            "text": "You bet! That's why I'm here in the<n>first place! I'm gonna buy me 'bout<n>five or ten cukes and give their stall<n>some good PR!"
+            "text": "You bet! That's why I'm here in the first<n>place! I'm gonna buy\nme 'bout five or<n>ten cukes and give their stall some good<n>PR!"
         },
         {
             "name": "Local Shopkeeper",
@@ -91,48 +92,48 @@
         },
         {
             "name": "Racer with Purple Scrunchie",
-            "text": "Inariiii! Over here! Over here!<n>Wouldn't you know it? Our whole<n>team's gathered for the festival!"
+            "text": "Inariiii! Over here! Over here! Wouldn't<n>you know\nit? Our whole team's gathered<n>for the festival!"
         },
         {
             "name": "Inari One",
-            "text": "Izzat so? If it's the whole team, then<n>that means... Ah, hey, Chief! Thanks<n>for the other day."
+            "text": "Izzat so? If it's the whole team, then that<n>means...\nAh, hey, Chief! Thanks for the<n>other day."
         },
         {
             "name": "Chief",
-            "text": "No problem at all. ...Hm? That badge<n>on your sleeve... Sir, you wouldn't<n>happen to be...",
+            "text": "No problem at all. ...Hm? That badge on<n>your\nsleeve... Sir, you wouldn't happen<n>to be...",
             "choice_data_list": [
                 "I-it's very nice to meet you!"
             ]
         },
         {
             "name": "Chief",
-            "text": "No problem at all. ...Hm? That badge<n>on your sleeve... Miss, you wouldn't<n>happen to be...",
+            "text": "No problem at all. ...Hm? That badge on<n>your\nsleeve... Miss, you wouldn't happen<n>to be...",
             "choice_data_list": [
                 "I-it's very nice to meet you!"
             ]
         },
         {
             "name": "Inari One",
-            "text": "Haha, whatcha so nervous for? Chief<n>don't bite, I promise. Sure, his face's<n>a li'l rough, but he's a total softy on<n>the inside!"
+            "text": "Haha, whatcha so nervous for? Chief<n>don't bite, I promise.\nSure, his face's a<n>li'l rough, but he's a total softy on the<n>inside!"
         },
         {
             "name": "Chief",
-            "text": "I swear, Inari, you always gotta get<n>that extra zinger in, don'tcha... Sorry<n>about her. I heard you came here to<n>scout talent, and she caught your eye.",
+            "text": "I swear, Inari, you always gotta get that<n>extra zinger\nin, don'tcha... Sorry about<n>her. I heard you came\nhere to scout<n>talent, and she caught your eye.",
             "choice_data_list": [
-                "She did. That race the\nother day was amazing..."
+                "She did. That race the other day was amazing..."
             ]
         },
         {
             "name": "Inari One",
-            "text": "Ya hear that, Chief?! I wouldn't be<n>half as good as I am without your<n>training! I'd say you can hold your<n>head high now!"
+            "text": "Ya hear that, Chief?! I wouldn't be half<n>as good as I am\nwithout your training! I'd<n>say you can hold your head high now!"
         },
         {
             "name": "Inari One",
-            "text": "Although, this is just the beginning!<n>I'm gonna win loads and loads of<n>races and become the new Oi racing<n>sensation!"
+            "text": "Although, this is just the beginning! I'm<n>gonna win loads\nand loads of races and<n>become the new Oi racing sensation!"
         },
         {
             "name": "Inari One",
-            "text": "Since you're my first national fan,<n>you'll be comin' back for <i>all</i> my<n>races from now on, right? Right?!",
+            "text": "Since you're my first national fan, you'll<n>be comin'\nback for <i>all</i> my races from now<n>on, right? Right?!",
             "choice_data_list": [
                 "Yeah! You bet!",
                 "Yeah! You bet!"
@@ -144,11 +145,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Taking a break from the festival<n>cheers that only grow as time goes<n>on, I accompany Inari One to a nearby<n>shrine."
+            "text": "Taking a break from the festival cheers<n>that only grow as\ntime goes on, I<n>accompany Inari One to a nearby shrine."
         },
         {
             "name": "Monólogo",
-            "text": "I take the last swig of my ramune as I<n>watch Inari One chow down on her<n>grilled carrot. Interrupting this tranquil<n>atmosphere, I speak up.",
+            "text": "I take the last swig of my ramune as I<n>watch Inari One chow down on\nher<n>grilled carrot. Interrupting this tranquil<n>atmosphere, I speak up.",
             "choice_data_list": [
                 "You really love this town, don't you?",
                 "You really love this town, don't you?"
@@ -160,22 +161,22 @@
         },
         {
             "name": "Inari One",
-            "text": "This place is part of who I am. I'm<n>only the stylin', fearless Edo girl I am<n>'cause of the people livin' here.",
+            "text": "This place is part of who I am. I'm only<n>the stylin',\nfearless Edo girl I am 'cause<n>of the people livin' here.",
             "choice_data_list": [
-                "And you've got a pretty\ngreat team here, too."
+                "And you've got a pretty great team here, too."
             ]
         },
         {
             "name": "Inari One",
-            "text": "Don't I?! Ya really do got an eye for<n>this stuff, don't—Hey, whoa, whoa!"
+            "text": "Don't I?! Ya really do got an eye for this<n>stuff, don't—Hey, whoa, whoa!"
         },
         {
             "name": "Inari One",
-            "text": "C'mon now, ya look like a kicked<n>puppy, for cryin' out loud. Geez..."
+            "text": "C'mon now, ya look like a kicked puppy,<n>for cryin' out loud. Geez..."
         },
         {
             "name": "Inari One",
-            "text": "Ya musta really liked my runnin'!<n>Almost makes me wanna show off<n>just for you!",
+            "text": "Ya musta really liked my runnin'! Almost<n>\nmakes me wanna show off just for you!",
             "choice_data_list": [
                 "W-would you?!",
                 "W-would you?!"
@@ -183,15 +184,15 @@
         },
         {
             "name": "Inari One",
-            "text": "Huh? Wait, you seriously want a<n>show? Wow, you gotta be kiddin'<n>me..."
+            "text": "Huh? Wait, you seriously want a show?<n>Wow, you gotta be kiddin' me..."
         },
         {
             "name": "Inari One",
-            "text": "But well, an Edo girl never goes back<n>on her word. All right, follow me!"
+            "text": "But well, an Edo girl never goes back on<n>her word. All right, follow me!"
         },
         {
             "name": "Inari One",
-            "text": "Let's see... 'Round here should be<n>good. All right..."
+            "text": "Let's see... 'Round here should be good.<n>All right..."
         },
         {
             "name": "Inari One",
@@ -203,7 +204,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Inari One blasts off, undeterred by the<n>terrain. Under the evening sky, her<n>running form seems even more<n>powerful."
+            "text": "Inari One blasts off, undeterred by the<n>terrain. Under the\nevening sky, her<n>running form seems even more powerful."
         },
         {
             "name": "Inari One",
@@ -226,7 +227,7 @@
         },
         {
             "name": "Inari One",
-            "text": "(Dammit. How the hell're you sayin'<n>that cheesy stuff with such a straight<n>face?)"
+            "text": "(Dammit. How the hell're you sayin' that<n>\ncheesy stuff with such a straight face?)"
         },
         {
             "name": "Inari One",

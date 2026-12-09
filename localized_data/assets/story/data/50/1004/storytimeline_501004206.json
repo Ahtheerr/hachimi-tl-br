@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É o dia da Osaka Hai, a corrida G1\nda<n>primavera que sempre atrai\nas<n>competidoras mais fortes..."
+            "text": "É o dia da Osaka Hai, a corrida G1 da<n>primavera\nque sempre atrai as<n>competidoras mais fortes..."
         },
         {
             "name": "Maruzensky",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Quero descobrir o quão forte é<n>mesmo\nalguém chamada de<n>\"Imperadora\"!",
+            "text": "Quero descobrir o quão forte é mesmo<n>\nalguém chamada de \"Imperadora\"!",
             "choice_data_list": [
                 "Pise fundo!",
                 "Pise fundo!"
@@ -22,15 +23,15 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe, não tem limite de velocidade na<n>\ngrama! É marcha máxima ou nada!"
+            "text": "Hehe, não tem limite de velocidade\nna<n>grama! É marcha máxima ou nada!"
         },
         {
             "name": "Special Week",
-            "text": "Ah, lá está a Maruzensky! Grass,<n>olha!"
+            "text": "Ah, lá está a Maruzensky! Grass, olha!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Calma, Spe. É para ficar quieta\nna<n>área de apresentação."
+            "text": "Calma, Spe. É para ficar quieta\nna área<n>de apresentação."
         },
         {
             "name": "Maruzensky",
@@ -38,23 +39,23 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Sim, eu queria ver você correr\ncom<n>meus próprios olhos."
+            "text": "Sim, eu queria ver você correr\ncom meus<n>próprios olhos."
         },
         {
             "name": "Maruzensky",
-            "text": "Se preparando para a Yasuda Kinen,<n>é?\nNesse caso, vou ter que dar tudo<n>de mim!"
+            "text": "Se preparando para a Yasuda Kinen, é?<n>\nNesse caso, vou ter que dar tudo de<n>mim!"
         },
         {
             "name": "Special Week",
-            "text": "Eu também vou torcer por\nvocê,<n>então dê o seu melhor!"
+            "text": "Eu também vou torcer por\nvocê, então<n>dê o seu melhor!"
         },
         {
             "name": "Maruzensky",
-            "text": "Sim! Não posso fazer feio diante<n>\ndessas aluninhas tão queridas!"
+            "text": "Sim! Não posso fazer feio diante\ndessas<n>aluninhas tão queridas!"
         },
         {
             "name": "Maruzensky",
-            "text": "Vou entregar uma corrida incrível que<n>\nprove que sou digna de ser<n>perseguida!"
+            "text": "Vou entregar uma corrida incrível que<n>\nprove que sou digna de ser perseguida!"
         }
     ]
 }

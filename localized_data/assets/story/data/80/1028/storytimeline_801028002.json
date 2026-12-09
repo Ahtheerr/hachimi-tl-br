@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Cedo em uma manhã, vou para a<n>\npista de treino para uma tarefa e<n>\ndescubro que ela está em<n>manutenção."
+            "text": "Cedo em uma manhã, vou para a\npista<n>de treino para uma tarefa e\ndescubro<n>que ela está em manutenção."
         },
         {
             "name": "Monólogo",
-            "text": "<i>Clanc, clanc, clanc, clanc, clanc!<n>Hissss!</i>"
+            "text": "<i>Clanc, clanc, clanc, clanc, clanc! Hissss!</i>"
         },
         {
             "name": "Groundskeeper A",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Hishi Akebono",
-            "text": "Hã? Ainda estão trabalhando na<n>pista?\nSerá que aconteceu alguma<n>coisa?",
+            "text": "Hã? Ainda estão trabalhando na pista?<n>\nSerá que aconteceu alguma coisa?",
             "choice_data_list": [
                 "Parece que algo deu errado.",
                 "Parece que algo deu errado."
@@ -22,7 +23,7 @@
         },
         {
             "name": "Groundskeeper A",
-            "text": "Desculpe o atraso! Nossa niveladora<n>deu\ndefeito, mas vamos dar um jeito<n>nela!"
+            "text": "Desculpe o atraso! Nossa niveladora deu<n>\ndefeito, mas vamos dar um jeito nela!"
         },
         {
             "name": "Hishi Akebono",
@@ -34,11 +35,11 @@
         },
         {
             "name": "Groundskeeper A",
-            "text": "É a hora do rush matinal agora. Não<n>tem\ncomo saber quando<n>conseguiriam chegar."
+            "text": "É a hora do rush matinal agora. Não tem<n>\ncomo saber quando conseguiriam<n>chegar."
         },
         {
             "name": "Groundskeeper B",
-            "text": "Mas não tem garantia de que vamos<n>\nconseguir consertar esse troço<n>sozinhos!"
+            "text": "Mas não tem garantia de que vamos<n>\nconseguir consertar esse troço sozinhos!"
         },
         {
             "name": "Hishi Akebono",
@@ -46,7 +47,7 @@
         },
         {
             "name": "Hishi Akebono",
-            "text": "Só respirem fundo e façam\numa coisa<n>de cada vez!"
+            "text": "Só respirem fundo e façam\numa coisa de<n>cada vez!"
         },
         {
             "name": "Groundskeeper B",
@@ -54,7 +55,7 @@
         },
         {
             "name": "Hishi Akebono",
-            "text": "Eu ajudo! Vocês querem\nesse troço<n>fora da pista, né?"
+            "text": "Eu ajudo! Vocês querem\nesse troço fora<n>da pista, né?"
         },
         {
             "name": "Hishi Akebono",
@@ -62,11 +63,11 @@
         },
         {
             "name": "Groundskeeper A",
-            "text": "Você não precisa fazer nada!<n>Agradecemos\na intenção, mas não<n>poderíamos\ndeixar uma estudante<n>fazer tudo isso..."
+            "text": "Você não precisa fazer nada!<n>Agradecemos\na intenção, mas não<n>poderíamos\ndeixar uma estudante fazer<n>tudo isso..."
         },
         {
             "name": "Hishi Akebono",
-            "text": "Ei, tudo bem se eu der uma\nmãozinha<n>pra eles, né? Com o que\nvocê acha<n>que eu devia ajudar?",
+            "text": "Ei, tudo bem se eu der uma mãozinha<n>pra eles,\nné? Com o que você acha que<n>eu devia ajudar?",
             "choice_data_list": [
                 "Pode tirar a niveladora do caminho?",
                 "Ajude a nivelar a pista correndo nela!"
@@ -86,7 +87,7 @@
         },
         {
             "name": "Hishi Akebono",
-            "text": "Nnnngh! É tão pesada!\nSó... mais... um<n>pouco!"
+            "text": "Nnnngh! É tão pesada! Só... mais... um<n>pouco!"
         },
         {
             "name": "Hishi Akebono",
@@ -94,11 +95,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Hishi Akebono empurra a niveladora<n>\npara fora da pista, e os funcionários<n>\nconseguem terminar a manutenção<n>no prazo."
+            "text": "Hishi Akebono empurra a niveladora<n>\npara fora da pista, e os funcionários<n>\nconseguem terminar a manutenção no<n>prazo."
         },
         {
             "name": "Hishi Akebono",
-            "text": "Combinado! Vou terminar\nnum piscar<n>de olhos! ☆"
+            "text": "Combinado! Vou terminar\nnum piscar de<n>olhos! ☆"
         },
         {
             "name": "Hishi Akebono",
@@ -106,7 +107,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Hishi Akebono corre pela pista<n>\ncarregando a grade que os<n>funcionários\nremoveram da<n>niveladora. Suas voltas\ndeixam a<n>areia atrás dela bem lisinha."
+            "text": "Hishi Akebono corre pela pista<n>\ncarregando a grade que os funcionários<n>\nremoveram da niveladora. Suas voltas<n>\ndeixam a areia atrás dela bem lisinha."
         },
         {
             "name": "Groundskeeper B",
@@ -118,7 +119,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto Hishi Akebono corria, os<n>mecânicos\nconseguiram consertar a<n>niveladora e\nlevá-la de volta à<n>garagem. Assim, a\nmanutenção foi<n>concluída com segurança."
+            "text": "Enquanto Hishi Akebono corria, os<n>mecânicos\nconseguiram consertar a<n>niveladora e\nlevá-la de volta à garagem.<n>Assim, a\nmanutenção foi concluída com<n>segurança."
         }
     ]
 }

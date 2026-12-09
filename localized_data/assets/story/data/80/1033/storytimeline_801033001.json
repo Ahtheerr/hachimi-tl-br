@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Estou fazendo compras no\nshopping<n>quando vejo Admire Vega<n>\nconsolando um menino chorando."
+            "text": "Estou fazendo compras no\nshopping<n>quando vejo Admire Vega\nconsolando<n>um menino chorando."
         },
         {
             "name": "Admire Vega",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Ele está assim já faz um tempo. Eu<n>tentei\nfalar com ele, mas ele não para<n>de chorar.",
+            "text": "Ele está assim já faz um tempo. Eu tentei<n>\nfalar com ele, mas ele não para de<n>chorar.",
             "choice_data_list": [
                 "Vamos trabalhar juntos!",
                 "Vamos tentar acalmá-lo."
@@ -53,7 +54,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Em apenas alguns minutos,<n>conseguimos\nfazer com que os<n>funcionários do shopping\nfaçam um<n>anúncio pelo sistema de som."
+            "text": "Em apenas alguns minutos, conseguimos<n>\nfazer com que os funcionários do<n>shopping\nfaçam um anúncio pelo<n>sistema de som."
         },
         {
             "name": "Boy",
@@ -61,7 +62,7 @@
         },
         {
             "name": "Girl",
-            "text": "E eu te disse para não sair por\naí<n>sozinho! É melhor você não\nsoltar a<n>minha mão desta vez!",
+            "text": "E eu te disse para não sair por aí<n>sozinho! É\nmelhor você não soltar a<n>minha mão desta vez!",
             "choice_data_list": [
                 "Ainda bem que encontramos a família dele."
             ]
@@ -72,11 +73,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ao ver o menino evidentemente em<n>\nestado de pânico por estar perdido,<n>\nnós damos tapinhas em suas costas<n>\ne tentamos ao máximo tranquilizá-lo."
+            "text": "Ao ver o menino evidentemente em<n>\nestado de pânico por estar perdido,\nnós<n>damos tapinhas em suas costas e<n>\ntentamos ao máximo tranquilizá-lo."
         },
         {
             "name": "Boy",
-            "text": "<i>...Snif.</i> Minha irmã...\nNão sei onde ela<n>está."
+            "text": "<i>...Snif.</i> Minha irmã... Não sei onde ela<n>está."
         },
         {
             "name": "Admire Vega",
@@ -84,11 +85,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Não se preocupe, tenho certeza\nde<n>que sua irmã também está te<n>\nprocurando. Onde vocês se<n>separaram?"
+            "text": "Não se preocupe, tenho certeza\nde que<n>sua irmã também está te\nprocurando.<n>Onde vocês se separaram?"
         },
         {
             "name": "Monólogo",
-            "text": "Mais tarde, após obtermos<n>\ninformações suficientes do menino..."
+            "text": "Mais tarde, após obtermos\ninformações<n>suficientes do menino..."
         },
         {
             "name": "Boy",

@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Vodka",
-            "text": "Arf, arf... O treino intervalado está<n>feito!"
+            "text": "Arf, arf... O treino intervalado está feito!"
         },
         {
             "name": "Vodka",
-            "text": "Treinador, o que vem a seguir na<n>lista? Vamos, anda logo e me diz!"
+            "text": "Treinador, o que vem a seguir na lista?<n>Vamos, anda logo e me diz!"
         },
         {
             "name": "Monólogo",
-            "text": "Trabalhar com a Vodka tem sido mais<n>simples do que eu esperava.<n>Estamos progredindo bem."
+            "text": "Trabalhar com a Vodka tem sido mais<n>simples\ndo que eu esperava. Estamos<n>progredindo bem."
         },
         {
             "name": "Monólogo",
@@ -30,18 +31,18 @@
         },
         {
             "name": "Vodka",
-            "text": "Ah, droga. Esqueci de entregar minha<n>inscrição para o Tracen Meet. Melhor<n>entregar essa coisa logo...",
+            "text": "Ah, droga. Esqueci de entregar minha<n>inscrição para\no Tracen Meet. Melhor<n>entregar essa coisa logo...",
             "choice_data_list": [
                 "Tracen Meet?"
             ]
         },
         {
             "name": "Vodka",
-            "text": "Hã, você não sabe? Ah, é verdade,<n>ainda não teve nenhum desde que<n>você entrou na academia."
+            "text": "Hã, você não sabe? Ah, é verdade,<n>ainda não\nteve nenhum desde que você<n>entrou na academia."
         },
         {
             "name": "Vodka",
-            "text": "É basicamente esse grande evento<n>que acontece duas vezes por ano.<n>Todo mundo se inscreve e escolhe o<n>tipo de corrida que quer disputar."
+            "text": "É basicamente esse grande evento que<n>acontece duas vezes por ano.\nTodo<n>mundo se inscreve e escolhe o tipo de<n>corrida que quer disputar."
         },
         {
             "name": "Vodka",
@@ -49,22 +50,22 @@
         },
         {
             "name": "Vodka",
-            "text": "Além disso, é uma chance para nós,<n>corredoras que ainda não estrearam,<n>nos testarmos contra aquelas que já<n>estrearam."
+            "text": "Além disso, é uma chance para nós,<n>corredoras que ainda não\nestrearam,<n>nos testarmos contra aquelas que já<n>estrearam."
         },
         {
             "name": "Vodka",
-            "text": "A melhor parte deste evento é que,<n>se você for designada para o mesmo<n>grupo, não importa quem estreou ou<n>não — tudo o que você tem que fazer<n>é correr!"
+            "text": "A melhor parte deste evento é que, se<n>você for designada\npara o mesmo<n>grupo, não importa quem estreou\nou<n>não — tudo o que você tem que fazer é<n>correr!"
         },
         {
             "name": "Vodka",
-            "text": "Cara, mal posso esperar! Preciso<n>garantir que todos vejam o meu lado<n>estiloso!"
+            "text": "Cara, mal posso esperar! Preciso<n>garantir\nque todos vejam o meu lado<n>estiloso!"
         },
         {
             "name": "Vodka",
-            "text": "E quer saber, Treinador? Acho que<n>hoje é um dia incrível para bater um<n>rango lá fora!",
+            "text": "E quer saber, Treinador? Acho que hoje<n>é\num dia incrível para bater um rango lá<n>fora!",
             "choice_data_list": [
-                "Com certeza, você merece\npor trabalhar tanto!",
-                "Com certeza, você merece\npor trabalhar tanto!"
+                "Com certeza, você merece por trabalhar tanto!",
+                "Com certeza, você merece por trabalhar tanto!"
             ]
         },
         {
@@ -73,11 +74,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Vodka e eu saímos para<n>uma refeição."
+            "text": "E assim, Vodka e eu saímos para uma<n>refeição."
         },
         {
             "name": "Vodka",
-            "text": "Nossa, comi demais! Eu sei que tenho<n>que cuidar do meu peso, mas é bom<n>ter uma refeição livre assim de vez<n>em quando!"
+            "text": "Nossa, comi demais! Eu sei que tenho<n>que cuidar do meu peso,\nmas é bom ter<n>uma refeição livre assim de vez em<n>quando!"
         },
         {
             "name": "Vodka",
@@ -85,11 +86,11 @@
         },
         {
             "name": "Vodka",
-            "text": "V-você está vendo aquele cartaz<n>super estiloso ali?!"
+            "text": "V-você está vendo aquele cartaz super<n>estiloso ali?!"
         },
         {
             "name": "Monólogo",
-            "text": "Olhando para lá, vejo um cartaz<n>chamativo retratando uma<n>Umamusume pilotando uma moto<n>grande.",
+            "text": "Olhando para lá, vejo um cartaz<n>chamativo retratando\numa Umamusume<n>pilotando uma moto grande.",
             "choice_data_list": [
                 "Parece que estão exibindo um filme novo.",
                 "Parece que estão exibindo um filme novo."
@@ -97,7 +98,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Um filme, hein... Ah cara, seria tão<n>maneiro ver aquela moto gigante na<n>tela...",
+            "text": "Um filme, hein... Ah cara, seria tão<n>\nmaneiro ver aquela moto gigante na<n>tela...",
             "choice_data_list": [
                 "Já que estamos aqui, por que não vamos\nassistir?",
                 "Já que estamos aqui, por que não vamos\nassistir?"
@@ -109,31 +110,31 @@
         },
         {
             "name": "Vodka",
-            "text": "Isso... foi... a coisa mais legal que eu<n>já vi!"
+            "text": "Isso... foi... a coisa mais legal que eu já<n>vi!"
         },
         {
             "name": "Vodka",
-            "text": "Você viu como elas ficavam perto do<n>chão enquanto faziam aquelas<n>curvas? Aquela cena de perseguição<n>foi legal demais!",
+            "text": "Você viu como elas ficavam perto do<n>chão enquanto faziam\naquelas curvas?<n>Aquela cena de perseguição foi legal<n>demais!",
             "choice_data_list": [
-                "Eu não sabia que você\ngostava tanto de motos.",
+                "Eu não sabia que você gostava tanto de motos.",
                 "Eu não sabia que você gostava tanto de\nmotos."
             ]
         },
         {
             "name": "Vodka",
-            "text": "Como alguém poderia <i>não</i> gostar?!<n>Eu simplesmente não me canso do<n>ronco do motor ou do visual<n>aerodinâmico!"
+            "text": "Como alguém poderia <i>não</i> gostar?! Eu<n>simplesmente não\nme canso do ronco do<n>motor ou do visual aerodinâmico!"
         },
         {
             "name": "Vodka",
-            "text": "Sabe, meu pai tem uma dessas<n>máquinas. Quando eu era pequena,<n>ele sempre me levava para passear<n>pela cidade."
+            "text": "Sabe, meu pai tem uma dessas<n>máquinas. Quando eu era\npequena, ele<n>sempre me levava para passear pela<n>cidade."
         },
         {
             "name": "Vodka",
-            "text": "Cara, aqueles eram bons tempos!<n>Estou te falando, motos grandes são<n>o que há!"
+            "text": "Cara, aqueles eram bons tempos! Estou<n>\nte falando, motos grandes são o que há!"
         },
         {
             "name": "Vodka",
-            "text": "Isso me lembra, a primeira vez que<n>fui ao Japanese Derby, foi na garupa<n>da moto do meu pai.",
+            "text": "Isso me lembra, a primeira vez que fui<n>ao Japanese\nDerby, foi na garupa da<n>moto do meu pai.",
             "choice_data_list": [
                 "Então seu pai foi quem te apresentou às\ncorridas.",
                 "Então seu pai foi quem te apresentou às\ncorridas."
@@ -141,27 +142,27 @@
         },
         {
             "name": "Vodka",
-            "text": "Sim, ele adora! Ele sempre me dizia,<n>\"Vodka, aquelas corredoras são as<n>mais legais de todas.\""
+            "text": "Sim, ele adora! Ele sempre me dizia,<n>\"Vodka,\naquelas corredoras são as mais<n>legais de todas.\""
         },
         {
             "name": "Vodka",
-            "text": "Eu não entendi nada na primeira vez<n>que ele me disse. Mas assim que vi<n>uma corrida de verdade..."
+            "text": "Eu não entendi nada na primeira vez que<n>ele me\ndisse. Mas assim que vi uma<n>corrida de verdade..."
         },
         {
             "name": "Vodka",
-            "text": "Quando os portões se abriram, senti<n>arrepios na espinha<n>instantaneamente. Você podia sentir a<n>tensão no ar."
+            "text": "Quando os portões se abriram, senti<n>arrepios na espinha\ninstantaneamente.<n>Você podia sentir a tensão no ar."
         },
         {
             "name": "Vodka",
-            "text": "Acho que não pisquei uma única vez<n>do começo ao fim. Foi a coisa mais<n>louca que eu já tinha visto!"
+            "text": "Acho que não pisquei uma única vez do<n>começo\nao fim. Foi a coisa mais louca<n>que eu já tinha visto!"
         },
         {
             "name": "Vodka",
-            "text": "Cada corredora tinha essas auras<n>insanas que diziam coisas como:<n>\"Não vou recuar!\" \"Saia do caminho!\"<n>\"A vitória é minha!\""
+            "text": "Cada corredora tinha essas auras<n>insanas que diziam coisas\ncomo: \"Não<n>vou recuar!\" \"Saia do caminho!\" \"A<n>vitória é minha!\""
         },
         {
             "name": "Vodka",
-            "text": "Lembro de gritar feito louca sobre<n>como aquilo era estiloso durante o<n>caminho de volta. Eu não conseguia<n>ver o rosto dele lá da garupa, mas<n>aposto que meu pai estava sorrindo<n>de orelha a orelha.",
+            "text": "Lembro de gritar feito louca sobre como<n>aquilo era estiloso durante\no caminho<n>de volta. Eu não conseguia ver o rosto<n>dele lá da\ngarupa, mas aposto que meu<n>pai estava sorrindo de orelha a orelha.",
             "choice_data_list": [
                 "É por isso que você decidiu se tornar uma\ncorredora?",
                 "É por isso que você decidiu se tornar uma\ncorredora?"
@@ -173,7 +174,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Hehe, me diverti muito hoje. Valeu<n>por deixar eu ir ao cinema com você,<n>Treinador!"
+            "text": "Hehe, me diverti muito hoje. Valeu por<n>\ndeixar eu ir ao cinema com você,<n>Treinador!"
         },
         {
             "name": "Vodka",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu com certeza prefiro ação. Preferia<n>que o pessoal chegasse atirando pra<n>todo lado em vez daquele... b-be...",
+            "text": "Eu com certeza prefiro ação. Preferia<n>que o pessoal\nchegasse atirando pra<n>todo lado em vez daquele... b-be...",
             "choice_data_list": [
                 "Ah, você quer dizer a cena do beijo?",
                 "Ah, você quer dizer a cena do beijo?"
@@ -193,7 +194,7 @@
         },
         {
             "name": "Vodka",
-            "text": "N-não diga isso em voz alta! Afff,<n>agora tô lembrando de tudo!"
+            "text": "N-não diga isso em voz alta! Afff, agora<n>tô lembrando de tudo!"
         },
         {
             "name": "Vodka",
@@ -209,11 +210,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Estamos realizando uma de nossas<n>sessões habituais de treino quando<n>outra aluna aparece."
+            "text": "Estamos realizando uma de nossas<n>sessões\nhabituais de treino quando<n>outra aluna aparece."
         },
         {
             "name": "Umamusume A",
-            "text": "Com licença, Vodka! Você está no<n>Grupo 10 para a corrida de 2000<n>metros na grama do Tracen Meet,<n>certo?"
+            "text": "Com licença, Vodka! Você está no<n>Grupo 10 para a\ncorrida de 2000<n>metros na grama do Tracen Meet,<n>certo?"
         },
         {
             "name": "Vodka",
@@ -221,7 +222,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Eu só queria verificar se você estava<n>planejando mudar de grupo... Você<n>ainda tem tempo suficiente."
+            "text": "Eu só queria verificar se você estava<n>planejando\nmudar de grupo... Você<n>ainda tem tempo suficiente."
         },
         {
             "name": "Vodka",

@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Recebi alguns ingressos para um<n>\nparque de diversões, então convido\na<n>Treinadora Kiryuin para ir comigo."
+            "text": "Recebi alguns ingressos para um\nparque<n>de diversões, então convido\na<n>Treinadora Kiryuin para ir comigo."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Um parque de diversões! Imagino\nque<n>tipo de brinquedos eles têm!\nTerei<n>que trazer a Meek algum dia!",
+            "text": "Um parque de diversões! Imagino\nque<n>tipo de brinquedos eles têm!\nTerei que<n>trazer a Meek algum dia!",
             "choice_data_list": [
                 "Tenho certeza que ela vai adorar!"
             ]
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Bem, afinal é um parque de<n>\ndiversões! Eu sei que ela vai amar!"
+            "text": "Bem, afinal é um parque de\ndiversões!<n>Eu sei que ela vai amar!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Por qual brinquedo devemos<n>\ncomeçar? O primeiro que você<n>\nescolhe é muito importante!"
+            "text": "Por qual brinquedo devemos começar?<n>O\nprimeiro que você escolhe é muito<n>importante!"
         },
         {
             "name": "Monólogo",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Oh! Lá no alto! Tem uma\nbicicleta em<n>um trilho!"
+            "text": "Oh! Lá no alto! Tem uma bicicleta em um<n>trilho!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -36,7 +37,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Se uma Umamusume pedalasse o<n>mais rápido\nque pudesse, ela poderia<n>ser capaz de voar!",
+            "text": "Se uma Umamusume pedalasse o mais<n>rápido\nque pudesse, ela poderia ser<n>capaz de voar!",
             "choice_data_list": [
                 "O-o quê?!"
             ]
@@ -47,15 +48,15 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Se você pudesse correr pelo céu,<n>seria mais\nrápido do que qualquer<n>outra pessoa, certo?"
+            "text": "Se você pudesse correr pelo céu, seria<n>mais\nrápido do que qualquer outra<n>pessoa, certo?"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Isso poderia revolucionar todos os<n>\nmeus regimes de treino até agora!"
+            "text": "Isso poderia revolucionar todos os\nmeus<n>regimes de treino até agora!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "E por que parar por aí? Que tal\naquela<n>montanha-russa? Pense em\ncomo<n>seria incrível se fosse movida\npelas<n>pernas de uma Umamusume!",
+            "text": "E por que parar por aí? Que tal aquela<n>\nmontanha-russa? Pense em como seria<n>incrível se\nfosse movida pelas pernas de<n>uma Umamusume!",
             "choice_data_list": [
                 "Ei... escuta..."
             ]
@@ -69,7 +70,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Claro, sou o retrato da saúde!\nDigo,<n>não durmo há alguns dias,\nmas isso<n>não é um problema!",
+            "text": "Claro, sou o retrato da saúde! Digo, não<n>durmo\nhá alguns dias, mas isso não é um<n>problema!",
             "choice_data_list": [
                 "É um problemão!"
             ]
@@ -80,7 +81,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pego a delirante Treinadora Kiryuin<n>\npela mão e volto para a academia<n>\nsem dizer mais uma palavra."
+            "text": "Pego a delirante Treinadora Kiryuin\npela<n>mão e volto para a academia\nsem dizer<n>mais uma palavra."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -95,11 +96,11 @@
         },
         {
             "name": "Happy Meek",
-            "text": "Ela está sempre criando\nnovos<n>treinos... para mim..."
+            "text": "Ela está sempre criando\nnovos treinos...<n>para mim..."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Meek! Você está fazendo algum<n>treino solo?"
+            "text": "Meek! Você está fazendo algum treino<n>solo?"
         },
         {
             "name": "Happy Meek",
@@ -119,11 +120,11 @@
         },
         {
             "name": "Happy Meek",
-            "text": "Você não tem dormido o\nsuficiente. E<n>a culpa é minha."
+            "text": "Você não tem dormido o\nsuficiente. E a<n>culpa é minha."
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "I-isso não é verdade, Meek! É devido<n>\nà minha falta de autodisciplina!"
+            "text": "I-isso não é verdade, Meek! É devido\nà<n>minha falta de autodisciplina!"
         },
         {
             "name": "Treinadora Kiryuin",
@@ -131,7 +132,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Se ao menos eu fosse mais forte...<n>Então,\njunto com o seu crescimento,<n>nós certamente—",
+            "text": "Se ao menos eu fosse mais forte...<n>Então, junto\ncom o seu crescimento, nós<n>certamente—",
             "choice_data_list": [
                 "Se precisar de ajuda, é só pedir!"
             ]
@@ -149,7 +150,7 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "...Você tem razão. Nosso trabalho é<n>\nfazer nossas corredoras brilharem<n>\nmais do que qualquer outra."
+            "text": "...Você tem razão. Nosso trabalho\né<n>fazer nossas corredoras brilharem\nmais<n>do que qualquer outra."
         },
         {
             "name": "Treinadora Kiryuin",
@@ -168,11 +169,11 @@
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "E-espere! Acabei de ter\numa ótima<n>ideia de treino!"
+            "text": "E-espere! Acabei de ter\numa ótima ideia<n>de treino!"
         },
         {
             "name": "Treinadora Kiryuin",
-            "text": "Vamos alugar uma pista de corrida.<n>Podemos\nfazer você ter uma sessão<n>de corrida\nem parceria com um carro<n>de corrida, e—",
+            "text": "Vamos alugar uma pista de corrida.<n>Podemos\nfazer você ter uma sessão de<n>corrida em\nparceria com um carro de<n>corrida, e—",
             "choice_data_list": [
                 "Acho melhor você apenas dormir agora."
             ]
@@ -187,7 +188,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Treinadora Kiryuin finalmente cede<n>\ne tira um descanso muito necessário."
+            "text": "A Treinadora Kiryuin finalmente cede\ne<n>tira um descanso muito necessário."
         }
     ]
 }

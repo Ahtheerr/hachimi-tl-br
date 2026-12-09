@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Winning Ticket",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Caceta, mas como você é barulhenta!<n>\nTá tentando estourar meus <i>tímpanos?</i>"
+            "text": "Caceta, mas como você é barulhenta!\nTá<n>tentando estourar meus <i>tímpanos?</i>"
         },
         {
             "name": "Winning Ticket",
@@ -29,11 +30,11 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Vai chorar todo o suco de cenoura<n>que\nacabou de beber no nosso<n>brinde?"
+            "text": "Vai chorar todo o suco de cenoura\nque<n>acabou de beber no nosso brinde?"
         },
         {
             "name": "Monólogo",
-            "text": "Durante o almoço, minha atenção é<n>atraída\npor uma repentina explosão<n>de barulho\ne agitação. Olho para ver<n>Narita Taishin,\nBiwa Hayahide e<n>Winning Ticket juntas.",
+            "text": "Durante o almoço, minha atenção é<n>atraída\npor uma repentina explosão de<n>barulho\ne agitação. Olho para ver Narita<n>Taishin,\nBiwa Hayahide e Winning Ticket<n>juntas.",
             "color_text_info_list": [
                 "Biwa Hayahide",
                 "Winning Ticket"
@@ -41,22 +42,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Winning Ticket é sincera, cheia de<n>energia\ne não esconde o que sente.<n>Ela está\ndeterminada a se tornar<n>campeã da Derby.",
+            "text": "Winning Ticket é sincera, cheia de<n>energia\ne não esconde o que sente. Ela<n>está\ndeterminada a se tornar campeã da<n>Derby.",
             "color_text_info_list": [
                 "Derby"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Biwa Hayahide baseia suas corridas<n>em\numa equação da vitória que ela<n>mesma\ncalculou e ostenta um<n>impressionante\nhistórico de vitórias<n>consecutivas."
+            "text": "Biwa Hayahide baseia suas corridas em<n>\numa equação da vitória que ela mesma<n>\ncalculou e ostenta um impressionante<n>\nhistórico de vitórias consecutivas."
         },
         {
             "name": "Monólogo",
-            "text": "As duas parecem ser grandes<n>\namigas de Narita Taishin."
+            "text": "As duas parecem ser grandes\namigas de<n>Narita Taishin."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Mas eu entendo de onde vem toda<n>\nessa alegria, Ticket. Também estou<n>feliz."
+            "text": "Mas eu entendo de onde vem toda essa<n>\nalegria, Ticket. Também estou feliz."
         },
         {
             "name": "Biwa Hayahide",
@@ -68,11 +69,11 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Uaaaah! Quero que continuemos<n>competindo\numas contra as outras<n>para seeempre!"
+            "text": "Uaaaah! Quero que continuemos<n>competindo\numas contra as outras para<n>seeempre!"
         },
         {
             "name": "Narita Taishin",
-            "text": "Eu preferia que não. Você\né<n>barulhenta demais."
+            "text": "Eu preferia que não. Você é barulhenta<n>demais."
         },
         {
             "name": "Winning Ticket",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Mas vamos lá! Você vai tentar<n>\nconquistar a Tríplice Coroa, não é?!<n>\nEsse também é o meu objetivo!"
+            "text": "Mas vamos lá! Você vai tentar<n>\nconquistar a Tríplice Coroa, não\né?! Esse<n>também é o meu objetivo!"
         },
         {
             "name": "Winning Ticket",
@@ -92,7 +93,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Não vou deixar que isso me impeça<n>de\nsair vitoriosa. Serei eu quem<n>conquistará\no título de campeã da<n>Tríplice Coroa."
+            "text": "Não vou deixar que isso me impeça de<n>\nsair vitoriosa. Serei eu quem conquistará<n>\no título de campeã da Tríplice Coroa."
         },
         {
             "name": "Narita Taishin",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Aff, meus ouvidos ainda estão<n>\ndoendo... Tudo culpa da Ticket.",
+            "text": "Aff, meus ouvidos ainda estão\ndoendo...<n>Tudo culpa da Ticket.",
             "choice_data_list": [
                 "Vocês três pareciam estar\nse divertindo bastante.",
                 "Vocês três pareciam estar\nse divertindo bastante."
@@ -116,23 +117,23 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Não é como se fôssemos grandes<n>\namigas nem nada. É só que..."
+            "text": "Não é como se fôssemos grandes\namigas<n>nem nada. É só que..."
         },
         {
             "name": "Narita Taishin",
-            "text": "Quando você entra na academia,<n>começam\nfazendo você correr 1.000<n>metros\npara se acostumar com as<n>corridas."
+            "text": "Quando você entra na academia,<n>\ncomeçam fazendo você correr 1.000<n>\nmetros para se acostumar com as<n>corridas."
         },
         {
             "name": "Narita Taishin",
-            "text": "Não tive paciência pra ir devagar,<n>\nentão decidi correr 2.400 metros."
+            "text": "Não tive paciência pra ir devagar,\nentão<n>decidi correr 2.400 metros."
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas aí aquelas duas disseram\nque<n>também iam correr a mesma<n>\ndistância, sabe-se lá por quê."
+            "text": "Mas aí aquelas duas disseram que<n>também iam\ncorrer a mesma distância,<n>sabe-se lá por quê."
         },
         {
             "name": "Narita Taishin",
-            "text": "Enfim, foi assim que nós três<n>\nacabamos virando rivais."
+            "text": "Enfim, foi assim que nós três\nacabamos<n>virando rivais."
         },
         {
             "name": "Biwa Hayahide",
@@ -140,7 +141,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Uau, os movimentos da Biwa<n>Hayahide são\ntão precisos... Parece<n>até que ela já sabe\ncomo a corrida<n>inteira vai se desenrolar!"
+            "text": "Uau, os movimentos da Biwa Hayahide<n>são\ntão precisos... Parece até que ela já<n>sabe\ncomo a corrida inteira vai se<n>desenrolar!"
         },
         {
             "name": "Winning Ticket",
@@ -160,11 +161,11 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "É claro que, naquela época, eu ainda<n>não\nestava acostumada a correr as<n>distâncias\nclássicas e, em<n>circunstâncias normais,\nnão teria<n>conseguido dar muito trabalho."
+            "text": "É claro que, naquela época, eu ainda<n>não\nestava acostumada a correr as<n>distâncias\nclássicas e, em circunstâncias<n>normais,\nnão teria conseguido dar muito<n>trabalho."
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas, por algum motivo, consegui<n>\nreunir forças suficientes."
+            "text": "Mas, por algum motivo, consegui\nreunir<n>forças suficientes."
         },
         {
             "name": "Narita Taishin",
@@ -176,7 +177,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "(Mas consegui um tempo\nmelhor do<n>que o de costume.)"
+            "text": "(Mas consegui um tempo\nmelhor do que<n>o de costume.)"
         },
         {
             "name": "Winning Ticket",
@@ -188,7 +189,7 @@
         },
         {
             "name": "Winning Ticket",
-            "text": "Você é a Narita Taishin, não\né?! Eu<n>sou a Winning Ticket!"
+            "text": "Você é a Narita Taishin, não\né?! Eu sou<n>a Winning Ticket!"
         },
         {
             "name": "Winning Ticket",
@@ -216,7 +217,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Desde então, a Ticket não me deu<n>\nmais sossego, e a Hayahide meio<n>que\nacabou ficando por perto<n>também.",
+            "text": "Desde então, a Ticket não me deu\nmais<n>sossego, e a Hayahide meio que\nacabou<n>ficando por perto também.",
             "color_text_info_list": [
                 "Hayahide"
             ]
@@ -231,7 +232,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas também não foi a primeira\nvez<n>que corri contra uma delas...",
+            "text": "Mas também não foi a primeira\nvez que<n>corri contra uma delas...",
             "choice_data_list": [
                 "O que foi?"
             ]
@@ -242,7 +243,7 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "Mas... Sei muito bem o quanto elas<n>são boas."
+            "text": "Mas... Sei muito bem o quanto elas são<n>boas."
         },
         {
             "name": "Narita Taishin",
@@ -250,10 +251,10 @@
         },
         {
             "name": "Narita Taishin",
-            "text": "As duas também estão tentando<n>\nconquistar a Tríplice Coroa. Sabe\no<n>que isso significa, não é?",
+            "text": "As duas também estão tentando<n>conquistar a\nTríplice Coroa. Sabe o que<n>isso significa, não é?",
             "choice_data_list": [
-                "Não temos a menor chance\nde perder para elas!",
-                "Não temos a menor chance\nde perder para elas!"
+                "Não temos a menor chance de perder para elas!",
+                "Não temos a menor chance de perder para elas!"
             ]
         },
         {
@@ -261,7 +262,7 @@
             "text": "Ainda bem que estamos de acordo.<n>\nVamos logo começar o treino."
         },
         {
-            "text": "Dedicamos o dia a preparar Narita<n>\nTaishin para as batalhas inevitáveis<n>\nque terá de enfrentar contra\nWinning<n>Ticket e Biwa Hayahide."
+            "text": "Dedicamos o dia a preparar Narita<n>Taishin para\nas batalhas inevitáveis que<n>terá de enfrentar\ncontra Winning Ticket<n>e Biwa Hayahide."
         }
     ]
 }

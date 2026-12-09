@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Sakura Chiyono O",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Narrador",
-            "text": "Na liderança no momento está\na<n>Yaeno Muteki! Aí vem ela!"
+            "text": "Na liderança no momento está\na Yaeno<n>Muteki! Aí vem ela!"
         },
         {
             "name": "Monólogo",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "É <i>isso</i> que ela está mantendo<n>guardado?"
+            "text": "É <i>isso</i> que ela está mantendo guardado?"
         },
         {
             "name": "Yaeno Muteki",
@@ -58,11 +59,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "(...Ah! Certo, o círculo das<n>vencedoras!)"
+            "text": "(...Ah! Certo, o círculo das vencedoras!)"
         },
         {
             "name": "Fã A",
-            "text": "Caramba! Isso foi inacreditável!<n>\nComo ninguém sabe quem\nela é<n>sendo tão boa assim?!"
+            "text": "Caramba! Isso foi inacreditável! Como<n>ninguém\nsabe quem ela é sendo tão boa<n>assim?!"
         },
         {
             "name": "Fã B",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "As arquibancadas irrompem em<n>\naplausos unânimes em resposta à<n>\nexclamação de gratidão da Yaeno<n>Muteki."
+            "text": "As arquibancadas irrompem em aplausos<n>\nunânimes em resposta à exclamação\nde<n>gratidão da Yaeno Muteki."
         },
         {
             "name": "Sakura Chiyono O",
@@ -114,7 +115,7 @@
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Contudo, eu brilharei intensamente\nno<n>Japanese Derby..."
+            "text": "Contudo, eu brilharei\nintensamente no<n>Japanese Derby..."
         },
         {
             "name": "Mejiro Ardan",
@@ -133,23 +134,23 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Um grande número de pessoas\nme<n>aplaudiu enquanto eu estava\nno<n>círculo das vencedoras."
+            "text": "Um grande número de pessoas me<n>aplaudiu\nenquanto eu estava no círculo<n>das vencedoras."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Ao ser banhada por aqueles<n>\naplausos estrondosos, ficou<n>\ninegavelmente claro para mim..."
+            "text": "Ao ser banhada por aqueles\naplausos<n>estrondosos, ficou\ninegavelmente claro<n>para mim..."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Que o caminho que venho\nseguindo<n>não foi um erro."
+            "text": "Que o caminho que venho\nseguindo não<n>foi um erro."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Não, escolher fazer uso do\nmeu<n>espírito competitivo foi<n>\ndefinitivamente a escolha certa."
+            "text": "Não, escolher fazer uso do meu espírito<n>\ncompetitivo foi definitivamente a<n>escolha certa."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Assim como foi aprender a temperar<n>\nas minhas chamas ferozes com\na<n>calmaria das águas tranquilas."
+            "text": "Assim como foi aprender a temperar\nas<n>minhas chamas ferozes com\na calmaria<n>das águas tranquilas."
         },
         {
             "name": "Yaeno Muteki",
@@ -161,15 +162,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela costumava ser incapaz de<n>controlar a sua\nfúria competitiva até<n>mesmo em competições\namistosas.<n>Mas agora ela consegue se\nmanter<n>calma quando há muito em jogo."
+            "text": "Ela costumava ser incapaz de controlar<n>a sua\nfúria competitiva até mesmo em<n>competições\namistosas. Mas agora ela<n>consegue se\nmanter calma quando há<n>muito em jogo."
         },
         {
             "name": "Monólogo",
-            "text": "Seguindo o princípio de chamas<n>ferozes e\náguas tranquilas, ela<n>aprendeu a analisar os\narredores e<n>se adaptar durante uma corrida."
+            "text": "Seguindo o princípio de chamas ferozes<n>e\náguas tranquilas, ela aprendeu a<n>analisar os\narredores e se adaptar<n>durante uma corrida."
         },
         {
             "name": "Monólogo",
-            "text": "Digo a ela que essas coisas são a<n>\nprova inegável de seu crescimento."
+            "text": "Digo a ela que essas coisas são a\nprova<n>inegável de seu crescimento."
         },
         {
             "name": "Yaeno Muteki",
@@ -177,11 +178,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "O Japanese Derby é o próximo. Por<n>favor,\ncontinue me emprestando a<n>sua força."
+            "text": "O Japanese Derby é o próximo. Por<n>favor,\ncontinue me emprestando a sua<n>força."
         },
         {
             "name": "Monólogo",
-            "text": "Nós voltamos para a academia e, logo<n>\nquando estamos prestes a nos<n>despedir, um\npensamento me vem à<n>mente de repente.",
+            "text": "Nós voltamos para a academia e, logo<n>\nquando estamos prestes a nos despedir,<n>um\npensamento me vem à mente de<n>repente.",
             "choice_data_list": [
                 "Os seus avós devem estar\nmuito felizes com você."
             ],
@@ -191,18 +192,18 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Quem sabe? Eles podem sequer<n>\nestar cientes da minha vitória.",
+            "text": "Quem sabe? Eles podem sequer\nestar<n>cientes da minha vitória.",
             "choice_data_list": [
                 "Eles não vieram assistir?"
             ]
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Não. Não puderam vir pois havia uma<n>\naula no dojo no mesmo horário."
+            "text": "Não. Não puderam vir pois havia\numa<n>aula no dojo no mesmo horário."
         },
         {
             "name": "Monólogo",
-            "text": "Mal posso acreditar no que estou<n>ouvindo.\nIncapaz de me conter,<n>lembro a ela que\nela disse que a sua<n>intenção era mostrar\naos seus avós o<n>quanto havia crescido."
+            "text": "Mal posso acreditar no que estou<n>ouvindo.\nIncapaz de me conter, lembro<n>a ela que\nela disse que a sua intenção<n>era mostrar\naos seus avós o quanto<n>havia crescido."
         },
         {
             "name": "Yaeno Muteki",
@@ -213,7 +214,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Enquanto eu continuar vencendo,<n>\ntenho certeza de que a oportunidade<n>\nde eles assistirem chegará."
+            "text": "Enquanto eu continuar vencendo,\ntenho<n>certeza de que a oportunidade\nde eles<n>assistirem chegará."
         },
         {
             "name": "Yaeno Muteki",
@@ -221,7 +222,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Pelo visto, ela provavelmente nem\nvai<n>contar a eles sobre como se\nsaiu<n>hoje. O que seria uma pena!",
+            "text": "Pelo visto, ela provavelmente nem\nvai<n>contar a eles sobre como se\nsaiu hoje. O<n>que seria uma pena!",
             "choice_data_list": [
                 "Neste caso, eu mesmo os\nnotificarei dos seus resultados.",
                 "Neste caso, eu mesmo os\nnotificarei dos seus resultados."
@@ -229,7 +230,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "E isso porque reportar-se aos meus<n>\nguardiões faz parte do seu dever<n>\ncomo meu treinador, presumo?"
+            "text": "E isso porque reportar-se aos meus<n>\nguardiões faz parte do seu dever\ncomo<n>meu treinador, presumo?"
         },
         {
             "name": "Yaeno Muteki",
@@ -241,15 +242,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tendo recebido a permissão da<n>\nYaeno Muteki, disco o número\npara a<n>residência de sua família."
+            "text": "Tendo recebido a permissão da Yaeno<n>Muteki,\ndisco o número para a<n>residência de sua família."
         },
         {
             "name": "Avô da Yaeno",
-            "text": "Bom dia, Treinador. Espero que a<n>minha neta\nnão tenha lhe causado<n>muitos problemas."
+            "text": "Bom dia, Treinador. Espero que a minha<n>neta\nnão tenha lhe causado muitos<n>problemas."
         },
         {
             "name": "Monólogo",
-            "text": "Resumo as circunstâncias que<n>levaram ao\ntelefonema repentino e<n>explico que a Yaeno\nMuteki acabou<n>de vencer a Satsuki Sho."
+            "text": "Resumo as circunstâncias que levaram<n>ao\ntelefonema repentino e explico que a<n>Yaeno\nMuteki acabou de vencer a<n>Satsuki Sho."
         },
         {
             "name": "Avô da Yaeno",
@@ -257,9 +258,9 @@
         },
         {
             "name": "Avô da Yaeno",
-            "text": "Para ser franco, eu assisti à corrida<n>\nna TV durante a minha pausa,\nmas a<n>ficha ainda não caiu...",
+            "text": "Para ser franco, eu assisti à corrida\nna<n>TV durante a minha pausa,\nmas a ficha<n>ainda não caiu...",
             "choice_data_list": [
-                "Mas essa é a realidade!\nEla realmente venceu!"
+                "Mas essa é a realidade! Ela realmente venceu!"
             ]
         },
         {
@@ -268,15 +269,15 @@
         },
         {
             "name": "Avô da Yaeno",
-            "text": "Ela ser capaz de competir na Satsuki<n>\nSho já é uma grande honra por si<n>só...\nMas isso... isso é como um<n>sonho."
+            "text": "Ela ser capaz de competir na Satsuki<n>\nSho já é uma grande honra por si só...<n>\nMas isso... isso é como um sonho."
         },
         {
             "name": "Avô da Yaeno",
-            "text": "Apesar dessa vitória, ela ainda\ntem<n>um longo caminho pela frente.\nA<n>batalha dela ainda não acabou."
+            "text": "Apesar dessa vitória, ela ainda tem\num<n>longo caminho pela frente. A\nbatalha<n>dela ainda não acabou."
         },
         {
             "name": "Avô da Yaeno",
-            "text": "Como sempre, confio a Yaeno\naos<n>seus cuidados. Desejo a\nambos a<n>sorte de um guerreiro."
+            "text": "Como sempre, confio a Yaeno\naos seus<n>cuidados. Desejo a\nambos a sorte de um<n>guerreiro."
         },
         {
             "name": "Monólogo",
@@ -284,11 +285,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "...Treinador, perdoe-me\npelo que eu<n>disse antes."
+            "text": "...Treinador, perdoe-me pelo que eu<n>disse antes."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Mal posso acreditar que o vovô<n>estava tão\nanimado... e que ele de<n>fato me assistiu..."
+            "text": "Mal posso acreditar que o vovô estava<n>tão\nanimado... e que ele de fato me<n>assistiu..."
         },
         {
             "name": "Yaeno Muteki",

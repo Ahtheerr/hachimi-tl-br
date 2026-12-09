@@ -1,20 +1,21 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje é a maior corrida da\ntemporada<n>de outono: a Japan Cup."
+            "text": "Hoje é a maior corrida da\ntemporada de<n>outono: a Japan Cup."
         },
         {
             "name": "Tokai Teio",
-            "text": "Que que você acha, Treinador? Tô<n>\ncom uma aparência ultra-afiada?"
+            "text": "Que que você acha, Treinador? Tô\ncom<n>uma aparência ultra-afiada?"
         },
         {
             "name": "Tokai Teio",
-            "text": "É o meu grande dia! Tenho que<n>\nmostrar o quanto eu cresci!"
+            "text": "É o meu grande dia! Tenho que\nmostrar<n>o quanto eu cresci!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Eu treinei, treinei e\nfinalmente cheguei<n>até aqui!",
+            "text": "Eu treinei, treinei e finalmente cheguei<n>até aqui!",
             "choice_data_list": [
                 "Parece que sua determinação\ntambém ficou mais forte.",
                 "Parece que sua determinação\ntambém ficou mais forte."
@@ -22,11 +23,11 @@
         },
         {
             "name": "Tokai Teio",
-            "text": "Hehe. E você ficou muito\nmais com<n>cara de treinador!"
+            "text": "Hehe. E você ficou muito\nmais com cara<n>de treinador!"
         },
         {
             "name": "Tokai Teio",
-            "text": "Bom, lá vou eu! Vou dar tudo que<n>tenho!"
+            "text": "Bom, lá vou eu! Vou dar tudo que tenho!"
         }
     ]
 }

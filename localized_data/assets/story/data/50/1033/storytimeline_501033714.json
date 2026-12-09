@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,11 +7,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Disseram-me para não movê-lo\naté<n>que esteja totalmente curado."
+            "text": "Disseram-me para não movê-lo\naté que<n>esteja totalmente curado."
         },
         {
             "name": "Admire Vega",
-            "text": "Eu sabia que algo parecia\nerrado,<n>mas ignorei. E agora\nme deparo com<n>este desastre."
+            "text": "Eu sabia que algo parecia errado, mas<n>\nignorei. E agora me deparo com este<n>desastre."
         },
         {
             "name": "Admire Vega",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Sinto muito, mas vou correr.\nMeu<n>treino tem que continuar.",
+            "text": "Sinto muito, mas vou correr.\nMeu treino<n>tem que continuar.",
             "choice_data_list": [
                 "Acho que você deveria focar\nem se recuperar por enquanto.",
                 "Vamos procurar alguns exercícios\nseguros que você possa realizar."
@@ -30,7 +31,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Tenho que treinar mais pesado do<n>que\nqualquer outra. Não tenho outra<n>escolha.",
+            "text": "Tenho que treinar mais pesado do que<n>\nqualquer outra. Não tenho outra<n>escolha.",
             "choice_data_list": [
                 "Você não poderá correr em\nnenhuma corrida se isso piorar.",
                 "Você não poderá correr em\nnenhuma corrida se isso piorar."
@@ -38,15 +39,15 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Você tem razão... eu sei\ndisso. Ainda<n>assim..."
+            "text": "Você tem razão... eu sei disso. Ainda<n>assim..."
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega não parece convencida,<n>\nmas segue meu conselho e<n>descansa."
+            "text": "Admire Vega não parece convencida,<n>\nmas segue meu conselho e descansa."
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega vai para a academia na<n>\nesperança de treinar de uma forma<n>\nque não afete sua lesão. No entanto..."
+            "text": "Admire Vega vai para a academia na<n>\nesperança de treinar de uma forma\nque<n>não afete sua lesão. No entanto..."
         },
         {
             "name": "Admire Vega",
@@ -58,7 +59,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Senti uma leve fisgada... Mas não\né<n>nada com o que se preoc—AI!"
+            "text": "Senti uma leve fisgada... Mas não\né nada<n>com o que se preoc—AI!"
         },
         {
             "name": "Monólogo",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Depois disso, bolamos uma maneira<n>de\nevitar forçar sua lesão, e ela<n>consegue\nterminar o treino em<n>segurança."
+            "text": "Depois disso, bolamos uma maneira de<n>\nevitar forçar sua lesão, e ela consegue<n>\nterminar o treino em segurança."
         }
     ]
 }

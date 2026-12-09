@@ -1,28 +1,29 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Today, Mejiro Dober is training in\nher<n>signature racewear to get a feel\nfor<n>what it'll be like in a real race."
+            "text": "Today, Mejiro Dober is training in\nher<n>signature racewear to get a feel\nfor what<n>it'll be like in a real race."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Could I take a break? I\ncan't seem to<n>run well..."
+            "text": "Could I take a break? I can't seem to run<n>well..."
         },
         {
             "name": "Monólogo",
-            "text": "Her eyes aren't on me as\nshe says<n>that. Instead..."
+            "text": "Her eyes aren't on me as she says that.<n>Instead..."
         },
         {
             "name": "Skilled Trainer A",
-            "text": "That racewear... She must be a<n>Mejiro.\nIt looks like her game's off<n>today."
+            "text": "That racewear... She must be a Mejiro.\nIt<n>looks like her game's off today."
         },
         {
             "name": "Skilled Trainer B",
-            "text": "Well, that was just her first\nlap. Let's<n>see how things go."
+            "text": "Well, that was just her first\nlap. Let's see<n>how things go."
         },
         {
             "name": "Monólogo",
-            "text": "She seems bothered by the presence<n>\nof other trainers watching her run.",
+            "text": "She seems bothered by the presence\nof<n>other trainers watching her run.",
             "choice_data_list": [
                 "Want to call off training for today?"
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "We don't have to go\nthat far... It's<n>just, I..."
+            "text": "We don't have to go that far... It's just,<n>I..."
         },
         {
             "name": "Mejiro Dober",
@@ -45,22 +46,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "I didn't want to stress her out more,<n>but\nmy suggestion ends up doing<n>just that..."
+            "text": "I didn't want to stress her out more, but<n>\nmy suggestion ends up doing just that..."
         },
         {
             "name": "Monólogo",
-            "text": "I didn't want to stress her out more,<n>but\nmy suggestion ends up doing<n>just that..."
+            "text": "I didn't want to stress her out more, but<n>\nmy suggestion ends up doing just that..."
         },
         {
             "name": "Monólogo",
-            "text": "At times like this, I wonder if her<n>\nprevious trainer would have been<n>\nable to sympathize with her more...",
+            "text": "At times like this, I wonder if her<n>\nprevious trainer would have been\nable<n>to sympathize with her more...",
             "choice_data_list": [
                 "(No, this isn't the time for that!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "I chase after Mejiro Dober and<n>search all\nover the academy before<n>finally finding her."
+            "text": "I chase after Mejiro Dober and search all<n>\nover the academy before finally finding<n>her."
         },
         {
             "name": "Mejiro Dober",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "...It's okay. You don't need to<n>apologize."
+            "text": "...It's okay. You don't need to apologize."
         },
         {
             "name": "Mejiro Dober",
@@ -90,23 +91,23 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I settled on this design because\nI<n>want to be able to run like\nthe others<n>too... like a Mejiro."
+            "text": "I settled on this design because I want to<n>be\nable to run like the others too... like<n>a Mejiro."
         },
         {
             "name": "Mejiro Dober",
-            "text": "But... when I think of people seeing<n>me\nrun as a member of the Mejiro<n>family..."
+            "text": "But... when I think of people seeing me<n>\nrun as a member of the Mejiro family..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "I can't run with the same dominance<n>\nand elegance that McQueen shows..."
+            "text": "I can't run with the same dominance\nand<n>elegance that McQueen shows..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "Nor can I meet people's expectations<n>\nas confidently and cheerfully as<n>Ryan..."
+            "text": "Nor can I meet people's expectations\nas<n>confidently and cheerfully as Ryan..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "They're leaps and bounds ahead of<n>\nme, and so long as I'm wearing this,<n>\nI'll always be compared to them."
+            "text": "They're leaps and bounds ahead of\nme,<n>and so long as I'm wearing this,\nI'll<n>always be compared to them."
         },
         {
             "name": "Mejiro Dober",
@@ -118,16 +119,16 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "How could you? Don't just say<n>\nwhatever to try and console me!",
+            "text": "How could you? Don't just say\nwhatever<n>to try and console me!",
             "choice_data_list": [
-                "I know what it's like to\nhave big shoes to fill."
+                "I know what it's like to have big shoes to fill."
             ]
         },
         {
             "name": "Mejiro Dober",
             "text": "Huh? What do you mean?",
             "choice_data_list": [
-                "I know what it's like to\nhave big shoes to fill."
+                "I know what it's like to have big shoes to fill."
             ]
         },
         {
@@ -140,11 +141,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I see... You're struggling\nwith the<n>same thing..."
+            "text": "I see... You're struggling with the same<n>thing..."
         },
         {
             "name": "Mejiro Dober",
-            "text": "And yet, you aren't backing down<n>from it..."
+            "text": "And yet, you aren't backing down from<n>it..."
         },
         {
             "name": "Mejiro Dober",
@@ -155,7 +156,7 @@
             "text": "...And how could I, after\nseeing how<n>hard you work?"
         },
         {
-            "text": "Nothing good will come from\nrunning<n>away. Besides, it would\nbe irritating if<n>I lost to you.",
+            "text": "Nothing good will come from running<n>away.\nBesides, it would be irritating if I<n>lost to you.",
             "choice_data_list": [
                 "That's the spirit!",
                 "That's the spirit!",
@@ -164,7 +165,7 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "...Okay. I won't give up.\nWe can do<n>this, together.",
+            "text": "...Okay. I won't give up.\nWe can do this,<n>together.",
             "choice_data_list": [
                 "That's the spirit!",
                 "That's the spirit!",
@@ -177,15 +178,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "You don't have to shout...\nI-it's<n>embarrassing..."
+            "text": "You don't have to shout... I-it's<n>embarrassing..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Why, Dober, it's you! I couldn't help<n>but\ncome over when I saw the<n>Mejiro colors."
+            "text": "Why, Dober, it's you! I couldn't help but<n>\ncome over when I saw the Mejiro colors."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Why, Dober, it's you! I couldn't help<n>but\ncome over when I saw the<n>Mejiro colors."
+            "text": "Why, Dober, it's you! I couldn't help but<n>\ncome over when I saw the Mejiro colors."
         },
         {
             "name": "Mejiro Dober",
@@ -193,19 +194,19 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "What kind of training are you\ndoing<n>today? Something tells\nme this is no<n>ordinary session."
+            "text": "What kind of training are you doing<n>today?\nSomething tells me this is no<n>ordinary session."
         },
         {
             "name": "Mejiro Dober",
-            "text": "O-oh, I'm trying to replicate\nwhat a<n>real race will feel like."
+            "text": "O-oh, I'm trying to replicate\nwhat a real<n>race will feel like."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Ah, that would explain the racewear,<n>and\nwhy something felt different<n>about you."
+            "text": "Ah, that would explain the racewear,<n>and\nwhy something felt different about<n>you."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "To don those colors is to shoulder\nthe<n>Mejiro name. May I have\nthe<n>pleasure of testing your\nreadiness for<n>such a responsibility?"
+            "text": "To don those colors is to shoulder the<n>Mejiro\nname. May I have the pleasure of<n>testing\nyour readiness for such a<n>responsibility?"
         },
         {
             "name": "Mejiro Dober",
@@ -220,7 +221,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The two of them have a spectacular<n>\nrun, and training goes well after\nthat.<n>The sight of them gets\nspectators<n>cheering from the stands."
+            "text": "The two of them have a spectacular run,<n>and\ntraining goes well after that. The<n>sight of them\ngets spectators cheering<n>from the stands."
         },
         {
             "name": "Mejiro Dober",
@@ -244,11 +245,11 @@
             "text": "That's true... But where?"
         },
         {
-            "text": "...Lifting weights in racewear\ndoesn't<n>exactly feel like an\naction befitting the<n>Mejiro name."
+            "text": "...Lifting weights in racewear doesn't<n>exactly\nfeel like an action befitting the<n>Mejiro name."
         },
         {
             "name": "Mejiro Dober",
-            "text": "...Lifting weights in racewear\ndoesn't<n>exactly feel like an\naction befitting the<n>Mejiro name."
+            "text": "...Lifting weights in racewear doesn't<n>exactly\nfeel like an action befitting the<n>Mejiro name."
         },
         {
             "name": "???",
@@ -260,11 +261,11 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Sorry for coming in out of\nnowhere. I<n>was doing some bench\npresses<n>when I heard your voice."
+            "text": "Sorry for coming in out of nowhere. I<n>was doing\nsome bench presses when I<n>heard your voice."
         },
         {
             "name": "Mejiro Ryan",
-            "text": "I'm serious about what\nI just said,<n>by the way."
+            "text": "I'm serious about what I just said, by the<n>way."
         },
         {
             "name": "Mejiro Ryan",
@@ -276,7 +277,7 @@
         },
         {
             "name": "Mejiro Ryan",
-            "text": "Hm? You're welcome! All right!\nTime<n>for me to get back to it!"
+            "text": "Hm? You're welcome! All right!\nTime for<n>me to get back to it!"
         },
         {
             "name": "Mejiro Dober",
@@ -288,15 +289,15 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "Thank you for always\ncheering me<n>on, Trainer."
+            "text": "Thank you for always cheering me on,<n>Trainer."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober gets in a good workout<n>\nwhile wearing her signature<n>racewear."
+            "text": "Mejiro Dober gets in a good workout<n>\nwhile wearing her signature racewear."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Dober gets in a good workout<n>\nwhile wearing her signature<n>racewear."
+            "text": "Mejiro Dober gets in a good workout<n>\nwhile wearing her signature racewear."
         }
     ]
 }

@@ -1,27 +1,28 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Tudo tem ido bem desde que me<n>tornei treinador da<n>Matikanetannhauser. Mas, enquanto<n>observa as nuvens hoje, ela parece<n>ter algo em mente."
+            "text": "Tudo tem ido bem desde que me tornei<n>treinador\nda Matikanetannhauser. Mas,<n>enquanto observa\nas nuvens hoje, ela<n>parece ter algo em mente."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Hm, eu queria dar uma variada no<n>meu treino hoje..."
+            "text": "Hm, eu queria dar uma variada no meu<n>treino hoje..."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ah, mas não me entenda mal! Não<n>quer dizer que o seu regime não seja<n>estimulante o suficiente!"
+            "text": "Ah, mas não me entenda mal! Não quer<n>dizer que\no seu regime não seja<n>estimulante o suficiente!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "É que eu vi umas ideias de treino bem<n>interessantes na TV ontem. Algumas<n>corredoras fazem triatlos e até<n>brincam de pega-pega!",
+            "text": "É que eu vi umas ideias de treino bem<n>interessantes na TV ontem.\nAlgumas<n>corredoras fazem triatlos e até brincam<n>de pega-pega!",
             "choice_data_list": [
                 "(Huh. Algo assim seria legal\npara mudar um pouco.)"
             ]
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Certamente! E eu tenho a ideia<n>perfeita para vocês dois!"
+            "text": "Certamente! E eu tenho a ideia perfeita<n>para vocês dois!"
         },
         {
             "name": "Matikanetannhauser",
@@ -29,11 +30,11 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Eu estava passeando por ali quando<n>ouvi vocês falando de ideias de treino<n>inovadoras. Então, escutem só!"
+            "text": "Eu estava passeando por ali quando<n>ouvi vocês falando\nde ideias de treino<n>inovadoras. Então, escutem só!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Que tal fazerem um pouco de cardio,<n>melhorarem sua engenhosidade na<n>pista <i>e</i> fortalecerem sua resistência<n>mental — tudo isso enquanto jogam<n>um jogo?"
+            "text": "Que tal fazerem um pouco de cardio,<n>melhorarem sua\nengenhosidade na pista<n><i>e</i> fortalecerem sua resistência\nmental —<n>tudo isso enquanto jogam um jogo?"
         },
         {
             "name": "Diretora Akikawa",
@@ -41,15 +42,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Amando a ideia, Matikanetannhauser<n>recruta entusiasticamente várias<n>outras participantes para a nossa<n>sessão de treino especial."
+            "text": "Amando a ideia, Matikanetannhauser<n>recruta entusiasticamente\nvárias outras<n>participantes para a nossa sessão de<n>treino especial."
         },
         {
             "name": "Nice Nature",
-            "text": "Olha só todo esse espaço! Eu nem<n>sabia que tínhamos acesso a um<n>campo como este!"
+            "text": "Olha só todo esse espaço! Eu nem sabia<n>que\ntínhamos acesso a um campo como<n>este!"
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Parece que você pode fazer um<n>pedido especial para usar este<n>terreno se o seu treinamento exigir.<n>Não teremos problemas em dar o<n>nosso melhor aqui."
+            "text": "Parece que você pode fazer um pedido<n>especial\npara usar este terreno se o seu<n>treinamento exigir.\nNão teremos<n>problemas em dar o nosso melhor aqui."
         },
         {
             "name": "Matikanetannhauser",
@@ -57,19 +58,19 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Cinco de nós seremos a equipe dos<n>policiais, e cinco seremos os ladrões.<n>Os policiais tentarão pegar os ladrões<n>dentro do tempo limite!"
+            "text": "Cinco de nós seremos a equipe dos<n>policiais, e cinco seremos os\nladrões. Os<n>policiais tentarão pegar os ladrões<n>dentro do tempo limite!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Se pelo menos um ladrão conseguir<n>escapar das garras dos policiais<n>quando o tempo acabar, a equipe<n>toda vence! Mas se os policiais<n>pegarem todos os ladrões, eles<n>vencem!"
+            "text": "Se pelo menos um ladrão conseguir<n>escapar das garras dos\npoliciais quando<n>o tempo acabar, a equipe toda vence!<n>\nMas se os policiais pegarem todos os<n>ladrões, eles vencem!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ladrões que ainda estão soltos<n>podem resgatar colegas capturados,<n>então os policiais precisam ficar<n>espertos até o finalzinho."
+            "text": "Ladrões que ainda estão soltos podem<n>resgatar colegas capturados,\nentão os<n>policiais precisam ficar espertos até o<n>finalzinho."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Os vencedores ganharão um parfait<n>super chique, então deem o máximo<n>de vocês!"
+            "text": "Os vencedores ganharão um parfait<n>super\nchique, então deem o máximo de<n>vocês!"
         },
         {
             "name": "Todos",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Nossa unidade irá apreender esses<n>infratores em tempo recorde. Oficiais,<n>avançar!"
+            "text": "Nossa unidade irá apreender esses<n>infratores\nem tempo recorde. Oficiais,<n>avançar!"
         },
         {
             "name": "Equipe dos Policiais",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Uma partida acirrada de polícia e<n>ladrão começa. No entanto, certos<n>bandidos se veem na xilindró sem<n>muita escapatória."
+            "text": "Uma partida acirrada de polícia e ladrão<n>começa. No entanto,\ncertos bandidos se<n>veem na xilindró sem muita escapatória."
         },
         {
             "name": "Twin Turbo",
@@ -101,15 +102,15 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Que pena. Acho que a delegacia local<n>realmente sabe o que está fazendo.<n>Então, quem ainda não foi pego...<n>Nossa, só a Tannhauser? Sério?"
+            "text": "Que pena. Acho que a delegacia local<n>realmente\nsabe o que está fazendo.<n>Então, quem ainda\nnão foi pego...<n>Nossa, só a Tannhauser? Sério?"
         },
         {
             "name": "Nice Nature",
-            "text": "Ah, mas ela sabe lutar quando está<n>concentrada no jogo. Ainda podemos<n>vencer! Continua assim, Tannhauser!"
+            "text": "Ah, mas ela sabe lutar quando está<n>concentrada no jogo.\nAinda podemos<n>vencer! Continua assim, Tannhauser!"
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Hein? Será que por acaso eu sou a<n>única que sobrou? Eita, o que eu<n>faço? Devo tentar ir salvá-los? Vou<n>ter que passar por trás deles de<n>algum jeito..."
+            "text": "Hein? Será que por acaso eu sou a única<n>que sobrou?\nEita, o que eu faço? Devo<n>tentar ir salvá-los?\nVou ter que passar<n>por trás deles de algum jeito..."
         },
         {
             "name": "Matikanetannhauser",
@@ -121,7 +122,7 @@
         },
         {
             "name": "Policial A",
-            "text": "Parada aí, Machitan! Pegamos você<n>em flagrante!"
+            "text": "Parada aí, Machitan! Pegamos você em<n>flagrante!"
         },
         {
             "name": "Matikanetannhauser",
@@ -133,11 +134,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "<i>Arf... arf...</i> A mestre ladra Machitan<n>não é pega tão fácil assim!"
+            "text": "<i>Arf... arf...</i> A mestre ladra Machitan não<n>é pega tão fácil assim!"
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Temos vários oficiais descansados e<n>prontos para entrar em vários pontos.<n>Desista, Tannhauser, você está<n>cercada."
+            "text": "Temos vários oficiais descansados e<n>prontos para entrar\nem vários pontos.<n>Desista, Tannhauser, você está cercada."
         },
         {
             "name": "Matikanetannhauser",
@@ -145,11 +146,11 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Oh, uaaaaau! A Machitan tá com uma<n>força incrível! Ela não para de driblar<n>eles!"
+            "text": "Oh, uaaaaau! A Machitan tá com uma<n>\nforça incrível! Ela não para de driblar<n>eles!"
         },
         {
             "name": "Ladrão A",
-            "text": "Já faz quase vinte minutos direto<n>nisso. Como ela ainda não está<n>totalmente exausta?"
+            "text": "Já faz quase vinte minutos direto nisso.<n>Como\nela ainda não está totalmente<n>exausta?"
         },
         {
             "name": "Nice Nature",
@@ -161,7 +162,7 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Não estamos chegando a lugar<n>nenhum, oficiais. Precisamos de uma<n>nova formação—"
+            "text": "Não estamos chegando a lugar nenhum,<n>\noficiais. Precisamos de uma nova<n>formação—"
         },
         {
             "name": "Matikanetannhauser",
@@ -177,7 +178,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A mestre ladra consegue despistar<n>seus perseguidores e chegar à<n>prisão, mas então..."
+            "text": "A mestre ladra consegue despistar seus<n>\nperseguidores e chegar à prisão, mas<n>então..."
         },
         {
             "name": "Matikanetannhauser",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "...Ela bate de cabeça em uma árvore<n>e desaba na grama."
+            "text": "...Ela bate de cabeça em uma árvore e<n>desaba na grama."
         },
         {
             "name": "Ikuno Dictus",
@@ -201,18 +202,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "Os jogadores de ambas as equipes<n>ficam comovidos ao presenciar a<n>demonstração de força de vontade e<n>garra da Tannhauser."
+            "text": "Os jogadores de ambas as equipes ficam<n>comovidos ao presenciar\na<n>demonstração de força de vontade e<n>garra da Tannhauser."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Muh... Que frustrante. Sinto que<n>estava tão perto, mas parece que<n>nunca consigo vencer no final.",
+            "text": "Muh... Que frustrante. Sinto que estava<n>tão perto,\nmas parece que nunca<n>consigo vencer no final.",
             "choice_data_list": [
                 "É mesmo?"
             ]
         },
         {
             "name": "Matikanetannhauser",
-            "text": "É. Até na época do clube júnior, eu às<n>vezes ficava doente antes das<n>corridas, sem falar nos sangramentos<n>nasais... Sempre tem alguma coisa."
+            "text": "É. Até na época do clube júnior, eu às<n>vezes ficava doente antes das\ncorridas,<n>sem falar nos sangramentos nasais...<n>Sempre tem alguma coisa."
         },
         {
             "name": "Diretora Akikawa",
@@ -220,15 +221,15 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Diretora! Acabamos de voltar do<n>jogo! Espera, \"estabanada\"?"
+            "text": "Diretora! Acabamos de voltar do jogo!<n>Espera, \"estabanada\"?"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Isso mesmo! Embora eu ache que<n>possamos dizer que isso é história do<n>passado! Nem todos podem dizer que<n>enfrentam ambições tão altas com<n>uma mente tão firme quanto a sua."
+            "text": "Isso mesmo! Embora eu ache que<n>possamos dizer que isso é\nhistória do<n>passado! Nem todos podem dizer que<n>enfrentam\nambições tão altas com uma<n>mente tão firme quanto a sua."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Vejo apenas a luz mais brilhante<n>emanando da nossa futura estrela!<n>Espero grandes coisas, e isso é tudo<n>o que tenho a dizer! Ha ha ha!",
+            "text": "Vejo apenas a luz mais brilhante<n>emanando da nossa futura estrela!<n>\nEspero grandes coisas, e isso é tudo o<n>que tenho a dizer! Ha ha ha!",
             "choice_data_list": [
                 "E lá vai ela...",
                 "E lá vai ela..."
@@ -236,15 +237,15 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Ehehe, isso ajuda muito. A diretora<n>costuma vir me animar com<n>frequência quando estou para baixo."
+            "text": "Ehehe, isso ajuda muito. A diretora<n>costuma vir me\nanimar com frequência<n>quando estou para baixo."
         },
         {
             "name": "Monólogo",
-            "text": "As palavras da diretora sobre a<n>Tannhauser soam verdadeiras para<n>mim. Tenho que garantir que ela<n>tenha a chance de realizar grandes<n>feitos."
+            "text": "As palavras da diretora sobre a<n>Tannhauser soam verdadeiras para mim.<n>\nTenho que garantir que ela tenha a<n>chance de realizar grandes feitos."
         },
         {
             "name": "Monólogo",
-            "text": "Junto com aquele desempenho<n>incrível no jogo de polícia e ladrão de<n>hoje, não consigo deixar de sentir um<n>renovado senso de empolgação pelo<n>futuro dela."
+            "text": "Junto com aquele desempenho incrível<n>no jogo de\npolícia e ladrão de hoje, não<n>consigo deixar de sentir\num renovado<n>senso de empolgação pelo futuro dela."
         }
     ]
 }

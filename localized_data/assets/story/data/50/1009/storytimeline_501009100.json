@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A partir de hoje, vou encarar a<n>\nTwinkle Series com a Daiwa Scarlet!",
+            "text": "A partir de hoje, vou encarar a\nTwinkle<n>Series com a Daiwa Scarlet!",
             "color_text_info_list": [
                 "Daiwa Scarlet",
                 "Twinkle Series"
@@ -10,23 +11,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mal consigo conter a empolgação<n>\nenquanto vou contar a boa notícia<n>para ela."
+            "text": "Mal consigo conter a empolgação<n>\nenquanto vou contar a boa notícia para<n>ela."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Recolhi as tarefas de todo\nmundo.<n>Estão na sua mesa."
+            "text": "Recolhi as tarefas de todo\nmundo. Estão<n>na sua mesa."
         },
         {
             "name": "Professor",
-            "text": "Ah, obrigado! Desculpe pelo trabalho.<n>\nImagino que você esteja ocupada,<n>ainda\nmais com a sua estreia<n>chegando..."
+            "text": "Ah, obrigado! Desculpe pelo trabalho.<n>\nImagino que você esteja ocupada, ainda<n>\nmais com a sua estreia chegando..."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Não, não, é um prazer. Se precisar de<n>ajuda\ncom mais alguma coisa, é só<n>me avisar!"
+            "text": "Não, não, é um prazer. Se precisar de<n>ajuda\ncom mais alguma coisa, é só me<n>avisar!"
         },
         {
             "name": "Vodka",
-            "text": "Nossa, olha só a aluna exemplar! Já<n>que tá\nnessa, quer pegar meu turno<n>de sala também?"
+            "text": "Nossa, olha só a aluna exemplar! Já que<n>tá\nnessa, quer pegar meu turno de sala<n>também?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Q-quer dizer, me dá\n<i>li</i>cença?! Me<n>poupe, Vodka!",
+            "text": "Q-quer dizer, me dá <i>li</i>cença?! Me<n>poupe, Vodka!",
             "color_text_info_list": [
                 "Vodka"
             ]
@@ -49,7 +50,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hmph! E que tal você largar essa<n>\npose de delinquente? Você só quer<n>\nmais tempo pra treinar, não é?"
+            "text": "Hmph! E que tal você largar essa\npose<n>de delinquente? Você só quer\nmais<n>tempo pra treinar, não é?"
         },
         {
             "name": "Vodka",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Professor",
-            "text": "Ah, Vodka. Chegou em ótima hora.<n>Preciso\nconversar com você sobre<n>uma coisa."
+            "text": "Ah, Vodka. Chegou em ótima hora.<n>Preciso\nconversar com você sobre uma<n>coisa."
         },
         {
             "name": "Daiwa Scarlet",
@@ -65,27 +66,27 @@
         },
         {
             "name": "Professor",
-            "text": "Ahaha... Bem, acho que de certo<n>modo é\nverdade. Então? Pensou no<n>que conversamos?"
+            "text": "Ahaha... Bem, acho que de certo modo é<n>\nverdade. Então? Pensou no que<n>conversamos?"
         },
         {
             "name": "Vodka",
-            "text": "Você quer dizer a\nentrevista? Sei lá, é<n>meio—"
+            "text": "Você quer dizer a entrevista? Sei lá, é<n>meio—"
         },
         {
             "name": "Professor",
-            "text": "Uma grande oportunidade, não é?<n>\n\"Abram alas para a estrela em<n>ascensão!\nNossa grande promessa<n>número um!\"\nEles já falaram com<n>você, certo?"
+            "text": "Uma grande oportunidade, não é?<n>\n\"Abram alas para a estrela em ascensão!<n>\nNossa grande promessa número um!\"<n>\nEles já falaram com você, certo?"
         },
         {
             "name": "Vodka",
-            "text": "Ugh, agora eu <i>não</i> quero mesmo<n>fazer isso."
+            "text": "Ugh, agora eu <i>não</i> quero mesmo fazer<n>isso."
         },
         {
             "name": "Vodka",
-            "text": "Eu nem estreei ainda! Não\nquero<n>pagar de metida!"
+            "text": "Eu nem estreei ainda! Não\nquero pagar<n>de metida!"
         },
         {
             "name": "Professor",
-            "text": "Espere um—ah, fala sério! Essa<n>Vodka,\nviu! Podia pelo menos ter me<n>escutado!"
+            "text": "Espere um—ah, fala sério! Essa Vodka,<n>\nviu! Podia pelo menos ter me escutado!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Nossa grande promessa\nnúmero um.<n>Não eu, ela...",
+            "text": "Nossa grande promessa\nnúmero um. Não<n>eu, ela...",
             "choice_data_list": [
                 "Você parece abatida."
             ]
@@ -104,7 +105,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hã? Treinador? Por que você está<n>aqui?!",
+            "text": "Hã? Treinador? Por que você está aqui?!",
             "choice_data_list": [
                 "Só pensei em dar uma passada."
             ]
@@ -115,7 +116,7 @@
         },
         {
             "name": "Umamusume A",
-            "text": "Hum... Eu ouvi alguém gritando\nagora<n>há pouco... Foi você, Scarlet?",
+            "text": "Hum... Eu ouvi alguém gritando\nagora há<n>pouco... Foi você, Scarlet?",
             "color_text_info_list": [
                 "Scarlet"
             ]
@@ -126,7 +127,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "C-claro que não! ♪ Deve ter\nsido...<n>outra pessoa! Vamos,\nTreinador,<n>estamos de saída! ♪"
+            "text": "C-claro que não! ♪ Deve ter sido...<n>outra\npessoa! Vamos, Treinador,<n>estamos de saída! ♪"
         },
         {
             "name": "Daiwa Scarlet",
@@ -141,7 +142,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Então? Já que veio até aqui\nme<n>procurar, quer dizer que\nfinalmente<n>chegou a hora, certo?"
+            "text": "Então? Já que veio até aqui me<n>procurar, quer\ndizer que finalmente<n>chegou a hora, certo?"
         },
         {
             "name": "Daiwa Scarlet",
@@ -153,15 +154,15 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Entendi. Bom, nós dois vamos ter que<n>\nnos esforçar muito daqui em diante.<n>\nNada de moleza, nem por um<n>segundo."
+            "text": "Entendi. Bom, nós dois vamos ter que<n>\nnos esforçar muito daqui em diante.<n>\nNada de moleza, nem por um segundo."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "O primeiro lugar é meu. Não vou<n>\ndeixar ninguém tirá-lo de mim."
+            "text": "O primeiro lugar é meu. Não vou\ndeixar<n>ninguém tirá-lo de mim."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "E quanto a você... espero que\nsaiba o<n>que está fazendo.\nAfinal, você é o<n>meu treinador.",
+            "text": "E quanto a você... espero que saiba o<n>que\nestá fazendo. Afinal, você é o meu<n>treinador.",
             "choice_data_list": [
                 "Vou fazer de você a Umamusume número um.",
                 "Vou fazer de você a Umamusume número um."
@@ -169,19 +170,19 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Hmph. Eu não aceitaria nada menos<n>que isso."
+            "text": "Hmph. Eu não aceitaria nada menos que<n>isso."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Muito bem, Treinador. Vamos mostrar<n>ao\nmundo quem é a verdadeira<n>número um."
+            "text": "Muito bem, Treinador. Vamos mostrar<n>ao\nmundo quem é a verdadeira número<n>um."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Quem liga para entrevistas? Quem liga<n>para\nser uma estrela em ascensão?<n>Eu sou a melhor\ncorredora de todas,<n>e vou provar isso!"
+            "text": "Quem liga para entrevistas? Quem liga<n>\npara ser uma estrela em ascensão? Eu<n>sou a\nmelhor corredora de todas, e vou<n>provar isso!"
         },
         {
             "name": "Monólogo",
-            "text": "E assim começa a minha jornada<n>para fazer\nda Daiwa Scarlet a<n>Umamusume número um!"
+            "text": "E assim começa a minha jornada para<n>fazer\nda Daiwa Scarlet a Umamusume<n>número um!"
         }
     ]
 }

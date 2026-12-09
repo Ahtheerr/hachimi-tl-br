@@ -1,20 +1,21 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monologue",
-            "text": "Shinko Windy's run feels like\na<n>herald of what's to come."
+            "text": "Shinko Windy's run feels like\na herald of<n>what's to come."
         },
         {
             "name": "Spectators",
-            "text": "There's something about that one,<n>\nyeah? She's a bit rough around the<n>\nedges, but she's got a head of steam<n>\nfor sure. I'll have to keep an eye on<n>her."
+            "text": "There's something about that one,<n>yeah? She's a\nbit rough around the<n>edges, but she's got a head\nof steam for<n>sure. I'll have to keep an eye on her."
         },
         {
             "name": "Shinko Windy",
-            "text": "Wahahahaha! That's it! Spread the<n>word!\nRevel at the skills of Wicked<n>Windy!"
+            "text": "Wahahahaha! That's it! Spread the word!<n>\nRevel at the skills of Wicked Windy!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Keheheh... Everybody's watching me.<n>I'm\ngonna be all over the news, just<n>watch!"
+            "text": "Keheheh... Everybody's watching me. I'm<n>\ngonna be all over the news, just watch!"
         },
         {
             "name": "Monologue",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "And they picked a random corner of<n>this\nmagazine that nobody'll even<n>notice!",
+            "text": "And they picked a random corner of this<n>\nmagazine that nobody'll even notice!",
             "choice_data_list": [
                 "That's a small picture, all right...",
                 "That's a small picture, all right..."
@@ -34,22 +35,22 @@
         },
         {
             "name": "Monologue",
-            "text": "In the end, only one racing magazine<n>\nchose to cover her. This probably<n>stings\nfor the attention-loving Windy,<n>but it's\nwhat's to be expected for a<n>runner\nwho's only just made her<n>debut."
+            "text": "In the end, only one racing magazine<n>\nchose to cover her. This probably\nstings<n>for the attention-loving Windy,\nbut it's<n>what's to be expected for a\nrunner who's<n>only just made her debut."
         },
         {
             "name": "Shinko Windy",
-            "text": "Urghhh... I'm really ticked off. It<n>\nwasn't supposed to be like this."
+            "text": "Urghhh... I'm really ticked off. It\nwasn't<n>supposed to be like this."
         },
         {
             "name": "Shinko Windy",
-            "text": "I ran hard enough to\nmake my legs<n>throb, too!",
+            "text": "I ran hard enough to make my legs<n>throb, too!",
             "choice_data_list": [
                 "Throb?"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Hm? It's nothing a little sleep won't<n>fix."
+            "text": "Hm? It's nothing a little sleep won't fix."
         },
         {
             "name": "Shinko Windy",
@@ -57,7 +58,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Trainer! The next race I run\nin has<n>gotta be a big one."
+            "text": "Trainer! The next race I run\nin has gotta<n>be a big one."
         },
         {
             "name": "Shinko Windy",
@@ -68,22 +69,22 @@
         },
         {
             "name": "Infirmary Doctor",
-            "text": "It seems she has some lingering<n>fatigue\nfrom the race. Don't worry,<n>it's not\nbad enough to require a<n>hospital visit."
+            "text": "It seems she has some lingering fatigue<n>\nfrom the race. Don't worry, it's not\nbad<n>enough to require a hospital visit."
         },
         {
             "name": "Shinko Windy",
-            "text": "Like I said, I just need to sleep it off.<n>\nStop getting so worked up over<n>nothing.",
+            "text": "Like I said, I just need to sleep it off.<n>\nStop getting so worked up over nothing.",
             "choice_data_list": [
                 "No. This is a sign we can't ignore."
             ]
         },
         {
             "name": "Monologue",
-            "text": "Shinko Windy only just became<n>\nrace-ready. Pushing her legs too<n>much\nnow could hamper her<n>progress."
+            "text": "Shinko Windy only just became<n>\nrace-ready. Pushing her legs too\nmuch<n>now could hamper her progress."
         },
         {
             "name": "Monologue",
-            "text": "A young Umamusume has to be<n>\ncareful about her legs during her<n>\nperiod of growth. Work too hard and<n>\nshe may suffer from bucked shins."
+            "text": "A young Umamusume has to be careful<n>about\nher legs during her period of<n>growth. Work too\nhard and she may<n>suffer from bucked shins."
         },
         {
             "name": "Shinko Windy",
@@ -91,7 +92,7 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "Th-the heck is that? Are\nmy shins<n>gonna be okay?!",
+            "text": "Th-the heck is that? Are\nmy shins gonna<n>be okay?!",
             "choice_data_list": [
                 "You'll be fine."
             ]
@@ -113,11 +114,11 @@
         },
         {
             "name": "Monologue",
-            "text": "I explain how much damage<n>overworking\ncan do and that we<n>should wait a\nwhile before entering<n>bigger races."
+            "text": "I explain how much damage overworking<n>\ncan do and that we should wait a\nwhile<n>before entering bigger races."
         },
         {
             "name": "Monologue",
-            "text": "That said, we can't completely\nstop<n>racing, either. We should just\ntake<n>baby steps for the time being.",
+            "text": "That said, we can't completely\nstop<n>racing, either. We should just\ntake baby<n>steps for the time being.",
             "choice_data_list": [
                 "Let's build up your fan base as we\nget your legs into the swing of things!"
             ]
@@ -126,20 +127,20 @@
             "name": "Shinko Windy",
             "text": "My fan base?",
             "choice_data_list": [
-                "Yes. We need to get your\nname out there first!"
+                "Yes. We need to get your name out there first!"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "You mean get me some\nstreet cred?!<n>Oh, of course!"
+            "text": "You mean get me some\nstreet cred?! Oh,<n>of course!"
         },
         {
             "name": "Shinko Windy",
-            "text": "That's why hardly no one wrote<n>\nabout me after my debut, right?!"
+            "text": "That's why hardly no one wrote\nabout<n>me after my debut, right?!"
         },
         {
             "name": "Shinko Windy",
-            "text": "Now that I think about it, I totally heard<n>\npeople talking about me, like, \"Whoa,<n>\nshe's awesome,\" and all that. But\nno<n>one ever said my actual name."
+            "text": "Now that I think about it, I totally\nheard<n>people talking about me, like,\n\"Whoa,<n>she's awesome,\" and all that.\nBut no one<n>ever said my actual name."
         },
         {
             "name": "Shinko Windy",
@@ -147,22 +148,22 @@
         },
         {
             "name": "Shinko Windy",
-            "text": "And to do that, I've gotta show 'em<n>\nwhat real racing looks like, right?<n>\nMake 'em all go \"Whoooa!\" right?"
+            "text": "And to do that, I've gotta show 'em\nwhat<n>real racing looks like, right?\nMake 'em<n>all go \"Whoooa!\" right?"
         },
         {
             "name": "Shinko Windy",
-            "text": "Not a bad strategy, Lackey—or should<n>I\nsay... Diabolical Strategist! Ya did<n>good!",
+            "text": "Not a bad strategy, Lackey—or should I<n>\nsay... Diabolical Strategist! Ya did good!",
             "choice_data_list": [
                 "Mwahahaha!"
             ]
         },
         {
             "name": "Shinko Windy",
-            "text": "Bwahaha! Soon, every magazine,<n>every\nnews show... heck, everyone<n>and their\nmom's gonna be talking<n>about me!"
+            "text": "Bwahaha! Soon, every magazine, every<n>\nnews show... heck, everyone and their<n>\nmom's gonna be talking about me!"
         },
         {
             "name": "Monologue",
-            "text": "I've successfully convinced her to<n>take\nit slow and easy while she<n>gradually\nbuilds both her strength and<n>her fanbase!"
+            "text": "I've successfully convinced her to take\nit<n>slow and easy while she gradually\nbuilds<n>both her strength and her fanbase!"
         }
     ]
 }

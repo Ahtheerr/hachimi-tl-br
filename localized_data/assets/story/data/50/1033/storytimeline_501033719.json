@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Admire Vega",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Criança Umamusume",
-            "text": "<i>Snif...</i> Sim... não consigo\nachar minha<n>mamãe..."
+            "text": "<i>Snif...</i> Sim... não consigo achar minha<n>mamãe..."
         },
         {
             "name": "Admire Vega",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Mãe Umamusume",
-            "text": "Você não deve sair sozinha! Mas...<n>\nfico feliz que você esteja bem."
+            "text": "Você não deve sair sozinha! Mas...\nfico<n>feliz que você esteja bem."
         },
         {
             "name": "Criança Umamusume",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Não há de quê. Bem, cuidem-se<n>então."
+            "text": "Não há de quê. Bem, cuidem-se então."
         },
         {
             "name": "Criança Umamusume",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, Admire Vega\nacaba<n>perdendo o treino."
+            "text": "E assim, Admire Vega acaba perdendo o<n>treino."
         }
     ]
 }

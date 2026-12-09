@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Daiwa Scarlet e eu estamos voltando<n>para\na academia depois de um dia<n>fora, quando..."
+            "text": "Daiwa Scarlet e eu estamos voltando<n>para a\nacademia depois de um dia fora,<n>quando..."
         },
         {
             "name": "Daiwa Scarlet",
@@ -28,15 +29,15 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Quer dizer que você quer\nficar fora<n>um pouco mais?"
+            "text": "Quer dizer que você quer\nficar fora um<n>pouco mais?"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Q-quero dizer... você tem parecido<n>\nmuito estressado! Então uma\npausa<n>mais longa cairia bem, certo?"
+            "text": "Q-quero dizer... você tem parecido<n>\nmuito estressado! Então uma pausa\nmais<n>longa cairia bem, certo?"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Você não devia trabalhar tanto!<n>Precisa,\nhã, recarregar as energias!<n>Isso!",
+            "text": "Você não devia trabalhar tanto!\nPrecisa,<n>hã, recarregar as energias! Isso!",
             "choice_data_list": [
                 "Já não vai escurecer?",
                 "Já não vai escurecer?"
@@ -52,7 +53,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Vai afetar minha performance...<n>Então...",
+            "text": "Vai afetar minha performance... Então...",
             "choice_data_list": [
                 "Certo, vamos comer alguma coisa!",
                 "Obrigado por se preocupar comigo."
@@ -64,11 +65,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ahem! Quer dizer... isso soa como<n>\numa excelente forma de se recuperar."
+            "text": "Ahem! Quer dizer... isso soa como\numa<n>excelente forma de se recuperar."
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Suponho que eu poderia<n>acompanhá-lo. Mas\né melhor que<n>seja um bom restaurante!"
+            "text": "Suponho que eu poderia acompanhá-lo.<n>\nMas é melhor que seja um bom<n>restaurante!"
         },
         {
             "name": "Daiwa Scarlet",
@@ -80,11 +81,11 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Bem, obviamente! Como eu acabei de<n>\ndizer, isso também seria problema<n>meu!"
+            "text": "Bem, obviamente! Como eu acabei de<n>\ndizer, isso também seria problema meu!"
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Então, bem, eu estava pensando...<n>\ntalvez você devesse pegar leve\npor<n>um pouco mais de tempo...",
+            "text": "Então, bem, eu estava pensando...<n>\ntalvez você devesse pegar leve\npor um<n>pouco mais de tempo...",
             "choice_data_list": [
                 "Que tal um chá na minha sala?",
                 "Que tal um chá na minha sala?"
@@ -100,7 +101,7 @@
         },
         {
             "name": "Daiwa Scarlet",
-            "text": "Ah, tudo bem. Suponho que não\nseja<n>uma <i>má</i> ideia. E também\nvai ser fácil<n>de explicar. Mm."
+            "text": "Ah, tudo bem. Suponho que não seja<n>uma <i>má</i>\nideia. E também vai ser fácil de<n>explicar. Mm."
         },
         {
             "name": "Daiwa Scarlet",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Compartilhamos uma conversa<n>\ntranquila na minha sala,<n>acompanhada\nde uma boa xícara de<n>chá."
+            "text": "Compartilhamos uma conversa\ntranquila<n>na minha sala, acompanhada\nde uma<n>boa xícara de chá."
         }
     ]
 }

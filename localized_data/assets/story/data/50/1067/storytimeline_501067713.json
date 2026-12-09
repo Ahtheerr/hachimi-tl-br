@@ -1,20 +1,21 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Satono Diamond se machucou,\nentão<n>a levo para a enfermaria."
+            "text": "Satono Diamond se machucou,\nentão a<n>levo para a enfermaria."
         },
         {
             "name": "Satono Diamond",
-            "text": "Obrigada por cuidar de mim,<n>Treinador."
+            "text": "Obrigada por cuidar de mim, Treinador."
         },
         {
             "name": "Satono Diamond",
-            "text": "Mas... não é tão ruim.\nAcho que<n>posso continuar."
+            "text": "Mas... não é tão ruim. Acho que posso<n>continuar."
         },
         {
             "name": "Satono Diamond",
-            "text": "Já estou com o curativo, então vamos<n>\ncontinuar mais um pouco. ...O que<n>você acha?",
+            "text": "Já estou com o curativo, então vamos<n>\ncontinuar mais um pouco. ...O que você<n>acha?",
             "choice_data_list": [
                 "O descuido é o seu rival mais perigoso.",
                 "O descuido é o seu rival mais perigoso.",
@@ -24,7 +25,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Já estou com o curativo, então vamos<n>\ncontinuar mais um pouco. ...O que<n>você acha?",
+            "text": "Já estou com o curativo, então vamos<n>\ncontinuar mais um pouco. ...O que você<n>acha?",
             "choice_data_list": [
                 "O descuido é o seu rival mais perigoso.",
                 "O descuido é o seu rival mais perigoso.",
@@ -34,22 +35,22 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Mas mal dói. Contanto que eu seja<n>\ncuidadosa, não deve haver<n>problema...",
+            "text": "Mas mal dói. Contanto que eu seja<n>\ncuidadosa, não deve haver problema...",
             "choice_data_list": [
                 "Devemos parar antes que piore."
             ]
         },
         {
             "name": "Satono Diamond",
-            "text": "...Sim, você tem razão. Mesmo uma<n>\npequena lesão pode levar a algo<n>muito pior."
+            "text": "...Sim, você tem razão. Mesmo uma<n>\npequena lesão pode levar a algo muito<n>pior."
         },
         {
             "name": "Satono Diamond",
-            "text": "Sinto muito... Vou para casa\ne<n>descansar por hoje."
+            "text": "Sinto muito... Vou para\ncasa e descansar<n>por hoje."
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece decepcionada depois de<n>estar\ntão motivada, mas volta<n>obedientemente\npara o dormitório<n>para descansar."
+            "text": "Ela parece decepcionada depois de<n>estar\ntão motivada, mas volta<n>obedientemente\npara o dormitório para<n>descansar."
         },
         {
             "name": "Satono Diamond",
@@ -93,7 +94,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Exercícios leves não parecem ser\num<n>problema! Graças a Deus!"
+            "text": "Exercícios leves não parecem\nser um<n>problema! Graças a Deus!"
         },
         {
             "name": "Monólogo",

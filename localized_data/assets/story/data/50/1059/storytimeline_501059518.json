@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Mejiro Dober",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Man A",
-            "text": "Oh! You're Mejiro Dober, aren't<n>\nyou? Can I have your autograph?!"
+            "text": "Oh! You're Mejiro Dober, aren't\nyou?<n>Can I have your autograph?!"
         },
         {
             "name": "Man B",
@@ -26,11 +27,11 @@
         },
         {
             "name": "Mejiro Dober",
-            "text": "I thought I'd gotten better at\ndealing<n>with men, but getting\nmobbed like that<n>was... Urgh..."
+            "text": "I thought I'd gotten better at dealing<n>with men,\nbut getting mobbed like that<n>was... Urgh..."
         },
         {
             "name": "Monólogo",
-            "text": "It seems it'll take some time before<n>Mejiro\nDober gets over her aversion<n>to men."
+            "text": "It seems it'll take some time before<n>Mejiro\nDober gets over her aversion to<n>men."
         }
     ]
 }

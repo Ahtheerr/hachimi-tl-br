@@ -1,23 +1,24 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Skilled Trainer",
-            "text": "You want to know more about Air<n>Shakur? But then why are you asking<n>me?"
+            "text": "You want to know more about Air<n>\nShakur? But then why are you asking<n>me?"
         },
         {
             "name": "Skilled Trainer",
-            "text": "Surely you've heard about my<n>session with her... She and I couldn't<n>see eye to eye. Heck, we barely<n>spoke. I won't be much help.",
+            "text": "Surely you've heard about my session<n>with her... She and I couldn't\nsee eye to<n>eye. Heck, we barely spoke. I won't be<n>much help.",
             "choice_data_list": [
                 "Then do you have any insight\ninto why you didn't get along?"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "After our last encounter, it doesn't<n>seem wise to ask Air Shakur about<n>herself directly. So instead, I decide to<n>ask others about their impressions of<n>her."
+            "text": "After our last encounter, it doesn't seem<n>wise to\nask Air Shakur about herself<n>directly. So instead, I\ndecide to ask<n>others about their impressions of her."
         },
         {
             "name": "Monólogo",
-            "text": "I need to know more about her—her<n>achievements, her path up until now...<n>everything. The more I learn about<n>her, the more I'll understand.",
+            "text": "I need to know more about her—her<n>achievements, her path up until\nnow...<n>everything. The more I learn about her,<n>the more I'll understand.",
             "choice_data_list": [
                 "Please, anything you can tell me would help!"
             ]
@@ -28,7 +29,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Ah, you there. I emailed you just<n>now, so be sure to check your inbox.<n>Bye now.",
+            "text": "Ah, you there. I emailed you just now, so<n>\nbe sure to check your inbox. Bye now.",
             "choice_data_list": [
                 "W-wait a minute!",
                 "W-wait a minute!"
@@ -36,29 +37,29 @@
         },
         {
             "name": "Monólogo",
-            "text": "In my inbox, I find Agnes Tachyon's<n>email... and the files attached to it.<n>Every single one looks like a complex<n>research paper..."
+            "text": "In my inbox, I find Agnes Tachyon's<n>email... and the files attached\nto it.<n>Every single one looks like a complex<n>research paper..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "All of those were received from<n>Shakur as part of a trade between<n>researchers. Her graphs and formula<n>layouts should reveal something<n>about her inner workings.",
+            "text": "All of those were received from Shakur<n>as part of a trade\nbetween researchers.<n>Her graphs and formula layouts\nshould<n>reveal something about her inner<n>workings.",
             "choice_data_list": [
                 "...!"
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "As should her blunt writing devoid of<n>any flowery modifiers. While I<n>personally see commitment to<n>aesthetics in her work..."
+            "text": "As should her blunt writing devoid of<n>any flowery modifiers.\nWhile I personally<n>see commitment to aesthetics in her<n>work..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "According to her, she's doing no<n>such thing. I'm not sure I believe<n>that... Ah, I suppose those papers<n>may be a tad difficult to comprehend.",
+            "text": "According to her, she's doing no such<n>thing. I'm not sure I believe that...\nAh, I<n>suppose those papers may be a tad<n>difficult to comprehend.",
             "choice_data_list": [
                 "Sure, but I'll still read them. Thank you."
             ]
         },
         {
             "name": "Agnes Tachyon",
-            "text": "...I see. Well, I won't explain them<n>either, so do your best. As long as<n>you do that, <i>something</i> is bound to<n>happen. I'm sure of it.",
+            "text": "...I see. Well, I won't explain them<n>either, so do your best. As\nlong as you<n>do that, <i>something</i> is bound to happen.<n>I'm sure of it.",
             "choice_data_list": [
                 "Why are you helping me?",
                 "Why are you helping me?"
@@ -66,11 +67,11 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "\"Helping\" you certainly was not my<n>intention. But as a researcher... I do<n>not want anything to impede<n>progress. Yours or hers."
+            "text": "\"Helping\" you certainly was not my<n>intention. But as a researcher...\nI do not<n>want anything to impede progress.<n>Yours or hers."
         },
         {
             "name": "Monólogo",
-            "text": "So begins my days of collecting<n>information on Air Shakur. I watch<n>countless recordings and inquire with<n>other trainers and her classmates<n>alike. Until..."
+            "text": "So begins my days of collecting<n>information on Air\nShakur. I watch<n>countless recordings and inquire\nwith<n>other trainers and her classmates alike.<n>Until..."
         },
         {
             "name": "Air Shakur",
@@ -78,7 +79,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "(I better find a trainer soon. Why did a<n>trainer have to be one of the<n>conditions to debut... Guess it's a bit<n>late to object.)"
+            "text": "(I better find a trainer soon. Why did a<n>trainer have to be one\nof the conditions<n>to debut... Guess it's a bit late to<n>object.)"
         },
         {
             "name": "Air Shakur",
@@ -94,11 +95,11 @@
         },
         {
             "name": "Air Shakur",
-            "text": "(No matter who I pick, they're going<n>to be a pain. In that case, anyone's<n>fine... Not like they'll do much<n>anyway.)"
+            "text": "(No matter who I pick, they're going to<n>be a pain. In that\ncase, anyone's fine...<n>Not like they'll do much anyway.)"
         },
         {
             "name": "Air Shakur",
-            "text": "(That said... The thought of seeing<n>their confused face every day makes<n>my skin crawl. And what's the point<n>of debuting... if I already know what<n>will happen?)"
+            "text": "(That said... The thought of seeing their<n>confused face\nevery day makes my skin<n>crawl. And what's the point\nof<n>debuting... if I already know what will<n>happen?)"
         },
         {
             "name": "Air Shakur",
@@ -110,11 +111,11 @@
         },
         {
             "name": "Air Shakur",
-            "text": "<i>Sigh...</i> Not like it would be that weird to<n>say. Maybe now's just the time to<n>quit."
+            "text": "<i>Sigh...</i> Not like it would be that weird to<n>\nsay. Maybe now's just the time to quit."
         },
         {
             "name": "Air Shakur",
-            "text": "I mean, who the hell wants to play a<n>game they already know the ending<n>to? Morons, that's who.",
+            "text": "I mean, who the hell wants to play a<n>game they\nalready know the ending to?<n>Morons, that's who.",
             "choice_data_list": [
                 "And you're no moron.",
                 "And you're no moron."
@@ -124,7 +125,7 @@
             "name": "Air Shakur",
             "text": "...You're right. So—",
             "choice_data_list": [
-                "But you won't give up.\nBecause you want to win."
+                "But you won't give up. Because you want to win."
             ]
         },
         {
@@ -133,7 +134,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "After retracing her steps through<n>reports and recordings, I've come to<n>know a fraction of the effort she's<n>put into winning the Derby. So I know<n>for a fact...",
+            "text": "After retracing her steps through reports<n>and\nrecordings, I've come to know a<n>fraction of the effort\nshe's put into<n>winning the Derby. So I know for a fact...",
             "choice_data_list": [
                 "You won't give up. Ever.",
                 "You won't give up. Ever."
@@ -141,7 +142,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "...I hate when people talk to me like<n>that. You don't know me, so quit<n>acting like it.",
+            "text": "...I hate when people talk to me like<n>that.\nYou don't know me, so quit acting<n>like it.",
             "choice_data_list": [
                 "You're right. I don't know you...",
                 "You're right. I don't know you..."
@@ -149,11 +150,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "No matter how much I try, I may never<n>catch even a glimpse of her world...<n>but that won't stop me from trying."
+            "text": "No matter how much I try, I may never<n>catch even a\nglimpse of her world... but<n>that won't stop me from trying."
         },
         {
             "name": "Monólogo",
-            "text": "If she'll let me, I'm sure we can<n>work together to achieve her goal.<n>Even if we aren't alike, our eyes can<n>still settle on the same horizon.",
+            "text": "If she'll let me, I'm sure we can work<n>together to achieve her goal.\nEven if we<n>aren't alike, our eyes can still settle on<n>the same horizon.",
             "choice_data_list": [
                 "But I don't want to give up on\ntrying to understand you either.",
                 "But I don't want to give up on\ntrying to understand you either."
@@ -165,19 +166,19 @@
         },
         {
             "name": "Air Shakur",
-            "text": "How the... You can't even write code.<n>And you base your actions on<n>ambiguous things like dreams. We're<n>nothing alike."
+            "text": "How the... You can't even write code.<n>And you base your\nactions on<n>ambiguous things like dreams. We're<n>nothing alike."
         },
         {
             "name": "Air Shakur",
-            "text": "You really think... you can understand<n>me? How could you? And even <i>if</i> you<n>could... What good would it do?",
+            "text": "You really think... you can understand<n>me? How could\nyou? And even <i>if</i> you<n>could... What good would it do?",
             "choice_data_list": [
-                "In order to figure that\nout, I'll need your help.",
-                "In order to figure that\nout, I'll need your help."
+                "In order to figure that out, I'll need your help.",
+                "In order to figure that out, I'll need your help."
             ]
         },
         {
             "name": "Air Shakur",
-            "text": "And what if... it all amounts to<n>nothing? Are you really—",
+            "text": "And what if... it all amounts to nothing?<n>Are you really—",
             "choice_data_list": [
                 "Yes! I want to be your trainer!",
                 "Yes! I want to be your trainer!"
@@ -185,7 +186,7 @@
         },
         {
             "name": "Air Shakur",
-            "text": "...I seriously don't get you. Training<n>me wouldn't benefit you in any way.",
+            "text": "...I seriously don't get you. Training me<n>wouldn't benefit you in any way.",
             "choice_data_list": [
                 "Of course it would."
             ]
@@ -204,11 +205,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "I want to see the moment her hard<n>work—her <i>obsession</i> pays off. As a<n>trainer, there could be no greater<n>reward than that."
+            "text": "I want to see the moment her hard<n>work—her <i>obsession</i> pays\noff. As a<n>trainer, there could be no greater<n>reward than that."
         },
         {
             "name": "Air Shakur",
-            "text": "I knew it, you don't understand a<n>word I'm saying... Not really seeing<n>the benefit for me either at this point.",
+            "text": "I knew it, you don't understand a word<n>I'm saying... Not\nreally seeing the<n>benefit for me either at this point.",
             "choice_data_list": [
                 "Well, you get to debut, don't you?"
             ]
@@ -217,7 +218,7 @@
             "name": "Air Shakur",
             "text": "...I won't need to debut if I quit, right?",
             "choice_data_list": [
-                "Well, I'll be around if you\ndecide to stick with it."
+                "Well, I'll be around if you decide to stick with it."
             ]
         },
         {
@@ -230,23 +231,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "\"But I don't want to give up on trying<n>to understand you either.\""
+            "text": "\"But I don't want to give up on trying to<n>understand you either.\""
         },
         {
             "name": "Monólogo",
-            "text": "\"But I don't want to give up on trying<n>to understand you either.\""
+            "text": "\"But I don't want to give up on trying to<n>understand you either.\""
         },
         {
             "name": "Air Shakur",
-            "text": "(Shut up. Piss off. Even if you could<n>get me... what good would your<n>stubborn ass do anyways?)"
+            "text": "(Shut up. Piss off. Even if you could get<n>me...\nwhat good would your stubborn ass<n>do anyways?)"
         },
         {
             "name": "Air Shakur",
-            "text": "Although... I suppose persistence is<n>the one thing we have in common."
+            "text": "Although... I suppose persistence is the<n>one thing we have in common."
         },
         {
             "name": "Air Shakur",
-            "text": "(I've yet to find a way to breach<n>those seven centimeters. Nothing's<n>changed since I first calculated my<n>chances. But...)"
+            "text": "(I've yet to find a way to breach those<n>seven centimeters.\nNothing's changed<n>since I first calculated my chances.<n>But...)"
         },
         {
             "name": "Air Shakur",
@@ -258,18 +259,18 @@
         },
         {
             "name": "Monólogo",
-            "text": "That night, I spot Air Shakur as I'm<n>out and about. Worried, I decide to<n>watch over her from a distance until<n>she returns to the dorms."
+            "text": "That night, I spot Air Shakur as I'm out<n>and about. Worried, I decide\nto watch<n>over her from a distance until she<n>returns to the dorms."
         },
         {
             "name": "Police Officer",
-            "text": "Excuse me, you've been following<n>that girl for a while now. Care to tell<n>me why?",
+            "text": "Excuse me, you've been following that<n>\ngirl for a while now. Care to tell me why?",
             "choice_data_list": [
                 "...?!"
             ]
         },
         {
             "name": "Police Officer",
-            "text": "We've received reports of someone<n>stalking Umamusume at night.<n>Perhaps you could tell me what you<n>know about that at the station?",
+            "text": "We've received reports of someone<n>stalking Umamusume at night.\nPerhaps<n>you could tell me what you know about<n>that at the station?",
             "choice_data_list": [
                 "W-wait, I don't—",
                 "W-wait, I don't—"

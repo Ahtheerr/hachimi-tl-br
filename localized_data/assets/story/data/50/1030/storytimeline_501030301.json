@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "É o último dia do acampamento de<n>\nverão. Enquanto espero Rice Shower<n>\nterminar de arrumar as coisas,<n>\nsento-me em um banco ali perto."
+            "text": "É o último dia do acampamento\nde<n>verão. Enquanto espero Rice\nShower<n>terminar de arrumar as coisas,\nsento-me<n>em um banco ali perto."
         },
         {
             "name": "Rice Shower",
@@ -25,7 +26,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Então, perguntei ao responsável se<n>havia\nalgo que eu pudesse fazer para<n>ajudar...\nmesmo tendo só um<n>pouquinho de tempo.",
+            "text": "Então, perguntei ao responsável se<n>havia\nalgo que eu pudesse fazer para<n>ajudar...\nmesmo tendo só um pouquinho<n>de tempo.",
             "choice_data_list": [
                 "Isso foi muito gentil da sua parte.",
                 "Isso foi muito gentil da sua parte."
@@ -64,7 +65,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Levanto-me às pressas, mas a tinta<n>\ndo banco já manchou minhas roupas."
+            "text": "Levanto-me às pressas, mas a tinta\ndo<n>banco já manchou minhas roupas."
         },
         {
             "name": "Rice Shower",
@@ -86,7 +87,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "T-tudo bem... <i>Suspiro...</i>\nSinto muito<n>mesmo..."
+            "text": "T-tudo bem... <i>Suspiro...</i> Sinto muito<n>mesmo..."
         },
         {
             "name": "Rice Shower",
@@ -94,11 +95,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Vou me certificar de que ele concorde<n>\nem deixarmos o banco pintado de<n>\nnovo e aproveitarei para pegar tinta."
+            "text": "Vou me certificar de que ele concorde<n>\nem deixarmos o banco pintado de\nnovo<n>e aproveitarei para pegar tinta."
         },
         {
             "name": "Monólogo",
-            "text": "Algumas coisas nunca mudam,<n>enquanto outros\naspectos de nós<n>mesmos estão em constante<n>\nevolução. Se aprendi algo hoje, foi<n>isso."
+            "text": "Algumas coisas nunca mudam, enquanto<n>outros\naspectos de nós mesmos estão<n>em constante\nevolução. Se aprendi algo<n>hoje, foi isso."
         }
     ]
 }

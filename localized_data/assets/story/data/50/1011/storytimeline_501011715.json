@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Grass Wonder and I have come\nto<n>the track to watch some races."
+            "text": "Grass Wonder and I have come\nto the<n>track to watch some races."
         },
         {
             "name": "Caster",
-            "text": "There she goes! Laser focused!<n>Blazing\nahead and across the finish<n>liiine!"
+            "text": "There she goes! Laser focused! Blazing<n>\nahead and across the finish liiine!"
         },
         {
             "name": "Monólogo",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I know we planned to watch\nraces<n>today... But do you mind\nif we do<n>something different?"
+            "text": "I know we planned to watch races<n>today... But\ndo you mind if we do<n>something different?"
         },
         {
             "name": "Grass Wonder",
-            "text": "Listening to all those cheers. I can't<n>\njust stand around twiddling my<n>thumbs.",
+            "text": "Listening to all those cheers. I can't\njust<n>stand around twiddling my thumbs.",
             "choice_data_list": [
                 "Let's head back and do some laps.",
                 "Observation is a part of your training.",
@@ -35,7 +36,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Listening to all those cheers. I can't<n>\njust stand around twiddling my<n>thumbs.",
+            "text": "Listening to all those cheers. I can't\njust<n>stand around twiddling my thumbs.",
             "choice_data_list": [
                 "Let's head back and do some laps.",
                 "Observation is a part of your training.",
@@ -48,11 +49,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Let's hurry, then. We must begin<n>\nbefore this fire within me dims."
+            "text": "Let's hurry, then. We must begin\nbefore<n>this fire within me dims."
         },
         {
             "name": "Monólogo",
-            "text": "We head back to the academy<n>together,\nand Grass Wonder runs late<n>into the night."
+            "text": "We head back to the academy together,<n>\nand Grass Wonder runs late into the<n>night."
         },
         {
             "name": "Grass Wonder",
@@ -67,11 +68,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Right now... I'll pay full attention\nto<n>these races and preserve this\nurge to<n>fuel me for tomorrow."
+            "text": "Right now... I'll pay full attention to<n>these races\nand preserve this urge to<n>fuel me for tomorrow."
         },
         {
             "name": "Monólogo",
-            "text": "For the rest of our time at the\nvenue,<n>Grass Wonder observes\nevery race<n>with hawk-like attention."
+            "text": "For the rest of our time at the\nvenue,<n>Grass Wonder observes\nevery race with<n>hawk-like attention."
         }
     ]
 }

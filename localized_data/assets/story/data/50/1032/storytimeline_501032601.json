@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Agnes Tachyon",
-            "text": "Minha pesquisa continua avançando,<n>e já faz\num tempo que venho<n>repetindo este teste..."
+            "text": "Minha pesquisa continua avançando, e<n>já faz\num tempo que venho repetindo<n>este teste..."
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Quero saber como vai ser\ndesta vez.<n>Não posso continuar\nrepetindo os<n>mesmos fracassos.",
+            "text": "Quero saber como vai ser desta vez.<n>Não posso\ncontinuar repetindo os<n>mesmos fracassos.",
             "choice_data_list": [
                 "Tenho certeza de que vai dar certo!"
             ]
@@ -17,7 +18,7 @@
         },
         {
             "name": "Agnes Tachyon",
-            "text": "Heh heh! E por que não teríamos?<n>Vamos\ntorcer pelos melhores<n>resultados, Treinador!"
+            "text": "Heh heh! E por que não teríamos?<n>Vamos\ntorcer pelos melhores resultados,<n>Treinador!"
         }
     ]
 }

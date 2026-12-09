@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Acabei de ver os prêmios novos<n>\ndaquela máquina de pelúcia ali."
+            "text": "Acabei de ver os prêmios novos\ndaquela<n>máquina de pelúcia ali."
         },
         {
             "name": "Monólogo",
@@ -22,11 +23,11 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Eu vi uma igualzinha numa loja\nno<n>distrito comercial outro dia.\nFiquei<n>bem impressionada com\no quanto<n>elas são populares."
+            "text": "Eu vi uma igualzinha numa loja no<n>distrito\ncomercial outro dia. Fiquei bem<n>impressionada\ncom o quanto elas são<n>populares."
         },
         {
             "name": "Nice Nature",
-            "text": "Só chamou a minha atenção, só isso.<n>\nEu não sou do tipo que gosta de<n>\ncoisas fofinhas, de qualquer forma.",
+            "text": "Só chamou a minha atenção, só isso.\nEu<n>não sou do tipo que gosta de\ncoisas<n>fofinhas, de qualquer forma.",
             "choice_data_list": [
                 "Eu vou pegar uma.",
                 "Eu vou pegar uma."
@@ -46,7 +47,7 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Bom, vou ficar aqui olhando. Boa<n>sorte!"
+            "text": "Bom, vou ficar aqui olhando. Boa sorte!"
         },
         {
             "name": "Monólogo",

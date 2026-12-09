@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que ela dobrou a embalagem<n>do\nhambúrguer em um quadrado bem<n>arrumado.\nNão há nem uma mancha<n>ao redor de sua boca.",
+            "text": "Percebo que ela dobrou a embalagem<n>do\nhambúrguer em um quadrado bem<n>arrumado.\nNão há nem uma mancha ao<n>redor de sua boca.",
             "choice_data_list": [
                 "Uau, você não faz sujeira nem\nquando come hambúrguer.",
                 "Uau, você não faz sujeira nem\nquando come hambúrguer."
@@ -25,7 +26,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Comento que seus modos à mesa<n>são impecáveis\nquando ela come, ao<n>que ela responde..."
+            "text": "Comento que seus modos à mesa são<n>impecáveis\nquando ela come, ao que ela<n>responde..."
         },
         {
             "name": "Symboli Rudolf",
@@ -41,14 +42,14 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Hehe, não. Tenho uma irmã mais<n>nova."
+            "text": "Hehe, não. Tenho uma irmã mais nova."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "...Eu precisava agir como a irmã\nmais<n>velha responsável para não\ndar um<n>mau exemplo para ela.",
+            "text": "...Eu precisava agir como a irmã\nmais<n>velha responsável para não\ndar um mau<n>exemplo para ela.",
             "choice_data_list": [
-                "Tenho certeza de que ela se\ntornou uma ótima jovem.",
-                "Tenho certeza de que ela se\ntornou uma ótima jovem."
+                "Tenho certeza de que ela\nse tornou uma ótima jovem.",
+                "Tenho certeza de que ela\nse tornou uma ótima jovem."
             ]
         },
         {
@@ -57,11 +58,11 @@
         },
         {
             "name": "Pai da Rudolf",
-            "text": "Já decidiu sua resolução\nde<n>Ano-Novo, Rudolf?"
+            "text": "Já decidiu sua resolução de Ano-Novo,<n>Rudolf?"
         },
         {
             "name": "Rudolf Criança",
-            "text": "Sim, papai! Conversei com meu irmão<n>e minha\nirmã sobre isso e já tomei<n>minha decisão!"
+            "text": "Sim, papai! Conversei com meu irmão e<n>minha\nirmã sobre isso e já tomei minha<n>decisão!"
         },
         {
             "name": "Pai da Rudolf",
@@ -69,15 +70,15 @@
         },
         {
             "name": "Irmãzinha da Rudolf",
-            "text": "Olha, uma sacerdotisa! Suas\nroupas<n>são tão bonitas!"
+            "text": "Olha, uma sacerdotisa! Suas\nroupas são<n>tão bonitas!"
         },
         {
             "name": "Rudolf Criança",
-            "text": "E-eu sinto muito! Escute, a<n>\nsacerdotisa está realmente ocupada<n>\nagora. Vamos não incomodá-la."
+            "text": "E-eu sinto muito! Escute, a\nsacerdotisa<n>está realmente ocupada\nagora. Vamos<n>não incomodá-la."
         },
         {
             "name": "Sacerdotisa do Templo",
-            "text": "Hehe, não tem problema. Além disso,<n>\nlembro-me de ter falado com vocês<n>duas no\nano passado também.<n>Gostariam de tirar seus\nomikuji<n>depois de fazerem suas orações?"
+            "text": "Hehe, não tem problema. Além disso,<n>\nlembro-me de ter falado com vocês duas<n>no\nano passado também. Gostariam de<n>tirar\nseus omikuji depois de fazerem suas<n>orações?"
         },
         {
             "name": "Irmãzinha da Rudolf",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Ela era do tipo que desaparecia de<n>repente\ne depois voltava trazendo um<n>novo\namigo. Sim, aquele sorriso<n>radiante dela é\nrealmente<n>maravilhoso. E, ainda assim..."
+            "text": "Ela era do tipo que desaparecia de<n>repente\ne depois voltava trazendo um<n>novo\namigo. Sim, aquele sorriso<n>radiante dela\né realmente maravilhoso.<n>E, ainda assim..."
         },
         {
             "name": "Irmãzinha da Rudolf",
@@ -93,11 +94,11 @@
         },
         {
             "name": "Rudolf Criança",
-            "text": "Aí está você! O que está fazendo<n>\ndançando com os dançarinos do<n>leão?!"
+            "text": "Aí está você! O que está fazendo<n>\ndançando com os dançarinos do leão?!"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "...Ela frequentemente estava no<n>centro\nde alguma confusão. Acho que<n>por\nisso eu fazia o possível para<n>segurar\nsua mão sempre que<n>saíamos.",
+            "text": "...Ela frequentemente estava no\ncentro<n>de alguma confusão. Acho\nque por isso<n>eu fazia o possível para\nsegurar sua mão<n>sempre que saíamos.",
             "choice_data_list": [
                 "Ela parece dar bastante trabalho..."
             ]
@@ -116,11 +117,11 @@
         },
         {
             "name": "Mãe",
-            "text": "Sinto muitíssimo pelo comportamento<n>da minha\nfilha! Espero que suas<n>roupas não tenham\nse molhado...<n>O-oh, céus, seus sapatos!"
+            "text": "Sinto muitíssimo pelo comportamento<n>da\nminha filha! Espero que suas roupas<n>não\ntenham se molhado... O-oh, céus,<n>seus sapatos!"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Não se preocupe. Está tudo bem.<n>Você\ntem uma garotinha bastante<n>animada."
+            "text": "Não se preocupe. Está tudo bem. Você<n>\ntem uma garotinha bastante animada."
         },
         {
             "name": "Monólogo",
@@ -162,7 +163,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Abana-abana! E as perninhas do<n>coelho?"
+            "text": "Abana-abana! E as perninhas do coelho?"
         },
         {
             "name": "Garota",
@@ -178,7 +179,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Hehe, agora ela também consegue<n>\nfazer um coelho com as mãos.",
+            "text": "Hehe, agora ela também consegue\nfazer<n>um coelho com as mãos.",
             "choice_data_list": [
                 "Você também é ótima com crianças!",
                 "Você também é ótima com crianças!"
@@ -220,7 +221,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Mas como dizem, \"é de pequenino<n>que\nse torce o pepino\". Mas se fosse<n>minha\nprópria filha, porém... bem,<n>quem sabe?"
+            "text": "Mas como dizem, \"é de pequenino que<n>\nse torce o pepino\". Mas se fosse minha<n>\nprópria filha, porém... bem, quem sabe?"
         },
         {
             "name": "Monólogo",

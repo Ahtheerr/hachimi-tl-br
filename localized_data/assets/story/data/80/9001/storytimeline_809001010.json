@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Apenas um punhado de alunas na<n>\nacademia conseguiu encontrar tanto<n>\nsucesso nos últimos três anos."
+            "text": "Apenas um punhado de alunas na<n>\nacademia conseguiu encontrar\ntanto<n>sucesso nos últimos três anos."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Estou tão feliz por poder cuidar de<n>\nvocês dois durante todo esse tempo!<n>♪",
+            "text": "Estou tão feliz por poder cuidar de<n>\nvocês dois durante todo esse tempo! ♪",
             "choice_data_list": [
                 "Obrigado por trabalhar tanto pelo nosso bem!"
             ]
@@ -25,7 +26,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Você e sua aprendiz gostariam de\nse<n>juntar a mim depois disso?",
+            "text": "Você e sua aprendiz gostariam\nde se<n>juntar a mim depois disso?",
             "choice_data_list": [
                 "No... lugar de sempre?"
             ]
@@ -36,7 +37,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Mas vamos comprar algumas\nmaçãs<n>para todo mundo primeiro!"
+            "text": "Mas vamos comprar algumas\nmaçãs para<n>todo mundo primeiro!"
         },
         {
             "name": "Monólogo",

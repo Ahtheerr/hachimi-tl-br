@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Grass Wonder",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "My apologies, but may I step outside<n>\nfor some air? I need to feel the<n>breeze.",
+            "text": "My apologies, but may I step outside\nfor<n>some air? I need to feel the breeze.",
             "choice_data_list": [
                 "I'll go with you.",
                 "I'll go with you.",
@@ -15,7 +16,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "My apologies, but may I step outside<n>\nfor some air? I need to feel the<n>breeze.",
+            "text": "My apologies, but may I step outside\nfor<n>some air? I need to feel the breeze.",
             "choice_data_list": [
                 "I'll go with you.",
                 "I'll go with you.",
@@ -31,7 +32,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Why is that? This loss was\nmy fault<n>and mine alone.",
+            "text": "Why is that? This loss was\nmy fault and<n>mine alone.",
             "choice_data_list": [
                 "It's a long journey to the top.\nEveryone needs a leg up now and then."
             ]
@@ -42,19 +43,19 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Point taken. I'll keep climbing, so<n>would\nyou lend me your strength,<n>Trainer?"
+            "text": "Point taken. I'll keep climbing, so would<n>\nyou lend me your strength, Trainer?"
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder's hair ripples in the<n>breeze\nas we discuss what led to<n>today's defeat."
+            "text": "Grass Wonder's hair ripples in the<n>breeze\nas we discuss what led to today's<n>defeat."
         },
         {
             "name": "Grass Wonder",
-            "text": "...I would prefer to be somewhere<n>else if\npossible. I know it's a selfish<n>request."
+            "text": "...I would prefer to be somewhere else\nif<n>possible. I know it's a selfish request."
         },
         {
             "name": "Grass Wonder",
-            "text": "After all the times I've returned to<n>\nthis room following a loss... just the<n>\nsight of it fills me with frustration.",
+            "text": "After all the times I've returned to\nthis<n>room following a loss... just the\nsight of<n>it fills me with frustration.",
             "choice_data_list": [
                 "That's exactly why we should stay.",
                 "That's exactly why we should stay."
@@ -69,15 +70,15 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "...I see. Not doing so\nwould be running<n>away."
+            "text": "...I see. Not doing so would be running<n>away."
         },
         {
             "name": "Grass Wonder",
-            "text": "Very well. I will face this\nfrustration<n>now so that I may\nprevent it from<n>befalling me again."
+            "text": "Very well. I will face this frustration now<n>so\nthat I may prevent it from befalling<n>me again."
         },
         {
             "name": "Monólogo",
-            "text": "Afterwards, Grass Wonder and I<n>evaluate\neverything that went wrong<n>in today's race."
+            "text": "Afterwards, Grass Wonder and I<n>evaluate\neverything that went wrong in<n>today's race."
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Special Week",
-            "text": "O camp de verão acabou. Será\nque...<n>eu realmente melhorei?"
+            "text": "O camp de verão acabou. Será\nque... eu<n>realmente melhorei?"
         },
         {
             "name": "Special Week",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Treinador, por favor continue<n>cuidando\nde mim quando voltarmos<n>pra academia!"
+            "text": "Treinador, por favor continue cuidando<n>\nde mim quando voltarmos pra academia!"
         }
     ]
 }

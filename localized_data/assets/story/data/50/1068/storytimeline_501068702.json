@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "No caminho de volta para a academia,<n>\nencontramos a Nice Nature, que<n>convida\na mim e à Kitasan Black para<n>um\nmercado de pulgas no centro<n>comercial."
+            "text": "No caminho de volta para a academia,<n>\nencontramos a Nice Nature, que<n>\nconvida a mim e à Kitasan Black para<n>um\nmercado de pulgas no centro<n>comercial."
         },
         {
             "name": "Nice Nature",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Hummm! Tá uma delícia! E essa<n>\ngeleia de damasco por cima\neleva o<n>sabor a outro nível!"
+            "text": "Hummm! Tá uma delícia! E essa geleia<n>de\ndamasco por cima eleva o sabor a<n>outro nível!"
         },
         {
             "name": "Lojista A",
-            "text": "Não é? <i>Deveria</i> estar vendendo\nque<n>nem água, mas..."
+            "text": "Não é? <i>Deveria</i> estar\nvendendo que nem<n>água, mas..."
         },
         {
             "name": "Nice Nature",
@@ -25,19 +26,19 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "O mercado todo parece meio deserto...<n>mas\npor quê? As pessoas deveriam<n>estar vindo aos\nmontes com comidas<n>gostosas assim à venda!"
+            "text": "O mercado todo parece meio deserto...<n>mas\npor quê? As pessoas deveriam estar<n>vindo aos\nmontes com comidas gostosas<n>assim à venda!"
         },
         {
             "name": "Nice Nature",
-            "text": "Ouvi dizer que está rolando um<n>\ngrande evento aqui perto, então\ntodo<n>mundo deve ter ido para lá."
+            "text": "Ouvi dizer que está rolando um\ngrande<n>evento aqui perto, então\ntodo mundo<n>deve ter ido para lá."
         },
         {
             "name": "Lojista A",
-            "text": "Este mercado de pulgas deveria<n>\npromover o Festival de Gratidão que<n>o\ncentro comercial vai fazer, mas<n>nesse\nritmo, ninguém vai ficar<n>sabendo."
+            "text": "Este mercado de pulgas deveria<n>\npromover o Festival de Gratidão que o<n>\ncentro comercial vai fazer, mas nesse<n>\nritmo, ninguém vai ficar sabendo."
         },
         {
             "name": "Nice Nature",
-            "text": "Ora, ora! Não precisa ficar tão<n>deprimido!\nAfinal, você tem duas<n>clientes bem\nsatisfeitas bem aqui na<n>sua frente, não tem?"
+            "text": "Ora, ora! Não precisa ficar tão<n>deprimido!\nAfinal, você tem duas<n>clientes bem\nsatisfeitas bem aqui na sua<n>frente, não tem?"
         },
         {
             "name": "Kitasan Black",
@@ -49,11 +50,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Sim, e você vai ajudar! Ah, mas<n>primeiro,\nvamos comprar mais pão e<n>geleia."
+            "text": "Sim, e você vai ajudar! Ah, mas primeiro,<n>\nvamos comprar mais pão e geleia."
         },
         {
             "name": "Kitasan Black",
-            "text": "Certo! Agora temos que\npassar a<n>geleia no pão, e..."
+            "text": "Certo! Agora temos que\npassar a geleia<n>no pão, e..."
         },
         {
             "name": "Kitasan Black",
@@ -68,11 +69,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Por qual você quer começar? Que tal<n>\na boa e velha geleia de morango?"
+            "text": "Por qual você quer começar? Que tal\na<n>boa e velha geleia de morango?"
         },
         {
             "name": "Monólogo",
-            "text": "A Kitasan Black me passa uma fatia<n>de\npão generosamente coberta com<n>geleia de\nmorango, então eu aceito e<n>dou uma mordida."
+            "text": "A Kitasan Black me passa uma fatia de<n>\npão generosamente coberta com geleia<n>de\nmorango, então eu aceito e dou uma<n>mordida."
         },
         {
             "name": "Kitasan Black",
@@ -83,26 +84,26 @@
         },
         {
             "name": "Transeunte",
-            "text": "Isso parece muito gostoso...\nEstão<n>vendendo isso em algum\nevento aqui<n>perto ou algo assim?"
+            "text": "Isso parece muito gostoso... Estão<n>vendendo\nisso em algum evento aqui<n>perto ou algo assim?"
         },
         {
             "name": "Kitasan Black",
-            "text": "Nós compramos ali naquele mercado<n>de\npulgas! Eles têm um monte de<n>comidas\ndeliciosas e pechinchas à<n>venda!"
+            "text": "Nós compramos ali naquele mercado de<n>\npulgas! Eles têm um monte de comidas<n>\ndeliciosas e pechinchas à venda!"
         },
         {
             "name": "Transeunte",
-            "text": "Nossa, sério? Eu não fazia ideia de<n>que\nestava tendo um mercado de<n>pulgas.\nTalvez a gente devesse dar<n>uma olhadinha.",
+            "text": "Nossa, sério? Eu não fazia ideia de que<n>\nestava tendo um mercado de pulgas.<n>\nTalvez a gente devesse dar uma<n>olhadinha.",
             "choice_data_list": [
                 "Conseguimos! Fisgamos um grupo de clientes!"
             ]
         },
         {
             "name": "Kitasan Black",
-            "text": "Isso aí! Vamos manter o bom\ntrabalho<n>e tentar outro lugar!"
+            "text": "Isso aí! Vamos manter o bom\ntrabalho e<n>tentar outro lugar!"
         },
         {
             "name": "Kitasan Black",
-            "text": "Hum-hummm! Esse pão com geleia<n>\nde kiwi caiu super bem! Sinto todo\no<n>cansaço saindo do meu corpo!",
+            "text": "Hum-hummm! Esse pão com geleia\nde<n>kiwi caiu super bem! Sinto todo\no<n>cansaço saindo do meu corpo!",
             "choice_data_list": [
                 "O gostinho azedo no final também é ótimo!",
                 "O gostinho azedo no final também é ótimo!"
@@ -114,7 +115,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Ah, pode pegar uma fatia se quiser!<n>Estão\nvendendo logo ali no mercado<n>de pulgas!"
+            "text": "Ah, pode pegar uma fatia se quiser!<n>Estão\nvendendo logo ali no mercado de<n>pulgas!"
         },
         {
             "name": "Monólogo",
@@ -122,30 +123,30 @@
         },
         {
             "name": "Nice Nature",
-            "text": "Nossa, tá vindo muito cliente!\nComo<n>você conseguiu atrair\ntanta gente tão<n>rápido, Kita?"
+            "text": "Nossa, tá vindo muito cliente! Como<n>você\nconseguiu atrair tanta gente tão<n>rápido, Kita?"
         },
         {
             "name": "Kitasan Black",
-            "text": "Hehe, a gente só se divertiu um<n>\npouco! A curiosidade fez o resto.",
+            "text": "Hehe, a gente só se divertiu um\npouco!<n>A curiosidade fez o resto.",
             "choice_data_list": [
                 "Como assim?"
             ]
         },
         {
             "name": "Kitasan Black",
-            "text": "Mesmo quando você está ocupado<n>ou\ncom pressa para algum lugar, se<n>ouve\npessoas se divertindo,<n>naturalmente\nquer ver o que está<n>acontecendo, né?"
+            "text": "Mesmo quando você está ocupado ou<n>\ncom pressa para algum lugar, se ouve<n>\npessoas se divertindo, naturalmente<n>\nquer ver o que está acontecendo, né?"
         },
         {
             "name": "Kitasan Black",
-            "text": "Você acaba se perguntando o que é<n>\ntodo esse barulho e vai dar uma<n>olhada.\nQuando percebe, já virou<n>parte do festival!"
+            "text": "Você acaba se perguntando o que é<n>\ntodo esse barulho e vai dar uma olhada.<n>\nQuando percebe, já virou parte do<n>festival!"
         },
         {
             "name": "Kitasan Black",
-            "text": "As pessoas inevitavelmente se<n>deixam\nlevar pela animação, então<n>tudo o que\ntemos que fazer é<n>continuar nos divertindo\ne manter o<n>clima de festa lá no alto!"
+            "text": "As pessoas inevitavelmente se deixam<n>\nlevar pela animação, então tudo o que<n>\ntemos que fazer é continuar nos<n>divertindo\ne manter o clima de festa lá<n>no alto!"
         },
         {
             "name": "Nice Nature",
-            "text": "Nossa, só assim? Estamos<n>claramente\naprendendo com a mestre<n>aqui.",
+            "text": "Nossa, só assim? Estamos claramente<n>\naprendendo com a mestre aqui.",
             "choice_data_list": [
                 "Então foi por isso que você estava\nagindo com tanta animação lá fora!",
                 "Então foi por isso que você estava\nagindo com tanta animação lá fora!"
@@ -153,7 +154,7 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Sim! Mas é graças às lojas daqui<n>que\neu consegui animar tanto as<n>coisas!"
+            "text": "Sim! Mas é graças às lojas daqui que\neu<n>consegui animar tanto as coisas!"
         },
         {
             "name": "Kitasan Black",
@@ -165,15 +166,15 @@
         },
         {
             "name": "Lojista A",
-            "text": "Mas você tem razão! A atmosfera<n>\nrelaxada e amigável do centro<n>\ncomercial é o nosso ponto principal!"
+            "text": "Mas você tem razão! A atmosfera<n>\nrelaxada e amigável do centro\ncomercial<n>é o nosso ponto principal!"
         },
         {
             "name": "Lojista B",
-            "text": "Assim que os clientes chegam,\no<n>resto é com a gente!"
+            "text": "Assim que os clientes chegam,\no resto é<n>com a gente!"
         },
         {
             "name": "Nice Nature",
-            "text": "Obrigada pela ajuda, vocês\ndois.<n>Tenho a sensação de que\no festival<n>vai ser um sucesso!"
+            "text": "Obrigada pela ajuda, vocês dois. Tenho<n>a\nsensação de que o festival vai ser um<n>sucesso!"
         },
         {
             "name": "Kitasan Black",
@@ -197,11 +198,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Eu, chique?! Hehe, talvez\nisso seja<n>exagero..."
+            "text": "Eu, chique?! Hehe, talvez isso seja<n>exagero..."
         },
         {
             "name": "Nice Nature",
-            "text": "Que isso, você é a nossa capitã super<n>\nestilosa! Pode andar de cabeça<n>erguida!"
+            "text": "Que isso, você é a nossa capitã super<n>\nestilosa! Pode andar de cabeça erguida!"
         },
         {
             "name": "Kitasan Black",
@@ -209,15 +210,15 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "(Pai... será que eu consegui ficar um<n>\npassinho mais perto de ser como<n>você?)"
+            "text": "(Pai... será que eu consegui ficar um<n>\npassinho mais perto de ser como você?)"
         },
         {
             "name": "Kitasan Black",
-            "text": "Foi mesmo! Você sabe bem do\nque<n>está falando, Treinador!"
+            "text": "Foi mesmo! Você sabe bem do\nque está<n>falando, Treinador!"
         },
         {
             "name": "Kitasan Black",
-            "text": "E não é como se a gente não\ntivesse<n>ganhado nada com isso.\nQuero dizer,<n>foi muito divertido!"
+            "text": "E não é como se a gente não tivesse<n>ganhado\nnada com isso. Quero dizer, foi<n>muito divertido!"
         }
     ]
 }

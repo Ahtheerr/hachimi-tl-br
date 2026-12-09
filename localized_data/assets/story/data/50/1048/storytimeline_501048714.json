@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Tosen Jordan",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Se eu fizer uma pausa, vou ficar\npra<n>trás de novo — todo mundo\nvai me<n>deixar comendo poeira.",
+            "text": "Se eu fizer uma pausa, vou ficar pra trás<n>de novo\n— todo mundo vai me deixar<n>comendo poeira.",
             "choice_data_list": [
                 "Não posso deixar você treinar agora.",
                 "Pode prometer que não vai exagerar?"
@@ -21,7 +22,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Tanto faz. Se eu digo que vou, então<n>eu vou!",
+            "text": "Tanto faz. Se eu digo que vou, então eu<n>vou!",
             "choice_data_list": [
                 "Espera!",
                 "Espera!"
@@ -41,18 +42,18 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "...Tá bom. Só preciso descansar, né?<n>Tá bom!",
+            "text": "...Tá bom. Só preciso descansar, né? Tá<n>bom!",
             "choice_data_list": [
                 "Agradeço!"
             ]
         },
         {
             "name": "Tosen Jordan",
-            "text": "Hã? Não sei por que tá me<n>\nagradecendo. Só quero vencer, só<n>isso."
+            "text": "Hã? Não sei por que tá me<n>\nagradecendo. Só quero vencer, só isso."
         },
         {
             "name": "Monólogo",
-            "text": "Tosen Jordan parece frustrada,\nmas<n>tira um tempo para descansar."
+            "text": "Tosen Jordan parece frustrada,\nmas tira<n>um tempo para descansar."
         },
         {
             "name": "Tosen Jordan",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Não é como se eu <i>quisesse</i> me<n>esforçar\ndemais. Eu sei o que<n>acontece se eu..."
+            "text": "Não é como se eu <i>quisesse</i> me esforçar<n>\ndemais. Eu sei o que acontece se eu..."
         },
         {
             "name": "Tosen Jordan",
@@ -72,7 +73,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "Não é como se eu <i>quisesse</i> me<n>esforçar\ndemais. Eu sei o que<n>acontece se fizer isso."
+            "text": "Não é como se eu <i>quisesse</i> me esforçar<n>\ndemais. Eu sei o que acontece se fizer<n>isso."
         },
         {
             "name": "Tosen Jordan",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Tosen Jordan",
-            "text": "E aí, que tal? Se fizermos apenas uns<n>\nexercícios de musculação, você não<n>vai ter\ndo que reclamar. Sou ou não<n>sou um gênio?",
+            "text": "E aí, que tal? Se fizermos apenas uns<n>\nexercícios de musculação, você não vai<n>ter\ndo que reclamar. Sou ou não sou um<n>gênio?",
             "choice_data_list": [
                 "Um plano de musculação saindo do forno!"
             ]

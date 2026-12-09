@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Desde aquele dia, costumo avistar<n>Meisho Doto treinando para sua<n>grande corrida."
+            "text": "Desde aquele dia, costumo avistar<n>Meisho\nDoto treinando para sua grande<n>corrida."
         },
         {
             "name": "Meisho Doto",
@@ -14,11 +15,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Não importa o quão exausta ela<n>pareça, ela continua seguindo em<n>frente, um passo de cada vez."
+            "text": "Não importa o quão exausta ela pareça,<n>ela\ncontinua seguindo em frente, um<n>passo de cada vez."
         },
         {
             "name": "Meisho Doto",
-            "text": "Esta será... a melhor corrida de<n>todaaas!"
+            "text": "Esta será... a melhor corrida de todaaas!"
         },
         {
             "name": "Meisho Doto",
@@ -30,22 +31,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Finalmente, o dia do Encontro Tracen<n>chega! As arquibancadas estão<n>lotadas de corredoras que vieram<n>para participar e de quem veio para<n>vê-las."
+            "text": "Finalmente, o dia do Encontro Tracen<n>chega! As\narquibancadas estão lotadas<n>de corredoras que\nvieram para<n>participar e de quem veio para vê-las."
         },
         {
             "name": "Colega de Turma A",
-            "text": "Você ouviu? Opera O e Doto vão se<n>enfrentar na corrida de 1.800 metros<n>de hoje! Olha este panfleto! 'Doto vs.<n>Opera O — Uma Sinfonia de Beleza!'"
+            "text": "Você ouviu? Opera O e Doto vão se<n>enfrentar na\ncorrida de 1.800 metros de<n>hoje! Olha este panfleto!\n'Doto vs.<n>Opera O — Uma Sinfonia de Beleza!'"
         },
         {
             "name": "Colega de Turma B",
-            "text": "Uma Sinfonia'? Er... Marketing à<n>parte, por que a Doto? Digo... Ela só<n>vai dar mancada, né?",
+            "text": "Uma Sinfonia'? Er... Marketing à parte,<n>por que\na Doto? Digo... Ela só vai dar<n>mancada, né?",
             "choice_data_list": [
                 "(Prove que estão errados, Meisho Doto!)"
             ]
         },
         {
             "name": "T.M. Opera O",
-            "text": "Finalmente, hoje é o dia em que<n>nossa sinfonia ecoará mais alto e<n>mais belamente do que qualquer<n>outra! Que vença a melhor corredora,<n>Doto!"
+            "text": "Finalmente, hoje é o dia em que nossa<n>sinfonia ecoará mais alto e mais<n>\nbelamente do que qualquer outra! Que<n>vença a melhor corredora, Doto!"
         },
         {
             "name": "Meisho Doto",
@@ -53,19 +54,19 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "<i>Inspira... Expira...</i> Certo... Sapatos, ok.<n>Número de inscrição, ok... Náusea<n>paralisante... Nenhuma! Eu consigo!"
+            "text": "<i>Inspira... Expira...</i> Certo... Sapatos, ok.<n>Número de\ninscrição, ok... Náusea<n>paralisante... Nenhuma! Eu consigo!"
         },
         {
             "name": "Narradora",
-            "text": "Todas as corredoras entraram no<n>portão... Quem entre elas será a<n>vencedora dos 1.800 metros de<n>hoje? E... começou!"
+            "text": "Todas as corredoras entraram no<n>portão... Quem entre elas\nserá a<n>vencedora dos 1.800 metros de hoje?<n>E... começou!"
         },
         {
             "name": "Narradora",
-            "text": "As corredoras chegaram à terceira<n>curva. A favorita de hoje, T.M. Opera<n>O, está no meio do pelotão, mas<n>claramente está de olho na liderança!"
+            "text": "As corredoras chegaram à terceira<n>curva. A favorita de hoje, T.M. Opera\nO,<n>está no meio do pelotão, mas<n>claramente está de olho na liderança!"
         },
         {
             "name": "Meisho Doto",
-            "text": "(E-eu sinto a presença da Opera O...<n>Agora é só uma questão de tempo<n>até—)"
+            "text": "(E-eu sinto a presença da Opera O...<n>\nAgora é só uma questão de tempo<n>até—)"
         },
         {
             "name": "Narradora",
@@ -77,7 +78,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "O único final apropriado para a<n>história de hoje é... eu dando mais<n>um passo na estrada para a vitória!"
+            "text": "O único final apropriado para a história<n>de hoje é...\neu dando mais um passo na<n>estrada para a vitória!"
         },
         {
             "name": "T.M. Opera O",
@@ -85,7 +86,7 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "(E-ela está ficando cada vez mais<n>longe! A Opera O é mesmo incrí—)"
+            "text": "(E-ela está ficando cada vez mais longe!<n>A Opera O é mesmo incrí—)"
         },
         {
             "name": "Meisho Doto",
@@ -93,19 +94,19 @@
         },
         {
             "name": "Narradora",
-            "text": "Ora, Meisho Doto perde o equilíbrio!<n>Será que ela tropeçou em si mesma?!"
+            "text": "Ora, Meisho Doto perde o equilíbrio!<n>\nSerá que ela tropeçou em si mesma?!"
         },
         {
             "name": "Meisho Doto",
-            "text": "(Por quê? Por que logo agora?! E-eu<n>sou mesmo uma inútil—)"
+            "text": "(Por quê? Por que logo agora?! E-eu sou<n>mesmo uma inútil—)"
         },
         {
             "name": "Monólogo",
-            "text": "Acho que a persistência é um dos<n>seus pontos fortes."
+            "text": "Acho que a persistência é um dos seus<n>pontos fortes."
         },
         {
             "name": "Monólogo",
-            "text": "Acho que a persistência é um dos<n>seus pontos fortes."
+            "text": "Acho que a persistência é um dos seus<n>pontos fortes."
         },
         {
             "name": "Meisho Doto",
@@ -113,7 +114,7 @@
         },
         {
             "name": "Narradora",
-            "text": "E ela se recupera rapidamente! Agora<n>ela está de olho na Opera O! Faltam<n>duzentos metros... Será que Opera O<n>manterá sua liderança? Ou será que<n>Doto irá ultrapassá-la?!"
+            "text": "E ela se recupera rapidamente! Agora<n>ela está de olho na\nOpera O! Faltam<n>duzentos metros... Será que Opera O<n>\nmanterá sua liderança? Ou será que<n>Doto irá ultrapassá-la?!"
         },
         {
             "name": "Meisho Doto",
@@ -128,7 +129,7 @@
         },
         {
             "name": "Narradora",
-            "text": "T.M. Opera O e Meisho Doto estão<n>lutando pelo primeiro lugar! Nossa<n>vencedora é... T.M. Opera O!"
+            "text": "T.M. Opera O e Meisho Doto estão<n>lutando pelo\nprimeiro lugar! Nossa<n>vencedora é... T.M. Opera O!"
         },
         {
             "name": "Meisho Doto",
@@ -136,15 +137,15 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "(Ainda assim... É bom ver tantos<n>sorrisos... Talvez eu tenha sido uma<n>boa vilã para a Opera O afinal...)"
+            "text": "(Ainda assim... É bom ver tantos<n>sorrisos... Talvez\neu tenha sido uma boa<n>vilã para a Opera O afinal...)"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ahhh, ouçam esses vivas! Sinto os<n>olhares de adoração sobre mim!<n>Excelente! Obrigada, obrigada a<n>todos!"
+            "text": "Ahhh, ouçam esses vivas! Sinto os<n>olhares de adoração\nsobre mim!<n>Excelente! Obrigada, obrigada a todos!"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Entretanto, o papel principal não é<n>nada sem o seu elenco de apoio!<n>Exato, falo da vilã com um espírito<n>indomável, a persistente Meisho<n>Doto!"
+            "text": "Entretanto, o papel principal não é nada<n>sem o\nseu elenco de apoio! Exato, falo<n>da vilã com um\nespírito indomável, a<n>persistente Meisho Doto!"
         },
         {
             "name": "Meisho Doto",
@@ -152,7 +153,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ela enfrentou minha genialidade<n>brilhante e ainda assim conseguiu<n>fazer um show magnífico! Vamos<n>aplaudir Meisho Doto!"
+            "text": "Ela enfrentou minha genialidade<n>brilhante e ainda assim\nconseguiu fazer<n>um show magnífico! Vamos aplaudir<n>Meisho Doto!"
         },
         {
             "name": "Monólogo",
@@ -164,15 +165,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "A persistência que você demonstrou<n>no seu treinamento superou minhas<n>expectativas, exatamente como eu<n>esperava! Você provou mais uma vez<n>que eu estava certa sobre você!"
+            "text": "A persistência que você demonstrou no<n>seu treinamento\nsuperou minhas<n>expectativas, exatamente como eu<n>esperava!\nVocê provou mais uma vez<n>que eu estava certa sobre você!"
         },
         {
             "name": "Meisho Doto",
-            "text": "Hã? Mas não foi só coincidência<n>você ter me escolhido?"
+            "text": "Hã? Mas não foi só coincidência você<n>ter me escolhido?"
         },
         {
             "name": "T.M. Opera O",
-            "text": "Ha ha ha! Do que você está falando?!<n>Em todo caso, estou ansiosa para<n>correr com você de novo, Doto!"
+            "text": "Ha ha ha! Do que você está falando?!<n>Em todo caso,\nestou ansiosa para correr<n>com você de novo, Doto!"
         },
         {
             "name": "Meisho Doto",
@@ -180,19 +181,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "Meisho Doto fica ali, imóvel, enquanto<n>os aplausos estrondosos a envolvem<n>mais uma vez."
+            "text": "Meisho Doto fica ali, imóvel, enquanto<n>os\naplausos estrondosos a envolvem<n>mais uma vez."
         },
         {
             "name": "Colega de Turma A",
-            "text": "Que corrida! Fiquei com tanto medo<n>quando achei que ela ia cair! Boa<n>recuperação, Doto! Você conseguiu!"
+            "text": "Que corrida! Fiquei com tanto medo<n>quando achei que\nela ia cair! Boa<n>recuperação, Doto! Você conseguiu!"
         },
         {
             "name": "Monólogo",
-            "text": "Ninguém está zombando da Meisho<n>Doto agora. Animado, corro para o<n>lado dela."
+            "text": "Ninguém está zombando da Meisho<n>Doto\nagora. Animado, corro para o lado<n>dela."
         },
         {
             "name": "Meisho Doto",
-            "text": "Então você veio assistir à corrida<n>também... Obrigada. E-eu só fico feliz<n>por ter conseguido terminar... Ehehe..."
+            "text": "Então você veio assistir à corrida<n>também... Obrigada.\nE-eu só fico feliz<n>por ter conseguido terminar... Ehehe..."
         },
         {
             "name": "Meisho Doto",
@@ -200,11 +201,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela está claramente minimizando o<n>que conquistou hoje, assim como o<n>quanto se esforçou. Olhando para<n>baixo, vejo todos os curativos em<n>suas pernas."
+            "text": "Ela está claramente minimizando o que<n>conquistou\nhoje, assim como o quanto<n>se esforçou. Olhando\npara baixo, vejo<n>todos os curativos em suas pernas."
         },
         {
             "name": "Monólogo",
-            "text": "Esta corredora caiu inúmeras vezes e<n>chorou lágrimas incontáveis. Mas em<n>todas elas, ela enxugou os olhos e se<n>levantou.",
+            "text": "Esta corredora caiu inúmeras vezes e<n>chorou lágrimas incontáveis.\nMas em<n>todas elas, ela enxugou os olhos e se<n>levantou.",
             "choice_data_list": [
                 "Você é durona.",
                 "Você é durona."
@@ -216,7 +217,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se é mudança que ela quer, eu sei<n>que ela tem o que é preciso para<n>fazer acontecer. Afinal... ela nunca<n>sabe quando desistir.",
+            "text": "Se é mudança que ela quer, eu sei que<n>ela tem o que é preciso\npara fazer<n>acontecer. Afinal... ela nunca sabe<n>quando desistir.",
             "choice_data_list": [
                 "Quero ver até onde essa força te leva.",
                 "Quero ver até onde essa força te leva."
@@ -231,7 +232,7 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "O quê?! V-v-v-você tem certeza de<n>que me q-q-quer?!",
+            "text": "O quê?! V-v-v-você tem certeza de que<n>me q-q-quer?!",
             "choice_data_list": [
                 "Com certeza!",
                 "Com certeza!"
@@ -239,19 +240,19 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "N-na verdade, eu... eu pensei nas<n>suas palavras enquanto estava<n>correndo hoje!"
+            "text": "N-na verdade, eu... eu pensei nas suas<n>\npalavras enquanto estava correndo<n>hoje!"
         },
         {
             "name": "Meisho Doto",
-            "text": "Você me disse que minha<n>persistência é minha força... E isso<n>pareceu me impulsionar para frente.<n>E-então, er…"
+            "text": "Você me disse que minha persistência é<n>minha força... E\nisso pareceu me<n>impulsionar para frente. E-então, er…"
         },
         {
             "name": "Meisho Doto",
-            "text": "Você me disse que minha<n>persistência é minha força... E isso<n>pareceu me impulsionar para frente.<n>E-então, er…"
+            "text": "Você me disse que minha persistência é<n>minha força... E\nisso pareceu me<n>impulsionar para frente. E-então, er…"
         },
         {
             "name": "Meisho Doto",
-            "text": "S-se você estiver ao meu lado, sinto<n>que posso mudar! Então, er, estou<n>ansiosa para trabalhar com você,<n>Treinador!"
+            "text": "S-se você estiver ao meu lado, sinto que<n>posso mudar!\nEntão, er, estou ansiosa<n>para trabalhar com você, Treinador!"
         },
         {
             "name": "Monólogo",
@@ -259,7 +260,7 @@
         },
         {
             "name": "Meisho Doto",
-            "text": "Hyah! E-eu pisei no seu pé?! V-você<n>está bem?! Treinador?!"
+            "text": "Hyah! E-eu pisei no seu pé?! V-você está<n>bem?! Treinador?!"
         }
     ]
 }

@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
-            "text": "Hmm... Talvez eu consiga\nesconder<n>com isso..."
+            "text": "Hmm... Talvez eu consiga esconder com<n>isso..."
         },
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Estou com algumas espinhas na<n>\ntesta, então pensei... que talvez<n>\npudesse escondê-las com a franja.",
+            "text": "Estou com algumas espinhas na\ntesta,<n>então pensei... que talvez\npudesse<n>escondê-las com a franja.",
             "choice_data_list": [
                 "Não se preocupe. Mal dá para perceber."
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo assim, parece que ela\nainda<n>está incomodada com a pele."
+            "text": "Mesmo assim, parece que ela\nainda está<n>incomodada com a pele."
         }
     ]
 }

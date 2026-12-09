@@ -1,31 +1,32 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "I'm dropping by the dance studio to<n>\npick up something I left behind, when<n>\nTamamo Cross comes up to me."
+            "text": "I'm dropping by the dance studio\nto pick<n>up something I left behind,\nwhen<n>Tamamo Cross comes up to me."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hey, I don't suppose ya got some<n>\nfree time? If you do, mind comin'<n>\nover and watchin' us practice?",
+            "text": "Hey, I don't suppose ya got some\nfree<n>time? If you do, mind comin'\nover and<n>watchin' us practice?",
             "choice_data_list": [
                 "Sure. What kind of practice?"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Us four are helpin' put together\nthis<n>mummy-themed haunted\nhouse as<n>part of a local event."
+            "text": "Us four are helpin' put together\nthis<n>mummy-themed haunted\nhouse as part<n>of a local event."
         },
         {
             "name": "Tamamo Cross",
-            "text": "The idea is that the guests and a<n>mummy\nhunter are gonna use toy<n>guns to take\nout the mummies that<n>come at 'em."
+            "text": "The idea is that the guests and a mummy<n>\nhunter are gonna use toy guns to take<n>\nout the mummies that come at 'em."
         },
         {
             "name": "Inari One",
-            "text": "It's totally unscripted, so we're<n>practicin'\nour ad-libbin'! Y'know, like<n>improv."
+            "text": "It's totally unscripted, so we're practicin'<n>\nour ad-libbin'! Y'know, like improv."
         },
         {
             "name": "Super Creek",
-            "text": "Okay, the mummies are up now, so<n>would\nyou mind sharing your<n>impressions\nafter? The theme is<n>\"mopey mummies.\"",
+            "text": "Okay, the mummies are up now, so<n>\nwould you mind sharing your impressions<n>\nafter? The theme is \"mopey mummies.\"",
             "choice_data_list": [
                 "Got it!"
             ]
@@ -36,19 +37,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ughhhrrrrawwwrrrrr...\nThe trEAsUre...<n>iS miiiNe..."
+            "text": "Ughhhrrrrawwwrrrrr... The trEAsUre... iS<n>miiiNe..."
         },
         {
             "name": "Inari One",
-            "text": "Gruhhh... Grrrahhh... tHe feSTivAL<n>hAs\ncOMe! YoU wiLL jOiN thE<n>feStiVaL toOoO!"
+            "text": "Gruhhh... Grrrahhh... tHe feSTivAL hAs<n>\ncOMe! YoU wiLL jOiN thE feStiVaL<n>toOoO!"
         },
         {
             "name": "Super Creek",
-            "text": "I lament... that I couldn't care...\nfor<n>more people... Somebody,\nplease... Let<n>me coddle youuu..."
+            "text": "I lament... that I couldn't care...\nfor more<n>people... Somebody,\nplease... Let me<n>coddle youuu..."
         },
         {
             "name": "Oguri Cap",
-            "text": "And I am mopey because... I'm<n>\nhungry. I haven't eaten... so\nI'm<n>going to come and eat you."
+            "text": "And I am mopey because... I'm hungry. I<n>haven't\neaten... so I'm going to come<n>and eat you."
         },
         {
             "name": "Super Creek",
@@ -56,23 +57,23 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Thanks, Creek! Throw in some rice<n>\nand miso soup as well. Oh, and don't<n>\nforget to make enough for seconds!"
+            "text": "Thanks, Creek! Throw in some rice\nand<n>miso soup as well. Oh, and don't\nforget<n>to make enough for seconds!"
         },
         {
             "name": "Super Creek",
-            "text": "Hehe! I'll make you as many<n>\nservings as you like. ♪ Eat up until<n>\nyou're all full! Oh, I'm so delighted\nto<n>be looking after you, Oguri."
+            "text": "Hehe! I'll make you as many servings as<n>you\nlike. ♪ Eat up until you're all full!<n>Oh, I'm so\ndelighted to be looking after<n>you, Oguri."
         },
         {
             "name": "Oguri Cap",
-            "text": "I get as much of your cooking as I<n>\nwant... It's like I'm in heaven. <i>...Drool.</i>"
+            "text": "I get as much of your cooking as I\nwant...<n>It's like I'm in heaven. <i>...Drool.</i>"
         },
         {
             "name": "Tamamo Cross",
-            "text": "All your reasons for bein' mopey\nare<n>goin' out the window! How\ncome yer<n>all bein' such friendly\nmummies?!<n>Get afta the people already!"
+            "text": "All your reasons for bein' mopey are<n>goin'\nout the window! How come yer all<n>bein' such\nfriendly mummies?! Get afta<n>the people already!"
         },
         {
             "name": "Oguri Cap",
-            "text": "Don't worry, I'm famished.\nI've still<n>got plenty of room!"
+            "text": "Don't worry, I'm famished.\nI've still got<n>plenty of room!"
         },
         {
             "name": "Tamamo Cross",
@@ -80,7 +81,7 @@
         },
         {
             "name": "Inari One",
-            "text": "Cut! Cut! Tama, how's this supposed<n>\nto work when you're breakin'<n>\ncharacter and crackin' jokes?!"
+            "text": "Cut! Cut! Tama, how's this supposed\nto<n>work when you're breakin'\ncharacter and<n>crackin' jokes?!"
         },
         {
             "name": "Tamamo Cross",
@@ -88,7 +89,7 @@
         },
         {
             "name": "Inari One",
-            "text": "Okay, you. How'd we do?\nAnd don't<n>go easy on us!",
+            "text": "Okay, you. How'd we do?\nAnd don't go<n>easy on us!",
             "choice_data_list": [
                 "It was pretty funny!",
                 "It wasn't especially scary..."
@@ -96,11 +97,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "This is a disaster! Haunted houses<n>\naren't supposed to be funny!"
+            "text": "This is a disaster! Haunted houses\naren't<n>supposed to be funny!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "I know I shoulda stayed in\ncharacter,<n>but Oguri and Creek\nwere bein' way<n>too ridiculous!"
+            "text": "I know I shoulda stayed in character, but<n>\nOguri and Creek were bein' way too<n>ridiculous!"
         },
         {
             "name": "Super Creek",
@@ -108,15 +109,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Yeah, well, it comes naturally\nto some<n>folks. Anyways, look,\nwe gotta get<n>serious, stat."
+            "text": "Yeah, well, it comes naturally to some<n>folks.\nAnyways, look, we gotta get<n>serious, stat."
         },
         {
             "name": "Inari One",
-            "text": "We'll have a hunter for the real\nthing,<n>right? Things'll work out so\nlong as<n>the hunter plays it straight."
+            "text": "We'll have a hunter for the real\nthing,<n>right? Things'll work out so\nlong as the<n>hunter plays it straight."
         },
         {
             "name": "Tamamo Cross",
-            "text": "I guess so. Who's playin' the<n>mummy hunter?"
+            "text": "I guess so. Who's playin' the mummy<n>hunter?"
         },
         {
             "name": "Oguri Cap",
@@ -128,23 +129,23 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Why didn't ya say so?! And how<n>come\nyer over here pretendin' to be<n>a mummy?!"
+            "text": "Why didn't ya say so?! And how come<n>yer\nover here pretendin' to be a<n>mummy?!"
         },
         {
             "name": "Oguri Cap",
-            "text": "I thought a mummy hunter should\ntry<n>and understand how the\nmummies<n>feel... Am I wrong?"
+            "text": "I thought a mummy hunter should try<n>and\nunderstand how the mummies feel...<n>Am I wrong?"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Are ya still gonna be able to hunt\n'em<n>if yer empathizin' with 'em?\nGeez.<n>This sure isn't lookin' good."
+            "text": "Are ya still gonna be able to hunt\n'em if<n>yer empathizin' with 'em?\nGeez. This<n>sure isn't lookin' good."
         },
         {
             "name": "Tamamo Cross",
-            "text": "You should go study your own role<n>\nnow. Do some research. Watch a<n>\nmovie about a hunter or somethin'."
+            "text": "You should go study your own role\nnow.<n>Do some research. Watch a\nmovie about<n>a hunter or somethin'."
         },
         {
             "name": "Oguri Cap",
-            "text": "Okay, got it. You're always so\non top<n>of everything, Tama."
+            "text": "Okay, got it. You're always so\non top of<n>everything, Tama."
         },
         {
             "name": "Tamamo Cross",
@@ -152,11 +153,11 @@
         },
         {
             "name": "Super Creek",
-            "text": "Well, why don't we use scary stage<n>effects\nto make it more immersive?<n>They do say that\nsounds and<n>sensations can heighten suspense."
+            "text": "Well, why don't we use scary stage<n>effects to\nmake it more immersive? They<n>do say that\nsounds and sensations can<n>heighten suspense."
         },
         {
             "name": "Super Creek",
-            "text": "Oh! Why don't we make the event<n>\ninto a full-on fright-fest? Let's\nhave a<n>look around the academy\nat night for<n>scary inspiration!"
+            "text": "Oh! Why don't we make the event into a<n>\nfull-on fright-fest? Let's have a look<n>around\nthe academy at night for scary<n>inspiration!"
         },
         {
             "name": "Inari One",
@@ -168,15 +169,15 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Th-the academy sure is scary at<n>night,\nhuh? Let's hurry up and find<n>somethin'\nwe can use for the event.<n>Like, how\nabout the way our<n>footsteps echo?"
+            "text": "Th-the academy sure is scary at night,<n>\nhuh? Let's hurry up and find somethin'<n>\nwe can use for the event. Like, how<n>\nabout the way our footsteps echo?"
         },
         {
             "name": "Super Creek",
-            "text": "Oh, speaking of footsteps, have you<n>\nheard the rumors? They say a red<n>\nlight comes chasing after you if you<n>go\nrunning through the academy at<n>night."
+            "text": "Oh, speaking of footsteps, have you<n>\nheard the rumors? They say a red light<n>\ncomes chasing after you if you go<n>\nrunning through the academy at night."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Why're you talkin' about that <i>now?!</i><n>\nThat's got nothin' to do with the<n>show!"
+            "text": "Why're you talkin' about that <i>now?!</i><n>\nThat's got nothin' to do with the show!"
         },
         {
             "name": "Super Creek",
@@ -192,7 +193,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Oh, a red light. I wonder if it's the\none<n>Creek was talking about?"
+            "text": "Oh, a red light. I wonder if it's\nthe one<n>Creek was talking about?"
         },
         {
             "name": "???",
@@ -204,11 +205,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Th-this is too much! It's gonna upset<n>\nda kids! We gotta tone it down!"
+            "text": "Th-this is too much! It's gonna upset\nda<n>kids! We gotta tone it down!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "The important thing is that people\nof<n>all ages can have fun! Let's\njust go<n>with the comedy version!"
+            "text": "The important thing is that people\nof all<n>ages can have fun! Let's\njust go with the<n>comedy version!"
         }
     ]
 }

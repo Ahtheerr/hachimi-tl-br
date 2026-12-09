@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Gold Ship está machucada,\nentão a<n>levo para a enfermaria."
+            "text": "Gold Ship está machucada,\nentão a levo<n>para a enfermaria."
         },
         {
             "name": "Gold Ship",
@@ -22,21 +23,21 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Iniciando escaneamento secundário...<n>\n<i>Bip.</i> Missão pode ser retomada<n>quando\nquiser. Solicitando novas<n>ordens.",
+            "text": "Iniciando escaneamento secundário...<n>\n<i>Bip.</i> Missão pode ser retomada quando<n>\nquiser. Solicitando novas ordens.",
             "choice_data_list": [
                 "Negado. Reparos devem ser a prioridade."
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "Ah, qual é! Eu tô legal, eu tô te<n>falando!",
+            "text": "Ah, qual é! Eu tô legal, eu tô te falando!",
             "choice_data_list": [
                 "As ordens do comandante são finais!"
             ]
         },
         {
             "name": "Gold Ship",
-            "text": "Agora são ordens oficiais? Droga.<n>Não dá\npra ignorar essas nem se eu<n>quisesse..."
+            "text": "Agora são ordens oficiais? Droga. Não<n>\ndá pra ignorar essas nem se eu<n>quisesse..."
         },
         {
             "name": "Gold Ship",
@@ -44,7 +45,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Gold Ship não fica nada feliz em ter<n>que\nficar de repouso por alguns dias<n>e fica\ndoida assim que se recupera<n>totalmente."
+            "text": "Gold Ship não fica nada feliz em ter que<n>\nficar de repouso por alguns dias e fica<n>\ndoida assim que se recupera totalmente."
         },
         {
             "name": "Gold Ship",
@@ -68,11 +69,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "O autodiagnóstico dela claramente<n>\nnão deu bons resultados, porque ela<n>\nde repente fica estranhamente quieta."
+            "text": "O autodiagnóstico dela claramente\nnão<n>deu bons resultados, porque ela\nde<n>repente fica estranhamente quieta."
         },
         {
             "name": "Gold Ship",
-            "text": "<i>B-b-bip.</i> Sugestão confirmada.<n>\nIniciando sequência de atualização!",
+            "text": "<i>B-b-bip.</i> Sugestão confirmada.\nIniciando<n>sequência de atualização!",
             "choice_data_list": [
                 "Mais forte! Mais forte!"
             ]
@@ -90,11 +91,11 @@
         },
         {
             "name": "Gold Ship",
-            "text": "<i>Bip-bip.</i> Sorvete da lojinha da\nescola<n>é necessário para atualizar\na<n>Golshiroid. Caso contrário, a<n>\natualização será adiada<n>indefinidamente."
+            "text": "<i>Bip-bip.</i> Sorvete da lojinha da\nescola é<n>necessário para atualizar\na Golshiroid.<n>Caso contrário, a\natualização será<n>adiada indefinidamente."
         },
         {
             "name": "Monólogo",
-            "text": "Não tem jeito. Eu aceito a condição<n>\ndela e nós dois refazemos o<n>\ncronograma de treino dela."
+            "text": "Não tem jeito. Eu aceito a condição<n>dela e nós\ndois refazemos o cronograma<n>de treino dela."
         }
     ]
 }

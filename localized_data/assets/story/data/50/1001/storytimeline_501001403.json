@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Special Week vai muito bem no Derby<n>Japonês,\nmas sua batalha está<n>apenas começando."
+            "text": "Special Week vai muito bem no Derby<n>Japonês,\nmas sua batalha está apenas<n>começando."
         },
         {
             "name": "Monólogo",
-            "text": "Ela está na companhia de muitas<n>\nrivais formidáveis, como El\nCondor<n>Pasa e Grass Wonder.",
+            "text": "Ela está na companhia de muitas\nrivais<n>formidáveis, como El\nCondor Pasa e<n>Grass Wonder.",
             "color_text_info_list": [
                 "El Condor Pasa",
                 "Grass Wonder"
@@ -14,7 +15,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Seiun Sky se aproxima de Special<n>Week com\num ar misterioso e a<n>desafia para batalhas\nno Kikuka Sho<n>e no Tenno Sho da Primavera.",
+            "text": "Seiun Sky se aproxima de Special Week<n>com\num ar misterioso e a desafia para<n>batalhas\nno Kikuka Sho e no Tenno Sho<n>da Primavera.",
             "color_text_info_list": [
                 "Seiun Sky",
                 "Kikuka Sho",

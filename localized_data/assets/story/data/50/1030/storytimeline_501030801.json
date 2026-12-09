@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Rice Shower",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Vampiro",
-            "text": "Mwahahaha, vim fazer uma visita. Eu<n>\nsou o Rei das Trevas — um vampiro."
+            "text": "Mwahahaha, vim fazer uma visita. Eu\nsou<n>o Rei das Trevas — um vampiro."
         },
         {
             "name": "Vampiro",
@@ -38,7 +39,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower parece estar sem<n>energia\ndurante o treino. Pergunto o<n>que houve, e\nela me conta sobre um<n>pesadelo que teve."
+            "text": "Rice Shower parece estar sem energia<n>\ndurante o treino. Pergunto o que houve,<n>e\nela me conta sobre um pesadelo que<n>teve."
         },
         {
             "name": "Rice Shower",
@@ -54,15 +55,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Não, não é culpa sua, Rob Roy! Fui eu<n>\nque perguntei... Eu só estava um<n>pouco\ncuriosa por causa do<n>Halloween..."
+            "text": "Não, não é culpa sua, Rob Roy! Fui eu<n>\nque perguntei... Eu só estava um pouco<n>\ncuriosa por causa do Halloween..."
         },
         {
             "name": "Rice Shower",
-            "text": "Foi assustador, mas um sonho é só<n>\num sonho. É só acordar... Estou bem."
+            "text": "Foi assustador, mas um sonho é só\num<n>sonho. É só acordar... Estou bem."
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo assim, ficar sem dormir\nnão<n>vai ajudar no treino dela. Não<n>\npodemos deixar isso continuar...",
+            "text": "Mesmo assim, ficar sem dormir\nnão vai<n>ajudar no treino dela. Não\npodemos<n>deixar isso continuar...",
             "choice_data_list": [
                 "Será que conseguimos um\namuleto de proteção para você?",
                 "Vamos derrotar esse vampiro!",
@@ -71,7 +72,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mesmo assim, ficar sem dormir\nnão<n>vai ajudar no treino dela. Não<n>\npodemos deixar isso continuar...",
+            "text": "Mesmo assim, ficar sem dormir\nnão vai<n>ajudar no treino dela. Não\npodemos<n>deixar isso continuar...",
             "choice_data_list": [
                 "Será que conseguimos um\namuleto de proteção para você?",
                 "Vamos derrotar esse vampiro!",
@@ -88,15 +89,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Tem alguma coisa de\nespecial<n>nessas ferraduras?"
+            "text": "Tem alguma coisa de especial nessas<n>ferraduras?"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Entendi! Dizem que ferraduras<n>podem\nservir como talismãs de<n>proteção!"
+            "text": "Entendi! Dizem que ferraduras podem<n>\nservir como talismãs de proteção!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Li que as fadas que trazem<n>pesadelos\nodeiam ferro... Temos que<n>pendurá-las\nno nosso dormitório<n>imediatamente!",
+            "text": "Li que as fadas que trazem pesadelos<n>\nodeiam ferro... Temos que pendurá-las<n>\nno nosso dormitório imediatamente!",
             "choice_data_list": [
                 "Você precisa de mais? Posso\nconseguir mais se quiser.",
                 "Você precisa de mais? Posso\nconseguir mais se quiser."
@@ -108,11 +109,11 @@
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Hehe. Eu também vou ajudar.\nSerá<n>que devemos pendurar uma\nna<n>entrada do dormitório também?"
+            "text": "Hehe. Eu também vou ajudar. Será\nque<n>devemos pendurar uma na\nentrada do<n>dormitório também?"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Já que estamos falando nisso, ouvi<n>\ndizer que sálvia também pode evitar<n>\npesadelos. Quer ir colher um pouco<n>comigo?"
+            "text": "Já que estamos falando nisso, ouvi dizer<n>\nque sálvia também pode evitar<n>pesadelos.\nQuer ir colher um pouco<n>comigo?"
         },
         {
             "name": "Rice Shower",
@@ -124,11 +125,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Obrigada. Enquanto a Rice tiver vocês<n>dois,\ntenho certeza de que tudo vai<n>dar certo!"
+            "text": "Obrigada. Enquanto a Rice tiver vocês<n>dois,\ntenho certeza de que tudo vai dar<n>certo!"
         },
         {
             "name": "Monólogo",
-            "text": "O sorriso de Rice Shower voltou. Na<n>manhã\nseguinte, ela anuncia que<n>dormiu bem."
+            "text": "O sorriso de Rice Shower voltou. Na<n>manhã\nseguinte, ela anuncia que dormiu<n>bem."
         },
         {
             "name": "Rice Shower",
@@ -136,22 +137,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Digo a ela que, por mais poderoso<n>que seja,\nprovavelmente um vampiro<n>não é páreo\npara uma Umamusume<n>que treina duro."
+            "text": "Digo a ela que, por mais poderoso que<n>seja,\nprovavelmente um vampiro não é<n>páreo\npara uma Umamusume que treina<n>duro."
         },
         {
             "name": "Rice Shower",
             "text": "R-realmente? Se você diz,\nentão deve<n>ser verdade...",
             "choice_data_list": [
-                "Tudo bem. Então eu vou\ninterpretar o vampiro.",
-                "Tudo bem. Então eu vou\ninterpretar o vampiro."
+                "Tudo bem. Então eu vou interpretar o vampiro.",
+                "Tudo bem. Então eu vou interpretar o vampiro."
             ]
         },
         {
             "name": "Rice Shower",
             "text": "R-realmente? Se você diz,\nentão deve<n>ser verdade...",
             "choice_data_list": [
-                "Tudo bem. Então eu vou\ninterpretar o vampiro.",
-                "Tudo bem. Então eu vou\ninterpretar o vampiro."
+                "Tudo bem. Então eu vou interpretar o vampiro.",
+                "Tudo bem. Então eu vou interpretar o vampiro."
             ]
         },
         {
@@ -167,11 +168,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower dispara para longe\nnum<n>piscar de olhos. Ela pode estar<n>\ngritando, mas não consigo deixar\nde<n>notar como sua largada é forte!"
+            "text": "Rice Shower dispara para longe num<n>piscar de\nolhos. Ela pode estar gritando,<n>mas não consigo\ndeixar de notar como<n>sua largada é forte!"
         },
         {
             "name": "Zenno Rob Roy",
-            "text": "Isso aí, Rice! Se você conseguir<n>\nimaginar isso enquanto estiver<n>\nsonhando, tenho certeza de que esse<n>\npesadelo não vai mais incomodá-la!"
+            "text": "Isso aí, Rice! Se você conseguir imaginar<n>isso\nenquanto estiver sonhando, tenho<n>certeza de\nque esse pesadelo não vai<n>mais incomodá-la!"
         },
         {
             "name": "Rice Shower",
@@ -198,15 +199,15 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Se o vampiro for alguém como você,<n>eu não\nquero derrotá-lo... Prefiro ser<n>amiga dele."
+            "text": "Se o vampiro for alguém como você, eu<n>não\nquero derrotá-lo... Prefiro ser amiga<n>dele."
         },
         {
             "name": "Rice Shower",
-            "text": "Se o vampiro for alguém como você,<n>eu não\nquero derrotá-lo... Prefiro ser<n>amiga dele."
+            "text": "Se o vampiro for alguém como você, eu<n>não\nquero derrotá-lo... Prefiro ser amiga<n>dele."
         },
         {
             "name": "Rice Shower",
-            "text": "Então... hmmm... da próxima vez que<n>\nele aparecer no meu sonho, vou fazer<n>o\nmeu melhor para me tornar amiga<n>dele!"
+            "text": "Então... hmmm... da próxima vez que\nele<n>aparecer no meu sonho, vou fazer o\nmeu<n>melhor para me tornar amiga dele!"
         },
         {
             "name": "Monólogo",

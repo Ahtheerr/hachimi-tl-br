@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Espectadores",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Fã A",
-            "text": "I-Isso é sério?! Eu jurava\nque a Spe<n>ia ficar em primeiro!"
+            "text": "I-Isso é sério?! Eu jurava que\na Spe ia<n>ficar em primeiro!"
         },
         {
             "name": "Fã B",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Isso! É isso aí—eu queria\nsentir isso<n>faz tanto tempo!"
+            "text": "Isso! É isso aí—eu queria\nsentir isso faz<n>tanto tempo!"
         },
         {
             "name": "Seiun Sky",
@@ -30,7 +31,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Suponho que seja isso que acontece<n>\nquando nos enfrentamos com unhas<n>\ne dentes... Não me arrependo de<n>nada."
+            "text": "Suponho que seja isso que acontece<n>\nquando nos enfrentamos com unhas e<n>\ndentes... Não me arrependo de nada."
         },
         {
             "name": "Special Week",
@@ -50,7 +51,7 @@
         },
         {
             "name": "Special Week",
-            "text": "Já decidiu qual vai ser\na sua próxima<n>corrida?"
+            "text": "Já decidiu qual vai ser a sua próxima<n>corrida?"
         },
         {
             "name": "Special Week",
@@ -62,7 +63,7 @@
         },
         {
             "name": "Special Week",
-            "text": "A Grass vai estar lá. E eu adoraria<n>\ncorrer contra você de novo!"
+            "text": "A Grass vai estar lá. E eu adoraria\ncorrer<n>contra você de novo!"
         },
         {
             "name": "Special Week",
@@ -70,7 +71,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Opa, já tá pedindo revanche?\nNão vai<n>me deixar curtir a\nvitória nem um<n>pouquinho, né?"
+            "text": "Opa, já tá pedindo revanche? Não vai<n>me\ndeixar curtir a vitória nem um<n>pouquinho, né?"
         },
         {
             "name": "Seiun Sky",
@@ -78,7 +79,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Pelo visto, eu não tenho escolha a<n>não ser\naceitar. Bem, eu já tava<n>doida pra bolar\numa estratégia ainda<n>melhor mesmo. ♪"
+            "text": "Pelo visto, eu não tenho escolha a não<n>ser\naceitar. Bem, eu já tava doida pra<n>bolar\numa estratégia ainda melhor<n>mesmo. ♪"
         },
         {
             "name": "Special Week",
@@ -98,11 +99,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Estou trilhando meu próprio caminho<n>e vou\nofuscá-la com meu brilho de<n>primeira classe."
+            "text": "Estou trilhando meu próprio caminho e<n>vou\nofuscá-la com meu brilho de<n>primeira classe."
         },
         {
             "name": "King Halo",
-            "text": "Então, aproveite o seu breve<n>\nmomento nos holofotes! Ohoho!"
+            "text": "Então, aproveite o seu breve\nmomento<n>nos holofotes! Ohoho!"
         },
         {
             "name": "Seiun Sky",
@@ -126,7 +127,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Aí está você! Escuta, tem\numa coisa<n>que eu preciso—"
+            "text": "Aí está você! Escuta, tem\numa coisa que<n>eu preciso—"
         },
         {
             "name": "Seiun Sky",
@@ -152,32 +153,32 @@
         },
         {
             "name": "Médico",
-            "text": "Ah, não é uma lesão tão grave. Não<n>\nvai ter impacto no treinamento dela."
+            "text": "Ah, não é uma lesão tão grave. Não\nvai<n>ter impacto no treinamento dela."
         },
         {
             "name": "Médico",
-            "text": "Ela vai poder correr de novo em<n>\nbreve, mas... para garantir uma<n>\nrecuperação total, acho melhor fazer<n>\numa pausa nas corridas por<n>enquanto."
+            "text": "Ela vai poder correr de novo em\nbreve,<n>mas... para garantir uma\nrecuperação<n>total, acho melhor fazer\numa pausa nas<n>corridas por enquanto."
         },
         {
             "name": "Médico",
-            "text": "Coma alimentos bem nutritivos,<n>\ndescanse e deixe o corpo curar.<n>Como\num profissional médico,<n>acredito\nque essa seja a sua melhor<n>opção."
+            "text": "Coma alimentos bem nutritivos,<n>\ndescanse e deixe o corpo curar. Como<n>\num profissional médico, acredito\nque<n>essa seja a sua melhor opção."
         },
         {
-            "text": "A Sky fica em total silêncio depois<n>\nque o médico sai. Como seu<n>\ntreinador, tomo a decisão final...",
+            "text": "A Sky fica em total silêncio depois que o<n>médico\nsai. Como seu treinador, tomo a<n>decisão final...",
             "choice_data_list": [
                 "Acho que esta é a hora\nperfeita para dar uma pausa."
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "O que significa que eu não vou\ncorrer<n>na Arima Kinen deste ano...",
+            "text": "O que significa que eu não vou\ncorrer na<n>Arima Kinen deste ano...",
             "choice_data_list": [
                 "É.",
                 "É."
             ]
         },
         {
-            "text": "A carreira de corredora dela não<n>acabou.\nEla só precisa de um tempo<n>para se\nrecuperar e depois<n>voltaremos com tudo.",
+            "text": "A carreira de corredora dela não<n>acabou.\nEla só precisa de um tempo<n>para se\nrecuperar e depois voltaremos<n>com tudo.",
             "choice_data_list": [
                 "Você vai poder enfrentar suas\nrivais em outra oportunidade."
             ]
@@ -187,7 +188,7 @@
             "text": "..."
         },
         {
-            "text": "Ela tem a cabeça no lugar.\nTenho<n>certeza que vai entender..."
+            "text": "Ela tem a cabeça no lugar. Tenho<n>\ncerteza que vai entender..."
         },
         {
             "name": "Seiun Sky",
@@ -198,7 +199,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu disse não! Se eu for\ncorrer, tem<n>que ser agora!"
+            "text": "Eu disse não! Se eu for correr, tem que<n>ser agora!"
         },
         {
             "name": "Seiun Sky",
@@ -206,18 +207,18 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu <i>tenho</i> que estar lá, para deixar<n>tudo mais\nemocionante. Ficar de fora<n>não é uma opção!",
+            "text": "Eu <i>tenho</i> que estar lá, para deixar tudo<n>mais\nemocionante. Ficar de fora não é<n>uma opção!",
             "choice_data_list": [
                 "Sky..."
             ]
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu posso ganhar. Quero dizer, eu<n>\nfinalmente cheguei tão longe! As<n>coisas só\nestavam começando a ficar<n>interessantes!"
+            "text": "Eu posso ganhar. Quero dizer, eu<n>\nfinalmente cheguei tão longe! As coisas<n>só\nestavam começando a ficar<n>interessantes!"
         },
         {
             "name": "Seiun Sky",
-            "text": "E quanto às outras, tipo a Spe e a<n>\nGrass? Elas superaram todos os<n>\ntipos de limites para melhorarem!"
+            "text": "E quanto às outras, tipo a Spe e\na<n>Grass? Elas superaram todos os\ntipos de<n>limites para melhorarem!"
         },
         {
             "name": "Seiun Sky",
@@ -242,7 +243,7 @@
             ]
         },
         {
-            "text": "Eu explico que teremos que encurtar<n>\no tempo de treino, mas aumentar a<n>\nintensidade, deixando o tempo<n>restante\npara alongamentos e outras<n>medidas\npara promover sua<n>recuperação."
+            "text": "Eu explico que teremos que encurtar o<n>tempo de\ntreino, mas aumentar a<n>intensidade, deixando\no tempo restante<n>para alongamentos e outras\nmedidas<n>para promover sua recuperação."
         },
         {
             "name": "Seiun Sky",
@@ -250,7 +251,7 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Eu consigo. Se você mandar eu pular,<n>\neu pulo. E não vou matar treino<n>também."
+            "text": "Eu consigo. Se você mandar eu pular, eu<n>\npulo. E não vou matar treino também."
         },
         {
             "name": "Seiun Sky",

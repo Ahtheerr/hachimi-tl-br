@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen está treinando para<n>a cada\nvez mais próxima Tenno Sho<n>de Primavera."
+            "text": "Mejiro McQueen está treinando para a<n>cada\nvez mais próxima Tenno Sho de<n>Primavera."
         },
         {
             "name": "Monólogo",
@@ -21,7 +22,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Não há de quê... Este chocolate é<n>\nmuito popular, sabia? A lista de<n>espera\npelos pedidos é de seis<n>meses."
+            "text": "Não há de quê... Este chocolate é\nmuito<n>popular, sabia? A lista de\nespera pelos<n>pedidos é de seis meses."
         },
         {
             "name": "Mejiro McQueen",
@@ -29,7 +30,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Por algum motivo, não há entusiasmo<n>na voz\nde Mejiro McQueen. O que<n>será que aconteceu?"
+            "text": "Por algum motivo, não há entusiasmo na<n>voz de\nMejiro McQueen. O que será que<n>aconteceu?"
         },
         {
             "name": "Monólogo",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Naturalmente, ela está tentando<n>\ngarantir que esteja em sua melhor<n>\nforma para a próxima corrida.",
+            "text": "Naturalmente, ela está tentando<n>\ngarantir que esteja em sua melhor\nforma<n>para a próxima corrida.",
             "choice_data_list": [
                 "Desculpe..."
             ]
@@ -79,7 +80,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Naturalmente, ela está tentando<n>\ngarantir que esteja em sua melhor<n>\nforma para a próxima corrida.",
+            "text": "Naturalmente, ela está tentando<n>\ngarantir que esteja em sua melhor\nforma<n>para a próxima corrida.",
             "choice_data_list": [
                 "Se comer apenas um pedaço\npor dia, não deve ter problema.",
                 "Se comer apenas um pedaço\npor dia, não deve ter problema."
@@ -87,11 +88,11 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Acha mesmo? Bem, se for só\num<n>pedaço, então certamente..."
+            "text": "Acha mesmo? Bem, se for só\num pedaço,<n>então certamente..."
         },
         {
             "name": "Mejiro McQueen",
-            "text": "...Espere um instante! Por que\nestá<n>me mimando assim?!",
+            "text": "...Espere um instante! Por\nque está me<n>mimando assim?!",
             "choice_data_list": [
                 "Porque tenho a impressão\nde que você adora doces."
             ]
@@ -118,7 +119,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Falando sério, já ouvi coisas<n>\nmaravilhosas sobre este chocolate.<n>Mal\nposso esperar para<n>experimentá-lo! ♪"
+            "text": "Falando sério, já ouvi coisas<n>maravilhosas\nsobre este chocolate. Mal<n>posso\nesperar para experimentá-lo! ♪"
         }
     ]
 }

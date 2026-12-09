@@ -1,11 +1,12 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Satono Diamond",
             "text": "<i>Arf, arf...</i> Terminei... o exercício\nde<n>corrida... em ritmo constante...",
             "choice_data_list": [
-                "Ótimo trabalho! Vá em frente e\ntire um minuto para respirar.",
-                "Ótimo trabalho! Vá em frente e\ntire um minuto para respirar."
+                "Ótimo trabalho! Vá em frente\ne tire um minuto para respirar.",
+                "Ótimo trabalho! Vá em frente\ne tire um minuto para respirar."
             ]
         },
         {
@@ -14,11 +15,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Hoje marca a metade do<n>acampamento de verão.\nNotei que os<n>movimentos de Satono Diamond\nse<n>tornaram consideravelmente mais<n>lentos."
+            "text": "Hoje marca a metade do acampamento<n>\nde verão. Notei que os movimentos\nde<n>Satono Diamond se tornaram<n>\nconsideravelmente mais lentos."
         },
         {
             "name": "Monólogo",
-            "text": "Treinar sob o sol escaldante esgota<n>\nmuito o vigor. Todos esses dias<n>\nconsecutivos de trabalho duro\ndevem<n>estar cobrando seu preço."
+            "text": "Treinar sob o sol escaldante esgota<n>muito\no vigor. Todos esses dias<n>consecutivos de\ntrabalho duro devem<n>estar cobrando seu preço."
         },
         {
             "name": "???",
@@ -30,11 +31,11 @@
         },
         {
             "name": "Kitasan Black",
-            "text": "Beleza, hora de dobrar a carga\ne<n>partir pra mais uma série!"
+            "text": "Beleza, hora de dobrar a carga\ne partir<n>pra mais uma série!"
         },
         {
             "name": "Satono Diamond",
-            "text": "...Gostaria de começar o nosso<n>\npróximo exercício, por favor!",
+            "text": "...Gostaria de começar o nosso\npróximo<n>exercício, por favor!",
             "choice_data_list": [
                 "Você deveria descansar um pouco mais."
             ]
@@ -52,27 +53,27 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "M-mas ainda não concluímos\ntudo o<n>que estava programado..."
+            "text": "M-mas ainda não concluímos\ntudo o que<n>estava programado..."
         },
         {
             "name": "Monólogo",
-            "text": "Para neutralizar o seu apelo em<n>\ncontinuar, explico que ela não verá<n>\nnenhuma melhora significativa se<n>correr\nenquanto estiver fadigada. Na<n>verdade,\nos seus tempos de volta<n>têm piorado."
+            "text": "Para neutralizar o seu apelo em<n>\ncontinuar, explico que ela não verá<n>\nnenhuma melhora significativa se correr<n>\nenquanto estiver fadigada. Na verdade,<n>\nos seus tempos de volta têm piorado."
         },
         {
             "name": "Satono Diamond",
-            "text": "Se eu parar toda vez que chegar ao<n>meu\nlimite, nunca chegarei ao topo!<n>Devo me\nesforçar mais para ganhar<n>a força de\nque preciso para quebrar a<n>maldição!"
+            "text": "Se eu parar toda vez que chegar ao meu<n>\nlimite, nunca chegarei ao topo! Devo\nme<n>esforçar mais para ganhar a força de<n>\nque preciso para quebrar a maldição!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Além disso, a Kita também está<n>trabalhando\nduro! Não posso deixar<n>ela me vencer!"
+            "text": "Além disso, a Kita também está<n>trabalhando\nduro! Não posso deixar ela<n>me vencer!"
         },
         {
             "name": "Monólogo",
-            "text": "Seu olhar suplicante recai sobre<n>Kitasan\nBlack, que está encharcada<n>de suor\nenquanto começa sua<n>próxima série\nde treinamento a uma<n>certa distância."
+            "text": "Seu olhar suplicante recai sobre Kitasan<n>\nBlack, que está encharcada de suor<n>\nenquanto começa sua próxima série\nde<n>treinamento a uma certa distância."
         },
         {
             "name": "Monólogo",
-            "text": "Kitasan Black treina quebrando os<n>seus\nlimites apenas com espírito e<n>garra,\num método que tenho certeza<n>que não\ncombinaria com a Satono<n>Diamond."
+            "text": "Kitasan Black treina quebrando os seus<n>\nlimites apenas com espírito e garra,\num<n>método que tenho certeza que não<n>\ncombinaria com a Satono Diamond."
         },
         {
             "name": "Satono Diamond",
@@ -80,15 +81,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "É uma compilação dos meus dados<n>de\ntreinamento e gravações de<n>corrida que\nos meus instrutores<n>anteriores reuniram."
+            "text": "É uma compilação dos meus dados de<n>\ntreinamento e gravações de corrida que<n>\nos meus instrutores anteriores reuniram."
         },
         {
             "name": "Satono Diamond",
-            "text": "A família Satono sempre fez uso de<n>\ntecnologia de ponta no treinamento,<n>\nentão os dados devem ser<n>confiáveis."
+            "text": "A família Satono sempre fez uso de<n>\ntecnologia de ponta no treinamento,<n>\nentão os dados devem ser confiáveis."
         },
         {
             "name": "Monólogo",
-            "text": "Percebo que ela deve ter treinado em<n>\nambientes controlados por toda a<n>vida. Ela\ndeve estar se cansando tão<n>rápido porque\nnão está acostumada a<n>se exercitar no calor.",
+            "text": "Percebo que ela deve ter treinado em<n>\nambientes controlados por toda a vida.<n>Ela\ndeve estar se cansando tão rápido<n>porque\nnão está acostumada a se<n>exercitar no calor.",
             "choice_data_list": [
                 "Obrigado. Mas, por enquanto,\nvamos parar para o almoço."
             ]
@@ -99,7 +100,7 @@
         },
         {
             "name": "???",
-            "text": "Ei, ei, eiii! Satono e treinador da<n>Satono!",
+            "text": "Ei, ei, eiii! Satono e treinador da Satono!",
             "color_text_info_list": [
                 "Satono"
             ]
@@ -121,15 +122,15 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Vá devagar, Turbo. Você a está<n>\ndeixando confusa. Permita-me<n>explicar."
+            "text": "Vá devagar, Turbo. Você a está<n>\ndeixando confusa. Permita-me explicar."
         },
         {
             "name": "Monólogo",
-            "text": "Vendo a minha confusão, Satono<n>Diamond\nexplica que este grupo<n>havia organizado uma\nfesta de<n>boas-vindas para novas alunas."
+            "text": "Vendo a minha confusão, Satono<n>Diamond\nexplica que este grupo havia<n>organizado\numa festa de boas-vindas<n>para novas alunas."
         },
         {
             "name": "Monólogo",
-            "text": "Twin Turbo, Matikanetannhauser e<n>\nDaitaku Helios estão entre os rostos<n>que\nse juntam a Ikuno Dictus e nos<n>cercam.",
+            "text": "Twin Turbo, Matikanetannhauser e<n>\nDaitaku Helios estão entre os rostos que<n>\nse juntam a Ikuno Dictus e nos cercam.",
             "color_text_info_list": [
                 "Twin Turbo",
                 "Matikanetannhauser",
@@ -139,11 +140,11 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Gostaria de se juntar a nós\npara um<n>treinamento em grupo?"
+            "text": "Gostaria de se juntar a nós para\num<n>treinamento em grupo?"
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Um benefício do acampamento de<n>verão é que\nele nos permite treinar<n>em grandes grupos.\nPor que não<n>aproveitar tal oportunidade?"
+            "text": "Um benefício do acampamento de verão<n>é que\nele nos permite treinar em<n>grandes grupos.\nPor que não aproveitar<n>tal oportunidade?"
         },
         {
             "name": "Satono Diamond",
@@ -158,19 +159,19 @@
         },
         {
             "name": "Twin Turbo",
-            "text": "Não é justo que só a Teio seja\nsuper<n>legal! Eu também quero ser\numa<n>aluna mais velha super legal!"
+            "text": "Não é justo que só a Teio seja\nsuper<n>legal! Eu também quero ser\numa aluna<n>mais velha super legal!"
         },
         {
             "name": "Mejiro Palmer",
-            "text": "De qualquer forma, seria irado\nse<n>você treinasse com a gente."
+            "text": "De qualquer forma, seria irado\nse você<n>treinasse com a gente."
         },
         {
             "name": "Twin Turbo",
-            "text": "Você vai topar, né? Qual é,\nvocê tem<n>que topar! Por\nfavorzinhooo, por<n>favor, por favor?"
+            "text": "Você vai topar, né? Qual é, você tem<n>que\ntopar! Por favorzinhooo, por favor,<n>por favor?"
         },
         {
             "name": "Nice Nature",
-            "text": "Adoraríamos ter você se\nnão for<n>contra a ideia."
+            "text": "Adoraríamos ter você se não for contra<n>a ideia."
         },
         {
             "name": "Satono Diamond",
@@ -182,15 +183,15 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Estamos decidindo entre dois<n>\nexercícios diferentes no momento."
+            "text": "Estamos decidindo entre dois\nexercícios<n>diferentes no momento."
         },
         {
             "name": "Monólogo",
-            "text": "Ikuno Dictus analisa seus planos, os<n>quais\ncontêm exercícios razoáveis<n>para ganho de\nforça que não<n>causarão esforço excessivo."
+            "text": "Ikuno Dictus analisa seus planos, os<n>quais\ncontêm exercícios razoáveis para<n>ganho de\nforça que não causarão<n>esforço excessivo."
         },
         {
             "name": "Monólogo",
-            "text": "Não só isso, eles também parecem<n>\ndivertidos e devem ajudar a melhorar<n>\no humor de Satono Diamond.",
+            "text": "Não só isso, eles também parecem<n>\ndivertidos e devem ajudar a melhorar\no<n>humor de Satono Diamond.",
             "choice_data_list": [
                 "Adoraríamos nos juntar a vocês."
             ]
@@ -201,7 +202,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Hehehe! Conto com você então,<n>Turbo! ♪"
+            "text": "Hehehe! Conto com você então, Turbo!<n>♪"
         },
         {
             "name": "Matikanetannhauser",
@@ -225,7 +226,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Penso no tipo de treinamento que<n>\nmelhor se adequaria à Satono<n>Diamond\nagora e decido que elas<n>deveriam...",
+            "text": "Penso no tipo de treinamento que<n>\nmelhor se adequaria à Satono Diamond<n>\nagora e decido que elas deveriam...",
             "choice_data_list": [
                 "Construir um túnel de areia.",
                 "Jogar vôlei suspenso usando balões de papel."
@@ -233,15 +234,15 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Então, construiremos um túnel de<n>areia.\nRecebemos permissão para<n>usar a área perto\ndas cabanas de<n>praia, então vamos para lá."
+            "text": "Então, construiremos um túnel de areia.<n>\nRecebemos permissão para usar a área<n>perto\ndas cabanas de praia, então<n>vamos para lá."
         },
         {
             "name": "Satono Diamond",
-            "text": "Um... Eu tenho uma pergunta.<n>\nConstruir um túnel de areia\nrealmente<n>conta como treinamento?"
+            "text": "Um... Eu tenho uma pergunta. Construir<n>um túnel\nde areia realmente conta como<n>treinamento?"
         },
         {
             "name": "Nice Nature",
-            "text": "Com certeza! Afinal de contas, nós<n>\nvamos fazer um túnel largo o<n>suficiente\npara podermos passar por<n>ele."
+            "text": "Com certeza! Afinal de contas, nós<n>\nvamos fazer um túnel largo o suficiente<n>\npara podermos passar por ele."
         },
         {
             "name": "Nice Nature",
@@ -249,7 +250,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Entendo... Isso parece\nser um treino e<n>tanto!"
+            "text": "Entendo... Isso parece ser um treino e<n>tanto!"
         },
         {
             "name": "Satono Diamond",
@@ -257,11 +258,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Parece bom pra mim!\nCuidado pra<n>não cair dentro!"
+            "text": "Parece bom pra mim!\nCuidado pra não<n>cair dentro!"
         },
         {
             "name": "Ikuno Dictus",
-            "text": "O mesmo vale para você,<n>\nTannhauser. Tome cuidado.",
+            "text": "O mesmo vale para você,\nTannhauser.<n>Tome cuidado.",
             "color_text_info_list": [
                 "Tannhauser"
             ]
@@ -272,11 +273,11 @@
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Vamo ver... Agora, a gente tem que<n>construir\na fundação. Vamos ter que<n>jogar um montão de\nágua na areia e<n>depois pisar pra compactar."
+            "text": "Vamo ver... Agora, a gente tem que<n>construir\na fundação. Vamos ter que<n>jogar um montão\nde água na areia e<n>depois pisar pra compactar."
         },
         {
             "name": "Matikanetannhauser",
-            "text": "Aí a gente tem que empilhar a\nareia<n>até a altura do túnel, pisar pra<n>\ncompactar, empilhar mais um pouco,<n>\nenxaguar e repetir o processo! ♪"
+            "text": "Aí a gente tem que empilhar a areia até<n>a altura\ndo túnel, pisar pra compactar,<n>empilhar mais\num pouco, enxaguar e<n>repetir o processo! ♪"
         },
         {
             "name": "Todos",
@@ -296,7 +297,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Foi muito trabalho braçal o que<n>fizemos.\nTudo aquilo de cavar, correr<n>de um\nlado para o outro para buscar<n>água do\nmar, e pisar para comprimir a<n>areia..."
+            "text": "Foi muito trabalho braçal o que fizemos.<n>\nTudo aquilo de cavar, correr de um\nlado<n>para o outro para buscar água do\nmar, e<n>pisar para comprimir a areia..."
         },
         {
             "name": "Satono Diamond",
@@ -304,7 +305,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Construir um túnel de areia se<n>mostrou\neficaz em melhorar tanto a<n>força\nquanto o humor de Satono<n>Diamond."
+            "text": "Construir um túnel de areia se mostrou<n>\neficaz em melhorar tanto a força\nquanto<n>o humor de Satono Diamond."
         },
         {
             "name": "Twin Turbo",
@@ -320,7 +321,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A existência do túnel de areia é fugaz<n>\ne desaparece como uma miragem,<n>\ndeixando a todos nós uma lembrança<n>\nagridoce do treinamento em grupo."
+            "text": "A existência do túnel de areia é fugaz\ne<n>desaparece como uma miragem,<n>\ndeixando a todos nós uma lembrança<n>\nagridoce do treinamento em grupo."
         },
         {
             "name": "Satono Diamond",
@@ -328,11 +329,11 @@
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Sim. Usaremos um balão de papel\nem<n>vez de uma bola. Você entenderá<n>\nassim que começarmos a jogar."
+            "text": "Sim. Usaremos um balão de papel\nem<n>vez de uma bola. Você entenderá\nassim<n>que começarmos a jogar."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Vamos começar o nosso primeiro<n>jogo!\nÉ Palmer e Helios contra Satono<n>e Turbo!",
+            "text": "Vamos começar o nosso primeiro jogo! É<n>\nPalmer e Helios contra Satono e Turbo!",
             "color_text_info_list": [
                 "Palmer",
                 "Helios"
@@ -356,15 +357,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "O balão de papel voa alto, permanece<n>\nflutuando sem peso no ar e... não<n>\nmostra nenhum sinal de descer."
+            "text": "O balão de papel voa alto, permanece<n>\nflutuando sem peso no ar e... não\nmostra<n>nenhum sinal de descer."
         },
         {
             "name": "Twin Turbo",
-            "text": "Beleeeza! Vem pra Turbo! Eu tô<n>\npronta! Eu tô muito, muito, muito<n>\npronta! ...Uuugh, desce logo!"
+            "text": "Beleeeza! Vem pra Turbo! Eu tô\npronta!<n>Eu tô muito, muito, muito\npronta!<n>...Uuugh, desce logo!"
         },
         {
             "name": "Satono Diamond",
-            "text": "Ele deve cair por aqui—oh não! O<n>vento\nmudou de direção! Não vou<n>conseguir!"
+            "text": "Ele deve cair por aqui—oh não! O vento<n>\nmudou de direção! Não vou conseguir!"
         },
         {
             "name": "Satono Diamond",
@@ -376,39 +377,39 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Vôlei suspenso... Então é daí que\nvem<n>o nome. Um balão de papel é\nmuito<n>mais leve que uma bola de\npraia,<n>então fica mais tempo no ar."
+            "text": "Vôlei suspenso... Então é daí que vem o<n>nome.\nUm balão de papel é muito mais<n>leve que uma\nbola de praia, então fica<n>mais tempo no ar."
         },
         {
             "name": "Satono Diamond",
-            "text": "E se você não bater no balão com<n>\nforça o suficiente, ele não chegará\nao<n>outro lado, então você precisa\nestar<n>sempre pronta e preparada."
+            "text": "E se você não bater no balão com força<n>o\nsuficiente, ele não chegará ao outro<n>lado, então\nvocê precisa estar sempre<n>pronta e preparada."
         },
         {
             "name": "Mejiro Palmer",
-            "text": "Isso mesmo. Você tem que\nesperar<n>pacientemente até a hora\ncerta e<n>calcular bem quanta força\nvai precisar<n>pra acertar o balão."
+            "text": "Isso mesmo. Você tem que esperar<n>\npacientemente até a hora certa e<n>calcular bem\nquanta força vai precisar<n>pra acertar o balão."
         },
         {
             "name": "Daitaku Helios",
-            "text": "O vento faz ele voar pra todo lado<n>\ntambém! Ele tá, tipo, literalmente<n>dando\no maior trabalho pra gente.<n>Kkk! ☆"
+            "text": "O vento faz ele voar pra todo lado<n>\ntambém! Ele tá, tipo, literalmente<n>dando\no maior trabalho pra gente. Kkk!<n>☆"
         },
         {
             "name": "Satono Diamond",
-            "text": "Ter que esperar pelo momento certo...<n>É\nexatamente como temos que<n>observar\no momento certo para<n>começar a\narrancar com tudo durante<n>uma corrida."
+            "text": "Ter que esperar pelo momento certo...\nÉ<n>exatamente como temos que observar\no<n>momento certo para começar a\narrancar<n>com tudo durante uma corrida."
         },
         {
             "name": "Satono Diamond",
-            "text": "Você precisa de moderação para<n>resistir\nà influência daqueles ao seu<n>redor e\nesperar o momento certo para<n><i>você</i>.\nEste é um treinamento muito<n>bom!"
+            "text": "Você precisa de moderação para resistir<n>\nà influência daqueles ao seu redor e<n>\nesperar o momento certo para <i>você</i>.<n>\nEste é um treinamento muito bom!"
         },
         {
             "name": "Monólogo",
-            "text": "Aprender a ler calmamente o vento e<n>a\nvelocidade do balão caindo ajuda<n>Satono\nDiamond a liderar sua equipe<n>à vitória."
+            "text": "Aprender a ler calmamente o vento e a<n>\nvelocidade do balão caindo ajuda<n>Satono\nDiamond a liderar sua equipe à<n>vitória."
         },
         {
             "name": "Ikuno Dictus",
-            "text": "Isso foi muito bem feito.<n>Especialmente\nvocê, Satono. Fiquei<n>muito impressionada\ncom sua<n>habilidade de manter a\ncalma, não<n>importa a situação."
+            "text": "Isso foi muito bem feito. Especialmente<n>\nvocê, Satono. Fiquei muito<n>impressionada\ncom sua habilidade de<n>manter a\ncalma, não importa a situação."
         },
         {
             "name": "Satono Diamond",
-            "text": "Hehe! Eu só me deixei levar pelo<n>\njogo porque estava tão divertido!"
+            "text": "Hehe! Eu só me deixei levar pelo\njogo<n>porque estava tão divertido!"
         },
         {
             "name": "Monólogo",

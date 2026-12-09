@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Silence Suzuka",
@@ -17,7 +18,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que correr na Kobe Shimbun<n>Hai\najudou Suzuka a ter certeza da<n>resposta\nque encontrou no<n>acampamento de verão."
+            "text": "Parece que correr na Kobe Shimbun Hai<n>\najudou Suzuka a ter certeza da resposta<n>\nque encontrou no acampamento de<n>verão."
         },
         {
             "name": "Monólogo",
@@ -25,11 +26,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Faz um tempo que estou de olho na<n>Kikuka\nSho. Mas, bem quando vou<n>tocar no assunto..."
+            "text": "Faz um tempo que estou de olho na<n>Kikuka\nSho. Mas, bem quando vou tocar<n>no assunto..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hum, na verdade, eu tenho um<n>pedido.",
+            "text": "Hum, na verdade, eu tenho um pedido.",
             "choice_data_list": [
                 "Claro. O que foi?"
             ]
@@ -40,7 +41,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Foi esse pensamento que me fez<n>passar\npelas outras e assumir a<n>liderança.\nE a paisagem ali era...<n>deslumbrante."
+            "text": "Foi esse pensamento que me fez passar<n>\npelas outras e assumir a liderança. E\na<n>paisagem ali era... deslumbrante."
         },
         {
             "name": "Silence Suzuka",
@@ -48,7 +49,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Se eu correr contra adversárias ainda<n>mais\nrápidas e, mesmo assim,<n>conseguir assumir a\nliderança, quão<n>incrível será aquela vista?"
+            "text": "Se eu correr contra adversárias ainda<n>mais\nrápidas e, mesmo assim, conseguir<n>assumir\na liderança, quão incrível será<n>aquela vista?"
         },
         {
             "name": "Silence Suzuka",
@@ -56,7 +57,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka olha para mim com<n>\num olhar sereno, mas determinado."
+            "text": "Silence Suzuka olha para mim com\num<n>olhar sereno, mas determinado."
         },
         {
             "name": "Silence Suzuka",
@@ -70,11 +71,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Tenho certeza de que vou ver<n>\npaisagens ali que jamais imaginei!"
+            "text": "Tenho certeza de que vou ver\npaisagens<n>ali que jamais imaginei!"
         },
         {
             "name": "Monólogo",
-            "text": "O Tenno Sho de outono é o auge\ndas<n>corridas G1 de média distância.<n>\nTodas as melhores corredoras —<n>\nincluindo as veteranas — estarão lá.",
+            "text": "O Tenno Sho de outono é o auge\ndas<n>corridas G1 de média distância.\nTodas<n>as melhores corredoras —\nincluindo as<n>veteranas — estarão lá.",
             "color_text_info_list": [
                 "G1",
                 "veteranas"
@@ -82,11 +83,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Quero respeitar a vontade dela. Na<n>verdade,\ncom o talento que ela tem<n>em corridas\nde média distância,<n>vencer o Tenno Sho\nde outono não<n>está fora de cogitação."
+            "text": "Quero respeitar a vontade dela. Na<n>verdade,\ncom o talento que ela tem em<n>corridas\nde média distância, vencer o<n>Tenno Sho\nde outono não está fora de<n>cogitação."
         },
         {
             "name": "Monólogo",
-            "text": "Mas, ainda assim, ela\nprecisa de<n>mais experiência.",
+            "text": "Mas, ainda assim, ela\nprecisa de mais<n>experiência.",
             "choice_data_list": [
                 "Certo, então. Vamos fazer disso nosso\ngrande objetivo para o ano que vem!"
             ]
@@ -97,11 +98,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se vamos encarar o Tenno Sho de<n>\noutono, então a Kikuka Sho, que é de<n>\nlonga distância, não vai ajudar na<n>\nnossa preparação. Vamos precisar\nde<n>um cronograma mais adequado."
+            "text": "Se vamos encarar o Tenno Sho de<n>outono,\nentão a Kikuka Sho, que é de<n>longa distância,\nnão vai ajudar na nossa<n>preparação. Vamos\nprecisar de um<n>cronograma mais adequado."
         },
         {
             "name": "Monólogo",
-            "text": "Devemos correr o máximo possível<n>\nde provas G2 de média distância, na<n>\nmesma distância do Tenno Sho de<n>\noutono. Então, em vez da Kikuka<n>Sho...",
+            "text": "Devemos correr o máximo possível\nde<n>provas G2 de média distância, na<n>\nmesma distância do Tenno Sho de<n>\noutono. Então, em vez da Kikuka Sho...",
             "choice_data_list": [
                 "Que tal começarmos pela Kinko Sho?",
                 "Que tal começarmos pela Kinko Sho?"
@@ -123,11 +124,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Preciso evoluir muito mais\naté o<n>Tenno Sho de outono!"
+            "text": "Preciso evoluir muito mais\naté o Tenno<n>Sho de outono!"
         },
         {
             "name": "Monólogo",
-            "text": "Vendo-a tão esperançosa com o que<n>\nvem pela frente, não consigo deixar<n>\nde pensar no quanto ela cresceu."
+            "text": "Vendo-a tão esperançosa com o que<n>\nvem pela frente, não consigo deixar\nde<n>pensar no quanto ela cresceu."
         }
     ]
 }

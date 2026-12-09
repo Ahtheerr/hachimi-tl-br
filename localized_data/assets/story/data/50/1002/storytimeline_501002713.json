@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Silence Suzuka",
@@ -13,7 +14,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hm, depois de descansar um pouco,<n>você acha\nque eu poderia voltar a<n>correr um pouco?",
+            "text": "Hm, depois de descansar um pouco,<n>você acha\nque eu poderia voltar a correr<n>um pouco?",
             "choice_data_list": [
                 "Você só vai piorar se forçar.",
                 "Assim que melhorar, você\npoderá correr o quanto quiser!"
@@ -21,7 +22,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hm, depois de descansar um pouco,<n>você acha\nque eu poderia voltar a<n>correr um pouco?",
+            "text": "Hm, depois de descansar um pouco,<n>você acha\nque eu poderia voltar a correr<n>um pouco?",
             "choice_data_list": [
                 "Você só vai piorar se forçar.",
                 "Assim que melhorar, você\npoderá correr o quanto quiser!"
@@ -49,7 +50,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu não vou poder correr hoje, certo?<n>\nQue pena. Ainda está tão claro lá<n>fora..."
+            "text": "Eu não vou poder correr hoje, certo?<n>\nQue pena. Ainda está tão claro lá fora..."
         },
         {
             "name": "Silence Suzuka",
@@ -69,11 +70,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Treinador, quero que você procure<n>muitos\nlugares bonitos onde eu<n>possa correr."
+            "text": "Treinador, quero que você procure<n>muitos\nlugares bonitos onde eu possa<n>correr."
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Silence Suzuka está<n>\nardendo de determinação apesar da<n>\nlesão. É melhor eu ir procurar novos<n>\npercursos para correr imediatamente."
+            "text": "Parece que Silence Suzuka está\nardendo<n>de determinação apesar da\nlesão. É<n>melhor eu ir procurar novos\npercursos<n>para correr imediatamente."
         }
     ]
 }

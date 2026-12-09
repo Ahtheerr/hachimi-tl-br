@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One day, as I'm walking\nby the<n>central plaza..."
+            "text": "One day, as I'm walking by the central<n>plaza..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Hey, lil' buddy! There's no\nneed to<n>be scared! If you come\nout, I'll give<n>ya a big ol' hug!"
+            "text": "Hey, lil' buddy! There's no need to be<n>scared!\nIf you come out, I'll give ya a big<n>ol' hug!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "And I'll give you some dried sardines<n>\nthat will bless you with great fortune<n>\nif you can eat them in one bite!"
+            "text": "And I'll give you some dried sardines<n>\nthat will bless you with great fortune\nif<n>you can eat them in one bite!"
         },
         {
             "name": "Mejiro Bright",
@@ -22,7 +23,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Oh, hello there. We're looking\nfor a<n>calico cat with a red collar.\nHave you<n>seen one around?",
+            "text": "Oh, hello there. We're looking for a<n>calico cat\nwith a red collar. Have you<n>seen one around?",
             "choice_data_list": [
                 "Nope, afraid I haven't.",
                 "Nope, afraid I haven't."
@@ -30,11 +31,11 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Aw, that's a shame... The thing is,<n>someone\nwho lives around here<n>stopped by earlier."
+            "text": "Aw, that's a shame... The thing is,<n>someone\nwho lives around here stopped<n>by earlier."
         },
         {
             "name": "Mejiro Bright",
-            "text": "They think their pet cat might have<n>\nwandered onto our campus and<n>gotten lost.",
+            "text": "They think their pet cat might have<n>\nwandered onto our campus and gotten<n>lost.",
             "choice_data_list": [
                 "I'll help you all look.",
                 "I'll help you all look."
@@ -42,7 +43,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Goodness, are you sure?\nThank you<n>for being so kind."
+            "text": "Goodness, are you sure?\nThank you for<n>being so kind."
         },
         {
             "name": "Monólogo",
@@ -50,19 +51,19 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Meat is life! Everything's nice and<n>grilled\nup for ya, so c'mon out, ya<n>hungry kitty!"
+            "text": "Meat is life! Everything's nice and grilled<n>\nup for ya, so c'mon out, ya hungry kitty!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Woiya... haiya... Mewity meowsies,<n>\nshow me the toe bean tracksies!"
+            "text": "Woiya... haiya... Mewity meowsies,\nshow<n>me the toe bean tracksies!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eureka! \"The lost cat can be found\nin<n>the east!\" To the east I gooo!"
+            "text": "Eureka! \"The lost cat can be found\nin the<n>east!\" To the east I gooo!"
         },
         {
             "name": "Monólogo",
-            "text": "While the others employ their own<n>\ntactics to find the cat, I decide\nto<n>return to the central plaza."
+            "text": "While the others employ their own<n>tactics to find\nthe cat, I decide to return<n>to the central plaza."
         },
         {
             "name": "Mejiro Bright",
@@ -73,7 +74,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Well, I figured the best way to<n>\ndiscover where a cat might be\nhiding<n>is to become like a cat. ♪",
+            "text": "Well, I figured the best way to discover<n>where\na cat might be hiding is to<n>become like a cat. ♪",
             "choice_data_list": [
                 "It's probably somewhere it feels safe.",
                 "Maybe it's looking for a fun place to hang?"
@@ -81,27 +82,27 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Oh, but of course. The cat isn't\nused<n>to this environment, so she's<n>\nprobably feeling terribly anxious."
+            "text": "Oh, but of course. The cat isn't\nused to<n>this environment, so she's\nprobably<n>feeling terribly anxious."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Let's search for places that are\nlikely<n>to make a cat feel safe. We're\none<n>step closer to finding her! ♪"
+            "text": "Let's search for places that are\nlikely to<n>make a cat feel safe. We're\none step<n>closer to finding her! ♪"
         },
         {
             "name": "Mejiro Bright",
-            "text": "...Exactly what kind of place\nwould a<n>cat feel safe in, though?"
+            "text": "...Exactly what kind of place\nwould a cat<n>feel safe in, though?"
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Bright falls into deep\nthought<n>again. I decide to continue\nsearching<n>on my own, periodically\nreturning to<n>check on her progress."
+            "text": "Mejiro Bright falls into deep thought<n>again.\nI decide to continue searching on<n>my own,\nperiodically returning to check<n>on her progress."
         },
         {
             "name": "Mejiro Bright",
-            "text": "Absolutely. For all we know, the cat<n>\nmight be in a wonderfully playful<n>mood."
+            "text": "Absolutely. For all we know, the cat<n>\nmight be in a wonderfully playful mood."
         },
         {
             "name": "Mejiro Bright",
-            "text": "The academy has all types of<n>\nfacilities. It must feel like an<n>\namusement park to the little feline."
+            "text": "The academy has all types of facilities. It<n>must\nfeel like an amusement park to the<n>little feline."
         },
         {
             "name": "Mejiro Bright",
@@ -109,15 +110,15 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "I should try to remember how I felt<n>\nthe first time my father took me\nto his<n>amusement park so I can\nreally get<n>into the right mindset."
+            "text": "I should try to remember how I felt the<n>first\ntime my father took me to his<n>amusement\npark so I can really get into<n>the right mindset."
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro Bright falls into deep\nthought<n>again. I decide to continue\nsearching<n>on my own, periodically\nreturning to<n>check on her progress."
+            "text": "Mejiro Bright falls into deep thought<n>again.\nI decide to continue searching on<n>my own,\nperiodically returning to check<n>on her progress."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Well, butter me an' call me a\nbiscuit. I<n>figured one whiff o' this\njuicy slab<n>o' meat would send a\nhungry kitten<n>scamperin' out here."
+            "text": "Well, butter me an' call me a biscuit. I<n>figured\none whiff o' this juicy slab o'<n>meat would\nsend a hungry kitten<n>scamperin' out here."
         },
         {
             "name": "Matikanefukukitaru",
@@ -137,7 +138,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Hmmm. Just where could\nthe little<n>kitty have gone?"
+            "text": "Hmmm. Just where could\nthe little kitty<n>have gone?"
         },
         {
             "name": "Cat",
@@ -145,23 +146,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "We all look, and right at Mejiro<n>\nBright's feet is a calico cat with a red<n>\ncollar, rolling about happily on its<n>back!"
+            "text": "We all look, and right at Mejiro Bright's<n>\nfeet is a calico cat with a red collar,<n>\nrolling about happily on its back!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "There's no mistaking it! That's got\nto<n>be the cat we've been searching\nfor!<n>Bright seems completely\noblivious to<n>its presence, though..."
+            "text": "There's no mistaking it! That's got to be<n>the\ncat we've been searching for! Bright<n>seems\ncompletely oblivious to its<n>presence, though..."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "I know! Let's try to catch her<n>\nattention with hand gestures so\nwe<n>don't frighten the lil' kitty!"
+            "text": "I know! Let's try to catch her attention<n>with\nhand gestures so we don't frighten<n>the lil' kitty!"
         },
         {
             "name": "Mejiro Bright",
-            "text": "Oh my... Is that Fukukitaru\nand Taiki<n>over there?"
+            "text": "Oh my... Is that Fukukitaru and Taiki<n>over there?"
         },
         {
             "name": "Mejiro Bright",
-            "text": "And they're waving at me. Hehe,<n>hello again."
+            "text": "And they're waving at me. Hehe, hello<n>again."
         },
         {
             "name": "Mejiro Bright",
@@ -169,7 +170,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Hmm... Maybe they're not saying<n>\nhello but gesturing something at\nme?<n>They want me... to look down?"
+            "text": "Hmm... Maybe they're not saying\nhello<n>but gesturing something at\nme? They<n>want me... to look down?"
         },
         {
             "name": "Cat",
@@ -185,7 +186,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "Huh? A red collar... on a calico cat...<n>\nWhere have I heard that description<n>before?"
+            "text": "Huh? A red collar... on a calico cat...<n>Where\nhave I heard that description<n>before?"
         },
         {
             "name": "Cat",
@@ -193,7 +194,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "...Oh my. I just remembered.\nI've<n>been looking for you."
+            "text": "...Oh my. I just remembered.\nI've been<n>looking for you."
         },
         {
             "name": "Cat",
@@ -201,7 +202,7 @@
         },
         {
             "name": "Mejiro Bright",
-            "text": "I should pick her up so\nI can bring her<n>back to—"
+            "text": "I should pick her up so I can bring her<n>back to—"
         },
         {
             "name": "Mejiro Bright",
@@ -217,7 +218,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The three of them dash after the<n>\nfleeing cat and thankfully capture it!"
+            "text": "The three of them dash after the\nfleeing<n>cat and thankfully capture it!"
         }
     ]
 }

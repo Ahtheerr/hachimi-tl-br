@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Treinador... Tem algo importante\nque<n>eu quero falar com ocê."
+            "text": "Treinador... Tem algo importante\nque eu<n>quero falar com ocê."
         },
         {
             "name": "Tamamo Cross",
@@ -17,22 +18,22 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Sim, com certeza. E a questão\né que<n>eu tô completamente\nesgotada de<n>todas aquelas vitórias."
+            "text": "Sim, com certeza. E a questão\né que eu<n>tô completamente\nesgotada de todas<n>aquelas vitórias."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Acho que já passou da hora de eu<n>\nreceber meu prêmio! Pode passa pra<n>cá!",
+            "text": "Acho que já passou da hora de eu<n>\nreceber meu prêmio! Pode passa pra cá!",
             "choice_data_list": [
                 "Piedade! Isso é tudo que eu tenho!"
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Guarda a droga da carteira, seu<n>pateta!\nVocê sabe do que eu tô<n>falando!"
+            "text": "Guarda a droga da carteira, seu pateta!<n>\nVocê sabe do que eu tô falando!"
         },
         {
             "name": "Monólogo",
-            "text": "Nossa rápida troca de piadas chega<n>ao fim.",
+            "text": "Nossa rápida troca de piadas chega ao<n>fim.",
             "choice_data_list": [
                 "É o tícket das águas termais, não é?",
                 "É o tícket das águas termais, não é?"
@@ -44,11 +45,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Nós somos praticamente uma dupla<n>de\ncomédia a essa altura. Agora,<n>vamo indo!"
+            "text": "Nós somos praticamente uma dupla de<n>\ncomédia a essa altura. Agora, vamo<n>indo!"
         },
         {
             "name": "Monólogo",
-            "text": "Seguindo nossa pequena rotina de<n>\ncomédia, partimos para a fonte<n>termal."
+            "text": "Seguindo nossa pequena rotina de<n>\ncomédia, partimos para a fonte termal."
         },
         {
             "name": "Monólogo",
@@ -56,19 +57,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ufa, a água quente tava realmente<n>\nincrível. Fez maravilhas nos meus<n>roxos."
+            "text": "Ufa, a água quente tava realmente<n>\nincrível. Fez maravilhas nos meus roxos."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Digo, eu sou do grupo das\npequenas,<n>sabe? Ser jogada de\num lado para o<n>outro acaba comigo."
+            "text": "Digo, eu sou do grupo das pequenas,<n>sabe? Ser\njogada de um lado para o<n>outro acaba comigo."
         },
         {
             "name": "Tamamo Cross",
-            "text": "É, eu precisava de um banho longo e<n>\nbom... Realmente castiguei o meu<n>corpo."
+            "text": "É, eu precisava de um banho longo e<n>\nbom... Realmente castiguei o meu corpo."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eu meio que me sinto culpada por<n>isso, sabe?"
+            "text": "Eu meio que me sinto culpada por isso,<n>sabe?"
         },
         {
             "name": "Monólogo",
@@ -76,11 +77,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Ainda assim, é difícil me permitir<n>\nrelaxar. Eu sei que isso deveria\nser<n>minha recompensa, mas..."
+            "text": "Ainda assim, é difícil me permitir<n>relaxar. Eu sei\nque isso deveria ser minha<n>recompensa, mas..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Eu <i>me sinto</i> um pouco mal relaxando<n>\nnas fontes termais sem a minha<n>família."
+            "text": "Eu <i>me sinto</i> um pouco mal relaxando\nnas<n>fontes termais sem a minha família."
         },
         {
             "name": "Tamamo Cross",
@@ -91,7 +92,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Nah, não aquela Arima. Tem uma<n>fonte termal\nfamosa em Kansai com o<n>mesmo nome."
+            "text": "Nah, não aquela Arima. Tem uma fonte<n>\ntermal famosa em Kansai com o mesmo<n>nome."
         },
         {
             "name": "Tamamo Cross",
@@ -103,11 +104,11 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Mas eu ainda não cumpri a\nminha.<n>Ainda não levei eles para\nas Fontes<n>Termais de Arima..."
+            "text": "Mas eu ainda não cumpri a minha. Ainda<n>não\nlevei eles para as Fontes Termais de<n>Arima..."
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hahaha, desculpa estragar o clima.<n>\n...Talvez eu não esteja pensando<n>\ndireito depois de ficar sentada\nnessa<n>água quente por tanto tempo.",
+            "text": "Hahaha, desculpa estragar o clima.<n>...Talvez\neu não esteja pensando direito<n>depois de ficar\nsentada nessa água<n>quente por tanto tempo.",
             "choice_data_list": [
                 "Vamos então."
             ]
@@ -116,12 +117,12 @@
             "name": "Tamamo Cross",
             "text": "Huh? Pra onde?",
             "choice_data_list": [
-                "Pras Fontes Termais de\nArima, com sua família."
+                "Pras Fontes Termais de Arima, com sua família."
             ]
         },
         {
             "name": "Tamamo Cross",
-            "text": "Hein?! Você tem certeza disso?<n>Primeiro\nocê trouxe <i>a mim</i> aqui, e<n>agora quer\nmimar o meu pessoal de<n>casa também...",
+            "text": "Hein?! Você tem certeza disso? Primeiro<n>\nocê trouxe <i>a mim</i> aqui, e agora quer<n>\nmimar o meu pessoal de casa também...",
             "choice_data_list": [
                 "Mas é claro.",
                 "Mas é claro."
@@ -129,7 +130,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Já que a Tamamo Cross está<n>\ncorrendo para fazer sua família feliz...",
+            "text": "Já que a Tamamo Cross está\ncorrendo<n>para fazer sua família feliz...",
             "choice_data_list": [
                 "Nosso objetivo final deve ser as Fontes\nTermais de Arima, não a Arima Kinen.",
                 "Nosso objetivo final deve ser as Fontes\nTermais de Arima, não a Arima Kinen."
@@ -149,7 +150,7 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Todo esse tempo eu estive<n>trabalhando\npras... pras Fontes<n>Termais de Arima, e..."
+            "text": "Todo esse tempo eu estive trabalhando<n>\npras... pras Fontes Termais de Arima, e..."
         },
         {
             "name": "Tamamo Cross",
@@ -165,19 +166,19 @@
         },
         {
             "name": "Tamamo Cross",
-            "text": "Vambora, Treinador, nós vamo<n>aproveitar\n<i>pra caramba</i> essa onsen!<n>Você vai parecer\numa uva passa<n>quando sair da água!"
+            "text": "Vambora, Treinador, nós vamo<n>aproveitar\n<i>pra caramba</i> essa onsen!<n>Você vai parecer\numa uva passa quando<n>sair da água!"
         },
         {
             "name": "Tamamo Cross",
-            "text": "Fontes termais sempre estiveram na<n>\nminha lista de desejos! E vou fazer<n>\nvaler cada centavo hoje à noite!"
+            "text": "Fontes termais sempre estiveram na<n>\nminha lista de desejos! E vou fazer\nvaler<n>cada centavo hoje à noite!"
         },
         {
             "name": "Monólogo",
-            "text": "A culpa de Tamamo Cross em<n>relação à\nfamília desaparece e ela<n>aproveita seu\ntempo no resort com<n>uma alegria infantil."
+            "text": "A culpa de Tamamo Cross em relação à<n>\nfamília desaparece e ela aproveita seu<n>\ntempo no resort com uma alegria<n>infantil."
         },
         {
             "name": "Monólogo",
-            "text": "Sinto que Tamamo Cross e eu<n>\nformamos um vínculo insubstituível."
+            "text": "Sinto que Tamamo Cross e eu\nformamos<n>um vínculo insubstituível."
         }
     ]
 }

@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Satono Diamond",
-            "text": "...Eu não consegui. Não consegui<n>\nvencer. Mais uma vez..."
+            "text": "...Eu não consegui. Não\nconsegui vencer.<n>Mais uma vez..."
         },
         {
             "name": "Satono Diamond",
-            "text": "Falhei em corresponder às<n>expectativas de\ntodos. Do meu pai,<n>da minha mãe, de toda\na família<n>Satono... e até mesmo às suas."
+            "text": "Falhei em corresponder às expectativas<n>de\ntodos. Do meu pai, da minha mãe, de<n>toda\na família Satono... e até mesmo às<n>suas."
         },
         {
             "name": "Satono Diamond",
-            "text": "Vamos começar de novo da estaca<n>\nzero. Se todo o meu esforço até agora<n>\nnão foi suficiente, significa apenas<n>que\ntenho que me esforçar ainda<n>mais.",
+            "text": "Vamos começar de novo da estaca\nzero.<n>Se todo o meu esforço até agora\nnão foi<n>suficiente, significa apenas\nque tenho<n>que me esforçar ainda mais.",
             "choice_data_list": [
                 "Não há necessidade de pressa.",
                 "Vamos apostar tudo! Você e eu!",
@@ -19,7 +20,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Vamos começar de novo da estaca<n>\nzero. Se todo o meu esforço até agora<n>\nnão foi suficiente, significa apenas<n>que\ntenho que me esforçar ainda<n>mais.",
+            "text": "Vamos começar de novo da estaca\nzero.<n>Se todo o meu esforço até agora\nnão foi<n>suficiente, significa apenas\nque tenho<n>que me esforçar ainda mais.",
             "choice_data_list": [
                 "Não há necessidade de pressa.",
                 "Vamos apostar tudo! Você e eu!",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Está tudo bem! Eu passarei\npor<n>qualquer treino necessário\npara<n>vencer da próxima vez!",
+            "text": "Está tudo bem! Eu passarei por qualquer<n>\ntreino necessário para vencer da<n>próxima vez!",
             "choice_data_list": [
                 "Comece respirando fundo."
             ]
@@ -39,7 +40,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Inspira... e expira...\nInspiraaaaa... e<n>expira...",
+            "text": "Inspira... e expira... Inspiraaaaa... e<n>expira...",
             "choice_data_list": [
                 "Está se sentindo calma?",
                 "Está se sentindo calma?"

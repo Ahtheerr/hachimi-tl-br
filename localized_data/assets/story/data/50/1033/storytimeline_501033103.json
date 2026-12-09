@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "O acampamento de verão começa<n>hoje!\nEstou ansioso para começar o<n>treinamento\nem preparação para o<n>Kikuka Sho, a\núltima corrida da Tríplice<n>Coroa Clássica."
+            "text": "O acampamento de verão começa hoje!<n>\nEstou ansioso para começar o<n>treinamento\nem preparação para o<n>Kikuka Sho, a\núltima corrida da Tríplice<n>Coroa Clássica."
         },
         {
             "name": "Monólogo",
-            "text": "No entanto, depois de chegar\nao<n>alojamento, a Admire Vega\nparece<n>distraída com alguma coisa."
+            "text": "No entanto, depois de chegar ao<n>alojamento, a\nAdmire Vega parece<n>distraída com alguma coisa."
         },
         {
             "name": "Admire Vega",
-            "text": "Ei... Você não viu a Shinko Windy,<n>viu?",
+            "text": "Ei... Você não viu a Shinko Windy, viu?",
             "choice_data_list": [
                 "Não, não a vi."
             ],
@@ -20,7 +21,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "Sério? Ugh... Para onde\nserá que ela<n>foi parar?"
+            "text": "Sério? Ugh... Para onde será que ela foi<n>parar?"
         },
         {
             "name": "Narita Top Road",
@@ -28,7 +29,7 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Eu achei a Windy! Obrigada pela<n>ajuda!",
+            "text": "Eu achei a Windy! Obrigada pela ajuda!",
             "color_text_info_list": [
                 "Windy"
             ]
@@ -47,7 +48,7 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Olha, elas estão fazendo a chamada<n>ali. Você\nsó precisa ficar por aqui um<n>pouco mais!"
+            "text": "Olha, elas estão fazendo a chamada ali.<n>Você\nsó precisa ficar por aqui um pouco<n>mais!"
         },
         {
             "name": "Shinko Windy",
@@ -59,7 +60,7 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Ayabe! A Ticket acabou de achar\na<n>Taishin e a está trazendo de\nvolta pra<n>fila da nossa turma.",
+            "text": "Ayabe! A Ticket acabou de achar a<n>Taishin e a\nestá trazendo de volta pra<n>fila da nossa turma.",
             "color_text_info_list": [
                 "Taishin",
                 "Ticket"
@@ -67,15 +68,15 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "A Ticket a achou descansando num<n>canto. Ela\nestava se sentindo mal<n>depois de descer do\nônibus e ficar<n>cercada por todas as outras\nalunas.<n>Desculpe por todo o incômodo."
+            "text": "A Ticket a achou descansando num<n>canto.\nEla estava se sentindo mal depois<n>de descer\ndo ônibus e ficar cercada por<n>todas as outras\nalunas. Desculpe por<n>todo o incômodo."
         },
         {
             "name": "Admire Vega",
-            "text": "Tudo bem se vocês a acharam.<n>\nParece que estão todas aqui, então."
+            "text": "Tudo bem se vocês a acharam.\nParece<n>que estão todas aqui, então."
         },
         {
             "name": "Admire Vega",
-            "text": "Top Road! Eu posso cuidar da<n>chamada."
+            "text": "Top Road! Eu posso cuidar da chamada."
         },
         {
             "name": "Narita Top Road",
@@ -87,7 +88,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Desculpe por deixar você<n>encarregada\nde todas essas<n>encrenqueiras. Como\nsua colega de<n>classe, eu deveria ter\najudado com<n>essa responsabilidade."
+            "text": "Desculpe por deixar você encarregada<n>\nde todas essas encrenqueiras. Como\nsua<n>colega de classe, eu deveria ter\najudado<n>com essa responsabilidade."
         },
         {
             "name": "Narita Top Road",
@@ -98,23 +99,23 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "E, na verdade, eu recebi\nmuita ajuda<n>da Ayabe!"
+            "text": "E, na verdade, eu recebi muita ajuda da<n>Ayabe!"
         },
         {
             "name": "Admire Vega",
-            "text": "Se não terminarmos a chamada, não<n>podemos\ncomeçar a nos preparar<n>para o treino."
+            "text": "Se não terminarmos a chamada, não<n>podemos\ncomeçar a nos preparar para o<n>treino."
         },
         {
             "name": "Narita Top Road",
-            "text": "Hehe, eu sabia que podia contar com<n>\nvocê! Você é uma grande ajuda!"
+            "text": "Hehe, eu sabia que podia contar\ncom<n>você! Você é uma grande ajuda!"
         },
         {
             "name": "Admire Vega",
-            "text": "Tá, tá. Você não precisa dizer tudo<n>isso."
+            "text": "Tá, tá. Você não precisa dizer tudo isso."
         },
         {
             "name": "Monólogo",
-            "text": "Assistindo à Admire Vega perto de<n>suas\ncolegas de classe, ela parece<n>uma pessoa\ndiferente da<n>Umamusume taciturna e focada\nno<n>treino com a qual estou acostumado."
+            "text": "Assistindo à Admire Vega perto de suas<n>\ncolegas de classe, ela parece uma<n>pessoa\ndiferente da Umamusume<n>taciturna e focada\nno treino com a qual<n>estou acostumado."
         }
     ]
 }

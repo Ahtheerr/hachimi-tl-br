@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Trainer Kiryuin",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "We're facing <chrname>\non<n>a stage where she perhaps\nshines<n>the brightest of all."
+            "text": "We're facing <chrname> on a<n>stage\nwhere she perhaps shines the<n>brightest of all."
         },
         {
             "name": "Trainer Kiryuin",
@@ -29,15 +30,15 @@
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "Yes, a little. I've been striving to\nhave<n>you succeed, and to show\nTrainer<n><username> that I have\nit in me<n>to exceed all expectations."
+            "text": "Yes, a little. I've been striving to have<n>you\nsucceed, and to show Trainer<n><username>\nthat I have it in me to<n>exceed all expectations."
         },
         {
             "name": "Trainer Kiryuin",
-            "text": "But I know we've both grown<n>stronger\nbecause of this. We've<n>been able to\novercome every loss<n>and conquer every\nweakness. So I<n>know you can do this."
+            "text": "But I know we've both grown stronger<n>\nbecause of this. We've been able to<n>\novercome every loss and conquer every<n>\nweakness. So I know you can do this."
         },
         {
             "name": "Happy Meek",
-            "text": "Yeah. This time I'm ready.\nI've gotten<n>so strong and fast."
+            "text": "Yeah. This time I'm ready.\nI've gotten so<n>strong and fast."
         },
         {
             "name": "Trainer Kiryuin",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "The final race of the URA\nFinale is<n>about to begin!"
+            "text": "The final race of the URA\nFinale is about<n>to begin!"
         }
     ]
 }

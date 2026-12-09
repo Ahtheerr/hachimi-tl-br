@@ -1,12 +1,13 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Os gritos da torcida ecoam por todo o<n>\npaddock, mas Tamamo Cross e<n>Super Creek\nnão são os únicos<n>nomes que estão chamando."
+            "text": "Os gritos da torcida ecoam por todo o<n>\npaddock, mas Tamamo Cross e Super<n>Creek\nnão são os únicos nomes que<n>estão chamando."
         },
         {
             "name": "Monólogo",
-            "text": "Eles também estão torcendo por<n>\nOguri Cap, a fera do interior, e\nisso<n>renova sua determinação.",
+            "text": "Eles também estão torcendo por Oguri<n>Cap, a\nfera do interior, e isso renova sua<n>determinação.",
             "color_text_info_list": [
                 "fera"
             ]

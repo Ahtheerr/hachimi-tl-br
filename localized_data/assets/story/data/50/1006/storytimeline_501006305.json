@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Oguri Cap",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Valeu. Acho que as corridas de milha<n>\nsão mesmo meu forte. Sempre me<n>sinto\ntão confiante quando estou<n>correndo!",
+            "text": "Valeu. Acho que as corridas de milha<n>\nsão mesmo meu forte. Sempre me sinto<n>\ntão confiante quando estou correndo!",
             "choice_data_list": [
                 "Que tal participar de mais\ncorridas de milha, então?",
                 "Que tal participar de mais\ncorridas de milha, então?"
@@ -30,18 +31,18 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Campeã? Ah, você está\nfalando da<n>Mile Championship!",
+            "text": "Campeã? Ah, você está\nfalando da Mile<n>Championship!",
             "color_text_info_list": [
                 "Mile Championship"
             ]
         },
         {
             "name": "Oguri Cap",
-            "text": "É, acho que agora estou pronta para<n>\nesse desafio. Vamos aproveitar\nessa<n>boa fase e continuar vencendo!"
+            "text": "É, acho que agora estou pronta\npara<n>esse desafio. Vamos aproveitar\nessa boa<n>fase e continuar vencendo!"
         },
         {
             "name": "Monólogo",
-            "text": "Com isso, decidimos estabelecer a<n>Mile\nChampionship como nosso<n>próximo objetivo."
+            "text": "Com isso, decidimos estabelecer a Mile<n>\nChampionship como nosso próximo<n>objetivo."
         }
     ]
 }

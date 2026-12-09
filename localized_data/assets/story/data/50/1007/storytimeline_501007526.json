@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Gold Ship",
-            "text": "Hoje o almoço é pão com yakisoba!<n>\n♪ Uhuuu, hoje o dia tá pra peixe! ♪"
+            "text": "Hoje o almoço é pão com yakisoba!\n♪<n>Uhuuu, hoje o dia tá pra peixe! ♪"
         },
         {
             "name": "Monólogo",
@@ -26,7 +27,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "A aura competitiva da Nakayama<n>\nFesta faz a Gold Ship recuar!"
+            "text": "A aura competitiva da Nakayama\nFesta<n>faz a Gold Ship recuar!"
         },
         {
             "name": "Gold Ship",
@@ -34,7 +35,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Heh. Ver esse medo nos seus olhos<n>\nsó me dá mais vontade de te<n>desafiar."
+            "text": "Heh. Ver esse medo nos seus olhos só<n>\nme dá mais vontade de te desafiar."
         },
         {
             "name": "Gold Ship",
@@ -42,23 +43,23 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Tem uma coisinha que eu\nquero<n>tentar. Um Sugoroku."
+            "text": "Tem uma coisinha que eu\nquero tentar.<n>Um Sugoroku."
         },
         {
             "name": "Monólogo",
-            "text": "Sugoroku, o jogo de tabuleiro<n>japonês\ntradicional onde os<n>jogadores usam\ndados pra correr até<n>a linha de chegada!"
+            "text": "Sugoroku, o jogo de tabuleiro japonês<n>\ntradicional onde os jogadores usam<n>\ndados pra correr até a linha de chegada!"
         },
         {
             "name": "Nakayama Festa",
-            "text": "Que tal? Aposto que você\nconsegue<n>dar conta do recado."
+            "text": "Que tal? Aposto que você\nconsegue dar<n>conta do recado."
         },
         {
             "name": "Gold Ship",
-            "text": "Dar conta do recado, é? Eu não\nsou<n>de fugir de um desafio..."
+            "text": "Dar conta do recado, é? Eu não\nsou de<n>fugir de um desafio..."
         },
         {
             "name": "Monólogo",
-            "text": "Atenção! Com a Gold Ship<n>empolgada,\né bem provável que a<n>partida\ndure o horário de almoço<n>inteiro."
+            "text": "Atenção! Com a Gold Ship empolgada,<n>\né bem provável que a partida\ndure o<n>horário de almoço inteiro."
         },
         {
             "name": "Monólogo",
@@ -66,7 +67,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "...Mal ae, Treinador. Eu tenho que<n>\nresolver isso. Pode ir almoçar sem<n>mim.",
+            "text": "...Mal ae, Treinador. Eu tenho que<n>\nresolver isso. Pode ir almoçar sem mim.",
             "choice_data_list": [
                 "Espera, eu jogo no seu lugar.",
                 "Espera, eu jogo no seu lugar.",
@@ -75,7 +76,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "...Mal ae, Treinador. Eu tenho que<n>\nresolver isso. Pode ir almoçar sem<n>mim.",
+            "text": "...Mal ae, Treinador. Eu tenho que<n>\nresolver isso. Pode ir almoçar sem mim.",
             "choice_data_list": [
                 "Espera, eu jogo no seu lugar.",
                 "Espera, eu jogo no seu lugar.",
@@ -100,7 +101,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Se ela quer um desafio, eu vou dar<n>tudo de\nmim! Pelo menos era essa a<n>intenção, mas..."
+            "text": "Se ela quer um desafio, eu vou dar tudo<n>de\nmim! Pelo menos era essa a intenção,<n>mas..."
         },
         {
             "name": "Nakayama Festa",
@@ -108,7 +109,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Apesar dos meus esforços heroicos,<n>\neu apanhei feio e fui derrotado."
+            "text": "Apesar dos meus esforços heroicos,\neu<n>apanhei feio e fui derrotado."
         },
         {
             "name": "Gold Ship",
@@ -116,7 +117,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Ah, parece que você foi triturado.<n>\nMas de boa. Só tô feliz que\nconsegui<n>dar uma relaxada."
+            "text": "Ah, parece que você foi triturado. Mas<n>de boa.\nSó tô feliz que consegui dar uma<n>relaxada."
         },
         {
             "name": "Monólogo",
@@ -128,35 +129,35 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Heh. Então joga os dados. Quem tirar<n>\no maior valor decide quem começa."
+            "text": "Heh. Então joga os dados. Quem tirar\no<n>maior valor decide quem começa."
         },
         {
             "name": "Monólogo",
-            "text": "<i>Plim, plim, plim!</i> E assim, a\nbatalha<n>feroz delas começa!"
+            "text": "<i>Plim, plim, plim!</i> E assim, a\nbatalha feroz<n>delas começa!"
         },
         {
             "name": "Monólogo",
-            "text": "Horas se passam e ninguém cede!<n>Os\nestágios finais do jogo se<n>desenrolam,\ne é uma disputa acirrada<n>até o fim!"
+            "text": "Horas se passam e ninguém cede! Os<n>\nestágios finais do jogo se desenrolam,\ne<n>é uma disputa acirrada até o fim!"
         },
         {
             "name": "Gold Ship",
-            "text": "Rgh... Que palhaçada! Não importa<n>\nquantas vezes eu jogue o dado,\neu<n>não caio na casa da vitória!"
+            "text": "Rgh... Que palhaçada! Não importa<n>\nquantas vezes eu jogue o dado,\neu não<n>caio na casa da vitória!"
         },
         {
             "name": "Monólogo",
-            "text": "Sempre que parece que a Gold Ship<n>\nvai vencer, ela passa do objetivo\ne<n>tem que voltar tudo de novo."
+            "text": "Sempre que parece que a Gold Ship\nvai<n>vencer, ela passa do objetivo\ne tem que<n>voltar tudo de novo."
         },
         {
             "name": "Gold Ship",
-            "text": "Eu preciso de um quatro... Por\nfavor!<n>Me dá um quatro dessa vez!"
+            "text": "Eu preciso de um quatro... Por\nfavor! Me<n>dá um quatro dessa vez!"
         },
         {
             "name": "Nakayama Festa",
-            "text": "Vai fundo, então. Vamos ver se\na<n>Dona Sorte tá do seu lado!"
+            "text": "Vai fundo, então. Vamos ver\nse a Dona<n>Sorte tá do seu lado!"
         },
         {
             "name": "Monólogo",
-            "text": "A Gold Ship reza fervorosamente, e<n>\ntodos nós assistimos com o coração<n>\nna mão pra ver o que ela vai tirar."
+            "text": "A Gold Ship reza fervorosamente, e<n>\ntodos nós assistimos com o coração\nna<n>mão pra ver o que ela vai tirar."
         },
         {
             "name": "Monólogo",
@@ -168,7 +169,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "É ISSO AÍ! QUATRO! TIROU QUATROOO!<n>GANHEIII!"
+            "text": "É ISSO AÍ! QUATRO! TIROU<n>\nQUATROOO! GANHEIII!"
         },
         {
             "name": "Nakayama Festa",
@@ -180,7 +181,7 @@
         },
         {
             "name": "Gold Ship",
-            "text": "Eu ganho do mundo agora! Eu venço<n>\nqualquer parada, seja torneio de<n>pescar\nlula no interior ou um baita<n>Grand Prix!"
+            "text": "Eu ganho do mundo agora! Eu venço<n>\nqualquer parada, seja torneio de pescar<n>\nlula no interior ou um baita Grand Prix!"
         },
         {
             "name": "Monólogo",
@@ -192,7 +193,7 @@
         },
         {
             "name": "Nakayama Festa",
-            "text": "Ora, ora. Um seis! Hahaha!\nDe volta<n>pro início com você!"
+            "text": "Ora, ora. Um seis! Hahaha!\nDe volta pro<n>início com você!"
         },
         {
             "name": "Gold Ship",
@@ -216,7 +217,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Esgotada, Gold Ship\nperde todo o<n>entusiasmo..."
+            "text": "Esgotada, Gold Ship perde todo o<n>entusiasmo..."
         }
     ]
 }

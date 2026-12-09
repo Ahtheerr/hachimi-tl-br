@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Tendo batido a sua própria cabeça\nna<n>mesa, a King Halo parece\nestar com<n>raiva de si mesma.",
+            "text": "Tendo batido a sua própria cabeça na<n>mesa, a\nKing Halo parece estar com<n>raiva de si mesma.",
             "choice_data_list": [
                 "Tirando um cochilo?"
             ]
@@ -37,7 +38,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu sabia. Ela caiu no sono\nno meio<n>da nossa conversa.",
+            "text": "Eu sabia. Ela caiu no sono\nno meio da<n>nossa conversa.",
             "choice_data_list": [
                 "Você parece bem cansada.",
                 "Você parece bem cansada."
@@ -61,7 +62,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Já que você é o meu treinador,<n>\nespero que você esteja na mesma<n>\nsintonia. Agora então, vamos treinar!"
+            "text": "Já que você é o meu treinador,\nespero<n>que você esteja na mesma\nsintonia.<n>Agora então, vamos treinar!"
         },
         {
             "name": "King Halo",
@@ -69,7 +70,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Agora, que tipo de treino nós teremos<n>\nhoje? Vamos repassar isso mais<n>uma vez!",
+            "text": "Agora, que tipo de treino nós teremos<n>\nhoje? Vamos repassar isso mais uma vez!",
             "choice_data_list": [
                 "O plano de hoje é tirar um cochilo na grama.",
                 "Nós faremos um treino leve hoje."
@@ -77,7 +78,7 @@
         },
         {
             "name": "King Halo",
-            "text": "Como é que é? Acredito que já lhe<n>disse que\nesse nível de cansaço não<n>é problema algum.",
+            "text": "Como é que é? Acredito que já lhe disse<n>que\nesse nível de cansaço não é<n>problema algum.",
             "choice_data_list": [
                 "Shii, só vem comigo por um minuto."
             ]
@@ -88,11 +89,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Você quer que eu deite\naqui e tire um<n>cochilo?"
+            "text": "Você quer que eu deite aqui e tire um<n>cochilo?"
         },
         {
             "name": "King Halo",
-            "text": "Muito bem, então. Eu suponho que<n>\nmesmo que eu não adormeça de fato,<n>\nrelaxar ainda tenha os seus<n>benefícios."
+            "text": "Muito bem, então. Eu suponho que<n>\nmesmo que eu não adormeça de fato,<n>\nrelaxar ainda tenha os seus benefícios."
         },
         {
             "name": "King Halo",
@@ -100,7 +101,7 @@
         },
         {
             "name": "King Halo",
-            "text": "<i>Suspiro...</i> Mas suponho que\nnão seja<n>tão ruim deitar e ficar\nolhando para o<n>céu assim. Hehe..."
+            "text": "<i>Suspiro...</i> Mas suponho que não seja tão<n>ruim\ndeitar e ficar olhando para o céu<n>assim. Hehe..."
         },
         {
             "name": "King Halo",
@@ -124,22 +125,22 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após o seu sono profundo, a King<n>Halo\nestá transbordando de energia e<n>motivação."
+            "text": "Após o seu sono profundo, a King Halo<n>está\ntransbordando de energia e<n>motivação."
         },
         {
             "name": "King Halo",
-            "text": "O quê?! Eu não acabei de dizer que<n>só as\nde segunda classe desistem<n>tão cedo?!"
+            "text": "O quê?! Eu não acabei de dizer que só<n>as\nde segunda classe desistem tão<n>cedo?!"
         },
         {
             "name": "King Halo",
-            "text": "Ser de primeira classe significa nunca<n>\ndesistir! Significa seguir em frente<n>\nmesmo quando as coisas ficam<n>difíceis!",
+            "text": "Ser de primeira classe significa nunca<n>\ndesistir! Significa seguir em frente<n>\nmesmo quando as coisas ficam difíceis!",
             "choice_data_list": [
                 "Eu entendo, mas vamos tentar\nver como as coisas fluem."
             ]
         },
         {
             "name": "King Halo",
-            "text": "<i>Suspiro.</i> Tudo bem, mas se eu sentir<n>\nque isso não é o suficiente, eu<n>mesma\ntomarei as rédeas da<n>situação."
+            "text": "<i>Suspiro.</i> Tudo bem, mas se eu sentir\nque<n>isso não é o suficiente, eu mesma<n>\ntomarei as rédeas da situação."
         },
         {
             "name": "King Halo",
@@ -163,11 +164,11 @@
         },
         {
             "name": "King Halo",
-            "text": "Isso foi um teste! Isso mesmo, um<n>teste!\nPara garantir que você não vai<n>deixar sua\naprendiz agir de forma<n>inconsequente!"
+            "text": "Isso foi um teste! Isso mesmo, um teste!<n>\nPara garantir que você não vai deixar<n>sua\naprendiz agir de forma<n>inconsequente!"
         },
         {
             "name": "King Halo",
-            "text": "Você me designou um treino<n>apropriado\npara o meu estado... Uma<n>ótima resposta.\nEu te concedo a nota<n>de aprovação!",
+            "text": "Você me designou um treino apropriado<n>\npara o meu estado... Uma ótima<n>resposta.\nEu te concedo a nota de<n>aprovação!",
             "choice_data_list": [
                 "Ainda bem que passei.",
                 "Ainda bem que passei."
@@ -179,11 +180,11 @@
         },
         {
             "name": "King Halo",
-            "text": "...Ufa. Eu estou bem pronta\npara um<n>descanso..."
+            "text": "...Ufa. Eu estou bem pronta para um<n>descanso..."
         },
         {
             "name": "Monólogo",
-            "text": "Essa dose leve de treino provou ser<n>mais\ndo que suficiente para a King<n>Halo hoje."
+            "text": "Essa dose leve de treino provou ser mais<n>\ndo que suficiente para a King Halo hoje."
         }
     ]
 }

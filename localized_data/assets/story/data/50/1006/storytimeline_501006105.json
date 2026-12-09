@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Faz um tempinho desde a\nnossa<n>última visita aqui...",
+            "text": "Faz um tempinho desde a\nnossa última<n>visita aqui...",
             "choice_data_list": [
                 "Que tal começarmos com o pé\ndireito e comermos alguma coisa?",
                 "Que tal começarmos com o pé\ndireito e comermos alguma coisa?"
@@ -14,11 +15,11 @@
         },
         {
             "name": "Oguri Cap",
-            "text": "Não, ainda não. Deixa eu guardar<n>\nminhas malas primeiro, aí\npodemos ir<n>direto pro treinamento."
+            "text": "Não, ainda não. Deixa eu guardar<n>minhas malas\nprimeiro, aí podemos ir<n>direto pro treinamento."
         },
         {
             "name": "Oguri Cap",
-            "text": "Minhas duas rivais, a Creek e a<n>Tama, estão\nme esperando... Preciso<n>ficar mais forte pra\nconseguir<n>enfrentá-las de igual pra igual."
+            "text": "Minhas duas rivais, a Creek e a Tama,<n>estão\nme esperando... Preciso ficar mais<n>forte pra\nconseguir enfrentá-las de igual<n>pra igual."
         },
         {
             "name": "Oguri Cap",
@@ -30,7 +31,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim nosso acampamento\nde<n>verão começa com tudo."
+            "text": "E assim nosso acampamento\nde verão<n>começa com tudo."
         }
     ]
 }

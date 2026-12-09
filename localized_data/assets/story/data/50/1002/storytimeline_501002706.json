@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Paramos em um shopping no<n>\ncaminho de volta de um passeio."
+            "text": "Paramos em um shopping no\ncaminho de<n>volta de um passeio."
         },
         {
             "name": "Silence Suzuka",
@@ -10,11 +11,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Gyaaah! I-i-isso é uma baita<n>enrascada!"
+            "text": "Gyaaah! I-i-isso é uma baita enrascada!"
         },
         {
             "name": "Silence Suzuka",
-            "text": "O que houve, Fukukitaru?\nVocê<n>parece um pouco aflita."
+            "text": "O que houve, Fukukitaru?\nVocê parece<n>um pouco aflita."
         },
         {
             "name": "Matikanefukukitaru",
@@ -22,22 +23,22 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Enfiiim! Por favor, direcione\nseu olhar<n>para cá!"
+            "text": "Enfiiim! Por favor, direcione seu olhar<n>para cá!"
         },
         {
             "name": "Silence Suzuka",
             "text": "Isso é um... hm...",
             "choice_data_list": [
-                "<i>Stupendo Jogo Divinatório\nde Compatibilidade?</i>"
+                "<i>Stupendo Jogo Divinatório de Compatibilidade?</i>"
             ]
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Exatamentchi! É só colocar seus<n>\nnomes e um dinherinho, e ele vai<n>\nadivinhar a compatibilidade de vocês!"
+            "text": "Exatamentchi! É só colocar seus\nnomes e<n>um dinherinho, e ele vai\nadivinhar a<n>compatibilidade de vocês!"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Segundo a palavra da\ngrande<n>Shiraoki, ver 100% de\ncompatibilidade<n>nisso traz boa sorte..."
+            "text": "Segundo a palavra da grande Shiraoki,<n>ver\n100% de compatibilidade nisso traz<n>boa sorte..."
         },
         {
             "name": "Matikanefukukitaru",
@@ -49,7 +50,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "É por isso que preciso da sua ajuda,<n>\nSuzuka! Pode acreditar, esse jogo é<n>\nsuper conhecido por ser mega<n>preciso!"
+            "text": "É por isso que preciso da sua ajuda,<n>\nSuzuka! Pode acreditar, esse jogo é<n>\nsuper conhecido por ser mega preciso!"
         },
         {
             "name": "Silence Suzuka",
@@ -61,11 +62,11 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Então, se você tem alguém\nem<n>mente, é só dizer!"
+            "text": "Então, se você tem alguém em mente, é<n>só dizer!"
         },
         {
             "name": "Silence Suzuka",
-            "text": "A grande Shiraoki é bem tranquila,<n>\nné? Quem eu deveria escolher,<n>então...",
+            "text": "A grande Shiraoki é bem tranquila, né?<n>\nQuem eu deveria escolher, então...",
             "choice_data_list": [
                 "Quer tentar comigo?",
                 "Quer tentar comigo?",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "A grande Shiraoki é bem tranquila,<n>\nné? Quem eu deveria escolher,<n>então...",
+            "text": "A grande Shiraoki é bem tranquila, né?<n>\nQuem eu deveria escolher, então...",
             "choice_data_list": [
                 "Quer tentar comigo?",
                 "Quer tentar comigo?",
@@ -111,15 +112,15 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Ooh! Tem algo nos nomes de vocês<n>que grita\ncompatibilidade! Isso só<n>pode ser o destino!"
+            "text": "Ooh! Tem algo nos nomes de vocês que<n>grita\ncompatibilidade! Isso só pode ser o<n>destino!"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hm, você parece muito empolgada,<n>mas não\nfique muito desapontada se<n>não for 100%, tá?"
+            "text": "Hm, você parece muito empolgada, mas<n>não\nfique muito desapontada se não for<n>100%, tá?"
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Impossível! Nem se esse fosse o<n>\nmais azarado dos dias azarados!"
+            "text": "Impossível! Nem se esse fosse o\nmais<n>azarado dos dias azarados!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -143,7 +144,7 @@
         },
         {
             "name": "Jogo",
-            "text": "100%! Vocês são destinados a<n>ficarem juntos!\nNão se esqueçam de<n>demonstrar gratidão um\nao outro<n>regularmente e terão boa fortuna!"
+            "text": "100%! Vocês são destinados a ficarem<n>juntos!\nNão se esqueçam de demonstrar<n>gratidão um\nao outro regularmente e<n>terão boa fortuna!"
         },
         {
             "name": "Matikanefukukitaru",
@@ -190,7 +191,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas a gente só coloca os nomes...<n>\nNão dá para dar tudo de si nisso, dá?"
+            "text": "Mas a gente só coloca os nomes...\nNão<n>dá para dar tudo de si nisso, dá?"
         },
         {
             "name": "Monólogo",
@@ -214,7 +215,7 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Eu vejo claramente! Nossa<n>\ncompatibilidade é perfeita. Como um<n>par\nde estátuas komainu diante de<n>um torii.",
+            "text": "Eu vejo claramente! Nossa<n>compatibilidade\né perfeita. Como um<n>par de estátuas\nkomainu diante de um<n>torii.",
             "choice_data_list": [
                 "Boa sorte!"
             ]
@@ -225,7 +226,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Mas acho que não tem mais nada<n>para fazer..."
+            "text": "Mas acho que não tem mais nada para<n>fazer..."
         },
         {
             "name": "Jogo",
@@ -241,11 +242,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Bom... Disse que a gente\ndeveria<n>tentar se desafiar."
+            "text": "Bom... Disse que a gente\ndeveria tentar<n>se desafiar."
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Essa deve ser a chave para<n>\nconseguir os últimos cinco por cento!<n>\nSuzuka! Não há tempo a perder..."
+            "text": "Essa deve ser a chave para conseguir\nos<n>últimos cinco por cento!\nSuzuka! Não há<n>tempo a perder..."
         },
         {
             "name": "Silence Suzuka",

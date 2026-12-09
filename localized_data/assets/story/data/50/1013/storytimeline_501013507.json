@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Entrego a Mejiro McQueen uma<n>\ncarta de fã que acabou de chegar."
+            "text": "Entrego a Mejiro McQueen uma\ncarta de<n>fã que acabou de chegar."
         },
         {
             "name": "Mejiro McQueen",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "As expectativas das pessoas são<n>\nalgo que nos faz refletir, não é?"
+            "text": "As expectativas das pessoas são\nalgo<n>que nos faz refletir, não é?"
         },
         {
             "name": "Mejiro McQueen",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Mejiro McQueen",
-            "text": "Minha avó já me disse essas<n>palavras. Sinto\nque finalmente estou<n>um pouco mais perto\nde compreender<n>seu verdadeiro significado.",
+            "text": "Minha avó já me disse essas palavras.<n>Sinto\nque finalmente estou um pouco<n>mais perto\nde compreender seu<n>verdadeiro significado.",
             "choice_data_list": [
                 "Tenho certeza de que a pessoa que escreveu\na carta ficaria feliz em ouvir isso também."
             ]
@@ -33,7 +34,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mejiro McQueen se dedica<n>alegremente ao\nmáximo durante toda<n>a sessão de treinamento."
+            "text": "Mejiro McQueen se dedica alegremente<n>ao\nmáximo durante toda a sessão de<n>treinamento."
         }
     ]
 }

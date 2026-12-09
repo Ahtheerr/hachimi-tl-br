@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Caster",
-            "text": "E aqui vem Air Groove, em uma<n>explosão\nde velocidade<n>impressionante! Não\nacredito! Ela<n>ultrapassou Silence Suzuka!"
+            "text": "E aqui vem Air Groove, em uma<n>explosão\nde velocidade impressionante!<n>Não\nacredito! Ela ultrapassou Silence<n>Suzuka!"
         },
         {
             "name": "Monólogo",
@@ -54,11 +55,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Foi por isso que eu pude desafiá-la<n>com\ncada última gota de energia que<n>eu tinha."
+            "text": "Foi por isso que eu pude desafiá-la com<n>\ncada última gota de energia que eu<n>tinha."
         },
         {
             "name": "Air Groove",
-            "text": "Nunca esquecerei esta\ncorrida<n>enquanto viver."
+            "text": "Nunca esquecerei esta corrida enquanto<n>viver."
         },
         {
             "name": "Silence Suzuka",
@@ -74,7 +75,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove retorna em meio a<n>aplausos\nensurdecedores que ecoam<n>por todos os lados.",
+            "text": "Air Groove retorna em meio a aplausos<n>\nensurdecedores que ecoam por todos os<n>lados.",
             "choice_data_list": [
                 "Air Groove!"
             ]

@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Satono Diamond",
@@ -6,7 +7,7 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "(O que achou do plano de negócios<n>\nque lhe enviei no outro dia?)"
+            "text": "(O que achou do plano de negócios\nque<n>lhe enviei no outro dia?)"
         },
         {
             "name": "Satono Diamond",
@@ -14,15 +15,15 @@
         },
         {
             "name": "Satono Diamond",
-            "text": "Certo, enviado. O que mais\neu<n>precisava verificar?"
+            "text": "Certo, enviado. O que mais\neu precisava<n>verificar?"
         },
         {
             "name": "Satono Diamond",
-            "text": "Hein? Como já é— Ah,\neu fiz de<n>novo... <i>Suspiro...</i>"
+            "text": "Hein? Como já é— Ah, eu\nfiz de novo...<n><i>Suspiro...</i>"
         },
         {
             "name": "Monólogo",
-            "text": "Satono Diamond acidentalmente<n>\npassou a noite toda acordada após<n>\nse empolgar demais com o trabalho."
+            "text": "Satono Diamond acidentalmente\npassou<n>a noite toda acordada após\nse empolgar<n>demais com o trabalho."
         }
     ]
 }

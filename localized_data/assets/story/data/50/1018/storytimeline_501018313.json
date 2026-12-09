@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Narrador",
-            "text": "Silence Suzuka manteve sua<n>\nliderança sobre Air Groove!"
+            "text": "Silence Suzuka manteve sua\nliderança<n>sobre Air Groove!"
         },
         {
             "name": "Narrador",
@@ -18,7 +19,7 @@
         },
         {
             "name": "Fã Feminina",
-            "text": "Que corrida, Suzuka! Sempre vou<n>\ntorcer por você das arquibancadas!"
+            "text": "Que corrida, Suzuka! Sempre vou\ntorcer<n>por você das arquibancadas!"
         },
         {
             "name": "Air Groove",
@@ -82,11 +83,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Estarei esperando pela\nnossa<n>próxima corrida."
+            "text": "Estarei esperando pela nossa próxima<n>corrida."
         },
         {
             "name": "Monólogo",
-            "text": "Enquanto deixamos o hipódromo,\na<n>expressão de Air Groove está\nmais<n>séria do que jamais vi."
+            "text": "Enquanto deixamos o hipódromo, a<n>expressão\nde Air Groove está mais séria<n>do que jamais vi."
         },
         {
             "name": "Air Groove",
@@ -106,14 +107,14 @@
         },
         {
             "name": "Air Groove",
-            "text": "Esse tipo de feito está...\nmuito além<n>de mim agora.",
+            "text": "Esse tipo de feito está...\nmuito além de<n>mim agora.",
             "choice_data_list": [
                 "Air Groove..."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove está claramente\nabatida.<n>Tento desesperadamente\npensar em<n>algo para dizer..."
+            "text": "Air Groove está claramente abatida.<n>Tento\ndesesperadamente pensar em<n>algo para dizer..."
         },
         {
             "name": "Air Groove",
@@ -121,11 +122,11 @@
         },
         {
             "name": "Air Groove",
-            "text": "Ainda temos treino amanhã.\nDevagar<n>e sempre, como sempre."
+            "text": "Ainda temos treino amanhã.\nDevagar e<n>sempre, como sempre."
         },
         {
             "name": "Air Groove",
-            "text": "Por enquanto, a corrida que<n>\nprecisamos mirar é a Sapporo Kinen.",
+            "text": "Por enquanto, a corrida que\nprecisamos<n>mirar é a Sapporo Kinen.",
             "color_text_info_list": [
                 "Sapporo Kinen"
             ]

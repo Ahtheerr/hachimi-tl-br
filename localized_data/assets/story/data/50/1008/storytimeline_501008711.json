@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Vodka",
@@ -10,7 +11,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Se eu continuar assim, nunca\nvou ser<n>a mais irada de todas!",
+            "text": "Se eu continuar assim, nunca\nvou ser a<n>mais irada de todas!",
             "choice_data_list": [
                 "Você vai vencer uma hora! Eu sei!",
                 "Você vai vencer uma hora! Eu sei!",
@@ -20,7 +21,7 @@
         },
         {
             "name": "Vodka",
-            "text": "Se eu continuar assim, nunca\nvou ser<n>a mais irada de todas!",
+            "text": "Se eu continuar assim, nunca\nvou ser a<n>mais irada de todas!",
             "choice_data_list": [
                 "Você vai vencer uma hora! Eu sei!",
                 "Você vai vencer uma hora! Eu sei!",
@@ -45,19 +46,19 @@
         },
         {
             "name": "Vodka",
-            "text": "...Funcionou, Treinador. Graças a<n>\nvocê... aquela sensação idiota de<n>\nfraqueza sumiu completamente."
+            "text": "...Funcionou, Treinador. Graças a\nvocê...<n>aquela sensação idiota de\nfraqueza<n>sumiu completamente."
         },
         {
             "name": "Vodka",
-            "text": "Você tá sempre cuidando de mim\ne<n>me empurrando pra frente."
+            "text": "Você tá sempre cuidando de mim\ne me<n>empurrando pra frente."
         },
         {
             "name": "Vodka",
-            "text": "Não posso ficar parada pra sempre!<n>Isso\nseria ainda mais patético do que<n>perder!"
+            "text": "Não posso ficar parada pra sempre! Isso<n>\nseria ainda mais patético do que perder!"
         },
         {
             "name": "Vodka",
-            "text": "Então tá decidido! Vou conseguir<n>\nessa vitória um dia e mostrar pra\ntodo<n>mundo o quanto sou irada!"
+            "text": "Então tá decidido! Vou conseguir\nessa<n>vitória um dia e mostrar pra\ntodo mundo<n>o quanto sou irada!"
         },
         {
             "name": "Vodka",
@@ -65,13 +66,13 @@
         },
         {
             "name": "Vodka",
-            "text": "Eu ainda não correspondi às<n>expectativas\ndos meus fãs... nem às<n>suas."
+            "text": "Eu ainda não correspondi às<n>\nexpectativas dos meus fãs... nem às suas."
         },
         {
             "name": "Vodka",
-            "text": "E, acima de tudo, ainda não mostrei a<n>mim\nmesma do que sou capaz de<n>verdade!",
+            "text": "E, acima de tudo, ainda não mostrei a<n>\nmim mesma do que sou capaz de<n>verdade!",
             "choice_data_list": [
-                "Então continue tentando, quantas\nvezes forem necessárias!"
+                "Então continue tentando,\nquantas vezes forem necessárias!"
             ]
         },
         {
@@ -88,7 +89,7 @@
         },
         {
             "name": "Vodka",
-            "text": "É só esperar, Treinador! Vou\ngarantir<n>que você veja o quanto\neu consigo<n>ser irada de verdade!"
+            "text": "É só esperar, Treinador! Vou garantir<n>que você\nveja o quanto eu consigo ser<n>irada de verdade!"
         }
     ]
 }

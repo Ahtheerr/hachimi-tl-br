@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Ah, desculpa. É que hoje não estou<n>\nme sentindo muito eu mesma..."
+            "text": "Ah, desculpa. É que hoje não estou\nme<n>sentindo muito eu mesma..."
         },
         {
             "name": "Super Creek",
@@ -45,7 +46,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Hehe! Tentar adivinhar o\nque é pode<n>ser divertido!",
+            "text": "Hehe! Tentar adivinhar o\nque é pode ser<n>divertido!",
             "choice_data_list": [
                 "Não foi nada de especial, na verdade."
             ]
@@ -56,7 +57,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Você quer que eu te pegue no colo,<n>não é?",
+            "text": "Você quer que eu te pegue no colo, não<n>é?",
             "choice_data_list": [
                 "Não é isso!"
             ]
@@ -71,15 +72,15 @@
         },
         {
             "name": "Super Creek",
-            "text": "Só existe uma coisa que está\nsempre<n>na sua cabeça, Treinador."
+            "text": "Só existe uma coisa que está\nsempre na<n>sua cabeça, Treinador."
         },
         {
             "name": "Super Creek",
-            "text": "Tudo bem. Tenho certeza de que o<n>treinamento\nvai correr tão bem quanto<n>sempre."
+            "text": "Tudo bem. Tenho certeza de que o<n>\ntreinamento vai correr tão bem quanto<n>sempre."
         },
         {
             "name": "Super Creek",
-            "text": "Prometo que não vou deixar\ntodo o<n>seu esforço ser em vão."
+            "text": "Prometo que não vou deixar\ntodo o seu<n>esforço ser em vão."
         },
         {
             "name": "Super Creek",
@@ -87,7 +88,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek abre um sorriso<n>travesso. Parece\nque ela voltou a ser<n>a mesma de sempre."
+            "text": "Super Creek abre um sorriso travesso.<n>Parece\nque ela voltou a ser a mesma de<n>sempre."
         },
         {
             "name": "Super Creek",
@@ -99,7 +100,7 @@
         },
         {
             "name": "Super Creek",
-            "text": "Simplesmente não consigo saber o<n>\nque está passando pela sua cabeça."
+            "text": "Simplesmente não consigo saber o\nque<n>está passando pela sua cabeça."
         },
         {
             "name": "Super Creek",
@@ -107,7 +108,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Super Creek está abatida. Parece que<n>\nainda precisamos animá-la um<n>pouco..."
+            "text": "Super Creek está abatida. Parece que<n>\nainda precisamos animá-la um pouco..."
         }
     ]
 }

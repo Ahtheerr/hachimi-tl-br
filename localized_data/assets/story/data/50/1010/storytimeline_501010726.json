@@ -1,8 +1,9 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Certo dia, enquanto\npasseio com<n>Taiki Shuttle..."
+            "text": "Certo dia, enquanto passeio com Taiki<n>Shuttle..."
         },
         {
             "name": "Taiki Shuttle",
@@ -18,15 +19,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "Ela aponta para uma máquina de<n>\npegar bichinhos de pelúcia, cheia\nde<n>pelúcias de Umamusume."
+            "text": "Ela aponta para uma máquina\nde pegar<n>bichinhos de pelúcia,\ncheia de pelúcias<n>de Umamusume."
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Diz aqui que elas se chamam<n>\"Cuties\"!\nE olha, fazem jus ao nome,<n>hehe!"
+            "text": "Diz aqui que elas se chamam \"Cuties\"!\nE<n>olha, fazem jus ao nome, hehe!"
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Aposto que minhas irmãzinhas<n>\nadorariam ganhar uma dessas.\nDevia<n>mandar algumas para elas!",
+            "text": "Aposto que minhas irmãzinhas<n>adorariam ganhar\numa dessas. Devia<n>mandar algumas para elas!",
             "choice_data_list": [
                 "Tudo bem, vou ganhar algumas para você!",
                 "Tudo bem, vou ganhar algumas para você!"
@@ -34,7 +35,7 @@
         },
         {
             "name": "Taiki Shuttle",
-            "text": "Vai mesmo?! Thank you so much!<n>Agora,\nvamos lá — mostre do que<n>você é capaz!"
+            "text": "Vai mesmo?! Thank you so much! Agora,<n>\nvamos lá — mostre do que você é capaz!"
         },
         {
             "name": "Monólogo",

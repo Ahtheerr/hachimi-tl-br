@@ -1,16 +1,17 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Maruzensky deixou sua marca\nna<n>Twinkle Series com inúmeros<n>\nresultados espetaculares."
+            "text": "Maruzensky deixou sua marca na<n>Twinkle\nSeries com inúmeros resultados<n>espetaculares."
         },
         {
             "name": "Monólogo",
-            "text": "Ela já era o centro das atenções<n>\ndesde antes da estreia, mas\nagora<n>está ainda mais renomada."
+            "text": "Ela já era o centro das atenções desde<n>antes da\nestreia, mas agora está ainda<n>mais renomada."
         },
         {
             "name": "Monólogo",
-            "text": "Ainda assim, ela conquistou mais\ndo<n>que apenas corridas incríveis..."
+            "text": "Ainda assim, ela conquistou mais\ndo que<n>apenas corridas incríveis..."
         },
         {
             "name": "Monólogo",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Nossa, quanta desconfiança! Você<n>\nsabe que eu estou sempre de olho<n>\nnas últimas tendências! Se eu digo<n>que\né supimpa, pode crer que é<n><i>firmeza!</i>"
+            "text": "Nossa, quanta desconfiança! Você sabe<n>que eu\nestou sempre de olho nas últimas<n>tendências! Se\neu digo que é supimpa,<n>pode crer que é <i>firmeza!</i>"
         },
         {
             "name": "Maruzensky",
@@ -52,7 +53,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Aqui sempre dá para curtir corridas<n>\nde arrebentar, seja torcendo no\nmeio<n>da galera ou correndo na pista!"
+            "text": "Aqui sempre dá para curtir corridas\nde<n>arrebentar, seja torcendo no\nmeio da<n>galera ou correndo na pista!"
         },
         {
             "name": "Espectador A",
@@ -60,7 +61,7 @@
         },
         {
             "name": "Espectador B",
-            "text": "É mesmo! Estou sempre torcendo por<n>você,\nMaruzensky! Boa sorte na<n>próxima corrida!"
+            "text": "É mesmo! Estou sempre torcendo por<n>você,\nMaruzensky! Boa sorte na próxima<n>corrida!"
         },
         {
             "name": "Maruzensky",
@@ -68,7 +69,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Você até pode encontrar Umamusume<n>\nfamosas... tipo eu! Hehe,<n>brincadeirinha! ♪",
+            "text": "Você até pode encontrar Umamusume<n>\nfamosas... tipo eu! Hehe, brincadeirinha!<n>♪",
             "choice_data_list": [
                 "É mesmo um point supimpa!",
                 "É mesmo um point supimpa!"
@@ -80,7 +81,7 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Agora vamos assistir a umas<n>\ncorridas emocionantes!"
+            "text": "Agora vamos assistir a umas\ncorridas<n>emocionantes!"
         },
         {
             "name": "Locutor",
@@ -104,7 +105,7 @@
         },
         {
             "name": "Espectador D",
-            "text": "Você é minha favorita pra\nsempre! Dá<n>tudo de si!"
+            "text": "Você é minha favorita pra sempre! Dá<n>tudo de si!"
         },
         {
             "name": "Colega Umamusume",
@@ -124,35 +125,27 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Beleza, vou ficar esperando!\nTe vejo<n>na pista!"
+            "text": "Beleza, vou ficar esperando! Te vejo na<n>pista!"
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe, tem mesmo tanta diversão<n>\npara aproveitar no hipódromo!"
+            "text": "Hehe, tem mesmo tanta diversão\npara<n>aproveitar no hipódromo!"
         },
         {
             "name": "Maruzensky",
-            "text": "No começo, eu não tinha certeza<n>\nsobre correr só pela diversão..."
+            "text": "No começo, eu não tinha certeza\nsobre<n>correr só pela diversão..."
         },
         {
             "name": "Maruzensky",
-            "text": "Foi por isso que fiquei relutante\nem<n>estrear. Até pensei que\ntalvez fosse<n>melhor nem correr..."
+            "text": "Foi por isso que fiquei relutante em<n>estrear. Até\npensei que talvez fosse<n>melhor nem correr..."
         },
         {
             "name": "Maruzensky",
-            "text": "Mas agora, estou muito\nfeliz por ter<n>continuado!"
+            "text": "Mas agora, estou muito feliz por ter<n>continuado!"
         },
         {
             "name": "Maruzensky",
-            "text": "Cercada por essas alunas adoráveis,<n>e\naté por rivais, estou curtindo como<n>nunca!"
-        },
-        {
-            "name": "Maruzensky",
-            "text": "Tudo graças ao seu apoio, Treinador!",
-            "choice_data_list": [
-                "Eu só estou me divertindo vendo você correr!",
-                "Eu só estou me divertindo vendo você correr!"
-            ]
+            "text": "Cercada por essas alunas adoráveis, e<n>até\npor rivais, estou curtindo como<n>nunca!"
         },
         {
             "name": "Maruzensky",
@@ -164,15 +157,23 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hehe! Seus elogios são o\nque mais<n>me deixam feliz!"
+            "text": "Tudo graças ao seu apoio, Treinador!",
+            "choice_data_list": [
+                "Eu só estou me divertindo vendo você correr!",
+                "Eu só estou me divertindo vendo você correr!"
+            ]
         },
         {
             "name": "Maruzensky",
-            "text": "Vou ter que corresponder\nàs suas<n>expectativas e te\nmostrar corridas<n>fantásticas!"
+            "text": "Hehe! Seus elogios são o\nque mais me<n>deixam feliz!"
         },
         {
             "name": "Maruzensky",
-            "text": "Você vai me assistir, né? Do seu<n>lugar\nespecial no meu banco do<n>passageiro!",
+            "text": "Vou ter que corresponder às suas<n>\nexpectativas e te mostrar corridas<n>fantásticas!"
+        },
+        {
+            "name": "Maruzensky",
+            "text": "Você vai me assistir, né? Do seu lugar<n>\nespecial no meu banco do passageiro!",
             "choice_data_list": [
                 "Sim, continue mandando bem!",
                 "Sim, continue mandando bem!"

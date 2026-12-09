@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Locutor",
@@ -14,7 +15,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "O aumento de sua popularidade\nleva<n>a cada vez mais aparições na<n>\ntelevisão e em revistas, e um dia,\nem<n>meio a toda essa cobertura..."
+            "text": "O aumento de sua popularidade leva a<n>cada\nvez mais aparições na televisão e<n>em revistas,\ne um dia, em meio a toda<n>essa cobertura..."
         },
         {
             "name": "Repórter A",
@@ -33,7 +34,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Hm, na verdade, eu estava me<n>\nperguntando uma coisa... Não que<n>\nseja grande coisa nem nada, mas..."
+            "text": "Hm, na verdade, eu estava me<n>\nperguntando uma coisa... Não que\nseja<n>grande coisa nem nada, mas..."
         },
         {
             "name": "Silence Suzuka",
@@ -44,22 +45,22 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "E não são só entrevistas. Também<n>\nestão me chamando para programas<n>\nde rádio e sessões de fotos com<n>\nmuito mais frequência do que antes...",
+            "text": "E não são só entrevistas. Também estão<n>me\nchamando para programas de rádio<n>e sessões de\nfotos com muito mais<n>frequência do que antes...",
             "choice_data_list": [
                 "(Espera... Ela realmente não sabe por quê?)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Silence Suzuka pode ser um pouco<n>\ndesligada, então é possível que ela<n>\nrealmente ainda não tenha percebido<n>\nque está no centro das atenções<n>agora."
+            "text": "Silence Suzuka pode ser um pouco<n>\ndesligada, então é possível que ela<n>\nrealmente ainda não tenha percebido<n>\nque está no centro das atenções agora."
         },
         {
             "name": "Monólogo",
-            "text": "Pensando que seria mais rápido<n>\nmostrar do que explicar, entrego a\nela<n>uma revista que recebi ontem."
+            "text": "Pensando que seria mais rápido\nmostrar<n>do que explicar, entrego a\nela uma<n>revista que recebi ontem."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Oh? Esta não é uma das\nrevistas que<n>me entrevistaram?",
+            "text": "Oh? Esta não é uma das\nrevistas que me<n>entrevistaram?",
             "choice_data_list": [
                 "Você já leu?"
             ]
@@ -77,23 +78,23 @@
         },
         {
             "name": "Monólogo",
-            "text": "Na capa, em destaque, estão as<n>palavras:\n\"A Umamusume Rumo a<n>um Sucesso\nSem Limites!\" O artigo<n>continua lá dentro..."
+            "text": "Na capa, em destaque, estão as<n>palavras:\n\"A Umamusume Rumo a um<n>Sucesso Sem\nLimites!\" O artigo continua<n>lá dentro..."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Perguntamos aos fãs de Silence<n>Suzuka\no que eles acham de sua<n>Umamusume\nfavorita, e foi isso que<n>responderam!"
+            "text": "Perguntamos aos fãs de Silence Suzuka<n>\no que eles acham de sua Umamusume<n>\nfavorita, e foi isso que responderam!"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Ela vence toda corrida que disputa!<n>\nNão tem a menor chance de alguém<n>\nsequer <i>sonhar</i> em derrotá-la agora!"
+            "text": "Ela vence toda corrida que disputa!\nNão<n>tem a menor chance de alguém\nsequer<n><i>sonhar</i> em derrotá-la agora!"
         },
         {
             "name": "Silence Suzuka",
-            "text": "Ela foi incrível no Tenno Sho de<n>outono!\nParecia até um sonho ver ela<n>correr."
+            "text": "Ela foi incrível no Tenno Sho de outono!<n>\nParecia até um sonho ver ela correr."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu vou assistir à próxima corrida dela<n>\ncuste o que custar! Ela é o nosso<n>\nsonho mais brilhante e radiante!"
+            "text": "Eu vou assistir à próxima corrida\ndela<n>custe o que custar! Ela é o nosso\nsonho<n>mais brilhante e radiante!"
         },
         {
             "name": "Silence Suzuka",
@@ -101,7 +102,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Isso é incrível... Tem tantos<n>\ncomentários carinhosos...",
+            "text": "Isso é incrível... Tem tantos\ncomentários<n>carinhosos...",
             "choice_data_list": [
                 "Todos estão empolgadíssimos\ncom o seu desempenho.",
                 "Todos estão empolgadíssimos\ncom o seu desempenho."
@@ -109,26 +110,26 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Será que eu... tenho ido tão bem<n>assim?"
+            "text": "Será que eu... tenho ido tão bem assim?"
         },
         {
             "name": "Monólogo",
-            "text": "Começo a enumerar quantas\ncorridas<n>graduadas ela venceu,\ncomeçando<n>pelo Tenno Sho de outono."
+            "text": "Começo a enumerar quantas corridas<n>\ngraduadas ela venceu, começando\npelo<n>Tenno Sho de outono."
         },
         {
             "name": "Silence Suzuka",
-            "text": "N-não pode ser. Eu\nrealmente venci<n>tudo isso?",
+            "text": "N-não pode ser. Eu realmente venci<n>tudo isso?",
             "choice_data_list": [
                 "Venceu! Você não tinha percebido?"
             ]
         },
         {
             "name": "Silence Suzuka",
-            "text": "Bem, na verdade, fico tão<n>concentrada\nem me manter à frente<n>do pelotão que\nnem acompanho<n>quantas vezes venço."
+            "text": "Bem, na verdade, fico tão concentrada<n>\nem me manter à frente do pelotão que<n>\nnem acompanho quantas vezes venço."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Ultimamente meu corpo tem estado<n>\ntão leve que tudo em que consigo<n>\npensar é em como correr é divertido."
+            "text": "Ultimamente meu corpo tem estado\ntão<n>leve que tudo em que consigo\npensar é<n>em como correr é divertido."
         },
         {
             "name": "Silence Suzuka",
@@ -140,11 +141,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Acho que é por isso que eu nem fazia<n>\nideia de que o meu jeito de correr<n>\nvinha inspirando tantas pessoas."
+            "text": "Acho que é por isso que eu nem fazia<n>\nideia de que o meu jeito de correr\nvinha<n>inspirando tantas pessoas."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Na verdade, elas estão ainda mais<n>\nfelizes com as minhas vitórias do que<n>eu."
+            "text": "Na verdade, elas estão ainda mais<n>\nfelizes com as minhas vitórias do que eu."
         },
         {
             "name": "Silence Suzuka",
@@ -155,11 +156,11 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "É uma honra carregar os\nsonhos de<n>tanta gente."
+            "text": "É uma honra carregar os sonhos de tanta<n>gente."
         },
         {
             "name": "Silence Suzuka",
-            "text": "Vou continuar correndo...\npara todo o<n>sempre."
+            "text": "Vou continuar correndo... para todo o<n>sempre."
         },
         {
             "name": "Monólogo",

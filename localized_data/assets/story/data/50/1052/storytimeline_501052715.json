@@ -1,4 +1,5 @@
 {
+    "no_wrap": true,
     "text_block_list": [
         {
             "name": "Haru Urara",
@@ -26,15 +27,15 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Deveras! Eu sempre treino o meu<n>\ncorpo sob o brilho das estrelas!"
+            "text": "Deveras! Eu sempre treino o meu\ncorpo<n>sob o brilho das estrelas!"
         },
         {
             "name": "Haru Urara",
-            "text": "Uau! Eu quero experimentar isso!<n>Parece\nser um jeito incrível de ficar<n>mais forte!"
+            "text": "Uau! Eu quero experimentar isso! Parece<n>\nser um jeito incrível de ficar mais forte!"
         },
         {
             "name": "Haru Urara",
-            "text": "Ei, Treinador! Eu vou fazer isso!<n>\nTreinamento das estrelas sem dúvida<n>vai\nme transformar na Umamusume<n>mais forte\nde todas! O primeiro lugar<n>já tá no papo!",
+            "text": "Ei, Treinador! Eu vou fazer isso!<n>\nTreinamento das estrelas sem dúvida vai<n>\nme transformar na Umamusume mais<n>forte\nde todas! O primeiro lugar já tá no<n>papo!",
             "choice_data_list": [
                 "Vai fundo!",
                 "A força também exige descanso."
@@ -42,7 +43,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "Esplêndido, minha cara! Mas eu\nnão<n>irei abdicar da luz estelar\ndo primeiro<n>lugar tão facilmente!"
+            "text": "Esplêndido, minha cara! Mas eu não irei<n>abdicar\nda luz estelar do primeiro lugar<n>tão facilmente!"
         },
         {
             "name": "Haru Urara",
@@ -72,7 +73,7 @@
         },
         {
             "name": "T.M. Opera O",
-            "text": "De fato, apenas ontem, eu imergi a<n>\nmim mesma em um banho de rosas!"
+            "text": "De fato, apenas ontem, eu imergi a\nmim<n>mesma em um banho de rosas!"
         },
         {
             "name": "Haru Urara",
@@ -84,7 +85,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Após pedir para pegar emprestado<n>\nalgumas pétalas de rosa, a Haru<n>Urara\nretorna ao seu quarto de ótimo<n>humor."
+            "text": "Após pedir para pegar emprestado<n>\nalgumas pétalas de rosa, a Haru Urara<n>\nretorna ao seu quarto de ótimo humor."
         }
     ]
 }

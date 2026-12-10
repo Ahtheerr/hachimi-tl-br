@@ -1,0 +1,489 @@
+{
+    "no_wrap": true,
+    "text_block_list": [
+        {
+            "name": "Monólogo",
+            "text": "Certa noite, enquanto Curren Chan\nme<n>leva pelo centro comercial..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ah! Ali está! Ali está! ♪"
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Venham tentar a sorte no nosso sorteio<n>de\nAno-Novo! O grande prêmio deste<n>ano é uma\nviagem para duas pessoas a<n>uma fonte termal!",
+            "color_text_info_list": [
+                "fonte termal"
+            ]
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Os vencedores do primeiro prêmio<n>levam\num hambúrguer de carne com<n>cenoura\ndeluxe! Os do segundo prêmio<n>ganham um\ncesto de cenouras! E os do<n>terceiro prêmio\npodem levar uma única<n>cenoura para casa!"
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Não percam essa oportunidade!<n>\nComprem um bilhete agora e\ngirem a<n>roleta para tentar a sorte!"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Vamos participar do sorteio!\n♪ Tenho<n>um bilhete!",
+            "choice_data_list": [
+                "É por isso que você me\ntrouxe ao centro comercial?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Vamos participar do sorteio!\n♪ Tenho<n>um bilhete!",
+            "choice_data_list": [
+                "É por isso que você me\ntrouxe ao centro comercial?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ehehe! Isso mesmo! ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Achei que seria tão divertido<n>\nparticiparmos juntos. ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Achei que seria tão divertido<n>\nparticiparmos juntas. ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "E quero que você me filme girando a<n>alavanca."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Para Curren Chan, parece que a<n>\npublicação nas redes sociais é mais<n>\nimportante do que o prêmio em si.",
+            "choice_data_list": [
+                "Tudo bem, vamos lá!"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Eu sabia que você diria isso.\n♪ Pegue<n>meu celular! ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Eu sabia que você diria isso.\n♪ Pegue<n>meu celular! ♪"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Tão fofa como sempre, Curren Chan\npõe<n>a mão na alavanca... e... e...",
+            "choice_data_list": [
+                "Vai girar ou não?!"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Seria sem graça se eu fizesse isso\nlogo<n>de cara! ♪ Certo, lá vou eu!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "...E ela gira! Uma pequena bolinha de<n>\nplástico cai pela abertura do globo..."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Minha nossa! Temos uma vencedora do<n>\ngrande prêmio! Venha buscar seu cupom<n>\npara a viagem à fonte termal! Parabéns!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: \\<itemname>",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ohhh!"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ohhh!",
+            "choice_data_list": [
+                "Você conseguiu!",
+                "Você conseguiu!"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Nossa! Nunca imaginei que\nganharia o<n>grande prêmio! ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Eu estava pensando que o cesto de<n>\ncenouras renderia a melhor foto, mas..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Acho que minha fofura acabou\natraindo<n>o prêmio principal! ♪"
+        },
+        {
+            "name": "Monólogo",
+            "text": "É bem a cara da Curren Chan presumir<n>que\nganharia pelo menos o segundo<n>prêmio..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "E aqui está! Pode ficar com ele!",
+            "choice_data_list": [
+                "Eu?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "E aqui está! Pode ficar com ele!",
+            "choice_data_list": [
+                "Eu?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Consegui um bom vídeo, então\nestou<n>feliz. ♪ Considere isso um<n>\nagradecimento por ter vindo comigo.",
+            "choice_data_list": [
+                "Mas..."
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ficaria muito feliz em saber que você<n>conseguiu\ndescansar um pouco, quando<n>quer que seja."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ficaria muito feliz em saber que você<n>conseguiu\ndescansar um pouco, quando<n>quer que seja."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Ela faz de tudo para conseguir o que<n>\nquer, mas não se importa muito com<n>\naquilo que ganha por acaso... Isso é tão<n>\na cara da Curren Chan. Mesmo assim...",
+            "choice_data_list": [
+                "Não, não posso aceitar."
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Aaaah. Que pena. Já dei para você.",
+            "choice_data_list": [
+                "Mas..."
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ah! Já sei..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Só vou pegar de volta se\nvocê conseguir<n>me alcançar!",
+            "choice_data_list": [
+                "...?!"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Preparar, já!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Mas, por mais que eu corra, não\ntenho a<n>menor chance de alcançá-la..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Muito bem, Irmãozão. Mas, infelizmente<n>\npara você, desta vez eu venci!",
+            "choice_data_list": [
+                "<i>Ofegante, ofegante...</i>"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Muito bem, Irmãzona. Mas, infelizmente<n>\npara você, desta vez eu venci!",
+            "choice_data_list": [
+                "<i>Ofegante, ofegante...</i>"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Nossa, você se esforçou de\nverdade!<n>Isso é tão a sua cara..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Nossa, você se esforçou de\nverdade!<n>Isso é tão a sua cara..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "É uma oportunidade de descansar\nsem<n>mim por perto, então você\ndeveria ter<n>aceitado desde o começo.",
+            "choice_data_list": [
+                "Você também precisa descansar, Curren.",
+                "Você também precisa descansar, Curren."
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "Ela se esforça muito, mas tem a<n>\ntendência de assumir tudo sozinha. Digo<n>\na ela que também precisa descansar."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "...Entendi. Você faria\nqualquer coisa por<n>mim, né?"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Você é incrível, Irmãozão..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Você é incrível, Irmãzona..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Está bem, você venceu. Acho que\nexiste<n>mesmo algo como alguém se\npreocupar<n>demais com você. Haha!",
+            "choice_data_list": [
+                "Entãooo..."
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Então!"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Vamos juntos quando tudo estiver mais<n>\ntranquilo e tivermos um tempinho. ♪"
+        },
+        {
+            "name": "Monólogo",
+            "text": "No fim, acabo ficando com o\ncupom da<n>viagem à fonte termal."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Parece que temos outra vencedora do<n>\nprimeiro prêmio! Parabéns! Você ganhou<n>um\nhambúrguer de carne com cenoura<n>deluxe!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: <itemname>",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Eba! ♪ Ouviu isso? Deluxe!",
+            "choice_data_list": [
+                "Parabéns!"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Mas tenho a impressão de que algo<n>\"deluxe\"\ndeveria ser mais do que apenas<n>um hambúrguer."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Quero que tudo seja deluxe,\ntipo uma<n>festa ou algo assim! ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Entãooo... vamos dar mais uma olhada<n>pelo\ncentro comercial antes de irmos<n>embora."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Quero comprar algumas decorações...<n>Ah!"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "A propósito, você gosta de cozinhar?",
+            "choice_data_list": [
+                "Por que a pergunta?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "A propósito, você gosta de cozinhar?",
+            "choice_data_list": [
+                "Por que a pergunta?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Só estou puxando assunto. Quanto a<n>mim..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Acho que gosto de cozinhar quando<n>preciso. ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Sabe, eu adoraria experimentar\nsua<n>comida algum dia."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Sabe, eu adoraria experimentar\nsua<n>comida algum dia."
+        },
+        {
+            "name": "Monólogo",
+            "text": "E assim, voltamos à academia e\nfazemos<n>uma festa com hambúrguer\nde carne<n>com cenoura deluxe..."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Por algum motivo, acabo cozinhando\ne<n>tendo que servir Curren Chan!"
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Temos uma vencedora do segundo<n>\nprêmio! Que dia de sorte! Você vai\nlevar<n>um cesto de cenouras para casa!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: <itemname>",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Uau! É um cesto enorme!"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Isso me lembra os festivais da colheita.<n>Aposto\nque ficariam fofas expostas<n>numa caixa. ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Minha roupa também tem\nlaranja hoje...<n>É perfeito!",
+            "choice_data_list": [
+                "Você estava... mirando nesse prêmio?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Hehe. É só uma coincidência. ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Acabei de ouvir que as cenouras\ndo<n>sorteio são suuuperdoces e\ntêm uma cor<n>laranja muito bonita!"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Pode me ajudar com algumas\nfotos<n>quando voltarmos?",
+            "choice_data_list": [
+                "Claro, posso tirar algumas fotos."
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Pode me ajudar com algumas\nfotos<n>quando voltarmos?",
+            "choice_data_list": [
+                "Claro, posso tirar algumas fotos."
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ah, não, não será você quem vai tirar as<n>fotos..."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Mais tarde, Curren Chan faz\numa<n>publicação com a legenda:<n>\n\"#TodasEssasCenouras<n>#ComidasPelaEquipe\"."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Olhem só! Você ganhou o terceiro<n>\nprêmio! Aqui está sua cenoura!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: <itemname>",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "...Uma cenoura, hein?",
+            "choice_data_list": [
+                "Decepcionada?"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Nããão..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Só estava pensando no que posso fazer<n>\ncom uma única cenoura. Mas já sei. ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Primeiro, coloco a cenoura ao\nlado do<n>meu rosto e... <i>Flash!</i> ♪"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Perfeito! ♪ Agora, uma legenda..."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "#DesafioDaCenoura #Cenoura<n>\n#PerfeitaParaFotos #CurrenChanFofa"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "...Acho que vou assar a cenoura."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Depois da publicação dela,<n>#DesafioDaCenoura\nfica em alta no<n>Umastagram por um tempo."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Ahhh, que azar! Parece que você tirou<n>\num bilhete em branco! Leve este pacote<n>\nde lenços como prêmio de consolação."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: <itemname>",
+            "color_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "...",
+            "choice_data_list": [
+                "Que pena...",
+                "Que pena..."
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Haha. Bem, fazer o quê? Afinal, é só um<n>sorteio."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ah, é mesmo. Quero fazer umas\ncompras<n>antes de voltar para casa."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Preciso de novos pincéis de\nmaquiagem<n>para minhas fotos e vídeos."
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Hmm... Também deveria comprar alguns<n>\nreservas, então acho que uns cem<n>devem bastar.",
+            "choice_data_list": [
+                "U-Uns cem?!"
+            ]
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ainda tem um tempinho? Pode vir<n>comigo?"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Ainda tem um tempinho? Pode vir<n>comigo?"
+        },
+        {
+            "name": "Curren Chan",
+            "text": "Também vamos participar do\nsorteio<n>mais umas cem vezes.",
+            "choice_data_list": [
+                "(Os olhos dela estão\nextremamente determinados!)"
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "Não há nada que Curren Chan odeie<n>mais\ndo que perder, então passo o resto<n>do dia\ntentando acalmá-la. Finalmente<n>consigo\ndepois de concordar em sair<n>com ela."
+        }
+    ]
+}

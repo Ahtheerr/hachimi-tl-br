@@ -3,18 +3,18 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Tenho estado terrivelmente ocupada<n>\nultimamente. Sei que isso é esperado, já<n>\nque estou treinando uma Umamusume<n>que\nparticipa da Twinkle Series, mas<n>mesmo assim...",
+            "text": "Tenho estado terrivelmente ocupada<n>\nultimamente. Sei que isso é esperado, já<n>que\nestou treinando uma Umamusume<n>que participa\nda Twinkle Series, mas<n>mesmo assim...",
             "choice_data_list": [
                 "(Eu nem sequer consegui arrumar nada...)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Há poeira acumulando nos quatro<n>cantos do\nmeu quarto. No entanto, não<n>tenho energia\npara limpar agora, então<n>sigo para a academia."
+            "text": "Há poeira acumulando nos quatro<n>cantos do\nmeu quarto. No entanto, não<n>tenho energia para\nlimpar agora, então<n>sigo para a academia."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Você aí! Peço desculpas pela\npergunta<n>repentina, mas poderia me\nconceder um<n>momento do seu tempo?",
+            "text": "Você aí! Peço desculpas pela pergunta<n>\nrepentina, mas poderia me conceder um<n>\nmomento do seu tempo?",
             "choice_data_list": [
                 "Você está falando comigo?",
                 "Você está falando comigo?"
@@ -22,17 +22,17 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Você é o treinador da Air Groove, não<n>é?\nTenho algo bastante importante para<n>discutir,\ne preciso de alguém em quem<n>eu possa confiar."
+            "text": "Você é o treinador da Air Groove, não<n>é? Tenho\nalgo bastante importante para<n>discutir, e preciso\nde alguém em quem<n>eu possa confiar."
         },
         {
-            "text": "Vou direto ao ponto. Limpar sua<n>residência\nseria uma tarefa que valeria a<n>pena?",
+            "text": "Vou direto ao ponto. Limpar sua<n>residência seria\numa tarefa que valeria a<n>pena?",
             "choice_data_list": [
                 "Uhhh..."
             ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Entendo sua confusão, mas este é um<n>assunto\nde extrema urgência. Por favor,<n>responda-me."
+            "text": "Entendo sua confusão, mas este é um<n>assunto de\nextrema urgência. Por favor,<n>responda-me."
         },
         {
             "name": "Symboli Rudolf",
@@ -43,22 +43,22 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Esplêndido! Um bom tamanho — nem<n>grande\ndemais, nem pequeno demais.<n>Espaço suficiente\npara ser satisfatório,<n>mas não tanto a ponto\nde exigir uma<n>quantidade irracional de tempo."
+            "text": "Esplêndido! Um bom tamanho — nem<n>grande\ndemais, nem pequeno demais.<n>Espaço suficiente\npara ser satisfatório,<n>mas não tanto a ponto de\nexigir uma<n>quantidade irracional de tempo."
         },
         {
-            "text": "E o mais importante, pertence\na alguém<n>confiável! Eu não\npoderia esperar<n>solução melhor!"
-        },
-        {
-            "name": "Symboli Rudolf",
-            "text": "Você poderia me dar cinco minutos?<n>\nApenas cinco minutos, e terei\nAir<n>Groove pronta na sua casa."
+            "text": "E o mais importante, pertence a alguém<n>\nconfiável! Eu não poderia esperar<n>solução\nmelhor!"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Tenho certeza de que você já\npercebeu,<n>mas ela estará limpando seu\nquarto! Por<n>favor, espere por nós lá!"
+            "text": "Você poderia me dar cinco minutos?<n>Apenas\ncinco minutos, e terei Air<n>Groove pronta na sua\ncasa."
+        },
+        {
+            "name": "Symboli Rudolf",
+            "text": "Tenho certeza de que você já percebeu,<n>mas ela\nestará limpando seu quarto! Por<n>favor, espere\npor nós lá!"
         },
         {
             "name": "Monólogo",
-            "text": "Sem saber exatamente o que está<n>\nacontecendo, volto para casa e espero<n>\nconforme o pedido de Symboli Rudolf."
+            "text": "Sem saber exatamente o que está<n>acontecendo,\nvolto para casa e espero<n>conforme o pedido de\nSymboli Rudolf."
         },
         {
             "name": "Air Groove",
@@ -66,14 +66,14 @@
         },
         {
             "name": "Air Groove",
-            "text": "A presidente me deu permissão para<n>\nlimpar seu quarto. Gostaria de começar<n>\nimediatamente, se não se importar.",
+            "text": "A presidente me deu permissão para<n>limpar seu\nquarto. Gostaria de começar<n>imediatamente, se\nnão se importar.",
             "choice_data_list": [
                 "C-claro. Er, obrigado?"
             ]
         },
         {
             "name": "Air Groove",
-            "text": "Pode relaxar. Isto não é caridade. É<n>apenas\num assunto pessoal, antes de<n>mais nada."
+            "text": "Pode relaxar. Isto não é caridade. É<n>apenas um\nassunto pessoal, antes de<n>mais nada."
         },
         {
             "name": "Air Groove",
@@ -85,7 +85,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Hm... Este lugar está muito mais<n>\nempoeirado do que parece. Mas nem\num<n>único cisco escapará de mim...",
+            "text": "Hm... Este lugar está muito mais<n>empoeirado do\nque parece. Mas nem um<n>único cisco escapará\nde mim...",
             "choice_data_list": [
                 "(Sobre o que ela está resmungando?)",
                 "(Sobre o que ela está resmungando?)"
@@ -93,10 +93,10 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Isto nem deveria precisar ser dito, mas<n>\nestou contando com você para manter<n>\nos acontecimentos de hoje em segredo.",
+            "text": "Isto nem deveria precisar ser dito, mas<n>estou\ncontando com você para manter<n>os\nacontecimentos de hoje em segredo.",
             "choice_data_list": [
-                "Você pode ao menos me dizer\ndo que se trata tudo isso?",
-                "Você pode ao menos me dizer\ndo que se trata tudo isso?"
+                "Você pode ao menos me dizer do que se trata\ntudo isso?",
+                "Você pode ao menos me dizer do que se trata\ntudo isso?"
             ]
         },
         {
@@ -105,7 +105,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "O conselho estudantil teve de lidar com<n>\nvários assuntos difíceis recentemente\n—<n>assuntos que têm causado um<n>\nconsiderável desgaste mental em nós."
+            "text": "O conselho estudantil teve de lidar com<n>vários\nassuntos difíceis recentemente —<n>assuntos que\ntêm causado um<n>considerável desgaste mental\nem nós."
         },
         {
             "name": "Symboli Rudolf",
@@ -113,7 +113,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Procurei você porque achei que\npoderia<n>proporcionar uma forma\nútil de aliviar<n>esse estresse.",
+            "text": "Procurei você porque achei que poderia<n>\nproporcionar uma forma útil de aliviar<n>esse\nestresse.",
             "choice_data_list": [
                 "Limpar... alivia o estresse?"
             ]
@@ -124,35 +124,35 @@
         },
         {
             "name": "Air Groove",
-            "text": "Oh não, não há espaço para compaixão<n>\nno campo de batalha! Conheça minha<n>\narma secreta... bicarbonato de sódio!"
+            "text": "Oh não, não há espaço para compaixão<n>no\ncampo de batalha! Conheça minha<n>arma\nsecreta... bicarbonato de sódio!"
         },
         {
             "name": "Monólogo",
-            "text": "Air Groove parece estar se divertindo.<n>\n...Talvez até um pouco <i>demais</i>."
+            "text": "Air Groove parece estar se divertindo.<n>...Talvez\naté um pouco <i>demais</i>."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Também fiquei surpreso quando a\nvi<n>assim pela primeira vez. É preciso\nmuita<n>coisa para chegar a esse ponto."
+            "text": "Também fiquei surpreso quando a vi<n>assim pela\nprimeira vez. É preciso muita<n>coisa para chegar a\nesse ponto."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Um dia encontrei ela limpando o chão<n>\nda sala do conselho estudantil. Cada<n>\núltimo cisco de poeira — erradicado.\nFoi<n>uma visão impressionante."
+            "text": "Um dia encontrei ela limpando o chão<n>da sala\ndo conselho estudantil. Cada<n>último cisco de\npoeira — erradicado. Foi<n>uma visão\nimpressionante."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Limpar é uma atividade que tem<n>resultados\npalpáveis, então imagino que<n>seja fácil\nsentir uma sensação de<n>realização com isso."
+            "text": "Limpar é uma atividade que tem<n>resultados\npalpáveis, então imagino que<n>seja fácil sentir\numa sensação de<n>realização com isso."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Depois perguntei a ela sobre\nisso, mas<n>parece que ela guarda\npouca memória<n>do processo em si."
+            "text": "Depois perguntei a ela sobre isso, mas<n>parece\nque ela guarda pouca memória<n>do processo em\nsi."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Mais uma vez, imploro que não conte<n>\nisso a ninguém. A reputação da minha<n>\nestimada mão direita está em jogo."
+            "text": "Mais uma vez, imploro que não conte<n>isso a\nninguém. A reputação da minha<n>estimada mão\ndireita está em jogo."
         },
         {
             "name": "Monólogo",
-            "text": "Tudo bem, mas parece estranho apenas<n>\nficar parado assistindo. Talvez eu<n>devesse...",
+            "text": "Tudo bem, mas parece estranho apenas<n>ficar\nparado assistindo. Talvez eu<n>devesse...",
             "choice_data_list": [
                 "Preparar alguns lanches.",
                 "Ajudar a Air Groove a limpar."
@@ -168,7 +168,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Sinto-me muito melhor\nagora. Obrigada,<n>Presidente."
+            "text": "Sinto-me muito melhor agora. Obrigada,<n>\nPresidente."
         },
         {
             "name": "Air Groove",
@@ -176,7 +176,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "Eu não disse nada... estranho...<n>\nenquanto limpava, disse?"
+            "text": "Eu não disse nada... estranho...<n>enquanto\nlimpava, disse?"
         },
         {
             "name": "Symboli Rudolf",
@@ -188,7 +188,7 @@
         },
         {
             "name": "Symboli Rudolf",
-            "text": "V-você deseja falar com ela\nenquanto<n>ela está nesse estado?!\nQ-que ideia<n>inovadora! M-mas eu..."
+            "text": "V-você deseja falar com ela enquanto<n>ela está\nnesse estado?! Q-que ideia<n>inovadora! M-mas\neu..."
         },
         {
             "name": "Air Groove",
@@ -203,7 +203,7 @@
         },
         {
             "name": "Air Groove",
-            "text": "E você, Presidente! Pegue\nessa escova<n>de dentes!"
+            "text": "E você, Presidente! Pegue essa escova<n>de\ndentes!"
         },
         {
             "name": "Symboli Rudolf",
@@ -211,7 +211,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Sob a intensa liderança da Air Groove,<n>todos\nnós temos uma animada sessão de<n>limpeza...\nou pelo menos é o que eu<n>gosto de acreditar."
+            "text": "Sob a intensa liderança da Air Groove,<n>todos\nnós temos uma animada sessão de<n>limpeza... ou\npelo menos é o que eu<n>gosto de acreditar."
         }
     ]
 }

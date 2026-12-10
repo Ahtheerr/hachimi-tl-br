@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Termino de escoltar <chrname><n>\nde volta aos dormitórios após\no treino<n>quando, de repente..."
+            "text": "Termino de escoltar <chrname><n>de volta\naos dormitórios após o treino<n>quando, de\nrepente..."
         },
         {
             "name": "Monólogo",
@@ -18,7 +18,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "S-Sinto muito, mas não! Vocês estão<n>\nincomodando nossas alunas, então\neu<n>agradeceria se saíssem da área!",
+            "text": "S-Sinto muito, mas não! Vocês estão<n>\nincomodando nossas alunas, então eu<n>\nagradeceria se saíssem da área!",
             "choice_data_list": [
                 "O que está acontecendo, Tazuna?"
             ]
@@ -33,7 +33,7 @@
         },
         {
             "name": "Repórter B",
-            "text": "Com licença! Você seria o\nTreinador<n><username>?",
+            "text": "Com licença! Você seria o Treinador<n>\n<username>?",
             "choice_data_list": [
                 "Isso mesmo..."
             ]
@@ -47,7 +47,7 @@
         },
         {
             "name": "Repórter B",
-            "text": "Dizem que você a faz correr até tarde<n>da\nnoite todos os dias, ou a faz sentar<n>em\ncima de uma pedra por três dias<n>seguidos,\nou a faz dar voltas andando<n>de bananeira.",
+            "text": "Dizem que você a faz correr até tarde<n>da noite\ntodos os dias, ou a faz sentar<n>em cima de uma\npedra por três dias<n>seguidos, ou a faz dar voltas\nandando<n>de bananeira.",
             "choice_data_list": [
                 "Nada disso é verdade!"
             ]
@@ -58,11 +58,11 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "O tempo todo eu estive tentando dizer<n>a\ntodos que esse artigo não passa de<n>calúnia!"
+            "text": "O tempo todo eu estive tentando dizer<n>a todos\nque esse artigo não passa de<n>calúnia!"
         },
         {
             "name": "Repórter C",
-            "text": "Então você afirma que tudo é mentira?<n>\nEste assunto envolve a própria<n>\nreputação da Academia Tracen!"
+            "text": "Então você afirma que tudo é mentira?<n>Este\nassunto envolve a própria<n>reputação da\nAcademia Tracen!"
         },
         {
             "name": "Diretora Akikawa",
@@ -70,7 +70,7 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Primeiro, permitam-me rejeitar essas<n>\nalegações! Categoricamente! <i>Ninguém</i><n>\nnesta academia jamais sujeitaria\nnossas<n>amadas alunas a tal sofrimento!"
+            "text": "Primeiro, permitam-me rejeitar essas<n>alegações!\nCategoricamente! <i>Ninguém</i><n>nesta academia\njamais sujeitaria nossas<n>amadas alunas a tal\nsofrimento!"
         },
         {
             "name": "Diretora Akikawa",
@@ -78,11 +78,11 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Todos os membros da mídia, eu suplico!<n>\nPor favor, tenham paciência por<n>enquanto!"
+            "text": "Todos os membros da mídia, eu suplico!<n>Por\nfavor, tenham paciência por<n>enquanto!"
         },
         {
             "name": "Repórter B",
-            "text": "...Muito bem. Mas da próxima vez você<n>\nterá que nos conceder uma entrevista."
+            "text": "...Muito bem. Mas da próxima vez você<n>terá que\nnos conceder uma entrevista."
         },
         {
             "name": "Monólogo",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Mais tarde, realizamos uma reunião\nna<n>sala da diretora sobre o assunto.\nDe<n>acordo com a Repórter Otonashi..."
+            "text": "Mais tarde, realizamos uma reunião na<n>sala da\ndiretora sobre o assunto. De<n>acordo com a\nRepórter Otonashi..."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "...Essencialmente, nosso foco em<n>conseguir\na cooperação do máximo de<n>veículos\nde mídia possível fez com que<n>nosso\ncontrole de qualidade ficasse<n>para trás."
+            "text": "...Essencialmente, nosso foco em<n>conseguir a\ncooperação do máximo de<n>veículos de mídia\npossível fez com que<n>nosso controle de\nqualidade ficasse<n>para trás."
         },
         {
             "name": "Repórter Otonashi",
@@ -106,27 +106,27 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Perdão! A responsabilidade não é<n>\napenas sua, Senhorita Otonashi!"
+            "text": "Perdão! A responsabilidade não é<n>apenas sua,\nSenhorita Otonashi!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Isso mesmo. O verdadeiro culpado\né o<n>indivíduo que escreveu aquele\nartigo<n>estranho em primeiro lugar!"
+            "text": "Isso mesmo. O verdadeiro culpado é o<n>indivíduo\nque escreveu aquele artigo<n>estranho em primeiro\nlugar!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Exato! Não será fácil conter os fatos<n>\nnovamente, dado o quanto a situação<n>escalou."
+            "text": "Exato! Não será fácil conter os fatos<n>novamente,\ndado o quanto a situação<n>escalou."
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Uma vez que um mal-entendido ganha o<n>\nmundo, é quase impossível eliminá-lo de<n>vez..."
+            "text": "Uma vez que um mal-entendido ganha o<n>mundo,\né quase impossível eliminá-lo de<n>vez..."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "De fato. Mas, da perspectiva da<n>\nacademia, é imperativo que garantamos<n>\na segurança de nossas alunas!"
+            "text": "De fato. Mas, da perspectiva da<n>academia, é\nimperativo que garantamos<n>a segurança de\nnossas alunas!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Com isso em mente, talvez seja\nmelhor<n>suspender temporariamente\no acesso da<n>mídia à academia."
+            "text": "Com isso em mente, talvez seja melhor<n>\nsuspender temporariamente o acesso da<n>mídia à\nacademia."
         },
         {
             "name": "Repórter Otonashi",
@@ -134,19 +134,19 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Não há desculpas para este incidente.<n><i>Eu</i>\npermiti que as coisas saíssem do<n>controle!"
+            "text": "Não há desculpas para este incidente.<n><i>Eu</i> permiti\nque as coisas saíssem do<n>controle!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Mas simplesmente não podemos\nfazer a<n>Twinkle Star Climax acontecer\nsem a<n>cooperação de vocês!"
+            "text": "Mas simplesmente não podemos fazer a<n>Twinkle\nStar Climax acontecer sem a<n>cooperação de\nvocês!"
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Não pretendemos cortar os laços com\no<n>evento completamente, é claro! Mas<n>\ndevemos reduzir a cobertura jornalística<n>\naté que o sentimento do público se<n>acalme."
+            "text": "Não pretendemos cortar os laços com o<n>evento\ncompletamente, é claro! Mas<n>devemos reduzir a\ncobertura jornalística<n>até que o sentimento do\npúblico se<n>acalme."
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Até que as coisas se acalmem? Você<n>\nquer dizer quando o evento tiver sido<n>\ncompletamente esquecido por todos?!"
+            "text": "Até que as coisas se acalmem? Você<n>quer dizer\nquando o evento tiver sido<n>completamente\nesquecido por todos?!"
         },
         {
             "name": "Diretora Akikawa",
@@ -154,7 +154,7 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Naturalmente, o repórter e o veículo\nde<n>mídia responsáveis por aquele\nartigo<n>calunioso não terão mais\nqualquer<n>envolvimento com as corridas!"
+            "text": "Naturalmente, o repórter e o veículo de<n>mídia\nresponsáveis por aquele artigo<n>calunioso não\nterão mais qualquer<n>envolvimento com as\ncorridas!"
         },
         {
             "name": "Repórter Otonashi",
@@ -169,7 +169,7 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Esta corrida é para <i>todas</i> as<n>Umamusume\nque possuem as<n>habilidades dignas\nde serem chamadas<n>de \"as maiores\"."
+            "text": "Esta corrida é para <i>todas</i> as<n>Umamusume que\npossuem as<n>habilidades dignas de serem\nchamadas<n>de \"as maiores\"."
         },
         {
             "name": "Repórter Otonashi",
@@ -177,11 +177,11 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "O momento da vitória delas merece\nser<n><i>glorioso!</i> Quero que a atmosfera\nseja<n>positivamente inebriante!"
+            "text": "O momento da vitória delas merece ser<n><i>glorioso!</i>\nQuero que a atmosfera seja<n>positivamente\ninebriante!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Assumirei a responsabilidade por esta<n>\nsituação e farei tudo ao meu alcance<n>para\ncolocá-la sob controle. Então, por<n>favor!"
+            "text": "Assumirei a responsabilidade por esta<n>situação e\nfarei tudo ao meu alcance<n>para colocá-la sob\ncontrole. Então, por<n>favor!"
         },
         {
             "name": "Diretora Akikawa",
@@ -193,22 +193,22 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "...Por favor, permitam-me\nrealizar uma<n>reportagem."
+            "text": "...Por favor, permitam-me realizar uma<n>\nreportagem."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Uma reportagem? Hmm, perplexo...<n>\nEstamos planejando limitar toda a<n>\ncobertura jornalística, e você está<n>\npedindo para escrever uma reportagem?"
+            "text": "Uma reportagem? Hmm, perplexo...<n>Estamos\nplanejando limitar toda a<n>cobertura jornalística,\ne você está<n>pedindo para escrever uma\nreportagem?"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Ela se chamará \"Bem de Perto\ncom o<n>Treinador <username>\"!",
+            "text": "Ela se chamará \"Bem de Perto com o<n>Treinador\n<username>\"!",
             "choice_data_list": [
                 "Bem de Perto?!"
             ]
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Sim! Acompanhando você todos\nos dias,<n>poderei mostrar ao mundo\nseus métodos<n>de treino incríveis."
+            "text": "Sim! Acompanhando você todos os dias,<n>poderei\nmostrar ao mundo seus métodos<n>de treino\nincríveis."
         },
         {
             "name": "Repórter Otonashi",
@@ -216,11 +216,11 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "E isso poderia servir também como\numa<n>peça publicitária! Você realmente<n>\npensou em tudo... Eu apoio totalmente!"
+            "text": "E isso poderia servir também como uma<n>peça\npublicitária! Você realmente<n>pensou em tudo...\nEu apoio totalmente!"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Suponho que, se for ela conduzindo\na<n>reportagem, não deve ser um\nfardo<n>muito grande para você.",
+            "text": "Suponho que, se for ela conduzindo a<n>\nreportagem, não deve ser um fardo<n>muito\ngrande para você.",
             "choice_data_list": [
                 "É verdade... Afinal, ela tem muito conhecimento."
             ]
@@ -231,15 +231,15 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "O que acontece se você precisar\nsair<n>antes da reportagem terminar\ne alguém<n>tiver que substituí-la?"
+            "text": "O que acontece se você precisar sair<n>antes da\nreportagem terminar e alguém<n>tiver que\nsubstituí-la?"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Não se preocupe, eu mesma cuidarei de<n>\ntoda esta reportagem, não importa o<n>que\naconteça. Mesmo que eu quebre<n>cada osso\ndo meu corpo e tenha que<n>rastejar de barriga!"
+            "text": "Não se preocupe, eu mesma cuidarei de<n>toda\nesta reportagem, não importa o<n>que aconteça.\nMesmo que eu quebre<n>cada osso do meu corpo\ne tenha que<n>rastejar de barriga!"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Este será o meu modo de\nassumir a<n>responsabilidade!"
+            "text": "Este será o meu modo de assumir a<n>\nresponsabilidade!"
         },
         {
             "name": "Tazuna Hayakawa",
@@ -247,27 +247,27 @@
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Hmm... Naturalmente, como chefe\nda<n>Academia Tracen, assumirei a<n>\nresponsabilidade pelo resultado..."
+            "text": "Hmm... Naturalmente, como chefe da<n>Academia\nTracen, assumirei a<n>responsabilidade pelo\nresultado..."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Questionamento! Gostaria de ouvir\nsua<n>opinião, Treinador <username>."
+            "text": "Questionamento! Gostaria de ouvir sua<n>opinião,\nTreinador <username>."
         },
         {
             "name": "Diretora Akikawa",
-            "text": "Tenho a firme convicção de que a<n>\ndecisão final deve recair sobre você,<n>\nparceiro da <chrname>!"
+            "text": "Tenho a firme convicção de que a<n>decisão final\ndeve recair sobre você,<n>parceiro da\n<chrname>!"
         },
         {
             "name": "Monólogo",
-            "text": "De repente, fico sem palavras. Um<n>\nambiente de treino estável ou apoio<n>\npúblico — o que seria melhor para o<n>\ndesenvolvimento da <chrname>?"
+            "text": "De repente, fico sem palavras. Um<n>ambiente de\ntreino estável ou apoio<n>público — o que seria\nmelhor para o<n>desenvolvimento da\n<chrname>?"
         },
         {
             "name": "Monólogo",
-            "text": "É verdade que o conhecimento da<n>Repórter\nOtonashi será um trunfo<n>poderoso.\nMas posso realmente confiar<n>nela?"
+            "text": "É verdade que o conhecimento da<n>Repórter\nOtonashi será um trunfo<n>poderoso. Mas posso\nrealmente confiar<n>nela?"
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Por favor... Deixe-me perseguir\nmeu<n>sonho por mais um pouco!",
+            "text": "Por favor... Deixe-me perseguir meu<n>sonho por\nmais um pouco!",
             "choice_data_list": [
                 "Eu...",
                 "Eu..."
@@ -279,9 +279,9 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "Para ser sincera, estou até um pouco<n>\nsurpresa que você tenha dado o ok.",
+            "text": "Para ser sincera, estou até um pouco<n>surpresa\nque você tenha dado o ok.",
             "choice_data_list": [
-                "Não quero ficar no caminho\ndo sonho de ninguém."
+                "Não quero ficar no caminho do sonho de\nninguém."
             ]
         },
         {
@@ -293,19 +293,19 @@
         },
         {
             "name": "Repórter Otonashi",
-            "text": "C-Certo! Farei o meu\nmelhor para não<n>atrapalhar!"
+            "text": "C-Certo! Farei o meu melhor para não<n>\natrapalhar!"
         },
         {
             "name": "Monólogo",
-            "text": "Ainda não tenho certeza de qual é o<n>sonho\nda Repórter Otonashi, mas se eu<n>negasse\na ela a oportunidade de<n>persegui-lo..."
+            "text": "Ainda não tenho certeza de qual é o<n>sonho da\nRepórter Otonashi, mas se eu<n>negasse a ela a\noportunidade de<n>persegui-lo..."
         },
         {
             "name": "Monólogo",
-            "text": "Sinto que também estaria virando\nas<n>costas para o sonho que<n>\n<chrname> e eu juramos realizar."
+            "text": "Sinto que também estaria virando as<n>costas para\no sonho que<n><chrname> e eu juramos\nrealizar."
         },
         {
             "name": "Monólogo",
-            "text": "E assim começa a cobertura \"bem\nde<n>perto\" da Repórter Otonashi!"
+            "text": "E assim começa a cobertura \"bem de<n>perto\" da\nRepórter Otonashi!"
         }
     ]
 }

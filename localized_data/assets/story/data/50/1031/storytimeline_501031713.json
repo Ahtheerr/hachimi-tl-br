@@ -3,15 +3,15 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Ines Fujin suffers an injury during<n>\ntraining, so I bring her to the infirmary."
+            "text": "Ines Fujin suffers an injury during<n>training, so I\nbring her to the infirmary."
         },
         {
             "name": "Ines Fujin",
-            "text": "I'm fine, I'm fine. It's nothing\nserious, so<n>don't worry."
+            "text": "I'm fine, I'm fine. It's nothing serious, so<n>don't\nworry."
         },
         {
             "name": "Ines Fujin",
-            "text": "See, I'm all patched up now, so\nlet's get<n>right back to training!",
+            "text": "See, I'm all patched up now, so let's get<n>right\nback to training!",
             "choice_data_list": [
                 "Are you sure you're okay?",
                 "Are you sure you're okay?"
@@ -19,11 +19,11 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Of course I'm sure! I can\nbarely feel the<n>pain anymore!"
+            "text": "Of course I'm sure! I can barely feel the<n>pain\nanymore!"
         },
         {
             "name": "Ines Fujin",
-            "text": "And I bet a bit of running will do<n>wonders\nfor my mood! I mean, I love<n>running! ♪",
+            "text": "And I bet a bit of running will do<n>wonders for my\nmood! I mean, I love<n>running! ♪",
             "choice_data_list": [
                 "I'm still worried, so please rest up.",
                 "As long as you don't overdo it."
@@ -31,7 +31,7 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "<i>Geez,</i> you're being dramatic. I'm<n>\nstronger than I look, you know.",
+            "text": "<i>Geez,</i> you're being dramatic. I'm<n>stronger than I\nlook, you know.",
             "choice_data_list": [
                 "But what if your injury worsens?"
             ]
@@ -42,15 +42,15 @@
         },
         {
             "name": "Ines Fujin",
-            "text": "Okay, fine. I'll rest up for today.\nI<n>wouldn't want to worry you."
+            "text": "Okay, fine. I'll rest up for today. I<n>wouldn't want\nto worry you."
         },
         {
             "name": "Monólogo",
-            "text": "A little disappointed, Ines\nFujin returns<n>to her dorm."
+            "text": "A little disappointed, Ines Fujin returns<n>to her\ndorm."
         },
         {
             "name": "Ines Fujin",
-            "text": "Nice! I knew you'd say yes!\nCome on,<n>let's hit the track!"
+            "text": "Nice! I knew you'd say yes! Come on,<n>let's hit the\ntrack!"
         },
         {
             "name": "Ines Fujin",
@@ -58,7 +58,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "In the middle of her light jog, Ines\nFujin's<n>face crumples up in pain.",
+            "text": "In the middle of her light jog, Ines Fujin's<n>face\ncrumples up in pain.",
             "choice_data_list": [
                 "Are you okay?"
             ]
@@ -73,19 +73,19 @@
         },
         {
             "name": "Monólogo",
-            "text": "We cut our training session short, and<n>\nInes Fujin trudges back to her dorm."
+            "text": "We cut our training session short, and<n>Ines Fujin\ntrudges back to her dorm."
         },
         {
             "name": "Ines Fujin",
-            "text": "...Phew. Looks like I should be\nokay if I<n>keep the exercises light."
+            "text": "...Phew. Looks like I should be okay if I<n>keep the\nexercises light."
         },
         {
             "name": "Ines Fujin",
-            "text": "Ehehe. I'm glad I powered through<n>\ntraining, even with my injury."
+            "text": "Ehehe. I'm glad I powered through<n>training, even\nwith my injury."
         },
         {
             "name": "Monólogo",
-            "text": "While monitoring her injury, Ines Fujin<n>\ncompletes a light training session."
+            "text": "While monitoring her injury, Ines Fujin<n>completes\na light training session."
         }
     ]
 }

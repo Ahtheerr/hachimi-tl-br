@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "One day, I bring <chrname>\nto<n>the infirmary for a checkup."
+            "text": "One day, I bring <chrname> to<n>the\ninfirmary for a checkup."
         },
         {
             "name": "???",
@@ -10,21 +10,21 @@
         },
         {
             "name": "???",
-            "text": "Are you hurt? Sick? Stressed?\nWhatever<n>it is, I treat it all!",
+            "text": "Are you hurt? Sick? Stressed? Whatever<n>it is, I\ntreat it all!",
             "choice_data_list": [
                 "Who are you?!"
             ]
         },
         {
             "name": "???",
-            "text": "Well, considering you're at the\nacademy<n>infirmary, I'd say that makes\nme your<n>trusty school nurse! Yup,\njust your<n>average school employee!",
+            "text": "Well, considering you're at the academy<n>\ninfirmary, I'd say that makes me your<n>trusty\nschool nurse! Yup, just your<n>average school\nemployee!",
             "choice_data_list": [
                 "...No you aren't?"
             ]
         },
         {
             "name": "???",
-            "text": "Ahaha! Guess there's no fooling you. I<n>\nsuppose I should start by giving you my<n>name."
+            "text": "Ahaha! Guess there's no fooling you. I<n>suppose I\nshould start by giving you my<n>name."
         },
         {
             "name": "???",
@@ -32,11 +32,11 @@
         },
         {
             "name": "???",
-            "text": "I am the (likely) savior of all<n>Umamusume,\nthe (self-proclaimed)<n>legendary\nacupuncturist with the magic<n>touch..."
+            "text": "I am the (likely) savior of all<n>Umamusume, the\n(self-proclaimed)<n>legendary acupuncturist with\nthe magic<n>touch..."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "The one and only Sasami\nAnshinzawa!<n>See? No worries! ☆",
+            "text": "The one and only Sasami Anshinzawa!<n>See? No\nworries! ☆",
             "choice_data_list": [
                 "..."
             ],
@@ -58,7 +58,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "No matter! No matter! We've made\nour<n>introductions, so lie down and\nlet me<n>put these needles to work!"
+            "text": "No matter! No matter! We've made our<n>\nintroductions, so lie down and let me<n>put these\nneedles to work!"
         },
         {
             "name": "Curren Chan",
@@ -66,18 +66,18 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Hahaha! No need to be scared! All I'm<n>\ngoing to do is slip these extraordinary<n>\nneedles precisely into your chakra<n>points."
+            "text": "Hahaha! No need to be scared! All I'm<n>going to\ndo is slip these extraordinary<n>needles precisely\ninto your chakra<n>points."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Then voilà, presto! Something<n>\nindescribable will happen!",
+            "text": "Then voilà, presto! Something<n>indescribable will\nhappen!",
             "choice_data_list": [
                 "(This is indescribably sketchy...)"
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "And let me assure you, there's<n>absolutely\nnothing sketchy about this at<n>all! It's\nnever gone anything less than<n>perfectly!"
+            "text": "And let me assure you, there's<n>absolutely\nnothing sketchy about this at<n>all! It's never gone\nanything less than<n>perfectly!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -87,11 +87,11 @@
             ]
         },
         {
-            "text": "Don't fret! This is my first time, so<n>\ntechnically, I've never failed a patient<n>either!"
+            "text": "Don't fret! This is my first time, so<n>technically,\nI've never failed a patient<n>either!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "And it's not like I have no experience!\nI<n>spent ten years under a legendary<n>\nmaster, fetching dri—I mean, training!"
+            "text": "And it's not like I have no experience! I<n>spent ten\nyears under a legendary<n>master, fetching dri—I\nmean, training!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -101,7 +101,7 @@
             ]
         },
         {
-            "text": "There's no way we're doing\nthis. I take<n><chrname>\nand head for the<n>door, when..."
+            "text": "There's no way we're doing this. I take<n>\n<chrname> and head for the<n>door,\nwhen..."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -109,18 +109,18 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "You're Curren Chan, aren't you?! The<n>\nUmamusume who, despite already being<n>\na popular Umastagrammer, continues\nto<n>probe the very depths of cuteness!",
+            "text": "You're Curren Chan, aren't you?! The<n>\nUmamusume who, despite already being<n>a\npopular Umastagrammer, continues to<n>probe the\nvery depths of cuteness!",
             "choice_data_list": [
                 "You've heard of her?"
             ]
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Have I heard of her? Of\ncourse I have!<n>I'm a big fan!"
+            "text": "Have I heard of her? Of course I have!<n>I'm a big\nfan!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "That's precisely why I'm here! To give<n>\nyou my support! Let me help you!"
+            "text": "That's precisely why I'm here! To give<n>you my\nsupport! Let me help you!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -128,11 +128,11 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Whoa... What should we do?\nMaybe we<n>should help her out..."
+            "text": "Whoa... What should we do? Maybe we<n>should\nhelp her out..."
         },
         {
             "name": "Curren Chan",
-            "text": "Whoa... What should we do?\nMaybe we<n>should help her out..."
+            "text": "Whoa... What should we do? Maybe we<n>should\nhelp her out..."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -155,7 +155,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Let's get to the good stuff! Which<n>chakra\nshould I activate? Do you want a<n>boost to your\nabilities? Your health? Or<n>maybe your <i>charm?</i>"
+            "text": "Let's get to the good stuff! Which<n>chakra should\nI activate? Do you want a<n>boost to your\nabilities? Your health? Or<n>maybe your <i>charm?</i>"
         },
         {
             "text": "I smell danger in the air, but I figure<n>there\nmight—and I emphasize <i>might</i>—be<n>a chance of\ngetting something special<n>out of this treatment."
@@ -172,11 +172,11 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So you want me to\nactivate<n>the strength chakra?"
+            "text": "I see, I see. So you want me to activate<n>the\nstrength chakra?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you\nready?<n>There's no going back after!",
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
@@ -184,7 +184,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate<n>\nthat chakra! Ollie, ollie, oxen free!"
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -210,7 +210,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "I feel like I'm a completely new person!\nI<n>might be even cuter than before!"
+            "text": "I feel like I'm a completely new person! I<n>might\nbe even cuter than before!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -221,20 +221,20 @@
             "text": "No waaay! I can't believe it! I'm a total<n>genius!"
         },
         {
-            "text": "<chrname> is overflowing with so<n>\nmuch power she's almost<n>unrecognizable!"
+            "text": "<chrname> is overflowing with so<n>much\npower she's almost<n>unrecognizable!"
         },
         {
-            "text": "We took a chance and it paid off! This is<n>\na great leap toward achieving our goal!"
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
         },
         {
             "text": "Oh..."
         },
         {
             "name": "Curren Chan",
-            "text": "Whoa... I feel limp... I think I\nmight be<n>done for the day..."
+            "text": "Whoa... I feel limp... I think I might be<n>done for\nthe day..."
         },
         {
-            "text": "<chrname>'s condition<n>\ndeteriorates rapidly."
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -242,18 +242,18 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the\ntime? I<n>should get going! Bye! ☆"
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
         },
         {
             "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So, you want me to\nactivate<n>the winning chakra?"
+            "text": "I see, I see. So, you want me to activate<n>the\nwinning chakra?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you\nready?<n>There's no going back after!",
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
@@ -261,7 +261,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate<n>\nthat chakra! Ollie, ollie, oxen free!"
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -288,7 +288,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "I feel like I'm a completely new person!\nI<n>might be even cuter than before!"
+            "text": "I feel like I'm a completely new person! I<n>might\nbe even cuter than before!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -299,10 +299,10 @@
             "text": "No waaay! I can't believe it! I'm a total<n>genius!"
         },
         {
-            "text": "I can sense a huge improvement\nin<n><chrname>'s skills!"
+            "text": "I can sense a huge improvement in<n>\n<chrname>'s skills!"
         },
         {
-            "text": "We took a chance and it paid off! This is<n>\na great leap toward achieving our goal!"
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
         },
         {
             "name": "Curren Chan",
@@ -310,10 +310,10 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Whoa... I feel limp... I think I\nmight be<n>done for the day..."
+            "text": "Whoa... I feel limp... I think I might be<n>done for\nthe day..."
         },
         {
-            "text": "<chrname>'s condition<n>\ndeteriorates rapidly."
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -321,18 +321,18 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the\ntime? I<n>should get going! Bye! ☆"
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
         },
         {
             "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So, you want me\nto activate<n>the health chakra?"
+            "text": "I see, I see. So, you want me to activate<n>the\nhealth chakra?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you\nready?<n>There's no going back after!",
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
@@ -340,7 +340,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate<n>\nthat chakra! Ollie, ollie, oxen free!"
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -367,7 +367,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "I feel like I'm a completely new person!\nI<n>might be even cuter than before!"
+            "text": "I feel like I'm a completely new person! I<n>might\nbe even cuter than before!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -378,10 +378,10 @@
             "text": "No waaay! I can't believe it! I'm a total<n>genius!"
         },
         {
-            "text": "<chrname>'s entire body\nis<n>radiating a healthy glow! She's\nthe<n>absolute picture of health!"
+            "text": "<chrname>'s entire body is<n>radiating a\nhealthy glow! She's the<n>absolute picture of\nhealth!"
         },
         {
-            "text": "We took a chance and it paid off! This is<n>\na great leap toward achieving our goal!"
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
         },
         {
             "name": "Curren Chan",
@@ -389,10 +389,10 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Whoa... I feel limp... I think I\nmight be<n>done for the day..."
+            "text": "Whoa... I feel limp... I think I might be<n>done for\nthe day..."
         },
         {
-            "text": "<chrname>'s condition<n>\ndeteriorates rapidly."
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -400,18 +400,18 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the\ntime? I<n>should get going! Bye! ☆"
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
         },
         {
             "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "I see, I see. So, you want me\nto activate<n>the charm chakra?"
+            "text": "I see, I see. So, you want me to activate<n>the\ncharm chakra?"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Then let's get started! Are you\nready?<n>There's no going back after!",
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
             "choice_data_list": [
                 "Go ahead.",
                 "Wait, hold on."
@@ -419,7 +419,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "All right, leave it to me! Time to locate<n>\nthat chakra! Ollie, ollie, oxen free!"
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -446,7 +446,7 @@
         },
         {
             "name": "Curren Chan",
-            "text": "I feel like I'm a completely new person!\nI<n>might be even cuter than before!"
+            "text": "I feel like I'm a completely new person! I<n>might\nbe even cuter than before!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -460,7 +460,7 @@
             "text": "<chrname> is overflowing with<n>charm!\nShe's bound to turn heads<n>everywhere she goes!"
         },
         {
-            "text": "We took a chance and it paid off! This is<n>\na great leap toward achieving our goal!"
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
         },
         {
             "name": "Curren Chan",
@@ -468,10 +468,10 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Whoa... I feel limp... I think I\nmight be<n>done for the day..."
+            "text": "Whoa... I feel limp... I think I might be<n>done for\nthe day..."
         },
         {
-            "text": "<chrname>'s condition<n>\ndeteriorates rapidly."
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
         },
         {
             "name": "Sasami Anshinzawa",
@@ -479,7 +479,7 @@
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Well, would you look at the\ntime? I<n>should get going! Bye! ☆"
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
         },
         {
             "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
@@ -494,7 +494,7 @@
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Hey! You there! I hope you know<n>\ntrespassers <i>will</i> be prosecuted!"
+            "text": "Hey! You there! I hope you know<n>trespassers <i>will</i>\nbe prosecuted!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -510,34 +510,34 @@
         },
         {
             "name": "Curren Chan",
-            "text": "Tazuna's amazing... Maybe that\nlady<n>really was dangerous..."
+            "text": "Tazuna's amazing... Maybe that lady<n>really was\ndangerous..."
         },
         {
             "name": "Curren Chan",
-            "text": "Ehehe. Thanks for protecting me. ♪ If<n>\nI'm ever in any trouble again, I should<n>\nprobably just dash right out of there!",
+            "text": "Ehehe. Thanks for protecting me. ♪ If<n>I'm ever in\nany trouble again, I should<n>probably just dash\nright out of there!",
             "choice_data_list": [
                 "Agreed.",
                 "Agreed."
             ]
         },
         {
-            "text": "I'm curious who this Anshinzawa<n>character\nreally is, but there's no use<n>ruminating over\nit. Best to forget about<n>today and move on."
+            "text": "I'm curious who this Anshinzawa<n>character really\nis, but there's no use<n>ruminating over it. Best to\nforget about<n>today and move on."
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Had a change of heart, did\nyou? No<n>worries, it happens!"
+            "text": "Had a change of heart, did you? No<n>worries, it\nhappens!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Go ahead and tell me which chakra\nyou<n>want me to activate, then!"
+            "text": "Go ahead and tell me which chakra you<n>want me\nto activate, then!"
         },
         {
             "name": "Sasami Anshinzawa",
-            "text": "Well?! Don't leave us in suspense! Wait\na<n>second... How long have I been here?"
+            "text": "Well?! Don't leave us in suspense! Wait a<n>\nsecond... How long have I been here?"
         },
         {
             "name": "Tazuna Hayakawa",
-            "text": "Hey! You there! I hope you know<n>\ntrespassers <i>will</i> be prosecuted!"
+            "text": "Hey! You there! I hope you know<n>trespassers <i>will</i>\nbe prosecuted!"
         },
         {
             "name": "Sasami Anshinzawa",
@@ -552,10 +552,10 @@
             "text": "Hey! Stop right there!"
         },
         {
-            "text": "The situation takes a sharp turn\nbefore I<n>can make a decision."
+            "text": "The situation takes a sharp turn before I<n>can\nmake a decision."
         },
         {
-            "text": "What was that all about?<n><chrname>\nand I look at each<n>other in bewilderment."
+            "text": "What was that all about?<n><chrname> and\nI look at each<n>other in bewilderment."
         }
     ]
 }

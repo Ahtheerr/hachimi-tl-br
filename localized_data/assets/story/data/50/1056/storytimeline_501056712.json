@@ -3,14 +3,14 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Matikanefukukitaru não aparece\npara<n>o treino, então vou procurá-la..."
+            "text": "A Matikanefukukitaru não aparece para<n>o\ntreino, então vou procurá-la..."
         },
         {
             "name": "Matikanefukukitaru",
             "text": "O presságio para tomar cuidado com<n>raios... de\nnovo?! Mas por quê? Está um<n>sol desses lá fora...",
             "choice_data_list": [
-                "Vejo que você está ocupada\nfazendo adivinhações...",
-                "Vejo que você está ocupada\nfazendo adivinhações..."
+                "Vejo que você está ocupada fazendo\nadivinhações...",
+                "Vejo que você está ocupada fazendo\nadivinhações..."
             ]
         },
         {
@@ -19,10 +19,10 @@
         },
         {
             "name": "Matikanefukukitaru",
-            "text": "Olhando melhor... A-aquelas nuvens<n>\nparecem meio ameaçadoras, não<n>parecem?",
+            "text": "Olhando melhor... A-aquelas nuvens<n>parecem\nmeio ameaçadoras, não<n>parecem?",
             "choice_data_list": [
-                "Não está esquecendo de alguma coisa?\nComeça com <i>t</i> e termina com <i>reino...</i>",
-                "Não está esquecendo de alguma coisa?\nComeça com <i>t</i> e termina com <i>reino...</i>"
+                "Não está esquecendo de alguma coisa? Começa\ncom <i>t</i> e termina com <i>reino...</i>",
+                "Não está esquecendo de alguma coisa? Começa\ncom <i>t</i> e termina com <i>reino...</i>"
             ]
         },
         {
@@ -39,7 +39,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Dou uma tempestade de broncas nela<n>\npara que isso não volte a acontecer."
+            "text": "Dou uma tempestade de broncas nela<n>para que\nisso não volte a acontecer."
         }
     ]
 }

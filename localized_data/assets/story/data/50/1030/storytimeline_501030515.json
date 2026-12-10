@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "Hoje, Rice Shower está usando sua<n>roupa\nde corrida exclusiva para uma<n>entrevista.\nNo momento, ela está<n>aguardando."
+            "text": "Hoje, Rice Shower está usando sua<n>roupa de\ncorrida exclusiva para uma<n>entrevista. No\nmomento, ela está<n>aguardando."
         },
         {
             "name": "Rice Shower",
@@ -18,7 +18,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Mas eu recebi as perguntas\nantes e pude<n>praticar minhas\nrespostas, então vai<n>ficar tudo bem!"
+            "text": "Mas eu recebi as perguntas antes e pude<n>\npraticar minhas respostas, então vai<n>ficar tudo\nbem!"
         },
         {
             "name": "Monólogo",
@@ -38,7 +38,7 @@
         },
         {
             "name": "Entrevistador A",
-            "text": "Houve algum tipo de confusão, e elas<n>\nforam entregues a você por engano."
+            "text": "Houve algum tipo de confusão, e elas<n>foram\nentregues a você por engano."
         },
         {
             "name": "Rice Shower",
@@ -58,7 +58,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Até a equipe da entrevista parece<n>\npreocupada. Também estou pensando<n>\nno que deveríamos fazer, quando..."
+            "text": "Até a equipe da entrevista parece<n>preocupada.\nTambém estou pensando<n>no que deveríamos\nfazer, quando..."
         },
         {
             "name": "Rice Shower",
@@ -66,7 +66,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Pode... me perguntar o que quiser!\nTudo<n>bem mesmo que sejam perguntas\npara<n>as quais eu não me preparei!",
+            "text": "Pode... me perguntar o que quiser! Tudo<n>bem\nmesmo que sejam perguntas para<n>as quais eu\nnão me preparei!",
             "choice_data_list": [
                 "Rice!"
             ]
@@ -77,10 +77,10 @@
         },
         {
             "name": "Entrevistador A",
-            "text": "R-realmente? Se você tiver\ncerteza, isso<n>nos ajudaria muito.",
+            "text": "R-realmente? Se você tiver certeza, isso<n>nos\najudaria muito.",
             "choice_data_list": [
-                "Se estiver tudo bem para você,\nentão deixe-a fazer a entrevista.",
-                "Se estiver tudo bem para você,\nentão deixe-a fazer a entrevista."
+                "Se estiver tudo bem para você, então deixe-a\nfazer a entrevista.",
+                "Se estiver tudo bem para você, então deixe-a\nfazer a entrevista."
             ]
         },
         {
@@ -105,7 +105,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Rice Shower responde às perguntas\ncom<n>confiança, e a entrevista\ntranscorre sem<n>nenhum problema."
+            "text": "Rice Shower responde às perguntas com<n>\nconfiança, e a entrevista transcorre sem<n>nenhum\nproblema."
         },
         {
             "name": "Rice Shower",
@@ -131,7 +131,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Ganhei tanta coragem usando esta<n>\nroupa durante a entrevista. Foi<n>\nigualzinho a quando estou correndo!",
+            "text": "Ganhei tanta coragem usando esta<n>roupa\ndurante a entrevista. Foi<n>igualzinho a quando\nestou correndo!",
             "choice_data_list": [
                 "Ela te deu apoio, hein?",
                 "Ela te deu apoio, hein?"
@@ -143,7 +143,7 @@
         },
         {
             "name": "Rice Shower",
-            "text": "O que mais me apoiou...\ne me deu mais<n>coragem..."
+            "text": "O que mais me apoiou... e me deu mais<n>\ncoragem..."
         },
         {
             "name": "Rice Shower",
@@ -183,11 +183,11 @@
         },
         {
             "name": "Rice Shower",
-            "text": "Então, por favor, por favor, continue<n>\nsempre acreditando em mim."
+            "text": "Então, por favor, por favor, continue<n>sempre\nacreditando em mim."
         },
         {
             "name": "Monólogo",
-            "text": "Faço um aceno tranquilizador,\ne ela<n>sorri para mim, radiante."
+            "text": "Faço um aceno tranquilizador, e ela<n>sorri para\nmim, radiante."
         }
     ]
 }

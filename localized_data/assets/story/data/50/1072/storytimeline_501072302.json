@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A Yaeno Muteki e eu viemos ao\ncentro<n>comercial comprar algumas<n>\nnecessidades diárias quando deparamos<n>\ncom uma multidão mais à frente."
+            "text": "A Yaeno Muteki e eu viemos ao centro<n>\ncomercial comprar algumas<n>necessidades diárias\nquando deparamos<n>com uma multidão mais à\nfrente."
         },
         {
             "name": "Yaeno Muteki",
@@ -11,18 +11,18 @@
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Venham todos e tentem a sorte no<n>nosso\nsorteio de Ano-Novo! O grande<n>prêmio deste\nano são férias nas fontes<n>termais para dois!",
+            "text": "Venham todos e tentem a sorte no<n>nosso sorteio\nde Ano-Novo! O grande<n>prêmio deste ano são\nférias nas fontes<n>termais para dois!",
             "choice_data_list": [
                 "férias nas fontes termais"
             ]
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "O primeiro lugar ganha um bife de<n>hambúrguer\nde cenoura de luxo! O<n>segundo lugar ganha\num caixote de<n>cenouras! E o terceiro lugar\npode levar<n>para casa uma única cenoura!"
+            "text": "O primeiro lugar ganha um bife de<n>hambúrguer\nde cenoura de luxo! O<n>segundo lugar ganha um\ncaixote de<n>cenouras! E o terceiro lugar pode\nlevar<n>para casa uma única cenoura!"
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Não deixem essa oportunidade passar!<n>\nPeguem seu bilhete agora e girem a<n>\nroleta para ter a chance de ganhar!"
+            "text": "Não deixem essa oportunidade passar!<n>Peguem\nseu bilhete agora e girem a<n>roleta para ter a\nchance de ganhar!"
         },
         {
             "name": "Yaeno Muteki",
@@ -30,11 +30,11 @@
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Opa, olá! Vocês dois estão indo para<n>casa?\nAntes disso, por acaso vocês não<n>teriam\num bilhete de sorteio aí com<n>vocês, teriam?"
+            "text": "Opa, olá! Vocês dois estão indo para<n>casa?\nAntes disso, por acaso vocês não<n>teriam um\nbilhete de sorteio aí com<n>vocês, teriam?"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Um bilhete de sorteio? De fato,\neu<n>tenho. Recebi um mais cedo."
+            "text": "Um bilhete de sorteio? De fato, eu<n>tenho.\nRecebi um mais cedo."
         },
         {
             "name": "Atendente do Sorteio",
@@ -45,7 +45,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hmm... Eu não gostaria de\ndesperdiçar o<n>bilhete, mas...",
+            "text": "Hmm... Eu não gostaria de desperdiçar o<n>bilhete,\nmas...",
             "choice_data_list": [
                 "Mas?",
                 "Mas?"
@@ -53,11 +53,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Quando eu era criança, certa vez destruí<n>\numa máquina de sorteio em um acesso<n>de\nfúria por não conseguir aceitar os<n>resultados."
+            "text": "Quando eu era criança, certa vez destruí<n>uma\nmáquina de sorteio em um acesso<n>de fúria por\nnão conseguir aceitar os<n>resultados."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Depois disso, fui proibida de participar<n>\nde quaisquer outros sorteios locais."
+            "text": "Depois disso, fui proibida de participar<n>de\nquaisquer outros sorteios locais."
         },
         {
             "name": "Yaeno Muteki",
@@ -65,7 +65,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Por favor, você poderia\ngirar a manivela<n>comigo?",
+            "text": "Por favor, você poderia girar a manivela<n>\ncomigo?",
             "choice_data_list": [
                 "Sem problema!"
             ]
@@ -76,15 +76,15 @@
         },
         {
             "name": "Monólogo",
-            "text": "A Yaeno Muteki e eu damos um\ngiro<n>suave na máquina de sorteio."
+            "text": "A Yaeno Muteki e eu damos um giro<n>suave na\nmáquina de sorteio."
         },
         {
             "name": "Monólogo",
-            "text": "Uma pequena bola de plástico\ncai pela<n>abertura da roleta..."
+            "text": "Uma pequena bola de plástico cai pela<n>abertura\nda roleta..."
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Macacos me mordam! Temos uma<n>vencedora\ndo prêmio principal! Venham<n>pegar o cupom\npara as suas férias nas<n>fontes termais! Parabéns!"
+            "text": "Macacos me mordam! Temos uma<n>vencedora do\nprêmio principal! Venham<n>pegar o cupom para\nas suas férias nas<n>fontes termais! Parabéns!"
         },
         {
             "name": "Monólogo",
@@ -105,7 +105,7 @@
             "name": "Yaeno Muteki",
             "text": "Quão fortuito.",
             "choice_data_list": [
-                "Ah, qual é! Você tem que\nse animar mais do que isso!"
+                "Ah, qual é! Você tem que se animar mais do que\nisso!"
             ]
         },
         {
@@ -114,7 +114,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Devo manter a compostura\nem todos os<n>momentos!",
+            "text": "Devo manter a compostura em todos os<n>\nmomentos!",
             "choice_data_list": [
                 "Você não precisa suprimir a sua alegria!"
             ]
@@ -145,52 +145,52 @@
             "name": "Yaeno Muteki",
             "text": "Gostaria que você usasse este cupom.",
             "choice_data_list": [
-                "Hã? Mas você o ganhou com\no seu bilhete de sorteio...",
-                "Hã? Mas você o ganhou com\no seu bilhete de sorteio..."
+                "Hã? Mas você o ganhou com o seu bilhete de\nsorteio...",
+                "Hã? Mas você o ganhou com o seu bilhete de\nsorteio..."
             ]
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Estive lhe observando enquanto<n>\ncaminha e notei que seus movimentos<n>\nestão um tanto rígidos, especialmente<n>\nno pescoço, nos ombros e na lombar."
+            "text": "Estive lhe observando enquanto<n>caminha e notei\nque seus movimentos<n>estão um tanto rígidos,\nespecialmente<n>no pescoço, nos ombros e na\nlombar."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Suspeito que esteja sofrendo de rigidez<n>\nmuscular, caso no qual recomendo ir\na<n>uma fonte termal para se recuperar."
+            "text": "Suspeito que esteja sofrendo de rigidez<n>\nmuscular, caso no qual recomendo ir a<n>uma\nfonte termal para se recuperar."
         },
         {
             "name": "Monólogo",
-            "text": "Ela está certa. Meus ombros e costas<n><i>estão</i>\nparecendo rígidos, mas quando<n>aponto\nque ela também deve estar<n>cansada..."
+            "text": "Ela está certa. Meus ombros e costas<n><i>estão</i>\nparecendo rígidos, mas quando<n>aponto que ela\ntambém deve estar<n>cansada..."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Absurdo. Eu sou a própria imagem da<n>\nsaúde. Graças à sua orientação, sequer<n>um\ntraço de fadiga perdura em meu<n>corpo.",
+            "text": "Absurdo. Eu sou a própria imagem da<n>saúde.\nGraças à sua orientação, sequer<n>um traço de\nfadiga perdura em meu<n>corpo.",
             "choice_data_list": [
-                "Claro, mas você com certeza ainda\npoderia aproveitar uma pausa.",
-                "Claro, mas você com certeza ainda\npoderia aproveitar uma pausa."
+                "Claro, mas você com certeza ainda poderia\naproveitar uma pausa.",
+                "Claro, mas você com certeza ainda poderia\naproveitar uma pausa."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Eu argumentaria que é especialmente<n>\nimportante que alguém como a Yaeno<n>\nMuteki, que mantém padrões<n>militantemente\naltos para si mesma,<n>faça pausas."
+            "text": "Eu argumentaria que é especialmente<n>\nimportante que alguém como a Yaeno<n>Muteki,\nque mantém padrões<n>militantemente altos para\nsi mesma,<n>faça pausas."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Hmm... treinar em uma fonte termal<n>poderia\nser uma mudança de ares<n>revigorante."
+            "text": "Hmm... treinar em uma fonte termal<n>poderia ser\numa mudança de ares<n>revigorante."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Felizmente, o cupom é para duas<n>\npessoas, então que tal o seguinte?"
+            "text": "Felizmente, o cupom é para duas<n>pessoas, então\nque tal o seguinte?"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Assim que nossa agenda abrir um<n>espaço,\npor que não vamos nós dois<n>juntos?",
+            "text": "Assim que nossa agenda abrir um<n>espaço, por\nque não vamos nós dois<n>juntos?",
             "choice_data_list": [
                 "Parece um ótimo plano!"
             ]
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Então está decidido. Deixarei\no cupom<n>sob seus cuidados."
+            "text": "Então está decidido. Deixarei o cupom<n>sob seus\ncuidados."
         },
         {
             "name": "Yaeno Muteki",
@@ -198,11 +198,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "E assim, a Yaeno Muteki e eu bolamos<n>\num plano divertido para o futuro!"
+            "text": "E assim, a Yaeno Muteki e eu bolamos<n>um plano\ndivertido para o futuro!"
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Parece que temos mais uma vencedora<n>do\nprimeiro lugar! Parabéns! Você leva<n>um\nbife de hambúrguer de cenoura de<n>luxo!"
+            "text": "Parece que temos mais uma vencedora<n>do\nprimeiro lugar! Parabéns! Você leva<n>um bife de\nhambúrguer de cenoura de<n>luxo!"
         },
         {
             "name": "Monólogo",
@@ -232,7 +232,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Já comi este bife de hambúrguer antes<n>\nem casa. Alguém deu um à minha\nfamília<n>como presente de fim de ano."
+            "text": "Já comi este bife de hambúrguer antes<n>em casa.\nAlguém deu um à minha família<n>como presente\nde fim de ano."
         },
         {
             "name": "Yaeno Muteki",
@@ -240,15 +240,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Levar este bife de hambúrguer de<n>cenoura\nde luxo sozinho não será o<n>suficiente."
+            "text": "Levar este bife de hambúrguer de<n>cenoura de\nluxo sozinho não será o<n>suficiente."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Vamos comprar um pouco\nde arroz e<n>voltar depressa!"
+            "text": "Vamos comprar um pouco de arroz e<n>voltar\ndepressa!"
         },
         {
             "name": "Monólogo",
-            "text": "A pedido da Yaeno Muteki, compramos<n>\num saco de arroz antes de ir para casa."
+            "text": "A pedido da Yaeno Muteki, compramos<n>um saco\nde arroz antes de ir para casa."
         },
         {
             "name": "Yaeno Muteki",
@@ -259,7 +259,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Não é maravilhoso? Como se pode<n>chamar\nesta combinação de bife de<n>hambúrguer de\ncenoura de luxo e arroz<n>se não de pura bênção?"
+            "text": "Não é maravilhoso? Como se pode<n>chamar esta\ncombinação de bife de<n>hambúrguer de cenoura\nde luxo e arroz<n>se não de pura bênção?"
         },
         {
             "name": "Yaeno Muteki",
@@ -267,11 +267,11 @@
         },
         {
             "name": "Monólogo",
-            "text": "Graças à Yaeno Muteki, tenho a chance<n>de me\ndeliciar com a suprema<n>combinação de bife\nde hambúrguer de<n>cenoura de luxo e arroz!"
+            "text": "Graças à Yaeno Muteki, tenho a chance<n>de me\ndeliciar com a suprema<n>combinação de bife de\nhambúrguer de<n>cenoura de luxo e arroz!"
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Temos uma vencedora do segundo<n>\nlugar! É o seu dia de sorte! Você vai<n>\npara casa com um caixote de cenouras!"
+            "text": "Temos uma vencedora do segundo<n>lugar! É o seu\ndia de sorte! Você vai<n>para casa com um caixote\nde cenouras!"
         },
         {
             "name": "Monólogo",
@@ -286,15 +286,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "De forma alguma conseguiremos<n>\nterminar todas elas sendo só nós dois."
+            "text": "De forma alguma conseguiremos<n>terminar todas\nelas sendo só nós dois."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Perdoe-me por lhe impor uma\npergunta<n>tão boba, mas..."
+            "text": "Perdoe-me por lhe impor uma pergunta<n>tão\nboba, mas..."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Como não estou familiarizada com os<n>\ndetalhes de como amizades funcionam,<n>há\nalgo que eu gostaria de confirmar<n>com você."
+            "text": "Como não estou familiarizada com os<n>detalhes\nde como amizades funcionam,<n>há algo que eu\ngostaria de confirmar<n>com você."
         },
         {
             "name": "Yaeno Muteki",
@@ -306,7 +306,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Sério? Então acho que prepararei alguns<n>\npratos para a Chiyono O e a Ardan."
+            "text": "Sério? Então acho que prepararei alguns<n>pratos\npara a Chiyono O e a Ardan."
         },
         {
             "name": "Sakura Chiyono O",
@@ -314,43 +314,43 @@
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Muito obrigada pelo banquete\ncaseiro<n>de cenouras, Yaeno!"
+            "text": "Muito obrigada pelo banquete caseiro<n>de\ncenouras, Yaeno!"
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Tudo estava deleitável. Gostei em<n>especial\ndo sabor refrescante do arroz<n>de cenoura."
+            "text": "Tudo estava deleitável. Gostei em<n>especial do\nsabor refrescante do arroz<n>de cenoura."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "...! F... Fico feliz que ambas\ntenham<n>apreciado a refeição."
+            "text": "...! F... Fico feliz que ambas tenham<n>apreciado a\nrefeição."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Cenouras são altamente nutritivas,<n>\nentão quando adquiri tal fartura delas,<n>\npensei em vocês duas na mesma hora."
+            "text": "Cenouras são altamente nutritivas,<n>então\nquando adquiri tal fartura delas,<n>pensei em\nvocês duas na mesma hora."
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Sei que foi presunçoso, mas espero\nque<n>me perdoem por aparecer\ntão de<n>repente com tantas."
+            "text": "Sei que foi presunçoso, mas espero que<n>me\nperdoem por aparecer tão de<n>repente com\ntantas."
         },
         {
             "name": "Mejiro Ardan",
-            "text": "Puxa vida... Você não tem do que se<n>\ndesculpar, Yaeno. Muito obrigada por<n>\nisto. Hehehe. Fico imensamente feliz por<n>\nvocê pensar em nós com tanto carinho."
+            "text": "Puxa vida... Você não tem do que se<n>desculpar,\nYaeno. Muito obrigada por<n>isto. Hehehe. Fico\nimensamente feliz por<n>você pensar em nós com\ntanto carinho."
         },
         {
             "name": "Sakura Chiyono O",
-            "text": "Eu também! É exatamente isso que<n>querem\ndizer quando dizem: \"Mostre<n>humanidade ao\nseu inimigo e uma<n>cenoura para a sua rival!\""
+            "text": "Eu também! É exatamente isso que<n>querem dizer\nquando dizem: \"Mostre<n>humanidade ao seu\ninimigo e uma<n>cenoura para a sua rival!\""
         },
         {
             "name": "Yaeno Muteki",
-            "text": "...Hmm? Por que sinto que já\nouvi algo<n>semelhante antes?"
+            "text": "...Hmm? Por que sinto que já ouvi algo<n>\nsemelhante antes?"
         },
         {
             "name": "Monólogo",
-            "text": "Provérbios interessantes à parte, a<n>\nYaeno Muteki parece mais do que<n>\nsatisfeita por as duas terem gostado dos<n>\npratos de cenoura que ela preparou."
+            "text": "Provérbios interessantes à parte, a<n>Yaeno\nMuteki parece mais do que<n>satisfeita por as duas\nterem gostado dos<n>pratos de cenoura que ela\npreparou."
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Mas olhem só para isto! Você ganhou o<n>\nterceiro lugar! Aqui está a sua cenoura!"
+            "text": "Mas olhem só para isto! Você ganhou o<n>terceiro\nlugar! Aqui está a sua cenoura!"
         },
         {
             "name": "Monólogo",
@@ -369,7 +369,7 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Eles também rendem um bom almoço<n>\nquando servidos com bolinhos de arroz.",
+            "text": "Eles também rendem um bom almoço<n>quando\nservidos com bolinhos de arroz.",
             "choice_data_list": [
                 "É uma ótima ideia!",
                 "É uma ótima ideia!"
@@ -385,15 +385,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Gostaria de provar um pouco assim\nque<n>estiver pronto? Trarei para a\nnossa<n>próxima sessão de treinamento."
+            "text": "Gostaria de provar um pouco assim que<n>estiver\npronto? Trarei para a nossa<n>próxima sessão de\ntreinamento."
         },
         {
             "name": "Monólogo",
-            "text": "No dia seguinte, a Yaeno Muteki e eu<n>\ncomemos a cenoura em conserva. Está<n>uma\ndelícia, com a quantidade exata de<n>sal!"
+            "text": "No dia seguinte, a Yaeno Muteki e eu<n>comemos\na cenoura em conserva. Está<n>uma delícia, com a\nquantidade exata de<n>sal!"
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "Ahhh, que azar! Parece que você tirou<n>uma\nem branco! Leve este pacote de<n>lenços\nde papel como prêmio de<n>consolação."
+            "text": "Ahhh, que azar! Parece que você tirou<n>uma em\nbranco! Leve este pacote de<n>lenços de papel\ncomo prêmio de<n>consolação."
         },
         {
             "name": "Monólogo",
@@ -415,15 +415,15 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Sim. Por acaso não estava testando para<n>ver\nse eu seria capaz de aceitar com<n>calma até\no mais amargo dos resultados<n>no sorteio?"
+            "text": "Sim. Por acaso não estava testando para<n>ver se\neu seria capaz de aceitar com<n>calma até o mais\namargo dos resultados<n>no sorteio?"
         },
         {
             "name": "Atendente do Sorteio",
-            "text": "O quê?! Por que eu sequer\ncogitaria<n>fazer tal coisa?!"
+            "text": "O quê?! Por que eu sequer cogitaria<n>fazer tal\ncoisa?!"
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Heh. Você não precisa tentar esconder a<n>\nverdade. Sei que estou meramente<n>colhendo\no que plantei há muito, muito<n>tempo."
+            "text": "Heh. Você não precisa tentar esconder a<n>\nverdade. Sei que estou meramente<n>colhendo o\nque plantei há muito, muito<n>tempo."
         },
         {
             "name": "Yaeno Muteki",
@@ -443,11 +443,11 @@
         },
         {
             "name": "Yaeno Muteki",
-            "text": "Se isso não é a definição de boa sorte,<n>\nentão o que é? E não apenas isso..."
+            "text": "Se isso não é a definição de boa sorte,<n>então o\nque é? E não apenas isso..."
         },
         {
             "name": "Monólogo",
-            "text": "Eu não diria que a Yaeno Muteki está<n>\nperfeitamente recomposta, mas ela<n>\nconsegue se manter razoavelmente<n>calma,\ndemonstrando apenas uma<n>pitada de decepção."
+            "text": "Eu não diria que a Yaeno Muteki está<n>\nperfeitamente recomposta, mas ela<n>consegue se\nmanter razoavelmente<n>calma, demonstrando\napenas uma<n>pitada de decepção."
         }
     ]
 }

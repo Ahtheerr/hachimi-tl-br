@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Silence Suzuka",
-            "text": "Desculpe, Treinador. Logo\nvou poder<n>correr de novo.",
+            "text": "Desculpe, Treinador. Logo vou poder<n>correr de\nnovo.",
             "choice_data_list": [
                 "Tudo bem. Você deveria descansar hoje."
             ]
@@ -17,7 +17,7 @@
             "text": "Hm, depois de descansar um pouco,<n>você acha\nque eu poderia voltar a correr<n>um pouco?",
             "choice_data_list": [
                 "Você só vai piorar se forçar.",
-                "Assim que melhorar, você\npoderá correr o quanto quiser!"
+                "Assim que melhorar, você poderá correr o\nquanto quiser!"
             ]
         },
         {
@@ -25,7 +25,7 @@
             "text": "Hm, depois de descansar um pouco,<n>você acha\nque eu poderia voltar a correr<n>um pouco?",
             "choice_data_list": [
                 "Você só vai piorar se forçar.",
-                "Assim que melhorar, você\npoderá correr o quanto quiser!"
+                "Assim que melhorar, você poderá correr o\nquanto quiser!"
             ]
         },
         {
@@ -42,7 +42,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu respeito o pedido da Suzuka e fico<n>ao\nlado dela na enfermaria até o<n>anoitecer."
+            "text": "Eu respeito o pedido da Suzuka e fico<n>ao lado\ndela na enfermaria até o<n>anoitecer."
         },
         {
             "name": "Silence Suzuka",
@@ -50,7 +50,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Eu não vou poder correr hoje, certo?<n>\nQue pena. Ainda está tão claro lá fora..."
+            "text": "Eu não vou poder correr hoje, certo?<n>Que pena.\nAinda está tão claro lá fora..."
         },
         {
             "name": "Silence Suzuka",
@@ -66,7 +66,7 @@
         },
         {
             "name": "Silence Suzuka",
-            "text": "Certo. Vou melhorar o mais rápido<n>\npossível, para poder correr."
+            "text": "Certo. Vou melhorar o mais rápido<n>possível,\npara poder correr."
         },
         {
             "name": "Silence Suzuka",
@@ -74,7 +74,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Parece que Silence Suzuka está\nardendo<n>de determinação apesar da\nlesão. É<n>melhor eu ir procurar novos\npercursos<n>para correr imediatamente."
+            "text": "Parece que Silence Suzuka está ardendo<n>de\ndeterminação apesar da lesão. É<n>melhor eu ir\nprocurar novos percursos<n>para correr\nimediatamente."
         }
     ]
 }

@@ -3,7 +3,7 @@
     "text_block_list": [
         {
             "name": "Corredora A",
-            "text": "Eu consigo passá-la, eu consigo<n>passá-la,\neu consigo passá-la!<n>HAAAAAH!"
+            "text": "Eu consigo passá-la, eu consigo<n>passá-la, eu\nconsigo passá-la!<n>HAAAAAH!"
         },
         {
             "text": "Até parece que eu vou deixar!<n>GRAAAAAH!"
@@ -14,7 +14,7 @@
         },
         {
             "name": "Narrador",
-            "text": "Elas estão chegando na quarta\ncurva!<n>Qual de nossas corredoras\nserá a<n>primeira a se desgarrar?!"
+            "text": "Elas estão chegando na quarta curva!<n>Qual de\nnossas corredoras será a<n>primeira a se\ndesgarrar?!"
         },
         {
             "name": "Espectadores",
@@ -30,10 +30,10 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(...Quente! Está tão quente! Sinto\nque<n>estou queimando... como se a\nminha<n>alma estivesse em chamas!)"
+            "text": "(...Quente! Está tão quente! Sinto que<n>estou\nqueimando... como se a minha<n>alma estivesse em\nchamas!)"
         },
         {
-            "text": "Você está se divertindo... não está?<n>Você\nquer fazer isso. Você quer<n>continuar... mais\nlonge... e mais rápida<n>do que qualquer outra!"
+            "text": "Você está se divertindo... não está?<n>Você quer\nfazer isso. Você quer<n>continuar... mais longe... e\nmais rápida<n>do que qualquer outra!"
         },
         {
             "text": "(Mas como você não pode... eu vou!)"
@@ -56,7 +56,7 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(Foi divertido. Meu peito está<n>palpitando.\nMe sinto satisfeita. Isso foi<n>o melhor\nde todos... o absoluto<n>melhor...)"
+            "text": "(Foi divertido. Meu peito está<n>palpitando. Me\nsinto satisfeita. Isso foi<n>o melhor de todos... o\nabsoluto<n>melhor...)"
         },
         {
             "name": "Admire Vega",
@@ -64,11 +64,11 @@
         },
         {
             "name": "Espectador A",
-            "text": "Incrível! O nome dela era Admire Vega,<n>não\nera? Aquele sprint na reta final foi<n>inacreditável!"
+            "text": "Incrível! O nome dela era Admire Vega,<n>não era?\nAquele sprint na reta final foi<n>inacreditável!"
         },
         {
             "name": "Espectador B",
-            "text": "Dá uma olhada neste artigo! A mãe dela<n>\nse tornou campeã da Tiara Dupla<n>durante\na sua carreira. Aposto que a<n>filha dela\ntambém vai fazer o mesmo<n>sucesso!"
+            "text": "Dá uma olhada neste artigo! A mãe dela<n>se\ntornou campeã da Tiara Dupla<n>durante a sua\ncarreira. Aposto que a<n>filha dela também vai\nfazer o mesmo<n>sucesso!"
         },
         {
             "name": "T.M. Opera O",
@@ -76,7 +76,7 @@
         },
         {
             "name": "Narita Top Road",
-            "text": "Ela está ganhando tanta atenção, e tão<n>\ncedo! Quer seja por causa de sua mãe<n>\nou do que o público vê nela, ela está<n>\nmostrando para eles que tem o que é<n>preciso!"
+            "text": "Ela está ganhando tanta atenção, e tão<n>cedo!\nQuer seja por causa de sua mãe<n>ou do que o\npúblico vê nela, ela está<n>mostrando para eles\nque tem o que é<n>preciso!"
         },
         {
             "name": "Narita Top Road",
@@ -84,14 +84,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega retorna ao túnel em meio<n>ao\nsom de aplausos entusiasmados e<n>vivas."
+            "text": "Admire Vega retorna ao túnel em meio<n>ao som\nde aplausos entusiasmados e<n>vivas."
         },
         {
             "name": "Monólogo",
-            "text": "Ela parece completamente apática\na<n>toda a atenção que atraiu\ngraças ao<n>potencial que exibiu."
+            "text": "Ela parece completamente apática a<n>toda a\natenção que atraiu graças ao<n>potencial que\nexibiu."
         },
         {
-            "text": "Nós temos que discutir para onde\nmirar<n>na minha próxima corrida."
+            "text": "Nós temos que discutir para onde mirar<n>na minha\npróxima corrida."
         },
         {
             "name": "Admire Vega",
@@ -116,7 +116,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Eu preciso pensar nisso. Ela tem<n>habilidade\ne aptidão mais do que<n>suficientes\npara uma corrida de 2.000<n>metros\nna grama. Porém, mais<n>importante..."
+            "text": "Eu preciso pensar nisso. Ela tem<n>habilidade e\naptidão mais do que<n>suficientes para uma\ncorrida de 2.000<n>metros na grama. Porém, mais<n>\nimportante..."
         },
         {
             "name": "Admire Vega",
@@ -124,7 +124,7 @@
         },
         {
             "name": "Monólogo",
-            "text": "Admire Vega me encara com olhos<n>\ncheios de determinação. Se ela está\ntão<n>séria quanto parece, então...",
+            "text": "Admire Vega me encara com olhos<n>cheios de\ndeterminação. Se ela está tão<n>séria quanto\nparece, então...",
             "choice_data_list": [
                 "Certo, vamos mirar no Hopeful Stakes.",
                 "Certo, vamos mirar no Hopeful Stakes."
@@ -136,14 +136,14 @@
         },
         {
             "name": "Monólogo",
-            "text": "E com isso, nosso próximo objetivo está<n>\ndefinido. Ela participará do Hopeful<n>Stakes\n— uma corrida G1 do ano júnior<n>onde\nas novas estrelas promissoras se<n>reúnem!",
+            "text": "E com isso, nosso próximo objetivo está<n>\ndefinido. Ela participará do Hopeful<n>Stakes —\numa corrida G1 do ano júnior<n>onde as novas\nestrelas promissoras se<n>reúnem!",
             "color_text_info_list": [
                 "ano júnior"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Nós deixamos o Hipódromo de Kyoto\ne,<n>depois de algumas horas viajando no<n>\ntrem-bala, voltamos para a academia.<n>Admire\nVega mostra poucos sinais de<n>estar cansada."
+            "text": "Nós deixamos o Hipódromo de Kyoto e,<n>depois\nde algumas horas viajando no<n>trem-bala,\nvoltamos para a academia.<n>Admire Vega mostra\npoucos sinais de<n>estar cansada."
         },
         {
             "name": "Admire Vega",
@@ -154,11 +154,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "O meu objetivo é correr em uma\ncorrida<n>G1 do ano júnior. Ou... na\nverdade, o<n>meu objetivo é vencê-la."
+            "text": "O meu objetivo é correr em uma corrida<n>G1 do\nano júnior. Ou... na verdade, o<n>meu objetivo é\nvencê-la."
         },
         {
             "name": "Admire Vega",
-            "text": "Então, você pode ir em frente e me<n>\npressionar. Prometa-me que não vai se<n>conter."
+            "text": "Então, você pode ir em frente e me<n>pressionar.\nPrometa-me que não vai se<n>conter."
         },
         {
             "name": "Admire Vega",
@@ -174,11 +174,11 @@
         },
         {
             "name": "Admire Vega",
-            "text": "(Tenho que seguir em frente — para<n>\nsubir de status. Tenho que alcançar<n>\nglórias ainda maiores... por ela.)"
+            "text": "(Tenho que seguir em frente — para<n>subir de\nstatus. Tenho que alcançar<n>glórias ainda\nmaiores... por ela.)"
         },
         {
             "name": "Admire Vega",
-            "text": "Por mais agradável que o dia de\nhoje<n>tenha sido... eu preciso mostrar\na ela<n>uma corrida ainda melhor."
+            "text": "Por mais agradável que o dia de hoje<n>tenha\nsido... eu preciso mostrar a ela<n>uma corrida\nainda melhor."
         },
         {
             "name": "Admire Vega",

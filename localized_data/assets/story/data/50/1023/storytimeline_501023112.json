@@ -2,7 +2,7 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Estou levantando alguns dados com\na<n>Biwa Hayahide em preparação\npara a<n>nossa próxima corrida quando\nsinto uma<n>fisgada dolorosa no braço."
+            "text": "Estou levantando alguns dados com a<n>Biwa\nHayahide em preparação para a<n>nossa próxima\ncorrida quando sinto uma<n>fisgada dolorosa no\nbraço."
         },
         {
             "text": "<i>Estalo.</i>",
@@ -15,18 +15,18 @@
             "text": "O que houve?!"
         },
         {
-            "text": "A Biwa Hayahide me olha preocupada<n>\nenquanto seguro o braço machucado."
+            "text": "A Biwa Hayahide me olha preocupada<n>enquanto\nseguro o braço machucado."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Qual é a intensidade da dor? Onde\ndói<n>exatamente? Está inchado?",
+            "text": "Qual é a intensidade da dor? Onde dói<n>\nexatamente? Está inchado?",
             "choice_data_list": [
                 "E-eu tô bem..."
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Não está, não! E se for algo grave?<n>\nPrecisamos examinar isso<n>imediatamente!"
+            "text": "Não está, não! E se for algo grave?<n>Precisamos\nexaminar isso<n>imediatamente!"
         },
         {
             "text": "Ela me arrasta até a enfermaria..."
@@ -48,11 +48,11 @@
         },
         {
             "name": "Médica da Enfermaria",
-            "text": "Só colocar gelo não vai resolver. Você<n>\nvai ter que poupar esse braço por um<n>\ntempo. A boa notícia é que não há<n>\ninchaço, então não é nada muito grave."
+            "text": "Só colocar gelo não vai resolver. Você<n>vai ter\nque poupar esse braço por um<n>tempo. A boa\nnotícia é que não há<n>inchaço, então não é nada\nmuito grave."
         },
         {
             "name": "Médica da Enfermaria",
-            "text": "Se a dor continuar insuportável mesmo<n>\ndepois de um período de repouso, volte<n>\naqui para eu dar outra olhada,<n>combinado?"
+            "text": "Se a dor continuar insuportável mesmo<n>depois\nde um período de repouso, volte<n>aqui para eu\ndar outra olhada,<n>combinado?"
         },
         {
             "name": "Biwa Hayahide",
@@ -60,7 +60,7 @@
         },
         {
             "name": "Médica da Enfermaria",
-            "text": "Hehe, preocupada demais, hein? Tenho<n>\na impressão de que você já sabia desde<n>o\ncomeço que a lesão não era tão grave<n>assim."
+            "text": "Hehe, preocupada demais, hein? Tenho<n>a\nimpressão de que você já sabia desde<n>o começo\nque a lesão não era tão grave<n>assim."
         },
         {
             "name": "Médica da Enfermaria",
@@ -79,39 +79,39 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Se você estiver se sentindo melhor daqui<n>a\ndois ou três dias, vamos a uma fonte<n>termal.",
+            "text": "Se você estiver se sentindo melhor daqui<n>a dois\nou três dias, vamos a uma fonte<n>termal.",
             "choice_data_list": [
                 "Assim do nada... Por quê?"
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Porque o mínimo que posso fazer é<n>\ncuidar de você, e você precisa de muito<n>\nrepouso. Trate de esquecer o meu\ntreino<n>por pelo menos uma semana."
+            "text": "Porque o mínimo que posso fazer é<n>cuidar de\nvocê, e você precisa de muito<n>repouso. Trate de\nesquecer o meu treino<n>por pelo menos uma\nsemana."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Você deveria pedir uns dias de folga<n>para\ndescansar. Se surgir algo urgente<n>para\nresolver, podemos pedir ajuda à<n>Tazuna."
+            "text": "Você deveria pedir uns dias de folga<n>para\ndescansar. Se surgir algo urgente<n>para resolver,\npodemos pedir ajuda à<n>Tazuna."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Quero que entre em contato comigo<n>\nimediatamente se os sintomas piorarem<n>\nou se tiver febre. E, no dia em que<n>\nformos para as águas termais...",
+            "text": "Quero que entre em contato comigo<n>\nimediatamente se os sintomas piorarem<n>ou se\ntiver febre. E, no dia em que<n>formos para as\náguas termais...",
             "choice_data_list": [
                 "Espera, eu nem disse que..."
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Como é que é? Você acha mesmo\nque<n>está em posição de recusar?"
+            "text": "Como é que é? Você acha mesmo que<n>está em\nposição de recusar?"
         },
         {
             "text": "Esse olhar dela... Ela não está para<n>brincadeira!"
         },
         {
-            "text": "Chega o dia da nossa\nviagem para a<n>fonte termal."
+            "text": "Chega o dia da nossa viagem para a<n>fonte\ntermal."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "De acordo com a minha pesquisa,\nas<n>águas daqui são altamente<n>\nrecomendadas para fins terapêuticos.<n>\nDevem ser ideais para tratar a sua lesão.",
+            "text": "De acordo com a minha pesquisa, as<n>águas\ndaqui são altamente<n>recomendadas para fins\nterapêuticos.<n>Devem ser ideais para tratar a sua\nlesão.",
             "choice_data_list": [
                 "Parece caro..."
             ]
@@ -121,7 +121,7 @@
             "text": "Não se preocupe. Por coincidência, este<n>é\njustamente o lugar para onde ganhei<n>uma\nviagem gratuita há um tempo.<n>Portanto,\npodemos aproveitar a estadia<n>sem custo algum."
         },
         {
-            "text": "Pensando bem, eu lembro mesmo de ela<n>\nter ganhado um cupom de viagem para<n>\náguas termais na rifa um tempo atrás..."
+            "text": "Pensando bem, eu lembro mesmo de ela<n>ter\nganhado um cupom de viagem para<n>águas\ntermais na rifa um tempo atrás..."
         },
         {
             "name": "Biwa Hayahide",
@@ -132,35 +132,35 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Ufa... Foi maravilhoso. Você\ntambém<n>aproveitou o banho?",
+            "text": "Ufa... Foi maravilhoso. Você também<n>aproveitou\no banho?",
             "choice_data_list": [
                 "Com certeza. Toda a tensão muscular sumiu."
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Ótimo. A imersão na água quente deve<n>\nter melhorado a sua circulação<n>sanguínea."
+            "text": "Ótimo. A imersão na água quente deve<n>ter\nmelhorado a sua circulação<n>sanguínea."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "O próximo passo é o jantar. Já me<n>adiantei\ne pedi um cozido para nós. É<n>riquíssimo em\nvitaminas B1 e B2,<n>betacaroteno, alicina...",
+            "text": "O próximo passo é o jantar. Já me<n>adiantei e\npedi um cozido para nós. É<n>riquíssimo em\nvitaminas B1 e B2,<n>betacaroteno, alicina...",
             "choice_data_list": [
                 "Calma, calma, calma."
             ]
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Hã? Ah, eu deveria ter perguntado se\nhá<n>algum ingrediente de que você não<n>\ngosta. Fiz questão de evitar as alergias<n>\nque você havia mencionado antes,<n>mas...",
+            "text": "Hã? Ah, eu deveria ter perguntado se há<n>algum\ningrediente de que você não<n>gosta. Fiz questão\nde evitar as alergias<n>que você havia mencionado\nantes,<n>mas...",
             "choice_data_list": [
-                "Não, não é isso. Só quero que\nvocê desacelere um pouco."
+                "Não, não é isso. Só quero que você desacelere\num pouco."
             ]
         },
         {
             "name": "Biwa Hayahide",
             "text": "...Desacelerar?",
             "choice_data_list": [
-                "Quero que você aproveite o passeio\ntambém, já que estamos aqui.",
-                "Quero que você aproveite o passeio\ntambém, já que estamos aqui."
+                "Quero que você aproveite o passeio também, já\nque estamos aqui.",
+                "Quero que você aproveite o passeio também, já\nque estamos aqui."
             ]
         },
         {
@@ -173,16 +173,16 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Então por que não me deixa cuidar\nde<n><i>você</i> pelo menos uma vez?",
+            "text": "Então por que não me deixa cuidar de<n><i>você</i> pelo\nmenos uma vez?",
             "choice_data_list": [
-                "Eu sei que você se preocupa, mas\nvocê também precisa relaxar."
+                "Eu sei que você se preocupa, mas você também\nprecisa relaxar."
             ]
         },
         {
             "name": "Biwa Hayahide",
             "text": "Humpf...",
             "choice_data_list": [
-                "Vem, vamos pegar algo\npara beber e nos hidratar."
+                "Vem, vamos pegar algo para beber e nos\nhidratar."
             ]
         },
         {
@@ -198,14 +198,14 @@
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Eu já estava relaxada desde o\ncomeço,<n>afinal, estou ao seu lado."
+            "text": "Eu já estava relaxada desde o começo,<n>afinal,\nestou ao seu lado."
         },
         {
             "name": "Biwa Hayahide",
-            "text": "Vamos pedir para trazerem o nosso<n>\njantar agora. Vai ser bom sentar\ncom<n>calma e aproveitar a refeição."
+            "text": "Vamos pedir para trazerem o nosso<n>jantar agora.\nVai ser bom sentar com<n>calma e aproveitar a\nrefeição."
         },
         {
-            "text": "Assim que a comida é servida,<n>saboreamos\num jantar delicioso e<n>nutritivo juntos."
+            "text": "Assim que a comida é servida,<n>saboreamos um\njantar delicioso e<n>nutritivo juntos."
         },
         {
             "text": "Sinto que eu e a Biwa Hayahide<n>formamos um\nlaço insubstituível durante<n>esse tempo juntos."

@@ -1,0 +1,234 @@
+{
+    "no_wrap": true,
+    "text_block_list": [
+        {
+            "name": "Treinadora Veterana A",
+            "text": "Então, Kris S, já decidiu? Com quem<n>você quer treinar?"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Hoje é o dia em que ela escolherá um<n>Treinador."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Como eu nem sequer participei do teste,<n>não faz sentido eu estar aqui.\nMas<n>acabei me envolvendo demais. E agora,<n>não consigo evitar a\nesperança.",
+            "choice_data_list": [
+                "(Quero gritar: \"Eu! Me escolha!\" Mas sei que...)"
+            ]
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "..."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Nossos olhares se encontram e, naquele<n>instante, as palavras que tentei\nconter<n>escapam.",
+            "choice_data_list": [
+                "Kris S!"
+            ]
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Você.",
+            "choice_data_list": [
+                "...!"
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "Ela mantém os olhos fixos em mim."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Você... me conhece melhor do que<n>qualquer pessoa aqui. Fez questão\nde se<n>aproximar e me conhecer."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Você me disse que tenho apresentado<n>resultados. Que estou\nalcançando meu<n>objetivo, mesmo que aos poucos."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Por isso, acredito que, com você, posso<n>cumprir aquilo que preciso\nfazer.",
+            "choice_data_list": [
+                "(Seus olhos ardem de sinceridade.)"
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "(Quero retribuir seu olhar com a mesma<n>sinceridade. Há muito tempo,\nesse é um<n>desejo meu.)"
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "O que me diz?",
+            "choice_data_list": [
+                "Vamos fazer isso!"
+            ]
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "..."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "E então... devo pedir desculpas."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Ao vê-la inclinar a cabeça, de repente<n>percebo o que acabou de\nacontecer:<n>acabei deixando todos os candidatos de<n>verdade de lado!",
+            "choice_data_list": [
+                "D-desculpe, mas eu realmente quero treiná-la!"
+            ]
+        },
+        {
+            "name": "Treinador Experiente A",
+            "text": "Ah, er... Tudo bem. A escolha é dela,<n>não podemos reclamar!"
+        },
+        {
+            "name": "Treinadora Veterana A",
+            "text": "É verdade... Duvido que fôssemos uma<n>boa combinação para ela, de\nqualquer<n>forma. Kris S, desculpe por fazer você<n>passar por isso."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "...Obrigada."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Alguns dias depois..."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Agora, para terminar, vamos fazer um<n>desaquecimento leve.",
+            "choice_data_list": [
+                "Isso mesmo, sem pressa. Apenas duas voltas."
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "Aos poucos, encontramos nosso ritmo<n>nos treinos, trabalhando juntos\npara<n>reduzir ao máximo o esforço sobre o<n>corpo dela."
+        },
+        {
+            "name": "???",
+            "text": "Olá. Vejo que estão se dedicando<n>bastante."
+        },
+        {
+            "name": "Symboli Rudolf",
+            "text": "Parabéns por se tornar responsável por<n>ela. Bem... Eu já esperava que\nisso<n>acontecesse, mas, ainda assim.",
+            "choice_data_list": [
+                "Você esperava?"
+            ]
+        },
+        {
+            "name": "Symboli Rudolf",
+            "text": "Você me pareceu a pessoa certa para o<n>trabalho. Vocês são mais\nsemelhantes<n>do que imaginam.",
+            "choice_data_list": [
+                "S-somos?"
+            ]
+        },
+        {
+            "name": "Symboli Rudolf",
+            "text": "Sim, acredito que sim. Bem, Kris S deve<n>voltar a qualquer momento."
+        },
+        {
+            "name": "Symboli Rudolf",
+            "text": "Não quero atrapalhar, então vou me<n>retirar. Cuide bem dela por mim,<n>\nTreinador <username>."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Mais alguns dias se passam. Ao fim de<n>uma sessão de treino...",
+            "choice_data_list": [
+                "Você acha que somos semelhantes?",
+                "Você acha que somos semelhantes?"
+            ]
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "...Em quê? Você... fala muito e sorri<n>muito."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Justo. Ela não está errada, mas as<n>palavras da Rudolf ainda não saem da<n>\nminha cabeça."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "É... melhor que não sejamos<n>semelhantes. Não gostaria que você<n>\ntambém fosse... incompreendido como<n>eu.",
+            "choice_data_list": [
+                "Você <i>está</i> bem com o fato de ser\nincompreendida?"
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "Conseguimos esclarecer as coisas com<n>meus colegas, mas, por outro\nlado,<n>parece que suas colegas de turma ainda<n>têm medo dela."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Eu tenho você, meu Treinador. Você me<n>entende. Você me compreende."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Para cumprir minha missão, só preciso<n>de você. Isso é sufficient."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Ela só precisa de mim, é? Sua<n>determinação inabalável em cumprir a<n>\nmissão é impressionante.",
+            "choice_data_list": [
+                "(É por isso que quero ainda mais ajudá-la a\nrealizá-la.)"
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "O desejo dela também é o meu. Ao<n>perceber isso, outra ideia me ocorre."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Eu me tornaria a corredora que ele<n>esperava que eu fosse."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "...O que foi?",
+            "choice_data_list": [
+                "Se o seu desejo é cumprir sua missão...",
+                "Se o seu desejo é cumprir sua missão..."
+            ]
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "...?",
+            "choice_data_list": [
+                "Então talvez esse também seja o meu desejo.",
+                "Então talvez esse também seja o meu desejo."
+            ]
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "..."
+        },
+        {
+            "name": "Monólogo",
+            "text": "A capacidade de transformar o desejo<n>de outra pessoa no próprio\ndesejo.<n>Talvez seja essa a semelhança que<n>Rudolf tinha em mente."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Então é assim que somos parecidos?<n>Parecidos..."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "... ...Sim."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Ela assente e então olha para mim com<n>uma expressão de quem acabou\nde<n>compreender algo."
+        },
+        {
+            "name": "Symboli Kris S",
+            "text": "Somos iguais."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Somos espíritos afins, unidos por uma<n>missão, com nossos desejos como\nnossos<n>bens mais preciosos."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Talvez eles não fossem nossos desde o<n>início, mas isso não os torna\nmenos<n>sinceros."
+        }
+    ]
+}

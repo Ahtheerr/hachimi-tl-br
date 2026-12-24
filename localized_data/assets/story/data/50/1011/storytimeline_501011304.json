@@ -2,34 +2,36 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Grass Wonder keeps her word during<n>the Asahi\nHai Futurity Stakes. In fact,<n>she outdoes herself."
+            "name": "Monólogo",
+            "text": "Grass Wonder cumpre sua promessa na<n>Asahi\nHai Futurity Stakes. Na verdade,<n>ela supera até\nmesmo as próprias<n>expectativas."
         },
         {
             "name": "Monólogo",
-            "text": "The crowd is electric. They all appear to<n>be\nsinging her praises."
+            "text": "A multidão está em polvorosa. Todos<n>parecem\nestar tecendo elogios a ela."
         },
         {
             "name": "Monólogo",
-            "text": "But in reality..."
+            "text": "Mas, na realidade..."
         },
         {
-            "name": "Child in the Stands",
-            "text": "Wooow... Hey, Dad, was that the new<n>\"beast\"\nlookalike everyone's been<n>talking about?"
+            "name": "Criança nas Arquibancadas",
+            "text": "Uaaaaau... Ei, pai, aquela era a nova<n>\"fera\" de\nquem todo mundo está<n>falando?"
         },
         {
-            "name": "Seasoned Fan",
-            "text": "Ah, yes. That kind of performance<n>reminds me of\nMaruzensky when she was<n>in her junior year."
+            "name": "Fã de Longa Data",
+            "text": "Ah, sim. Essa performance me lembra<n>\nMaruzensky quando ela ainda era júnior."
         },
         {
-            "text": "I'll never forget how the crowd roared<n>when she\nset that record."
-        },
-        {
-            "name": "Reporter A",
-            "text": "Now <i>that's</i> what I call a race! Tomorrow's<n>article\nwill practically write itself!"
+            "name": "Fã de Longa Data",
+            "text": "Nunca vou esquecer como a multidão<n>foi à\nloucura quando ela bateu aquele<n>recorde."
         },
         {
             "name": "Reporter A",
-            "text": "I better get a good picture to go along<n>with it!\nOh! I know! I can pair it with an<n>old picture of\nMaruzensky. The readers<n>will eat that up!"
+            "text": "<i>Isso</i> sim é uma corrida de verdade! A<n>matéria de\namanhã praticamente vai se<n>escrever sozinha!"
+        },
+        {
+            "name": "Reporter A",
+            "text": "Preciso tirar uma boa foto para<n>acompanhar! Ah!\nJá sei! Posso colocá-la<n>ao lado de uma foto\nantiga de<n>Maruzensky. Os leitores vão adorar!"
         },
         {
             "name": "Grass Wonder",
@@ -37,11 +39,11 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I should have expected this. In my head,<n>I knew\nit was coming."
+            "text": "Eu deveria ter previsto isso. No fundo,<n>sabia que\naconteceria."
         },
         {
             "name": "Grass Wonder",
-            "text": "But now that it's actually happening..."
+            "text": "Mas agora que está realmente<n>acontecendo..."
         },
         {
             "name": "Grass Wonder",
@@ -52,65 +54,68 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh... pardon me. Everything is fine,<n>Trainer."
-        },
-        {
-            "text": "It's just..."
+            "text": "Ah... Perdão. Está tudo bem, Treinador."
         },
         {
             "name": "Grass Wonder",
-            "text": "Maruzensky's shadow... looms much<n>larger than I\nthought."
+            "text": "É só que..."
         },
         {
             "name": "Grass Wonder",
-            "text": "I explored every possible avenue in my<n>\npreparations and held nothing back in<n>my\npursuit of victory."
-        },
-        {
-            "text": "And yet, all they call me is the new<n>Maruzensky.\nAll they see is an echo of<n>that hotrod-red streak."
+            "text": "A sombra de Maruzensky... é muito<n>maior do que\neu imaginava."
         },
         {
             "name": "Grass Wonder",
-            "text": "I won't stand for it."
+            "text": "Explorei todas as possibilidades durante<n>minha\npreparação e não poupei esforços<n>em minha\nbusca pela vitória."
         },
         {
             "name": "Grass Wonder",
-            "text": "Following in her footsteps will only keep<n>me\nbeneath her shadow."
+            "text": "E, ainda assim, tudo o que dizem é que<n>sou a\nnova Maruzensky. Tudo o que<n>enxergam é um\neco daquela máquina<n>vermelha e veloz."
         },
         {
             "name": "Grass Wonder",
-            "text": "In which case, I have but one option."
+            "text": "Não vou aceitar isso."
         },
         {
             "name": "Grass Wonder",
-            "text": "I must face her directly.",
+            "text": "Seguir seus passos só vai me manter sob<n>sua\nsombra."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Nesse caso, só me resta uma opção."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Preciso enfrentá-la diretamente.",
             "choice_data_list": [
-                "A race against Maruzensky!",
-                "A race against Maruzensky!"
+                "Uma corrida contra Maruzensky!",
+                "Uma corrida contra Maruzensky!"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder silently nods, her eyes<n>ablaze."
+            "text": "Grass Wonder assente em silêncio, com<n>os olhos\nem chamas."
         },
         {
             "name": "Grass Wonder",
-            "text": "Determination. That is what I swore to<n>uphold."
+            "text": "Determinação. Foi isso que jurei<n>defender."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'd be fortunate to so much as scratch<n>the\nsurface of her abilities, so we'll have<n>to pull out\nall the stops."
+            "text": "Já seria uma sorte conseguir arranhar a<n>\nsuperfície de suas habilidades, então<n>teremos\nque dar tudo de nós."
         },
         {
             "name": "Grass Wonder",
-            "text": "That means remaining as diligent as<n>possible\nthroughout the Classics.",
+            "text": "Isso significa manter a dedicação ao<n>máximo\ndurante todo o período das<n>Clássicas.",
             "color_text_info_list": [
-                "Classics"
+                "Clássicas"
             ]
         },
         {
-            "text": "The Japanese Derby in particular is<n>\nnon-negotiable, as it will determine the<n>face of\nmy generation.",
+            "name": "Grass Wonder",
+            "text": "A Japanese Derby, em particular, é<n>inegociável,\npois determinará quem será<n>o grande nome da\nminha geração.",
             "choice_data_list": [
-                "Sounds like it's our next objective, then!"
+                "Parece que esse será nosso próximo objetivo,\nentão!"
             ],
             "color_text_info_list": [
                 "Japanese Derby"
@@ -118,15 +123,15 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "Yes."
+            "text": "Sim."
         },
         {
             "name": "Grass Wonder",
-            "text": "Where there's a will, there's a way. No<n>matter\nhow grand she may be... I <i>will</i><n>surpass her!"
+            "text": "Onde há vontade, há um caminho. Por<n>maior que\nela seja... eu <i>vou</i> superá-la!"
         },
         {
             "name": "Monólogo",
-            "text": "And so, the Derby has become our first<n>goal in\npreparing for a showdown with<n>Maruzensky!",
+            "text": "E assim, a Derby se torna nosso primeiro<n>\nobjetivo na preparação para o<n>confronto com\nMaruzensky!",
             "color_text_info_list": [
                 "Derby"
             ]

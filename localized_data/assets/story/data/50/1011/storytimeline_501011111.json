@@ -2,18 +2,20 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "With a fantastic performance in the<n>Twinkle\nSeries, Grass Wonder has had<n>an impressive first\nthree years."
+            "name": "Monologue",
+            "text": "Com uma performance fantástica na<n>Twinkle\nSeries, Grass Wonder teve três<n>primeiros anos\nimpressionantes."
         },
         {
-            "text": "A large milestone is now behind us. But<n>one\npeaceful day..."
+            "name": "Monologue",
+            "text": "Agora, deixamos um grande marco para<n>trás.\nMas, em um dia tranquilo..."
         },
         {
             "name": "Grass Wonder",
-            "text": "Well then, everyone..."
+            "text": "Muito bem, pessoal..."
         },
         {
             "name": "Grass Wonder",
-            "text": "Now that things have settled down,<n>would all of\nyou like to join me on a hike<n>in the mountains?",
+            "text": "Agora que as coisas se acalmaram, que<n>tal me\nacompanharem em uma<n>caminhada pelas\nmontanhas?",
             "choice_data_list": [
                 "Huh?"
             ]
@@ -24,178 +26,186 @@
         },
         {
             "name": "Seiun Sky",
-            "text": "Say what?"
+            "text": "Como é que é?"
         },
         {
             "name": "Special Week",
-            "text": "As in <i>mountain</i> mountains?"
+            "text": "Você quer dizer montanhas de verdade?"
         },
         {
-            "text": "I thought it might be nice for us all to<n>have a trip\ntogether before El goes<n>overseas."
+            "name": "Grass Wonder",
+            "text": "Pensei que seria bom fazermos uma<n>viagem\njuntos antes de El ir para o<n>exterior."
         },
         {
             "name": "Seiun Sky",
-            "text": "Well, this is new, Grass being all<n>\nspur-of-the-moment."
+            "text": "Bem, essa é nova. Grass tomando uma<n>decisão\ntão repentina."
         },
         {
             "name": "Special Week",
-            "text": "It sounds like it'll be a lotta fun!"
+            "text": "Parece que vai ser muito divertido!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "And you're doin' it all for me? I'm so so<n>so so\ntouched! So grateful! So—"
+            "text": "E você está fazendo tudo isso por mim?<n>Estou\ntão, tão, tão, tão emocionada!<n>Tão grata! Tão—"
         },
         {
             "name": "Grass Wonder",
-            "text": "It's just a little idea for <i>everyone</i> to<n>make some\nlovely memories, that's all."
+            "text": "É só uma pequena ideia para que <i>todas</i><n>possam\ncriar lembranças maravilhosas<n>juntos. Só isso."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ouch! Reeejected!",
+            "text": "Ai! Maldadeee!",
             "choice_data_list": [
-                "Are you sure you want me along?",
-                "Are you sure you want me along?"
+                "Tem certeza de que me quer junto?",
+                "Tem certeza de que me quer junto?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "But of course. Your presence is an<n>absolute\nmust, Trainer."
+            "text": "Mas é claro. Sua presença é<n>indispensável,\nTreinador."
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe, I can hardly wait. ♪"
+            "text": "Hehe, mal posso esperar. ♪"
         },
         {
             "name": "Grass Wonder",
-            "text": "Well then, shall we head for the base of<n>the\nmountain?"
+            "text": "Muito bem, vamos até o pé da<n>montanha?"
         },
         {
             "name": "Special Week",
-            "text": "Yeah!"
+            "text": "É!"
         },
         {
             "name": "Seiun Sky",
-            "text": "Hehe. It's been ages since I saw Grass<n>smile like\nthis."
+            "text": "Hehe. Faz tanto tempo que não vejo<n>Grass sorrir\nassim."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Grrr... It irks me knowin' it's cuz she's<n>been\nwinnin' like mad!"
+            "text": "Grrr... Me irrita saber que é porque ela<n>anda\nvencendo sem parar!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Though... it's true that a sunny sonrisa is<n>what\nsuits Grass best."
+            "text": "Mas... é verdade que um sorriso radiante<n>\ncombina muito mais com Grass."
         },
         {
             "name": "El Condor Pasa",
-            "text": "But that said, I am SO wipin' that smirk<n>off her\nface eventually!"
+            "text": "Mas isso não muda o fato de que um dia<n>vou\napagar esse sorrisinho do rosto<n>dela!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh, <i>will</i> you, El?"
+            "text": "Ah, é <i>mesmo</i>, El?"
         },
         {
-            "text": "C... c'mon everybody! We're gonna lose<n>all the\ndaylight draggin' our feet like<n>this! Let's run to\nthe mountain!"
-        },
-        {
-            "text": "Sounds like a race. I'm in."
+            "name": "El Condor Pasa",
+            "text": "E-ei, pessoal! Vamos perder toda a luz<n>do dia se\ncontinuarmos enrolando assim!<n>Vamos correr até\na montanha!"
         },
         {
             "name": "Seiun Sky",
-            "text": "Last one there's gotta carry all our bags!"
+            "text": "Parece uma corrida. Estou dentro."
+        },
+        {
+            "name": "Seiun Sky",
+            "text": "Quem chegar por último vai ter que<n>carregar\ntodas as nossas bolsas!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "The stakes have skyrocketed! That's a<n>little\nscary, Sei!"
+            "text": "Agora a aposta ficou séria! Isso é um<n>pouco\nassustador, Sei!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Get back hereeee!"
+            "text": "Esperem por mimmmm!"
         },
         {
             "name": "Special Week",
-            "text": "Huh?! Wha—?! E-everybody?!"
+            "text": "Hã?! O quê?! P-pessoal?!"
         },
         {
-            "text": "Hmph! All right then!"
+            "name": "Special Week",
+            "text": "Hmph! Muito bem, então!"
         },
         {
-            "text": "I won't lose, do you hear me?!"
+            "name": "Special Week",
+            "text": "Não vou perder, ouviram?!"
         },
         {
-            "text": "Oh my... Everyone is just so competitive.",
+            "name": "Grass Wonder",
+            "text": "Ora, ora... Todo mundo é tão<n>competitivo.",
             "choice_data_list": [
-                "(You're one to talk...)",
-                "(You're one to talk...)"
+                "(Você não fica atrás...)",
+                "(Você não fica atrás...)"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Trainer? Your thoughts are written all<n>over your\nface."
+            "text": "Treinador? Seus pensamentos estão<n>estampados\nno seu rosto."
         },
         {
             "name": "Grass Wonder",
-            "text": "Dear me... Hehehe.",
+            "text": "Ora essa... Hehehe.",
             "choice_data_list": [
-                "Aren't you going to chase after them?",
-                "Aren't you going to chase after them?"
+                "Não vai correr atrás delas?",
+                "Não vai correr atrás delas?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Not today, no."
-        },
-        {
-            "text": "Today... I want to savor each step along<n>the way."
-        },
-        {
-            "text": "Grass Wonder and I leisurely take in the<n>sights\nalong the green trail upward."
-        },
-        {
-            "name": "Monólogo",
-            "text": "Each foot we lay upon the earth brings<n>us\nanother step forward."
+            "text": "Hoje, não."
         },
         {
             "name": "Grass Wonder",
-            "text": "There is no path before me, only in my<n>wake."
+            "text": "Hoje... Quero apreciar cada passo do<n>caminho."
+        },
+        {
+            "name": "Monologue",
+            "text": "Grass Wonder e eu subimos<n>tranquilamente pela\ntrilha verde,<n>apreciando a paisagem."
+        },
+        {
+            "name": "Monologue",
+            "text": "Cada passo que damos sobre a terra nos<n>leva um\npouco mais adiante."
         },
         {
             "name": "Grass Wonder",
-            "text": "The first time I stepped onto the<n>racetrack, I\nknew it was where I should<n>be."
+            "text": "Não há caminho à minha frente, apenas<n>aquele\nque deixo para trás."
         },
         {
             "name": "Grass Wonder",
-            "text": "I decided that if I were to press forward,<n>I could\nnot allow myself to stop until I<n>reached the very\ntop."
+            "text": "Na primeira vez que pisei na pista de<n>corrida,\nsoube que aquele era o meu<n>lugar."
         },
         {
             "name": "Grass Wonder",
-            "text": "At first, I believed it would be<n>straightforward.",
+            "text": "Decidi que, se quisesse seguir em frente,<n>não\npoderia parar até alcançar o topo."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "No início, achei que seria algo simples.",
             "choice_data_list": [
-                "But then you ran into twists and turns along the\nway."
+                "Mas então você encontrou várias reviravoltas\npelo caminho."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Yes... You're exactly right."
+            "text": "Sim... Tem toda a razão."
         },
         {
             "name": "Grass Wonder",
-            "text": "I was stumbling through my immaturity,<n>caught\nup by trivialities. I even got told<n>off by my own\nfriend."
+            "text": "Eu tropeçava devido à minha<n>imaturidade,\ndeixando-me levar por<n>coisas insignificantes.\nCheguei até a<n>levar uma bronca de uma amiga."
         },
         {
             "name": "Grass Wonder",
-            "text": "With how slow my progress felt, there<n>were some\nnights I wondered whether I<n>even <i>could</i> reach\nthe top.",
+            "text": "Como meu progresso parecia tão lento,<n>houve\nnoites em que me perguntei se<n>algum dia\n<i>conseguiria</i> alcançar o topo.",
             "choice_data_list": [
-                "...I see.",
-                "...I see."
+                "...Entendo.",
+                "...Entendo."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "But not any longer."
+            "text": "Mas não mais."
         },
         {
             "name": "Grass Wonder",
-            "text": "I have Maruzen and Sei. Suzuka, El, and<n>Spe,\ntoo...",
+            "text": "Tenho Maruzen e Sei. Suzuka, El e Spe<n>\ntambém...",
             "color_text_info_list": [
                 "Spe",
                 "Suzuka"
@@ -203,22 +213,23 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I'm surrounded by so many friends and<n>\nsupporters... And most of all, Trainer, I<n>have\nyou."
+            "text": "Estou cercada por tantas amigas e<n>pessoas que\nme apoiam... E, acima de<n>tudo, Treinador, tenho\nvocê."
         },
         {
             "name": "Grass Wonder",
-            "text": "This is the path I was meant to tread,<n>because\nI'm the only one who can."
-        },
-        {
-            "text": "A path extending far into the distance,<n>to a\ndestination only I can reach."
+            "text": "Este é o caminho que devo trilhar, pois<n>sou a\núnica capaz de percorrê-lo."
         },
         {
             "name": "Grass Wonder",
-            "text": "So... I will keep my head held high and<n>take each\nstep with purpose."
+            "text": "Um caminho que se estende ao longe,<n>rumo a\num destino que só eu posso<n>alcançar."
         },
         {
             "name": "Grass Wonder",
-            "text": "To reach the top!"
+            "text": "Por isso... Continuarei de cabeça<n>erguida, dando\ncada passo com<n>determinação."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Até alcançar o topo!"
         }
     ]
 }

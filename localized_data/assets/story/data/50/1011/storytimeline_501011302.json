@@ -3,336 +3,350 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "One evening, while I'm walking through<n>the\nshopping district with Grass<n>Wonder..."
+            "text": "Certa noite, enquanto passeio pelo<n>distrito\ncomercial com Grass Wonder..."
         },
         {
             "name": "Grass Wonder",
-            "text": "Look at that lively crowd. Is there an<n>event\ntaking place?"
+            "text": "Veja só quanta gente animada. Será que<n>está\nacontecendo algum evento?"
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Step right up and try your luck with our<n>New\nYear's raffle! This year's<n>grand-prize is a hot\nspring vacation for<n>two!",
+            "text": "Venham participar do nosso sorteio de<n>\nAno-Novo! O grande prêmio deste ano<n>é uma\nviagem para duas pessoas a uma<n>estância termal!",
             "color_text_info_list": [
                 "hot spring vacation"
             ]
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "First-prize winners get a deluxe carrot<n>\nhamburger steak! Second-prize winners<n>get a\nbushel of carrots! And third-prize<n>winners can\ntake home a single carrot!"
+            "text": "Os vencedores do primeiro prêmio<n>levam um\nhambúrguer de cenoura<n>especial! Os do segundo\nprêmio ganham<n>um saco de cenouras! E os do\nterceiro<n>prêmio podem levar uma única cenoura<n>\npara casa!"
         },
         {
             "name": "Grass Wonder",
-            "text": "I see... It's a raffle."
+            "text": "Entendo... É um sorteio."
         },
         {
             "name": "Grass Wonder",
-            "text": "Which reminds me... Were you aware,<n>Trainer?"
+            "text": "Isso me lembra... Você sabia, Treinador?"
         },
         {
             "name": "Grass Wonder",
-            "text": "It's said that raffles were originally<n>conceived by\nthe nobility long ago as a<n>way to entertain\nthemselves."
+            "text": "Dizem que os sorteios foram<n>originalmente\nconcebidos pela nobreza,<n>há muito tempo,\ncomo uma forma de<n>entretenimento."
         },
         {
             "name": "Grass Wonder",
-            "text": "They would have people draw strips of<n>paper\nwith letters on them and give out<n>prizes like\ncloth and string."
-        },
-        {
-            "text": "Aren't you well-informed! How about<n>giving it a\ngo?"
-        },
-        {
-            "name": "Grass Wonder",
-            "text": "Well, why not? I just happen to have a<n>raffle\nticket right here. ♪"
-        },
-        {
-            "name": "Grass Wonder",
-            "text": "Trainer, you wouldn't mind if I try just<n>once,\nwould you?",
-            "choice_data_list": [
-                "Go get the grand-prize!",
-                "Go get the grand-prize!"
-            ]
-        },
-        {
-            "text": "Hehe. I'll do my best to not let you<n>down."
-        },
-        {
-            "name": "Monólogo",
-            "text": "Grass Wonder firmly grasps the lever<n>with both\nhands and gives the raffle<n>machine a spin."
-        },
-        {
-            "name": "Monólogo",
-            "text": "A small plastic ball drops from the<n>tumbler's\nopening..."
+            "text": "Eles faziam as pessoas tirarem tiras de<n>papel\ncom letras escritas e distribuíam<n>prêmios como\ntecidos e cordões."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Holy mackerel! We've got ourselves a<n>\ngrand-prize winner! Come and get the<n>coupon\nfor your hot spring vacation!<n>Congratulations!"
+            "text": "Você entende bastante do assunto! Que<n>tal\ntentar a sorte?"
         },
         {
-            "text": "You obtained: <itemname>",
+            "name": "Grass Wonder",
+            "text": "Bem, por que não? Por acaso, tenho um<n>bilhete\nde sorteio aqui. ♪"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Treinador, não se importaria se eu<n>tentasse uma\nvez?",
+            "choice_data_list": [
+                "Vá em busca do grande prêmio!",
+                "Vá em busca do grande prêmio!"
+            ]
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Hehe. Farei o possível para não<n>decepcioná-lo."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Grass Wonder segura firmemente a<n>alavanca\ncom as duas mãos e gira a<n>máquina de sorteio."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Uma pequena bolinha de plástico cai<n>pela\nabertura do globo..."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Minha nossa! Temos uma ganhadora do<n>grande\nprêmio! Venha buscar seu cupom<n>para a viagem\nà estância termal!<n>Parabéns!"
+        },
+        {
+            "text": "Você obteve: <itemname>",
             "color_text_info_list": [
                 "<itemname>"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "What? R-really?"
+            "text": "O quê? D-de verdade?"
         },
         {
-            "text": "I'm overjoyed, truly, but I'm afraid I<n>don't have\nthe time for a vacation at the<n>moment.",
+            "name": "Grass Wonder",
+            "text": "Estou imensamente feliz, mas receio não<n>ter\ntempo para tirar férias no momento.",
             "choice_data_list": [
-                "Are you sure you couldn't find the time\nsomehow?",
-                "Are you sure you couldn't find the time\nsomehow?"
+                "Tem certeza de que não conseguiria arrumar um\ntempinho?",
+                "Tem certeza de que não conseguiria arrumar um\ntempinho?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Not right now, I'm afraid."
+            "text": "Receio que não, pelo menos por<n>enquanto."
         },
         {
             "name": "Grass Wonder",
-            "text": "But I suppose once things settle down, I<n>could\nuse this as an opportunity to<n>reflect on the path\nI'll have traveled thus<n>far.",
+            "text": "Mas suponho que, quando as coisas se<n>\nacalmarem, poderei aproveitar essa<n>\noportunidade para refletir sobre o<n>caminho que\nterei percorrido até lá.",
             "choice_data_list": [
-                "So in other words, after the Twinkle Series?"
+                "Então, em outras palavras, depois da Twinkle\nSeries?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Yes. That way, I'll be able to ascertain<n>my level\nof satisfaction with the path<n>I've taken."
-        },
-        {
-            "text": "It would be the perfect time to take a<n>step back\nand reflect on my progress."
+            "text": "Sim. Assim poderei avaliar o quanto<n>estou\nsatisfeita com o caminho que<n>escolhi."
         },
         {
             "name": "Grass Wonder",
-            "text": "Would you come along with me too,<n>Trainer?",
+            "text": "Será o momento perfeito para dar um<n>passo\natrás e refletir sobre meu<n>progresso."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Você também viria comigo, Treinador?",
             "choice_data_list": [
-                "Are you sure you want me along?",
-                "Are you sure you want me along?"
+                "Tem certeza de que me quer junto?",
+                "Tem certeza de que me quer junto?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Yes. ♪"
+            "text": "Sim. ♪"
         },
         {
             "name": "Grass Wonder",
-            "text": "You're the one who has been with me<n>every step\nof the way."
+            "text": "Afinal, você esteve ao meu lado em<n>cada etapa\ndessa jornada."
         },
         {
             "name": "Grass Wonder",
-            "text": "Make it a promise, Trainer. It would<n>strengthen\nmy motivation.",
+            "text": "Prometa, Treinador. Isso aumentaria<n>ainda mais\nminha motivação.",
             "choice_data_list": [
-                "Okay. I'm looking forward to it.",
-                "Okay. I'm looking forward to it."
+                "Está bem. Mal posso esperar por esse dia.",
+                "Está bem. Mal posso esperar por esse dia."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Thank you. I'll commit myself to training<n>in\npreparation for that day."
-        },
-        {
-            "text": "I take the hot spring ticket from her with<n>an\naffirmative nod."
-        },
-        {
-            "name": "Funcionário do Sorteio",
-            "text": "Looks like we have another first-prize<n>winner!\nCongratulations! You get one<n>deluxe carrot\nhamburger steak!"
+            "text": "Obrigada. Vou me dedicar aos treinos<n>para me\npreparar para esse dia."
         },
         {
             "name": "Monólogo",
-            "text": "You obtained: <itemname>",
+            "text": "Com um aceno afirmativo, pego o<n>bilhete da\nviagem às termas das mãos<n>dela."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Parece que temos mais uma ganhadora<n>do\nprimeiro prêmio! Parabéns! Você<n>ganhou um\nhambúrguer de cenoura<n>especial!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: <itemname>",
             "color_text_info_list": [
                 "<itemname>"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "My, that looks delicious. ♪"
+            "text": "Nossa, parece delicioso. ♪"
         },
         {
             "name": "Grass Wonder",
-            "text": "Add some grated Japanese radish sauce<n>and I'm\nsure it'll taste absolutely<n>spectacular.",
+            "text": "Se acrescentarmos um molho de nabo<n>japonês\nralado, tenho certeza de que<n>ficará\nabsolutamente maravilhoso.",
             "choice_data_list": [
-                "Should we buy the sauce on the way home?",
-                "Should we buy the sauce on the way home?"
+                "Devemos comprar o molho no caminho de\nvolta?",
+                "Devemos comprar o molho no caminho de\nvolta?"
             ]
         },
         {
-            "text": "Hmm... I think I would rather buy the<n>radishes\nand make the sauce myself."
+            "name": "Grass Wonder",
+            "text": "Hmm... Acho melhor comprar os nabos e<n>\npreparar o molho eu mesma."
         },
         {
-            "text": "So, could we visit the greengrocer<n>instead?",
+            "name": "Grass Wonder",
+            "text": "Então, podemos passar na quitanda?",
             "choice_data_list": [
-                "Sure.",
-                "Sure."
+                "Claro.",
+                "Claro."
             ]
         },
         {
             "name": "Monólogo",
-            "text": "The idea of making homemade sauce<n>sounds so\ngood that my stomach starts<n>grumbling."
+            "text": "A ideia de preparar um molho caseiro<n>parece\ntão boa que meu estômago<n>começa a roncar."
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe. It's almost dinnertime, after all."
+            "text": "Hehe. Afinal, já está quase na hora do<n>jantar."
         },
         {
-            "text": "Trainer, would you like to share it with<n>me?",
+            "name": "Grass Wonder",
+            "text": "Treinador, gostaria de dividir comigo?",
             "choice_data_list": [
-                "Is that okay with you?",
-                "Is that okay with you?"
+                "Não se importa mesmo?",
+                "Não se importa mesmo?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Yes. ♪ Food is always more enjoyable<n>with\ncompany."
-        },
-        {
-            "text": "I take Grass Wonder up on her offer and<n>eat\nsome of the deluxe carrot<n>hamburger steak with\nher."
-        },
-        {
-            "text": "We got a second-prize winner! It's your<n>lucky\nday! You're going home with a<n>bushel of carrots!"
+            "text": "Claro que não. ♪ A comida é sempre<n>mais\ngostosa quando compartilhada."
         },
         {
             "name": "Monólogo",
-            "text": "You obtained: <itemname>",
+            "text": "Aceito o convite de Grass Wonder e<n>como um\npouco do hambúrguer de<n>cenoura especial com\nela."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Temos uma ganhadora do segundo<n>prêmio! Hoje\né seu dia de sorte! Você<n>vai levar um saco de\ncenouras para casa!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: <itemname>",
             "color_text_info_list": [
                 "<itemname>"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Lucky indeed... This certainly is a lot of<n>carrots."
+            "text": "Com certeza tive sorte... É cenoura para<n>dar e\nvender."
         },
         {
             "name": "Grass Wonder",
-            "text": "Trainer, would you like a few of them?<n>♪",
+            "text": "Treinador, gostaria de ficar com<n>algumas? ♪",
             "choice_data_list": [
-                "Are you sure?",
-                "Are you sure?"
+                "Tem certeza?",
+                "Tem certeza?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Of course. I'll also give some to Spe and<n>El."
+            "text": "É claro. Também vou dar algumas para a<n>Spe e a\nEl."
         },
         {
             "name": "Grass Wonder",
-            "text": "And, since she does so much for me,<n>perhaps\nTazuna, too.",
+            "text": "E, já que ela faz tanto por mim, talvez<n>para a\nTazuna também.",
             "choice_data_list": [
-                "You'll be giving away a lot.",
-                "You'll be giving away a lot."
+                "Você vai distribuir bastante.",
+                "Você vai distribuir bastante."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Well, yes. But hoarding them all to<n>myself would\npresent a risk of<n>overeating."
+            "text": "Bem, sim. Mas guardar todas para mim<n>seria\narriscado, pois poderia acabar<n>comendo demais."
         },
         {
             "name": "Grass Wonder",
-            "text": "Sharing them is my best method of<n>self-control.\n♪",
+            "text": "Compartilhá-las é minha melhor<n>estratégia para\nmanter o autocontrole.<n>♪",
             "choice_data_list": [
-                "Brilliant, as always.",
-                "Brilliant, as always."
+                "Brilhante, como sempre.",
+                "Brilhante, como sempre."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Competition will be fierce for the<n>foreseeable\nfuture, so maintaining a<n>perfect condition is key."
+            "text": "A competição será acirrada daqui em<n>diante,\nentão manter a melhor condição<n>física possível é\nessencial."
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh, but don't worry. I won't neglect to<n>keep a\nportion for myself, either! ♪"
-        },
-        {
-            "text": "Impressed by her self-discipline, I return<n>to the\nacademy with Grass Wonder."
-        },
-        {
-            "name": "Funcionário do Sorteio",
-            "text": "Would you lookie here! You've won the<n>\nthird-prize! Here's your carrot!"
+            "text": "Ah, mas não se preocupe. Também vou<n>reservar\numa parte para mim! ♪"
         },
         {
             "name": "Monólogo",
-            "text": "You obtained: <itemname>",
+            "text": "Impressionado com sua autodisciplina,<n>volto à\nacademia com Grass Wonder."
+        },
+        {
+            "name": "Funcionário do Sorteio",
+            "text": "Ora, ora! Você ganhou o terceiro<n>prêmio! Aqui\nestá sua cenoura!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Você obteve: <itemname>",
             "color_text_info_list": [
                 "<itemname>"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Hmm... I set my hopes too high, it seems."
+            "text": "Hmm... Parece que criei expectativas<n>altas\ndemais."
         },
         {
             "name": "Grass Wonder",
-            "text": "Then again, this might be just what I<n>needed."
+            "text": "Pensando bem, talvez fosse exatamente<n>disso\nque eu precisava."
         },
         {
             "name": "Grass Wonder",
-            "text": "I forgot to purchase carrots for tonight's<n>salad at\nthe supermarket earlier today,<n>so the timing\ncouldn't be better."
+            "text": "Mais cedo, esqueci de comprar cenouras<n>para a\nsalada de hoje à noite no<n>supermercado, então\nnão poderia ter<n>vindo em melhor hora."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "True, true. You might've been wishing<n>for a\ncarrot the whole time, and you just<n>didn't know\nit!"
+            "text": "É verdade, é verdade. Talvez você<n>estivesse\ndesejando uma cenoura o<n>tempo todo, sem nem\nperceber!"
         },
         {
             "name": "Grass Wonder",
-            "text": "So, you mean... fate may have had a<n>hand in\nthis, too?"
+            "text": "Então quer dizer que... o destino<n>também pode\nter tido uma participação<n>nisso?"
         },
         {
-            "text": "In that case, this could very well be <i>my</i><n>\ngrand-prize.",
+            "name": "Grass Wonder",
+            "text": "Nesse caso, esta pode muito bem ser a<n><i>minha</i>\ngrande recompensa.",
             "choice_data_list": [
-                "That worked out nicely, Grass.",
-                "That worked out nicely, Grass."
+                "No fim, deu tudo certo, Grass.",
+                "No fim, deu tudo certo, Grass."
             ]
         },
         {
-            "text": "It really did. ♪ Tonight's salad is going<n>to taste\nthat much better."
+            "name": "Grass Wonder",
+            "text": "Deu mesmo. ♪ A salada de hoje à noite<n>ficará\nainda mais gostosa."
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder gains some hop in her<n>step as we\nhead back to the academy."
+            "text": "Grass Wonder volta à academia com<n>passos mais\nanimados."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Ohhh, tough luck! Looks like you pulled<n>a blank\none! Take this pack of tissues as<n>a consolation\nprize."
+            "text": "Ahhh, que pena! Parece que você não<n>ganhou\nnada! Mas leve este pacote de<n>lenços como\nprêmio de consolação."
         },
         {
             "name": "Monólogo",
-            "text": "You obtained: <itemname>",
+            "text": "Você obteve: <itemname>",
             "color_text_info_list": [
                 "<itemname>"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Well, this is disappointing. I had hoped<n>for an\nactual prize of some sort."
+            "text": "Bem, que decepção. Eu esperava ganhar<n>algum\nprêmio de verdade."
         },
         {
             "name": "Grass Wonder",
-            "text": "Winning raffles must be quite the rare<n>\noccurrence.",
+            "text": "Ganhar nesses sorteios deve ser<n>bastante raro.",
             "choice_data_list": [
-                "Have you not played much before?"
+                "Você nunca tinha participado antes?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "I haven't. I never had the opportunity<n>before\ncoming to Japan, you see."
-        },
-        {
-            "text": "Before I tried, I thought it would be<n>enough fun\njust to spin the tumbler,<n>but..."
+            "text": "Não. Nunca tive essa oportunidade<n>antes de vir\npara o Japão."
         },
         {
             "name": "Grass Wonder",
-            "text": "Losing stings a lot more than I<n>expected..."
+            "text": "Antes de tentar, achei que só girar o<n>globo já\nseria divertido, mas..."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Perder é muito mais frustrante do que eu<n>\nimaginava..."
         },
         {
             "name": "Funcionário do Sorteio",
-            "text": "Hey, don't get so down on yourself.<n>Better luck\nnext time."
+            "text": "Ei, não fique tão desanimada. Quem<n>sabe na\npróxima vez?"
         },
         {
             "name": "Grass Wonder",
-            "text": "If you say so..."
+            "text": "Se você diz..."
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder's shoulders sink as we<n>head back."
+            "text": "Grass Wonder abaixa os ombros<n>enquanto\nvoltamos."
         }
     ]
 }

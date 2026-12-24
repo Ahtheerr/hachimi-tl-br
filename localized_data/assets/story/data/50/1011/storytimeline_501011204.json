@@ -3,21 +3,22 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "The Arima Kinen is here, but...<n>Maruzensky is\nnot."
+            "text": "A Arima Kinen chegou, mas...<n>Maruzensky não\nestá aqui."
         },
         {
             "name": "Monólogo",
-            "text": "I see just a flicker of hesitation in Grass<n>\nWonder's eyes, and then she's back to<n>acting her\nprim, practiced self."
+            "text": "Vejo apenas um breve sinal de hesitação<n>nos\nolhos de Grass Wonder, mas logo<n>ela volta a\nagir com sua habitual<n>compostura impecável."
         },
         {
             "name": "Grass Wonder",
-            "text": "Well, now that all the preparations are<n>\ncomplete, it's about time."
+            "text": "Bem, agora que todos os preparativos<n>estão\nconcluídos, chegou a hora."
         },
         {
-            "text": "I glance at her feet and notice she has<n>her\ntraining shoes on.",
+            "name": "Monólogo",
+            "text": "Olho para os pés dela e percebo que<n>está\nusando seus tênis de treinamento.",
             "choice_data_list": [
-                "Shouldn't you change into your racing cleats?",
-                "Shouldn't you change into your racing cleats?"
+                "Não deveria trocar para os sapatos de corrida?",
+                "Não deveria trocar para os sapatos de corrida?"
             ]
         },
         {
@@ -26,50 +27,51 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "M-my apologies. I'll put them on right<n>away."
+            "text": "M-minhas desculpas. Vou colocá-los<n>\nimediatamente."
         },
         {
             "name": "Monólogo",
-            "text": "Without Maruzensky's footsteps to<n>follow, Grass\nWonder looks unsure<n>where to go."
+            "text": "Sem os passos de Maruzensky para<n>seguir, Grass\nWonder parece não saber<n>para onde ir."
         },
         {
-            "text": "Even so, the crowd roars—for the gates<n>must\nopen, and the Arima Kinen must go<n>on."
+            "name": "Monólogo",
+            "text": "Mesmo assim, a multidão ruge — afinal,<n>os\nportões precisam se abrir e a Arima<n>Kinen\nprecisa acontecer."
         },
         {
             "name": "Seiun Sky",
-            "text": "Yo, Grass."
+            "text": "E aí, Grass."
         },
         {
             "name": "Grass Wonder",
-            "text": "Hello there, Sei. How are you feeling?"
+            "text": "Olá, Sei. Como está se sentindo?"
         },
         {
             "name": "Seiun Sky",
-            "text": "Decent, I guess? Same old, same old."
+            "text": "Mais ou menos, eu acho. Tudo como<n>sempre."
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe. So you're in peak condition, then."
+            "text": "Hehe. Então está em ótima forma."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll keep my guard up."
+            "text": "Vou ficar atenta."
         },
         {
             "name": "Seiun Sky",
-            "text": "...? Hey, Grass? Um..."
+            "text": "...? Ei, Grass? Hum..."
         },
         {
             "name": "Grass Wonder",
-            "text": "What is it?"
+            "text": "O que foi?"
         },
         {
             "name": "Seiun Sky",
-            "text": "...Nah, forget it."
+            "text": "...Não, deixa pra lá."
         },
         {
             "name": "Seiun Sky",
-            "text": "See you on the track."
+            "text": "Vejo você na pista."
         },
         {
             "name": "Grass Wonder",
@@ -77,7 +79,7 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I should be off as well."
+            "text": "Também está na hora de eu ir."
         }
     ]
 }

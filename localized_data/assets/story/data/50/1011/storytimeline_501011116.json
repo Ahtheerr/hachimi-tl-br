@@ -3,95 +3,98 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "A month before the Arima Kinen, I open<n>my mail\none morning to a letter from the<n>academy.\nInside, I find midterm tallies<n>for the race's\nnominations."
+            "text": "Um mês antes da Arima Kinen, abro<n>minha\ncorrespondência certa manhã e<n>encontro uma\ncarta da academia.<n>Dentro dela, estão os\nresultados<n>parciais das indicações para a\ncorrida."
         },
         {
             "name": "Monólogo",
-            "text": "For the second year in a row, I find<n>Grass\nWonder's name on the list. Then, I<n>check which\nof her rivals we're likely to<n>see on the big day."
+            "text": "Pelo segundo ano consecutivo, encontro<n>o nome\nde Grass Wonder na lista.<n>Então, confiro quais\nadversárias<n>provavelmente estarão presentes no<n>\ngrande dia."
         },
         {
-            "text": "There's one familiar name listed.",
+            "name": "Monólogo",
+            "text": "Há um nome familiar na lista.",
             "choice_data_list": [
                 "(Special Week!)"
             ]
         },
         {
             "name": "Monólogo",
-            "text": "I wonder if the racers themselves have<n>seen\nthese tallies yet."
+            "text": "Fico pensando se as próprias corredoras<n>já viram\nesses resultados."
         },
         {
             "name": "Grass Wonder",
-            "text": "Thank you for a lovely meal!"
+            "text": "Obrigada pela refeição deliciosa!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Nothin' beats a clean plate and a full<n>belly!"
+            "text": "Nada supera um prato limpo e a barriga<n>cheia!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Spe never did show up, though, did she?"
+            "text": "Mas a Spe não apareceu, né?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Right? She just left that message sayin'<n>\"start\nwithout me!\""
+            "text": "Pois é! Ela só deixou um recado<n>dizendo:\n\"Comecem sem mim!\""
         },
         {
             "name": "El Condor Pasa",
-            "text": "But have ya noticed, Grass?"
+            "text": "Mas você percebeu, Grass?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "There's somethin' different about Spe<n>these\ndays."
+            "text": "Tem algo diferente na Spe ultimamente."
         },
         {
             "name": "Grass Wonder",
-            "text": "I have noticed."
+            "text": "Percebi, sim."
         },
         {
             "name": "Grass Wonder",
-            "text": "I suspect I'll be facing her in the Arima."
+            "text": "Suspeito que vou enfrentá-la na Arima."
         },
         {
-            "text": "Should it come to that—oh?"
+            "name": "Grass Wonder",
+            "text": "Se isso acontecer... Ah?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Hm? That a message from your trainer?"
+            "text": "Hm? É uma mensagem do seu<n>Treinador?"
         },
         {
             "name": "Grass Wonder",
-            "text": "...No."
+            "text": "...Não."
         },
         {
             "name": "Grass Wonder",
-            "text": "It's Spe. She says she wants to speak<n>with me."
+            "text": "É a Spe. Ela disse que quer conversar<n>comigo."
         },
         {
             "name": "El Condor Pasa",
-            "text": "She said what?!"
+            "text": "Ela disse o quê?!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe, and there's a rather spirited tone<n>to her\nwriting. ...I can hardly wait to<n>meet her on the\nroof."
+            "text": "Hehe, e a mensagem dela tem um tom<n>bastante\nanimado... Mal posso esperar<n>para encontrá-la\nno terraço."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Hmm... So, now Spe's the one gettin' all<n>fired up."
+            "text": "Hmm... Então agora é a Spe que está<n>toda\nempolgada."
         },
         {
             "name": "Grass Wonder",
-            "text": "Is that envy I'm detecting?"
+            "text": "Seria inveja o que estou detectando?"
         },
         {
             "name": "El Condor Pasa",
             "text": "Qué?!"
         },
         {
-            "text": "H-hold up! What makes you say that?!"
+            "name": "el Condor Pasa",
+            "text": "E-espera aí! Por que está dizendo isso?!"
         },
         {
             "name": "Grass Wonder",
-            "text": "I apologize for the wait, Spe."
+            "text": "Desculpe pela espera, Spe."
         },
         {
             "name": "Special Week",
@@ -99,25 +102,27 @@
         },
         {
             "name": "Special Week",
-            "text": "Sorry to call you up so suddenly. Thanks<n>for\ncoming though."
+            "text": "Desculpe por chamar você tão de<n>repente.\nObrigada por ter vindo."
         },
         {
             "name": "Special Week",
-            "text": "Have you seen the Arima tallies yet?"
+            "text": "Você já viu os resultados parciais da<n>Arima?"
         },
         {
             "name": "Grass Wonder",
-            "text": "Of course."
+            "text": "É claro."
         },
         {
-            "text": "You'll be racing in the Arima Kinen, yes,<n>Spe?"
+            "name": "Grass Wonder",
+            "text": "Você vai correr na Arima Kinen, não é,<n>Spe?"
         },
         {
             "name": "Special Week",
-            "text": "Uh-huh."
+            "text": "Uhum."
         },
         {
-            "text": "And... I'm gonna beat you, Grass."
+            "name": "Special Week",
+            "text": "E... Eu vou derrotar você, Grass."
         },
         {
             "name": "Grass Wonder",
@@ -125,37 +130,39 @@
         },
         {
             "name": "Special Week",
-            "text": "I saw the Mainichi Okan."
+            "text": "Eu assisti à Mainichi Okan."
         },
         {
             "name": "Special Week",
-            "text": "You, Suzuka, El... You were all amazing."
+            "text": "Você, Suzuka, El... Todas foram<n>incríveis."
         },
         {
             "name": "Special Week",
-            "text": "It was almost scary, seeing you three at<n>full\nforce. You were so powerful... so<n>blindingly\nbright..."
+            "text": "Foi até assustador ver vocês três dando<n>tudo de\nsi. Vocês eram tão poderosas...<n>tão\ndeslumbrantes..."
         },
         {
             "name": "Special Week",
-            "text": "...And so distant."
+            "text": "...E estavam tão distantes."
         },
         {
             "name": "Special Week",
-            "text": "My friends... The people I admire...<n>Everyone\nwas out there giving their all<n>on the same track."
+            "text": "Minhas amigas... As pessoas que<n>admiro... Todas\nestavam lá, dando o<n>melhor de si na mesma\npista."
         },
         {
             "name": "Special Week",
-            "text": "Except me! I'm the only one being left<n>behind!"
-        },
-        {
-            "text": "I won't let it go on like this. I won't."
+            "text": "Menos eu! Sou a única que está ficando<n>para\ntrás!"
         },
         {
             "name": "Special Week",
-            "text": "I want to show you all what I can do! I'm<n>gonna\ncompete right along with you."
+            "text": "Não vou deixar isso continuar. Não vou!"
         },
         {
-            "text": "And I wanna win!"
+            "name": "Special Week",
+            "text": "Quero mostrar a todas vocês do que sou<n>capaz!\nVou competir lado a lado com<n>vocês."
+        },
+        {
+            "name": "Special Week",
+            "text": "E quero vencer!"
         },
         {
             "name": "Grass Wonder",
@@ -163,11 +170,11 @@
         },
         {
             "name": "Special Week",
-            "text": "The Arima Kinen is mine."
+            "text": "A Arima Kinen será minha."
         },
         {
             "name": "Special Week",
-            "text": "I'll make my moms proud... Because I'm<n>Special\nWeek, the top Umamusume in<n>all of Japan!"
+            "text": "Vou deixar minhas mães orgulhosas...<n>Porque eu\nsou Special Week, a melhor<n>Umamusume de\ntodo o Japão!"
         },
         {
             "name": "Grass Wonder",
@@ -175,85 +182,87 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll face you with everything I have."
+            "text": "Vou enfrentar você com tudo o que<n>tenho."
         },
         {
             "name": "Grass Wonder",
-            "text": "...And that is the situation.",
+            "text": "...E essa é a situação.",
             "choice_data_list": [
-                "Things are getting more tense.",
-                "Things are getting more tense."
+                "As coisas estão ficando mais tensas.",
+                "As coisas estão ficando mais tensas."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Spe is training especially hard. I'm<n>certain she'll\nbe almost unrecognizable<n>in a month's time."
+            "text": "A Spe está treinando com um empenho<n>especial.\nTenho certeza de que estará<n>quase\nirreconhecível daqui a um mês."
         },
         {
             "name": "Grass Wonder",
-            "text": "But I pledged my determination. I'll train<n>just as\nhard and accomplish what I've set<n>out to do.",
+            "text": "Mas assumi um compromisso com minha<n>\ndeterminação. Vou treinar com a mesma<n>\ndedicação e alcançar o que me propus a<n>fazer.",
             "choice_data_list": [
-                "You're making great progress, Grass.",
-                "You're making great progress, Grass."
+                "Você está fazendo um ótimo progresso, Grass.",
+                "Você está fazendo um ótimo progresso, Grass."
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "I suppose I am."
+            "text": "Acredito que sim."
         },
         {
             "name": "Grass Wonder",
-            "text": "Maruzen, Sei, El, Suzuka, and now Spe..."
+            "text": "Maruzen, Sei, El, Suzuka e agora Spe..."
         },
         {
             "name": "Grass Wonder",
-            "text": "Each of them are truly strong.<n>Overcoming them\nwill be no easy task."
-        },
-        {
-            "text": "But overcome them I will—one by one."
+            "text": "Cada uma delas é realmente forte.<n>Superá-las\nnão será uma tarefa fácil."
         },
         {
             "name": "Grass Wonder",
-            "text": "Each time will affirm my progress, each<n>step\nbecoming a source of my strength."
+            "text": "Mas vou superá-las, uma por uma."
         },
         {
             "name": "Grass Wonder",
-            "text": "That is how I feel."
+            "text": "Cada vez será uma confirmação do meu<n>\nprogresso, e cada passo se tornará uma<n>fonte de\nforça."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "É assim que me sinto."
         },
         {
             "name": "Monólogo",
-            "text": "Seeing the smile on Grass Wonder's<n>face, I'm\nreminded of the words<n>Maruzensky told me."
+            "text": "Ao ver o sorriso no rosto de Grass<n>Wonder,\nlembro-me das palavras que<n>Maruzensky me\ndisse."
         },
         {
             "name": "Maruzensky",
-            "text": "But, hey. Grass will be fine. Just peachy."
+            "text": "Mas, olha. Grass vai ficar bem. Vai ficar<n>ótima."
         },
         {
             "name": "Maruzensky",
-            "text": "After all..."
+            "text": "Afinal..."
         },
         {
-            "text": "There's one important thing she's always<n>had\ntons and tons of. Something I never<n>had, no\nmatter how I longed for it!"
-        },
-        {
-            "name": "Monólogo",
-            "text": "Maruzensky was revered as the Beast<n>because\nthere was nobody else who<n>could match her\nstrength."
+            "name": "Maruzensky",
+            "text": "Há uma coisa importante que ela sempre<n>teve de\nsobra. Algo que eu nunca tive,<n>por mais que\ndesejasse!"
         },
         {
             "name": "Monólogo",
-            "text": "But Grass Wonder is surrounded by<n>others\npushing her to do better."
+            "text": "Maruzensky era reverenciada como a<n>Fera\nporque não havia ninguém capaz<n>de igualar sua\nforça."
+        },
+        {
+            "name": "Monólogo",
+            "text": "Mas Grass Wonder está cercada por<n>outras\npessoas que a incentivam a se<n>superar."
         },
         {
             "name": "Grass Wonder",
-            "text": "Well then, Trainer... shall we begin our<n>meeting?"
+            "text": "Muito bem, Treinador... Vamos começar<n>nossa\nreunião?"
         },
         {
             "name": "Grass Wonder",
-            "text": "We still have so much training to do!"
+            "text": "Ainda temos muito treinamento pela<n>frente!"
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder is set to take a major leap<n>\nforward at the Arima Kinen. There's no<n>doubt in\nmy mind!"
+            "text": "Grass Wonder está prestes a dar um<n>grande\nsalto na Arima Kinen. Não tenho<n>a menor\ndúvida!"
         }
     ]
 }

@@ -3,136 +3,149 @@
     "text_block_list": [
         {
             "name": "Monólogo",
-            "text": "I'm in the camp lodge getting some work<n>done\nwhile the racers are out on break."
+            "text": "Estou na hospedaria do acampamento,<n>\ntrabalhando um pouco enquanto as<n>corredoras\naproveitam o intervalo."
         },
         {
-            "text": "I see you're hard at work, Trainer. Are<n>those all\nadjustments to my regimen?",
+            "name": "Grass Wonder",
+            "text": "Vejo que está trabalhando bastante,<n>Treinador.\nSão todos ajustes no meu<n>programa de\ntreinamento?",
             "choice_data_list": [
-                "Yep. It's important to make the best out of the\nseason.",
-                "Yep. It's important to make the best out of the\nseason."
+                "Sim. É importante aproveitar ao máximo esta\ntemporada.",
+                "Sim. É importante aproveitar ao máximo esta\ntemporada."
             ]
         },
         {
-            "text": "Hehe... I appreciate your consideration."
-        },
-        {
-            "text": "By the way, are you staying hydrated?<n>Would\nyou like a glass of sweetened<n>barley tea?"
+            "name": "Grass Wonder",
+            "text": "Ehehe... Agradeço sua consideração."
         },
         {
             "name": "Grass Wonder",
-            "text": "I know what you're thinking: sugar, in<n>barley\ntea? Surprising, I know... but it<n>works well."
+            "text": "A propósito, está se hidratando?<n>Gostaria de um\ncopo de chá de cevada<n>adoçado?"
         },
         {
             "name": "Grass Wonder",
-            "text": "Please, have some, and we can relax<n>for—"
+            "text": "Sei o que está pensando: açúcar no chá<n>de\ncevada? Surpreendente, eu sei... mas<n>funciona\nmuito bem."
         },
         {
-            "text": "Relax?! Nuh-uh!"
+            "name": "Grass Wonder",
+            "text": "Por favor, experimente. Assim podemos<n>relaxar\num pouco e..."
         },
         {
-            "text": "Not when you and I have a score to<n>settle, Grass!",
+            "name": "El Condor Pasa",
+            "text": "Relaxar?! Nem pensar!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Não enquanto você e eu não acertarmos<n>nossas\ncontas, Grass!",
             "color_text_info_list": [
                 "Grass"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Oh... El... What has gotten into you all<n>of a\nsudden?",
+            "text": "Ah... El... O que deu em você de<n>repente?",
             "color_text_info_list": [
                 "El"
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "The power of el sol! The crashin' waves<n>onto la\nplaya! They call to me!"
-        },
-        {
-            "text": "In other words, your excitement has<n>bubbled\nover, and you want me to help<n>you burn off the\nexcess energy?"
-        },
-        {
-            "text": "That's one way to put it!"
-        },
-        {
-            "name": "El Condor Pasa",
-            "text": "Let's do this, Grass! A fight! A<n>competition! I\nneed some kinda<n>challenge!"
+            "text": "O poder de el sol! As ondas quebrando<n>na playa!\nElas estão me chamando!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Hmmm... But this is so sudden..."
+            "text": "Em outras palavras, sua empolgação<n>\ntransbordou e você quer que eu ajude a<n>gastar\ntoda essa energia acumulada?"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "É uma maneira de dizer!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Vamos lá, Grass! Uma luta! Uma<n>competição!\nPreciso de algum tipo de<n>desafio!"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Hmm... Mas isso foi tão repentino..."
         },
         {
             "name": "Monólogo",
-            "text": "Grass Wonder's smile seems forced, but<n>this is a\nchance to face a rival who will<n>be racing against\nher in the Japan Cup."
+            "text": "O sorriso de Grass Wonder parece<n>forçado, mas\nesta é uma oportunidade<n>de enfrentar uma rival\nque competirá<n>contra ela na Japan Cup."
         },
         {
-            "text": "She might learn something useful. With<n>that in\nmind...",
+            "name": "Monólogo",
+            "text": "Talvez ela aprenda algo útil. Pensando<n>nisso...",
             "choice_data_list": [
-                "How about a game of beach flags?",
-                "How about a battle of endurance?"
+                "Que tal uma brincadeira de corrida até as\nbandeirinhas na praia?",
+                "Que tal uma competição de resistência?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "So, a race to grab a flag stuck in the<n>sand?"
+            "text": "Então, é uma corrida para pegar uma<n>bandeira\nfincada na areia?"
         },
         {
-            "text": "A proper activity for some beach-time<n>fun! Let's\ndo it! Ándale! Ándale!"
+            "name": "El Condor Pasa",
+            "text": "Uma atividade perfeita para se divertir<n>na praia!\nVamos nessa! ¡Ándale!<n>¡Ándale!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Be reasonable, El. You can't just up and<n>start—"
+            "text": "Seja razoável, El. Você não pode<n>simplesmente\ncomeçar a..."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Oh? Chickenin' out, Grass?"
+            "text": "Oh? Está amarelando, Grass?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Well, you always were one of them \"take<n>it slow\"\ntypes. Can't blame ya for turnin'<n>tail when the\ngoin' gets tough!"
+            "text": "Bem, você sempre foi do tipo que<n>prefere ir com\ncalma. Não posso te<n>culpar por querer fugir\nquando a coisa<n>aperta!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Talk all you want. Your cheap little<n>taunts won't\nbe getting under my skin."
+            "text": "Fale o quanto quiser. Essas provocações<n>baratas\nnão vão me afetar."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll humor you for one round, and one<n>round\nonly. So I hope that makes you<n>happy."
+            "text": "Vou aceitar seu desafio por uma<n>rodada, e\nsomente uma. Espero que isso<n>a deixe satisfeita."
         },
         {
             "name": "Monólogo",
-            "text": "And so, a one-off beach flag match gets<n>\nunderway."
+            "text": "E assim, começa uma disputa única de<n>corrida\naté as bandeirinhas na praia."
         },
         {
             "name": "Monólogo",
-            "text": "<i>Whoooosh!</i>"
+            "text": "<i>Fuuuush!</i>"
         },
         {
-            "text": "Whaaa?! Q-qué rápida!"
+            "name": "El Condor Pasa",
+            "text": "Quêêê?! Q-qué rápida!"
         },
         {
-            "text": "Hehe... Have I ever told you?"
+            "name": "Grass Wonder",
+            "text": "Ehehe... Já contei a você?"
         },
         {
-            "text": "I've dabbled in the sword-drawing art of<n>iaido,\nso I have a bit of confidence in my<n>reaction time.\n♪"
+            "name": "Grass Wonder",
+            "text": "Já pratiquei um pouco de iaido, a arte<n>de\ndesembainhar a espada, então tenho<n>certa\nconfiança no meu tempo de<n>reação. ♪"
         },
         {
             "name": "Monólogo",
-            "text": "In the end, due to El Condor Pasa's<n>constant\nrequests for a rematch, Grass<n>Wonder ends up\ntaking her on several<n>more times with a\nconfident smile."
+            "text": "No fim, devido aos pedidos insistentes<n>de El\nCondor Pasa por uma revanche,<n>Grass Wonder\nacaba enfrentando-a<n>várias outras vezes,\nsempre com um<n>sorriso confiante."
         },
         {
-            "text": "So... if I've understood you correctly,<n>there's a\nchallenge to eat piping hot<n>food with the AC\noff?"
-        },
-        {
-            "name": "El Condor Pasa",
-            "text": "Ahahaha! Trainer, that's a death wish."
+            "name": "Grass Wonder",
+            "text": "Então... se entendi direito, o desafio é<n>comer\ncomida pelando sem ligar o<n>ar-condicionado?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "I guess you don't know. Grass might not<n>look it,\nbut she hates the heat!"
+            "text": "Ahahaha! Treinador, isso é pedir para<n>morrer."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Like right before bed when it's super<n>humid and\nhot, sometimes her tummy—"
+            "text": "Acho que você não sabe. A Grass pode<n>não\naparentar, mas odeia calor!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Tipo, antes de dormir, quando está<n>muito\nquente e abafado, às vezes a<n>barriguinha dela..."
         },
         {
             "name": "Grass Wonder",
@@ -140,22 +153,23 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "Huh?! I-is it just me, or did it suddenly<n>get kinda\nchilly?"
+            "text": "Hã?! É impressão minha ou ficou meio<n>frio de\nrepente?"
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehehe... Thank you for the wonderful<n>\nsuggestion, Trainer."
-        },
-        {
-            "text": "However, we are Umamusume. We settle<n>things\nwith our legs. Therefore..."
+            "text": "Ehehehe... Obrigada pela maravilhosa<n>sugestão,\nTreinador."
         },
         {
             "name": "Grass Wonder",
-            "text": "Why don't we have a race, El? ♪"
+            "text": "No entanto, somos Umamusume.<n>Resolvemos\nnossas diferenças com as<n>pernas. Portanto..."
         },
         {
             "name": "Grass Wonder",
-            "text": "It'll help you work off aaaall that excess<n>energy."
+            "text": "Que tal uma corrida, El? ♪"
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Assim você poderá gastar tooooda essa<n>energia\nacumulada."
         },
         {
             "name": "El Condor Pasa",
@@ -163,127 +177,133 @@
         },
         {
             "name": "Monólogo",
-            "text": "All in all, getting to run alongside El<n>Condor\nPasa seems to have been a<n>fruitful experience\nfor Grass Wonder."
+            "text": "No fim das contas, correr ao lado de El<n>Condor\nPasa parece ter sido uma<n>experiência muito\nproveitosa para Grass<n>Wonder."
         },
         {
             "name": "Monólogo",
-            "text": "Later that night, I return to the beach to<n>find..."
+            "text": "Mais tarde naquela noite, volto à praia<n>e\nencontro..."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Nghh... I went a bit overboard this<n>afternoon...\nI'm gonna be sore<n>tomorrow.",
+            "text": "Nghh... Exagerei um pouco nesta tarde...<n>\nAmanhã vou ficar toda dolorida.",
             "choice_data_list": [
-                "You did great, El Condor Pasa."
+                "Você foi muito bem, El Condor Pasa."
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "Ah, Grass's trainer! Buenas noches."
+            "text": "Ah, o treinador da Grass! Buenas<n>noches."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Gracias for the suggestion earlier! It was<n>the\nrelease I really needed!"
+            "text": "¡Gracias pela sugestão de mais cedo!<n>Era\nexatamente o que eu precisava para<n>extravasar!"
         },
         {
-            "text": "But I think I ran my tank too dry...",
+            "name": "El Condor Pasa",
+            "text": "Mas acho que esvaziei meu tanque até a<n>última\ngota...",
             "choice_data_list": [
-                "You and Grass seem like good friends.",
-                "You and Grass seem like good friends."
+                "Você e Grass parecem ser boas amigas.",
+                "Você e Grass parecem ser boas amigas."
             ]
         },
         {
-            "text": "Haha! Do we?"
-        },
-        {
-            "text": "I tell ya, though. Back when we first<n>met..."
+            "name": "El Condor Pasa",
+            "text": "Haha! É mesmo?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "I thought she was a snooze fest 'n a half!"
+            "text": "Mas vou te contar uma coisa. Quando<n>nos\nconhecemos..."
         },
         {
             "name": "El Condor Pasa",
-            "text": "It was durin' the entrance exam for<n>Tracen\nAcademy.",
+            "text": "Achei que ela era uma tremenda<n>sonolenta!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Foi durante o exame de admissão da<n>Academia\nTracen.",
             "color_text_info_list": [
                 "Tracen Academy"
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "First we all had a once-over to gauge<n>our\npotential. Then it was time to race..."
+            "text": "Primeiro, todas nós passamos por uma<n>avaliação\npara medir nosso potencial.<n>Depois, chegou a\nhora da corrida..."
         },
         {
             "name": "El Condor Pasa",
-            "text": "But me? I was bored outta my mind."
-        },
-        {
-            "text": "(Hmmm... I know it's just the entrance<n>exam, but\nI thought Tracen Academy'd<n>be more, I dunno,\nchallengin'?)"
+            "text": "Mas eu? Estava morrendo de tédio."
         },
         {
             "name": "El Condor Pasa",
-            "text": "(Like, more passion, more flair. More<n>\nKA-BOOM! ...That's what I'm after.)"
+            "text": "(Hmmm... Sei que é só o exame de<n>admissão,\nmas achei que a Academia<n>Tracen seria mais...\nsei lá, desafiadora?)"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "(Tipo, com mais paixão, mais estilo.<n>Mais BUM!\n...É disso que estou falando.)"
         },
         {
             "name": "Grass Wonder",
-            "text": "Excuse me. Might you be El Condor<n>Pasa, by any\nchance?"
+            "text": "Com licença. Você seria El Condor Pasa,<n>por\nacaso?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Qué? Ah, yep! That's me."
+            "text": "Qué? Ah, sim! Sou eu."
         },
         {
             "name": "Grass Wonder",
-            "text": "You and I have been assigned to the<n>same racing\nblock. My name is Grass<n>Wonder."
-        },
-        {
-            "text": "Even chance meetings are<n>predetermined. May\nwe both have a<n>fruitful race."
+            "text": "Você e eu fomos designadas para o<n>mesmo\nbloco de corrida. Meu nome é<n>Grass Wonder."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll see you on the track."
+            "text": "Até mesmo encontros casuais são<n>predestinados.\nQue tenhamos ambas<n>uma corrida proveitosa."
+        },
+        {
+            "name": "Grass Wonder",
+            "text": "Vejo você na pista."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Uh-huh, ditto..."
+            "text": "Aham, igualmente..."
         },
         {
             "name": "El Condor Pasa",
-            "text": "And that was all! Can ya believe it?!"
+            "text": "E foi só isso! Dá pra acreditar?!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "We were right before a race! A big one,<n>with our\ncareers on the line!"
+            "text": "Estávamos prestes a correr! Uma corrida<n>\nimportante, com nossas carreiras em<n>jogo!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "But she's all lackadaisy 'n smilin'.<n>Where's the\nfire? Where's the drive?"
+            "text": "Mas ela estava toda tranquila, sorrindo.<n>Cadê o\nfogo? Cadê a determinação?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Talk about a letdown. Why do I gotta<n>run with\nthis snooze fest, ya know?"
+            "text": "Que decepção. Por que eu tinha que<n>correr com\numa garota tão sem graça?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "But then..."
+            "text": "Mas então..."
         },
         {
-            "text": "Fly! Soar! INTO THE SKYYYY!"
+            "name": "El Condor Pasa",
+            "text": "Voar! Planar! RUMO AO CÉÉÉU!"
         },
         {
             "name": "Umamusume A",
-            "text": "Wow, look how long her stride is! She<n>did crazy\ngood on the other tests too,<n>but this—this is on\na whole 'nother level!"
+            "text": "Uau, olha só o tamanho da passada<n>dela! Ela\ntambém foi incrível nos outros<n>testes, mas isso...\nisso está em outro<n>nível!"
         },
         {
             "name": "Umamusume B",
-            "text": "She's not the only one."
+            "text": "Ela não é a única."
         },
         {
             "name": "Umamusume A",
-            "text": "Huh? What do you mean?"
+            "text": "Hã? Como assim?"
         },
         {
             "name": "Umamusume B",
-            "text": "Weren't you paying attention in the<n>fitness test?\nThe one who really put us<n>all to shame was..."
+            "text": "Você não prestou atenção no teste<n>físico? Quem\nrealmente deixou todas<n>nós no chinelo foi..."
         },
         {
             "name": "Grass Wonder",
@@ -295,26 +315,29 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "I could tell she was different."
-        },
-        {
-            "text": "Her form, her aura, her guts! Grass was<n>nothin'\nlike the rest!"
+            "text": "Eu percebi que ela era diferente."
         },
         {
             "name": "El Condor Pasa",
-            "text": "Durin' the race, I'd get the lead, she'd<n>take it,\nthen me again, back and forth.<n>Finally endin' in a\ntie."
-        },
-        {
-            "text": "It was my first taste of it, the burnin'<n>desire\nbeneath that mellow grin."
-        },
-        {
-            "text": "I was shakin' in my cleats."
+            "text": "Sua postura, sua aura, sua garra! Grass<n>não tinha\nnada a ver com as outras!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "That's when I knew!",
+            "text": "Durante a corrida, eu assumia a<n>liderança, ela\nme ultrapassava, depois<n>eu passava de novo...\nficamos nessa até<n>terminarmos empatadas."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Foi a primeira vez que senti aquele<n>desejo\nardente escondido por trás de<n>seu sorriso\ntranquilo."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Eu estava tremendo nas botas."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Foi aí que eu percebi!",
             "choice_data_list": [
-                "Knew what?"
+                "Percebeu o quê?"
             ]
         },
         {
@@ -323,46 +346,46 @@
         },
         {
             "name": "El Condor Pasa",
-            "text": "That if I wanna prove myself the world's<n>\nstrongest racer, I've gotta beat Grass<n>Wonder at\nher best."
+            "text": "Que, se quero provar que sou a<n>corredora mais\nforte do mundo, preciso<n>derrotar Grass Wonder\nem seu melhor<n>momento."
         },
         {
             "name": "El Condor Pasa",
-            "text": "I'm gonna take her down head-on when<n>she's\ngivin' it her all!"
+            "text": "Vou enfrentá-la de frente quando ela<n>estiver\ndando tudo de si!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "And then everyone'll see that no one's<n>faster\nthan the one, the only... El<n>Condor Pasa!"
+            "text": "E então todos verão que ninguém é mais<n>rápida\ndo que a única e inigualável... El<n>Condor Pasa!"
         },
         {
             "name": "Monólogo",
-            "text": "I can see the determination burning in El<n>Condor\nPasa's eyes."
+            "text": "Consigo ver a determinação ardendo<n>nos olhos\nde El Condor Pasa."
         },
         {
             "name": "El Condor Pasa",
-            "text": "It's gotta be me."
+            "text": "Tem que ser comigo."
         },
         {
             "name": "El Condor Pasa",
-            "text": "I swear I'll have those gentle blue eyes<n><i>boiling</i> as\nshe watches me tear down the<n>turf!",
+            "text": "Juro que farei aqueles olhos azuis e<n>gentis\n<i>arderem</i> enquanto ela me observa<n>rasgando a\npista!",
             "choice_data_list": [
                 "...El?"
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "Oops! I said a little too much there!"
+            "text": "Opa! Acabei falando demais!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "I'll fill ya in later, after the startin' gate<n>opens!"
+            "text": "Conto o resto depois, quando os<n>portões de\nlargada se abrirem!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Adiós... 'Til the Japan Cup!"
+            "text": "Adiós... Até a Japan Cup!"
         },
         {
             "name": "Monólogo",
-            "text": "And with that, El Condor Pasa runs like<n>the wind\ninto the night."
+            "text": "E, com isso, El Condor Pasa dispara<n>noite\nadentro como o vento."
         }
     ]
 }

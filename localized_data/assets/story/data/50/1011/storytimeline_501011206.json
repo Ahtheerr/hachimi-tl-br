@@ -2,15 +2,16 @@
     "no_wrap": true,
     "text_block_list": [
         {
-            "text": "Awww yeah! It's here, it's here! Today's<n>the day!"
+            "name": "Reporter A",
+            "text": "Aêêê! Chegou, chegou! Hoje é o grande<n>dia!"
         },
         {
             "name": "Reporter A",
-            "text": "We've got the aspiring world champ, El<n>Condor\nPasa, the Otherworldly<n>Front-Runner, Silence\nSuzuka, and the<n>Beast's Successor, Grass\nWonder!"
+            "text": "Temos a aspirante a campeã mundial, El<n>Condor\nPasa, a Fugitiva de Outro<n>Mundo, Silence\nSuzuka, e a Sucessora<n>da Fera, Grass Wonder!"
         },
         {
             "name": "Reporter A",
-            "text": "You're delusional if you don't believe<n>this is the\nrace of the century! I better<n>not blink!"
+            "text": "Você está delirando se não acredita que<n>esta é a\ncorrida do século! É melhor eu<n>não piscar!"
         },
         {
             "name": "Special Week",
@@ -22,52 +23,54 @@
         },
         {
             "name": "Maruzensky",
-            "text": "Hey, Spe! Come here! ♪"
+            "text": "Ei, Spe! Venha cá! ♪"
         },
         {
             "name": "Special Week",
-            "text": "Oh... Maruzen! You came!"
+            "text": "Ah... Maruzen! Você veio!"
         },
         {
-            "text": "Of course! How could I miss a rad race<n>like this?"
+            "name": "Maruzensky",
+            "text": "É claro! Como eu poderia perder uma<n>corrida\ntão irada assim?"
         },
         {
-            "text": "Right, Rudolf? ♪",
+            "name": "Maruzensky",
+            "text": "Não é mesmo, Rudolf? ♪",
             "color_text_info_list": [
                 "Rudolf"
             ]
         },
         {
             "name": "Symboli Rudolf",
-            "text": "So, you're here as well, Special Week."
+            "text": "Então você também está aqui, Special<n>Week."
         },
         {
             "name": "Special Week",
-            "text": "Whoa whoa! Y-you too, P-President?!"
+            "text": "Uau, uau! V-você também,<n>P-presidente?!"
         },
         {
             "name": "Symboli Rudolf",
-            "text": "Luckily, Maruzensky has managed to<n>keep an\nextra seat empty."
+            "text": "Por sorte, Maruzensky conseguiu deixar<n>um\nassento extra vazio."
         },
         {
             "name": "Symboli Rudolf",
-            "text": "You should come join us. The view is<n>wonderful\nfrom here."
+            "text": "Venha se juntar a nós. A vista daqui é<n>\nmaravilhosa."
         },
         {
             "name": "Special Week",
-            "text": "I... um... well..."
+            "text": "Eu... ahm... bem..."
         },
         {
             "name": "Maruzensky",
-            "text": "Hey now, Spe. Don't hold out on us. Get<n>on over\nhere!"
+            "text": "Ora, Spe. Não fique aí parada. Venha<n>logo!"
         },
         {
             "name": "Maruzensky",
-            "text": "You're going to want to remember this<n>race."
+            "text": "Você vai querer guardar esta corrida na<n>\nmemória."
         },
         {
             "name": "Maruzensky",
-            "text": "Guaranteed. ♪"
+            "text": "Pode apostar. ♪"
         },
         {
             "name": "Special Week",
@@ -75,50 +78,50 @@
         },
         {
             "name": "Grass Wonder",
-            "text": "...Now.",
+            "text": "...Agora.",
             "choice_data_list": [
-                "You ready?",
-                "You ready?"
+                "Está pronta?",
+                "Está pronta?"
             ]
         },
         {
             "name": "Grass Wonder",
-            "text": "Yes, very much so."
+            "text": "Sim, mais do que nunca."
         },
         {
             "name": "Grass Wonder",
-            "text": "My resurrection from burnt ash is<n>complete. All\nthat remains is to spread<n>my wings and fly."
+            "text": "Minha ressurreição das cinzas está<n>completa. Só\nme resta abrir as asas e<n>voar."
         },
         {
             "name": "Grass Wonder",
-            "text": "I'll soar past the Otherworldly<n>Front-Runner and\nthe Phantom Bird, all<n>the way to the top."
+            "text": "Vou ultrapassar a Fugitiva de Outro<n>Mundo e a\nAve Fantasma, chegando até<n>o topo."
         },
         {
             "name": "Grass Wonder",
-            "text": "I am Grass Wonder, the<n>Phoenix—nothing can\nhold me back!",
+            "text": "Eu sou Grass Wonder, a Fênix — nada<n>pode me\ndeter!",
             "color_text_info_list": [
                 "Phoenix"
             ]
         },
         {
             "name": "El Condor Pasa",
-            "text": "Grass! I've been waitin'!"
+            "text": "Grass! Estava esperando por você!"
         },
         {
             "name": "Grass Wonder",
-            "text": "Hello, El."
+            "text": "Olá, El."
         },
         {
             "name": "Grass Wonder",
-            "text": "Hehe... What happened to your usual<n>battle cry?"
+            "text": "Hehe... O que aconteceu com seu<n>habitual grito\nde guerra?"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Don't need words anymore, not here!"
+            "text": "Não preciso mais de palavras, não aqui!"
         },
         {
             "name": "El Condor Pasa",
-            "text": "Everything's on the line! So don't hold<n>back!"
+            "text": "Tudo está em jogo! Então não pegue<n>leve!"
         }
     ]
 }

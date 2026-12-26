@@ -1,0 +1,556 @@
+{
+    "no_wrap": true,
+    "text_block_list": [
+        {
+            "name": "Monólogo",
+            "text": "One day, I bring <chrname> to<n>the\ninfirmary for a checkup."
+        },
+        {
+            "name": "???",
+            "text": "Oh! A custo—I mean, a student! Hello!"
+        },
+        {
+            "name": "???",
+            "text": "Are you hurt? Sick? Stressed? Whatever<n>it is, I\ntreat it all!",
+            "choice_data_list": [
+                "Who are you?!"
+            ]
+        },
+        {
+            "name": "???",
+            "text": "Well, considering you're at the academy<n>\ninfirmary, I'd say that makes me your<n>trusty\nschool nurse! Yup, just your<n>average school\nemployee!",
+            "choice_data_list": [
+                "...No you aren't?"
+            ]
+        },
+        {
+            "name": "???",
+            "text": "Ahaha! Guess there's no fooling you. I<n>suppose I\nshould start by giving you my<n>name."
+        },
+        {
+            "name": "???",
+            "text": "Ahem! Allow me to introduce myself!"
+        },
+        {
+            "name": "???",
+            "text": "I am the (likely) savior of all<n>Umamusume, the\n(self-proclaimed)<n>legendary acupuncturist with\nthe magic<n>touch..."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "The one and only Sasami Anshinzawa!<n>See? No\nworries! ☆",
+            "choice_data_list": [
+                "..."
+            ],
+            "color_text_info_list": [
+                "Sasami Anshinzawa"
+            ]
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Cuidado! Be careful! Something tells me<n>she's\nnot wearing a mask for the same<n>reason I am!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Gosh! You sure seem worried! ☆"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "No matter! No matter! We've made our<n>\nintroductions, so lie down and let me<n>put these\nneedles to work!"
+        },
+        {
+            "text": "What?! A needle?! What are you trying<n>to pull?!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Hahaha! No need to be scared! All I'm<n>going to\ndo is slip these extraordinary<n>needles precisely\ninto your chakra<n>points."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Then voilà, presto! Something<n>indescribable will\nhappen!",
+            "choice_data_list": [
+                "(This is indescribably sketchy...)"
+            ]
+        },
+        {
+            "text": "And let me assure you, there's<n>absolutely\nnothing sketchy about this at<n>all! It's never gone\nanything less than<n>perfectly!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "...For my master.",
+            "choice_data_list": [
+                "For your master?! What about for you?!"
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Don't fret! This is my first time, so<n>technically,\nI've never failed a patient<n>either!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "And it's not like I have no experience! I<n>spent ten\nyears under a legendary<n>trainer, fetching dri—I\nmean, training!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "See? No worries! ☆",
+            "choice_data_list": [
+                "(We need to get outta here, stat!)"
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "There's no way we're doing this. I take<n>\n<chrname> and head for the<n>door,\nwhen..."
+        },
+        {
+            "text": "W-wait! Where are you going?!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "You're El Condor Pasa, aren't you?! The<n>fiery\nmasked Umamusume beating her<n>wings every\nday to reach the world's<n>stage, striving to be the\nstrongest racer!",
+            "choice_data_list": [
+                "You've heard of her?"
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Have I heard of her? Of course I have!<n>I'm a big\nfan!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "That's precisely why I'm here! To give<n>you my\nsupport! Let me help you!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Just give me a chance! Pleeease!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "She's making me nervous... Her passion<n>is a little\ntoo overwhelming."
+        },
+        {
+            "text": "Please! Pretty please with a carrot on<n>top! I'll\neven let you choose which<n>chakra I activate!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "I'm <i>sure</i> I won't mess up!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Well... pretty sure.",
+            "choice_data_list": [
+                "<i>Pretty</i> sure?!"
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "I mean, it's on the sure side! That's<n><i>good</i>, right?\nAnyway, don't get hung up<n>on the details!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Let's get to the good stuff! Which<n>chakra should\nI activate? Do you want a<n>boost to your\nabilities? Your health? Or<n>maybe your <i>charm?</i>"
+        },
+        {
+            "name": "Monólogo",
+            "text": "I smell danger in the air, but I figure<n>there\nmight—and I emphasize <i>might</i>—be<n>a chance of\ngetting something special<n>out of this treatment."
+        },
+        {
+            "text": "What should we do?",
+            "choice_data_list": [
+                "Activate the strength chakra.",
+                "Activate the winning chakra.",
+                "Activate the health chakra.",
+                "Activate the charm chakra.",
+                "This is too sketchy. Let's quit while we still can."
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "I see, I see. So you want me to activate<n>the\nstrength chakra?"
+        },
+        {
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
+            "choice_data_list": [
+                "Go ahead.",
+                "Wait, hold on."
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Now, just relaaax... See? No worries! ☆"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Aaand poke!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Ay!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Puncture Perfect!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Mi corazón está ardiendo, and my wings<n>are the\nhella strongest! I'm gonna dance<n>across the skies!"
+        },
+        {
+            "text": "<i>Gasp...</i> You're kidding... It actually<n>worked?!"
+        },
+        {
+            "text": "No waaay! I can't believe it! I'm a total<n>genius!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "<chrname> is overflowing with so<n>much\npower she's almost<n>unrecognizable!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer..."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "It looks like this is the end of the line for<n>me. But\nas long as I have this mask on,<n>I'll keep getting\nback in the ring, and...<n><i>cough!</i>"
+        },
+        {
+            "name": "Monólogo",
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "So... That's that, I guess..."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
+        },
+        {
+            "name": "Monólogo",
+            "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "I see, I see. So, you want me to activate<n>the\nwinning chakra?"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
+            "choice_data_list": [
+                "Go ahead.",
+                "Wait, hold on."
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Now, just relaaax... See? No worries! ☆"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Aaand poke!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Ay!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Puncture Perfect!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Mi corazón está ardiendo, and my wings<n>are the\nhella strongest! I'm gonna dance<n>across the skies!"
+        },
+        {
+            "text": "<i>Gasp...</i> You're kidding... It actually<n>worked?!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "No waaay! I can't believe it! I'm a total<n>genius!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "I can sense a huge improvement in<n>\n<chrname>'s skills!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer..."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "It looks like this is the end of the line for<n>me. But\nas long as I have this mask on,<n>I'll keep getting\nback in the ring, and...<n><i>cough!</i>"
+        },
+        {
+            "name": "Monólogo",
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "So... That's that, I guess..."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
+        },
+        {
+            "name": "Monólogo",
+            "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "I see, I see. So, you want me to activate<n>the\nhealth chakra?"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
+            "choice_data_list": [
+                "Go ahead.",
+                "Wait, hold on."
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Now, just relaaax... See? No worries! ☆"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Aaand poke!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Ay!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Puncture Perfect!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Mi corazón está ardiendo, and my wings<n>are the\nhella strongest! I'm gonna dance<n>across the skies!"
+        },
+        {
+            "text": "<i>Gasp...</i> You're kidding... It actually<n>worked?!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "No waaay! I can't believe it! I'm a total<n>genius!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "<chrname>'s entire body is<n>radiating a\nhealthy glow! She's the<n>absolute picture of\nhealth!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer..."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "It looks like this is the end of the line for<n>me. But\nas long as I have this mask on,<n>I'll keep getting\nback in the ring, and...<n><i>cough!</i>"
+        },
+        {
+            "name": "Monólogo",
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "So... That's that, I guess..."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
+        },
+        {
+            "name": "Monólogo",
+            "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
+        },
+        {
+            "text": "I see, I see. So, you want me to activate<n>the\ncharm chakra?"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Then let's get started! Are you ready?<n>There's no\ngoing back after!",
+            "choice_data_list": [
+                "Go ahead.",
+                "Wait, hold on."
+            ]
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "All right, leave it to me! Time to locate<n>that\nchakra! Ollie, ollie, oxen free!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Now, just relaaax... See? No worries! ☆"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Aaand poke!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Ay!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "Puncture Perfect!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Mi corazón está ardiendo, and my wings<n>are the\nhella strongest! I'm gonna dance<n>across the skies!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "<i>Gasp...</i> You're kidding... It actually<n>worked?!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "No waaay! I can't believe it! I'm a total<n>genius!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "<chrname> is overflowing with<n>charm!\nShe's bound to turn heads<n>everywhere she goes!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "We took a chance and it paid off! This is<n>a great\nleap toward achieving our goal!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Trainer..."
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "It looks like this is the end of the line for<n>me. But\nas long as I have this mask on,<n>I'll keep getting\nback in the ring, and...<n><i>cough!</i>"
+        },
+        {
+            "name": "Monólogo",
+            "text": "<chrname>'s condition<n>deteriorates\nrapidly."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "So... That's that, I guess..."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Well, would you look at the time? I<n>should get\ngoing! Bye! ☆"
+        },
+        {
+            "name": "Monólogo",
+            "text": "I should've known better than to test our<n>luck.\nI'm not the one suffering, yet I'm<n>full of regret."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Aw, c'mon! Don't be like that!",
+            "choice_data_list": [
+                "Decline.",
+                "Reconsider."
+            ]
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Hey! You there! I hope you know<n>trespassers <i>will</i>\nbe prosecuted!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Gah! I've been found out!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Welp, I'm outta here! ☆"
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Hey! Stop right there!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Aaand she's... gone. Talk about a clean<n>getaway!"
+        },
+        {
+            "name": "El Condor Pasa",
+            "text": "Well, I don't really know who that was,<n>but at\nleast things seem okay now!",
+            "choice_data_list": [
+                "Agreed.",
+                "Agreed."
+            ]
+        },
+        {
+            "name": "Monólogo",
+            "text": "I'm curious who this Anshinzawa<n>character really\nis, but there's no use<n>ruminating over it. Best to\nforget about<n>today and move on."
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Had a change of heart, did you? No<n>worries, it\nhappens!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Go ahead and tell me which chakra you<n>want me\nto activate, then!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Well?! Don't leave us in suspense! Wait a<n>\nsecond... How long have I been here?"
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Hey! You there! I hope you know<n>trespassers <i>will</i>\nbe prosecuted!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Gah! I've been found out!"
+        },
+        {
+            "name": "Sasami Anshinzawa",
+            "text": "Welp, I'm outta here! ☆"
+        },
+        {
+            "name": "Tazuna Hayakawa",
+            "text": "Hey! Stop right there!"
+        },
+        {
+            "name": "Monólogo",
+            "text": "The situation takes a sharp turn before I<n>can\nmake a decision."
+        },
+        {
+            "name": "Monólogo",
+            "text": "What was that all about?<n><chrname> and\nI look at each<n>other in bewilderment."
+        }
+    ]
+}
